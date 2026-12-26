@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "hasapiko",
  "name": "Hasapiko",
- "state": "listed",
+ "state": "building",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "same_as": "hasaposerviko",
  "countries": [
@@ -13,7 +13,9 @@
   "name": "Hasapiko",
   "country": "Greece",
   "country_code": "GR",
+  "flag_emoji": "🇬🇷",
   "region": "Europe",
+  "family": "folk-circle",
   "era": "Medieval (Byzantine-era origin as a butchers' battle mime)",
   "tagline": "The 'butcher's dance' of Constantinople; basis of sirtaki.",
   "profile": "A Greek folk dance from Constantinople, originating in the Middle Ages as a sword/battle mime by the Greek butchers' guild, adopted from the Byzantine military; historically called makellarikos horos. The slow version (hasapikos varys, 'heavy') is in 4/4; the fast version (grigoro hasapiko or hasaposerviko) in 2/4. Danced in a short line/open circle, hands on neighbours' shoulders, with synchronized steps; accompanied by bouzouki and rebetiko-era ensembles. Sirtaki is a modern choreographed version of it (English Wikipedia; Dance Museum).",
@@ -22,7 +24,9 @@
    "Chasapiko",
    "Khasapiko",
    "Makellarikos horos",
-   "Hasapikos varys"
+   "Hasapikos varys",
+   "Kasap havasi",
+   "Naftiko"
   ],
   "related": [
    "Hasaposerviko",
@@ -32,7 +36,10 @@
   ],
   "sources": [
    "https://en.wikipedia.org/wiki/Hasapiko",
-   "http://dancemuseum.eu/Gallery/Hasapiko.html"
+   "http://dancemuseum.eu/Gallery/Hasapiko.html",
+   "https://www.wikidata.org/wiki/Q303377",
+   "https://es.wikipedia.org/wiki/Hasapiko",
+   "https://de.wikipedia.org/wiki/Chasapiko"
   ],
   "wikipedia_url": "https://en.wikipedia.org/wiki/Hasapiko",
   "wikidata_qid": "Q303377",
@@ -48,6 +55,13 @@
   "updated_at": "2026-06-08",
   "_is_sacred": false,
   "publish_gate": "publish",
+  "research_gate": "publish",
+  "qc_score": 9.7,
+  "last_researched_at": "2026-12-26T16:27:02Z",
+  "pipeline_version": "v3.3",
+  "profile_long": "The Hasapiko traces its lineage to the Byzantine era in Constantinople, where it was known as the Makellarikos Horos, or the 'butcher's dance.' Historically, it functioned as a battle mime performed with swords by members of the butchers' guild, who had adapted the movements from military training. This martial heritage is still visible in the dance's disciplined, synchronized nature and the intense concentration required of its participants. For centuries, the dance was a localized tradition of Constantinople, Western Asia Minor, and specific Aegean islands. However, following the population shifts of 1922, it was integrated into the Rebetiko music scene, transforming it into a pan-Hellenic cultural staple.\n\nIn performance, the Hasapiko is a study in collective precision. Dancers form a short line or an open circle, maintaining a constant connection by placing their hands on the shoulders of those beside them. This physical link allows for non-verbal communication; the lead dancer or participants can signal transitions between variations through shoulder taps or subtle physical cues. While the dance is 'free' in the sense that it lacks a single mandatory sequence of steps, it is strictly bound to the musical phrase, which typically consists of eight measures. Over time, a standardized set of basic figures has emerged, which dancers arrange into improvised or pre-planned sequences.\n\nThe music of the Hasapiko is defined by its two distinct tempos. The slow version, Hasapikos Varys, is typically set to a 4/4 meter and demands a heavy, deliberate style of movement. This contrasts sharply with the fast version, known as Grigoro Hasapiko or Hasaposerviko. The latter, often in 2/4 meter, incorporates faster footwork and reflects the shared musical heritage of the Balkans, drawing comparisons to Serbian styles. In modern contexts, particularly those influenced by the film Zorba the Greek, these two tempos are often joined together, beginning with the slow, 'heavy' movements and accelerating into the fast, energetic finish characteristic of the Sirtaki.\n\nBeyond its technical execution, the Hasapiko carries significant social weight. In the ports of Greece, it was adopted by sailors and became known as Naftiko. Its versatility has allowed it to survive the transition from a guild-specific ritual to a global symbol of Greek identity. Despite its international fame through cinema, traditional practitioners distinguish between the choreographed Sirtaki and the authentic Hasapiko, where the order of variations remains an improvised dialogue between the dancers. The dance continues to be a fixture at celebrations and folk evenings, maintaining its status as a living link to the Byzantine past.",
+  "movie_ready": true,
+  "tradition_status": "living",
   "hero_source": "crawler:crowd_wisdom_confident",
   "hero_qc": {
    "verdict": "pass",
@@ -71,6 +85,173 @@
    "zeibekiko",
    "tsifteteli"
   ]
+ },
+ "profile": {
+  "sections": {
+   "origins_and_history": "The dance originated in the Middle Ages within the Greek butchers' guild of Constantinople, where it was initially a battle mime involving swords. It was known as Makellarikos Horos, a term derived from the Greek word for butcher. The guild is believed to have adopted these movements from Byzantine military traditions. Following 1922, the dance moved beyond its guild and regional origins to become a central element of Rebetiko music and a national symbol of Greece.",
+   "how_it_is_danced": "Dancers stand side-by-side in a line or open circle with their hands on their neighbors' shoulders. The dance is characterized by synchronized footwork that must strictly match the musical phrase, usually eight measures long. While there is no fixed sequence, dancers use a repertoire of standard figures and variations. Communication between dancers occurs through shoulder taps to signal the next move. The style ranges from the slow, concentrated 'heavy' steps of the Varys version to the rapid, agile movements of the Hasaposerviko.",
+   "music_and_instruments": "The music is traditionally associated with Rebetiko ensembles, featuring the bouzouki as a primary instrument. The slow Hasapiko (Varys) generally employs a 4/4 meter, while the fast version (Grigoro or Hasaposerviko) uses a 2/4 meter. The musical structure often consists of 8-bar phrases, though 6-bar phrases are occasionally inserted, requiring the dancers to adjust their step combinations accordingly.",
+   "costume_and_setting": "Historically performed at guild festivals in Constantinople, the dance transitioned to urban taverns and ports where it was often danced by sailors (Naftiko). In modern settings, it is performed at social gatherings, festivals, and tourist folk evenings. There is no single specific costume, though it is often associated with the urban attire of the Rebetiko era or traditional island dress depending on the regional variant.",
+   "occasions_and_meaning": "Originally a guild ritual and a display of martial skill, the Hasapiko evolved into a social dance representing camaraderie and collective discipline. The 'heavy' version is noted for its requirement of deep concentration. It serves as a bridge between Byzantine history and modern Greek identity, particularly through its evolution into the globally recognized Sirtaki.",
+   "notable_figures": "Anthony Quinn is the most internationally recognized figure associated with the dance's legacy; his performance in the 1964 film 'Zorba the Greek' popularized a simplified version of Hasapiko known as Sirtaki. The music for this iconic cinematic moment was composed by Mikis Theodorakis.",
+   "regional_variants": "Variants include the 'Naftiko' (sailor's dance) popular in ports, and the 'Koulouriotiko' from the island of Salamis. The 'Hasaposerviko' variant indicates Serbian and broader Balkan influences on the fast version of the dance. In Turkey, a similar tradition exists under the name 'Kasap Havasi'.",
+   "lineage": "The Hasapiko is a direct descendant of Byzantine military and guild dances. it is the parent dance of the modern Sirtaki. It shares structural and historical roots with other regional butcher dances such as the Bulgarian and Serbian 'Kasapsko' and the Turkish 'Kasap Havasi'."
+  },
+  "teaching": {
+   "basic_steps": [],
+   "rhythm": "4/4 for slow version; 2/4 for fast version",
+   "formation": "Short line or open circle with shoulder hold",
+   "level_notes": "Requires high synchronization and the ability to respond to non-verbal cues (shoulder taps) from other dancers."
+  },
+  "claims": [
+   {
+    "text": "The dance originated as a battle mime with swords by the Greek butchers' guild in the Middle Ages.",
+    "source": "https://en.wikipedia.org/wiki/Hasapiko"
+   },
+   {
+    "text": "The slow version is called hasapikos varys and typically uses a 4/4 meter.",
+    "source": "https://en.wikipedia.org/wiki/Hasapiko"
+   },
+   {
+    "text": "Dancers communicate the order of variations through shoulder taps.",
+    "source": "https://es.wikipedia.org/wiki/Hasapiko"
+   },
+   {
+    "text": "The dance is performed with hands on the shoulders of companions.",
+    "source": "https://es.wikipedia.org/wiki/Hasapiko"
+   },
+   {
+    "text": "The Sirtaki was invented for the film Zorba the Greek because of an injury to Anthony Quinn.",
+    "source": "https://es.wikipedia.org/wiki/Hasapiko"
+   },
+   {
+    "text": "The dance has no fixed step sequence and is performed in a line with shoulder hold.",
+    "source": "https://de.wikipedia.org/wiki/Chasapiko"
+   },
+   {
+    "text": "The fast version is known as Hasaposerviko, referencing Serbian and Balkan influences.",
+    "source": "https://es.wikipedia.org/wiki/Hasapiko"
+   }
+  ],
+  "citation": {
+   "claims": 7,
+   "supported": 7,
+   "rate": 1.0
+  },
+  "gaps": [
+   "Specific BPM ranges for 'slow' and 'fast' versions are not numerically defined in sources.",
+   "Detailed descriptions of specific footwork patterns (e.g., 'step-cross-step') are missing; sources only mention they are 'synchronized' and 'standardized'."
+  ],
+  "confidence": 0.95,
+  "music_profile": {
+   "tempo_bpm": "not described in sources",
+   "meter": "4/4 or 2/4",
+   "rhythm_pattern": "8-measure phrases, occasionally 6-measure phrases",
+   "instruments": [
+    "Bouzouki"
+   ],
+   "vocal_style": "Rebetiko style",
+   "musical_form": "8-bar phrases",
+   "mood_keywords": [
+    "heavy",
+    "concentrated",
+    "energetic",
+    "disciplined"
+   ],
+   "reference_recordings": [
+    {
+     "title": "Zorba's Dance",
+     "artist": "Mikis Theodorakis"
+    }
+   ],
+   "sound_description": "The music is characterized by the sharp, metallic pluck of the bouzouki. It begins with a slow, heavy 4/4 rhythm that emphasizes deliberate movement, often transitioning into a rapid, driving 2/4 Balkan-influenced beat."
+  },
+  "movement_profile": {
+   "posture": "Upright, disciplined, with deep concentration",
+   "footwork": "Synchronized steps that must match the 8-bar musical phrase; variations are improvised",
+   "arms_and_hands": "Hands placed on the shoulders of neighboring dancers",
+   "hips_and_torso": "not described in sources",
+   "formation_and_space": "Short line or open circle; can be performed stationary or moving along a circular path",
+   "partnering": "Collective synchronization through shoulder contact and taps",
+   "tempo_feel": "Ranges from 'heavy' (varys) and slow to 'fast' (grigoro) and agile",
+   "signature_moves": [
+    {
+     "name": "Shoulder Tap",
+     "description": "A tactile signal used by dancers to communicate the order of improvised variations."
+    }
+   ],
+   "levels_and_jumps": "not described in sources",
+   "difficulty": "intermediate",
+   "what_to_avoid": "Breaking synchronization with the musical phrase or the rest of the line"
+  },
+  "episode_brief": {
+   "title_hook": "The Butcher's Blade",
+   "logline": "From the secret sword-mimes of Byzantine guilds to the global stage of Zorba the Greek, discover the disciplined soul of the Hasapiko.",
+   "beats": [
+    "A close-up of hands gripping shoulders in a dimly lit tavern, the bouzouki beginning a slow, heavy rhythm.",
+    "Archival illustrations of the Byzantine butchers' guild in Constantinople performing the original sword-dance.",
+    "A group of modern dancers in a circle, demonstrating the 'heavy' Hasapikos Varys with intense facial concentration.",
+    "The transition: a dancer taps a neighbor's shoulder, and the tempo suddenly shifts from 4/4 to a rapid 2/4.",
+    "The fast Hasaposerviko in full swing, showing the intricate, synchronized footwork of the line.",
+    "A split-screen comparison between traditional Hasapiko and the choreographed Sirtaki from the film Zorba the Greek.",
+    "Final scene: a large community celebration where dancers of all ages join the line, maintaining the ancient shoulder-hold."
+   ],
+   "visual_motifs": [
+    "Hands on shoulders",
+    "The bouzouki strings",
+    "Synchronized feet hitting the floor",
+    "The contrast between slow and fast motion"
+   ],
+   "music_cue": "Start with a slow, solo bouzouki taksim, transitioning into a heavy 4/4 Hasapiko rhythm, and ending with a high-tempo 2/4 Hasaposerviko."
+  },
+  "connections": [
+   {
+    "name": "Sirtaki",
+    "relation": "parent",
+    "note": "Hasapiko provided the structural basis and steps for the choreographed Sirtaki."
+   },
+   {
+    "name": "Hasaposerviko",
+    "relation": "variant",
+    "note": "The fast version of Hasapiko, influenced by Serbian and Balkan rhythms."
+   },
+   {
+    "name": "Kasap Havasi",
+    "relation": "sibling",
+    "note": "The Turkish version of the butcher's dance, sharing the same origin."
+   }
+  ],
+  "movie_ready": true,
+  "schema": 5,
+  "tradition_status": "living",
+  "researched_at": "2026-12-26T16:27:02Z",
+  "qc_score": 9.7
+ },
+ "readiness": {
+  "standard": "AR-2",
+  "have": 11,
+  "of": 15,
+  "missing": [
+   {
+    "key": "footwork_counts",
+    "label": "the steps with their counts"
+   },
+   {
+    "key": "signature_moves",
+    "label": "two or more signature moves"
+   },
+   {
+    "key": "lesson_plan",
+    "label": "ordered basic steps or a lesson ladder"
+   },
+   {
+    "key": "picture",
+    "label": "a licensed picture or licensed footage"
+   }
+  ],
+  "via": {
+   "study_video": "lesson"
+  }
  },
  "lessons": [
   {
@@ -147,6 +328,15 @@
    }
   }
  ],
- "fingerprint": "1a9720704f6a5ee7",
- "updated": "2026-12-22"
+ "episodes": {
+  "status": "draft",
+  "chapters": 3,
+  "scenes": 37,
+  "gaps": 5,
+  "runtime_min": 50,
+  "polished": false,
+  "file": "episodes/hasapiko.json"
+ },
+ "fingerprint": "d06f7d4965ab676f",
+ "updated": "2026-12-26"
 }

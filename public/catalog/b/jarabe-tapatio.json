@@ -255,7 +255,7 @@
     ]
    },
    "occasion": {
-    "grade": "not_compared",
+    "grade": "read",
     "kinds": [
      "words",
      "film"
@@ -265,47 +265,71 @@
     ]
    },
    "dress": {
-    "grade": "not_compared",
+    "grade": "held",
     "kinds": [
      "words",
      "film"
-    ]
+    ],
+    "in_their_words": {
+     "first": "charro suit",
+     "second": "charro suits"
+    }
    },
    "formation": {
-    "grade": "not_compared",
+    "grade": "general",
     "kinds": [
      "words",
      "film"
-    ]
+    ],
+    "in_their_words": {
+     "first": "Couple (man and woman)",
+     "second": "pairing up into couples"
+    }
    },
    "partnering": {
-    "grade": "not_compared",
+    "grade": "held",
     "kinds": [
      "words",
      "film"
-    ]
+    ],
+    "in_their_words": {
+     "first": "Non-contact",
+     "second": "without continuous hand-to-hand contact"
+    }
    },
    "posture": {
-    "grade": "not_compared",
+    "grade": "general",
     "kinds": [
      "words",
      "film"
-    ]
+    ],
+    "in_their_words": {
+     "first": "Upright",
+     "second": "upright torso"
+    }
    },
    "arms": {
-    "grade": "not_compared",
+    "grade": "held",
     "kinds": [
      "words",
      "film"
-    ]
+    ],
+    "in_their_words": {
+     "first": "hands behind the back",
+     "second": "hold their hands behind their backs"
+    }
    },
    "steps": {
-    "grade": "not_compared",
+    "grade": "held",
     "kinds": [
      "words",
      "lesson",
      "film"
     ],
+    "in_their_words": {
+     "first": "heel-toe striking",
+     "second": "heel taps"
+    },
     "grades": [
      "core.basic_steps"
     ]
@@ -354,11 +378,11 @@
    }
   },
   "counts": {
-   "held": 0,
-   "general": 0,
+   "held": 4,
+   "general": 2,
    "otherwise": 0,
-   "read": 0,
-   "not_compared": 9,
+   "read": 1,
+   "not_compared": 2,
    "one": 4
   }
  },

@@ -146,5 +146,27 @@
   ],
   "distinctive_method": "The teacher uses a group-based approach, where she dances alongside the participants to guide them through the steps."
  },
- "attempts": 1
+ "attempts": 1,
+ "steps_study": {
+  "version": 3,
+  "asked_at": "2026-12-26T16:50:19Z",
+  "window": {
+   "start_s": 15,
+   "end_s": 495,
+   "resolution": "low"
+  },
+  "human_verified": false,
+  "readings": [
+   {
+    "teaches_steps": false,
+    "counts_aloud": false,
+    "counting": "",
+    "steps": [],
+    "pattern": "",
+    "cannot_tell": "The video shows a group dancing in a circle with no breakdown or teaching of individual steps.",
+    "model": "gemini-3.5-flash-lite"
+   }
+  ],
+  "status": "no_counts"
+ }
 }

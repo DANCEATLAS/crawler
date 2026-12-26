@@ -2,7 +2,7 @@
  "slug": "jig",
  "version": 4,
  "fingerprint": "c36aeeb1329f6990",
- "asked_at": "2026-12-25T18:14:13Z",
+ "asked_at": "2026-12-26T17:41:49Z",
  "human_verified": false,
  "read_against": [
   {
@@ -29,18 +29,85 @@
  "not_fetched": [],
  "control": {
   "how": "a statement of this dance with its year changed",
-  "came_out": "not asked about"
+  "came_out": "not stated by any source"
  },
- "readers": [],
- "statements": [],
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "The jig (Irish: port, Scottish Gaelic: port-cruinn) is a form of lively folk dance in compound metre...",
+   "stands_on": "https://en.wikipedia.org/wiki/Jig",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "It first gained popularity across the British Isles in the 16th-century...",
+   "stands_on": "https://en.wikipedia.org/wiki/Jig",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Der Tänzer und Schauspieler William Kempe... tanzte im Februar und März 1600 über hundert Meilen von London nach Norwich.",
+   "stands_on": "https://de.wikipedia.org/wiki/Jig",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "La giga... è una danza antica di andamento veloce... molto in uso nel XVII e nel XVIII secolo, in tempo ternario.",
+   "stands_on": "https://it.wikipedia.org/wiki/Giga_(danza_popolare)",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "A light jig is the second-fastest of all jigs. The performer's feet rarely leave the ground for long...",
+   "stands_on": "https://en.wikipedia.org/wiki/Jig",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "In 19th-century America, the jig was the name adopted for a form of step dancing developed by enslaved African-Americans...",
+   "stands_on": "https://en.wikipedia.org/wiki/Jig",
+   "said_too": [],
+   "said_otherwise": []
+  }
+ ],
  "tally": {
-  "offered": 0,
+  "offered": 4,
   "names_nothing": 0,
-  "from_its_own_source": 0,
-  "not_in_the_source": 0
+  "from_its_own_source": 1,
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 4,
+  "same": 0,
+  "otherwise": 0,
+  "part": 2,
+  "no": 1,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
  },
- "refused": [],
- "verdict": "failed",
+ "refused": [
+  {
+   "statement": 1,
+   "source": "https://fr.wikipedia.org/wiki/Jig",
+   "quote": "S'est développée au XVIe siècle en Angleterre",
+   "why": "part"
+  },
+  {
+   "statement": 2,
+   "source": "https://it.wikipedia.org/wiki/Giga_(danza_popolare)",
+   "quote": "William Kempe aveva creato la sua jig mischiando la danza popolare con il canto e la recitazione e molto spesso trattava di argomenti indecenti. Le Jigs venivano rappresentate alla fine dei drammi e divennero popolarissime. Con il decreto O",
+   "why": "no"
+  },
+  {
+   "statement": 3,
+   "source": "https://en.wikipedia.org/wiki/Jig",
+   "quote": "and was adopted on mainland Europe where it eventually became the final movement of the mature Baroque dance suite (the French gigue; Italian and Spanish giga).",
+   "why": "part"
+  }
+ ],
+ "verdict": "read",
  "scholarship_asked": true,
  "scholarship": {
   "openalex": "not asked: the dance's name is too short to ask an index by",

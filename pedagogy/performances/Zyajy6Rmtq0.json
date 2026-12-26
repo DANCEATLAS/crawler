@@ -1,10 +1,11 @@
 {
  "youtube_id": "Zyajy6Rmtq0",
- "slug": "bambuco",
- "dance": "Bambuco",
+ "slug": "sanjuanero",
+ "dance": "Sanjuanero",
  "kind": "performance",
- "analysed_at": "2026-11-25T04:34:53Z",
+ "analysed_at": "2026-12-26T17:05:39Z",
  "url": "https://www.youtube.com/watch?v=Zyajy6Rmtq0",
+ "identity_card": false,
  "observation_window": {
   "start_s": 0,
   "end_s": 300,
@@ -14,55 +15,61 @@
  },
  "status": "ok",
  "observation": {
-  "setting": "an outdoor lawn at a country club or golf course with trees and water in the background",
-  "dancers": "one man and one woman, mixed couple",
-  "formation_and_space": "partners moving around each other, chasing, circling, and advancing/retreating across an open grassy area",
-  "posture": "upright torso, soft knees, weight shifts dynamically between feet",
-  "footwork": "fast stepping and skipping patterns on the beat, quick changes of weight, cannot see precise toe/heel mechanics due to distance and grass",
-  "arms_and_hands": "arms held wide, holding skirt or props (hats, red scarf), waving, circling, and extending outward",
-  "hips_and_torso": "minimal isolated hip movements; torso remains upright with upper body sways and turns",
-  "partnering": "frequent close and open partnering, holding hands, holding opposite ends of a red scarf, lifts, and playful chases with no continuous closed ballroom hold",
-  "levels_jumps_turns": "spins, turns, occasional kneeling by the male partner, and a lift where the female partner is lifted off the ground",
-  "costume_and_props": "female wears a white ruffled dress with colorful floral decorations and orange flowers in her hair, barefoot; male wears a white shirt, dark trousers, belt, red scarf around neck, white handkerchief at waist, and a straw hat; props include straw hats and a long red scarf",
-  "cannot_infer": "exact foot placement and weight transfer cannot be seen due to grass and video compression",
+  "setting": "outdoor grassy lawn, near water and trees, on a golf course setting",
+  "dancers": "one male and one female dancer, couple",
+  "formation_and_space": "couple dancing together, moving around each other in circles and lines, traveling across the lawn",
+  "posture": "upright torso, relaxed knees, upright weight distribution",
+  "footwork": "fast stepping on the beat, cannot see exact heel-toe weight transfers due to video framerate and distance",
+  "arms_and_hands": "arms extended holding out wide white ruffled skirt sides or holding a red cloth/scarf and straw hat",
+  "hips_and_torso": "minimal isolated hip movements, torso stays upright while turning and swaying",
+  "partnering": "partnered couple, frequent hand-in-hand turns, holding ends of a red cloth sash between them, and lifts",
+  "levels_jumps_turns": "frequent rotational spins, turns, kneeling on one knee, and lifting the female partner overhead",
+  "costume_and_props": "female wears a white ruffled dress with floral appliques and flowers in hair; male wears white shirt, dark trousers, red scarf around neck, belt, and straw hat; props include straw hat and red cloth sash",
+  "cannot_infer": "exact foot placement and rapid footwork details obscured by video compression and camera distance",
   "music_heard": {
    "instruments": [
+    "brass",
+    "percussion",
     "accordion",
-    "guitar",
-    "percussion"
+    "strings"
    ],
-   "vocals": "none",
+   "vocals": "chorus",
    "tempo_feel": "moderate",
    "meter_feel": "compound"
   },
   "signature_moments": [
    {
-    "start_s": 15,
-    "end_s": 23,
-    "what": "partners hold hands with arms extended while turning in a circle, smiling and moving briskly"
+    "start_s": 14,
+    "end_s": 22,
+    "what": "couple holding hands, spinning together while waving straw hat and extending ruffled skirt"
    },
    {
-    "start_s": 54,
+    "start_s": 53,
     "end_s": 63,
-    "what": "male kneels on the grass holding one end of a red scarf while female skips and circles around him holding the other end"
+    "what": "male kneeling on one knee while female dances in circle holding a red cloth stretched between them"
    },
    {
-    "start_s": 110,
-    "end_s": 116,
-    "what": "male lifts the female partner completely off the ground while spinning in place"
+    "start_s": 109,
+    "end_s": 115,
+    "what": "male lifting female dancer completely off the ground while spinning"
+   },
+   {
+    "start_s": 126,
+    "end_s": 130,
+    "what": "female tapping her foot on top of straw hat held on the ground by male partner"
    }
   ]
  },
  "verification": "model_candidate",
- "attempts": 1,
+ "attempts": 2,
  "identity": {
   "version": 2,
-  "asked_at": "2026-12-05T20:21:49Z",
+  "asked_at": "2026-12-26T17:18:08Z",
   "readings": [
    {
     "verdict": "this_dance",
-    "shows": "Sanjuanero Huilense, a regional variant of the Bambuco dance",
-    "why": "The Sanjuanero is explicitly listed as an alternative name for the Bambuco, and the described courtship movements and props match the traditional style.",
+    "shows": "Traditional Sanjuanero Huilense courtship dance",
+    "why": "The video features the specific choreography, costumes, props, and signature movements like the hat-tapping and lifts characteristic of the Sanjuanero Huilense.",
     "model": "gemini-3.1-flash-lite"
    }
   ],

@@ -2,7 +2,7 @@
 
 *Status: draft · built 2026-12-26 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; licensed images (3 needed); licensed reference footage; the origins & history section; the occasions & meaning section; the how-it-is-danced section; the music & instruments section; the costume & setting section; notable figures; lineage; teaching steps written out
+**Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; licensed reference footage; the origins & history section; the occasions & meaning section; the how-it-is-danced section; the music & instruments section; the costume & setting section; notable figures; lineage; teaching steps written out
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)
@@ -19,7 +19,7 @@ MUSIC: theme (30 s)
 
 ### 2. Where and when (70 s) · `where`
 ON SCREEN: Map: Germany · Europe
-ON SCREEN: Image — MISSING
+ON SCREEN: Image 1 with attribution
 MUSIC: underscore
 NEEDS: origins_and_history
 
@@ -48,10 +48,10 @@ MUSIC: the music brief's underscore at its own tempo; drop narration under the h
 NEEDS: music_and_instruments, tempo
 
 ### 6. The costume and the setting (60 s) · `costume`
-ON SCREEN: Images — MISSING
+ON SCREEN: Image gallery: 3 licensed images with attribution
 ON SCREEN: Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'
 MUSIC: underscore
-NEEDS: costume_and_setting, images
+NEEDS: costume_and_setting
 
 ### 7. The people (60 s) · `people`
 ON SCREEN: Names on screen as they are spoken
@@ -294,7 +294,7 @@ Narrator's wardrobe: neutral dress: the sources do not describe the costume yet
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
 Hero video: {'youtube_id': 'W4Kan3M-ypc', 'checked_by_vision_model': True, 'title': None}
-Images: 0 licensed
+Images: 3 licensed — "Chippenham Folk Festival 2014 - Zwiefacher workshop with Seth Tepfer" by muffinn is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. Source: https://www.flickr.com/photos/26445715@N00/14283253482 (CC BY 2.0); "Chippenham Folk Festival 2014 - Zwiefacher workshop with Seth Tepfer" by muffinn is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. Source: https://www.flickr.com/photos/26445715@N00/14305457443 (CC BY 2.0); "Chippenham Folk Festival 2014 - Zwiefacher workshop with Seth Tepfer" by muffinn is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. Source: https://www.flickr.com/photos/26445715@N00/14098613729 (CC BY 2.0)
 Footage: MISSING
 Motifs: Couples spinning continuously on tavern dance floors, Close-up of footwork switching instantly from 3-beat to 2-beat patterns, Musicians playing accordion and brass while singers call mnemonic lyrics
 

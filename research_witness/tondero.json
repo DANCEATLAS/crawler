@@ -1,0 +1,150 @@
+{
+ "slug": "tondero",
+ "version": 4,
+ "fingerprint": "27c1b0560b688ead",
+ "asked_at": "2026-12-26T17:53:11Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Tondero",
+   "kind": "encyclopedia",
+   "chars": 7463
+  },
+  {
+   "url": "https://es.wikipedia.org/wiki/Tondero",
+   "kind": "encyclopedia",
+   "chars": 8000
+  },
+  {
+   "url": "https://fr.wikipedia.org/wiki/Tondero",
+   "kind": "encyclopedia",
+   "chars": 1195
+  },
+  {
+   "url": "https://it.wikipedia.org/wiki/Tondero",
+   "kind": "encyclopedia",
+   "chars": 8000
+  },
+  {
+   "url": "https://doi.org/10.62230/antec.v2i2.44",
+   "kind": "study",
+   "chars": 807,
+   "index": "doaj",
+   "title": "\"... Y hasta en el cielo, señor…” El tondero: hacia una compresión de la dualidad del género"
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of another dance",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "Tondero is a dance and guitar rhythm from the northern coastal region of Peru.",
+   "stands_on": "https://en.wikipedia.org/wiki/Tondero",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The dance is structured into three parts: glosa, dulce, and fuga.",
+   "stands_on": "https://en.wikipedia.org/wiki/Tondero",
+   "said_too": [
+    {
+     "source": "https://it.wikipedia.org/wiki/Tondero",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Il Tondero è composto da tre parti: 1) glosa 2) dulce e 3) fuga."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "The choreography is inspired by cockfighting and bird courtship.",
+   "stands_on": "https://en.wikipedia.org/wiki/Tondero",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The 'tundete' is the characteristic bass rhythm of the Tondero.",
+   "stands_on": "https://en.wikipedia.org/wiki/Tondero",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Dancers traditionally perform the Tondero barefoot.",
+   "stands_on": "https://es.wikipedia.org/wiki/Tondero",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The 'checo' is a percussion instrument made from dried pumpkins used in Tondero.",
+   "stands_on": "https://en.wikipedia.org/wiki/Tondero",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Tondero is currently practiced in the northern departments of Peru.",
+   "stands_on": "https://es.wikipedia.org/wiki/Tondero",
+   "said_too": [],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 8,
+  "names_nothing": 0,
+  "from_its_own_source": 2,
+  "not_in_the_source": 1,
+  "reached_the_second_reader": 6,
+  "same": 1,
+  "otherwise": 0,
+  "part": 4,
+  "no": 0,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [
+  {
+   "statement": 3,
+   "source": "https://it.wikipedia.org/wiki/Tondero",
+   "quote": "Il Tondero deriva dai termini Volandero e Volero (sta per volare via, descrive la zingara errante e la vita carovaniera), ma alla fine si è evoluta in una \"T\", come per descrivere il suono tundete e il ritmo base ad esso tipico",
+   "why": "not in the source word for word"
+  },
+  {
+   "statement": 0,
+   "source": "https://es.wikipedia.org/wiki/Tondero",
+   "quote": "El tondero es una danza y género musical criollo norteño peruano.",
+   "why": "part"
+  },
+  {
+   "statement": 0,
+   "source": "https://fr.wikipedia.org/wiki/Tondero",
+   "quote": "Le tondero est un rythme et une danse d'origine péruvienne.",
+   "why": "part"
+  },
+  {
+   "statement": 2,
+   "source": "https://it.wikipedia.org/wiki/Tondero",
+   "quote": "Il combattimento di galli così popolare tra gli zingari nel mondo è dove il luogo dove la danza ottiene la sua coreografia e ispirazione.",
+   "why": "part"
+  },
+  {
+   "statement": 5,
+   "source": "https://fr.wikipedia.org/wiki/Tondero",
+   "quote": "la musique est accompagnée avec les paumes des mains et parfois, s'il n'y a pas de cajón disponible, on utilise un instrument fait à base de calebasse aplatie et séchée, typique du nord du Pérou appelé checo.",
+   "why": "part"
+  }
+ ],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 1,
+  "hal": 0,
+  "eric": 0
+ }
+}

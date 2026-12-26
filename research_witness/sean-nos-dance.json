@@ -1,0 +1,121 @@
+{
+ "slug": "sean-nos-dance",
+ "version": 4,
+ "fingerprint": "3a618a30fcd6d9ca",
+ "asked_at": "2026-12-26T17:50:09Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Sean-n%C3%B3s_dance",
+   "kind": "encyclopedia",
+   "chars": 6456
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Sean-nós-Tanz",
+   "kind": "encyclopedia",
+   "chars": 1883
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of another dance",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "Sean-nós dance is an older style of traditional solo Irish dance.",
+   "stands_on": "https://en.wikipedia.org/wiki/Sean-nós_dance",
+   "said_too": [
+    {
+     "source": "https://de.wikipedia.org/wiki/Sean-nós-Tanz",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Sean-nós-Tanz (irisch damhsa ar an sean-nós, hierbei: sean-nós „alter Stil“, Aussprache: [ˈʃan.noːs], englisch sean-nós dance) ist traditioneller irischer Solotanz alten Stils."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "Sean-nós dance is characterized by low to the ground footwork.",
+   "stands_on": "https://en.wikipedia.org/wiki/Sean-nós_dance",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Dancers traditionally performed on a door taken off hinges or a table.",
+   "stands_on": "https://en.wikipedia.org/wiki/Sean-nós_dance",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The dance is improvisational with no pre-arranged choreography.",
+   "stands_on": "https://en.wikipedia.org/wiki/Sean-nós_dance",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Arms move freely, swinging with the natural rhythm of the dance.",
+   "stands_on": "https://en.wikipedia.org/wiki/Sean-nós_dance",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The tradition is still alive in parts of the Irish music scene.",
+   "stands_on": "https://en.wikipedia.org/wiki/Sean-nós_dance",
+   "said_too": [],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 5,
+  "names_nothing": 0,
+  "from_its_own_source": 0,
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 6,
+  "same": 1,
+  "otherwise": 0,
+  "part": 4,
+  "no": 0,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [
+  {
+   "statement": 1,
+   "source": "https://de.wikipedia.org/wiki/Sean-nós-Tanz",
+   "quote": "Sean-nós-Tanz ist charakterisiert durch seine bodennahen Fußbewegungen, die freie Beweglichkeit der Arme und das der Musik angepasste rhythmische Aufstampfen (Battering) der Füße.",
+   "why": "part"
+  },
+  {
+   "statement": 3,
+   "source": "https://de.wikipedia.org/wiki/Sean-nós-Tanz",
+   "quote": "Durch die freie Form des Tanzes besteht keine Notwendigkeit einer einstudierten Choreographie, und spontane Tanzschritte werden als normal erachtet.",
+   "why": "part"
+  },
+  {
+   "statement": 4,
+   "source": "https://de.wikipedia.org/wiki/Sean-nós-Tanz",
+   "quote": "Sean-nós-Tanz ist charakterisiert durch seine bodennahen Fußbewegungen, die freie Beweglichkeit der Arme und das der Musik angepasste rhythmische Aufstampfen (Battering) der Füße.",
+   "why": "part"
+  },
+  {
+   "statement": 5,
+   "source": "https://de.wikipedia.org/wiki/Sean-nós-Tanz",
+   "quote": "Sowohl der Sean-nós-Tanz als auch der (davon unabhängige) Sean-nós-Gesang werden heute insbesondere in der Gaeltacht im Westen Irlands gepflegt.",
+   "why": "part"
+  }
+ ],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 0,
+  "hal": 0,
+  "eric": 0
+ }
+}

@@ -72,9 +72,22 @@
   "safety": [],
   "steps_taught": [
    {
-    "name": "Merengue Basic Technique",
+    "name": "Side-to-side step",
     "counts": "1-2",
-    "description": "Continuous weight shifts combining knee bends and opposite hip raises."
+    "description": "Step to the side, then recover weight to the other foot; Hips sway side to side, knees bend slightly",
+    "t": "4:06"
+   },
+   {
+    "name": "Forward and back step",
+    "counts": "1-2-3",
+    "description": "Step forward, then back, alternating feet; Hips sway side to side, knees bend slightly",
+    "t": "5:51"
+   },
+   {
+    "name": "Rotation",
+    "counts": "1-2-3-4-5-6-7-8",
+    "description": "Step in place while turning; Hips sway side to side, knees bend slightly",
+    "t": "7:40"
    }
   ],
   "absorbability": {
@@ -120,7 +133,105 @@
     "verification": "model_candidate"
    }
   ],
-  "distinctive_method": "Isolating knee bending and opposite hip raising before combining them into continuous motion."
+  "distinctive_method": "Isolating knee bending and opposite hip raising before combining them into continuous motion.",
+  "steps_first_study": [
+   {
+    "name": "Merengue Basic Technique",
+    "counts": "1-2",
+    "description": "Continuous weight shifts combining knee bends and opposite hip raises."
+   }
+  ]
  },
- "attempts": 1
+ "attempts": 1,
+ "steps_study": {
+  "version": 3,
+  "asked_at": "2026-12-26T16:57:53Z",
+  "window": {
+   "start_s": 59,
+   "end_s": 539,
+   "resolution": "low"
+  },
+  "human_verified": false,
+  "readings": [
+   {
+    "teaches_steps": true,
+    "counts_aloud": true,
+    "counting": "1-2",
+    "steps": [
+     {
+      "t": "0:59",
+      "name": "basic technique",
+      "counts": "1-2",
+      "feet": "weight shifting from one foot to the other in place",
+      "body": "knees bend while opposite hip raises"
+     },
+     {
+      "t": "3:58",
+      "name": "moving side to side",
+      "counts": "1-2",
+      "feet": "stepping side and recovering",
+      "body": "bending one knee and raising opposite hip"
+     },
+     {
+      "t": "5:45",
+      "name": "moving front and back",
+      "counts": "1-2-3",
+      "feet": "stepping forward and backward",
+      "body": "keeping knee and hip movement continuous"
+     },
+     {
+      "t": "7:31",
+      "name": "rotation",
+      "counts": "1-2-3-4-5-6-7-8",
+      "feet": "stepping in place while turning",
+      "body": "rotating body while maintaining basic technique"
+     }
+    ],
+    "pattern": "Basic technique repeated in place, moving side to side, front and back, and rotating.",
+    "cannot_tell": "none",
+    "model": "gemini-3.5-flash-lite"
+   },
+   {
+    "teaches_steps": true,
+    "counts_aloud": true,
+    "counting": "1-2 / 1-2-3-4-5-6-7-8",
+    "steps": [
+     {
+      "t": "0:59",
+      "name": "Basic step",
+      "counts": "1-2",
+      "feet": "Step in place, alternating weight between feet",
+      "body": "Hips sway side to side, knees bend slightly"
+     },
+     {
+      "t": "4:06",
+      "name": "Side-to-side step",
+      "counts": "1-2",
+      "feet": "Step to the side, then recover weight to the other foot",
+      "body": "Hips sway side to side, knees bend slightly"
+     },
+     {
+      "t": "5:51",
+      "name": "Forward and back step",
+      "counts": "1-2-3",
+      "feet": "Step forward, then back, alternating feet",
+      "body": "Hips sway side to side, knees bend slightly"
+     },
+     {
+      "t": "7:40",
+      "name": "Rotation",
+      "counts": "1-2-3-4-5-6-7-8",
+      "feet": "Step in place while turning",
+      "body": "Hips sway side to side, knees bend slightly"
+     }
+    ],
+    "pattern": "The basic step is the foundation for all variations, which are performed by adding directional movement or rotation while maintaining the basic hip and knee action.",
+    "cannot_tell": "None",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "status": "ok",
+  "likeness": 0.75,
+  "agree": "same_moments"
+ }
 }

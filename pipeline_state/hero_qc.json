@@ -2177,14 +2177,15 @@
   "history": []
  },
  "tambourin": {
-  "checked_at": "2026-12-25T17:27:08Z",
-  "hero": "TuE46i-NQhs",
+  "checked_at": "2026-12-26T16:28:56Z",
+  "hero": "NlQqm9fXER4",
   "verdict": "fail",
   "hard_fail": [
-   "dance_visible",
    "looks_like_dance"
   ],
-  "soft_fail": [],
+  "soft_fail": [
+   "not_vertical"
+  ],
   "checks": {
    "exists": true,
    "embeddable": true,
@@ -2194,28 +2195,28 @@
    "not_movie": true,
    "not_live": true,
    "named": true,
-   "dance_visible": false,
+   "dance_visible": true,
    "not_talking_head": true,
    "not_poster": true,
-   "not_vertical": true,
+   "not_vertical": false,
    "camera_ok": true,
    "safe": true,
    "looks_like_dance": false,
-   "vision_quality": 6
+   "vision_quality": 7
   },
   "vision": {
-   "dance_visible": false,
+   "dance_visible": true,
    "people_count": 2,
    "talking_head": false,
    "text_poster_or_graphic": false,
-   "music_video_or_concert_crowd": true,
-   "vertical_phone_video": false,
-   "camera_quality": "professional",
+   "music_video_or_concert_crowd": false,
+   "vertical_phone_video": true,
+   "camera_quality": "steady_amateur",
    "traditional_or_authentic_context": false,
    "unsafe_or_explicit": false,
    "looks_like_named_dance": "no",
-   "quality": 6,
-   "reason": "Thumbnail shows musicians performing a classical piece, no dance is visible."
+   "quality": 7,
+   "reason": "Shows modern worship fan dance, unrelated to French tambourin."
   },
   "history": [],
   "remove_from_db": false
@@ -26226,32 +26227,15 @@
   "history": []
  },
  "carinosa-philippines": {
-  "checked_at": "2026-11-07T17:37:44Z",
+  "checked_at": "2026-12-26T17:12:26Z",
   "hero": "AoizcZ2Sqh4",
-  "verdict": "pass",
+  "verdict": "fail",
   "hard_fail": [
-   "not_poster"
+   "another_dance"
   ],
-  "soft_fail": [
-   "named"
-  ],
+  "soft_fail": [],
   "checks": {
-   "exists": true,
-   "embeddable": true,
-   "duration_ok": true,
-   "hd": true,
-   "not_music_video": true,
-   "not_movie": true,
-   "not_live": true,
-   "named": false,
-   "dance_visible": true,
-   "not_talking_head": true,
-   "not_poster": true,
-   "not_vertical": true,
-   "camera_ok": true,
-   "safe": true,
-   "looks_like_dance": true,
-   "vision_quality": 6
+   "another_dance": "a group folk dance performance without partners or props; A line dance or fitness routine to folk music"
   },
   "vision": {
    "dance_visible": true,
@@ -26277,7 +26261,8 @@
     ]
    }
   ],
-  "replaced_from": "jaszm_kuY7I"
+  "remove_from_db": true,
+  "namesake": true
  },
  "ceili-dance": {
   "checked_at": "2026-11-07T17:37:48Z",
@@ -29569,17 +29554,13 @@
   "history": []
  },
  "habanera": {
-  "checked_at": "2026-12-25T17:27:11Z",
-  "hero": "-Wo7tt3NEEI",
+  "checked_at": "2026-12-26T16:28:59Z",
+  "hero": "9vewOHmBR20",
   "verdict": "fail",
   "hard_fail": [
-   "dance_visible",
-   "not_poster",
    "looks_like_dance"
   ],
-  "soft_fail": [
-   "camera_ok"
-  ],
+  "soft_fail": [],
   "checks": {
    "exists": true,
    "embeddable": true,
@@ -29589,28 +29570,28 @@
    "not_movie": true,
    "not_live": true,
    "named": true,
-   "dance_visible": false,
+   "dance_visible": true,
    "not_talking_head": true,
-   "not_poster": false,
+   "not_poster": true,
    "not_vertical": true,
-   "camera_ok": false,
+   "camera_ok": true,
    "safe": true,
    "looks_like_dance": false,
-   "vision_quality": 1
+   "vision_quality": 6
   },
   "vision": {
-   "dance_visible": false,
-   "people_count": 0,
+   "dance_visible": true,
+   "people_count": 9,
    "talking_head": false,
-   "text_poster_or_graphic": true,
+   "text_poster_or_graphic": false,
    "music_video_or_concert_crowd": false,
    "vertical_phone_video": false,
-   "camera_quality": "unclear",
-   "traditional_or_authentic_context": false,
+   "camera_quality": "steady_amateur",
+   "traditional_or_authentic_context": true,
    "unsafe_or_explicit": false,
    "looks_like_named_dance": "no",
-   "quality": 1,
-   "reason": "The image shows a graphic element, not a dance or people."
+   "quality": 6,
+   "reason": "Shows traditional Filipino folk dance performance, not Cuban Habanera."
   },
   "history": [],
   "remove_from_db": false
@@ -30622,19 +30603,34 @@
   "history": []
  },
  "jenkka": {
-  "checked_at": "2026-12-24T19:08:58Z",
-  "hero": "5SsYz5wZs-E",
-  "verdict": "fail",
-  "hard_fail": [
-   "another_dance"
+  "checked_at": "2026-12-26T16:29:10Z",
+  "hero": "Vpyz61pwmhI",
+  "verdict": "pass",
+  "hard_fail": [],
+  "soft_fail": [
+   "not_vertical"
   ],
-  "soft_fail": [],
   "checks": {
-   "another_dance": "A solo line-dance style performance of the Letkis (Letkajenkka) craze.; Letkiss line-dance craze version of the Jenkka"
+   "exists": true,
+   "embeddable": true,
+   "duration_ok": true,
+   "hd": true,
+   "not_music_video": true,
+   "not_movie": true,
+   "not_live": true,
+   "named": true,
+   "dance_visible": true,
+   "not_talking_head": true,
+   "not_poster": true,
+   "not_vertical": false,
+   "camera_ok": true,
+   "safe": true,
+   "looks_like_dance": true,
+   "vision_quality": 5
   },
   "vision": {
    "dance_visible": true,
-   "people_count": 1,
+   "people_count": 6,
    "talking_head": false,
    "text_poster_or_graphic": false,
    "music_video_or_concert_crowd": false,
@@ -30643,8 +30639,8 @@
    "traditional_or_authentic_context": false,
    "unsafe_or_explicit": false,
    "looks_like_named_dance": "yes",
-   "quality": 7,
-   "reason": "The person is performing the characteristic Jenkka/Letkis dance step on a pier."
+   "quality": 5,
+   "reason": "Men dancing letkajenkka in an informal indoor setting."
   },
   "history": [
    {
@@ -30655,9 +30651,7 @@
      "not_poster"
     ]
    }
-  ],
-  "remove_from_db": true,
-  "namesake": true
+  ]
  },
  "jhumar-pakistan": {
   "checked_at": "2026-11-09T21:40:53Z",
@@ -35152,33 +35146,56 @@
   "replaced_from": "nD7cUCWynAE"
  },
  "ngoma-tanzania": {
-  "checked_at": "2026-12-24T19:09:37Z",
-  "hero": "e-HKfb9M6Us",
-  "verdict": "fail",
+  "checked_at": "2026-12-26T16:29:17Z",
+  "hero": "m_y5H4mwXyM",
+  "verdict": "pass",
   "hard_fail": [
-   "another_dance"
+   "looks_like_dance"
   ],
   "soft_fail": [],
   "checks": {
-   "another_dance": "A wedding reception dance to a song by Oliver Ngoma; Congolese wedding dance and music by artist Oliver Ngoma"
+   "exists": true,
+   "embeddable": true,
+   "duration_ok": true,
+   "hd": true,
+   "not_music_video": true,
+   "not_movie": true,
+   "not_live": true,
+   "named": true,
+   "dance_visible": true,
+   "not_talking_head": true,
+   "not_poster": true,
+   "not_vertical": false,
+   "camera_ok": false,
+   "safe": true,
+   "looks_like_dance": true,
+   "vision_quality": 5
   },
   "vision": {
    "dance_visible": true,
-   "people_count": 9,
+   "people_count": 2,
    "talking_head": false,
    "text_poster_or_graphic": false,
    "music_video_or_concert_crowd": false,
-   "vertical_phone_video": false,
-   "camera_quality": "professional",
+   "vertical_phone_video": true,
+   "camera_quality": "shaky_or_blurry",
    "traditional_or_authentic_context": true,
    "unsafe_or_explicit": false,
-   "looks_like_named_dance": "unsure",
-   "quality": 8,
-   "reason": "Clear dance pose in formal setting, professional quality, traditional wedding context."
+   "looks_like_named_dance": "yes",
+   "quality": 5,
+   "reason": "A woman performs traditional Ngoma dance in authentic attire outdoors."
   },
-  "history": [],
-  "remove_from_db": true,
-  "namesake": true
+  "history": [
+   {
+    "replaced": "DgbR5liEWs4",
+    "with": "m_y5H4mwXyM",
+    "at": "2026-12-26T16:29:34Z",
+    "reason": [
+     "looks_like_dance"
+    ]
+   }
+  ],
+  "replaced_from": "DgbR5liEWs4"
  },
  "nihon-buyo-japan": {
   "checked_at": "2026-11-10T19:15:46Z",
@@ -37302,36 +37319,33 @@
   "history": []
  },
  "sanam-uyghur": {
-  "checked_at": "2026-12-25T17:27:25Z",
-  "hero": "mknorMS1gY0",
+  "checked_at": "2026-12-26T16:29:38Z",
+  "hero": "6hRUoaXM4Vc",
   "verdict": "fail",
   "hard_fail": [
-   "dance_visible",
    "looks_like_dance"
   ],
-  "soft_fail": [
-   "hd"
-  ],
+  "soft_fail": [],
   "checks": {
    "exists": true,
    "embeddable": true,
    "duration_ok": true,
-   "hd": false,
+   "hd": true,
    "not_music_video": true,
    "not_movie": true,
    "not_live": true,
    "named": true,
-   "dance_visible": false,
+   "dance_visible": true,
    "not_talking_head": true,
    "not_poster": true,
    "not_vertical": true,
    "camera_ok": true,
    "safe": true,
    "looks_like_dance": false,
-   "vision_quality": 5
+   "vision_quality": 8
   },
   "vision": {
-   "dance_visible": false,
+   "dance_visible": true,
    "people_count": 2,
    "talking_head": false,
    "text_poster_or_graphic": false,
@@ -37341,8 +37355,8 @@
    "traditional_or_authentic_context": false,
    "unsafe_or_explicit": false,
    "looks_like_named_dance": "no",
-   "quality": 5,
-   "reason": "Title refers to Dance India Dance finale, but thumbnail shows two men talking on stage, not dancing."
+   "quality": 8,
+   "reason": "Television dance show performance, not the traditional Uyghur Sanam dance."
   },
   "history": [],
   "remove_from_db": false
@@ -50104,12 +50118,10 @@
   "replaced_from": "2Ip3wl73Ld0"
  },
  "daggering": {
-  "checked_at": "2026-12-21T21:11:08Z",
-  "hero": "a6kbG2Npppc",
-  "verdict": "fail",
-  "hard_fail": [
-   "safe"
-  ],
+  "checked_at": "2026-12-26T16:29:49Z",
+  "hero": "jM7QZClxpqA",
+  "verdict": "pass",
+  "hard_fail": [],
   "soft_fail": [
    "not_vertical"
   ],
@@ -50127,7 +50139,7 @@
    "not_poster": true,
    "not_vertical": false,
    "camera_ok": true,
-   "safe": false,
+   "safe": true,
    "looks_like_dance": true,
    "vision_quality": 6
   },
@@ -50140,13 +50152,12 @@
    "vertical_phone_video": true,
    "camera_quality": "steady_amateur",
    "traditional_or_authentic_context": true,
-   "unsafe_or_explicit": true,
+   "unsafe_or_explicit": false,
    "looks_like_named_dance": "yes",
    "quality": 6,
-   "reason": "The video depicts a person performing a simulated daggering move using a pillow."
+   "reason": "Solo dancer performing old dancehall style in an authentic setting."
   },
-  "history": [],
-  "remove_from_db": true
+  "history": []
  },
  "dangdut": {
   "checked_at": "2026-11-16T21:58:23Z",
@@ -65386,31 +65397,15 @@
   "history": []
  },
  "tovlama": {
-  "checked_at": "2026-12-18T17:44:37Z",
+  "checked_at": "2026-12-26T17:12:31Z",
   "hero": "iebWaQMkO84",
-  "verdict": "pass",
-  "hard_fail": [],
-  "soft_fail": [
-   "not_vertical",
-   "camera_ok"
+  "verdict": "fail",
+  "hard_fail": [
+   "another_dance"
   ],
+  "soft_fail": [],
   "checks": {
-   "exists": true,
-   "embeddable": true,
-   "duration_ok": true,
-   "hd": true,
-   "not_music_video": true,
-   "not_movie": true,
-   "not_live": true,
-   "named": true,
-   "dance_visible": true,
-   "not_talking_head": true,
-   "not_poster": true,
-   "not_vertical": false,
-   "camera_ok": false,
-   "safe": true,
-   "looks_like_dance": true,
-   "vision_quality": 3
+   "another_dance": "informal social dancing at an evening event; A casual social dance party to a pop song"
   },
   "vision": {
    "dance_visible": true,
@@ -65426,7 +65421,9 @@
    "quality": 3,
    "reason": "Blurry vertical video of people dancing at an event, unclear if it is the Tovlama dance."
   },
-  "history": []
+  "history": [],
+  "remove_from_db": true,
+  "namesake": true
  },
  "baile-chino": {
   "checked_at": "2026-11-30T23:55:17Z",
@@ -73503,11 +73500,10 @@
   "history": []
  },
  "saang": {
-  "checked_at": "2026-12-25T17:27:29Z",
-  "hero": "StS37BF_Mwo",
+  "checked_at": "2026-12-26T16:29:56Z",
+  "hero": "JDVPbMpiQHs",
   "verdict": "fail",
   "hard_fail": [
-   "dance_visible",
    "looks_like_dance"
   ],
   "soft_fail": [],
@@ -73520,28 +73516,28 @@
    "not_movie": true,
    "not_live": true,
    "named": true,
-   "dance_visible": false,
+   "dance_visible": true,
    "not_talking_head": true,
    "not_poster": true,
    "not_vertical": true,
    "camera_ok": true,
    "safe": true,
    "looks_like_dance": false,
-   "vision_quality": 6
+   "vision_quality": 7
   },
   "vision": {
-   "dance_visible": false,
-   "people_count": 2,
+   "dance_visible": true,
+   "people_count": 1,
    "talking_head": false,
    "text_poster_or_graphic": false,
-   "music_video_or_concert_crowd": true,
+   "music_video_or_concert_crowd": false,
    "vertical_phone_video": false,
    "camera_quality": "professional",
    "traditional_or_authentic_context": false,
    "unsafe_or_explicit": false,
    "looks_like_named_dance": "no",
-   "quality": 6,
-   "reason": "Singers performing on a TV show, not traditional Saang dance."
+   "quality": 7,
+   "reason": "Title mentions Nagada Sang Dhol song and Navratri, depicting Garba/Dandiya dance rather than Saang folk theatre."
   },
   "history": [],
   "remove_from_db": false

@@ -6,8 +6,8 @@
  "what_this_is": "the music card of this dance; music_cards.json says what a card is, what would fill each missing point, and what is never done",
  "points": {
   "held": 2,
-  "one_witness": 10,
-  "missing": 17
+  "one_witness": 9,
+  "missing": 18
  },
  "a_first_piece_could_be_asked_for": false,
  "the_music": {
@@ -43,17 +43,7 @@
  },
  "time": {
   "tempo": {
-   "state": "one witness",
-   "value": "its music runs at 100-120 bpm",
-   "witnesses": [
-    "the dance's research"
-   ],
-   "beats_a_minute": [
-    100,
-    120
-   ],
-   "measured": [],
-   "say_otherwise": 0
+   "state": "missing"
   },
   "meter": {
    "state": "one witness",
@@ -196,5 +186,5 @@
   "the_tradition_is_named": "Uruguay, Argentina, South America",
   "inscribed_by_unesco": null
  },
- "updated": "2026-12-15"
+ "updated": "2026-12-26"
 }

@@ -239,7 +239,7 @@
     ]
    },
    "occasion": {
-    "grade": "not_compared",
+    "grade": "read",
     "kinds": [
      "words",
      "film"
@@ -249,47 +249,71 @@
     ]
    },
    "dress": {
-    "grade": "not_compared",
+    "grade": "general",
     "kinds": [
      "words",
      "film"
-    ]
+    ],
+    "in_their_words": {
+     "first": "ornately embroidered solo costumes",
+     "second": "matching intricate long-sleeved dresses"
+    }
    },
    "formation": {
-    "grade": "not_compared",
+    "grade": "held",
     "kinds": [
      "words",
      "film"
-    ]
+    ],
+    "in_their_words": {
+     "first": "lines for ceili",
+     "second": "line formation"
+    }
    },
    "partnering": {
-    "grade": "not_compared",
+    "grade": "general",
     "kinds": [
      "words",
      "film"
-    ]
+    ],
+    "in_their_words": {
+     "first": "partner dancing in set and ceili",
+     "second": "holding hands in a line"
+    }
    },
    "posture": {
-    "grade": "not_compared",
+    "grade": "general",
     "kinds": [
      "words",
      "film"
-    ]
+    ],
+    "in_their_words": {
+     "first": "rigid upper body",
+     "second": "upright torso, held stiff and straight"
+    }
    },
    "arms": {
-    "grade": "not_compared",
+    "grade": "held",
     "kinds": [
      "words",
      "film"
-    ]
+    ],
+    "in_their_words": {
+     "first": "arms kept rigidly at the sides",
+     "second": "held rigidly straight down by the sides"
+    }
    },
    "steps": {
-    "grade": "not_compared",
+    "grade": "held",
     "kinds": [
      "words",
      "lesson",
      "film"
     ],
+    "in_their_words": {
+     "first": "point hop back: A step involving pointing the foot, hopping",
+     "second": "hopping, skipping, toe-heel taps"
+    },
     "grades": [
      "core.basic_steps"
     ]
@@ -313,14 +337,14 @@
     ]
    },
    "instruments": {
-    "grade": "not_compared",
+    "grade": "read",
     "kinds": [
      "words",
      "film"
     ]
    },
    "mistakes": {
-    "grade": "not_compared",
+    "grade": "read",
     "kinds": [
      "words",
      "lesson"
@@ -332,11 +356,11 @@
    }
   },
   "counts": {
-   "held": 0,
-   "general": 0,
+   "held": 3,
+   "general": 3,
    "otherwise": 0,
-   "read": 0,
-   "not_compared": 9,
+   "read": 3,
+   "not_compared": 0,
    "one": 3
   }
  },

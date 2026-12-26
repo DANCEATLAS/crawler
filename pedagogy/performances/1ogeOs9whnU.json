@@ -1,0 +1,64 @@
+{
+ "youtube_id": "1ogeOs9whnU",
+ "slug": "sardana-de-l-alcalde",
+ "dance": "Sardana de l'Alcalde",
+ "kind": "performance",
+ "analysed_at": "2026-12-26T17:09:46Z",
+ "url": "https://www.youtube.com/watch?v=1ogeOs9whnU",
+ "identity_card": false,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 300,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "observation": {
+  "setting": "A large, open-air town square at night, surrounded by buildings with balconies, during a public festival or celebration.",
+  "dancers": "A large group of men and women of various ages, dancing in a large circle.",
+  "formation_and_space": "A large, single circle formation, with dancers holding hands and moving in a counter-clockwise direction.",
+  "posture": "Upright torso, relaxed knees, and weight distributed evenly on the feet.",
+  "footwork": "A rhythmic, repetitive stepping pattern involving small, precise steps on the beat. The exact footwork is difficult to see due to the distance and camera angle.",
+  "arms_and_hands": "Dancers hold hands at shoulder height, with arms slightly bent and moving in a rhythmic, swaying motion.",
+  "hips_and_torso": "The torso remains relatively still, with minimal hip movement.",
+  "partnering": "No individual partnering; the dancers are connected as a group through their held hands.",
+  "levels_jumps_turns": "The dance is performed at a single level, with no jumps, squats, or complex turns visible.",
+  "costume_and_props": "Dancers are wearing casual, everyday clothing, such as dresses, skirts, trousers, and shirts. No specific props are used.",
+  "cannot_infer": "The exact footwork and weight transfer are difficult to determine due to the distance and camera angle.",
+  "music_heard": {
+   "instruments": [
+    "flute",
+    "clarinet",
+    "trumpet",
+    "trombone",
+    "double bass"
+   ],
+   "vocals": "none",
+   "tempo_feel": "moderate",
+   "meter_feel": "duple"
+  },
+  "signature_moments": [
+   {
+    "start_s": 0,
+    "end_s": 10,
+    "what": "The entire group moves in a synchronized, rhythmic, counter-clockwise circle, holding hands at shoulder height."
+   }
+  ]
+ },
+ "verification": "model_candidate",
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-26T17:19:10Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "A traditional Sardana de l'Alcalde open-circle dance in Amer.",
+    "why": "The video title, location, and open-circle formation align with the specific tradition of the Sardana de l'Alcalde in Amer.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
+}

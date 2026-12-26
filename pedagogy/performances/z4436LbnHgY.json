@@ -1,0 +1,70 @@
+{
+ "youtube_id": "z4436LbnHgY",
+ "slug": "ugros",
+ "dance": "Ugros",
+ "kind": "performance",
+ "analysed_at": "2026-12-26T17:06:28Z",
+ "url": "https://www.youtube.com/watch?v=z4436LbnHgY",
+ "identity_card": false,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 300,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "observation": {
+  "setting": "Indoor room with yellow walls, a potted plant, and a wardrobe, appearing to be a home practice setting",
+  "dancers": "One solo male dancer",
+  "formation_and_space": "Solo dancer staying stationary in the center of the frame, facing forward and turning sideways",
+  "posture": "Upright torso, knees bent with bouncy spring-like action and active weight shifting",
+  "footwork": "Energetic stepping, stamping, heel-toe clicks, and leaps on beat with quick articulation",
+  "arms_and_hands": "Arms held up at shoulder/head height with elbows bent and hands loose, later dropping or gesturing to the side",
+  "hips_and_torso": "Torso remains upright with minimal lateral sway; hips move dynamically with knee lifts and jumps",
+  "partnering": "None",
+  "levels_jumps_turns": "Features vertical jumps, low knee-high leaps, and a drop to one knee",
+  "costume_and_props": "White short-sleeved t-shirt, dark trousers, dark belt, black hat, and dark shoes",
+  "cannot_infer": "Exact footwork nuances like double-taps or rapid heel-toe precision due to video frame rate and resolution",
+  "music_heard": {
+   "instruments": [
+    "accordion"
+   ],
+   "vocals": "solo",
+   "tempo_feel": "fast",
+   "meter_feel": "duple"
+  },
+  "signature_moments": [
+   {
+    "start_s": 9,
+    "end_s": 15,
+    "what": "Dancer leaps and kicks legs alternately while traveling in place with bouncy knee bends"
+   },
+   {
+    "start_s": 46,
+    "end_s": 54,
+    "what": "High leg extensions with clapping under the leg or hitting boots on beat"
+   },
+   {
+    "start_s": 98,
+    "end_s": 105,
+    "what": "Dancer drops down onto one knee while keeping upper body upright and arms moving"
+   }
+  ]
+ },
+ "verification": "model_candidate",
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-26T17:18:34Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "A solo male performing traditional Hungarian jumping dance motifs.",
+    "why": "The movements, including heel-toe clicks, leaps, and leg slaps, are characteristic of the improvisational, energetic style of the Hungarian ugrós.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
+}

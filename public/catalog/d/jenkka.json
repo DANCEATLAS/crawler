@@ -40,6 +40,16 @@
   "wikipedia_url": "https://en.wikipedia.org/wiki/Jenkka",
   "wikidata_qid": "Q7127157",
   "unesco": false,
+  "hero_video_youtube_id": "Vpyz61pwmhI",
+  "video_stack": [
+   {
+    "youtube_id": "Vpyz61pwmhI",
+    "role": "hero",
+    "title": "Flamingo letkajenkka",
+    "channel": "Natalia Bayir",
+    "hd": true
+   }
+  ],
   "tier": "content_ready",
   "publish_gate": "publish",
   "_is_sacred": false,
@@ -74,10 +84,13 @@
   ],
   "movie_ready": true,
   "tradition_status": "living",
+  "hero_source": "crawler:crowd_wisdom_confident",
   "hero_qc": {
-   "verdict": "fail",
-   "checked_at": "2026-12-24T19:08:58Z",
-   "soft_fail": []
+   "verdict": "pass",
+   "checked_at": "2026-12-26T16:29:10Z",
+   "soft_fail": [
+    "not_vertical"
+   ]
   },
   "related_slugs": [
    "schottische-bohemia",
@@ -252,7 +265,7 @@
  },
  "readiness": {
   "standard": "AR-2",
-  "have": 12,
+  "have": 13,
   "of": 15,
   "missing": [
    {
@@ -260,24 +273,61 @@
     "label": "the steps with their counts"
    },
    {
-    "key": "hero_video",
-    "label": "a hero video that passed the vision check"
-   },
-   {
     "key": "study_video",
     "label": "a lesson the machine studied, with timestamps"
    }
   ]
  },
+ "performances": [
+  {
+   "youtube_id": "Vpyz61pwmhI",
+   "url": "https://www.youtube.com/watch?v=Vpyz61pwmhI",
+   "analysed_on": "2026-12-26",
+   "observation": {
+    "setting": "indoor shopping mall corridor with a food court background",
+    "dancers": "group of mixed men and women in a single file chain",
+    "formation_and_space": "single line or train moving in a curved path, holding onto the waist of the person in front",
+    "posture": "upright torso with knees slightly bent, bouncing on the beats",
+    "footwork": "hopping/stepping steps travelling forward along with side-to-side kicks or heel digs visible on the beat",
+    "arms_and_hands": "each dancer has hands on the hips or waist of the person immediately preceding them",
+    "hips_and_torso": "bouncing motion in the torso corresponding to the steps",
+    "partnering": "chain hold where each person holds the waist of the person in front",
+    "levels_jumps_turns": "low hopping/bouncing jumps on the beat, curving path",
+    "costume_and_props": "casual everyday clothing: jackets, jeans, sweaters",
+    "cannot_infer": "exact foot placement details are obscured by camera movement and low resolution",
+    "music_heard": {
+     "instruments": [
+      "accordion",
+      "brass"
+     ],
+     "vocals": "chorus",
+     "tempo_feel": "fast",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 0,
+      "end_s": 15,
+      "what": "a single-file chain of people hopping and kicking in unison while holding each other's waists and moving in a curved path"
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
   "scenes": 37,
-  "gaps": 4,
+  "gaps": 3,
   "runtime_min": 50,
   "polished": false,
   "file": "episodes/jenkka.json"
  },
- "fingerprint": "aafde93f13e797bc",
+ "fingerprint": "790d907127eb6b45",
  "updated": "2026-12-26"
 }

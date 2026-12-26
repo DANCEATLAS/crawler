@@ -6,8 +6,8 @@
  "what_this_is": "the music card of this dance; music_cards.json says what a card is, what would fill each missing point, and what is never done",
  "points": {
   "held": 4,
-  "one_witness": 8,
-  "missing": 17
+  "one_witness": 10,
+  "missing": 15
  },
  "a_first_piece_could_be_asked_for": false,
  "the_music": {
@@ -35,7 +35,7 @@
   },
   "described": {
    "state": "one witness",
-   "value": "Traditional classical ballets are performed with classical music accompaniment, ranging from orchestral suites to neoclassical scores by Stravinsky or rock scores in modern variants.",
+   "value": "Rich, orchestral textures that mirror the emotional arc of the choreography, ranging from delicate harp and woodwind passages to powerful brass-driven climaxes.",
    "witnesses": [
     "the dance's research"
    ]
@@ -46,7 +46,11 @@
    "state": "missing"
   },
   "meter": {
-   "state": "missing"
+   "state": "one witness",
+   "value": "Diverse, including 3/4 for waltzes and 4/4 for marches.",
+   "witnesses": [
+    "the dance's research"
+   ]
   },
   "counted": {
    "state": "held",
@@ -59,7 +63,11 @@
    "say_otherwise": 0
   },
   "rhythm_cell": {
-   "state": "missing"
+   "state": "one witness",
+   "value": "Highly variable based on the specific 'entrée' or movement type.",
+   "witnesses": [
+    "the dance's research"
+   ]
   },
   "rhythm_as_a_grid": {
    "state": "missing"
@@ -117,9 +125,10 @@
   "instruments": {
    "state": "one witness",
    "value": [
-    "orchestral instruments",
-    "claveins",
-    "theorbes"
+    "Orchestra",
+    "Piano",
+    "Violin",
+    "Harp"
    ],
    "witnesses": [
     "the dance's research"
@@ -128,7 +137,7 @@
   },
   "voice": {
    "state": "one witness",
-   "value": "occasional vocal accompaniment",
+   "value": "Primarily instrumental; occasionally includes choral or solo vocal elements in contemporary works.",
    "witnesses": [
     "the dance's research"
    ]
@@ -146,7 +155,7 @@
  "form": {
   "form": {
    "state": "one witness",
-   "value": "succession of numbers or continuous symphonic score",
+   "value": "Succession of 'entrées' or continuous dramatic scores.",
    "witnesses": [
     "the dance's research"
    ]
@@ -237,5 +246,5 @@
   "the_tradition_is_named": "Italy, Europe",
   "inscribed_by_unesco": null
  },
- "updated": "2026-12-07"
+ "updated": "2026-12-26"
 }

@@ -250,68 +250,49 @@
     ]
    },
    "occasion": {
-    "grade": "read",
+    "grade": "one",
     "kinds": [
-     "words",
-     "film"
+     "words"
     ],
     "grades": [
      "care.where_it_belongs"
     ]
    },
    "dress": {
-    "grade": "read",
+    "grade": "one",
     "kinds": [
-     "words",
-     "film"
+     "words"
     ]
    },
    "formation": {
-    "grade": "held",
+    "grade": "one",
     "kinds": [
-     "words",
-     "film"
-    ],
-    "in_their_words": {
-     "first": "Couples facing each other",
-     "second": "facing each other"
-    }
+     "words"
+    ]
    },
    "partnering": {
-    "grade": "otherwise",
+    "grade": "one",
     "kinds": [
-     "words",
-     "film"
-    ],
-    "in_their_words": {
-     "first": "Non-contact",
-     "second": "close proximity"
-    }
+     "words"
+    ]
    },
    "posture": {
-    "grade": "general",
+    "grade": "one",
     "kinds": [
-     "words",
-     "film"
-    ],
-    "in_their_words": {
-     "first": "Upright",
-     "second": "upright torso"
-    }
+     "words"
+    ]
    },
    "arms": {
-    "grade": "read",
+    "grade": "one",
     "kinds": [
-     "words",
-     "film"
+     "words"
     ]
    },
    "steps": {
     "grade": "general",
     "kinds": [
      "words",
-     "lesson",
-     "film"
+     "lesson"
     ],
     "in_their_words": {
      "first": "Zapateado (heel-tapping)",
@@ -330,20 +311,10 @@
      "core.counted_steps_from_lessons"
     ]
    },
-   "tempo": {
+   "instruments": {
     "grade": "one",
     "kinds": [
-     "film"
-    ],
-    "grades": [
-     "core.tempo"
-    ]
-   },
-   "instruments": {
-    "grade": "read",
-    "kinds": [
-     "words",
-     "film"
+     "words"
     ]
    },
    "songs": {
@@ -365,12 +336,12 @@
    }
   },
   "counts": {
-   "held": 1,
-   "general": 2,
-   "otherwise": 1,
-   "read": 5,
+   "held": 0,
+   "general": 1,
+   "otherwise": 0,
+   "read": 1,
    "not_compared": 1,
-   "one": 3
+   "one": 9
   }
  },
  "more": "d/fandango.json",

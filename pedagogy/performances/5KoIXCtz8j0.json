@@ -1,10 +1,11 @@
 {
  "youtube_id": "5KoIXCtz8j0",
- "slug": "fandango",
+ "slug": "fandango-spain",
  "dance": "Fandango",
  "kind": "performance",
- "analysed_at": "2026-11-26T21:05:08Z",
+ "analysed_at": "2026-12-26T17:11:29Z",
  "url": "https://www.youtube.com/watch?v=5KoIXCtz8j0",
+ "identity_card": false,
  "observation_window": {
   "start_s": 0,
   "end_s": 300,
@@ -14,51 +15,55 @@
  },
  "status": "ok",
  "observation": {
-  "setting": "under a thatched roof outdoor structure with a decorative banner background and woven jugs and straw hats on display",
-  "dancers": "one couple, a man and a woman",
-  "formation_and_space": "facing each other, stepping side-by-side and circling each other in place",
-  "posture": "upright torso, relaxed knees, weight shifting between feet",
-  "footwork": "small side-to-side stepping and weight changes on the beat; detailed footwork partially obscured by long skirt and trousers",
-  "arms_and_hands": "woman holds and shakes out the sides of her long ruffled skirt; man holds a sombreros in one hand and lit candles in the other above his head",
-  "hips_and_torso": "gentle hip movement and torso turns matching the step rhythm",
-  "partnering": "dancing as a pair in close proximity, passing each other, circling, and exchanging objects such as candles and hat",
-  "levels_jumps_turns": "upright standing level with occasional pivoting turns around each other",
-  "costume_and_props": "woman wears a white strapless dress with purple floral patterns and ruffled hem, layered necklaces, hoop earrings, and a flower in her hair; man wears white shirt, white trousers, purple waist sash, and a woven hat. Props include lit candles and a woven hat",
-  "cannot_infer": "exact footwork details obscured by clothing and low resolution of ground-level camera shots",
+  "setting": "outdoors under a thatched roof structure with a banner and decorated ceramic jars in the background",
+  "dancers": "one man and one woman, mixed couple",
+  "formation_and_space": "facing each other, moving side by side and circling each other in a performance space",
+  "posture": "upright torso, erect and poised, knees slightly bent to allow bouncing or stepping",
+  "footwork": "short alternating weight transfers, side steps, tapping and stepping on the spot; exact subtle footwork details are occluded by skirt movement and low-resolution frames",
+  "arms_and_hands": "woman holds and manipulates the edges of her long skirt with both hands; man holds a wide-brimmed hat in one hand and lit candles in the other, often raised overhead",
+  "hips_and_torso": "gentle hip movement and torso sway, keeping upright posture while shifting weight",
+  "partnering": "non-contact partnering with mutual facing, circling, passing, and approaching/retreating cues",
+  "levels_jumps_turns": "upright level with turns on the spot and circling around each other; no floor work or jumps",
+  "costume_and_props": "woman wears a strapless white-and-purple ruffled skirt with flower decorations and jewelry; man wears white shirt and pants with a dark sash, a sombrero vueltiao hat, and holds lit candles",
+  "cannot_infer": "exact foot placement and weight transfer details are obscured by the long skirt and low video resolution",
   "music_heard": {
    "instruments": [
-    "clarinets",
-    "drums",
+    "clarinet",
     "percussion"
    ],
    "vocals": "none",
-   "tempo_feel": "fast",
+   "tempo_feel": "moderate",
    "meter_feel": "duple"
   },
   "signature_moments": [
    {
     "start_s": 199,
-    "end_s": 205,
-    "what": "woman circles the man while shaking her ruffled skirt outwards while he holds hat and candles aloft"
+    "end_s": 208,
+    "what": "woman opens and waves her ruffled skirt outward while stepping in place, and man holds sombrero hat and candles raised overhead"
+   },
+   {
+    "start_s": 228,
+    "end_s": 236,
+    "what": "man and woman bring lit candles together overhead while circling each other"
    }
   ]
  },
  "verification": "model_candidate",
- "attempts": 1,
+ "attempts": 2,
  "identity": {
   "version": 2,
-  "asked_at": "2026-12-06T20:19:47Z",
+  "asked_at": "2026-12-26T17:12:37Z",
   "readings": [
    {
     "verdict": "another",
-    "shows": "a Mexican folk dance involving candles and hats",
-    "why": "The use of candles and specific hat-handling props is characteristic of Mexican folk dances like the 'Danza de los Viejitos' or similar regional styles, not Spanish Fandango.",
+    "shows": "a Colombian folk dance, likely the Danza de las Velas",
+    "why": "The use of lit candles, the sombrero vueltiao, and the specific skirt manipulation identify this as a Colombian folk tradition, not Spanish Fandango.",
     "model": "gemini-3.1-flash-lite"
    },
    {
-    "verdict": "unsure",
-    "shows": "couple dancing traditional style with candles and hat",
-    "why": "The instrumentation of clarinets and drums is atypical for traditional Spanish fandango, making it unclear if it is this dance or another folk dance.",
+    "verdict": "this_dance",
+    "shows": "Colombian Fandango with candles and traditional dress",
+    "why": "The video shows a Latin American regional variant of the fandango partner dance, featuring non-contact partnering, traditional dress, and candles.",
     "model": "gemini-3.5-flash-lite"
    }
   ],

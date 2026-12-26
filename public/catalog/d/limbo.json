@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "limbo",
  "name": "Limbo",
- "state": "story_ready_teaching_withheld",
+ "state": "building",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "TT"
@@ -208,13 +208,8 @@
     "description": "Day of sports and games at elementary school in Fairfax County, Virginia."
    }
   ],
-  "is_sacred": true,
-  "needs_eyes_on": true,
   "movie_ready": false,
   "tradition_status": "living",
-  "teaching_held": {
-   "why": "unread"
-  },
   "hero_source": "crawler:crowd_wisdom_confident",
   "hero_qc": {
    "verdict": "pass",
@@ -241,6 +236,12 @@
    "notable_figures": "Julia Edwards, known as the 'First Lady of Limbo', popularized the dance globally with her troupe, appearing in the 1957 film Fire Down Below and touring internationally. Edric Connor is credited with reviving the game in 1944. Calypsonian Brigo (Samuel Abrahams) brought the dance into mainstream soca music with 'Limbo Break'. World record holders include Dennis Walston (15 cm bar, 1991) and Shemika Charles-Campbell (8.5 inch / 21.5 cm bar, 2010; and 12.67 ft distance limbo under 12 inches under vehicles, 2020).",
    "regional_variants": "While originating in Trinidad and Tobago, limbo spread across the Caribbean tourist circuit to Barbados and Jamaica in the 1950s. In Jamaica, it merged with mento music forms. Globally, it adapted into commercial icebreaker games at tropical resorts and cruise ships, as well as specialized leisure activities in roller-skating rinks.",
    "lineage": "Limbo is linked to West African game and movement traditions, specifically proposed antecedents such as the legba or legua game. It developed in Tobago wakes in the 19th century, evolved through mid-20th century Trinidadian stage revivals led by Julia Edwards, and branched into global resort recreation and competitive world-record athletics."
+  },
+  "teaching": {
+   "basic_steps": [],
+   "rhythm": "Afro-Caribbean drum patterns, calypso, soca, or clave rhythm.",
+   "formation": "Single file line passing sequentially under a horizontal bar.",
+   "level_notes": ""
   },
   "claims": [
    {
@@ -384,6 +385,28 @@
    ],
    "sound_description": "Percussive Afro-Caribbean drumming anchored by steady calypso, soca, or mento rhythms, often punctuated by vocal chants."
   },
+  "movement_profile": {
+   "posture": "Chest turned toward the sky, torso leaned backward, knees bent forward, balancing on feet akimbo.",
+   "footwork": "Feet planted akimbo, stepping forward incrementally beneath the horizontal bar.",
+   "arms_and_hands": "Positioned clear of the bar and floor without touching the ground.",
+   "hips_and_torso": "Hips extended forward with torso bent back parallel or near-parallel to the ground.",
+   "formation_and_space": "Single-file queue approaching a horizontal bar supported by two vertical uprights.",
+   "partnering": "Solo movement under the bar; optional assistance where supporting bars are formed by limbs of other dancers.",
+   "tempo_feel": "Steady percussive walk rhythm matching drum patterns.",
+   "signature_moves": [
+    {
+     "name": "Fire Limbo",
+     "description": "Passing beneath a flaming horizontal bar introduced by Julia Edwards."
+    },
+    {
+     "name": "Human Bar Pass",
+     "description": "Navigating beneath a bar formed by the outstretched limbs of fellow performers."
+    }
+   ],
+   "levels_and_jumps": "Low level floor-proximity clearance with zero jumping.",
+   "difficulty": "intermediate",
+   "what_to_avoid": "Do not touch the bar with any body part, do not touch the floor with hands, knees, or shoulders, and do not turn the head or neck to the side."
+  },
   "episode_brief": {
    "title_hook": "How Low Can You Go? The Story of Limbo",
    "logline": "Discover how a 19th-century Tobagonian wake ritual transformed into an iconic Caribbean dance and global test of flexibility.",
@@ -426,22 +449,83 @@
  },
  "readiness": {
   "standard": "AR-2",
-  "have": 6,
-  "of": 6,
+  "have": 12,
+  "of": 15,
+  "missing": [
+   {
+    "key": "footwork_counts",
+    "label": "the steps with their counts"
+   },
+   {
+    "key": "lesson_plan",
+    "label": "ordered basic steps or a lesson ladder"
+   },
+   {
+    "key": "study_video",
+    "label": "a lesson the machine studied, with timestamps"
+   }
+  ],
   "via": {
    "rhythm": "performance"
-  }
+  },
+  "ritual_context": true
  },
- "teaching_withheld": "Marked as possibly sacred or restricted and not yet read: the story is told, the dance is not taught until it has been read.",
+ "performances": [
+  {
+   "youtube_id": "pkROlqVj1HM",
+   "url": "https://www.youtube.com/watch?v=pkROlqVj1HM",
+   "analysed_on": "2026-12-10",
+   "observation": {
+    "setting": "outdoor or tented stage performance at night with theatrical lighting, smoke effects, and a seated audience visible in the background",
+    "dancers": "mixed group of approximately 10 to 12 male and female dancers",
+    "formation_and_space": "dancers move in lines, semi-circles, and individual turns across the stage space, passing beneath limbo bars",
+    "posture": "upright during high-energy steps and deep extreme backbends while passing under bars",
+    "footwork": "fast rhythmic stepping, hopping, and shuffling on the balls of the feet in sync with percussion beats; precise foot placement when balancing or shuffling under low bars cannot be fully discerned in lower-res shots",
+    "arms_and_hands": "arms held high, extended outwards, or used to balance during backbends; some dancers hold bottles or balanced objects on their heads",
+    "hips_and_torso": "frequent hip shakes, torso isolations, and extreme backward spinal bends",
+    "partnering": "group coordination around limbo bars; no direct physical partnering holds other than group support and holding props",
+    "levels_jumps_turns": "frequent jumps, leaps, deep crouching limbo passes close to the floor, and turns",
+    "costume_and_props": "red and white carnival-style performance costumes with fringe, feathered headpieces, wristbands; props include limbo bars and a bar with flames",
+    "cannot_infer": "exact footwork details during rapid group sequences and low-light smoke-filled segments are obscured by video resolution and camera motion",
+    "music_heard": {
+     "instruments": [
+      "drums",
+      "percussion",
+      "metal percussion"
+     ],
+     "vocals": "chorus",
+     "tempo_feel": "fast",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 52,
+      "end_s": 57,
+      "what": "dancers line up side-by-side performing simultaneous deep backbends under a low horizontal bar"
+     },
+     {
+      "start_s": 240,
+      "end_s": 256,
+      "what": "solo dancer passing underneath a low bar with arms spread wide while bending backwards close to the floor"
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
-  "status": "withheld-chapters",
-  "chapters": 0,
-  "scenes": 10,
-  "gaps": 3,
-  "runtime_min": 9,
+  "status": "draft",
+  "chapters": 3,
+  "scenes": 37,
+  "gaps": 4,
+  "runtime_min": 50,
   "polished": false,
   "file": "episodes/limbo.json"
  },
- "fingerprint": "bf9b4cafc1237504",
+ "fingerprint": "f7d75a0a89b0988a",
  "updated": "2026-12-26"
 }

@@ -196,36 +196,12 @@
  },
  "readiness": {
   "standard": "AR-2",
-  "have": 5,
+  "have": 11,
   "of": 15,
   "missing": [
    {
-    "key": "story",
-    "label": "origins, meaning and occasions, dress and setting — written from sources"
-   },
-   {
     "key": "footwork_counts",
     "label": "the steps with their counts"
-   },
-   {
-    "key": "posture",
-    "label": "posture"
-   },
-   {
-    "key": "arms",
-    "label": "arms and hands"
-   },
-   {
-    "key": "signature_moves",
-    "label": "two or more signature moves"
-   },
-   {
-    "key": "rhythm",
-    "label": "tempo, meter or the teacher's count"
-   },
-   {
-    "key": "sound",
-    "label": "the instruments and what the music sounds like"
    },
    {
     "key": "mistakes",
@@ -239,8 +215,67 @@
     "key": "picture",
     "label": "a licensed picture or licensed footage"
    }
-  ]
+  ],
+  "via": {
+   "posture": "performance",
+   "arms": "performance",
+   "signature_moves": "performance",
+   "rhythm": "performance",
+   "sound": "performance"
+  }
  },
+ "performances": [
+  {
+   "youtube_id": "x5b7bW4dN74",
+   "url": "https://www.youtube.com/watch?v=x5b7bW4dN74",
+   "analysed_on": "2026-12-26",
+   "observation": {
+    "setting": "indoor hall or pub with spectators seated at tables, decorated with colorful pennants",
+    "dancers": "group of 8 adults (4 men and 4 women) dancing in pairs",
+    "formation_and_space": "square set formation of four couples",
+    "posture": "upright torso, relaxed knees, weight shifting between feet with springy bounces",
+    "footwork": "fast rhythmic stepping, low to the floor, alternating heels and toes on the beat",
+    "arms_and_hands": "couples hold in ballroom position or link arms, arms also lowered or linked in a ring in portions",
+    "hips_and_torso": "minimal torso movement, natural upper body sway accompanying steps",
+    "partnering": "coupled dancing with standard ballroom hold, swinging partners, and joining hands in a circle",
+    "levels_jumps_turns": "upright level throughout, no jumps or floor work, frequent turning of couples in place",
+    "costume_and_props": "casual modern everyday clothing; men in shirts and trousers, women in blouses, skirts, and trousers",
+    "cannot_infer": "exact foot placement details and ankle mechanics are partially occluded by trousers and skirts or low-resolution video",
+    "music_heard": {
+     "instruments": [
+      "accordion",
+      "fiddle",
+      "guitar"
+     ],
+     "vocals": "none",
+     "tempo_feel": "fast",
+     "meter_feel": "compound"
+    },
+    "signature_moments": [
+     {
+      "start_s": 6,
+      "end_s": 12,
+      "what": "couples take ballroom hold and dance in a circle around the set with fast stepping"
+     },
+     {
+      "start_s": 37,
+      "end_s": 44,
+      "what": "couples execute close embrace partner swings with rapid footwork"
+     },
+     {
+      "start_s": 136,
+      "end_s": 142,
+      "what": "dancers form a ring holding hands and travel in a circle"
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
@@ -250,6 +285,6 @@
   "polished": false,
   "file": "episodes/irish-set-dance.json"
  },
- "fingerprint": "fb67aa2f1e13d6c1",
+ "fingerprint": "628f12e73df17642",
  "updated": "2026-12-26"
 }

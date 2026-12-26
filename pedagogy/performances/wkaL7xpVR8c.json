@@ -47,8 +47,15 @@
  "attempts": 1,
  "identity": {
   "version": 2,
-  "asked_at": "2026-12-24T19:22:32Z",
-  "readings": [],
-  "verdict": "failed"
+  "asked_at": "2026-12-26T17:17:04Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "Ewe Borborbor dance performance in Ghana",
+    "why": "The video features the characteristic line formation, rhythmic drumming, and the use of white handkerchiefs, which are defining elements of the Borborbor dance.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
  }
 }

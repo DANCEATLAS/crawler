@@ -97,9 +97,22 @@
   ],
   "steps_taught": [
    {
-    "name": "Kopanitsa basic step",
+    "name": "First step",
     "counts": "1-2-3-4-5",
-    "description": "A series of steps and hops in an 11/16 rhythm."
+    "description": "Right foot steps forward, then left foot steps, then right foot lifts, then left foot steps, then right foot steps.; Hands on hips, facing forward.",
+    "t": "0:59"
+   },
+   {
+    "name": "Second step",
+    "counts": "1-2-3-4-5",
+    "description": "Right foot steps forward, then left foot steps, then right foot steps, then left foot steps, then right foot steps.; Hands on hips, turning to the side.",
+    "t": "1:30"
+   },
+   {
+    "name": "Third step",
+    "counts": "1-2-3-4-5",
+    "description": "Left foot steps, then right foot steps behind, then left foot steps, then right foot steps in front, then left foot steps.; Hands on hips, facing away.",
+    "t": "2:01"
    }
   ],
   "absorbability": {
@@ -186,7 +199,154 @@
     "verification": "model_candidate"
    }
   ],
-  "distinctive_method": "The teacher breaks down the dance into 8 distinct steps, each with its own specific count, which is a very structured way to teach a traditional folk dance."
+  "distinctive_method": "The teacher breaks down the dance into 8 distinct steps, each with its own specific count, which is a very structured way to teach a traditional folk dance.",
+  "steps_first_study": [
+   {
+    "name": "Kopanitsa basic step",
+    "counts": "1-2-3-4-5",
+    "description": "A series of steps and hops in an 11/16 rhythm."
+   }
+  ]
  },
- "attempts": 1
+ "attempts": 1,
+ "steps_study": {
+  "version": 3,
+  "asked_at": "2026-12-26T16:57:36Z",
+  "window": {
+   "start_s": 25,
+   "end_s": 505,
+   "resolution": "low"
+  },
+  "human_verified": false,
+  "readings": [
+   {
+    "teaches_steps": true,
+    "counts_aloud": true,
+    "counting": "1-2-3-4-5",
+    "steps": [
+     {
+      "t": "0:58",
+      "name": "First takt",
+      "counts": "1-2-3-4-5",
+      "feet": "Starts on right foot, weight on right, steps and hops",
+      "body": "Hands on hips, turns body facing right"
+     },
+     {
+      "t": "1:29",
+      "name": "Second takt",
+      "counts": "1-2-3-4-5",
+      "feet": "Starts with right foot, weight shifts between feet",
+      "body": "Turns body to face centre"
+     },
+     {
+      "t": "2:01",
+      "name": "Third takt",
+      "counts": "1-2-3-4-5",
+      "feet": "Starts with left foot crossing behind, weight shifts",
+      "body": "Turns body to face centre"
+     },
+     {
+      "t": "3:10",
+      "name": "Fourth takt",
+      "counts": "1-2-3-4-5",
+      "feet": "Starts with right foot, weight shifts",
+      "body": "Turns body to face centre"
+     },
+     {
+      "t": "4:11",
+      "name": "Fifth takt",
+      "counts": "1-2-3-4-5",
+      "feet": "Starts with right foot, weight shifts with hop",
+      "body": "Facing right"
+     },
+     {
+      "t": "4:59",
+      "name": "Sixth takt",
+      "counts": "1-2-3-4-5",
+      "feet": "Starts with right foot, steps and hops",
+      "body": "Facing right"
+     },
+     {
+      "t": "7:09",
+      "name": "Seventh takt",
+      "counts": "1-2-3-4-5",
+      "feet": "Starts with left foot crossing, weight shifts",
+      "body": "Facing right"
+     }
+    ],
+    "pattern": "Seven distinct takts that repeat in sequence",
+    "cannot_tell": "",
+    "model": "gemini-3.5-flash-lite"
+   },
+   {
+    "teaches_steps": true,
+    "counts_aloud": true,
+    "counting": "1-2-3-4-5",
+    "steps": [
+     {
+      "t": "0:59",
+      "name": "First step",
+      "counts": "1-2-3-4-5",
+      "feet": "Right foot steps forward, then left foot steps, then right foot lifts, then left foot steps, then right foot steps.",
+      "body": "Hands on hips, facing forward."
+     },
+     {
+      "t": "1:30",
+      "name": "Second step",
+      "counts": "1-2-3-4-5",
+      "feet": "Right foot steps forward, then left foot steps, then right foot steps, then left foot steps, then right foot steps.",
+      "body": "Hands on hips, turning to the side."
+     },
+     {
+      "t": "2:01",
+      "name": "Third step",
+      "counts": "1-2-3-4-5",
+      "feet": "Left foot steps, then right foot steps behind, then left foot steps, then right foot steps in front, then left foot steps.",
+      "body": "Hands on hips, facing away."
+     },
+     {
+      "t": "2:47",
+      "name": "Fourth step",
+      "counts": "4-2-3-4-5",
+      "feet": "Right foot lifts, then left foot steps, then right foot steps, then left foot steps, then right foot steps.",
+      "body": "Hands on hips, facing forward."
+     },
+     {
+      "t": "4:12",
+      "name": "Fifth step",
+      "counts": "5-2-3-4-5",
+      "feet": "Left foot lifts, then right foot steps, then left foot steps, then right foot steps, then left foot steps.",
+      "body": "Hands on hips, facing forward."
+     },
+     {
+      "t": "5:00",
+      "name": "Sixth step",
+      "counts": "6-2-3-4-5",
+      "feet": "Right foot steps, then left foot steps, then right foot steps, then left foot steps, then right foot steps.",
+      "body": "Hands on hips, facing forward."
+     },
+     {
+      "t": "5:54",
+      "name": "Seventh step",
+      "counts": "7-2-3-4-5",
+      "feet": "Right foot steps, then left foot steps, then right foot steps, then left foot steps, then right foot steps.",
+      "body": "Hands on hips, facing forward."
+     },
+     {
+      "t": "6:50",
+      "name": "Eighth step",
+      "counts": "8-2-3-4-5",
+      "feet": "Left foot steps, then right foot steps, then left foot steps, then right foot steps, then left foot steps.",
+      "body": "Hands on hips, facing forward."
+     }
+    ],
+    "pattern": "The dance consists of eight distinct steps, each with its own count, which are repeated in a sequence.",
+    "cannot_tell": "The speed of the dance and the specific language spoken by the teacher could not be fully understood.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "status": "ok",
+  "likeness": 0.43,
+  "agree": "same_moments"
+ }
 }

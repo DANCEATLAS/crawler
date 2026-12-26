@@ -223,36 +223,12 @@
  },
  "readiness": {
   "standard": "AR-2",
-  "have": 4,
+  "have": 10,
   "of": 15,
   "missing": [
    {
-    "key": "story",
-    "label": "origins, meaning and occasions, dress and setting — written from sources"
-   },
-   {
     "key": "footwork_counts",
     "label": "the steps with their counts"
-   },
-   {
-    "key": "posture",
-    "label": "posture"
-   },
-   {
-    "key": "arms",
-    "label": "arms and hands"
-   },
-   {
-    "key": "formation",
-    "label": "formation and use of space"
-   },
-   {
-    "key": "signature_moves",
-    "label": "two or more signature moves"
-   },
-   {
-    "key": "rhythm",
-    "label": "tempo, meter or the teacher's count"
    },
    {
     "key": "lesson_plan",
@@ -270,8 +246,60 @@
     "key": "picture",
     "label": "a licensed picture or licensed footage"
    }
-  ]
+  ],
+  "via": {
+   "posture": "performance",
+   "arms": "performance",
+   "formation": "performance",
+   "signature_moves": "performance",
+   "rhythm": "performance"
+  }
  },
+ "performances": [
+  {
+   "youtube_id": "uf2qDILCUvM",
+   "url": "https://www.youtube.com/watch?v=uf2qDILCUvM",
+   "analysed_on": "2026-12-26",
+   "observation": {
+    "setting": "outdoor, likely a school or community event, with a crowd of children watching",
+    "dancers": "one young boy",
+    "formation_and_space": "solo dancer on a small wooden platform",
+    "posture": "torso bent forward, knees bent, weight low",
+    "footwork": "rapid, rhythmic stepping, shifting weight quickly between feet, often on the balls of the feet",
+    "arms_and_hands": "arms move rhythmically, sometimes held at the sides, sometimes gesturing",
+    "hips_and_torso": "intense, rapid hip movements and isolations, shaking and rotating",
+    "partnering": "none",
+    "levels_jumps_turns": "low level, small jumps, quick turns",
+    "costume_and_props": "traditional-style patterned shirt, shorts, barefoot",
+    "cannot_infer": "the exact footwork is difficult to see due to the camera angle and the speed of the movement",
+    "music_heard": {
+     "instruments": [
+      "percussion"
+     ],
+     "vocals": "solo",
+     "tempo_feel": "fast",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 0,
+      "end_s": 5,
+      "what": "rapid hip shaking while keeping the torso low and knees bent"
+     },
+     {
+      "start_s": 14,
+      "end_s": 16,
+      "what": "a quick, sharp jump while maintaining the rhythmic hip movement"
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
@@ -281,6 +309,6 @@
   "polished": false,
   "file": "episodes/punta-rock.json"
  },
- "fingerprint": "a0952a96c6d0218f",
+ "fingerprint": "15faf113ac349c4e",
  "updated": "2026-12-26"
 }

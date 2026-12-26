@@ -81,7 +81,7 @@ MUSIC: underscore
 ### 9. Try one step (60 s) · `first_step`
 NARRATION: Before we go, one step. Agem: The fundamental low-centered posture with knees turned out
 NARRATION: Seledet: Rapid, rhythmic eye movements coordinated with the music
-NARRATION: Count it: count the Colotomic structure (cyclical) bar out loud, then in pairs of bars.
+NARRATION: Count it: the teacher uses verbal cues like 'tup-tup-ja' and 'tu-wa-ga.
 NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
@@ -109,7 +109,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: count the Colotomic structure (cyclical) bar out loud, then in pairs of bars. The meter is Colotomic structure (cyclical).
+NARRATION: Count: the teacher uses verbal cues like 'tup-tup-ja' and 'tu-wa-ga. The meter is Colotomic structure (cyclical).
 NARRATION: Rhythm pattern: Interlocking figuration (kotekan) over a steady gong cycle.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -124,14 +124,14 @@ NARRATION: Footwork from the sources: Complicated and rapid; involves shifting w
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: count the Colotomic structure (cyclical) bar out loud, then in pairs of bars · repetitions: 3
+COUNTS: the teacher uses verbal cues like 'tup-tup-ja' and 'tu-wa-ga · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Ngeligig: Intricate, fast-paced footwork patterns
 NARRATION: Step 4: Ngepel: Specific finger positions and fan manipulation
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
-COUNTS: count the Colotomic structure (cyclical) bar out loud, then in pairs of bars · repetitions: 3
+COUNTS: the teacher uses verbal cues like 'tup-tup-ja' and 'tu-wa-ga · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -143,11 +143,13 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid lack of facial expression; the eyes and face must be as active as the body.
+NARRATION: Teachers of this dance warn against: incorrect head and neck alignment
+NARRATION: Teachers of this dance warn against: improper arm and hand positioning
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: count the Colotomic structure (cyclical) bar out loud, then in pairs of bars.
+NARRATION: Count-in: the teacher uses verbal cues like 'tup-tup-ja' and 'tu-wa-ga.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -177,7 +179,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: count the Colotomic structure (cyclical) bar out loud, then in pairs of bars. The meter is Colotomic structure (cyclical).
+NARRATION: Count: the teacher uses verbal cues like 'tup-tup-ja' and 'tu-wa-ga. The meter is Colotomic structure (cyclical).
 NARRATION: Rhythm pattern: Interlocking figuration (kotekan) over a steady gong cycle.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -190,7 +192,7 @@ NARRATION: Step 1: Mirroring: Synchronized movement with a partner
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: count the Colotomic structure (cyclical) bar out loud, then in pairs of bars · repetitions: 3
+COUNTS: the teacher uses verbal cues like 'tup-tup-ja' and 'tu-wa-ga · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Seledet: Expressive, rapid darting of the eyes without moving the head
@@ -198,7 +200,7 @@ NARRATION: Mirroring: Two dancers performing identical movements in perfect sync
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: count the Colotomic structure (cyclical) bar out loud, then in pairs of bars · repetitions: 3
+COUNTS: the teacher uses verbal cues like 'tup-tup-ja' and 'tu-wa-ga · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -210,11 +212,13 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid lack of facial expression; the eyes and face must be as active as the body.
+NARRATION: Teachers of this dance warn against: incorrect head and neck alignment
+NARRATION: Teachers of this dance warn against: improper arm and hand positioning
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: count the Colotomic structure (cyclical) bar out loud, then in pairs of bars.
+NARRATION: Count-in: the teacher uses verbal cues like 'tup-tup-ja' and 'tu-wa-ga.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Linear and mirrored; dancers move in precise synchronization across the performance space
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -244,7 +248,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: count the Colotomic structure (cyclical) bar out loud, then in pairs of bars. The meter is Colotomic structure (cyclical).
+NARRATION: Count: the teacher uses verbal cues like 'tup-tup-ja' and 'tu-wa-ga. The meter is Colotomic structure (cyclical).
 NARRATION: Rhythm pattern: Interlocking figuration (kotekan) over a steady gong cycle.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -258,7 +262,7 @@ NARRATION: Step 2: Mirroring: Synchronized movement with a partner
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: count the Colotomic structure (cyclical) bar out loud, then in pairs of bars · repetitions: 3
+COUNTS: the teacher uses verbal cues like 'tup-tup-ja' and 'tu-wa-ga · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Seledet: Expressive, rapid darting of the eyes without moving the head
@@ -266,7 +270,7 @@ NARRATION: Mirroring: Two dancers performing identical movements in perfect sync
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: count the Colotomic structure (cyclical) bar out loud, then in pairs of bars · repetitions: 3
+COUNTS: the teacher uses verbal cues like 'tup-tup-ja' and 'tu-wa-ga · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -278,11 +282,13 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid lack of facial expression; the eyes and face must be as active as the body.
+NARRATION: Teachers of this dance warn against: incorrect head and neck alignment
+NARRATION: Teachers of this dance warn against: improper arm and hand positioning
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: count the Colotomic structure (cyclical) bar out loud, then in pairs of bars.
+NARRATION: Count-in: the teacher uses verbal cues like 'tup-tup-ja' and 'tu-wa-ga.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Linear and mirrored; dancers move in precise synchronization across the performance space
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -321,7 +327,10 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Basis: family. no lesson of this dance has been studied; what the studied teachers of its family (classical-court) do stands in pedagogy/teaching_patterns.json (by_family) and is not copied here
-Counting: count the Colotomic structure (cyclical) bar out loud, then in pairs of bars
+Basis: this dance. 1 tutorial(s) of this dance studied · videos studied: 1
+Counting: the teacher uses verbal cues like 'tup-tup-ja' and 'tu-wa-ga
+Demonstration: views used by most teachers: front, mirror; tempo progression: slow
+Cues: kepalanya ke kiri; tup-tup-ja; tu-wa-ga-pat
+Common mistakes the studied teachers name: incorrect head and neck alignment; improper arm and hand positioning
 
 Sources (7): https://en.wikipedia.org/wiki/Legong; https://www.wikidata.org/wiki/Q1209720; https://es.wikipedia.org/wiki/Legong; https://fr.wikipedia.org/wiki/Legong; https://de.wikipedia.org/wiki/Legong_(Tanz); https://it.wikipedia.org/wiki/Legong; https://archive.org/details/20131117program

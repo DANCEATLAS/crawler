@@ -2,7 +2,7 @@
  "slug": "jenkka",
  "name": "Jenkka",
  "pack_version": "e2",
- "built_at": "2026-12-26T07:57:20Z",
+ "built_at": "2026-12-26T17:37:13Z",
  "researched_at": "2026-12-20T16:44:07Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -67,7 +67,7 @@
      "This is Jenkka. Mid-19th century to present."
     ],
     "on_screen": [
-     "Hero video — MISSING",
+     "Hero video, first 10 seconds (Vpyz61pwmhI)",
      "Title card: Jenkka · Finland · Mid-19th century to present"
     ],
     "music": "theme (30 s)"
@@ -113,7 +113,7 @@
      "Watch for Jenkka Run, Pivot Turn."
     ],
     "on_screen": [
-     "Hero video — MISSING",
+     "Hero video full screen, 30–45 s (Vpyz61pwmhI)",
      "Captions name each signature move as it appears",
      "Formation: Couples move counter-clockwise around the room in the line of dance."
     ],
@@ -696,7 +696,11 @@
   ]
  },
  "visual_brief": {
-  "hero_video": null,
+  "hero_video": {
+   "youtube_id": "Vpyz61pwmhI",
+   "checked_by_vision_model": true,
+   "title": "Flamingo letkajenkka"
+  },
   "wardrobe": {
    "policy": "the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources",
    "dress_the_narrator": true,
@@ -752,7 +756,6 @@
  },
  "gaps": [
   "a verified recording to listen to",
-  "a hero video",
   "licensed images (3 needed)",
   "licensed reference footage"
  ],
@@ -765,6 +768,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "e5eb88f9370eb536f739a1205419bff2e71ec4a0de6ef973b5c521e5f4251806",
- "hero_checked": "fail"
+ "input_fingerprint": "febcd5552a09365d0f898185d44ee59df58dddae073c6d8da980ce5727a2821a",
+ "hero_checked": "pass"
 }

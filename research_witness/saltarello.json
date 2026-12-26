@@ -1,0 +1,157 @@
+{
+ "slug": "saltarello",
+ "version": 4,
+ "fingerprint": "d1fc440738dedab0",
+ "asked_at": "2026-12-26T17:47:31Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Saltarello",
+   "kind": "encyclopedia",
+   "chars": 6961
+  },
+  {
+   "url": "https://it.wikipedia.org/wiki/Saltarello",
+   "kind": "encyclopedia",
+   "chars": 3395
+  },
+  {
+   "url": "https://es.wikipedia.org/wiki/Saltarello",
+   "kind": "encyclopedia",
+   "chars": 8000
+  },
+  {
+   "url": "https://fr.wikipedia.org/wiki/Saltarello",
+   "kind": "encyclopedia",
+   "chars": 5885
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Saltarello",
+   "kind": "encyclopedia",
+   "chars": 3691
+  },
+  {
+   "url": "https://doi.org/10.60923/issn.2036-1599/23608",
+   "kind": "study",
+   "chars": 1202,
+   "index": "doaj",
+   "title": "Teoria musicale e prassi esecutiva nei trattati di danza del Quattrocento: una nuova lettura"
+  },
+  {
+   "url": "https://eric.ed.gov/?id=ED482845",
+   "kind": "study",
+   "chars": 939,
+   "index": "eric",
+   "title": "How To Dance through Time. Volume III: The Majesty of Renaissance Dance. [Videotape]."
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of another dance",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "The saltarello is named after the Italian verb for jumping.",
+   "stands_on": "https://en.wikipedia.org/wiki/Saltarello",
+   "said_too": [
+    {
+     "source": "https://es.wikipedia.org/wiki/Saltarello",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Toma su nombre del verbo italiano saltare (‘saltar’) por su peculiar paso saltado."
+    },
+    {
+     "source": "https://fr.wikipedia.org/wiki/Saltarello",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "C'est une danse à trois temps, nommée à partir d'un de ses pas particulier, d'après le verbe italien saltare (sauter)."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "The earliest mention of the dance is in a 14th-century manuscript.",
+   "stands_on": "https://en.wikipedia.org/wiki/Saltarello",
+   "said_too": [
+    {
+     "source": "https://it.wikipedia.org/wiki/Saltarello",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Il saltarello è un ballo di origine italiana, le cui prime fonti risalgono al XIV secolo"
+    },
+    {
+     "source": "https://de.wikipedia.org/wiki/Saltarello",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Der Saltarello (gelegentlich auch Saltarella und Saltarell) ist ein lebhafter Tanz, der in Italien erstmals im 14. Jahrhundert erwähnt wird."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "In Abruzzo and Molise, the dance is referred to by a feminine name.",
+   "stands_on": "https://it.wikipedia.org/wiki/Saltarello",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The dance is a test of endurance that lasts one or two minutes.",
+   "stands_on": "https://fr.wikipedia.org/wiki/Saltarello",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Mendelssohn incorporated the dance into his Italian Symphony after seeing the Roman Carnival.",
+   "stands_on": "https://de.wikipedia.org/wiki/Saltarello",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The saltarello was one of the four fundamental dance rhythms in the 15th century.",
+   "stands_on": "https://it.wikipedia.org/wiki/Saltarello",
+   "said_too": [],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 9,
+  "names_nothing": 0,
+  "from_its_own_source": 3,
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 7,
+  "same": 4,
+  "otherwise": 0,
+  "part": 2,
+  "no": 0,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [
+  {
+   "statement": 4,
+   "source": "https://it.wikipedia.org/wiki/Saltarello",
+   "quote": "il saltarello sia stato ripreso anche nella musica colta, come ad esempio nell'ultimo movimento della Sinfonia op. 90 \"Italiana\" di Felix Mendelssohn",
+   "why": "part"
+  },
+  {
+   "statement": 5,
+   "source": "https://doi.org/10.60923/issn.2036-1599/23608",
+   "quote": "the author interpreted, transformed, and applied the contemporary mensural system to the misure or tempi of dance (bassadanza, quaternaria, saltarello, piva)",
+   "why": "part"
+  }
+ ],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 1,
+  "hal": 0,
+  "eric": 1
+ }
+}

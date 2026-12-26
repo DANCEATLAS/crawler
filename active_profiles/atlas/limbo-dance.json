@@ -1,7 +1,34 @@
 {
   "candidate_material": {
-    "interaction_profile": {},
-    "movement_profile": {},
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [
+        {
+          "description": "Limbo Arch Stance: Bend knees forward over feet akimbo and arch back chest-up without touching floor with hands or knees.",
+          "source": "https://en.wikipedia.org/wiki/Limbo_(dance)"
+        }
+      ],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "Arms held extended outward or along the sides to maintain balance without touching the floor.",
+      "difficulty": "intermediate",
+      "footwork": "Small shuffling forward steps taken on the soles of feet akimbo with knees extended outward.",
+      "formation_and_space": "Single-file approach along a linear path passing directly beneath a horizontal bar.",
+      "hips_and_torso": "Hips pushed forward and up while torso arches backward into maximum thoracic and lumbar extension.",
+      "levels_and_jumps": "Low ground-level movements with extreme back bend; no jumps.",
+      "partnering": "Solo performance under the bar; optional secondary roles holding the horizontal bar.",
+      "posture": "Torso arched deeply backward with chest facing upward toward the sky, knees bent sharply forward over feet akimbo.",
+      "signature_moves": [
+        {
+          "description": "Bending knees forward and leaning the chest fully backward to clear a horizontal pole.",
+          "name": "Limbo Arch"
+        }
+      ],
+      "tempo_feel": "Steady syncopated driving rhythm aligned with live drum beats.",
+      "what_to_avoid": "Avoid touching the floor with hands, back, or knees; avoid twisting the head or neck to the side."
+    },
     "music_profile": {
       "instruments": [
         "Steelpan drums",
@@ -39,10 +66,15 @@
       "tempo_bpm": "not described in sources",
       "vocal_style": "Upbeat call-and-response vocal chants and lively calypso singing."
     },
-    "teaching": {}
+    "teaching": {
+      "basic_steps": [],
+      "formation": "Single-file line of contestants approaching a central horizontal bar.",
+      "level_notes": "",
+      "rhythm": "Afro-Caribbean drum rhythms, calypso, soca, or mento clave beat in 2/4 or 4/4 meter."
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "dd8f82697303bc6845889fcf9614abc3d7af4bcc6a63efe0877d2669756b0d40",
+  "fingerprint": "79e23c370a7748b2a1d36a0881ffcba573a856ef0cef687cfda49b4f832670a0",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -107,6 +139,6 @@
     "https://de.wikipedia.org/wiki/Limbo_(Tanz)",
     "https://it.wikipedia.org/wiki/Limbo_(ballo)"
   ],
-  "state": "teaching_withheld",
+  "state": "researching",
   "video_evidence": []
 }

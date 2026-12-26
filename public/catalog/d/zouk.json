@@ -337,16 +337,12 @@
  },
  "readiness": {
   "standard": "AR-2",
-  "have": 10,
+  "have": 12,
   "of": 15,
   "missing": [
    {
     "key": "footwork_counts",
     "label": "the steps with their counts"
-   },
-   {
-    "key": "signature_moves",
-    "label": "two or more signature moves"
    },
    {
     "key": "mistakes",
@@ -355,22 +351,77 @@
    {
     "key": "study_video",
     "label": "a lesson the machine studied, with timestamps"
-   },
-   {
-    "key": "picture",
-    "label": "a licensed picture or licensed footage"
    }
-  ]
+  ],
+  "via": {
+   "signature_moves": "performance"
+  }
  },
+ "performances": [
+  {
+   "youtube_id": "Y2hSomidg54",
+   "url": "https://www.youtube.com/watch?v=Y2hSomidg54",
+   "analysed_on": "2026-12-26",
+   "observation": {
+    "setting": "a parquet-floored dance studio with spectators sitting and standing around the perimeter filming with phones and cameras",
+    "dancers": "one couple: one man and one woman",
+    "formation_and_space": "a single couple dancing in the center of the room, shifting positions and occasionally turning in place",
+    "posture": "upright torsos, knees slightly bent to allow smooth weight shifts and hip movement, close contact in upper body",
+    "footwork": "weight shifts and steps on beat, but rapid footwork is obscured by long trousers and camera angles",
+    "arms_and_hands": "the couple holds each other in a closed or semi-closed social dance embrace, with arms adjusting to guide turns and dips",
+    "hips_and_torso": "fluid hip movement and torso flexibility, with the woman executing sharp hair-whips and upper body rolls",
+    "partnering": "close partner dance with leading and following, spins, dips, and waist or shoulder holds",
+    "levels_jumps_turns": "frequent spins, full-body dips, and arched upper body bends",
+    "costume_and_props": "man wears a black t-shirt and white athletic pants with stripes; woman wears a cropped black t-shirt, white trousers, and heeled dance shoes",
+    "cannot_infer": "exact footwork placement and rapid weight transfers due to camera angles and long clothing obscuring the feet",
+    "music_heard": {
+     "instruments": [
+      "synthesizer",
+      "electronic drums"
+     ],
+     "vocals": "solo",
+     "tempo_feel": "moderate",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 4,
+      "end_s": 9,
+      "what": "the man leads the woman into a close embrace with an upper body arch"
+     },
+     {
+      "start_s": 14,
+      "end_s": 19,
+      "what": "a continuous spinning sequence with the woman whipping her hair"
+     },
+     {
+      "start_s": 38,
+      "end_s": 42,
+      "what": "a deep backwards dip of the woman supported by the man"
+     },
+     {
+      "start_s": 115,
+      "end_s": 120,
+      "what": "a rapid turn under the arm leading into a body roll"
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
   "scenes": 37,
-  "gaps": 3,
+  "gaps": 2,
   "runtime_min": 50,
   "polished": false,
   "file": "episodes/zouk.json"
  },
- "fingerprint": "370f6a0345581767",
+ "fingerprint": "671c455d81709a2b",
  "updated": "2026-12-26"
 }

@@ -1,0 +1,139 @@
+{
+ "slug": "samba-de-gafieira",
+ "version": 4,
+ "fingerprint": "4125327087fab2ec",
+ "asked_at": "2026-12-26T17:49:39Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Samba_de_Gafieira",
+   "kind": "encyclopedia",
+   "chars": 5203
+  },
+  {
+   "url": "https://pt.wikipedia.org/wiki/Samba_de_gafieira",
+   "kind": "encyclopedia",
+   "chars": 3460
+  },
+  {
+   "url": "https://es.wikipedia.org/wiki/Samba_de_Gafieira",
+   "kind": "encyclopedia",
+   "chars": 5340
+  },
+  {
+   "url": "https://fr.wikipedia.org/wiki/Samba_de_gafieira",
+   "kind": "encyclopedia",
+   "chars": 7999
+  },
+  {
+   "url": "https://doi.org/10.12820/rbafs.v.22n2p186-194",
+   "kind": "study",
+   "chars": 1558,
+   "index": "doaj",
+   "title": "Efeito de dois ritmos de dança de salão na resposta da pressão arterial pós-exercício: uma comparação entre o samba e o bolero"
+  },
+  {
+   "url": "https://doi.org/10.5216/ac.v7i1.69242",
+   "kind": "study",
+   "chars": 1312,
+   "index": "doaj",
+   "title": "Do Maxixe ao samba de gafieira caminhos para uma revisão de literatura de danças de salão brasileiras"
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of this dance with its year changed",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "Samba de Gafieira originated in the cabarets and dance halls of Rio de Janeiro in the 1940s.",
+   "stands_on": "https://en.wikipedia.org/wiki/Samba_de_Gafieira",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The dance is often compared to Argentine tango due to its style and influence.",
+   "stands_on": "https://fr.wikipedia.org/wiki/Samba_de_gafieira",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "A unified syllabus was established in 2001 to standardize teaching and competition.",
+   "stands_on": "https://en.wikipedia.org/wiki/Samba_de_Gafieira",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The dance is characterized by the 'malandragem' attitude, where the man protects his partner.",
+   "stands_on": "https://pt.wikipedia.org/wiki/Samba_de_gafieira",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The standard syllabus excludes acrobatic elements where both feet leave the ground.",
+   "stands_on": "https://en.wikipedia.org/wiki/Samba_de_Gafieira",
+   "said_too": [
+    {
+     "source": "https://es.wikipedia.org/wiki/Samba_de_Gafieira",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "El plan de estudios votado excluyó los pasos acrobáticos, es decir, aquellos en los que los dos pies de un bailarín están fuera del suelo."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "The music of Samba de Gafieira includes samba, choro, and bossa nova, typically in a binary meter.",
+   "stands_on": "https://fr.wikipedia.org/wiki/Samba_de_gafieira",
+   "said_too": [],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 5,
+  "names_nothing": 0,
+  "from_its_own_source": 1,
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 5,
+  "same": 1,
+  "otherwise": 0,
+  "part": 3,
+  "no": 0,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [
+  {
+   "statement": 1,
+   "source": "https://en.wikipedia.org/wiki/Samba_de_Gafieira",
+   "quote": "Over time the style significantly evolved away from the style 1940s under significant influence of Argentine Tango and incorporating many acrobatic elements.",
+   "why": "part"
+  },
+  {
+   "statement": 1,
+   "source": "https://es.wikipedia.org/wiki/Samba_de_Gafieira",
+   "quote": "Al igual que el tango argentino, Gafieira se baila con abrazo abierto, donde el líder y el seguidor se conectan con los brazos extendidos, o con abrazo cercano, donde el líder y el seguidor se unen pecho a pecho.",
+   "why": "part"
+  },
+  {
+   "statement": 3,
+   "source": "https://fr.wikipedia.org/wiki/Samba_de_gafieira",
+   "quote": "En samba de gafieira, l'homme doit permettre à la femme de briller par sa danse tout en lui offrant une danse sécurisante et confortable.",
+   "why": "part"
+  }
+ ],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 2,
+  "hal": 0,
+  "eric": 0
+ }
+}

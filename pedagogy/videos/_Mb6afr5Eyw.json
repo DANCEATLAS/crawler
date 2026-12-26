@@ -127,7 +127,7 @@
  "attempts": 1,
  "steps_study": {
   "version": 3,
-  "asked_at": "2026-12-24T18:51:39Z",
+  "asked_at": "2026-12-26T17:03:41Z",
   "window": {
    "start_s": 136,
    "end_s": 616,
@@ -138,42 +138,88 @@
    {
     "teaches_steps": true,
     "counts_aloud": true,
-    "counting": "slow-slow-quick-quick / slow-slow-quick-quick / quick-quick-",
+    "counting": "slow-slow-quick-quick",
     "steps": [
      {
       "t": "02:52",
-      "name": "base greca angolata (man's part)",
-      "counts": "slow-slow-quick-slow / slow-slow-quick-slow",
-      "feet": "men's part starts with left foot tacco-pianta going forward diagonally, then right foot tacco-pianta going forward diagonally, then left foot step along the line of ball, side, close, then back with l",
-      "body": "shoulders in diagonal wall, then diagonal center, then back to diagonal wall"
+      "name": "avanti",
+      "counts": "slow",
+      "feet": "tacco-pianta in avanti",
+      "body": "linea di ballo diagonale parete"
+     },
+     {
+      "t": "03:06",
+      "name": "lato",
+      "counts": "slow",
+      "feet": "passo lungo sul piede sinistro",
+      "body": "gira per arrivare in diagonale centro"
+     },
+     {
+      "t": "03:13",
+      "name": "indietro",
+      "counts": "slow",
+      "feet": "indietro con il piede sinistro poi destro",
+      "body": "spalle in diagonale centro"
      },
      {
       "t": "04:15",
-      "name": "feet work and rhythm",
-      "counts": "slow-slow-quick-quick / slow-slow-quick-quick",
-      "feet": "tacco-pianta slow, tacco-pianta slow, quick-quick on elevation, slow slow and quick-quick",
-      "body": "upper body and arms relaxed, upright posture"
-     },
-     {
-      "t": "04:42",
-      "name": "base greca angolata (woman's part)",
-      "counts": "slow-slow-quick-slow / slow-slow-quick-slow",
-      "feet": "woman's part starts with right foot back, left foot back, side right foot, and close",
-      "body": "shoulders in diagonal wall, turning to diagonal center"
-     },
-     {
-      "t": "08:57",
-      "name": "base greca angolata in couple",
+      "name": "grea angolata",
       "counts": "slow-slow-quick-quick",
-      "feet": "man starts with left foot, woman with right foot; steps forward/back deep, side and close, then reverse",
-      "body": "closed dance hold, body contact maintained"
+      "feet": "tacco-pianta, tacco-pianta, planta-pianta",
+      "body": "progressione ed elevazione"
      }
     ],
-    "pattern": "The greca angolata base pattern alternates forward diagonal steps, a side step, and back steps, repeating continuously along the dance floor.",
-    "cannot_tell": "Music tempo and exact floor navigation beyond the studio space are not shown.",
+    "pattern": "base di foxtrot con figura greca angolata eseguita in diagonale parete",
+    "cannot_tell": "",
     "model": "gemini-3.5-flash-lite"
+   },
+   {
+    "teaches_steps": true,
+    "counts_aloud": true,
+    "counting": "slow-slow-quick-quick",
+    "steps": [
+     {
+      "t": "04:15",
+      "name": "tacco-pianta",
+      "counts": "slow",
+      "feet": "tacco-pianta",
+      "body": "spalle in diagonale parete"
+     },
+     {
+      "t": "04:17",
+      "name": "tacco-pianta",
+      "counts": "slow",
+      "feet": "tacco-pianta",
+      "body": "spalle in diagonale parete"
+     },
+     {
+      "t": "04:25",
+      "name": "passo laterale",
+      "counts": "quick-quick",
+      "feet": "passo laterale",
+      "body": "giro"
+     },
+     {
+      "t": "04:28",
+      "name": "passo indietro",
+      "counts": "slow-slow",
+      "feet": "passo indietro",
+      "body": "discesa"
+     },
+     {
+      "t": "04:32",
+      "name": "passo laterale",
+      "counts": "quick-quick",
+      "feet": "passo laterale",
+      "body": "giro"
+     }
+    ],
+    "pattern": "La sequenza si ripete in un movimento a zig-zag, alternando passi in avanti e indietro con una rotazione.",
+    "cannot_tell": "La velocità esatta della musica non è indicata.",
+    "model": "gemini-3.1-flash-lite"
    }
   ],
-  "status": "one_reading"
+  "status": "differ",
+  "likeness": 0.53
  }
 }

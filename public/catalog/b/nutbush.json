@@ -216,49 +216,56 @@
     ]
    },
    "occasion": {
-    "grade": "one",
+    "grade": "not_compared",
     "kinds": [
-     "words"
+     "words",
+     "film"
     ],
     "grades": [
      "care.where_it_belongs"
     ]
    },
    "dress": {
-    "grade": "one",
+    "grade": "not_compared",
     "kinds": [
-     "words"
+     "words",
+     "film"
     ]
    },
    "formation": {
-    "grade": "one",
+    "grade": "not_compared",
     "kinds": [
-     "words"
+     "words",
+     "film"
     ]
    },
    "partnering": {
-    "grade": "one",
+    "grade": "not_compared",
     "kinds": [
-     "words"
+     "words",
+     "film"
     ]
    },
    "posture": {
-    "grade": "one",
+    "grade": "not_compared",
     "kinds": [
-     "words"
+     "words",
+     "film"
     ]
    },
    "arms": {
-    "grade": "one",
+    "grade": "not_compared",
     "kinds": [
-     "words"
+     "words",
+     "film"
     ]
    },
    "steps": {
     "grade": "not_compared",
     "kinds": [
      "words",
-     "lesson"
+     "lesson",
+     "film"
     ],
     "grades": [
      "core.basic_steps"
@@ -273,10 +280,20 @@
      "core.counted_steps_from_lessons"
     ]
    },
-   "instruments": {
+   "tempo": {
     "grade": "one",
     "kinds": [
-     "words"
+     "film"
+    ],
+    "grades": [
+     "core.tempo"
+    ]
+   },
+   "instruments": {
+    "grade": "not_compared",
+    "kinds": [
+     "words",
+     "film"
     ]
    },
    "songs": {
@@ -302,8 +319,8 @@
    "general": 0,
    "otherwise": 0,
    "read": 0,
-   "not_compared": 2,
-   "one": 10
+   "not_compared": 9,
+   "one": 4
   }
  },
  "more": "d/nutbush.json",

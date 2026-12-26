@@ -167,5 +167,95 @@
   ],
   "distinctive_method": "The teacher uses a 'phonetic' approach to teach the rhythm of the dance, using the sound of the footwork as a guide instead of traditional counting."
  },
- "attempts": 1
+ "attempts": 1,
+ "steps_study": {
+  "version": 3,
+  "asked_at": "2026-12-26T16:49:11Z",
+  "window": {
+   "start_s": 39,
+   "end_s": 519,
+   "resolution": "low"
+  },
+  "human_verified": false,
+  "readings": [
+   {
+    "teaches_steps": true,
+    "counts_aloud": false,
+    "counting": "",
+    "steps": [
+     {
+      "t": "0:44",
+      "name": "Ejercicio 1",
+      "counts": "",
+      "feet": "The dancer performs a series of rapid, rhythmic taps and stamps, alternating feet and shifting weight.",
+      "body": "The dancer's upper body remains relatively still, with arms at their sides."
+     },
+     {
+      "t": "1:38",
+      "name": "Ejercicio 2",
+      "counts": "",
+      "feet": "The dancer performs a series of rapid, rhythmic taps and stamps, alternating feet and shifting weight.",
+      "body": "The dancer's upper body remains relatively still, with arms at their sides."
+     },
+     {
+      "t": "2:14",
+      "name": "Ejercicio 3",
+      "counts": "",
+      "feet": "The dancer performs a series of rapid, rhythmic taps and stamps, alternating feet and shifting weight.",
+      "body": "The dancer's upper body remains relatively still, with arms at their sides."
+     },
+     {
+      "t": "2:50",
+      "name": "Ejercicio 4",
+      "counts": "",
+      "feet": "The dancer performs a series of rapid, rhythmic taps and stamps, alternating feet and shifting weight.",
+      "body": "The dancer's upper body remains relatively still, with arms at their sides."
+     }
+    ],
+    "pattern": "The dance consists of four distinct exercises, each performed in a sequence, which are then combined into a single, continuous pattern.",
+    "cannot_tell": "The specific counts for each step are not provided, and the exact rhythm is not explicitly stated.",
+    "model": "gemini-3.1-flash-lite"
+   },
+   {
+    "teaches_steps": true,
+    "counts_aloud": false,
+    "counting": "",
+    "steps": [
+     {
+      "t": "1:00",
+      "name": "ejercicio 1",
+      "counts": "",
+      "feet": "alternating foot taps and heel clicks, stepping in place",
+      "body": "upper body steady facing front"
+     },
+     {
+      "t": "1:43",
+      "name": "ejercicio 2",
+      "counts": "",
+      "feet": "quick side-to-side steps with heel touches",
+      "body": "upper body upright"
+     },
+     {
+      "t": "2:18",
+      "name": "ejercicio 3",
+      "counts": "",
+      "feet": "steps forward and backward with heel clicks",
+      "body": "moving forward and back"
+     },
+     {
+      "t": "2:56",
+      "name": "ejercicio 4",
+      "counts": "",
+      "feet": "syncopated heel and toe taps alternating feet",
+      "body": "stable upper body"
+     }
+    ],
+    "pattern": "four exercises are taught individually and then combined into a sequence shown at different speeds",
+    "cannot_tell": "none",
+    "model": "gemini-3.5-flash-lite"
+   }
+  ],
+  "status": "no_counts",
+  "likeness": 0.0
+ }
 }

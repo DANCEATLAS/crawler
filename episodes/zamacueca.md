@@ -82,7 +82,7 @@ MUSIC: underscore
 ### 9. Try one step (60 s) · `first_step`
 NARRATION: Before we go, one step. Hold a white handkerchief in the right hand and wave it in open figures above head level.
 NARRATION: Execute single or double turns while maintaining body orientation toward your partner.
-NARRATION: Count it: 1-2-3 / 1-2-3-4.
+NARRATION: Count it: 1-2-3 and / 1-2.
 NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
@@ -110,7 +110,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3 / 1-2-3-4. The meter is 6/8.
+NARRATION: Count: 1-2-3 and / 1-2. The meter is 6/8.
 NARRATION: Rhythm pattern: Syncopated triple/compound meter driven by cajón beat, guitar strumming, and percussive accents..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -122,17 +122,17 @@ NEEDS: tempo
 NARRATION: Step 1: Hold a white handkerchief in the right hand and wave it in open figures above head level.
 NARRATION: Step 2: Execute single or double turns while maintaining body orientation toward your partner.
 NARRATION: Footwork from the sources: Percussive heel-and-toe rhythmic tapping (zapateo) with quick bouncing steps.
-ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 8
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3 / 1-2-3-4 · repetitions: 3
+COUNTS: 1-2-3 and / 1-2 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Perform percussive ground tapping (zapateo) inspired by Spanish jota footwork.
 NARRATION: Step 4: Incorporate subtle pélvic rhythmic movements while maintaining partner distance.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
-COUNTS: 1-2-3 / 1-2-3-4 · repetitions: 3
+COUNTS: 1-2-3 and / 1-2 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -151,7 +151,7 @@ ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3 / 1-2-3-4.
+NARRATION: Count-in: 1-2-3 and / 1-2.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -181,7 +181,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3 / 1-2-3-4. The meter is 6/8.
+NARRATION: Count: 1-2-3 and / 1-2. The meter is 6/8.
 NARRATION: Rhythm pattern: Syncopated triple/compound meter driven by cajón beat, guitar strumming, and percussive accents..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -192,10 +192,10 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Hold a white handkerchief in the right hand and wave it in open figures above head level.
 NARRATION: Step 2: Execute single or double turns while maintaining body orientation toward your partner.
-ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 8
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3 / 1-2-3-4 · repetitions: 3
+COUNTS: 1-2-3 and / 1-2 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Perform percussive ground tapping (zapateo) inspired by Spanish jota footwork.
@@ -205,7 +205,7 @@ NARRATION: Zapateo: Rhythmic percussive footwork tapping against the floor.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3 / 1-2-3-4 · repetitions: 3
+COUNTS: 1-2-3 and / 1-2 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -224,7 +224,7 @@ ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3 / 1-2-3-4.
+NARRATION: Count-in: 1-2-3 and / 1-2.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Open pair facing each other, navigating circular pathways around one another.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -254,7 +254,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3 / 1-2-3-4. The meter is 6/8.
+NARRATION: Count: 1-2-3 and / 1-2. The meter is 6/8.
 NARRATION: Rhythm pattern: Syncopated triple/compound meter driven by cajón beat, guitar strumming, and percussive accents..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -265,17 +265,17 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Perform percussive ground tapping (zapateo) inspired by Spanish jota footwork.
 NARRATION: Step 2: Incorporate subtle pélvic rhythmic movements while maintaining partner distance.
-ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 8
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3 / 1-2-3-4 · repetitions: 3
+COUNTS: 1-2-3 and / 1-2 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Vuelta simple: A complete single turn executed while facing the partner.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3 / 1-2-3-4 · repetitions: 3
+COUNTS: 1-2-3 and / 1-2 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -294,7 +294,7 @@ ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3 / 1-2-3-4.
+NARRATION: Count-in: 1-2-3 and / 1-2.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Open pair facing each other, navigating circular pathways around one another.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -333,10 +333,10 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Basis: this dance. 1 tutorial(s) of this dance studied · videos studied: 1
-Counting: 1-2-3 / 1-2-3-4
-Demonstration: views used by most teachers: front, side; tempo progression: slow → full
-Cues: agudo; derecho en el agudo; un dos tres
+Basis: this dance. 2 tutorial(s) of this dance studied · videos studied: 2
+Counting: 1-2-3 and / 1-2
+Demonstration: views used by most teachers: front, back, mirror; tempo progression: slow → full; repetitions per step: about 8
+Cues: paso nmero uno; primero solamente hacemos pasito y cadera; ahora le voy a agregar bracito; paso nmero dos; paso nmero tres; paso nmero cuatro; agudo; derecho en el agudo; un dos tres
 Common mistakes the studied teachers name: not aligning sharp cajón beats with the right foot; thinking only women move their hips; treating handkerchief movement as an arm movement instead of wrist movement
 
 Sources (5): https://en.wikipedia.org/wiki/Zamacueca; https://www.wikidata.org/wiki/Q2738178; https://es.wikipedia.org/wiki/Zamacueca; https://fr.wikipedia.org/wiki/Zamacueca; https://it.wikipedia.org/wiki/Zamacueca

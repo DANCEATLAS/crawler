@@ -1,0 +1,794 @@
+{
+ "slug": "hasapiko",
+ "name": "Hasapiko",
+ "pack_version": "e2",
+ "built_at": "2026-12-26T17:37:13Z",
+ "researched_at": "2026-12-26T16:27:02Z",
+ "qc_score": 9.7,
+ "status": "draft",
+ "release_status": "not_validated",
+ "sacred": false,
+ "chapters_note": null,
+ "formula": {
+  "episode_1": [
+   "hook",
+   "where",
+   "occasion",
+   "watch",
+   "music",
+   "costume",
+   "people",
+   "family",
+   "first_step",
+   "close"
+  ],
+  "chapter": [
+   "welcome",
+   "body",
+   "count",
+   "step_a",
+   "step_b",
+   "combine",
+   "mistakes",
+   "music_run",
+   "close"
+  ]
+ },
+ "voice": {
+  "narrator": {
+   "role": "narrator",
+   "name": "The Atlas narrator",
+   "voice": "warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly",
+   "rule": "The narrator only says what the profile says. Every sentence can be traced to a section, a claim or the music/movement DNA.",
+   "identity": "one narrator for the whole atlas: the same face and animation everywhere; a native-speaker voice of the same character per language (studio-grade); the viewer chooses the language",
+   "wardrobe": "in each episode the narrator wears the traditional apparel associated with the dance, reconstructed with meticulous care from the profile's costume notes and the licensed images — genuine and respectful, never a caricature; sacred, ceremonial or restricted attire is never worn (the narrator stays in neutral dress with a respectful nod in colour and fabric); the pack's visual_brief.wardrobe says which",
+   "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
+  },
+  "instructor": {
+   "how_it_teaches": "not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)"
+  },
+  "pronunciation": [
+   "Hasapiko",
+   "Chasapiko",
+   "Khasapiko",
+   "Makellarikos horos",
+   "Hasapikos varys"
+  ]
+ },
+ "episode_1": {
+  "title": "Meet Hasapiko",
+  "scenes": [
+   {
+    "code": "hook",
+    "title": "Cold open",
+    "duration_s": 35,
+    "narration": [
+     "In 1964, a knee injury suffered by actor Anthony Quinn on the set of Zorba the Greek led to the creation of Sirtaki, a simplified, world-famous adaptation of the traditional Hasapiko.",
+     "This is Hasapiko. Medieval (Byzantine era)."
+    ],
+    "on_screen": [
+     "Hero video, first 10 seconds (ay8fUVpLyEk)",
+     "Title card: Hasapiko · Greece · Medieval (Byzantine era)"
+    ],
+    "music": "theme (30 s)"
+   },
+   {
+    "code": "where",
+    "title": "Where and when",
+    "duration_s": 70,
+    "narration": [
+     "The dance originated in the Middle Ages within the Greek butchers' guild of Constantinople, where it was initially a battle mime involving swords.",
+     "It was known as Makellarikos Horos, a term derived from the Greek word for butcher.",
+     "The guild is believed to have adopted these movements from Byzantine military traditions."
+    ],
+    "on_screen": [
+     "Map: Greece · Europe",
+     "Image — MISSING"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "occasion",
+    "title": "When it is danced",
+    "duration_s": 60,
+    "narration": [
+     "Originally a guild ritual and a display of martial skill, the Hasapiko evolved into a social dance representing camaraderie and collective discipline.",
+     "The 'heavy' version is noted for its requirement of deep concentration.",
+     "It serves as a bridge between Byzantine history and modern Greek identity, particularly through its evolution into the globally recognized Sirtaki.",
+     "Today it is a living tradition."
+    ],
+    "on_screen": [
+     "Footage — MISSING (use images)"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "watch",
+    "title": "Watch it",
+    "duration_s": 75,
+    "narration": [
+     "Dancers stand side-by-side in a line or open circle with their hands on their neighbors' shoulders.",
+     "The dance is characterized by synchronized footwork that must strictly match the musical phrase, usually eight measures long.",
+     "While there is no fixed sequence, dancers use a repertoire of standard figures and variations.",
+     "Watch for Shoulder Tap."
+    ],
+    "on_screen": [
+     "Hero video full screen, 30–45 s (ay8fUVpLyEk)",
+     "Captions name each signature move as it appears",
+     "Formation: Short line or open circle; can be performed stationary or moving along a circular path"
+    ],
+    "music": "diegetic (the video's own sound), underscore under narration"
+   },
+   {
+    "code": "music",
+    "title": "Listen",
+    "duration_s": 70,
+    "narration": [
+     "The music is traditionally associated with Rebetiko ensembles, featuring the bouzouki as a primary instrument.",
+     "The slow Hasapiko (Varys) generally employs a 4/4 meter, while the fast version (Grigoro or Hasaposerviko) uses a 2/4 meter.",
+     "Listen for the Bouzouki.",
+     "The pulse is 4/4 or 2/4.",
+     "The music is characterized by the sharp, metallic pluck of the bouzouki. It begins with a slow, heavy 4/4 rhythm that emphasizes deliberate movement, often transitioning into a rapid, driving 2/4 Balkan-influenced beat."
+    ],
+    "on_screen": [
+     "Instrument names on screen as each is mentioned",
+     "Listen later: Zorba's Dance — Mikis Theodorakis",
+     "Waveform or rhythm-pattern graphic: 8-measure phrases, occasionally 6-measure phrases"
+    ],
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "tempo"
+    ]
+   },
+   {
+    "code": "costume",
+    "title": "The costume and the setting",
+    "duration_s": 60,
+    "narration": [
+     "Historically performed at guild festivals in Constantinople, the dance transitioned to urban taverns and ports where it was often danced by sailors (Naftiko).",
+     "In modern settings, it is performed at social gatherings, festivals, and tourist folk evenings.",
+     "There is no single specific costume, though it is often associated with the urban attire of the Rebetiko era or traditional island dress depending on the regional variant."
+    ],
+    "on_screen": [
+     "Images — MISSING",
+     "Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'"
+    ],
+    "music": "underscore",
+    "needs": [
+     "images"
+    ]
+   },
+   {
+    "code": "people",
+    "title": "The people",
+    "duration_s": 60,
+    "narration": [
+     "Anthony Quinn is the most internationally recognized figure associated with the dance's legacy; his performance in the 1964 film 'Zorba the Greek' popularized a simplified version of Hasapiko known as Sirtaki.",
+     "The music for this iconic cinematic moment was composed by Mikis Theodorakis.",
+     "Variants include the 'Naftiko' (sailor's dance) popular in ports, and the 'Koulouriotiko' from the island of Salamis.",
+     "The Hasapiko is a direct descendant of Byzantine military and guild dances. it is the parent dance of the modern Sirtaki."
+    ],
+    "on_screen": [
+     "Names on screen as they are spoken",
+     "Variant names as a small list"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "family",
+    "title": "Family tree",
+    "duration_s": 40,
+    "narration": [
+     "Hasapiko is parent of Sirtaki: Hasapiko provided the structural basis and steps for the choreographed Sirtaki.",
+     "Hasapiko is variant of Hasaposerviko: The fast version of Hasapiko, influenced by Serbian and Balkan rhythms.",
+     "Hasapiko is sibling of Kasap Havasi: The Turkish version of the butcher's dance, sharing the same origin."
+    ],
+    "on_screen": [
+     "Graph: the connections with their relation labels"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "first_step",
+    "title": "Try one step",
+    "duration_s": 60,
+    "narration": [],
+    "on_screen": [
+     "Instructor, front view, slow",
+     "Count on screen"
+    ],
+    "music": "lesson_slow",
+    "needs": [
+     "teaching steps"
+    ]
+   },
+   {
+    "code": "close",
+    "title": "Until next time",
+    "duration_s": 25,
+    "narration": [
+     "From the secret sword-mimes of Byzantine guilds to the global stage of Zorba the Greek, discover the disciplined soul of the Hasapiko.",
+     "Sources: 4 references are listed with the profile."
+    ],
+    "on_screen": [
+     "Credits: sources, image and footage licences, music provenance"
+    ],
+    "music": "theme (20 s)"
+   }
+  ],
+  "runtime_s": 555
+ },
+ "chapters": [
+  {
+   "chapter": 1,
+   "title": "First steps",
+   "goal": "the first steps of Hasapiko",
+   "level": null,
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 1 — First steps. Today: the first steps of Hasapiko.",
+      "Level: beginner. Difficulty of the dance overall: intermediate."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Upright, disciplined, with deep concentration",
+      "Hands placed on the shoulders of neighboring dancers"
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2-3-4-5-6-7-8-9. The meter is 4/4 or 2/4.",
+      "Rhythm pattern: 8-measure phrases, occasionally 6-measure phrases.",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Footwork from the sources: Synchronized steps that must match the 8-bar musical phrase; variations are improvised"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); three repetitions",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-4-5-6-7-8-9",
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-4-5-6-7-8-9",
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Breaking synchronization with the musical phrase or the rest of the line",
+      "Teachers of this dance warn against: don't grab them here, grab them closer to their neck"
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction"
+     ],
+     "music": "silence",
+     "options": [],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2-3-4-5-6-7-8-9.",
+      "Full tempo, the whole sequence, twice."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: the first steps of Hasapiko.",
+      "Originally a guild ritual and a display of martial skill, the Hasapiko evolved into a social dance representing camaraderie and collective discipline.",
+      "Next: Chapter 2."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "title": "Building the dance",
+   "goal": "the building the dance of Hasapiko",
+   "level": null,
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 2 — Building the dance. Today: the building the dance of Hasapiko.",
+      "Level: intermediate. Difficulty of the dance overall: intermediate."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Upright, disciplined, with deep concentration",
+      "Hands placed on the shoulders of neighboring dancers"
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2-3-4-5-6-7-8-9. The meter is 4/4 or 2/4.",
+      "Rhythm pattern: 8-measure phrases, occasionally 6-measure phrases.",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); three repetitions",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-4-5-6-7-8-9",
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Shoulder Tap: A tactile signal used by dancers to communicate the order of improvised variations."
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-4-5-6-7-8-9",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Breaking synchronization with the musical phrase or the rest of the line",
+      "Teachers of this dance warn against: don't grab them here, grab them closer to their neck"
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction"
+     ],
+     "music": "silence",
+     "options": [],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2-3-4-5-6-7-8-9.",
+      "Full tempo, the whole sequence, twice. Formation: Short line or open circle; can be performed stationary or moving along a circular path"
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: the building the dance of Hasapiko.",
+      "Anthony Quinn is the most internationally recognized figure associated with the dance's legacy; his performance in the 1964 film 'Zorba the Greek' popularized a simplified version of Hasapiko known as Sirtaki.",
+      "Next: Chapter 3."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "title": "Dancing it fully",
+   "goal": "the dancing it fully of Hasapiko",
+   "level": null,
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 3 — Dancing it fully. Today: the dancing it fully of Hasapiko.",
+      "Level: advanced. Difficulty of the dance overall: intermediate."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Upright, disciplined, with deep concentration",
+      "Hands placed on the shoulders of neighboring dancers"
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2-3-4-5-6-7-8-9. The meter is 4/4 or 2/4.",
+      "Rhythm pattern: 8-measure phrases, occasionally 6-measure phrases.",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); three repetitions",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-4-5-6-7-8-9",
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Shoulder Tap: A tactile signal used by dancers to communicate the order of improvised variations."
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-4-5-6-7-8-9",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Breaking synchronization with the musical phrase or the rest of the line",
+      "Teachers of this dance warn against: don't grab them here, grab them closer to their neck"
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction"
+     ],
+     "music": "silence",
+     "options": [],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2-3-4-5-6-7-8-9.",
+      "Full tempo, the whole sequence, twice. Formation: Short line or open circle; can be performed stationary or moving along a circular path"
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: the dancing it fully of Hasapiko.",
+      "The Hasapiko is a direct descendant of Byzantine military and guild dances. it is the parent dance of the modern Sirtaki.",
+      "You know the dance. Go and dance it with people."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  }
+ ],
+ "music_brief": {
+  "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
+  "rights_status": "not_assessed",
+  "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
+  "tempo_bpm": null,
+  "meter": "4/4 or 2/4",
+  "rhythm_pattern": "8-measure phrases, occasionally 6-measure phrases",
+  "instruments": [
+   "Bouzouki"
+  ],
+  "vocal_style": null,
+  "musical_form": null,
+  "mood": [
+   "heavy",
+   "concentrated",
+   "energetic",
+   "disciplined"
+  ],
+  "sound_description": "The music is characterized by the sharp, metallic pluck of the bouzouki. It begins with a slow, heavy 4/4 rhythm that emphasizes deliberate movement, often transitioning into a rapid, driving 2/4 Balkan-influenced beat.",
+  "listen_before_composing": [
+   "Zorba's Dance — Mikis Theodorakis"
+  ],
+  "prompt": "Original instrumental composition in the musical world of Hasapiko (Greece). Meter 4/4 or 2/4. Rhythm pattern: 8-measure phrases, occasionally 6-measure phrases. Instruments: Bouzouki. Mood: heavy, concentrated, energetic, disciplined. It should sound like this: The music is characterized by the sharp, metallic pluck of the bouzouki. It begins with a slow, heavy 4/4 rhythm that emphasizes deliberate movement, often transitioning into a rapid, driving 2/4 Balkan-influenced beat. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "tracks": [
+   {
+    "id": "theme",
+    "use": "cold open and closing",
+    "length_s": 30
+   },
+   {
+    "id": "underscore",
+    "use": "narration bed, low dynamics",
+    "length_s": 180
+   },
+   {
+    "id": "lesson_slow",
+    "use": "chapters: step practice",
+    "length_s": 240,
+    "tempo_bpm": null
+   },
+   {
+    "id": "lesson_full",
+    "use": "chapters: dance it to the music",
+    "length_s": 240,
+    "tempo_bpm": null
+   }
+  ],
+  "rules": [
+   "Original composition only — no sampling, no melody of any existing recording, no lyrics from any song.",
+   "Traditional public-domain tunes may be used only when the profile names them and a public-domain source is on file; otherwise compose new material in the idiom.",
+   "Keep the proportions true: the meter, the tempo range and the instrument roles the sources describe.",
+   "Label every generated track with the tool, the date and this brief, so provenance is always clear."
+  ]
+ },
+ "visual_brief": {
+  "hero_video": {
+   "youtube_id": "ay8fUVpLyEk",
+   "checked_by_vision_model": true,
+   "title": null
+  },
+  "wardrobe": {
+   "policy": "neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred",
+   "dress_the_narrator": false,
+   "restricted_attire": true,
+   "from_sources": "Historically performed at guild festivals in Constantinople, the dance transitioned to urban taverns and ports where it was often danced by sailors (Naftiko). In modern settings, it is performed at social gatherings, festivals, and tourist folk evenings. There is no single specific costume, though it is often associated with the urban attire of the Rebetiko era or traditional island dress depending on the regional variant.",
+   "reference_images": [],
+   "care": [
+    "every element traceable to the costume notes or a licensed image; nothing added for effect",
+    "no caricature, no exaggeration, no mixing of regions or eras",
+    "a culture bearer reviews the wardrobe before production; the review is recorded in the pack",
+    "credits name the tradition and the sources of the reconstruction"
+   ]
+  },
+  "images": [],
+  "footage": [],
+  "motifs": [
+   "Hands on shoulders",
+   "The bouzouki strings",
+   "Synchronized feet hitting the floor",
+   "The contrast between slow and fast motion"
+  ],
+  "costume_notes": "Historically performed at guild festivals in Constantinople, the dance transitioned to urban taverns and ports where it was often danced by sailors (Naftiko). In modern settings, it is performed at social gatherings, festivals, and tourist folk evenings. There is no single specific costume, though it is often associated with the urban attire of the Rebetiko era or traditional island dress depending on the regional variant.",
+  "setting_notes": "Originally a guild ritual and a display of martial skill, the Hasapiko evolved into a social dance representing camaraderie and collective discipline. The 'heavy' version is noted for its requirement of deep concentration. It serves as a bridge between Byzantine history and modern Greek identity, particularly through its evolution into the globally recognized Sirtaki.",
+  "map": {
+   "country": "Greece",
+   "region": "Europe",
+   "coords": null
+  },
+  "generation_rules": [
+   "Generated imagery reconstructs costume and setting ONLY from the costume notes above and the licensed images; it is labelled 'reconstruction' on screen.",
+   "No likeness of a real, named person. No sacred objects or ceremonies beyond what the sources describe.",
+   "Licensed images and footage are shown with their attribution and licence text."
+  ]
+ },
+ "teaching_formula": {
+  "basis": "this dance",
+  "source": "1 tutorial(s) of this dance studied",
+  "videos_studied": 1,
+  "counting": "1-2-3-4-5-6-7-8-9",
+  "counting_basis": "studied dance-specific tutorial",
+  "demonstration": [
+   "views used by most teachers: front, back",
+   "tempo progression: slow → half → full"
+  ],
+  "cues": [
+   "and one two three four",
+   "start from the top",
+   "let's wrap it up"
+  ],
+  "common_mistakes": [
+   "don't grab them here, grab them closer to their neck"
+  ],
+  "segment_order": [
+   "intro",
+   "context",
+   "breakdown"
+  ],
+  "steps_as_taught": [
+   {
+    "name": "Hasapiko Vathi",
+    "counts": "1 to 11",
+    "description": "Traditional line dance steps including forward movement, kicks, sweeps, and rocks."
+   }
+  ]
+ },
+ "gaps": [
+  "tempo (bpm)",
+  "a verified recording to listen to",
+  "licensed images (3 needed)",
+  "licensed reference footage",
+  "teaching steps written out"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Hasapiko",
+  "https://www.wikidata.org/wiki/Q303377",
+  "https://es.wikipedia.org/wiki/Hasapiko",
+  "https://de.wikipedia.org/wiki/Chasapiko"
+ ],
+ "claims_verified": 7,
+ "claims": 7,
+ "polished": false,
+ "input_fingerprint": "64dd527071eb441a9bc732927eb06133664f58dd3e4c889e11cd1ff8c4cdf466",
+ "hero_checked": "pass"
+}

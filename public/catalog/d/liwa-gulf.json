@@ -187,32 +187,12 @@
  },
  "readiness": {
   "standard": "AR-2",
-  "have": 5,
+  "have": 10,
   "of": 15,
   "missing": [
    {
-    "key": "story",
-    "label": "origins, meaning and occasions, dress and setting — written from sources"
-   },
-   {
     "key": "footwork_counts",
     "label": "the steps with their counts"
-   },
-   {
-    "key": "posture",
-    "label": "posture"
-   },
-   {
-    "key": "arms",
-    "label": "arms and hands"
-   },
-   {
-    "key": "signature_moves",
-    "label": "two or more signature moves"
-   },
-   {
-    "key": "rhythm",
-    "label": "tempo, meter or the teacher's count"
    },
    {
     "key": "lesson_plan",
@@ -230,8 +210,65 @@
     "key": "picture",
     "label": "a licensed picture or licensed footage"
    }
-  ]
+  ],
+  "via": {
+   "posture": "performance",
+   "arms": "performance",
+   "signature_moves": "performance",
+   "rhythm": "performance"
+  }
  },
+ "performances": [
+  {
+   "youtube_id": "3m-UN2KQdmI",
+   "url": "https://www.youtube.com/watch?v=3m-UN2KQdmI",
+   "analysed_on": "2026-12-26",
+   "observation": {
+    "setting": "outdoor public plaza at night, surrounded by spectators and modern buildings",
+    "dancers": "group of adult men",
+    "formation_and_space": "circle formation moving counter-clockwise around musicians in the center",
+    "posture": "upright torso, slight knee bend, relaxed weight",
+    "footwork": "steady walking or light stepping forward on the beat, circling counter-clockwise",
+    "arms_and_hands": "arms swing loosely at sides or one hand gestures outward; musicians play drums and wind instruments",
+    "hips_and_torso": "minimal torso movement, slight swaying accompanying the step",
+    "partnering": "none",
+    "levels_jumps_turns": "none visible; upright level throughout",
+    "costume_and_props": "traditional kandura robes and head coverings",
+    "cannot_infer": "exact percussion instrument names beyond general drums and wind instrument; exact footwork details obscured by long robes",
+    "music_heard": {
+     "instruments": [
+      "drums",
+      "wind instrument"
+     ],
+     "vocals": "chorus",
+     "tempo_feel": "moderate",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 4,
+      "end_s": 15,
+      "what": "men walking in a circular line around seated and standing musicians playing drums"
+     },
+     {
+      "start_s": 140,
+      "end_s": 155,
+      "what": "musicians playing wind instruments while dancers circle around them"
+     },
+     {
+      "start_s": 220,
+      "end_s": 230,
+      "what": "close-up of footwork showing steady stepping on the paved ground"
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
@@ -241,6 +278,6 @@
   "polished": false,
   "file": "episodes/liwa-gulf.json"
  },
- "fingerprint": "2b73adc23f107480",
+ "fingerprint": "6d6a99985592a4e5",
  "updated": "2026-12-26"
 }

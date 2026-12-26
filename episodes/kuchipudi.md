@@ -78,7 +78,7 @@ MUSIC: underscore
 ### 9. Try one step (60 s) · `first_step`
 NARRATION: Before we go, one step. Katteranatu
 NARRATION: Kuppi Adugu
-NARRATION: Count it: .
+NARRATION: Count it: sam-digi-digi-tai / tata-hast-tah-tai.
 NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
@@ -106,7 +106,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: .
+NARRATION: Count: sam-digi-digi-tai / tata-hast-tah-tai.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
 ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
@@ -120,12 +120,14 @@ NARRATION: Footwork from the sources: Extensive stage movements and exacting foo
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
+COUNTS: sam-digi-digi-tai / tata-hast-tah-tai · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Ontaduvu
 NARRATION: Step 4: Jaraduvu
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
+COUNTS: sam-digi-digi-tai / tata-hast-tah-tai · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -141,7 +143,7 @@ MUSIC: silence
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: .
+NARRATION: Count-in: sam-digi-digi-tai / tata-hast-tah-tai.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -171,7 +173,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: .
+NARRATION: Count: sam-digi-digi-tai / tata-hast-tah-tai.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
 ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
@@ -183,6 +185,7 @@ NARRATION: Step 1: Pakkanatu
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
+COUNTS: sam-digi-digi-tai / tata-hast-tah-tai · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Tarangam: Dancing on the raised edges of a brass plate while balancing objects such as a water pot on the head or oil lamps in the hands
@@ -190,6 +193,7 @@ NARRATION: Daravu: An introductory song-and-dance composition where a character 
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
+COUNTS: sam-digi-digi-tai / tata-hast-tah-tai · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -205,7 +209,7 @@ MUSIC: silence
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: .
+NARRATION: Count-in: sam-digi-digi-tai / tata-hast-tah-tai.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Dynamic stage navigation ranging from solo presentations to large synchronized group formations
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -235,7 +239,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: .
+NARRATION: Count: sam-digi-digi-tai / tata-hast-tah-tai.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
 ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
@@ -248,6 +252,7 @@ NARRATION: Step 2: Pakkanatu
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
+COUNTS: sam-digi-digi-tai / tata-hast-tah-tai · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Tarangam: Dancing on the raised edges of a brass plate while balancing objects such as a water pot on the head or oil lamps in the hands
@@ -255,6 +260,7 @@ NARRATION: Daravu: An introductory song-and-dance composition where a character 
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
+COUNTS: sam-digi-digi-tai / tata-hast-tah-tai · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -270,7 +276,7 @@ MUSIC: silence
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: .
+NARRATION: Count-in: sam-digi-digi-tai / tata-hast-tah-tai.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Dynamic stage navigation ranging from solo presentations to large synchronized group formations
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -309,7 +315,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Basis: family. no lesson of this dance has been studied; what the studied teachers of its family (classical-court) do stands in pedagogy/teaching_patterns.json (by_family) and is not copied here
-Counting: 
+Basis: this dance. 1 tutorial(s) of this dance studied · videos studied: 1
+Counting: sam-digi-digi-tai / tata-hast-tah-tai
+Demonstration: views used by most teachers: front; tempo progression: full
+Cues: sam digi digi tai
 
 Sources (7): https://en.wikipedia.org/wiki/Kuchipudi; https://www.wikidata.org/wiki/Q1145471; https://es.wikipedia.org/wiki/Kuchipudi; https://fr.wikipedia.org/wiki/Kuchipudi; https://pt.wikipedia.org/wiki/Kuchipudi; https://de.wikipedia.org/wiki/Kuchipudi; https://archive.org/details/kuchipudidance00cent

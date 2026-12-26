@@ -1,0 +1,142 @@
+{
+ "slug": "porro",
+ "version": 4,
+ "fingerprint": "77a505574d01e7db",
+ "asked_at": "2026-12-26T17:46:39Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Porro",
+   "kind": "encyclopedia",
+   "chars": 2654
+  },
+  {
+   "url": "https://es.wikipedia.org/wiki/Porro_(música)",
+   "kind": "encyclopedia",
+   "chars": 8000
+  },
+  {
+   "url": "https://fr.wikipedia.org/wiki/Porro_(musique)",
+   "kind": "encyclopedia",
+   "chars": 2605
+  },
+  {
+   "url": "https://doi.org/10.18294/pm.2026.6242",
+   "kind": "study",
+   "chars": 1102,
+   "index": "doaj",
+   "title": "Subjective Well-Being and Human Development in Adults Who Dance in Medellín"
+  },
+  {
+   "url": "https://doi.org/10.36253/techne-10977",
+   "kind": "study",
+   "chars": 3000,
+   "index": "doaj",
+   "title": "Architecture between heteronomy and self-generation"
+  },
+  {
+   "url": "https://doi.org/10.21932/epistemus.5.3762.1",
+   "kind": "study",
+   "chars": 763,
+   "index": "doaj",
+   "title": "Una Primera Mirada hacia el Porro Marcado en la Ciudad de Medellín"
+  },
+  {
+   "url": "https://doi.org/10.21932/epistemus.5.3751.1",
+   "kind": "study",
+   "chars": 1389,
+   "index": "doaj",
+   "title": "Estado actual del Porro Marcado en Medellín"
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of another dance",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "Porro is a musical style and dance from the Caribbean region of Colombia, specifically Córdoba, Sucre, and Bolívar.",
+   "stands_on": "https://en.wikipedia.org/wiki/Porro",
+   "said_too": [
+    {
+     "source": "https://fr.wikipedia.org/wiki/Porro_(musique)",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Le porro est un rythme musical et un genre de danse de la région Caraïbe colombienne, traditionnel dans les départements de Córdoba, Sucre et Bolívar."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "The music is performed in a 2/2 time signature, also known as compás partido.",
+   "stands_on": "https://es.wikipedia.org/wiki/Porro_(música)",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The 'palitiao' style is named for the technique of striking the rim of the bass drum.",
+   "stands_on": "https://en.wikipedia.org/wiki/Porro",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Porro evolved from the encounter between indigenous gaita groups and European brass instruments.",
+   "stands_on": "https://es.wikipedia.org/wiki/Porro_(música)",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The dance involves circular movements that repeat without a fixed choreography.",
+   "stands_on": "https://fr.wikipedia.org/wiki/Porro_(musique)",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Lucho Bermúdez is credited with popularizing the genre in an orchestral format.",
+   "stands_on": "https://es.wikipedia.org/wiki/Porro_(música)",
+   "said_too": [],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 6,
+  "names_nothing": 0,
+  "from_its_own_source": 3,
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 4,
+  "same": 1,
+  "otherwise": 0,
+  "part": 2,
+  "no": 0,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [
+  {
+   "statement": 0,
+   "source": "https://es.wikipedia.org/wiki/Porro_(música)",
+   "quote": "El porro es un ritmo musical de la Región Caribe colombiana, tradicional de los departamentos de Córdoba, Sucre y Bolívar",
+   "why": "part"
+  },
+  {
+   "statement": 1,
+   "source": "https://fr.wikipedia.org/wiki/Porro_(musique)",
+   "quote": "Il est joué en signature temporelle  ou, comme il est populairement connu en Amérique, compás partido.",
+   "why": "part"
+  }
+ ],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 4,
+  "hal": 0,
+  "eric": 0
+ }
+}

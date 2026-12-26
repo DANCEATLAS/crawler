@@ -174,5 +174,81 @@
   ],
   "distinctive_method": "The teacher uses the metaphor of 'snake work' to describe the fluid, continuous motion of the dance."
  },
- "attempts": 1
+ "attempts": 1,
+ "steps_study": {
+  "version": 3,
+  "asked_at": "2026-12-26T16:58:05Z",
+  "window": {
+   "start_s": 7,
+   "end_s": 487,
+   "resolution": "low"
+  },
+  "human_verified": false,
+  "readings": [
+   {
+    "teaches_steps": false,
+    "counts_aloud": false,
+    "counting": "",
+    "steps": [
+     {
+      "t": "0:51",
+      "name": "Mopacho upper body snake",
+      "counts": "",
+      "feet": "Feet stay in place, knees slightly bent",
+      "body": "Upper body leans across to one side and straightens up"
+     },
+     {
+      "t": "1:47",
+      "name": "Mopacho step and lean",
+      "counts": "",
+      "feet": "Lean to one side, then step with the opposite foot",
+      "body": "Upper body leans across and straightens up on the step"
+     },
+     {
+      "t": "2:44",
+      "name": "Mopacho step with arms",
+      "counts": "",
+      "feet": "Lean and step from side to side",
+      "body": "Opposite arm moves across the chest to emphasize the step"
+     }
+    ],
+    "pattern": "Lean and step alternating sides, combining upper body sway and arm movements.",
+    "cannot_tell": "",
+    "model": "gemini-3.5-flash-lite"
+   },
+   {
+    "teaches_steps": true,
+    "counts_aloud": false,
+    "counting": "",
+    "steps": [
+     {
+      "t": "0:50",
+      "name": "Upper body lean",
+      "counts": "",
+      "feet": "Feet stay in place, shoulder-width apart.",
+      "body": "Lean the upper body to one side, then return to a slightly off-center upright position."
+     },
+     {
+      "t": "1:40",
+      "name": "Step",
+      "counts": "",
+      "feet": "Step with the foot furthest from the direction of the lean.",
+      "body": "As the foot steps, the body straightens up."
+     },
+     {
+      "t": "2:40",
+      "name": "Arm movement",
+      "counts": "",
+      "feet": "Continue the step pattern.",
+      "body": "The arm on the side of the step moves across the chest, while the other arm blocks it."
+     }
+    ],
+    "pattern": "The dance consists of a repeating pattern of leaning to one side, stepping with the opposite foot while straightening the body, and using the arms to emphasize the movement.",
+    "cannot_tell": "The video does not provide specific counts or a rhythm for the steps.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "status": "no_counts",
+  "likeness": 0.0
+ }
 }

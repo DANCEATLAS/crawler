@@ -1,0 +1,71 @@
+{
+ "youtube_id": "8uAHOqYiE7g",
+ "slug": "mirzayi",
+ "dance": "Mirzayi",
+ "kind": "performance",
+ "analysed_at": "2026-12-26T17:07:05Z",
+ "url": "https://www.youtube.com/watch?v=8uAHOqYiE7g",
+ "identity_card": false,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 300,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "observation": {
+  "setting": "outdoor paved terrace with balustrade against a backdrop of trees and a building exterior",
+  "dancers": "one female solo dancer",
+  "formation_and_space": "solo dancer moving within a confined paved terrace space, turning and traveling in small circles and lines",
+  "posture": "upright torso, soft knees, weight shifting smoothly",
+  "footwork": "gliding steps, small shuffling steps on the beat, cannot clearly see exact heel-toe weight transfers due to long skirt and low frame rate",
+  "arms_and_hands": "arms held open and gracefully curved at shoulder or high level, wrists moving fluidly, hands holding small red fabric props",
+  "hips_and_torso": "minimal hip movement, torso remains upright with gentle upper body bends",
+  "partnering": "none",
+  "levels_jumps_turns": "frequent spinning turns in place and traveling, kneeling on one knee briefly",
+  "costume_and_props": "white traditional long dress with gold trim, white vest, head covering with veil, holding small red handkerchiefs/props",
+  "cannot_infer": "exact footwork details and weight transfers are obscured by the long skirt and video framing",
+  "music_heard": {
+   "instruments": [
+    "accordion",
+    "percussion"
+   ],
+   "vocals": "none",
+   "tempo_feel": "moderate",
+   "meter_feel": "duple"
+  },
+  "signature_moments": [
+   {
+    "start_s": 15,
+    "end_s": 22,
+    "what": "graceful spinning turn with arms held high and skirt flaring out"
+   },
+   {
+    "start_s": 145,
+    "end_s": 153,
+    "what": "dropping to one knee while keeping upper body and arms expressive"
+   },
+   {
+    "start_s": 202,
+    "end_s": 210,
+    "what": "fast continuous rotation with arms raised in a V shape"
+   }
+  ]
+ },
+ "verification": "model_candidate",
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-26T17:18:54Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "A solo female performance of the traditional Azerbaijani wedding dance Mirzayi.",
+    "why": "The video title explicitly names the dance, and the performance features traditional attire and movements consistent with the folk dance style described.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
+}

@@ -2864,10 +2864,10 @@
   "at": "2026-12-08T03:06:19Z"
  },
  "bird-dance": {
-  "qc_at": "2026-11-11T18:40:32Z",
-  "action": "inserted",
+  "qc_at": "2026-12-26T16:28:11Z",
+  "action": "patched",
   "gate": "publish",
-  "at": "2026-11-11T18:55:57Z"
+  "at": "2026-12-26T17:57:09Z"
  },
  "tondero-peru": {
   "qc_at": "2026-11-11T18:40:34Z",
@@ -3880,8 +3880,10 @@
   "at": "2026-11-17T21:50:52Z"
  },
  "avari": {
-  "qc_at": "2026-11-17T20:50:00Z",
-  "action": "skipped_reject"
+  "qc_at": "2026-12-26T16:28:15Z",
+  "action": "inserted",
+  "gate": "publish",
+  "at": "2026-12-26T17:57:11Z"
  },
  "drui": {
   "qc_at": "2026-11-17T20:50:07Z",
@@ -7716,10 +7718,10 @@
   "at": "2026-12-01T01:19:19Z"
  },
  "ballet": {
-  "qc_at": "2026-11-30T23:44:52Z",
-  "action": "inserted",
+  "qc_at": "2026-12-26T16:28:24Z",
+  "action": "patched",
   "gate": "publish",
-  "at": "2026-12-01T01:19:20Z"
+  "at": "2026-12-26T17:57:13Z"
  },
  "ballroom-dance": {
   "qc_at": "2026-11-30T23:44:56Z",
@@ -8108,10 +8110,10 @@
   "at": "2026-12-02T05:15:32Z"
  },
  "disco": {
-  "qc_at": "2026-12-02T04:23:23Z",
-  "action": "inserted",
-  "gate": "publish",
-  "at": "2026-12-02T05:15:33Z"
+  "qc_at": "2026-12-26T16:28:27Z",
+  "action": "patched",
+  "gate": "reject",
+  "at": "2026-12-26T17:57:13Z"
  },
  "aparima": {
   "qc_at": "2026-12-02T04:23:27Z",
@@ -8914,16 +8916,16 @@
   "action": "skipped_reject"
  },
  "akogo": {
-  "qc_at": "2026-12-04T19:33:19Z",
-  "action": "inserted",
-  "gate": "publish",
-  "at": "2026-12-04T21:15:13Z"
+  "qc_at": "2026-12-26T16:28:32Z",
+  "action": "patched",
+  "gate": "reject",
+  "at": "2026-12-26T17:57:14Z"
  },
  "amaggunju": {
-  "qc_at": "2026-12-04T19:33:21Z",
-  "action": "inserted",
+  "qc_at": "2026-12-26T16:28:36Z",
+  "action": "patched",
   "gate": "publish",
-  "at": "2026-12-04T21:15:14Z"
+  "at": "2026-12-26T17:57:15Z"
  },
  "american-rhythm": {
   "qc_at": "2026-12-04T19:33:33Z",
@@ -12946,10 +12948,10 @@
   "at": "2026-12-18T19:24:54Z"
  },
  "tamborito-panama": {
-  "qc_at": "2026-12-18T17:31:49Z",
+  "qc_at": "2026-12-26T16:28:46Z",
   "action": "patched",
   "gate": "publish",
-  "at": "2026-12-18T19:24:55Z"
+  "at": "2026-12-26T17:57:16Z"
  },
  "tarantella-italy": {
   "qc_at": "2026-12-18T17:31:53Z",
@@ -14134,10 +14136,10 @@
   "at": "2026-12-22T20:16:38Z"
  },
  "ballo-sardo": {
-  "qc_at": "2026-12-22T18:33:33Z",
+  "qc_at": "2026-12-26T16:28:48Z",
   "action": "patched",
-  "gate": "review",
-  "at": "2026-12-22T20:16:39Z"
+  "gate": "publish",
+  "at": "2026-12-26T17:57:17Z"
  },
  "purpuri": {
   "qc_at": "2026-12-23T03:52:05Z",
@@ -15026,10 +15028,10 @@
   "at": "2026-12-25T18:31:21Z"
  },
  "limbo": {
-  "qc_at": "2026-12-25T17:26:40Z",
+  "qc_at": "2026-12-26T16:28:48Z",
   "action": "patched",
   "gate": "publish",
-  "at": "2026-12-25T18:31:23Z"
+  "at": "2026-12-26T17:57:19Z"
  },
  "halay": {
   "qc_at": "2026-12-25T17:26:44Z",
@@ -15060,5 +15062,17 @@
   "action": "patched",
   "gate": "publish",
   "at": "2026-12-25T18:31:29Z"
+ },
+ "kalamatianos": {
+  "qc_at": "2026-12-26T16:28:19Z",
+  "action": "patched",
+  "gate": "publish",
+  "at": "2026-12-26T17:57:20Z"
+ },
+ "hasapiko": {
+  "qc_at": "2026-12-26T16:28:40Z",
+  "action": "patched",
+  "gate": "publish",
+  "at": "2026-12-26T17:57:21Z"
  }
 }

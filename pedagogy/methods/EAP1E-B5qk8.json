@@ -6,9 +6,9 @@
  "teacher": "Line Dance with Coral",
  "teacher_key": "line-dance-with-coral",
  "teacher_score": 79.2,
- "analysed_at": "2026-11-25T21:09:52Z",
+ "analysed_at": "2026-12-26T16:34:10Z",
  "url": "https://www.youtube.com/watch?v=EAP1E-B5qk8",
- "comments_read": 60,
+ "comments_read": 0,
  "schema": 3,
  "window": {
   "start_s": 0,
@@ -17,8 +17,8 @@
   "human_verified": false
  },
  "method": {
-  "teacher_system": "The teacher breaks the dance into small, manageable chunks, demonstrating each one clearly from a back view. She then combines these chunks into a sequence, repeating the full routine multiple times to ensure the learner can follow along. Finally, she performs the dance to music to demonstrate the full flow.",
-  "signature": "The teacher uses a back view throughout the entire lesson, allowing learners to copy her movements directly without needing to mentally mirror them.",
+  "teacher_system": "The teacher breaks the dance into small, manageable chunks, starting with the basic footwork. She demonstrates each segment clearly, provides the counts, and then combines the segments into a full sequence. She encourages the learner to practice each part repeatedly before moving on to the next.",
+  "signature": "The teacher uses a 'fan' motion with the foot as a foundational movement for the dance.",
   "screen": {
    "views": [
     "back",
@@ -30,45 +30,55 @@
   "practices": [
    {
     "tag": "chunking",
-    "t": "0:56",
-    "what": "The teacher breaks down the initial fan motion with the right foot, explaining the out-in-out-in pattern."
+    "t": "0:55",
+    "what": "The teacher breaks down the first segment, a fan motion with the right foot, and provides the counts."
    },
    {
     "tag": "chunking",
     "t": "1:14",
-    "what": "The teacher introduces the heel and toe taps, breaking them down into forward and backward movements."
+    "what": "The teacher introduces the next segment, two heel touches forward and two toe touches backward."
+   },
+   {
+    "tag": "chunking",
+    "t": "1:22",
+    "what": "The teacher combines the previous steps into a sequence of alternating heel and toe touches."
    },
    {
     "tag": "chunking",
     "t": "2:02",
-    "what": "The teacher teaches the step-kick and step-touch sequence, repeating it twice."
+    "what": "The teacher introduces a step-kick-step-touch sequence."
    },
    {
     "tag": "chunking",
     "t": "2:45",
-    "what": "The teacher explains the grapevine step, breaking it down into a side-behind-side-touch pattern."
+    "what": "The teacher explains and demonstrates the 'grapevine' step."
    },
    {
-    "tag": "repetition",
-    "t": "4:08",
-    "what": "The teacher leads a full run-through of the entire dance sequence from the beginning."
+    "tag": "chunking",
+    "t": "3:20",
+    "what": "The teacher adds a quarter turn to the grapevine step."
+   },
+   {
+    "tag": "chunking",
+    "t": "3:52",
+    "what": "The teacher introduces a final step-touch-step-back sequence, offering a hopping variation for those who want it."
    }
   ],
   "adaptations": [
    {
     "t": "4:00",
-    "difficulty": "The hop step might be too challenging for some.",
-    "adjustment": "The teacher offers a simpler step-out and step-back alternative.",
-    "kind": "easier"
+    "difficulty": "The step-touch-step-back sequence might feel too simple for some.",
+    "adjustment": "The teacher offers a hopping variation for those who want to make it more energetic.",
+    "kind": "harder"
    }
   ],
   "entry_points": [
-   "watch_first"
+   "feet_first"
   ],
   "pace": {
    "talk_vs_move": "balanced",
-   "seconds_before_first_movement": 44,
-   "pieces_taught": 4
+   "seconds_before_first_movement": 46,
+   "pieces_taught": 5
   },
   "mentor": {
    "voice": [
@@ -89,7 +99,7 @@
     {
      "t": "2:18",
      "feeling": "overwhelmed",
-     "response": "The teacher acknowledges that the steps can be confusing and suggests repeating the sequence multiple times."
+     "response": "The teacher acknowledges that the sequence can be confusing and encourages repetition to master it."
     },
     {
      "t": "2:18",
@@ -138,49 +148,16 @@
    "what_stays": "The teacher leaves the learner feeling capable and encouraged to practice, knowing the dance is simple and fun."
   },
   "learner_voice": {
-   "struggles": [
-    {
-     "theme": "Difficulty following instructors in live classes",
-     "tag": "other",
-     "count": 3
-    },
-    {
-     "theme": "Feeling embarrassed or self-conscious",
-     "tag": "other",
-     "count": 2
-    }
-   ],
-   "clicked": [
-    {
-     "theme": "The back view makes it easy to copy",
-     "tag": "mirror_view",
-     "count": 3
-    },
-    {
-     "theme": "Clear, step-by-step breakdown",
-     "tag": "chunking",
-     "count": 5
-    }
-   ],
+   "struggles": [],
+   "clicked": [],
    "requests": [],
-   "meant": [
-    {
-     "theme": "Helps with therapy and physical rehabilitation",
-     "tag": "other",
-     "count": 2
-    },
-    {
-     "theme": "Provides confidence to dance in public",
-     "tag": "other",
-     "count": 3
-    }
-   ]
+   "meant": []
   },
-  "limits": "The video does not provide on-screen text for counts or step names, relying entirely on verbal instruction."
+  "limits": "The video does not show the teacher's face while teaching the steps, as it focuses on the back view for easier copying. The video does not include any learner comments."
  },
  "kind": "lesson",
  "status": "ok",
- "attempts": 4,
+ "attempts": 5,
  "mentor_look": {
   "at": "2026-11-17T06:45:20Z",
   "attempts": 1,

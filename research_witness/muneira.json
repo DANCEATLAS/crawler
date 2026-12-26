@@ -1,0 +1,138 @@
+{
+ "slug": "muneira",
+ "version": 4,
+ "fingerprint": "6e875ba0b55a5e1b",
+ "asked_at": "2026-12-26T17:42:37Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Mui%C3%B1eira",
+   "kind": "encyclopedia",
+   "chars": 3869
+  },
+  {
+   "url": "https://es.wikipedia.org/wiki/Muñeira",
+   "kind": "encyclopedia",
+   "chars": 2489
+  },
+  {
+   "url": "https://fr.wikipedia.org/wiki/Muiñeira",
+   "kind": "encyclopedia",
+   "chars": 1068
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Muiñeira",
+   "kind": "encyclopedia",
+   "chars": 717
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of this dance with its year changed",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "The muiñeira is played in a fast and lively tempo, usually in 6/8 time.",
+   "stands_on": "https://en.wikipedia.org/wiki/Muiñeira",
+   "said_too": [
+    {
+     "source": "https://es.wikipedia.org/wiki/Muñeira",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Musicalmente se caracteriza por su compás de 6/8, de ritmo vivo y marcado"
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "The literal meaning of muiñeira refers to a millstone and the mill landlady or miller's wife.",
+   "stands_on": "https://en.wikipedia.org/wiki/Muiñeira",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Dancers frequently arrange into circular patterns or parallel sets of three and execute jumps synchronized to drums.",
+   "stands_on": "https://en.wikipedia.org/wiki/Muiñeira",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The term muiñeira derives from muíño, relating historically to gathering around watermills during milling.",
+   "stands_on": "https://es.wikipedia.org/wiki/Muñeira",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The oldest surviving musical notation of a muiñeira was composed in 1786 by Melchor López.",
+   "stands_on": "https://es.wikipedia.org/wiki/Muñeira",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Choreography alternates between puntos and paseos matched with musical coplas and vueltas.",
+   "stands_on": "https://es.wikipedia.org/wiki/Muñeira",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The aturuxo is a sharp, prolonged high-intensity vocal shout used in Galician dances to express joy and encouragement.",
+   "stands_on": "https://es.wikipedia.org/wiki/Muñeira",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The dance is performed with gaita, percussion, and sometimes scallop shells rubbed together.",
+   "stands_on": "https://fr.wikipedia.org/wiki/Muiñeira",
+   "said_too": [
+    {
+     "source": "https://es.wikipedia.org/wiki/Muñeira",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "La danza suele ejecutarse al son de la gaita gallega, acompañada por instrumentos de percusión tradicionales como el tambor, el bombo, la pandereta (pandeireta), el pandero (pandeiro), los ferriños, el charrasco y, ocasionalmente, las vieiras utilizadas como instrumento de percusión (cunchas)."
+    }
+   ],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 4,
+  "names_nothing": 0,
+  "from_its_own_source": 0,
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 5,
+  "same": 2,
+  "otherwise": 0,
+  "part": 1,
+  "no": 1,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [
+  {
+   "statement": 0,
+   "source": "https://fr.wikipedia.org/wiki/Muiñeira",
+   "quote": "Actuellement elle est surtout une danse instrumentale qui, comme la sardane, maintient un rythme 6/8",
+   "why": "part"
+  },
+  {
+   "statement": 2,
+   "source": "https://es.wikipedia.org/wiki/Muñeira",
+   "quote": "Tradicionalmente combina una parte coreográfica basada en puntos y paseos con una estructura musical formada por coplas y vueltas.",
+   "why": "no"
+  }
+ ],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 0,
+  "hal": 0,
+  "eric": 0
+ }
+}

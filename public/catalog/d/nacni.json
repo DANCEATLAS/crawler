@@ -180,32 +180,16 @@
  },
  "readiness": {
   "standard": "AR-2",
-  "have": 5,
+  "have": 9,
   "of": 15,
   "missing": [
-   {
-    "key": "story",
-    "label": "origins, meaning and occasions, dress and setting — written from sources"
-   },
    {
     "key": "footwork_counts",
     "label": "the steps with their counts"
    },
    {
-    "key": "posture",
-    "label": "posture"
-   },
-   {
-    "key": "arms",
-    "label": "arms and hands"
-   },
-   {
     "key": "signature_moves",
     "label": "two or more signature moves"
-   },
-   {
-    "key": "rhythm",
-    "label": "tempo, meter or the teacher's count"
    },
    {
     "key": "lesson_plan",
@@ -224,8 +208,48 @@
     "label": "a licensed picture or licensed footage"
    }
   ],
+  "via": {
+   "posture": "performance",
+   "arms": "performance",
+   "rhythm": "performance"
+  },
   "ritual_context": true
  },
+ "performances": [
+  {
+   "youtube_id": "0l9dBXTSQGE",
+   "url": "https://www.youtube.com/watch?v=0l9dBXTSQGE",
+   "analysed_on": "2026-12-26",
+   "observation": {
+    "setting": "A small, raised outdoor stage at night, decorated with fabric backdrops; a group of musicians sits on the floor to the side.",
+    "dancers": "One female dancer, solo.",
+    "formation_and_space": "The dancer moves across the stage, often circling or moving back and forth in front of the musicians.",
+    "posture": "Upright torso, knees slightly bent, weight shifts between feet.",
+    "footwork": "Rhythmic stepping, often involving small, quick steps and pivots, keeping time with the music; precise footwork is difficult to see due to the camera angle and distance.",
+    "arms_and_hands": "Arms are held at various levels, often with hands in expressive gestures; one hand frequently holds a microphone.",
+    "hips_and_torso": "Subtle hip sways and torso movements that follow the rhythm of the music.",
+    "partnering": "None.",
+    "levels_jumps_turns": "The dancer performs turns and pivots, maintaining a relatively low to moderate level.",
+    "costume_and_props": "A traditional sari, jewelry, and a microphone.",
+    "cannot_infer": "The low resolution and camera angle make it difficult to see the precise footwork and weight transfer.",
+    "music_heard": {
+     "instruments": [
+      "Drums",
+      "Cymbals",
+      "Wind instrument"
+     ],
+     "vocals": "Solo",
+     "tempo_feel": "moderate",
+     "meter_feel": "duple"
+    }
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
@@ -235,6 +259,6 @@
   "polished": false,
   "file": "episodes/nacni.json"
  },
- "fingerprint": "b2fb9633384c7b6d",
+ "fingerprint": "cf59fdeeb7a35c92",
  "updated": "2026-12-26"
 }

@@ -36,26 +36,13 @@
   "wikipedia_url": "https://en.wikipedia.org/wiki/Daggering",
   "wikidata_qid": "Q1157220",
   "unesco": false,
+  "hero_video_youtube_id": "jM7QZClxpqA",
   "video_stack": [
    {
-    "youtube_id": "a6kbG2Npppc",
+    "youtube_id": "jM7QZClxpqA",
     "role": "hero",
-    "title": "Jamaican Daggering Moves (pt. 1)",
-    "channel": "Afi laugh TV",
-    "hd": true
-   },
-   {
-    "youtube_id": "5mYrZ8-gUQI",
-    "role": "rendition",
-    "title": "JAMAICAN MAN TAKES DAGGERING DANCE TO NEW HEIGHTS BY DOING IT ON A MOVING BICYCLE: JAMAICA CARNIVAL",
-    "channel": "Tazmainian Devil",
-    "hd": true
-   },
-   {
-    "youtube_id": "OomQMSGelfg",
-    "role": "rendition",
-    "title": "In Jamaican we call that DAGGERING 😆 #LR360 #360dancehall #360",
-    "channel": "Dutch Rocka",
+    "title": "RDX - Daggering (Dance Video) #dance #vibes #happy #old dancehall #dancehall",
+    "channel": "Dramaboy MJ",
     "hd": true
    }
   ],
@@ -86,9 +73,10 @@
   ],
   "movie_ready": false,
   "tradition_status": "living",
+  "hero_source": "crawler:crowd_wisdom_confident",
   "hero_qc": {
-   "verdict": "fail",
-   "checked_at": "2026-12-21T21:11:08Z",
+   "verdict": "pass",
+   "checked_at": "2026-12-26T16:29:49Z",
    "soft_fail": [
     "not_vertical"
    ]
@@ -234,48 +222,16 @@
  },
  "readiness": {
   "standard": "AR-2",
-  "have": 3,
+  "have": 11,
   "of": 15,
   "missing": [
-   {
-    "key": "story",
-    "label": "origins, meaning and occasions, dress and setting — written from sources"
-   },
    {
     "key": "footwork_counts",
     "label": "the steps with their counts"
    },
    {
-    "key": "posture",
-    "label": "posture"
-   },
-   {
-    "key": "arms",
-    "label": "arms and hands"
-   },
-   {
-    "key": "formation",
-    "label": "formation and use of space"
-   },
-   {
-    "key": "signature_moves",
-    "label": "two or more signature moves"
-   },
-   {
-    "key": "rhythm",
-    "label": "tempo, meter or the teacher's count"
-   },
-   {
-    "key": "sound",
-    "label": "the instruments and what the music sounds like"
-   },
-   {
     "key": "lesson_plan",
     "label": "ordered basic steps or a lesson ladder"
-   },
-   {
-    "key": "hero_video",
-    "label": "a hero video that passed the vision check"
    },
    {
     "key": "study_video",
@@ -285,17 +241,71 @@
     "key": "picture",
     "label": "a licensed picture or licensed footage"
    }
-  ]
+  ],
+  "via": {
+   "posture": "performance",
+   "arms": "performance",
+   "formation": "performance",
+   "signature_moves": "performance",
+   "rhythm": "performance",
+   "sound": "performance"
+  }
  },
+ "performances": [
+  {
+   "youtube_id": "jM7QZClxpqA",
+   "url": "https://www.youtube.com/watch?v=jM7QZClxpqA",
+   "analysed_on": "2026-12-26",
+   "observation": {
+    "setting": "Indoors on a tiled floor in a room with a freezer and doorway visible in the background",
+    "dancers": "One male solo dancer",
+    "formation_and_space": "Solo stationary dancer staying in one spot",
+    "posture": "Torso upright with a slight forward lean, knees bent in a low stance, weight shifting dynamically between feet",
+    "footwork": "Bouncing, rapid stepping, sliding, and hopping on feet with quick weight changes keeping pace with the fast beat",
+    "arms_and_hands": "Arms held loosely near the sides, elbows bent, hands moving rhythmically with the upper body",
+    "hips_and_torso": "Rapid hip thrusts, pelvic isolations, and rhythmic bouncing of the torso",
+    "partnering": "None",
+    "levels_jumps_turns": "Low level with deep knee bends, small hops and jumping steps",
+    "costume_and_props": "White t-shirt, dark jeans, white belt, and white sneakers",
+    "cannot_infer": "Exact footwork subtleties due to low-resolution camera framing",
+    "music_heard": {
+     "instruments": [
+      "electronic drums",
+      "synth bass"
+     ],
+     "vocals": "chorus",
+     "tempo_feel": "fast",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 2,
+      "end_s": 15,
+      "what": "Low stance with rapid pelvic thrusts and bouncing footwork"
+     },
+     {
+      "start_s": 25,
+      "end_s": 38,
+      "what": "Fast rapid hopping and jumping steps while maintaining pelvic movement"
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
   "scenes": 37,
-  "gaps": 11,
+  "gaps": 10,
   "runtime_min": 50,
   "polished": false,
   "file": "episodes/daggering.json"
  },
- "fingerprint": "05c285589c1924de",
+ "fingerprint": "8cfa8884b598ae60",
  "updated": "2026-12-26"
 }

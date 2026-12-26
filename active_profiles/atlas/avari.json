@@ -1,0 +1,119 @@
+{
+  "candidate_material": {
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "not described in sources",
+      "difficulty": "intermediate",
+      "footwork": "not described in sources",
+      "formation_and_space": "not described in sources",
+      "hips_and_torso": "not described in sources",
+      "levels_and_jumps": "not described in sources",
+      "partnering": "not described in sources",
+      "posture": "not described in sources",
+      "signature_moves": [
+        {
+          "description": "A continuous progression where dancer movement speeds up across three musical sections.",
+          "name": "Three-part acceleration"
+        }
+      ],
+      "tempo_feel": "Starts slowly and accelerates continuously through three parts into a high-speed finish",
+      "what_to_avoid": "not described in sources"
+    },
+    "music_profile": {
+      "instruments": [],
+      "meter": "6/8 and 3/4 time signatures are common in Azerbaijani folk dances",
+      "mood_keywords": [
+        "lively",
+        "accelerating",
+        "energetic",
+        "dynamic"
+      ],
+      "musical_form": "Three-part accelerating structure",
+      "reference_recordings": [],
+      "rhythm_pattern": "Starts slow, gradually accelerates over three parts, ending in rapid Lezginka rhythm",
+      "sound_description": "The music opens at a slow tempo, building momentum steadily across three sections until it culminates in the fast, driving rhythm characteristic of Lezginka music.",
+      "tempo_bpm": "",
+      "vocal_style": "not described in sources"
+    },
+    "teaching": {
+      "basic_steps": [],
+      "formation": "not described in sources",
+      "level_notes": "Requires managing a gradual build in tempo, ending in fast Caucasian footwork.",
+      "rhythm": "Three-part acceleration transitioning into a rapid Lezginka rhythm."
+    }
+  },
+  "contract": "da_active_profile_v1",
+  "fingerprint": "2cc1de1d117a4c56c80a842bdfe003575c809341ce87c5b3b1da986b207d469b",
+  "gaps": {
+    "platform": [
+      "Validated voice/movement feedback and accessible controls",
+      "Human BDF consent/matching, moderation and measured session synchronization",
+      "Tested camera/split-screen delivery; AR remains an optional future adapter"
+    ],
+    "research": [
+      "movement: footwork, posture, formation_and_space, what_to_avoid",
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+    ],
+    "review": [
+      "practitioner: current human review with evidence and scope",
+      "teaching: current human review with evidence and scope",
+      "learner_outcomes: current human review with evidence and scope",
+      "language: current human review with evidence and scope",
+      "rights: current human review with evidence and scope",
+      "social_accessibility: current human review with evidence and scope",
+      "Declare languages, audiences, session modes and territories covered by review"
+    ],
+    "rights": [
+      "Two musically reviewed choices with composition AND recording rights for intended uses"
+    ],
+    "video": [
+      "Timestamped movement and teaching evidence with observation limits",
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: What specific footwork patterns and upper body postures distinguish the first slow section of Avari from its final Lezginka section? Evidence needed: Video recordings and movement notation of traditional Avari performances by Azerbaijani folk ensembles."
+    ]
+  },
+  "id": "atlas:avari",
+  "kind": "atlas",
+  "limitations": [
+    "Presence of data does not establish teaching accuracy or permission.",
+    "Video model observations are candidates, not motion capture or expert verification."
+  ],
+  "music_options": [],
+  "name": "Avari",
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "5c86a86d5da1ab56",
+      "next_evidence": "Video recordings and movement notation of traditional Avari performances by Azerbaijani folk ensembles.",
+      "question": "What specific footwork patterns and upper body postures distinguish the first slow section of Avari from its final Lezginka section?",
+      "source": "https://en.wikipedia.org/wiki/Azerbaijani_dances",
+      "status": "candidate_unreviewed",
+      "why_needed": "Movement profiles require detailed footwork and posture breakdown for interactive instruction."
+    }
+  ],
+  "research_file": "research_results/avari.json",
+  "runtime_active": false,
+  "scope": {
+    "audiences": [],
+    "languages": [
+      "unreviewed"
+    ],
+    "session_modes": []
+  },
+  "slug": "avari",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Azerbaijani_dances",
+    "https://www.wikidata.org/wiki/Q724234",
+    "https://es.wikipedia.org/wiki/Bailes_nacionales_de_Azerbaiyán",
+    "https://fr.wikipedia.org/wiki/Danses_azerbaïdjanaises",
+    "https://de.wikipedia.org/wiki/Aserbaidschanische_Volkstänze",
+    "https://it.wikipedia.org/wiki/Balli_tipici_dell'Azerbaigian"
+  ],
+  "state": "researching",
+  "video_evidence": []
+}

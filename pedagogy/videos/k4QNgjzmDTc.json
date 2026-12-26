@@ -147,5 +147,63 @@
   ],
   "distinctive_method": "The teacher emphasizes the importance of marking steps to manage movement on a crowded dance floor."
  },
- "attempts": 1
+ "attempts": 1,
+ "steps_study": {
+  "version": 3,
+  "asked_at": "2026-12-26T16:59:21Z",
+  "window": {
+   "start_s": 17,
+   "end_s": 497,
+   "resolution": "low"
+  },
+  "human_verified": false,
+  "readings": [
+   {
+    "teaches_steps": true,
+    "counts_aloud": true,
+    "counting": "1-2-3",
+    "steps": [
+     {
+      "t": "1:12",
+      "name": "basic step",
+      "counts": "1-2-3",
+      "feet": "left foot forward, right foot back, left foot forward",
+      "body": "traveling forward and backward"
+     },
+     {
+      "t": "1:29",
+      "name": "basic step with turn",
+      "counts": "1-2-3",
+      "feet": "left foot forward, right foot back",
+      "body": "turning a quarter turn"
+     },
+     {
+      "t": "2:10",
+      "name": "basic step reduced to two faces",
+      "counts": "1-2-3",
+      "feet": "left foot forward, right foot back",
+      "body": "turning"
+     },
+     {
+      "t": "3:37",
+      "name": "basic step in partner hold",
+      "counts": "1-2-3",
+      "feet": "leader: left foot forward, right foot back; follower: right foot back, left foot forward",
+      "body": "partner hold, rotating"
+     },
+     {
+      "t": "4:04",
+      "name": "basic step in partner hold with travel",
+      "counts": "1-2-3",
+      "feet": "leader: left foot forward, right foot back; follower: right foot back, left foot forward",
+      "body": "partner hold, rotating and traveling"
+     }
+    ],
+    "pattern": "The basic step is a 3-count pattern that can be performed in place, with turns, or while traveling.",
+    "cannot_tell": "The exact tempo of the music is not specified, and the feet are occasionally partially obscured by the dancers' loose-fitting trousers.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "status": "one_reading"
+ }
 }

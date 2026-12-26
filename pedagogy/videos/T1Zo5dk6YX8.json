@@ -1,0 +1,155 @@
+{
+ "youtube_id": "T1Zo5dk6YX8",
+ "slug": "bachatango",
+ "dance": "Bachatango",
+ "title": "Bachatango, line dance tutorial",
+ "channel": "Igor Terzic",
+ "viewer_ratio": 0.25,
+ "analysed_at": "2026-12-26T16:46:14Z",
+ "url": "https://www.youtube.com/watch?v=T1Zo5dk6YX8",
+ "evidence_version": 2,
+ "identity_card": true,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 480,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "extraction": {
+  "teacher_style": "The teacher demonstrates the steps clearly and silently, allowing the viewer to focus on the movement. He uses a direct, no-nonsense approach, focusing on the technical execution of the steps.",
+  "language": "Slovenian",
+  "level": "beginner",
+  "lesson_structure": [
+   {
+    "t": "0:07",
+    "segment": "full_demo",
+    "note": "The teacher performs the full routine from the back."
+   },
+   {
+    "t": "1:11",
+    "segment": "breakdown",
+    "note": "The teacher breaks down the routine into smaller, manageable segments, counting aloud."
+   },
+   {
+    "t": "1:24",
+    "segment": "breakdown",
+    "note": "The teacher repeats the previous segment, this time from a side view."
+   },
+   {
+    "t": "1:52",
+    "segment": "breakdown",
+    "note": "The teacher introduces a new, tango-inspired segment."
+   },
+   {
+    "t": "2:15",
+    "segment": "breakdown",
+    "note": "The teacher introduces the final, bachata-inspired segment."
+   }
+  ],
+  "counting_scheme": "1-2-3-4-5-6-7-8",
+  "cues": [
+   "Ponovimo isto",
+   "Sledi bachata del"
+  ],
+  "metaphors": [],
+  "demonstration": {
+   "angles": [
+    "back",
+    "side"
+   ],
+   "tempo_progression": [
+    "full"
+   ],
+   "repetitions_per_step": null
+  },
+  "common_mistakes": [],
+  "safety": [],
+  "steps_taught": [
+   {
+    "name": "Basic Bachatango step",
+    "counts": "1-2-3-4-5-6-7-8",
+    "description": "A standard bachata step with a tap on the 4th and 8th count."
+   },
+   {
+    "name": "Tango-inspired step",
+    "counts": "1-2-3-5-6-7",
+    "description": "A variation of the basic step with a more pronounced, tango-like movement."
+   },
+   {
+    "name": "Bachata-inspired step",
+    "counts": "1-2-3-4-5-6-7-8",
+    "description": "A standard bachata step with a tap on the 4th and 8th count."
+   }
+  ],
+  "absorbability": {
+   "what_works": [
+    "The teacher's clear and consistent counting makes it easy to follow the rhythm.",
+    "The breakdown of the routine into smaller segments helps with learning."
+   ],
+   "what_hinders": [
+    "The lack of verbal explanation for the steps might make it difficult for some learners to understand the nuances of the movement."
+   ]
+  },
+  "quotes": [
+   {
+    "t": "1:24",
+    "text": "Ponovimo isto"
+   },
+   {
+    "t": "2:15",
+    "text": "Sledi bachata del"
+   }
+  ],
+  "evidence_segments": [
+   {
+    "start_s": 7,
+    "end_s": 15,
+    "topic": "movement",
+    "observation": "The teacher performs the full routine from the back, demonstrating the steps clearly.",
+    "viewpoint": "back",
+    "cannot_infer": "",
+    "verification": "model_candidate"
+   },
+   {
+    "start_s": 111,
+    "end_s": 120,
+    "topic": "teaching",
+    "observation": "The teacher breaks down the routine into smaller, manageable segments, counting aloud.",
+    "viewpoint": "back",
+    "cannot_infer": "",
+    "verification": "model_candidate"
+   },
+   {
+    "start_s": 124,
+    "end_s": 130,
+    "topic": "movement",
+    "observation": "The teacher repeats the previous segment, this time from a side view.",
+    "viewpoint": "side",
+    "cannot_infer": "",
+    "verification": "model_candidate"
+   },
+   {
+    "start_s": 152,
+    "end_s": 160,
+    "topic": "movement",
+    "observation": "The teacher introduces a new, tango-inspired segment.",
+    "viewpoint": "back",
+    "cannot_infer": "",
+    "verification": "model_candidate"
+   },
+   {
+    "start_s": 215,
+    "end_s": 220,
+    "topic": "movement",
+    "observation": "The teacher introduces the final, bachata-inspired segment.",
+    "viewpoint": "back",
+    "cannot_infer": "",
+    "verification": "model_candidate"
+   }
+  ],
+  "distinctive_method": "The teacher uses a silent, demonstration-based approach, relying on counting and repetition to teach the routine."
+ },
+ "attempts": 1
+}

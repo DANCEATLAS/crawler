@@ -5,9 +5,9 @@
  "on_the_starting_line": true,
  "what_this_is": "the music card of this dance; music_cards.json says what a card is, what would fill each missing point, and what is never done",
  "points": {
-  "held": 5,
+  "held": 4,
   "one_witness": 15,
-  "missing": 9
+  "missing": 10
  },
  "a_first_piece_could_be_asked_for": false,
  "the_music": {
@@ -43,16 +43,15 @@
  },
  "time": {
   "tempo": {
-   "state": "held",
-   "value": "its music runs at 110-160",
+   "state": "one witness",
+   "value": "its music runs at about 116 beats a minute (or half, or double)",
    "witnesses": [
-    "the dance's research",
     "a measure of Danca Tago Mago, Kaoma",
     "a measure of Mélodie d'Amour, Kaoma"
    ],
    "beats_a_minute": [
-    110,
-    160
+    107,
+    125
    ],
    "measured": [
     112.0,
@@ -360,13 +359,7 @@
  },
  "judgement": {
   "by_measure": {
-   "state": "one witness",
-   "value": [
-    "its tempo lies in the span the style holds"
-   ],
-   "witnesses": [
-    "what this card holds twice"
-   ]
+   "state": "missing"
   },
   "by_those_who_know": {
    "state": "missing"
@@ -379,5 +372,5 @@
   "the_tradition_is_named": "Brazil, South America",
   "inscribed_by_unesco": null
  },
- "updated": "2026-12-15"
+ "updated": "2026-12-26"
 }

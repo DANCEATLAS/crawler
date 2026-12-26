@@ -677,6 +677,19 @@
   "ruled": "open"
  },
  {
+  "slug": "amaggunju",
+  "name": "Amaggunju",
+  "aliases": [
+   "Maggunju"
+  ],
+  "wikipedia": "https://en.wikipedia.org/wiki/Music_of_Uganda",
+  "country": "Uganda",
+  "publish": true,
+  "has_hero": true,
+  "is_sacred": true,
+  "ruled": "held"
+ },
+ {
   "slug": "ambasse-bey",
   "name": "Ambasse bey",
   "aliases": [
@@ -1311,6 +1324,19 @@
   "ruled": "open"
  },
  {
+  "slug": "avari",
+  "name": "Avari",
+  "aliases": [
+   "Avarı"
+  ],
+  "wikipedia": "https://en.wikipedia.org/wiki/Azerbaijani_dances",
+  "country": "Azerbaijan",
+  "publish": true,
+  "has_hero": false,
+  "is_sacred": false,
+  "ruled": null
+ },
+ {
   "slug": "awa-odori",
   "name": "Awa Odori",
   "aliases": [
@@ -1845,7 +1871,11 @@
  {
   "slug": "ballet",
   "name": "Ballet",
-  "aliases": [],
+  "aliases": [
+   "danse classique",
+   "danza académica",
+   "balé"
+  ],
   "wikipedia": "https://en.wikipedia.org/wiki/Ballet",
   "country": "Italy",
   "publish": true,
@@ -1897,6 +1927,21 @@
   "has_hero": false,
   "is_sacred": false,
   "ruled": null
+ },
+ {
+  "slug": "ballo-sardo",
+  "name": "Ballo Sardo",
+  "aliases": [
+   "ballu tundu",
+   "ballu sardu",
+   "su ballu"
+  ],
+  "wikipedia": "https://en.wikipedia.org/wiki/Music_of_Sardinia",
+  "country": "Italy",
+  "publish": true,
+  "has_hero": true,
+  "is_sacred": true,
+  "ruled": "held"
  },
  {
   "slug": "ballos",
@@ -2916,9 +2961,11 @@
   "slug": "bird-dance",
   "name": "Bird Dance",
   "aliases": [
-   "Bird Dance"
+   "Bird Dance",
+   "Cocopa Bird Dance",
+   "Mohave Bird Dance"
   ],
-  "wikipedia": "",
+  "wikipedia": "https://en.wikipedia.org/wiki/Modern_dance",
   "country": "USA",
   "publish": true,
   "has_hero": true,
@@ -4401,7 +4448,7 @@
   "publish": true,
   "has_hero": true,
   "is_sacred": false,
-  "ruled": "held"
+  "ruled": null
  },
  {
   "slug": "calypso-dance",
@@ -4416,7 +4463,7 @@
   "publish": true,
   "has_hero": true,
   "is_sacred": false,
-  "ruled": "held"
+  "ruled": "open"
  },
  {
   "slug": "canadian-stepdance",
@@ -6509,7 +6556,7 @@
   "wikipedia": "https://en.wikipedia.org/wiki/Daggering",
   "country": "Jamaica",
   "publish": true,
-  "has_hero": false,
+  "has_hero": true,
   "is_sacred": false,
   "ruled": null
  },
@@ -10278,7 +10325,9 @@
    "Chasapiko",
    "Khasapiko",
    "Makellarikos horos",
-   "Hasapikos varys"
+   "Hasapikos varys",
+   "Kasap havasi",
+   "Naftiko"
   ],
   "wikipedia": "https://en.wikipedia.org/wiki/Hasapiko",
   "country": "Greece",
@@ -11792,7 +11841,7 @@
   "wikipedia": "https://en.wikipedia.org/wiki/Jenkka",
   "country": "Finland",
   "publish": true,
-  "has_hero": false,
+  "has_hero": true,
   "is_sacred": false,
   "ruled": null
  },
@@ -12388,7 +12437,8 @@
   "aliases": [
    "Kalamatiano",
    "Syrtos o Peloponisios",
-   "Syrto-kalamatianos"
+   "Syrto-kalamatianos",
+   "Syrtos ho Peloponnēsios"
   ],
   "wikipedia": "https://en.wikipedia.org/wiki/Kalamatianos",
   "country": "Greece",
@@ -15040,8 +15090,8 @@
   "country": "Trinidad and Tobago",
   "publish": true,
   "has_hero": true,
-  "is_sacred": true,
-  "ruled": "held"
+  "is_sacred": false,
+  "ruled": "open"
  },
  {
   "slug": "limbo-dance",
@@ -15052,7 +15102,7 @@
   "publish": true,
   "has_hero": true,
   "is_sacred": false,
-  "ruled": "held"
+  "ruled": "open"
  },
  {
   "slug": "lindjo",
@@ -17063,7 +17113,7 @@
   "publish": true,
   "has_hero": true,
   "is_sacred": false,
-  "ruled": null
+  "ruled": "held"
  },
  {
   "slug": "modern-dance-in-the-united-states",
@@ -18036,7 +18086,7 @@
   "wikipedia": "https://en.wikipedia.org/wiki/Ngoma_music",
   "country": "Tanzania",
   "publish": true,
-  "has_hero": false,
+  "has_hero": true,
   "is_sacred": false,
   "ruled": "open"
  },

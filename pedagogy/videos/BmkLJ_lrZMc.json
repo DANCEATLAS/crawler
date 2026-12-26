@@ -5,7 +5,7 @@
  "title": "How To Powwow Dance  Fancy Shawl",
  "channel": "How To Powwow Dance",
  "viewer_ratio": 8.0,
- "analysed_at": "2026-12-23T18:32:51Z",
+ "analysed_at": "2026-12-26T16:48:55Z",
  "url": "https://www.youtube.com/watch?v=BmkLJ_lrZMc",
  "evidence_version": 2,
  "identity_card": true,
@@ -16,6 +16,171 @@
   "sampling": "provider default; not continuous motion capture",
   "human_verified": false
  },
- "status": "failed",
- "attempts": 2
+ "status": "ok",
+ "extraction": {
+  "teacher_style": "The instructor uses a friendly, conversational approach, sharing personal learning experiences to encourage beginners. She breaks down footwork step-by-step and advises practicing individual components before adding upper body movement.",
+  "language": "English",
+  "level": "beginner",
+  "lesson_structure": [
+   {
+    "t": "0:00",
+    "segment": "intro",
+    "note": "Welcome and introduction to Fancy Shawl spinning tutorial."
+   },
+   {
+    "t": "0:46",
+    "segment": "breakdown",
+    "note": "Explanation and demonstration of the 1-2 step while walking on an imaginary line."
+   },
+   {
+    "t": "1:16",
+    "segment": "mistakes",
+    "note": "Naming the common mistake of walking in a circle instead of on a straight line."
+   },
+   {
+    "t": "1:57",
+    "segment": "breakdown",
+    "note": "Teaching single-beat spins and foot placement on beat."
+   },
+   {
+    "t": "2:41",
+    "segment": "breakdown",
+    "note": "Teaching the criss-cross step and coordination."
+   },
+   {
+    "t": "3:08",
+    "segment": "breakdown",
+    "note": "Reviewing the 1-2 step details."
+   },
+   {
+    "t": "4:09",
+    "segment": "breakdown",
+    "note": "Demonstrating the backward 7 step and variations."
+   },
+   {
+    "t": "5:03",
+    "segment": "breakdown",
+    "note": "Teaching the V-shape heel-toe step."
+   },
+   {
+    "t": "7:12",
+    "segment": "warmup",
+    "note": "Sharing conditioning exercises like calf raises to build ankle strength."
+   }
+  ],
+  "counting_scheme": "1-2 / 1-1-1 / tap-bodyweight / heel-toe",
+  "cues": [
+   "1, 2, 1, 2",
+   "tap, body weight",
+   "heel, toe"
+  ],
+  "metaphors": [
+   "picture a line in front of yourself",
+   "invisible square around your body",
+   "painting a V in front of yourself"
+  ],
+  "demonstration": {
+   "angles": [
+    "front"
+   ],
+   "tempo_progression": [
+    "slow",
+    "full"
+   ],
+   "repetitions_per_step": null
+  },
+  "common_mistakes": [
+   "Walking in a circle instead of on a straight line during the 1-2 step."
+  ],
+  "safety": [],
+  "steps_taught": [
+   {
+    "name": "1-2 step",
+    "counts": "1-2",
+    "description": "Tap on one and body weight on two while moving along a line."
+   },
+   {
+    "name": "Criss-cross",
+    "counts": "1-2",
+    "description": "Jumping out and crossing feet alternately."
+   },
+   {
+    "name": "Backward 7",
+    "counts": "1-2",
+    "description": "Stepping front two counts and then back."
+   },
+   {
+    "name": "V-shape heel-toe",
+    "counts": "heel-toe",
+    "description": "Stepping with heel and toe forming a V-shape in front."
+   }
+  ],
+  "absorbability": {
+   "what_works": [
+    "Breaking down footwork before adding arms",
+    "Giving relatable imagery like imagining a line"
+   ],
+   "what_hinders": [
+    "Outdoor audio has slight wind interference"
+   ]
+  },
+  "quotes": [
+   {
+    "t": "0:47",
+    "text": "I would picture a line in front of yourself."
+   },
+   {
+    "t": "2:20",
+    "text": "You want to make sure when you're dancing that your feet are touching the ground."
+   },
+   {
+    "t": "3:45",
+    "text": "This is the key to everything."
+   },
+   {
+    "t": "6:26",
+    "text": "Right now we're just only focusing on your feet."
+   }
+  ],
+  "evidence_segments": [
+   {
+    "start_s": 0,
+    "end_s": 10,
+    "topic": "teaching",
+    "observation": "Teacher speaks directly to the camera in an outdoor setting introducing the dance topic.",
+    "viewpoint": "front, unmirrored",
+    "cannot_infer": "none",
+    "verification": "model_candidate"
+   },
+   {
+    "start_s": 54,
+    "end_s": 104,
+    "topic": "movement",
+    "observation": "Teacher demonstrates footwork moving laterally across the grass while counting aloud.",
+    "viewpoint": "front, unmirrored",
+    "cannot_infer": "exact weight transfer details on turf",
+    "verification": "model_candidate"
+   },
+   {
+    "start_s": 340,
+    "end_s": 352,
+    "topic": "movement",
+    "observation": "Close-up shot of beaded moccasins and leggings showing subtle step variations.",
+    "viewpoint": "front, unmirrored",
+    "cannot_infer": "full body posture and arm placement",
+    "verification": "model_candidate"
+   },
+   {
+    "start_s": 415,
+    "end_s": 435,
+    "topic": "movement",
+    "observation": "Footwork demonstration focusing on stepping patterns close to the ground.",
+    "viewpoint": "front, unmirrored",
+    "cannot_infer": "upper body motion",
+    "verification": "model_candidate"
+   }
+  ],
+  "distinctive_method": "Encouraging learners to practice micro-movements during mundane daily activities like waiting at a bus stop or washing dishes."
+ },
+ "attempts": 3
 }

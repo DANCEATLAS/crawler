@@ -79,7 +79,7 @@ MUSIC: underscore
 ### 9. Try one step (60 s) · `first_step`
 NARRATION: Before we go, one step. Toprock: Rhythmic standing footwork to establish the beat.
 NARRATION: Six-step: A fundamental floorwork pattern involving six distinct steps around the body.
-NARRATION: Count it: 1-2-3-4-5.
+NARRATION: Count it: 1-2-3-4-5-6.
 NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
@@ -107,7 +107,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3-4-5. The meter is 4/4.
+NARRATION: Count: 1-2-3-4-5-6. The meter is 4/4.
 NARRATION: Rhythm pattern: Syncopated, heavy emphasis on the 'break' or drum fill..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -122,14 +122,14 @@ NARRATION: Footwork from the sources: Circular patterns on the floor using hands
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 5
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4-5 · repetitions: 3
+COUNTS: 1-2-3-4-5-6 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Baby Freeze: A basic static pose with the body supported by hands and knees.
 NARRATION: Step 4: Windmill: A power move involving continuous rotation on the upper back.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4-5 · repetitions: 3
+COUNTS: 1-2-3-4-5-6 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -141,13 +141,14 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Improper technique during power moves can lead to wrist, shoulder, and neck injuries.
+NARRATION: Teachers of this dance warn against: being flat-handed
+NARRATION: Teachers of this dance warn against: being flat-footed
 NARRATION: Teachers of this dance warn against: landing on shoulder causing windmill burns
-NARRATION: Teachers of this dance warn against: not tucking the shoulder in
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3-4-5.
+NARRATION: Count-in: 1-2-3-4-5-6.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -177,7 +178,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3-4-5. The meter is 4/4.
+NARRATION: Count: 1-2-3-4-5-6. The meter is 4/4.
 NARRATION: Rhythm pattern: Syncopated, heavy emphasis on the 'break' or drum fill..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -191,7 +192,7 @@ NARRATION: Step 2: Six-step: A fundamental floorwork pattern involving six disti
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 5
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4-5 · repetitions: 3
+COUNTS: 1-2-3-4-5-6 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Baby Freeze: A basic static pose with the body supported by hands and knees.
@@ -201,7 +202,7 @@ NARRATION: Windmill: A power move where the dancer rotates on their upper back.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4-5 · repetitions: 3
+COUNTS: 1-2-3-4-5-6 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -213,13 +214,14 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Improper technique during power moves can lead to wrist, shoulder, and neck injuries.
+NARRATION: Teachers of this dance warn against: being flat-handed
+NARRATION: Teachers of this dance warn against: being flat-footed
 NARRATION: Teachers of this dance warn against: landing on shoulder causing windmill burns
-NARRATION: Teachers of this dance warn against: not tucking the shoulder in
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3-4-5.
+NARRATION: Count-in: 1-2-3-4-5-6.
 NARRATION: Full tempo, the whole sequence, twice. Formation: The cipher (circle) is the primary spatial path.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -249,7 +251,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3-4-5. The meter is 4/4.
+NARRATION: Count: 1-2-3-4-5-6. The meter is 4/4.
 NARRATION: Rhythm pattern: Syncopated, heavy emphasis on the 'break' or drum fill..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -263,7 +265,7 @@ NARRATION: Step 2: Windmill: A power move involving continuous rotation on the u
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 5
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4-5 · repetitions: 3
+COUNTS: 1-2-3-4-5-6 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Six-step: A foundational floorwork sequence of six steps.
@@ -271,7 +273,7 @@ NARRATION: Windmill: A power move where the dancer rotates on their upper back.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4-5 · repetitions: 3
+COUNTS: 1-2-3-4-5-6 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -283,13 +285,14 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Improper technique during power moves can lead to wrist, shoulder, and neck injuries.
+NARRATION: Teachers of this dance warn against: being flat-handed
+NARRATION: Teachers of this dance warn against: being flat-footed
 NARRATION: Teachers of this dance warn against: landing on shoulder causing windmill burns
-NARRATION: Teachers of this dance warn against: not tucking the shoulder in
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3-4-5.
+NARRATION: Count-in: 1-2-3-4-5-6.
 NARRATION: Full tempo, the whole sequence, twice. Formation: The cipher (circle) is the primary spatial path.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -328,10 +331,10 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Basis: this dance. 2 tutorial(s) of this dance studied · videos studied: 2
-Counting: 1-2-3-4-5
+Basis: this dance. 3 tutorial(s) of this dance studied · videos studied: 3
+Counting: 1-2-3-4-5-6
 Demonstration: views used by most teachers: front, side, mirror; tempo progression: slow → full; repetitions per step: about 5
-Cues: tuck your shoulder in; kick your leg out; turn to your left hand; tighten your core; bring your knees to your chest; keep your legs tight; pop your hips
-Common mistakes the studied teachers name: landing on shoulder causing windmill burns; not tucking the shoulder in
+Cues: step in front; step behind; step out; cross; step back; tuck your shoulder in; kick your leg out; turn to your left hand; tighten your core; bring your knees to your chest; keep your legs tight; pop your hips
+Common mistakes the studied teachers name: being flat-handed; being flat-footed; landing on shoulder causing windmill burns; not tucking the shoulder in
 
 Sources (9): https://en.wikipedia.org/wiki/Breakdancing; https://www.wikidata.org/wiki/Q169737; https://es.wikipedia.org/wiki/Breakdance; https://fr.wikipedia.org/wiki/Breakdance; https://pt.wikipedia.org/wiki/Breakdance; https://de.wikipedia.org/wiki/Breakdance; https://archive.org/details/OralLiteratureInAfrica; https://archive.org/details/smash-hits-1981-06-11

@@ -100,5 +100,81 @@
   ],
   "distinctive_method": "Integrating solo teacher demonstrations directly between group practice segments."
  },
- "attempts": 1
+ "attempts": 1,
+ "steps_study": {
+  "version": 3,
+  "asked_at": "2026-12-26T16:52:27Z",
+  "window": {
+   "start_s": 1,
+   "end_s": 481,
+   "resolution": "low"
+  },
+  "human_verified": false,
+  "readings": [
+   {
+    "teaches_steps": true,
+    "counts_aloud": true,
+    "counting": "1-2-3-4-5-6-7-8",
+    "steps": [
+     {
+      "t": "0:21",
+      "name": "Partner turn",
+      "counts": "1-2-3-4-5-6-7-8",
+      "feet": "Walking steps in place and turning",
+      "body": "Partners hold hands and spin"
+     },
+     {
+      "t": "0:36",
+      "name": "Solo basic step",
+      "counts": "1-2-3-4-5-6-7-8",
+      "feet": "Side steps with a hop or tap",
+      "body": "Hands on hips, traveling sideways"
+     },
+     {
+      "t": "1:01",
+      "name": "Solo traveling step",
+      "counts": "1-2-3-4-5-6-7-8",
+      "feet": "Steps forward with kicks/taps",
+      "body": "Arms extended to the side, moving forward"
+     }
+    ],
+    "pattern": "The dance combines partner turns, solo side steps, and traveling steps repeated in sequence.",
+    "cannot_tell": "",
+    "model": "gemini-3.5-flash-lite"
+   },
+   {
+    "teaches_steps": true,
+    "counts_aloud": true,
+    "counting": "1-2-3-4-5-6-7-8",
+    "steps": [
+     {
+      "t": "0:21",
+      "name": "Krakowiak basic step",
+      "counts": "1-2-3-4-5-6-7-8",
+      "feet": "The dancers perform a series of small, quick steps, alternating feet, with a slight hop on the last count.",
+      "body": "The dancers are in a closed position, holding hands, and moving in a circle."
+     },
+     {
+      "t": "0:36",
+      "name": "Krakowiak basic step",
+      "counts": "1-2-3-4-5-6-7-8",
+      "feet": "The teacher demonstrates the basic step alone, showing the footwork clearly.",
+      "body": "The teacher is standing alone, demonstrating the step with his arms held out to the sides."
+     },
+     {
+      "t": "1:01",
+      "name": "Krakowiak basic step",
+      "counts": "1-2-3-4-5-6-7-8",
+      "feet": "The teacher demonstrates the step again, this time with the students following along.",
+      "body": "The teacher and students are all performing the step together, with their arms held out to the sides."
+     }
+    ],
+    "pattern": "The basic step is repeated throughout the dance, with the dancers moving in a circle and then in a line.",
+    "cannot_tell": "The video is a bit blurry, and the audio is not very clear, making it difficult to hear the teacher's instructions.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "status": "differ",
+  "likeness": 1.0
+ }
 }

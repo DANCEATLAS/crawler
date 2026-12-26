@@ -236,6 +236,15 @@
     "not_vertical"
    ]
   },
+  "tutorials": [
+   {
+    "youtube_id": "4nI935oX7oo",
+    "title": "Kuchipudi dance steps | Step 1 Tutorial | Learn Kuchipudi with Abhinaya",
+    "channel": "Abhinaya Kosuru",
+    "level": "general",
+    "lesson_status": "candidate"
+   }
+  ],
   "related_slugs": [
    "bharatanatyam",
    "yakshagana",
@@ -573,16 +582,12 @@
  },
  "readiness": {
   "standard": "AR-2",
-  "have": 10,
+  "have": 12,
   "of": 15,
   "missing": [
    {
     "key": "footwork_counts",
     "label": "the steps with their counts"
-   },
-   {
-    "key": "rhythm",
-    "label": "tempo, meter or the teacher's count"
    },
    {
     "key": "lesson_plan",
@@ -591,14 +596,80 @@
    {
     "key": "mistakes",
     "label": "what to avoid: common mistakes or safety"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson the machine studied, with timestamps"
    }
   ],
+  "via": {
+   "rhythm": "lesson",
+   "study_video": "lesson"
+  },
   "ritual_context": true
  },
+ "lessons": [
+  {
+   "youtube_id": "16z12hmPpME",
+   "url": "https://www.youtube.com/watch?v=16z12hmPpME",
+   "title": "Learn Kuchipudi Dance || Kuchipudi Basic Steps Episode 02",
+   "channel": "Thrailokya Arts Association",
+   "analysed_on": "2026-12-26",
+   "level": "beginner",
+   "language": "Telugu",
+   "counting_scheme": "sam-digi-digi-tai / tata-hast-tah-tai",
+   "parts": [
+    {
+     "t": "0:00",
+     "seconds": 0,
+     "segment": "intro",
+     "note": "Title and introduction to Kuchipudi Basic Steps"
+    },
+    {
+     "t": "0:10",
+     "seconds": 10,
+     "segment": "context",
+     "note": "Introduction to basic steps required before learning Kuchipudi steps"
+    },
+    {
+     "t": "0:39",
+     "seconds": 39,
+     "segment": "breakdown",
+     "note": "Demonstration and practice of adavus with counting and rhythm"
+    }
+   ],
+   "steps": [
+    {
+     "name": "Kuchipudi Adavus",
+     "counts": "sam-digi-digi-tai",
+     "description": "Basic steps and adavus of Kuchipudi dance"
+    }
+   ],
+   "cues": [
+    "sam digi digi tai"
+   ],
+   "teacher_style": "The instructor demonstrates Kuchipudi basic steps sequentially while providing verbal explanations in Telugu. She performs each step with musical accompaniment and rhythmic recitation.",
+   "distinctive_method": "Combining traditional vocal rhythm syllables directly with full-body demonstration of adavus",
+   "what_works": [
+    "Clear demonstration of footwork and body posture along with spoken rhythm"
+   ],
+   "what_hinders": [
+    "No English subtitles or translation for non-Telugu speakers"
+   ],
+   "evidence": [
+    {
+     "start_s": 9,
+     "end_s": 27,
+     "topic": "teaching",
+     "observation": "Instructor standing in a room with hands on hips, speaking to the camera",
+     "viewpoint": "front, unmirrored",
+     "cannot_infer": "exact translation of spoken words",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
@@ -608,6 +679,6 @@
   "polished": false,
   "file": "episodes/kuchipudi.json"
  },
- "fingerprint": "7c1affaf6bfce263",
+ "fingerprint": "533f1bc3c4419aac",
  "updated": "2026-12-26"
 }

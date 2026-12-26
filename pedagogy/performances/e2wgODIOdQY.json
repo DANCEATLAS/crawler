@@ -1,0 +1,72 @@
+{
+ "youtube_id": "e2wgODIOdQY",
+ "slug": "chamame",
+ "dance": "Chamamé",
+ "kind": "performance",
+ "analysed_at": "2026-12-26T17:11:10Z",
+ "url": "https://www.youtube.com/watch?v=e2wgODIOdQY",
+ "identity_card": false,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 300,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "observation": {
+  "setting": "outdoor patio of a house during a social gathering with live musicians performing",
+  "dancers": "several couples, mixed adults of various ages",
+  "formation_and_space": "scattered couples dancing in a shared open space on the patio",
+  "posture": "upright torso, knees slightly bent to allow stepping and bouncing",
+  "footwork": "close-to-the-ground steps shifting weight on the beat, stepping side to side and tapping",
+  "arms_and_hands": "held in a standard social dance embrace, arms connected with partner around shoulders or waist, some single-hand holds overhead",
+  "hips_and_torso": "minimal hip isolation, torso moving fluidly with partner in close embrace",
+  "partnering": "partner dance in close embrace, holding each other around waist and shoulders, leading and following together",
+  "levels_jumps_turns": "standing level, slight knee dips, small turns and pivots",
+  "costume_and_props": "casual modern clothing (dresses, jeans, shirts, hats); musicians wear traditional gaucho-style outfits",
+  "cannot_infer": "exact footwork details obstructed by camera angle and low resolution",
+  "music_heard": {
+   "instruments": [
+    "accordion",
+    "guitar",
+    "bass guitar"
+   ],
+   "vocals": "solo",
+   "tempo_feel": "moderate",
+   "meter_feel": "duple"
+  },
+  "signature_moments": [
+   {
+    "start_s": 29,
+    "end_s": 33,
+    "what": "couples in close embrace turning together smoothly on the spot"
+   },
+   {
+    "start_s": 41,
+    "end_s": 48,
+    "what": "dancer in red cap and partner executing playful rhythmic stepping with bent knees"
+   },
+   {
+    "start_s": 111,
+    "end_s": 120,
+    "what": "couple dancing close with spinning turns under raised arms"
+   }
+  ]
+ },
+ "verification": "model_candidate",
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-26T17:12:33Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "couples dancing chamamé in a social setting with live music",
+    "why": "The description matches the close-embrace, accordion-led social dance style of Chamamé, including the characteristic close hold and rhythmic footwork observed in a social gathering.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
+}

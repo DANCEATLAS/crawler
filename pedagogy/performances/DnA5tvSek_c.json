@@ -1,0 +1,71 @@
+{
+ "youtube_id": "DnA5tvSek_c",
+ "slug": "okeme",
+ "dance": "Okeme",
+ "kind": "performance",
+ "analysed_at": "2026-12-26T17:05:54Z",
+ "url": "https://www.youtube.com/watch?v=DnA5tvSek_c",
+ "identity_card": false,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 300,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "observation": {
+  "setting": "outdoor public gathering area with white tents and seated spectators, dry ground",
+  "dancers": "group of about ten to twelve young men",
+  "formation_and_space": "line formation facing the seated crowd, occasionally moving in a semi-circle or line",
+  "posture": "upright torso, knees bent in bouncy posture with soft weight shifts",
+  "footwork": "stamping on the beat, high knee lifts and marching in place, kicking feet forward and sideways",
+  "arms_and_hands": "hands on hips, arms swinging loosely, or arms outstretched to the sides",
+  "hips_and_torso": "torso bounces up and down with knee bends, occasional slight leaning forward",
+  "partnering": "none, solo dancing in a group formation",
+  "levels_jumps_turns": "jumping and hopping on one foot while lifting the other knee high",
+  "costume_and_props": "matching white long-sleeve jerseys with 'Fly Emirates' and Real Madrid crest, white shorts, red and white striped socks, white sneakers",
+  "cannot_infer": "exact foot placement details and subtle upper body isolations are obscured by wide camera angles and low-resolution video",
+  "music_heard": {
+   "instruments": [
+    "drums",
+    "shaker"
+   ],
+   "vocals": "chorus",
+   "tempo_feel": "fast",
+   "meter_feel": "duple"
+  },
+  "signature_moments": [
+   {
+    "start_s": 22,
+    "end_s": 35,
+    "what": "dancers in a line stamping and marching with high knee lifts"
+   },
+   {
+    "start_s": 125,
+    "end_s": 140,
+    "what": "individual dancer stepping forward with high leg kicks while others hold hands on hips"
+   },
+   {
+    "start_s": 150,
+    "end_s": 165,
+    "what": "group kicking and stamping powerfully, kicking up dust from the ground"
+   }
+  ]
+ },
+ "verification": "model_candidate",
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-26T17:18:18Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "Lango folk dance featuring powerful stamping, high knee lifts, and drums.",
+    "why": "The video depicts the high-energy stamping and jumping movements characteristic of the Lango Okeme dance, performed in a traditional community context.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
+}

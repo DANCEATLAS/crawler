@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "festejo",
  "name": "Festejo",
- "state": "building",
+ "state": "active_ready",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "PE"
@@ -301,19 +301,11 @@
  },
  "readiness": {
   "standard": "AR-2",
-  "have": 13,
+  "have": 15,
   "of": 15,
-  "missing": [
-   {
-    "key": "footwork_counts",
-    "label": "the steps with their counts"
-   },
-   {
-    "key": "mistakes",
-    "label": "what to avoid: common mistakes or safety"
-   }
-  ],
   "via": {
+   "footwork_counts": "lesson",
+   "mistakes": "lesson",
    "study_video": "lesson"
   }
  },
@@ -489,6 +481,157 @@
     "to_s": 480,
     "checked_by_a_person": false
    }
+  },
+  {
+   "youtube_id": "pKzy9g8Al8c",
+   "url": "https://www.youtube.com/watch?v=pKzy9g8Al8c",
+   "title": "¡4 PASOS DE FESTEJO PARA ROMPERLA EN FIESTAS! Dancefit Tutorials | Paso a paso de básico a más.",
+   "channel": "Dancefit Perú",
+   "analysed_on": "2026-12-26",
+   "level": "beginner",
+   "language": "Spanish",
+   "counting_scheme": "1-2-3 / 1-2-3-4-5-6-7-8",
+   "parts": [
+    {
+     "t": "0:00",
+     "seconds": 0,
+     "segment": "intro",
+     "note": "Teacher introduces herself and the channel."
+    },
+    {
+     "t": "0:21",
+     "seconds": 21,
+     "segment": "breakdown",
+     "note": "Teacher breaks down the basic marking step."
+    },
+    {
+     "t": "1:12",
+     "seconds": 72,
+     "segment": "breakdown",
+     "note": "Teacher breaks down the forward step."
+    },
+    {
+     "t": "2:26",
+     "seconds": 146,
+     "segment": "breakdown",
+     "note": "Teacher breaks down the third step."
+    },
+    {
+     "t": "3:44",
+     "seconds": 224,
+     "segment": "breakdown",
+     "note": "Teacher breaks down the fourth step."
+    },
+    {
+     "t": "4:57",
+     "seconds": 297,
+     "segment": "follow_along",
+     "note": "Teacher reviews all four steps without music."
+    },
+    {
+     "t": "5:58",
+     "seconds": 358,
+     "segment": "music_practice",
+     "note": "Teacher performs the routine with music."
+    }
+   ],
+   "steps": [
+    {
+     "name": "Paso básico de marcación",
+     "counts": "1-2-3-4",
+     "description": "Basic step with hip and pelvic movement."
+    },
+    {
+     "name": "Básico de avance",
+     "counts": "1-2-3",
+     "description": "Forward movement step."
+    },
+    {
+     "name": "Paso 3",
+     "counts": "1-2-3",
+     "description": "Step involving pelvic and torso movement."
+    },
+    {
+     "name": "Paso 4",
+     "counts": "1-2-3-4",
+     "description": "Quarter turn step."
+    }
+   ],
+   "cues": [
+    "Flexiona las piernas",
+    "Mueve las caderas",
+    "Abre bien los brazos",
+    "Golpea pelvis y torso",
+    "No vayan a saltar"
+   ],
+   "images": [
+    "formar un ocho",
+    "caes porque vas hacia abajo"
+   ],
+   "common_mistakes": [
+    "jumping instead of stepping down"
+   ],
+   "safety": [
+    "mantener la espalda recta",
+    "flexionar las piernas"
+   ],
+   "teacher_style": "The teacher is energetic and encouraging, using clear, direct instructions to guide the student. She frequently demonstrates the movements while providing verbal cues to ensure proper form and rhythm.",
+   "distinctive_method": "The teacher uses a 'mirror' technique where she stands in front of a mirror, allowing the student to see both the front and back of the movement simultaneously.",
+   "what_works": [
+    "clear verbal cues",
+    "repetition of steps",
+    "demonstration from multiple angles"
+   ],
+   "what_hinders": [
+    "fast pace of the final routine"
+   ],
+   "evidence": [
+    {
+     "start_s": 21,
+     "end_s": 36,
+     "topic": "teaching",
+     "observation": "Teacher explains the posture for the basic step while standing in front of a mirror.",
+     "viewpoint": "mirror",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 39,
+     "end_s": 50,
+     "topic": "movement",
+     "observation": "Teacher demonstrates the basic marking step with hip and pelvic movement.",
+     "viewpoint": "mirror",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 128,
+     "end_s": 143,
+     "topic": "movement",
+     "observation": "Teacher demonstrates the forward step with arm movements.",
+     "viewpoint": "mirror",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 235,
+     "end_s": 250,
+     "topic": "movement",
+     "observation": "Teacher demonstrates the third step with arm and torso movement.",
+     "viewpoint": "mirror",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 403,
+     "end_s": 413,
+     "topic": "movement",
+     "observation": "Teacher demonstrates the quarter turn step.",
+     "viewpoint": "mirror",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
   }
  ],
  "performances": [
@@ -541,11 +684,11 @@
   "status": "draft",
   "chapters": 3,
   "scenes": 37,
-  "gaps": 4,
+  "gaps": 3,
   "runtime_min": 50,
   "polished": false,
   "file": "episodes/festejo.json"
  },
- "fingerprint": "4d65a03df2eeda27",
+ "fingerprint": "a0563765ee92a124",
  "updated": "2026-12-26"
 }

@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "bird-dance",
  "name": "Bird Dance",
- "state": "not_published",
+ "state": "story_ready_teaching_withheld",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "US"
@@ -11,12 +11,17 @@
   "slug": "bird-dance",
   "name": "Bird Dance",
   "country": "USA",
+  "country_code": "US",
+  "flag_emoji": "🇺🇸",
   "region": "Southern California (Yuman)",
+  "family": "folk-circle",
   "era": "traditional",
   "tagline": "Migration sung into motion",
   "profile": "Migration sung into motion — Bird Dance (USA, Southern California (Yuman)). Full sourced 9-field A+ profile in research artifact W9; concise schema stub pending text expansion.",
   "aliases": [
-   "Bird Dance"
+   "Bird Dance",
+   "Cocopa Bird Dance",
+   "Mohave Bird Dance"
   ],
   "related": [
    "salsa",
@@ -24,6 +29,17 @@
    "lindy-hop",
    "hip-hop"
   ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Modern_dance",
+   "https://www.wikidata.org/wiki/Q850130",
+   "https://de.wikipedia.org/wiki/Modern_Dance",
+   "https://es.wikipedia.org/wiki/Danza_moderna",
+   "https://fr.wikipedia.org/wiki/Danse_moderne",
+   "https://pt.wikipedia.org/wiki/Dança_moderna",
+   "https://archive.org/details/yumanyaquimusic00dens"
+  ],
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Modern_dance",
+  "wikidata_qid": "Q850130",
   "unesco": false,
   "hero_video_youtube_id": "KZOHfMIHth0",
   "video_stack": [
@@ -38,15 +54,64 @@
   "image_significance": "Migration sung into motion. A representative image shows ceremonial regalia in a ritual context — imagery should be handled respectfully, not as spectacle — Southern California (Yuman), USA.",
   "tier": "content_ready",
   "_is_sacred": false,
-  "research_gate": "reject",
-  "qc_score": 9.1,
-  "last_researched_at": "2026-11-11T18:27:40Z",
+  "research_gate": "publish",
+  "qc_score": 9.7,
+  "last_researched_at": "2026-12-26T16:13:59Z",
   "pipeline_version": "v3.3",
+  "profile_long": "The Bird Dance is a significant nocturnal ritual and social performance within the Yuman-speaking tribes of the Colorado River region, specifically the Cocopa and Mohave. The tradition is structured around a long cycle of songs that must be performed in a precise sequence throughout the night. These songs are often described as being in an 'old language' that is no longer fully understood by the contemporary community, adding a layer of historical depth and sacredness to the performance. The songs are typically led by a primary singer who is accompanied by several 'helpers.' These singers are seated and each utilizes a gourd rattle to provide the rhythmic foundation for the dance. The learning of these songs is a rigorous process; for the Cocopa, a lead singer often begins as a helper to master the sequence, while for the Mohave, the songs are more widely known as common property of the tribe.\n\nIn terms of movement, the Bird Dance is characterized by its linear formation and repetitive, rhythmic steps. The dancers, usually young women ranging from one to five in number, stand in a row facing the seated singers. The primary movement involves the row of dancers moving backward and forward over a specific distance, approximately 15 feet. This back-and-forth motion is maintained throughout the various songs of the cycle. The tempo and volume of the performance shift as the night progresses; songs performed before midnight are typically started softly and gradually increase in volume, while the Mohave variants are noted for being more lively and having a larger melodic compass than those of other Yuman tribes.\n\nSetting and occasion are central to the Bird Dance. It is traditionally held outdoors and can be performed before or during various social gatherings. The use of the gourd rattle is the primary instrumental accompaniment, providing a steady pulse that the dancers follow. The rhythmic structure of the music can be complex, with some songs recorded in 5-8 time and featuring syncopated rattle patterns. The relationship between the singers and the dancers is one of call and response in energy, if not always in voice, as the dancers' movements are directly tied to the rattle's beat and the singer's progression through the song cycle. Despite the passage of time, the Bird Dance remains a vital expression of Yuman identity and cultural continuity.",
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Martha_Graham_Bertram_Ross_1961.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Martha_Graham_Bertram_Ross_1961.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 1065,
+    "height": 1600,
+    "license": "Public domain",
+    "license_url": null,
+    "attribution": "Carl Van Vechten / Wikimedia Commons / Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AMartha_Graham_Bertram_Ross_1961.jpg",
+    "description": "Martha Graham mit Bertram Ross in Visionary recital, aufgenommen von Carl van Vechten am 27. Juni 1961."
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Isadora_Duncan_1903.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Isadora_Duncan_1903.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 807,
+    "height": 964,
+    "license": "Public domain",
+    "license_url": null,
+    "attribution": "Raymond Duncan / Wikimedia Commons / Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AIsadora_Duncan_1903.jpg",
+    "description": "Isadora Duncan at Theatre of Dionysus, Athens"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/8d/Laban_and_pupils.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/8/8d/Laban_and_pupils.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 792,
+    "height": 591,
+    "license": "Public domain",
+    "license_url": null,
+    "attribution": "AnonymousUnknown author / Wikimedia Commons / Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ALaban_and_pupils.jpg",
+    "description": "Rudolf von Laban (1879-1958) in the centre of his pupils."
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Alvin_Ailey_-_Revelations.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Alvin_Ailey_-_Revelations.jpg/1280px-Alvin_Ailey_-_Revelations.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 3000,
+    "height": 1997,
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "attribution": "Knight Foundation / Wikimedia Commons / CC BY-SA 2.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AAlvin_Ailey_-_Revelations.jpg",
+    "description": "Alvin Ailey American Dance Theatre performs legendary Alvin Ailey's Revelations in Miami's Adrienne Arsht Center for the Performing Arts."
+   }
+  ],
   "is_sacred": true,
   "needs_eyes_on": true,
-  "sacred_note": "The Bird Dance is a traditional Yuman practice involving songs in an 'old language' and should be approached with respect for its cultural and historical significance to the Cocopa and Mohave people.",
+  "sacred_note": "While the songs are in an 'old language' and some are inherited through dreams, the source does not explicitly label the dance as a restricted sacred rite.",
+  "movie_ready": true,
+  "tradition_status": "living",
   "teaching_held": {
-   "why": "own"
+   "why": "unread"
   },
   "hero_source": "crawler:crowd_wisdom_weak",
   "hero_qc": {
@@ -61,22 +126,168 @@
    "hip-hop"
   ]
  },
- "readiness": {
-  "standard": "AR-2",
-  "have": 4,
-  "of": 6,
-  "missing": [
+ "profile": {
+  "sections": {
+   "origins_and_history": "The Bird Dance is rooted in the ancestral traditions of the Yuman-speaking peoples, including the Cocopa and Mohave. The songs are often described as being in an 'old language' and are sometimes believed to be received through dreams or inherited through family lineages. Historically, the Cocopa songs were learned through a formal apprenticeship where a 'helper' would study under a lead singer.",
+   "how_it_is_danced": "The dance is performed by young women, typically one to five at a time, who stand in a row facing the singers. The fundamental movement consists of the row moving backward and forward over a distance of approximately 15 feet. This movement is rhythmic and coordinated with the pulse of the gourd rattles held by the singers.",
+   "music_and_instruments": "The primary musical accompaniment is the gourd rattle, played by the lead singer and his helpers. The songs follow a strict nocturnal sequence, with specific melodies designated for before and after midnight. The music often features syncopation and, in some instances, unusual meters like 5-8 time. The volume of the singing typically increases as the night goes on.",
+   "costume_and_setting": "The dance is a nocturnal event, traditionally held in a village setting. While specific ceremonial costumes are not detailed in the primary source, the dancers are described as young women performing in a row. The singers are seated during the performance.",
+   "occasions_and_meaning": "The Bird Dance can be held before or during social events. It serves as a communal performance that links the present community to its past through the use of 'old language' lyrics and inherited song cycles. It is a marathon performance, lasting from dusk until dawn.",
+   "notable_figures": "Numa’wasoa’t is recorded as a lead singer who learned the Cocopa Bird Dance songs as a helper. Leonard Cleveland is noted as an educated Mohave who recorded Bird Dance songs for researchers.",
+   "regional_variants": "The Cocopa variant involves songs learned through apprenticeship and inherited lineages, while the Mohave Bird Dance songs are considered common property known to the whole tribe. Mohave songs are generally more lively and have a larger musical compass.",
+   "lineage": "The dance belongs to the Yuman cultural complex. It shares musical and structural similarities with other Yuman and Yaqui traditions of the Southwest United States and Northern Mexico."
+  },
+  "claims": [
    {
-    "key": "published",
-    "label": "passed every quality gate and the independent judge"
+    "text": "The Cocopa Bird Dance is performed by young women moving in a row.",
+    "source": "https://archive.org/details/yumanyaquimusic00dens"
    },
    {
-    "key": "story",
-    "label": "origins, meaning and occasions, dress and setting — written from sources"
+    "text": "The dance involves moving backward and forward over a set distance.",
+    "source": "https://archive.org/details/yumanyaquimusic00dens"
+   },
+   {
+    "text": "The performance lasts the entire night and follows a specific song sequence.",
+    "source": "https://archive.org/details/yumanyaquimusic00dens"
+   },
+   {
+    "text": "The music is accompanied by gourd rattles played by a leader and helpers.",
+    "source": "https://archive.org/details/yumanyaquimusic00dens"
+   },
+   {
+    "text": "The songs are sung in an ancient language not understood by the general population.",
+    "source": "https://archive.org/details/yumanyaquimusic00dens"
+   },
+   {
+    "text": "Mohave Bird Dance songs are common knowledge within the tribe.",
+    "source": "https://archive.org/details/yumanyaquimusic00dens"
    }
-  ]
+  ],
+  "citation": {
+   "claims": 6,
+   "supported": 6,
+   "rate": 1.0
+  },
+  "images": [
+   {
+    "title": "File:Martha Graham Bertram Ross 1961.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Martha_Graham_Bertram_Ross_1961.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Martha_Graham_Bertram_Ross_1961.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 1065,
+    "height": 1600,
+    "license": "Public domain",
+    "license_url": null,
+    "artist": "Carl Van Vechten",
+    "description": "Martha Graham mit Bertram Ross in Visionary recital, aufgenommen von Carl van Vechten am 27. Juni 1961.",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AMartha_Graham_Bertram_Ross_1961.jpg",
+    "attribution": "Carl Van Vechten / Wikimedia Commons / Public domain"
+   },
+   {
+    "title": "File:Isadora Duncan 1903.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Isadora_Duncan_1903.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Isadora_Duncan_1903.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 807,
+    "height": 964,
+    "license": "Public domain",
+    "license_url": null,
+    "artist": "Raymond Duncan",
+    "description": "Isadora Duncan at Theatre of Dionysus, Athens",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AIsadora_Duncan_1903.jpg",
+    "attribution": "Raymond Duncan / Wikimedia Commons / Public domain"
+   },
+   {
+    "title": "File:Laban and pupils.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/8d/Laban_and_pupils.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/8/8d/Laban_and_pupils.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 792,
+    "height": 591,
+    "license": "Public domain",
+    "license_url": null,
+    "artist": "AnonymousUnknown author",
+    "description": "Rudolf von Laban (1879-1958) in the centre of his pupils.",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ALaban_and_pupils.jpg",
+    "attribution": "AnonymousUnknown author / Wikimedia Commons / Public domain"
+   },
+   {
+    "title": "File:Alvin Ailey - Revelations.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Alvin_Ailey_-_Revelations.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Alvin_Ailey_-_Revelations.jpg/1280px-Alvin_Ailey_-_Revelations.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 3000,
+    "height": 1997,
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "artist": "Knight Foundation",
+    "description": "Alvin Ailey American Dance Theatre performs legendary Alvin Ailey's Revelations in Miami's Adrienne Arsht Center for the Performing Arts.",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AAlvin_Ailey_-_Revelations.jpg",
+    "attribution": "Knight Foundation / Wikimedia Commons / CC BY-SA 2.0"
+   }
+  ],
+  "gaps": [
+   "Specific footwork mechanics (steps, counts) are not detailed.",
+   "Arm and hand positions are not described.",
+   "Contemporary costume details are missing.",
+   "Specific 'what to avoid' cultural protocols for outsiders are not explicitly listed."
+  ],
+  "confidence": 0.9,
+  "music_profile": {
+   "tempo_bpm": "not described in sources",
+   "meter": "5-8",
+   "rhythm_pattern": "Rattle approximately in eighth notes with frequent syncopation.",
+   "instruments": [
+    "Gourd rattle"
+   ],
+   "vocal_style": "Begun softly and gradually increasing in volume; lyrics in 'old language'.",
+   "musical_form": "Regular sequence of songs throughout the night; repeated portions sung four times.",
+   "mood_keywords": [
+    "nocturnal",
+    "rhythmic",
+    "evolving",
+    "traditional"
+   ],
+   "reference_recordings": [],
+   "sound_description": "The sound is dominated by the sharp, rhythmic pulse of multiple gourd rattles accompanying a lead male vocalist and his helpers. The songs often start quietly in the early night, building in intensity and volume toward dawn, featuring melodies that may consist of ascending and descending minor thirds."
+  },
+  "episode_brief": {
+   "title_hook": "The All-Night Migration",
+   "logline": "Follow the Cocopa singers and dancers through a marathon nocturnal ritual where ancient songs guide a rhythmic journey that only ends with the sunrise.",
+   "beats": [
+    "The lead singer Numa’wasoa’t prepares his gourd rattle as the sun sets.",
+    "Young women form a line in the dust, facing the seated singers.",
+    "The first songs of the cycle begin softly, barely audible above the night sounds.",
+    "The dancers begin their 15-foot back-and-forth transit, a movement they will repeat for hours.",
+    "Midnight passes, and the volume of the 'old language' songs begins to swell.",
+    "The rhythmic syncopation of the rattles intensifies as the dancers maintain their row formation.",
+    "The final songs of the sequence are performed at maximum volume as the first light of dawn appears."
+   ],
+   "visual_motifs": [
+    "Gourd rattles",
+    "A 15-foot path worn into the ground",
+    "The transition from firelight to dawn",
+    "A row of dancers moving in unison"
+   ],
+   "music_cue": "A song in 5-8 time with a steady eighth-note rattle pulse that gradually increases in volume."
+  },
+  "movie_ready": true,
+  "schema": 5,
+  "tradition_status": "living",
+  "researched_at": "2026-12-26T16:13:59Z",
+  "qc_score": 9.7
  },
- "teaching_withheld": "The Bird Dance is a traditional Yuman practice involving songs in an 'old language' and should be approached with respect for its cultural and historical significance to the Cocopa and Mohave people.",
- "fingerprint": "2d8b6438e236c7ce",
+ "readiness": {
+  "standard": "AR-2",
+  "have": 6,
+  "of": 6
+ },
+ "teaching_withheld": "Marked as possibly sacred or restricted and not yet read: the story is told, the dance is not taught until it has been read.",
+ "episodes": {
+  "status": "withheld-chapters",
+  "chapters": 0,
+  "scenes": 10,
+  "gaps": 4,
+  "runtime_min": 9,
+  "polished": false,
+  "file": "episodes/bird-dance.json"
+ },
+ "fingerprint": "75858458ea25e3f9",
  "updated": "2026-12-26"
 }

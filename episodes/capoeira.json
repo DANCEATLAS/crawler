@@ -2,7 +2,7 @@
  "slug": "capoeira",
  "name": "Capoeira",
  "pack_version": "e2",
- "built_at": "2026-12-26T07:57:19Z",
+ "built_at": "2026-12-26T17:37:13Z",
  "researched_at": "2026-12-11T03:47:34Z",
  "qc_score": 9.5,
  "status": "draft",
@@ -319,7 +319,8 @@
      "title": "Common mistakes and what to avoid",
      "duration_s": 60,
      "narration": [
-      "Avoid fixed stances or 'locking' joints; do not turn your back to the partner without a defensive transition."
+      "Avoid fixed stances or 'locking' joints; do not turn your back to the partner without a defensive transition.",
+      "Teachers of this dance warn against: crossing legs behind while doing ginga"
      ],
      "on_screen": [
       "Side-by-side: source-supported correction"
@@ -461,7 +462,8 @@
      "title": "Common mistakes and what to avoid",
      "duration_s": 60,
      "narration": [
-      "Avoid fixed stances or 'locking' joints; do not turn your back to the partner without a defensive transition."
+      "Avoid fixed stances or 'locking' joints; do not turn your back to the partner without a defensive transition.",
+      "Teachers of this dance warn against: crossing legs behind while doing ginga"
      ],
      "on_screen": [
       "Side-by-side: source-supported correction"
@@ -603,7 +605,8 @@
      "title": "Common mistakes and what to avoid",
      "duration_s": 60,
      "narration": [
-      "Avoid fixed stances or 'locking' joints; do not turn your back to the partner without a defensive transition."
+      "Avoid fixed stances or 'locking' joints; do not turn your back to the partner without a defensive transition.",
+      "Teachers of this dance warn against: crossing legs behind while doing ginga"
      ],
      "on_screen": [
       "Side-by-side: source-supported correction"
@@ -869,12 +872,80 @@
   ]
  },
  "teaching_formula": {
-  "basis": "family",
-  "source": "no lesson of this dance has been studied; what the studied teachers of its family (ritual-sacred) do stands in pedagogy/teaching_patterns.json (by_family) and is not copied here",
+  "basis": "this dance",
+  "source": "1 tutorial(s) of this dance studied",
+  "videos_studied": 1,
   "counting": "1-2, 1-2 (two beats a bar; practice pulse only)",
   "counting_basis": "meter-derived practice pulse; step timing not validated",
-  "common_mistakes": [],
-  "steps_as_taught": []
+  "demonstration": [
+   "views used by most teachers: front, mirror",
+   "tempo progression: full"
+  ],
+  "cues": [
+   "stand with your feet slightly wider",
+   "keep your back straight",
+   "stay relax and lose",
+   "arm up to protect",
+   "do not cross your legs behind",
+   "protect your face",
+   "stand on the ball of the foot",
+   "full hand on the ground",
+   "work both sides",
+   "toes pointing up",
+   "push from the hips",
+   "don't rush"
+  ],
+  "common_mistakes": [
+   "crossing legs behind while doing ginga"
+  ],
+  "segment_order": [
+   "intro",
+   "context",
+   "breakdown",
+   "recap"
+  ],
+  "steps_as_taught": [
+   {
+    "name": "Paralela",
+    "counts": "",
+    "description": "A standing position with feet slightly wider than shoulders."
+   },
+   {
+    "name": "Ginga",
+    "counts": "",
+    "description": "A rhythmic sidestep that is the fundamental movement of Capoeira."
+   },
+   {
+    "name": "Esquiva Lateral",
+    "counts": "",
+    "description": "A defensive move to avoid an attack by dodging low to the side."
+   },
+   {
+    "name": "Esquiva de Frente",
+    "counts": "",
+    "description": "A reactive defensive move to dodge from the Ginga."
+   },
+   {
+    "name": "Meia Lua de Frente",
+    "counts": "",
+    "description": "A kick where you draw an arch with your foot."
+   },
+   {
+    "name": "Bencao",
+    "counts": "",
+    "description": "A push kick."
+   },
+   {
+    "name": "Au",
+    "counts": "",
+    "description": "A cartwheel movement."
+   },
+   {
+    "name": "1ro Role",
+    "counts": "",
+    "description": "A combination of three moves: Negativa, Esquiva Lateral, and Rolamento."
+   }
+  ]
  },
  "gaps": [
   "tempo (bpm)",
@@ -893,6 +964,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "cb7eda0a92a912eb5641bc23421d2905d31a70094ea7d11494bab100abbcba11",
+ "input_fingerprint": "e266817384bb7bf975b26f0831f83a5cfd502e74c430f2e5a908c177cfc2e4b6",
  "hero_checked": "pass"
 }

@@ -1,0 +1,103 @@
+{
+ "slug": "ori-tahiti",
+ "version": 4,
+ "fingerprint": "18e6ef7b94a5dac1",
+ "asked_at": "2026-12-26T17:42:40Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Tamure",
+   "kind": "encyclopedia",
+   "chars": 1970
+  },
+  {
+   "url": "https://fr.wikipedia.org/wiki/’Ori_tahiti",
+   "kind": "encyclopedia",
+   "chars": 7999
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of this dance with its year changed",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "The tāmūrē, or tamouré as popularized in many 1960s recordings, is a dance from Tahiti and the Cook Islands.",
+   "stands_on": "https://en.wikipedia.org/wiki/Tamure",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The boys shake their knees (as scissors, from there the use of the word pāʻoti for this movement), and the girls shake their hips.",
+   "stands_on": "https://en.wikipedia.org/wiki/Tamure",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The real name of the dance is ʻori Tahiti (Tahitian dance).",
+   "stands_on": "https://en.wikipedia.org/wiki/Tamure",
+   "said_too": [
+    {
+     "source": "https://fr.wikipedia.org/wiki/’Ori_tahiti",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Le terme 'ori tahiti se traduit littéralement par « danse ('ori) tahitienne (tahiti) »."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "Le terme 'ori tahiti se traduit littéralement par danse tahitienne.",
+   "stands_on": "https://fr.wikipedia.org/wiki/’Ori_tahiti",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Cette pratique regroupe les modes d'expression culturels les plus forts et les plus vifs de danse traditionnelle.",
+   "stands_on": "https://fr.wikipedia.org/wiki/’Ori_tahiti",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Les mouvements des hommes diffèrent de ceux des femmes, laissant apparaître deux styles chorégraphiques bien distincts.",
+   "stands_on": "https://fr.wikipedia.org/wiki/’Ori_tahiti",
+   "said_too": [],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 2,
+  "names_nothing": 0,
+  "from_its_own_source": 0,
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 3,
+  "same": 1,
+  "otherwise": 0,
+  "part": 0,
+  "no": 0,
+  "the_two_differed": 1,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [
+  {
+   "statement": 5,
+   "source": "https://en.wikipedia.org/wiki/Tamure",
+   "quote": "The boys shake their knees (as scissors, from there the use of the word pāʻoti (scissors) for this movement), and the girls shake their hips (and their long, loose hair, if they have it).",
+   "why": "the two readers differed"
+  }
+ ],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 0,
+  "hal": 0,
+  "eric": 0
+ }
+}

@@ -1,0 +1,66 @@
+{
+ "youtube_id": "jM7QZClxpqA",
+ "slug": "daggering",
+ "dance": "Daggering",
+ "kind": "performance",
+ "analysed_at": "2026-12-26T17:10:28Z",
+ "url": "https://www.youtube.com/watch?v=jM7QZClxpqA",
+ "identity_card": false,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 300,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "observation": {
+  "setting": "Indoors on a tiled floor in a room with a freezer and doorway visible in the background",
+  "dancers": "One male solo dancer",
+  "formation_and_space": "Solo stationary dancer staying in one spot",
+  "posture": "Torso upright with a slight forward lean, knees bent in a low stance, weight shifting dynamically between feet",
+  "footwork": "Bouncing, rapid stepping, sliding, and hopping on feet with quick weight changes keeping pace with the fast beat",
+  "arms_and_hands": "Arms held loosely near the sides, elbows bent, hands moving rhythmically with the upper body",
+  "hips_and_torso": "Rapid hip thrusts, pelvic isolations, and rhythmic bouncing of the torso",
+  "partnering": "None",
+  "levels_jumps_turns": "Low level with deep knee bends, small hops and jumping steps",
+  "costume_and_props": "White t-shirt, dark jeans, white belt, and white sneakers",
+  "cannot_infer": "Exact footwork subtleties due to low-resolution camera framing",
+  "music_heard": {
+   "instruments": [
+    "electronic drums",
+    "synth bass"
+   ],
+   "vocals": "chorus",
+   "tempo_feel": "fast",
+   "meter_feel": "duple"
+  },
+  "signature_moments": [
+   {
+    "start_s": 2,
+    "end_s": 15,
+    "what": "Low stance with rapid pelvic thrusts and bouncing footwork"
+   },
+   {
+    "start_s": 25,
+    "end_s": 38,
+    "what": "Fast rapid hopping and jumping steps while maintaining pelvic movement"
+   }
+  ]
+ },
+ "verification": "model_candidate",
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-26T17:20:07Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "A solo dancer performing dancehall-style pelvic thrusts and rapid footwork.",
+    "why": "The video features the characteristic pelvic thrusts and high-energy dancehall movements associated with Daggering, even though it is performed as a solo routine.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
+}

@@ -113,7 +113,22 @@
    }
   ]
  },
- "hear": [],
+ "hear": [
+  {
+   "title": "An dro",
+   "artist": "Alan Stivell",
+   "named_in_sources": true,
+   "named_by": "the dance's research",
+   "two_sources": null,
+   "links": {
+    "spotify": "https://open.spotify.com/search/Alan%20Stivell%20An%20dro",
+    "apple_music": "https://music.apple.com/search?term=Alan%20Stivell%20An%20dro",
+    "youtube_music": "https://music.youtube.com/search?q=Alan%20Stivell%20An%20dro",
+    "youtube": "https://www.youtube.com/results?search_query=Alan%20Stivell%20An%20dro",
+    "deezer": "https://www.deezer.com/search/Alan%20Stivell%20An%20dro"
+   }
+  }
+ ],
  "discover": {
   "performers": [],
   "songs": [],
@@ -205,8 +220,8 @@
    "oldest_since": "2026-12-25"
   },
   "recording": {
-   "held": 0,
-   "oldest_since": null
+   "held": 1,
+   "oldest_since": "2026-12-26"
   },
   "clock_started": "2026-12-02"
  },
@@ -274,19 +289,27 @@
     }
    },
    "arms": {
-    "grade": "not_compared",
+    "grade": "general",
     "kinds": [
      "words",
      "film"
-    ]
+    ],
+    "in_their_words": {
+     "first": "Adjacent dancers",
+     "second": "Dancers hold hands in a circle"
+    }
    },
    "steps": {
-    "grade": "not_compared",
+    "grade": "held",
     "kinds": [
      "words",
      "lesson",
      "film"
     ],
+    "in_their_words": {
+     "first": "step side-left on the left foot",
+     "second": "two steps to the left"
+    },
     "grades": [
      "core.basic_steps"
     ]
@@ -302,9 +325,10 @@
     ]
    },
    "tempo": {
-    "grade": "not_compared",
+    "grade": "read",
     "kinds": [
      "words",
+     "measure",
      "film"
     ],
     "grades": [
@@ -312,11 +336,15 @@
     ]
    },
    "instruments": {
-    "grade": "not_compared",
+    "grade": "held",
     "kinds": [
      "words",
      "film"
-    ]
+    ],
+    "in_their_words": {
+     "first": "Accordion, Flute",
+     "second": "accordion, flute"
+    }
    },
    "songs": {
     "grade": "one",
@@ -336,11 +364,11 @@
    }
   },
   "counts": {
-   "held": 1,
-   "general": 3,
+   "held": 3,
+   "general": 4,
    "otherwise": 0,
-   "read": 1,
-   "not_compared": 5,
+   "read": 2,
+   "not_compared": 1,
    "one": 3
   }
  },

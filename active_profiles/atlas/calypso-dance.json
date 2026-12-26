@@ -1,7 +1,47 @@
 {
   "candidate_material": {
-    "interaction_profile": {},
-    "movement_profile": {},
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [
+        {
+          "description": "Backward torso posture and forward knee flexion while maintaining balance on feet akimbo.",
+          "source": "https://en.wikipedia.org/wiki/Limbo_(dance)"
+        },
+        {
+          "description": "Forward foot shuffle under a low horizontal bar without turning head or letting body parts touch the floor.",
+          "source": "https://en.wikipedia.org/wiki/Limbo_(dance)"
+        }
+      ],
+      "prerequisites": [],
+      "social_formats": [
+        {
+          "description": "Single-file competitive contest where bar height drops each round until one winner remains.",
+          "source": "https://en.wikipedia.org/wiki/Limbo_(dance)"
+        }
+      ]
+    },
+    "movement_profile": {
+      "arms_and_hands": "Extended outward or along the body for balance; hands must not touch the floor.",
+      "difficulty": "advanced",
+      "footwork": "Feet akimbo, shuffling forward step-by-step to push the body under the bar.",
+      "formation_and_space": "Single-file queue approaching a horizontal bar set upon two vertical supports.",
+      "hips_and_torso": "Hips extended forward while back arches backwards; pelvic hinge creates clearance under the bar.",
+      "levels_and_jumps": "Extreme low-level ground proximity without jumps.",
+      "partnering": "Solo movement under the bar, though secondary performers may hold human bars using their limbs.",
+      "posture": "Torso arched deeply backwards toward the floor, knees bent forward, head facing straight upward without turning to the side.",
+      "signature_moves": [
+        {
+          "description": "Shuffling forward while back is arched horizontally parallel to the ground to pass under the bar.",
+          "name": "Bar clearance shuffle"
+        },
+        {
+          "description": "Performing the backward arch shuffle under a flaming horizontal bar.",
+          "name": "Fire bar passage"
+        }
+      ],
+      "tempo_feel": "Steady rhythmic shuffling driving sustained balance.",
+      "what_to_avoid": "Do not turn head or neck to the side; do not let hands, knees, shoulders, or back touch the floor or touch the bar."
+    },
     "music_profile": {
       "instruments": [
         "Afro-Caribbean drums",
@@ -38,10 +78,15 @@
       "tempo_bpm": "not described in sources",
       "vocal_style": "Calypso and soca call-and-response vocal chants."
     },
-    "teaching": {}
+    "teaching": {
+      "basic_steps": [],
+      "formation": "Single-file line of dancers approaching a horizontal bar.",
+      "level_notes": "",
+      "rhythm": "Accented Afro-Caribbean drum patterns or 4/4 clave-based calypso/mento rhythm."
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "ef78755833f00fbf7d01a13e3a68f77214a9b7b61b8d4f418ee77ab73093a106",
+  "fingerprint": "dbc7db6e9117f65e1f7f4baab37c4e7e90f53b3060c225267355ed2082463c82",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -106,6 +151,6 @@
     "https://de.wikipedia.org/wiki/Limbo_(Tanz)",
     "https://it.wikipedia.org/wiki/Limbo_(ballo)"
   ],
-  "state": "teaching_withheld",
+  "state": "researching",
   "video_evidence": []
 }

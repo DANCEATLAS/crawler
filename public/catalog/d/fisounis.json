@@ -168,7 +168,7 @@
  },
  "readiness": {
   "standard": "AR-2",
-  "have": 3,
+  "have": 9,
   "of": 15,
   "missing": [
    {
@@ -178,30 +178,6 @@
    {
     "key": "footwork_counts",
     "label": "the steps with their counts"
-   },
-   {
-    "key": "posture",
-    "label": "posture"
-   },
-   {
-    "key": "arms",
-    "label": "arms and hands"
-   },
-   {
-    "key": "formation",
-    "label": "formation and use of space"
-   },
-   {
-    "key": "signature_moves",
-    "label": "two or more signature moves"
-   },
-   {
-    "key": "rhythm",
-    "label": "tempo, meter or the teacher's count"
-   },
-   {
-    "key": "sound",
-    "label": "the instruments and what the music sounds like"
    },
    {
     "key": "lesson_plan",
@@ -219,8 +195,67 @@
     "key": "picture",
     "label": "a licensed picture or licensed footage"
    }
-  ]
+  ],
+  "via": {
+   "posture": "performance",
+   "arms": "performance",
+   "formation": "performance",
+   "signature_moves": "performance",
+   "rhythm": "performance",
+   "sound": "performance"
+  }
  },
+ "performances": [
+  {
+   "youtube_id": "IxCDTKbyBmU",
+   "url": "https://www.youtube.com/watch?v=IxCDTKbyBmU",
+   "analysed_on": "2026-12-26",
+   "observation": {
+    "setting": "indoor room with pale walls, a potted plant on the left and a wardrobe on the right",
+    "dancers": "one male solo dancer",
+    "formation_and_space": "solo dancer dancing in place, occasionally turning or traveling slightly side to side",
+    "posture": "upright torso, knees slightly bent during springy steps and lifts",
+    "footwork": "fast, light steps and hops in place, crossing steps, toe taps, and kicks, landing rhythmically with the music",
+    "arms_and_hands": "arms held wide out to the sides at shoulder height, elbows slightly soft, hands open",
+    "hips_and_torso": "torso remains upright and relatively stable while legs execute steps and kicks",
+    "partnering": "none",
+    "levels_jumps_turns": "hops and low springy jumps, leg extensions and high kicks to the front and side, occasional pivoting turns",
+    "costume_and_props": "black long-sleeved shirt, black trousers tucked into white socks with black shoes, and a dark sash wrapped around the waist",
+    "cannot_infer": "exact weight distribution on the floor due to static camera angle and low resolution",
+    "music_heard": {
+     "instruments": [
+      "accordion",
+      "percussion"
+     ],
+     "vocals": "none",
+     "tempo_feel": "fast",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 15,
+      "end_s": 27,
+      "what": "The dancer crosses one leg in front of the other while kicking and hopping rhythmically."
+     },
+     {
+      "start_s": 40,
+      "end_s": 52,
+      "what": "Extended high kicks crossing side to side with springing hops on the supporting leg."
+     },
+     {
+      "start_s": 118,
+      "end_s": 128,
+      "what": "Repeated side-to-side kicks with traveling steps and wide arms."
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
@@ -230,6 +265,6 @@
   "polished": false,
   "file": "episodes/fisounis.json"
  },
- "fingerprint": "b8b2df1b59764dad",
+ "fingerprint": "31064c9f431fb8b4",
  "updated": "2026-12-26"
 }

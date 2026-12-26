@@ -1,10 +1,11 @@
 {
  "youtube_id": "ZUTKLM4XXYQ",
- "slug": "arkan",
+ "slug": "arkan-dance",
  "dance": "Arkan",
  "kind": "performance",
- "analysed_at": "2026-11-25T04:06:19Z",
+ "analysed_at": "2026-12-26T17:04:50Z",
  "url": "https://www.youtube.com/watch?v=ZUTKLM4XXYQ",
+ "identity_card": false,
  "observation_window": {
   "start_s": 0,
   "end_s": 300,
@@ -14,21 +15,21 @@
  },
  "status": "ok",
  "observation": {
-  "setting": "on a stage indoors with a painted mountain backdrop and theatre curtains framing the scene, viewed by an audience",
+  "setting": "indoor stage with painted mountain landscape backdrop and audience silhouettes in the foreground",
   "dancers": "eight men in a group",
-  "formation_and_space": "starts in a line across the stage, transitions into a closed circle holding shoulders and arms, and back to a line",
-  "posture": "upright torso with flexible knees and grounded weight, bending slightly when crouching in the circle",
-  "footwork": "stepping side to side, high knee lifts, and leaps on the beat; intricate footwork details cannot be determined from the video resolution",
-  "arms_and_hands": "arms at sides initially, then hands placed on adjacent dancers' shoulders and waists while in a circle, and extended outwards in some movements",
-  "hips_and_torso": "torso mostly upright with slight bends during circular formations; hip movements cannot be clearly seen",
-  "partnering": "group circle formation with shoulder and waist holds, no couple partnering",
-  "levels_jumps_turns": "incorporates leaps, high kicks, and brief crouches or knee drops in the circle formation",
-  "costume_and_props": "white embroidered long-sleeved shirts, red trousers/breeches, brown belts, dark vests draped over shoulders, and reddish boots",
-  "cannot_infer": "fast footwork details, exact weight distribution, and subtle upper body isolations due to stage distance and video resolution",
+  "formation_and_space": "starts in a line, transitions into a closed circle holding shoulders, traveling in a circle across the stage",
+  "posture": "upright torso, slight forward lean in circle formation, knees bending for high kicks and squats",
+  "footwork": "high knee lifts, stamping, jumping, hopping on one leg while extending the other, moving in a circular step pattern",
+  "arms_and_hands": "initially hanging by sides or resting near waist; in circle formation, arms are extended to hold the shoulders or upper arms of adjacent dancers",
+  "hips_and_torso": "torso remains relatively stable with occasional leaning during turns and squats",
+  "partnering": "group formation holding shoulders in a circle, moving collectively",
+  "levels_jumps_turns": "frequent jumps, high kicks, knee dips, and a sequence where dancers squat low to the floor while maintaining the circle",
+  "costume_and_props": "white embroidered shirts with belts, red wide-legged trousers, red boots, and dark vests or capes worn over the shirts",
+  "cannot_infer": "exact foot friction or subtle weight shifts obscured by distance and stage lighting",
   "music_heard": {
    "instruments": [
     "accordion",
-    "violins",
+    "violin",
     "percussion"
    ],
    "vocals": "chorus",
@@ -38,36 +39,36 @@
   "signature_moments": [
    {
     "start_s": 46,
-    "end_s": 59,
-    "what": "dancers in a circle holding shoulders while stepping and kicking with high knee lifts"
+    "end_s": 58,
+    "what": "dancers form a circle holding each other's shoulders and execute high knee lifts while traveling in a circle"
    },
    {
-    "start_s": 103,
-    "end_s": 120,
-    "what": "dancers forming a tight circle, lifting their arms high while continuing high-knee steps"
+    "start_s": 102,
+    "end_s": 126,
+    "what": "circle of dancers lifts arms overhead while continuing high steps and drops into rhythmic squats"
    },
    {
     "start_s": 150,
     "end_s": 160,
-    "what": "dancers in circle dropping low towards the floor in a squatting motion while stepping"
+    "what": "dancers drop down into deep knee squats while maintaining shoulder hold in the circle"
    },
    {
-    "start_s": 215,
+    "start_s": 218,
     "end_s": 232,
-    "what": "dancers in a line holding hands and executing high knee lifts in unison"
+    "what": "line of dancers holding hands executes synchronized high kicks to the side"
    }
   ]
  },
  "verification": "model_candidate",
- "attempts": 1,
+ "attempts": 2,
  "identity": {
   "version": 2,
-  "asked_at": "2026-12-05T20:20:36Z",
+  "asked_at": "2026-12-26T17:15:42Z",
   "readings": [
    {
     "verdict": "this_dance",
-    "shows": "Ukrainian Hutsul Arkan dance performed by a professional folk ensemble",
-    "why": "The video depicts the traditional Hutsul circle dance, including characteristic shoulder holds, high knee lifts, and squatting movements performed by men in folk attire.",
+    "shows": "A professional folk ensemble performing the traditional Hutsul Arkan dance.",
+    "why": "The video features the characteristic shoulder-hold circle formation, rhythmic stamping, and high-energy footwork typical of the Hutsul Arkan ritual dance.",
     "model": "gemini-3.1-flash-lite"
    }
   ],

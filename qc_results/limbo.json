@@ -1,6 +1,6 @@
 {
  "slug": "limbo",
- "qc_at": "2026-12-25T17:26:40Z",
+ "qc_at": "2026-12-26T16:28:48Z",
  "version": "v3.3",
  "judge_version": "j3",
  "publish_gate": "publish",
@@ -83,8 +83,8 @@
   },
   {
    "gate": "sacred_handled",
-   "ok": false,
-   "detail": "sacred=True cues=['ritual', 'ceremon', 'funeral', 'spirit'] read=None"
+   "ok": true,
+   "detail": "sacred=False cues=['ritual', 'ceremon', 'funeral', 'spirit'] read=open"
   }
  ],
  "judge": {
@@ -103,14 +103,12 @@
   "verdict": "publish",
   "notes": "Comprehensive, accurate profile of limbo dancing, tracing its funerary origins in Tobago to global theatrical and competitive phenomena."
  },
- "judge_reused": false,
+ "judge_reused": true,
  "duplicate_of": null,
- "is_sacred": true,
- "restriction": null,
+ "is_sacred": false,
+ "restriction": "open",
  "reasons": [
-  "sacred_handled",
-  "judge_score=10.0",
-  "sacred"
+  "judge_score=10.0"
  ],
  "citation": {
   "claims": 7,

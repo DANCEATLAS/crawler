@@ -1,10 +1,11 @@
 {
  "youtube_id": "olIV-JDAQkg",
- "slug": "dai-peacock-dance",
- "dance": "Peacock Dance of the Dai",
+ "slug": "peacock-dance-china",
+ "dance": "Peacock Dance (Dai)",
  "kind": "performance",
- "analysed_at": "2026-11-26T20:59:27Z",
+ "analysed_at": "2026-12-26T17:12:17Z",
  "url": "https://www.youtube.com/watch?v=olIV-JDAQkg",
+ "identity_card": false,
  "observation_window": {
   "start_s": 0,
   "end_s": 300,
@@ -14,21 +15,21 @@
  },
  "status": "ok",
  "observation": {
-  "setting": "Inside a large tent or yurt structure with wooden flooring, surrounded by seated spectators and displays, suggesting a cultural festival or exhibition.",
-  "dancers": "One solo female dancer",
-  "formation_and_space": "Solo performer moving in a circular wooden performance area",
-  "posture": "Upright torso with soft knees and fluid weight shifts",
-  "footwork": "Stepping and turning on the balls of the feet; exact weight transfer details are obscured by long skirt and low-resolution video",
-  "arms_and_hands": "Arms held fluidly at shoulder height with expressive hand gestures and finger articulation; one hand often raised overhead",
-  "hips_and_torso": "Subtle hip figures and torso undulations",
-  "partnering": "None",
-  "levels_jumps_turns": "Low floor drops onto knees, turns, and brief elevations",
-  "costume_and_props": "Teal blue two-piece costume with a draped long skirt and a decorative feather piece in hair",
-  "cannot_infer": "Exact foot placement and precise rhythmic synchronization are uncertain due to long skirt coverage and camera angle/resolution",
+  "setting": "indoor cultural event inside a large marquee tent with a wooden circular dance floor, surrounded by seated spectators and display booths",
+  "dancers": "one female solo dancer",
+  "formation_and_space": "solo dancer moving around a circular wooden dance floor",
+  "posture": "upright torso with soft knee bends and fluid posture shifts",
+  "footwork": "barefoot steps, turns, and floor kneeling transitions, difficult to discern exact beat placement due to low frame rate",
+  "arms_and_hands": "arms extended gracefully with articulated hand movements mimicking bird feathers, one hand held high with fingers curled",
+  "hips_and_torso": "fluid hip sways and torso bends accompanying arm gestures",
+  "partnering": "none",
+  "levels_jumps_turns": "spins, turns, and kneeling on the floor",
+  "costume_and_props": "teal turquoise two-piece outfit with a long flowing skirt and blue feather hair accessory",
+  "cannot_infer": "exact footwork details and precise weight transfer cannot be determined due to low resolution and video compression",
   "music_heard": {
    "instruments": [
-    "guzheng",
-    "keyboard"
+    "keyboard",
+    "traditional string instrument (zither-like)"
    ],
    "vocals": "chorus",
    "tempo_feel": "moderate",
@@ -36,32 +37,37 @@
   },
   "signature_moments": [
    {
+    "start_s": 0,
+    "end_s": 6,
+    "what": "standing in place with one arm raised high and fingers curled in a bird-like gesture"
+   },
+   {
     "start_s": 27,
-    "end_s": 32,
-    "what": "Dancer slowly drops to one knee with arms extended and curved, mimicking graceful bird movements"
+    "end_s": 34,
+    "what": "lowering body toward the floor while keeping arms fluidly moving"
    },
    {
     "start_s": 53,
-    "end_s": 56,
-    "what": "A quick low spin ending on the floor"
+    "end_s": 60,
+    "what": "graceful turning spin on the circular floor"
    },
    {
     "start_s": 236,
-    "end_s": 252,
-    "what": "Kneeling on the floor with upper body swaying and arms tracing undulating paths"
+    "end_s": 253,
+    "what": "kneeling on the floor with upper body undulating and arms gesturing outward"
    }
   ]
  },
  "verification": "model_candidate",
- "attempts": 1,
+ "attempts": 2,
  "identity": {
   "version": 2,
-  "asked_at": "2026-12-06T20:17:14Z",
+  "asked_at": "2026-12-26T17:20:33Z",
   "readings": [
    {
     "verdict": "this_dance",
-    "shows": "A solo female dancer performing traditional Dai peacock dance movements.",
-    "why": "The dancer's fluid arm gestures, finger articulation, and bird-like movements are characteristic of the Dai Peacock Dance.",
+    "shows": "a solo performance of the Dai Peacock Dance",
+    "why": "The dancer uses the characteristic 'three-bends' posture, fluid hand articulations, and bird-like movements consistent with the unarmed contemporary style of the Dai Peacock Dance.",
     "model": "gemini-3.1-flash-lite"
    }
   ],

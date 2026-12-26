@@ -83,7 +83,12 @@
     "https://arxiv.org/abs/2612.16012",
     "https://arxiv.org/abs/2612.09197",
     "https://arxiv.org/abs/2612.08536",
-    "https://arxiv.org/abs/2612.07578"
+    "https://arxiv.org/abs/2612.07578",
+    "https://arxiv.org/abs/2612.40137",
+    "https://arxiv.org/abs/2612.35593",
+    "https://arxiv.org/abs/2612.03541",
+    "https://arxiv.org/abs/2612.03513",
+    "https://arxiv.org/abs/2611.37484"
    ],
    "machines_that_befriend": [
     "https://europepmc.org/article/MED/43211180",
@@ -106,7 +111,7 @@
    "teaching_with_devices": "2026-12-23",
    "makers_of_music": "2026-12-24",
    "children_and_devices": "2026-12-25",
-   "natural_behaviour_with_a_person": "2026-12-18",
+   "natural_behaviour_with_a_person": "2026-12-26",
    "machines_that_befriend": "2026-12-19",
    "what_dancing_does": "2026-12-20"
   },
@@ -116,7 +121,7 @@
    "teaching_with_devices": 10,
    "makers_of_music": 10,
    "children_and_devices": 10,
-   "natural_behaviour_with_a_person": 5,
+   "natural_behaviour_with_a_person": 10,
    "machines_that_befriend": 5,
    "what_dancing_does": 5
   },
@@ -126,7 +131,7 @@
    "teaching_with_devices": 5,
    "makers_of_music": 6,
    "children_and_devices": 5,
-   "natural_behaviour_with_a_person": 1,
+   "natural_behaviour_with_a_person": 4,
    "machines_that_befriend": 4,
    "what_dancing_does": 3
   },
@@ -738,6 +743,54 @@
      "read": "gemini-3.5-flash-lite",
      "confirmed": "gemini-3.1-flash-lite"
     }
+   },
+   {
+    "on": "2026-12-26",
+    "subject": "natural_behaviour_with_a_person",
+    "title": "MiniSkydive: Exploring Open-Source Full-Duplex Agents for Real-Time Computer Use and Interaction",
+    "published": "2026-12-21",
+    "journal": "arXiv (a preprint: not reviewed)",
+    "address": "https://arxiv.org/abs/2612.35593",
+    "says": "MiniSkydive is a training-free full-duplex agent achieving real-time desktop interaction by decoupling perception from execution and unifying fast and slow reasoning.",
+    "touches": "L1.1",
+    "how": "supports",
+    "why": "Demonstrates real-time full-duplex conversational agent interaction matching talk speed.",
+    "by": {
+     "read": "gemini-3.5-flash-lite",
+     "confirmed": "gemini-3.1-flash-lite"
+    }
+   },
+   {
+    "on": "2026-12-26",
+    "subject": "natural_behaviour_with_a_person",
+    "title": "Schema-Mem: Structured and Evolving Memory for Long-term Conversational Knowledge",
+    "published": "2026-12-02",
+    "journal": "arXiv (a preprint: not reviewed)",
+    "address": "https://arxiv.org/abs/2612.03541",
+    "says": "Schema-Mem is a structured and evolving memory framework using fact-level schema units to maintain long-term conversational knowledge and produce reliable responses.",
+    "touches": "P8",
+    "how": "supports",
+    "why": "Improves long-term memory for conversational knowledge across visits.",
+    "by": {
+     "read": "gemini-3.5-flash-lite",
+     "confirmed": "gemini-3.1-flash-lite"
+    }
+   },
+   {
+    "on": "2026-12-26",
+    "subject": "natural_behaviour_with_a_person",
+    "title": "Guided Speaker Embedding Based Multiparty VAP",
+    "published": "2026-12-02",
+    "journal": "arXiv (a preprint: not reviewed)",
+    "address": "https://arxiv.org/abs/2612.03513",
+    "says": "gMuVAP uses iterative speaker profiles and identifier dropout to accurately predict turn-taking in multiparty conversations when face embeddings are missing.",
+    "touches": "E4",
+    "how": "supports",
+    "why": "Aids hearing and turn-taking when visual sensors fail in multi-party settings.",
+    "by": {
+     "read": "gemini-3.5-flash-lite",
+     "confirmed": "gemini-3.1-flash-lite"
+    }
    }
   ],
   "nights": [
@@ -930,8 +983,23 @@
     ],
     "how": "read",
     "kept": 3
+   },
+   {
+    "day": "2026-12-26",
+    "subject": "natural_behaviour_with_a_person",
+    "from_the_second_index": 25,
+    "in_the_index": 30,
+    "given_newest_first": true,
+    "new": 5,
+    "readings": 5,
+    "models": [
+     "gemini-3.5-flash-lite",
+     "gemini-3.1-flash-lite"
+    ],
+    "how": "read",
+    "kept": 3
    }
   ],
-  "turn": 13
+  "turn": 14
  }
 }

@@ -1,0 +1,118 @@
+{
+ "slug": "pointe-technique",
+ "version": 4,
+ "fingerprint": "5268c311417d32eb",
+ "asked_at": "2026-12-26T17:45:48Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Pointe_technique",
+   "kind": "encyclopedia",
+   "chars": 9729
+  },
+  {
+   "url": "https://es.wikipedia.org/wiki/Técnica_de_puntas",
+   "kind": "encyclopedia",
+   "chars": 8000
+  },
+  {
+   "url": "https://fr.wikipedia.org/wiki/Pointes",
+   "kind": "encyclopedia",
+   "chars": 8000
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Spitzentanz",
+   "kind": "encyclopedia",
+   "chars": 8000
+  },
+  {
+   "url": "https://it.wikipedia.org/wiki/En_pointe",
+   "kind": "encyclopedia",
+   "chars": 3177
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of this dance with its year changed",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "Pointe technique involves supporting all body weight on the tips of fully extended feet in pointe shoes.",
+   "stands_on": "https://en.wikipedia.org/wiki/Pointe_technique",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "A dancer can transition to en pointe via relevé, sauté, or piqué.",
+   "stands_on": "https://en.wikipedia.org/wiki/Pointe_technique",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Bones in the feet begin to harden between 8 and 14 years of age.",
+   "stands_on": "https://en.wikipedia.org/wiki/Pointe_technique",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Geneviève Gosselin executed early pointe technique in 1813.",
+   "stands_on": "https://fr.wikipedia.org/wiki/Pointes",
+   "said_too": [
+    {
+     "source": "https://it.wikipedia.org/wiki/En_pointe",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "La prima danzatrice a indossarle fu infatti la sua allieva Geneviève Gosselin nel 1813"
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "Marie Taglioni danced part of La Sylphide en pointe in 1832.",
+   "stands_on": "https://fr.wikipedia.org/wiki/Pointes",
+   "said_too": [],
+   "said_otherwise": [
+    {
+     "source": "https://it.wikipedia.org/wiki/En_pointe",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Maria Taglioni eseguì l'intero balletto La Sylphide \"en pointe\""
+    }
+   ]
+  },
+  {
+   "text": "Les Ballets Trockadero de Monte Carlo formed in September 1974 showing male dancers performing en pointe.",
+   "stands_on": "https://de.wikipedia.org/wiki/Spitzentanz",
+   "said_too": [],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 4,
+  "names_nothing": 0,
+  "from_its_own_source": 2,
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 3,
+  "same": 1,
+  "otherwise": 1,
+  "part": 0,
+  "no": 0,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 0,
+  "hal": 0,
+  "eric": 0
+ }
+}

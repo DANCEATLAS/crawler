@@ -2,7 +2,7 @@
  "slug": "zeybek",
  "name": "Zeybek",
  "pack_version": "e2",
- "built_at": "2026-12-26T07:57:21Z",
+ "built_at": "2026-12-26T17:37:14Z",
  "researched_at": "2026-12-23T17:13:52Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -804,8 +804,8 @@
  },
  "teaching_formula": {
   "basis": "this dance",
-  "source": "1 tutorial(s) of this dance studied",
-  "videos_studied": 1,
+  "source": "2 tutorial(s) of this dance studied",
+  "videos_studied": 2,
   "counting": "9/4",
   "counting_basis": "studied dance-specific tutorial",
   "demonstration": [
@@ -827,11 +827,42 @@
   "common_mistakes": [],
   "segment_order": [
    "intro",
-   "full_demo",
    "context",
-   "breakdown"
+   "full_demo",
+   "breakdown",
+   "recap"
   ],
   "steps_as_taught": [
+   {
+    "name": "1.figür Düz",
+    "counts": "",
+    "description": "Straight figure step in Zeybek"
+   },
+   {
+    "name": "2.figür Kollu",
+    "counts": "",
+    "description": "Arm-focused figure step"
+   },
+   {
+    "name": "3.figür diz kırma",
+    "counts": "",
+    "description": "Knee bending figure"
+   },
+   {
+    "name": "4.figür Eşme",
+    "counts": "",
+    "description": "Eşme movement figure"
+   },
+   {
+    "name": "5.figür Eşme 2",
+    "counts": "",
+    "description": "Second variation of Eşme"
+   },
+   {
+    "name": "6.figür Atik",
+    "counts": "",
+    "description": "Agile/Atik figure step"
+   },
    {
     "name": "Üçleme",
     "counts": "9/4",
@@ -851,36 +882,6 @@
     "name": "Gezinleme",
     "counts": "9/4",
     "description": "Free walking movement in a circular path."
-   },
-   {
-    "name": "Hazırlık",
-    "counts": "9/4",
-    "description": "Preparation movement where the male dancer kneels and touches the ground before rising."
-   },
-   {
-    "name": "Düz",
-    "counts": "9/4",
-    "description": "Straight step starting with ucleme and bas-cek movements in a circle."
-   },
-   {
-    "name": "Selam",
-    "counts": "9/4",
-    "description": "Greeting movement turning the body into the circle with bas-cek and kol sallama."
-   },
-   {
-    "name": "Eşme - 1",
-    "counts": "9/4",
-    "description": "Sweeping movement with the right foot across the left knee."
-   },
-   {
-    "name": "Eşme - 2",
-    "counts": "9/4",
-    "description": "Knee drop and rise movement combined with foot sweeping."
-   },
-   {
-    "name": "Atik",
-    "counts": "9/4",
-    "description": "Agile movement with knee drops and foot dragging in circular motion."
    }
   ]
  },
@@ -899,6 +900,6 @@
  "claims_verified": 9,
  "claims": 9,
  "polished": false,
- "input_fingerprint": "f18483b0edf41423130f823ef7481a6588b5baa1a512281855f7e1c952178047",
+ "input_fingerprint": "03f4099381a1bc2321e8c9b2dbf3d87103e3020907c05109a3fb6de068c54966",
  "hero_checked": "pass"
 }

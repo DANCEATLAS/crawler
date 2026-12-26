@@ -301,19 +301,16 @@
  },
  "readiness": {
   "standard": "AR-2",
-  "have": 13,
+  "have": 14,
   "of": 15,
   "missing": [
-   {
-    "key": "footwork_counts",
-    "label": "the steps with their counts"
-   },
    {
     "key": "picture",
     "label": "a licensed picture or licensed footage"
    }
   ],
   "via": {
+   "footwork_counts": "lesson",
    "study_video": "lesson"
   },
   "ritual_context": true
@@ -441,9 +438,25 @@
    ],
    "steps": [
     {
-     "name": "Merengue Basic Technique",
+     "name": "Side-to-side step",
      "counts": "1-2",
-     "description": "Continuous weight shifts combining knee bends and opposite hip raises."
+     "description": "Step to the side, then recover weight to the other foot; Hips sway side to side, knees bend slightly",
+     "t": "4:06",
+     "seconds": 246
+    },
+    {
+     "name": "Forward and back step",
+     "counts": "1-2-3",
+     "description": "Step forward, then back, alternating feet; Hips sway side to side, knees bend slightly",
+     "t": "5:51",
+     "seconds": 351
+    },
+    {
+     "name": "Rotation",
+     "counts": "1-2-3-4-5-6-7-8",
+     "description": "Step in place while turning; Hips sway side to side, knees bend slightly",
+     "t": "7:40",
+     "seconds": 460
     }
    ],
    "cues": [
@@ -485,6 +498,18 @@
      "verification": "model_candidate"
     }
    ],
+   "steps_read": {
+    "readings": 2,
+    "by": [
+     "gemini-3.5-flash-lite",
+     "gemini-3.1-flash-lite"
+    ],
+    "counts_alike": 0.75,
+    "from_s": 59,
+    "to_s": 539,
+    "asked_on": "2026-12-26",
+    "checked_by_a_person": false
+   },
    "seen": {
     "from_s": 0,
     "to_s": 480,
@@ -554,6 +579,6 @@
   "polished": false,
   "file": "episodes/meringue-haiti.json"
  },
- "fingerprint": "569f465f37a7b6c7",
+ "fingerprint": "b0f00444684999f0",
  "updated": "2026-12-26"
 }

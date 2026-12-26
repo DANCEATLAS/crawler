@@ -2,7 +2,7 @@
  "slug": "line-dance",
  "version": 4,
  "fingerprint": "518ea941ea130fa5",
- "asked_at": "2026-12-25T18:19:39Z",
+ "asked_at": "2026-12-26T17:42:29Z",
  "human_verified": false,
  "read_against": [
   {
@@ -64,18 +64,73 @@
  "not_fetched": [],
  "control": {
   "how": "a statement of this dance with its year changed",
-  "came_out": "not asked about"
+  "came_out": "not stated by any source"
  },
- "readers": [],
- "statements": [],
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "Line dance is a choreographed dance in which a group of people dance along to a repeating sequence of steps while arranged in one or more lines or rows.",
+   "stands_on": "https://en.wikipedia.org/wiki/Line_dance",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The Madison, created in 1957, is considered one of the first true line dances.",
+   "stands_on": "https://en.wikipedia.org/wiki/Line_dance",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The Electric Slide was choreographed by Ric Silver in 1976.",
+   "stands_on": "https://de.wikipedia.org/wiki/Line_Dance",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Durham, North Carolina, was declared the line dancing capital of America in 2014.",
+   "stands_on": "https://en.wikipedia.org/wiki/Line_dance",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Line dances are categorized by the number of walls, which refers to the direction dancers face.",
+   "stands_on": "https://en.wikipedia.org/wiki/Line_dance",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Line dance is a living tradition practiced in clubs and social settings globally.",
+   "stands_on": "https://en.wikipedia.org/wiki/Line_dance",
+   "said_too": [],
+   "said_otherwise": []
+  }
+ ],
  "tally": {
-  "offered": 0,
+  "offered": 3,
   "names_nothing": 0,
-  "from_its_own_source": 0,
-  "not_in_the_source": 0
+  "from_its_own_source": 2,
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 2,
+  "same": 0,
+  "otherwise": 0,
+  "part": 0,
+  "no": 0,
+  "the_two_differed": 1,
+  "not_judged": 0,
+  "in_the_same_words": 0
  },
- "refused": [],
- "verdict": "failed",
+ "refused": [
+  {
+   "statement": 2,
+   "source": "https://es.wikipedia.org/wiki/Line_dance",
+   "quote": "En 1976 se inauguró una discoteca llamada Vamp en Nueva York, el coreógrafo y bailarín americano Ric L. Silver creó una coreografía especial para este día. Los pasos eran apropiados para la canción que se puso de moda en 1983 Electric Boogi",
+   "why": "the two readers differed"
+  }
+ ],
+ "verdict": "read",
  "scholarship_asked": true,
  "scholarship": {
   "openalex": "not asked: it answers only with a key, and none is set",

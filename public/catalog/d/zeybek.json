@@ -600,6 +600,124 @@
     "to_s": 480,
     "checked_by_a_person": false
    }
+  },
+  {
+   "youtube_id": "IS7C2JQEoYk",
+   "url": "https://www.youtube.com/watch?v=IS7C2JQEoYk",
+   "title": "Harmandalı Zeybeği | öğrencim ile | 0543 265 14 51",
+   "channel": "KADİR MiRAC DEMİR",
+   "analysed_on": "2026-12-26",
+   "level": "intermediate",
+   "language": "Turkish",
+   "parts": [
+    {
+     "t": "0:00",
+     "seconds": 0,
+     "segment": "intro",
+     "note": "Title and text overlay introducing the context"
+    },
+    {
+     "t": "0:14",
+     "seconds": 14,
+     "segment": "full_demo",
+     "note": "Demonstration of 1.figür Düz with student"
+    },
+    {
+     "t": "0:29",
+     "seconds": 29,
+     "segment": "full_demo",
+     "note": "Demonstration of 2.figür Kollu"
+    },
+    {
+     "t": "0:43",
+     "seconds": 43,
+     "segment": "full_demo",
+     "note": "Demonstration of 3.figür diz kırma"
+    },
+    {
+     "t": "0:57",
+     "seconds": 57,
+     "segment": "full_demo",
+     "note": "Demonstration of 4.figür Eşme"
+    },
+    {
+     "t": "1:11",
+     "seconds": 71,
+     "segment": "full_demo",
+     "note": "Demonstration of 5.figür Eşme 2"
+    },
+    {
+     "t": "2:34",
+     "seconds": 154,
+     "segment": "full_demo",
+     "note": "Demonstration of 6.figür Atik"
+    },
+    {
+     "t": "2:50",
+     "seconds": 170,
+     "segment": "recap",
+     "note": "Bitiriş (Ending)"
+    }
+   ],
+   "steps": [
+    {
+     "name": "1.figür Düz",
+     "description": "Straight figure step in Zeybek"
+    },
+    {
+     "name": "2.figür Kollu",
+     "description": "Arm-focused figure step"
+    },
+    {
+     "name": "3.figür diz kırma",
+     "description": "Knee bending figure"
+    },
+    {
+     "name": "4.figür Eşme",
+     "description": "Eşme movement figure"
+    },
+    {
+     "name": "5.figür Eşme 2",
+     "description": "Second variation of Eşme"
+    },
+    {
+     "name": "6.figür Atik",
+     "description": "Agile/Atik figure step"
+    }
+   ],
+   "teacher_style": "The teacher leads by dancing alongside the student in the same direction, demonstrating figures without speaking. They showcase choreographed sections progressively from start to finish.",
+   "distinctive_method": "Silent peer demonstration where the teacher performs alongside the learner through named sections without verbal instruction.",
+   "what_works": [
+    "Clear onscreen text labels for each figure"
+   ],
+   "what_hinders": [
+    "No verbal breakdown or explanation"
+   ],
+   "evidence": [
+    {
+     "start_s": 14,
+     "end_s": 28,
+     "topic": "movement",
+     "observation": "Teacher and student perform the first figure in sync facing front",
+     "viewpoint": "front",
+     "cannot_infer": "exact footwork details due to wide angle",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 44,
+     "end_s": 55,
+     "topic": "movement",
+     "observation": "Both dancers drop to one knee and rise back up",
+     "viewpoint": "front",
+     "cannot_infer": "weight distribution specifics",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
   }
  ],
  "performances": [
@@ -663,6 +781,6 @@
   "polished": false,
   "file": "episodes/zeybek.json"
  },
- "fingerprint": "652099618fe15496",
+ "fingerprint": "9eb78a0036a801fa",
  "updated": "2026-12-26"
 }

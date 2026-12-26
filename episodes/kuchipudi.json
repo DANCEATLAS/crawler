@@ -2,7 +2,7 @@
  "slug": "kuchipudi",
  "name": "Kuchipudi",
  "pack_version": "e2",
- "built_at": "2026-12-26T07:57:20Z",
+ "built_at": "2026-12-26T17:37:14Z",
  "researched_at": "2026-12-21T20:21:37Z",
  "qc_score": 9.25,
  "status": "draft",
@@ -188,7 +188,7 @@
     "narration": [
      "Before we go, one step. Katteranatu",
      "Kuppi Adugu",
-     "Count it: .",
+     "Count it: sam-digi-digi-tai / tata-hast-tah-tai.",
      "Chapter 1 takes it slowly from here."
     ],
     "on_screen": [
@@ -252,7 +252,7 @@
      "title": "Count and rhythm",
      "duration_s": 60,
      "narration": [
-      "Count: .",
+      "Count: sam-digi-digi-tai / tata-hast-tah-tai.",
       "Clap it first, then step it in place."
      ],
      "on_screen": [
@@ -279,7 +279,7 @@
       "Counts on screen"
      ],
      "music": "lesson_slow",
-     "counts": "",
+     "counts": "sam-digi-digi-tai / tata-hast-tah-tai",
      "repetitions": 3
     },
     {
@@ -294,7 +294,7 @@
       "Instructor front and back view; slow, then half tempo"
      ],
      "music": "lesson_slow",
-     "counts": "",
+     "counts": "sam-digi-digi-tai / tata-hast-tah-tai",
      "repetitions": 3
     },
     {
@@ -332,7 +332,7 @@
      "title": "Dance it to the music",
      "duration_s": 120,
      "narration": [
-      "Count-in: .",
+      "Count-in: sam-digi-digi-tai / tata-hast-tah-tai.",
       "Full tempo, the whole sequence, twice."
      ],
      "on_screen": [
@@ -396,7 +396,7 @@
      "title": "Count and rhythm",
      "duration_s": 60,
      "narration": [
-      "Count: .",
+      "Count: sam-digi-digi-tai / tata-hast-tah-tai.",
       "Clap it first, then step it in place."
      ],
      "on_screen": [
@@ -421,7 +421,7 @@
       "Counts on screen"
      ],
      "music": "lesson_slow",
-     "counts": "",
+     "counts": "sam-digi-digi-tai / tata-hast-tah-tai",
      "repetitions": 3
     },
     {
@@ -437,7 +437,7 @@
       "Name of the signature move on screen"
      ],
      "music": "lesson_slow",
-     "counts": "",
+     "counts": "sam-digi-digi-tai / tata-hast-tah-tai",
      "repetitions": 3
     },
     {
@@ -475,7 +475,7 @@
      "title": "Dance it to the music",
      "duration_s": 120,
      "narration": [
-      "Count-in: .",
+      "Count-in: sam-digi-digi-tai / tata-hast-tah-tai.",
       "Full tempo, the whole sequence, twice. Formation: Dynamic stage navigation ranging from solo presentations to large synchronized group formations"
      ],
      "on_screen": [
@@ -539,7 +539,7 @@
      "title": "Count and rhythm",
      "duration_s": 60,
      "narration": [
-      "Count: .",
+      "Count: sam-digi-digi-tai / tata-hast-tah-tai.",
       "Clap it first, then step it in place."
      ],
      "on_screen": [
@@ -565,7 +565,7 @@
       "Counts on screen"
      ],
      "music": "lesson_slow",
-     "counts": "",
+     "counts": "sam-digi-digi-tai / tata-hast-tah-tai",
      "repetitions": 3
     },
     {
@@ -581,7 +581,7 @@
       "Name of the signature move on screen"
      ],
      "music": "lesson_slow",
-     "counts": "",
+     "counts": "sam-digi-digi-tai / tata-hast-tah-tai",
      "repetitions": 3
     },
     {
@@ -619,7 +619,7 @@
      "title": "Dance it to the music",
      "duration_s": 120,
      "narration": [
-      "Count-in: .",
+      "Count-in: sam-digi-digi-tai / tata-hast-tah-tai.",
       "Full tempo, the whole sequence, twice. Formation: Dynamic stage navigation ranging from solo presentations to large synchronized group formations"
      ],
      "on_screen": [
@@ -865,12 +865,31 @@
   ]
  },
  "teaching_formula": {
-  "basis": "family",
-  "source": "no lesson of this dance has been studied; what the studied teachers of its family (classical-court) do stands in pedagogy/teaching_patterns.json (by_family) and is not copied here",
-  "counting": "",
-  "counting_basis": "missing",
+  "basis": "this dance",
+  "source": "1 tutorial(s) of this dance studied",
+  "videos_studied": 1,
+  "counting": "sam-digi-digi-tai / tata-hast-tah-tai",
+  "counting_basis": "studied dance-specific tutorial",
+  "demonstration": [
+   "views used by most teachers: front",
+   "tempo progression: full"
+  ],
+  "cues": [
+   "sam digi digi tai"
+  ],
   "common_mistakes": [],
-  "steps_as_taught": []
+  "segment_order": [
+   "intro",
+   "context",
+   "breakdown"
+  ],
+  "steps_as_taught": [
+   {
+    "name": "Kuchipudi Adavus",
+    "counts": "sam-digi-digi-tai",
+    "description": "Basic steps and adavus of Kuchipudi dance"
+   }
+  ]
  },
  "gaps": [
   "tempo (bpm)",
@@ -890,6 +909,6 @@
  "claims_verified": 7,
  "claims": 7,
  "polished": false,
- "input_fingerprint": "7664a91a289f4160824060ee57798eac9b27ce8637de325d00c29f67d8b791b3",
+ "input_fingerprint": "b77532efe03d597b6ac3b60f1f58a8a1d081d26826b9fc7dc399d3f421944d8a",
  "hero_checked": "pass"
 }

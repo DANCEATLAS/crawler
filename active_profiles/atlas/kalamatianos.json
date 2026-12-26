@@ -1,12 +1,102 @@
 {
   "candidate_material": {
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "interaction_profile": {
+      "feedback_rules": [
+        {
+          "description": "Ensure the first step of each bar is 'long' (3 beats) compared to the following two 'short' steps (2 beats each).",
+          "source": "https://de.wikipedia.org/wiki/Kalamatianos"
+        }
+      ],
+      "learning_units": [
+        {
+          "description": "Mastering the 7/8 'Aksak' pulse (3+2+2) through clapping.",
+          "source": "https://en.wikipedia.org/wiki/Kalamatianos"
+        },
+        {
+          "description": "Executing the 12-step sequence: 10 forward, 2 back/side.",
+          "source": "https://en.wikipedia.org/wiki/Kalamatianos"
+        }
+      ],
+      "prerequisites": [
+        {
+          "description": "Basic coordination for asymmetrical rhythms.",
+          "source": "https://en.wikipedia.org/wiki/Kalamatianos"
+        }
+      ],
+      "social_formats": [
+        {
+          "description": "Open circle (chain) with counterclockwise rotation.",
+          "source": "https://en.wikipedia.org/wiki/Kalamatianos"
+        }
+      ]
+    },
+    "movement_profile": {
+      "arms_and_hands": "Dancers hold hands in a chain; the leader holds the second dancer's hand via a handkerchief.",
+      "difficulty": "beginner",
+      "footwork": "12 steps total: 10 steps progressing counterclockwise (forward) and 2 steps moving clockwise or in place.",
+      "formation_and_space": "Open circle moving counterclockwise; requires enough space for the leader to circle back or leap.",
+      "hips_and_torso": "Generally stable, with movement focused on the legs and feet, though the leader may twist and turn during acrobatics.",
+      "levels_and_jumps": "Includes squats (psalidia) and leaps for the lead dancer; basic steps stay on the ground.",
+      "partnering": "No individual partners; the entire line is connected, with the leader-second dancer bond being the most dynamic.",
+      "posture": "Upright and proud; women often dance with more modest, controlled movements while men may be more vigorous.",
+      "signature_moves": [
+        {
+          "description": "The lead dancer performs leaps and squats while holding a handkerchief to stay connected to the line.",
+          "name": "Handkerchief Lead"
+        }
+      ],
+      "tempo_feel": "Brisk and 'hopping' due to the 7/8 subdivision.",
+      "what_to_avoid": "Avoid confusing the 7/8 rhythm with a standard 4/4 march; do not break the chain unless you are the leader."
+    },
+    "music_profile": {
+      "instruments": [
+        "Clarinet",
+        "Violin",
+        "Laouto",
+        "Drums",
+        "Bouzouki"
+      ],
+      "meter": "7/8",
+      "mood_keywords": [
+        "joyous",
+        "festive",
+        "energetic",
+        "communal"
+      ],
+      "musical_form": "Strophic with repeating melodic phrases corresponding to the 4-bar dance cycle.",
+      "reference_recordings": [
+        {
+          "artist": "National Geographic Music of Greece (1968)",
+          "title": "Mekapses Yitonissa"
+        },
+        {
+          "artist": "Nana Mouskouri",
+          "title": "Samiotissa"
+        },
+        {
+          "artist": "Petros Gaitanos",
+          "title": "Milo Mou Kokkino"
+        }
+      ],
+      "rhythm_pattern": "3+2+2 (Long-Short-Short)",
+      "sound_description": "A bright, driving sound dominated by the piercing timbre of the clarinet and the rhythmic strumming of the laouto. The 7/8 meter creates a 'limping' but upbeat pulse that feels asymmetrical yet fluid.",
+      "tempo_bpm": "not described in sources",
+      "vocal_style": "Traditional folk singing, often responsorial or solo with clear melodic lines."
+    },
+    "teaching": {
+      "basic_steps": [
+        "Measure 1: Step forward on the right foot (beats 1-3), step forward on the left (4-5), step forward on the right (6-7).",
+        "Measure 2: Step forward on the left foot (beats 1-3), step forward on the right (4-5), step forward on the left (6-7).",
+        "Measure 3: Step to the right side with the right foot (beats 1-3), then touch the left toe in front of the right (4-7).",
+        "Measure 4: Step to the left side with the left foot (beats 1-3), then touch the right toe in front of the left (4-7)."
+      ],
+      "formation": "Open circle or chain, counterclockwise rotation, holding hands.",
+      "level_notes": "Beginners focus on the 12-step sequence; advanced dancers lead with acrobatics using a handkerchief.",
+      "rhythm": "7/8 (3+2+2) subdivided as Long-Short-Short."
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "de866048dfc32941e27c204dfdccd82f7d11685d61235bc2a33a602ee017cfcd",
+  "fingerprint": "3b7cb2c5f47d77d34cdfc65adffb28fb35397f045a9f285b6f127834738ec2ad",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -14,10 +104,7 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "Investigate: What are the specific regional variations in the 12-step sequence beyond the standard Peloponnesian form? Evidence needed: https://en.wikipedia.org/wiki/Kalamatianos"
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -41,7 +128,17 @@
   ],
   "music_options": [],
   "name": "Kalamatianos",
-  "open_questions": [],
+  "open_questions": [
+    {
+      "domain": "research",
+      "id": "3e86aeb80dfe0eb2",
+      "next_evidence": "https://en.wikipedia.org/wiki/Kalamatianos",
+      "question": "What are the specific regional variations in the 12-step sequence beyond the standard Peloponnesian form?",
+      "source": "https://en.wikipedia.org/wiki/Kalamatianos",
+      "status": "candidate_unreviewed",
+      "why_needed": "The sources mention variations exist but do not detail the specific footwork changes for regions like Macedonia or Cyprus."
+    }
+  ],
   "research_file": "research_results/kalamatianos.json",
   "runtime_active": false,
   "scope": {
@@ -54,7 +151,10 @@
   "slug": "kalamatianos",
   "sources": [
     "https://en.wikipedia.org/wiki/Kalamatianos",
-    "https://www.costanavarino.com/stories/kalamatianos-a-dance-that-unites-greece/"
+    "https://www.wikidata.org/wiki/Q1721946",
+    "https://es.wikipedia.org/wiki/Kalamatianos",
+    "https://fr.wikipedia.org/wiki/Kalamatianos",
+    "https://de.wikipedia.org/wiki/Kalamatianos"
   ],
   "state": "researching",
   "video_evidence": [

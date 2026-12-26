@@ -30,6 +30,27 @@
    "said_otherwise": 0,
    "said_to_anyone": 0,
    "on": "2026-12-25"
+  },
+  {
+   "start": 600,
+   "end": 801,
+   "status": "read",
+   "without_the_learner_named": 0,
+   "reader": "gemini-3.5-flash-lite",
+   "proposed": 1,
+   "outside_the_stretch": 0,
+   "limits": "This stretch does not show any instruction given for learning specific footwork or choreography.",
+   "made_for": "any learner in a mini conscious dance class",
+   "checker": "gemini-3.1-flash-lite",
+   "controls": [
+    "said to anyone",
+    "invented",
+    "said elsewhere"
+   ],
+   "not_said": 0,
+   "said_otherwise": 0,
+   "said_to_anyone": 0,
+   "on": "2026-12-26"
   }
  ],
  "moves": [
@@ -76,10 +97,22 @@
    "reader": "gemini-3.5-flash-lite",
    "checker": "gemini-3.1-flash-lite",
    "stretch": 0
+  },
+  {
+   "t": "11:34",
+   "who": "",
+   "kind": "their_choice",
+   "says": "The teacher tells learners they can be sitting, standing, or lying down while taking a moment to notice their body.",
+   "cue": "Sitting, standing, lying down",
+   "case": "These learners might want to lie down or sit.",
+   "reader": "gemini-3.5-flash-lite",
+   "checker": "gemini-3.1-flash-lite",
+   "stretch": 600
   }
  ],
  "tries": {},
- "read_to": 600,
+ "read_to": 801,
  "speakers": [],
- "people_of_the_craft": []
+ "people_of_the_craft": [],
+ "made_for": "any learner in a mini conscious dance class"
 }

@@ -212,28 +212,12 @@
  },
  "readiness": {
   "standard": "AR-2",
-  "have": 6,
+  "have": 10,
   "of": 15,
   "missing": [
    {
     "key": "footwork_counts",
     "label": "the steps with their counts"
-   },
-   {
-    "key": "posture",
-    "label": "posture"
-   },
-   {
-    "key": "arms",
-    "label": "arms and hands"
-   },
-   {
-    "key": "signature_moves",
-    "label": "two or more signature moves"
-   },
-   {
-    "key": "rhythm",
-    "label": "tempo, meter or the teacher's count"
    },
    {
     "key": "lesson_plan",
@@ -251,8 +235,65 @@
     "key": "picture",
     "label": "a licensed picture or licensed footage"
    }
-  ]
+  ],
+  "via": {
+   "posture": "performance",
+   "arms": "performance",
+   "signature_moves": "performance",
+   "rhythm": "performance"
+  }
  },
+ "performances": [
+  {
+   "youtube_id": "dDDXI8pvtrY",
+   "url": "https://www.youtube.com/watch?v=dDDXI8pvtrY",
+   "analysed_on": "2026-12-26",
+   "observation": {
+    "setting": "arid desert landscape with rocky hills and sparse vegetation in Niger, outdoors in daylight",
+    "dancers": "group of about ten to twelve performers, mostly men/people with head coverings and face veils, joined by seated drummers",
+    "formation_and_space": "linear procession in a line across the open sandy ground, moving back and forth",
+    "posture": "upright torso, slight knee bends, upright weight distribution on barefoot steps",
+    "footwork": "stamping and shuffling steps on the sandy ground, keeping rhythm with the drums; exact weight shifts cannot be seen in detail",
+    "arms_and_hands": "some hold shields and swords or sticks, others play frame drums or cylindrical drums with hands or sticks, some clap hands",
+    "hips_and_torso": "minimal torso isolation, stable upright posture with movement initiated from legs and arms",
+    "partnering": "none, group performance without physical contact between dancers",
+    "levels_jumps_turns": "some dancers drop to one knee while holding shields and swords, standing back up dynamically",
+    "costume_and_props": "long dark robes, white turbans and face veils covering mouth and nose, decorative sashes; held props include large patterned leather shields, swords, sticks, and drums",
+    "cannot_infer": "exact footwork details, weight transfers, and subtle hand techniques due to camera movement, framing cuts, and low resolution",
+    "music_heard": {
+     "instruments": [
+      "cylindrical drum",
+      "frame drum"
+     ],
+     "vocals": "chorus",
+     "tempo_feel": "moderate",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 46,
+      "end_s": 51,
+      "what": "dancers in a line playing cylindrical and frame drums while stepping forward"
+     },
+     {
+      "start_s": 148,
+      "end_s": 151,
+      "what": "dancers dropping to one knee simultaneously while holding shields and swords"
+     },
+     {
+      "start_s": 217,
+      "end_s": 221,
+      "what": "line of dancers dropping to one knee with shields raised in defense"
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
@@ -262,6 +303,6 @@
   "polished": false,
   "file": "episodes/tende-niger.json"
  },
- "fingerprint": "1d5df4814cd05dbc",
+ "fingerprint": "b4c90a26d5f2ce8e",
  "updated": "2026-12-26"
 }

@@ -274,32 +274,12 @@
  },
  "readiness": {
   "standard": "AR-2",
-  "have": 6,
+  "have": 11,
   "of": 15,
   "missing": [
    {
     "key": "footwork_counts",
     "label": "the steps with their counts"
-   },
-   {
-    "key": "posture",
-    "label": "posture"
-   },
-   {
-    "key": "arms",
-    "label": "arms and hands"
-   },
-   {
-    "key": "formation",
-    "label": "formation and use of space"
-   },
-   {
-    "key": "signature_moves",
-    "label": "two or more signature moves"
-   },
-   {
-    "key": "rhythm",
-    "label": "tempo, meter or the teacher's count"
    },
    {
     "key": "lesson_plan",
@@ -314,8 +294,76 @@
     "label": "a lesson the machine studied, with timestamps"
    }
   ],
+  "via": {
+   "posture": "performance",
+   "arms": "performance",
+   "formation": "performance",
+   "signature_moves": "performance",
+   "rhythm": "performance"
+  },
   "ritual_context": true
  },
+ "performances": [
+  {
+   "youtube_id": "G7EiDtsIgtw",
+   "url": "https://www.youtube.com/watch?v=G7EiDtsIgtw",
+   "analysed_on": "2026-12-26",
+   "observation": {
+    "setting": "outdoor public asphalt space in front of Stade Leopold Sedar Senghor in Dakar, Senegal, with white pop-up tents, buildings in background, daylight",
+    "dancers": "group of young people including girls, boys and young men, mixed, some taking turns solo while others watch, clap and cheer in a semi-circle",
+    "formation_and_space": "spectators and drummers form a semi-circle around an open performance area where dancers run in solo from a distance, perform energetic leaps and footwork, then run back out",
+    "posture": "torso upright or leaning forward slightly, knees bent deeply with low center of gravity",
+    "footwork": "rapid leaping, high knee lifts, quick hopping and stamping steps matching fast drum beats",
+    "arms_and_hands": "arms swing dynamically, wave, or extend outward; some dancers hold small yellow hand-held fans or props",
+    "hips_and_torso": "energetic torso bouncing and hip movements synchronized with drum accents",
+    "partnering": "none, solo dancing performed individually",
+    "levels_jumps_turns": "frequent high jumps, leaps, deep knee bends, occasional drops to one knee or the floor",
+    "costume_and_props": "casual modern clothes (jeans, t-shirts, athletic wear, dresses, skirts), some wearing head wraps or caps; some hold yellow paddle-like fans",
+    "cannot_infer": "exact footwork details during rapid jumps and low-resolution distance shots",
+    "music_heard": {
+     "instruments": [
+      "sabar drums",
+      "percussion"
+     ],
+     "vocals": "none",
+     "tempo_feel": "fast",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 16,
+      "end_s": 22,
+      "what": "a dancer runs in from the background, leaps high into the air with arms extended, and lands in a deep squat with rapid footwork"
+     },
+     {
+      "start_s": 51,
+      "end_s": 59,
+      "what": "two female dancers in patterned dresses perform synchronized high knee jumps and rapid stamping in place"
+     },
+     {
+      "start_s": 128,
+      "end_s": 136,
+      "what": "a dancer in a grey sweater leaps with high bent legs, kicking one leg across while swinging arms"
+     },
+     {
+      "start_s": 150,
+      "end_s": 160,
+      "what": "a dancer in a white dress and red leggings performs high flying leaps and kicks one leg out straight to the side"
+     },
+     {
+      "start_s": 215,
+      "end_s": 226,
+      "what": "a dancer in a yellow top crouches low with bent knees, rapidly stepping and moving side to side in front of the group"
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
@@ -325,6 +373,6 @@
   "polished": false,
   "file": "episodes/sabar-senegal.json"
  },
- "fingerprint": "936c0991ef57fc68",
+ "fingerprint": "c2d30e9f3c386266",
  "updated": "2026-12-26"
 }

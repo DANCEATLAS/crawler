@@ -242,7 +242,7 @@
  },
  "readiness": {
   "standard": "AR-2",
-  "have": 9,
+  "have": 13,
   "of": 15,
   "missing": [
    {
@@ -250,28 +250,16 @@
     "label": "the steps with their counts"
    },
    {
-    "key": "arms",
-    "label": "arms and hands"
-   },
-   {
-    "key": "formation",
-    "label": "formation and use of space"
-   },
-   {
-    "key": "rhythm",
-    "label": "tempo, meter or the teacher's count"
-   },
-   {
-    "key": "sound",
-    "label": "the instruments and what the music sounds like"
-   },
-   {
     "key": "mistakes",
     "label": "what to avoid: common mistakes or safety"
    }
   ],
   "via": {
+   "arms": "performance",
+   "formation": "performance",
    "signature_moves": "lesson",
+   "rhythm": "performance",
+   "sound": "performance",
    "lesson_plan": "lesson",
    "study_video": "lesson"
   }
@@ -403,6 +391,64 @@
    }
   }
  ],
+ "performances": [
+  {
+   "youtube_id": "Zyajy6Rmtq0",
+   "url": "https://www.youtube.com/watch?v=Zyajy6Rmtq0",
+   "analysed_on": "2026-12-26",
+   "observation": {
+    "setting": "outdoor grassy lawn, near water and trees, on a golf course setting",
+    "dancers": "one male and one female dancer, couple",
+    "formation_and_space": "couple dancing together, moving around each other in circles and lines, traveling across the lawn",
+    "posture": "upright torso, relaxed knees, upright weight distribution",
+    "footwork": "fast stepping on the beat, cannot see exact heel-toe weight transfers due to video framerate and distance",
+    "arms_and_hands": "arms extended holding out wide white ruffled skirt sides or holding a red cloth/scarf and straw hat",
+    "hips_and_torso": "minimal isolated hip movements, torso stays upright while turning and swaying",
+    "partnering": "partnered couple, frequent hand-in-hand turns, holding ends of a red cloth sash between them, and lifts",
+    "levels_jumps_turns": "frequent rotational spins, turns, kneeling on one knee, and lifting the female partner overhead",
+    "costume_and_props": "female wears a white ruffled dress with floral appliques and flowers in hair; male wears white shirt, dark trousers, red scarf around neck, belt, and straw hat; props include straw hat and red cloth sash",
+    "cannot_infer": "exact foot placement and rapid footwork details obscured by video compression and camera distance",
+    "music_heard": {
+     "instruments": [
+      "brass",
+      "percussion",
+      "accordion",
+      "strings"
+     ],
+     "vocals": "chorus",
+     "tempo_feel": "moderate",
+     "meter_feel": "compound"
+    },
+    "signature_moments": [
+     {
+      "start_s": 14,
+      "end_s": 22,
+      "what": "couple holding hands, spinning together while waving straw hat and extending ruffled skirt"
+     },
+     {
+      "start_s": 53,
+      "end_s": 63,
+      "what": "male kneeling on one knee while female dances in circle holding a red cloth stretched between them"
+     },
+     {
+      "start_s": 109,
+      "end_s": 115,
+      "what": "male lifting female dancer completely off the ground while spinning"
+     },
+     {
+      "start_s": 126,
+      "end_s": 130,
+      "what": "female tapping her foot on top of straw hat held on the ground by male partner"
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
@@ -412,6 +458,6 @@
   "polished": false,
   "file": "episodes/sanjuanero.json"
  },
- "fingerprint": "e3d943174329a309",
+ "fingerprint": "fefa79c92c95b6e2",
  "updated": "2026-12-26"
 }

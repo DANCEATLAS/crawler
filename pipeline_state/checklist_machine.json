@@ -611,6 +611,17 @@
    },
    "added": "2026-12-25",
    "from": "PIPELINE.md"
+  },
+  {
+   "id": "M.go.5.m1",
+   "parent": "M.go.5",
+   "text": "Access permission rules for restricted sound files",
+   "why": "Without rules defining who can reach non-public sound, the repository place cannot be operated securely.",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "added": "2026-12-26"
   }
  ],
  "ties": [
@@ -1068,6 +1079,45 @@
     "confirmed": "gemini-3.1-flash-lite"
    },
    "added": "2026-12-25"
+  },
+  {
+   "between": [
+    "M.go.5",
+    "M1"
+   ],
+   "kind": "needs",
+   "why": "The sound files require the named music of a dance with witnesses to populate the place.",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "added": "2026-12-26"
+  },
+  {
+   "between": [
+    "M.go.5",
+    "C3"
+   ],
+   "kind": "needs",
+   "why": "Private sound storage must adhere to privacy rules regarding what leaves the device and home.",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "added": "2026-12-26"
+  },
+  {
+   "between": [
+    "M.go.5",
+    "C4"
+   ],
+   "kind": "needs",
+   "why": "Non-public sound repositories must respect rights in music compositions and recordings.",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "added": "2026-12-26"
   }
  ],
  "questions": [
@@ -1943,6 +1993,51 @@
     "confirmed": "gemini-3.1-flash-lite"
    },
    "added": "2026-12-25"
+  },
+  {
+   "line": "M.go.3",
+   "asks": "Which specific external system interface is this adapter translating instructions for?",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "added": "2026-12-26"
+  },
+  {
+   "line": "M.go.3",
+   "asks": "What mechanism will write the initial state of the adapter file during the build process?",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "added": "2026-12-26"
+  },
+  {
+   "line": "M.go.4",
+   "asks": "What is the current measure of our own music teaching state?",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "added": "2026-12-26"
+  },
+  {
+   "line": "M.go.4",
+   "asks": "How is the state of our own music measured against the launch gate?",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "added": "2026-12-26"
+  },
+  {
+   "line": "M.go.5",
+   "asks": "Who decides which audio files remain outside the public repository?",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "added": "2026-12-26"
   }
  ],
  "refused": [
@@ -2875,6 +2970,66 @@
     "confirmed": "gemini-3.1-flash-lite"
    },
    "on": "2026-12-25"
+  },
+  {
+   "line": "M.go.2",
+   "what": "How are orders and levels established for music of our own?",
+   "said": "This is a task or a process, not a question about the element.",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "on": "2026-12-26"
+  },
+  {
+   "line": "M.go.2",
+   "what": "What specific criteria determine when the go day needs are met for our own music teaching?",
+   "said": "This is a task or a process, not a question about the element.",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "on": "2026-12-26"
+  },
+  {
+   "line": "M.go.3",
+   "what": "A tie: M.go.3 (The maker's adapter, one small file) cannot work without N14 (Each standing rule of the ledger is kept)",
+   "said": "M.go.3 is a technical file; it does not depend on ledger rules for functionality.",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "on": "2026-12-26"
+  },
+  {
+   "line": "M.go.3",
+   "what": "A tie: M.go.3 (The maker's adapter, one small file) cannot work without N12 (The open work written in the ledger (36 items) is tied to the lines of this list)",
+   "said": "M.go.3 is a technical file; it does not depend on ledger items for functionality.",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "on": "2026-12-26"
+  },
+  {
+   "line": "M.go.5",
+   "what": "Private storage system for sound files not held in public repositories",
+   "said": "already on the list as M.go.5. Restates the line M.go.5.",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "on": "2026-12-26"
+  },
+  {
+   "line": "M.go.5",
+   "what": "Where are non-public sound files physically housed before launch?",
+   "said": "This is a task/implementation question, not a structural element.",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "on": "2026-12-26"
   }
  ],
  "nights": [
@@ -4714,6 +4869,119 @@
     "gemini-3.5-flash-lite",
     "gemini-3.1-flash-lite"
    ]
+  },
+  {
+   "day": "2026-12-26",
+   "visited": [
+    {
+     "line": "M.go.2",
+     "how": "gone over",
+     "needed": [
+      "A list of music orders and levels for our own dances",
+      "A defined gate for teaching music of our own",
+      "What the go day needs for our own music teaching",
+      "The lines where our own music instruction takes place",
+      "Evidence that our own music curriculum works in practice",
+      "Standards for reviewing our own created music lessons"
+     ],
+     "returned": {
+      "children": 0,
+      "ties": 1,
+      "questions": 2
+     },
+     "offered": 2
+    },
+    {
+     "line": "M.go.3",
+     "how": "gone over",
+     "needed": [
+      "The compiler that transforms source instructions into the adapter file format",
+      "The interface specification defining what methods the adapter must expose",
+      "The schema for configuration parameters the adapter accepts",
+      "The test suite verifying the adapter handles empty and loaded states correctly",
+      "The documentation describing how external modules call the adapter",
+      "The registry where completed adapters are registered for build execution"
+     ],
+     "returned": {
+      "children": 1,
+      "ties": 2,
+      "questions": 2
+     },
+     "offered": 4
+    },
+    {
+     "line": "M.go.4",
+     "how": "gone over",
+     "needed": [
+      "Orders of our own music",
+      "Levels of our own music",
+      "The gate for our own music",
+      "The line of our own music",
+      "What the go day needs for our own music",
+      "Rules for our own music"
+     ],
+     "returned": {
+      "children": 0,
+      "ties": 1,
+      "questions": 2
+     },
+     "offered": 2
+    },
+    {
+     "line": "M.go.5",
+     "how": "gone over",
+     "needed": [
+      "Storage space for non-public audio files",
+      "Access controls for restricted sound files",
+      "A directory for internal music assets",
+      "Naming conventions for private audio tracks",
+      "Format specifications for proprietary sound data",
+      "Backup procedures for non-public sound repositories"
+     ],
+     "returned": {
+      "children": 2,
+      "ties": 3,
+      "questions": 2
+     },
+     "offered": 7
+    }
+   ],
+   "documents": [
+    {
+     "document": "README.md",
+     "part": 1,
+     "of": 1,
+     "how": "read: nothing to add",
+     "depends_on": [
+      "Reliable content and reusable assets grown economically",
+      "Research, teaching preparation, and content infrastructure",
+      "Preservation of budget caps and cultural restrictions",
+      "Spending and continuity rules with Google Gemini free tier",
+      "Verification of implementation state, gaps, tests, and next work"
+     ],
+     "returned": 3,
+     "offered": 0
+    }
+   ],
+   "candidates": [
+    {
+     "candidate": "R46",
+     "how": "known"
+    },
+    {
+     "candidate": "R47",
+     "how": "known"
+    }
+   ],
+   "proposed": 15,
+   "confirmed": 9,
+   "refused": 6,
+   "control_failed": 0,
+   "new_lines": 1,
+   "models": [
+    "gemini-3.5-flash-lite",
+    "gemini-3.1-flash-lite"
+   ]
   }
  ],
  "visited": {
@@ -4775,7 +5043,11 @@
   "W3": "2026-12-25",
   "O3": "2026-12-25",
   "M6.1": "2026-12-25",
-  "M.go.1": "2026-12-25"
+  "M.go.1": "2026-12-25",
+  "M.go.2": "2026-12-26",
+  "M.go.3": "2026-12-26",
+  "M.go.4": "2026-12-26",
+  "M.go.5": "2026-12-26"
  },
  "documents": {
   "ACTIVE_PROFILE_STANDARD.md": {
@@ -4860,6 +5132,13 @@
    "parts_read": 1,
    "of": 1,
    "on": "2026-12-25",
+   "by": "gemini-3.5-flash-lite"
+  },
+  "README.md": {
+   "mark": "845fde509e32",
+   "parts_read": 1,
+   "of": 1,
+   "on": "2026-12-26",
    "by": "gemini-3.5-flash-lite"
   }
  },
@@ -5066,19 +5345,33 @@
    "on": "2026-12-25",
    "why": "V6 explicitly covers roles (who leads, who follows, for each step) making gender-neutral translation a known element under the movement category.",
    "as": "V6"
+  },
+  "R46": {
+   "verdict": "known",
+   "by": "gemini-3.5-flash-lite",
+   "on": "2026-12-26",
+   "why": "",
+   "as": "E8"
+  },
+  "R47": {
+   "verdict": "known",
+   "by": "gemini-3.1-flash-lite",
+   "on": "2026-12-26",
+   "why": "",
+   "as": "C7"
   }
  },
  "score": {
   "gemini-3.5-flash-lite": {
-   "proposed": 264,
-   "refused": 87,
-   "confirmed": 175,
+   "proposed": 279,
+   "refused": 93,
+   "confirmed": 184,
    "thrown_out_by_a_session": 14,
    "checked": 13,
    "failed_the_control": 1
   },
   "gemini-3.1-flash-lite": {
-   "checked": 262,
+   "checked": 277,
    "failed_the_control": 1,
    "proposed": 32,
    "refused": 6,

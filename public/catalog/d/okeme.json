@@ -253,32 +253,12 @@
  },
  "readiness": {
   "standard": "AR-2",
-  "have": 6,
+  "have": 11,
   "of": 15,
   "missing": [
    {
-    "key": "story",
-    "label": "origins, meaning and occasions, dress and setting — written from sources"
-   },
-   {
     "key": "footwork_counts",
     "label": "the steps with their counts"
-   },
-   {
-    "key": "posture",
-    "label": "posture"
-   },
-   {
-    "key": "arms",
-    "label": "arms and hands"
-   },
-   {
-    "key": "signature_moves",
-    "label": "two or more signature moves"
-   },
-   {
-    "key": "rhythm",
-    "label": "tempo, meter or the teacher's count"
    },
    {
     "key": "lesson_plan",
@@ -292,8 +272,65 @@
     "key": "study_video",
     "label": "a lesson the machine studied, with timestamps"
    }
-  ]
+  ],
+  "via": {
+   "posture": "performance",
+   "arms": "performance",
+   "signature_moves": "performance",
+   "rhythm": "performance"
+  }
  },
+ "performances": [
+  {
+   "youtube_id": "DnA5tvSek_c",
+   "url": "https://www.youtube.com/watch?v=DnA5tvSek_c",
+   "analysed_on": "2026-12-26",
+   "observation": {
+    "setting": "outdoor public gathering area with white tents and seated spectators, dry ground",
+    "dancers": "group of about ten to twelve young men",
+    "formation_and_space": "line formation facing the seated crowd, occasionally moving in a semi-circle or line",
+    "posture": "upright torso, knees bent in bouncy posture with soft weight shifts",
+    "footwork": "stamping on the beat, high knee lifts and marching in place, kicking feet forward and sideways",
+    "arms_and_hands": "hands on hips, arms swinging loosely, or arms outstretched to the sides",
+    "hips_and_torso": "torso bounces up and down with knee bends, occasional slight leaning forward",
+    "partnering": "none, solo dancing in a group formation",
+    "levels_jumps_turns": "jumping and hopping on one foot while lifting the other knee high",
+    "costume_and_props": "matching white long-sleeve jerseys with 'Fly Emirates' and Real Madrid crest, white shorts, red and white striped socks, white sneakers",
+    "cannot_infer": "exact foot placement details and subtle upper body isolations are obscured by wide camera angles and low-resolution video",
+    "music_heard": {
+     "instruments": [
+      "drums",
+      "shaker"
+     ],
+     "vocals": "chorus",
+     "tempo_feel": "fast",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 22,
+      "end_s": 35,
+      "what": "dancers in a line stamping and marching with high knee lifts"
+     },
+     {
+      "start_s": 125,
+      "end_s": 140,
+      "what": "individual dancer stepping forward with high leg kicks while others hold hands on hips"
+     },
+     {
+      "start_s": 150,
+      "end_s": 165,
+      "what": "group kicking and stamping powerfully, kicking up dust from the ground"
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
@@ -303,6 +340,6 @@
   "polished": false,
   "file": "episodes/okeme.json"
  },
- "fingerprint": "5e7441bb3b875faf",
+ "fingerprint": "182dfa65cf727550",
  "updated": "2026-12-26"
 }

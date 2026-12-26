@@ -78,7 +78,7 @@ MUSIC: underscore
 ### 9. Try one step (60 s) · `first_step`
 NARRATION: Before we go, one step. Linked couple embrace (parejas enlazadas)
 NARRATION: Half-step or sobrepaso movement
-NARRATION: Count it: 1-2-3, 2-2-3 (three counts a bar).
+NARRATION: Count it: the teacher does not use a formal counting scheme, but rathe.
 NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
@@ -104,7 +104,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3, 2-2-3 (three counts a bar). The meter is 3/4 with simultaneous binary melody.
+NARRATION: Count: the teacher does not use a formal counting scheme, but rathe. The meter is 3/4 with simultaneous binary melody.
 NARRATION: Rhythm pattern: Simultaneous polyrhythm (dos tiempos en la melodía y tres en el acompañamiento).
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -119,12 +119,12 @@ NARRATION: Footwork from the sources: Derived from the European half-step or sob
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3, 2-2-3 (three counts a bar) · repetitions: 3
+COUNTS: the teacher does not use a formal counting scheme, but rathe · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
-COUNTS: 1-2-3, 2-2-3 (three counts a bar) · repetitions: 3
+COUNTS: the teacher does not use a formal counting scheme, but rathe · repetitions: 3
 NEEDS: teaching steps
 
 ### 6. Put it together (120 s) · `combine`
@@ -141,7 +141,7 @@ MUSIC: silence
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3, 2-2-3 (three counts a bar).
+NARRATION: Count-in: the teacher does not use a formal counting scheme, but rathe.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -169,7 +169,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3, 2-2-3 (three counts a bar). The meter is 3/4 with simultaneous binary melody.
+NARRATION: Count: the teacher does not use a formal counting scheme, but rathe. The meter is 3/4 with simultaneous binary melody.
 NARRATION: Rhythm pattern: Simultaneous polyrhythm (dos tiempos en la melodía y tres en el acompañamiento).
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -183,12 +183,12 @@ NARRATION: Step 2: Half-step or sobrepaso movement
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3, 2-2-3 (three counts a bar) · repetitions: 3
+COUNTS: the teacher does not use a formal counting scheme, but rathe · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
-COUNTS: 1-2-3, 2-2-3 (three counts a bar) · repetitions: 3
+COUNTS: the teacher does not use a formal counting scheme, but rathe · repetitions: 3
 NEEDS: signature moves
 
 ### 6. Put it together (120 s) · `combine`
@@ -205,7 +205,7 @@ MUSIC: silence
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3, 2-2-3 (three counts a bar).
+NARRATION: Count-in: the teacher does not use a formal counting scheme, but rathe.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Paired independent couples
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -233,7 +233,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3, 2-2-3 (three counts a bar). The meter is 3/4 with simultaneous binary melody.
+NARRATION: Count: the teacher does not use a formal counting scheme, but rathe. The meter is 3/4 with simultaneous binary melody.
 NARRATION: Rhythm pattern: Simultaneous polyrhythm (dos tiempos en la melodía y tres en el acompañamiento).
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -247,12 +247,12 @@ NARRATION: Step 2: Half-step or sobrepaso movement
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3, 2-2-3 (three counts a bar) · repetitions: 3
+COUNTS: the teacher does not use a formal counting scheme, but rathe · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
-COUNTS: 1-2-3, 2-2-3 (three counts a bar) · repetitions: 3
+COUNTS: the teacher does not use a formal counting scheme, but rathe · repetitions: 3
 NEEDS: signature moves
 
 ### 6. Put it together (120 s) · `combine`
@@ -269,7 +269,7 @@ MUSIC: silence
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3, 2-2-3 (three counts a bar).
+NARRATION: Count-in: the teacher does not use a formal counting scheme, but rathe.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Paired independent couples
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -308,7 +308,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Basis: family. no lesson of this dance has been studied; what the studied teachers of its family (folk-circle) do stands in pedagogy/teaching_patterns.json (by_family) and is not copied here
-Counting: 1-2-3, 2-2-3 (three counts a bar)
+Basis: this dance. 1 tutorial(s) of this dance studied · videos studied: 1
+Counting: the teacher does not use a formal counting scheme, but rathe
+Demonstration: views used by most teachers: front; tempo progression: slow
+Cues: arrastrados a ras del piso; marcando al frente; en el lugar; retrocediendo
 
 Sources (5): https://en.wikipedia.org/wiki/Paraguayan_polka; https://www.wikidata.org/wiki/Q7134728; https://es.wikipedia.org/wiki/Polka_paraguaya; https://fr.wikipedia.org/wiki/Polka_paraguayenne; https://pt.wikipedia.org/wiki/Polca_paraguaia

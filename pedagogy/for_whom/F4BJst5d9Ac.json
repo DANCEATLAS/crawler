@@ -29,11 +29,91 @@
     "said to anyone"
    ],
    "on": "2026-12-18"
+  },
+  {
+   "start": 0,
+   "end": 625,
+   "status": "read",
+   "without_the_learner_named": 0,
+   "reader": "gemini-3.5-flash-lite",
+   "proposed": 5,
+   "outside_the_stretch": 0,
+   "limits": "This stretch does not show any modifications for specific physical limitations or injuries beyond avoiding jumping.",
+   "made_for": "beginners",
+   "checker": "gemini-3.1-flash-lite",
+   "controls": [
+    "invented",
+    "said elsewhere",
+    "said to anyone"
+   ],
+   "not_said": 0,
+   "said_otherwise": 0,
+   "said_to_anyone": 0,
+   "on": "2026-12-26"
   }
  ],
- "moves": [],
+ "moves": [
+  {
+   "t": "0:06",
+   "who": "",
+   "kind": "to_begin",
+   "says": "The teacher tells learners they can do this workout anytime and anywhere.",
+   "cue": "anytime anywhere",
+   "case": "These learners want a workout they can do at home.",
+   "reader": "gemini-3.5-flash-lite",
+   "checker": "gemini-3.1-flash-lite",
+   "stretch": 0
+  },
+  {
+   "t": "0:11",
+   "who": "",
+   "kind": "to_begin",
+   "says": "The teacher tells learners they only need a four-feet space.",
+   "cue": "just a four feet of space",
+   "case": "These learners have limited space at home.",
+   "reader": "gemini-3.5-flash-lite",
+   "checker": "gemini-3.1-flash-lite",
+   "stretch": 0
+  },
+  {
+   "t": "0:13",
+   "who": "",
+   "kind": "to_begin",
+   "says": "The teacher promises that there is no jumping involved.",
+   "cue": "No jumping",
+   "case": "These learners may want to avoid high-impact jumping exercises.",
+   "reader": "gemini-3.5-flash-lite",
+   "checker": "gemini-3.1-flash-lite",
+   "stretch": 0
+  },
+  {
+   "t": "0:24",
+   "who": "",
+   "kind": "to_begin",
+   "says": "The teacher tells learners that if they find the steps too complicated, they can just stay in one position and keep moving because the only rule for zumba is no stopping.",
+   "cue": "stay in one position",
+   "case": "These learners might find dance steps complicated and hard to catch on.",
+   "reader": "gemini-3.5-flash-lite",
+   "checker": "gemini-3.1-flash-lite",
+   "stretch": 0
+  },
+  {
+   "t": "0:39",
+   "who": "",
+   "kind": "about_them",
+   "says": "The teacher promises learners that in three days time they will be doing it better than her.",
+   "cue": "you will be doing it better",
+   "case": "These learners might lack confidence in their dancing abilities.",
+   "reader": "gemini-3.5-flash-lite",
+   "checker": "gemini-3.1-flash-lite",
+   "stretch": 0
+  }
+ ],
  "tries": {
   "0": 1
  },
- "made_for": "Beginners"
+ "made_for": "Beginners",
+ "read_to": 625,
+ "speakers": [],
+ "people_of_the_craft": []
 }

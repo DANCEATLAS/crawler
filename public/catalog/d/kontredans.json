@@ -196,7 +196,7 @@
  },
  "readiness": {
   "standard": "AR-2",
-  "have": 4,
+  "have": 9,
   "of": 15,
   "missing": [
    {
@@ -206,26 +206,6 @@
    {
     "key": "footwork_counts",
     "label": "the steps with their counts"
-   },
-   {
-    "key": "posture",
-    "label": "posture"
-   },
-   {
-    "key": "arms",
-    "label": "arms and hands"
-   },
-   {
-    "key": "formation",
-    "label": "formation and use of space"
-   },
-   {
-    "key": "signature_moves",
-    "label": "two or more signature moves"
-   },
-   {
-    "key": "rhythm",
-    "label": "tempo, meter or the teacher's count"
    },
    {
     "key": "lesson_plan",
@@ -243,8 +223,81 @@
     "key": "picture",
     "label": "a licensed picture or licensed footage"
    }
-  ]
+  ],
+  "via": {
+   "posture": "performance",
+   "arms": "performance",
+   "formation": "performance",
+   "signature_moves": "performance",
+   "rhythm": "performance"
+  }
  },
+ "performances": [
+  {
+   "youtube_id": "8_x-Q7EwtXM",
+   "url": "https://www.youtube.com/watch?v=8_x-Q7EwtXM",
+   "analysed_on": "2026-12-26",
+   "observation": {
+    "setting": "A formal, indoor ballroom or studio setting with a wooden floor and chandelier.",
+    "dancers": "Eight dancers, four men and four women, performing as couples.",
+    "formation_and_space": "The dancers begin in two parallel lines facing each other, then move into circular and cross-over patterns.",
+    "posture": "Upright, elegant posture with a refined, formal carriage.",
+    "footwork": "Small, precise steps, including glides, hops, and turns, performed in time with the music; the exact weight transfer is difficult to see due to the camera angle and movement speed.",
+    "arms_and_hands": "Arms are held gracefully, often extended or used to hold partners' hands; hands are held in a delicate, formal manner.",
+    "hips_and_torso": "The torso remains relatively still and upright, with minimal hip movement.",
+    "partnering": "Couples engage in various holds, including hand-to-hand, arm-in-arm, and circular formations, with clear lead and follow cues.",
+    "levels_jumps_turns": "The dance involves turns, small hops, and changes in position, but no significant floor work or deep squats.",
+    "costume_and_props": "Dancers wear 18th-century style formal attire: men in coats, breeches, and stockings; women in long, full-skirted gowns.",
+    "cannot_infer": "The exact weight transfer and intricate footwork are difficult to discern due to the camera's distance and the speed of the movements.",
+    "music_heard": {
+     "instruments": [
+      "violin",
+      "harpsichord"
+     ],
+     "vocals": "none",
+     "tempo_feel": "moderate",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 0,
+      "end_s": 10,
+      "what": "The dancers begin with a formal bow to their partners before initiating the first sequence of steps."
+     },
+     {
+      "start_s": 12,
+      "end_s": 15,
+      "what": "Couples join hands and perform a circular turn, maintaining a consistent, elegant posture."
+     },
+     {
+      "start_s": 44,
+      "end_s": 47,
+      "what": "The dancers pause to clap in rhythm before switching partners."
+     },
+     {
+      "start_s": 112,
+      "end_s": 115,
+      "what": "The dancers perform a synchronized clap while standing in their lines."
+     },
+     {
+      "start_s": 153,
+      "end_s": 156,
+      "what": "The dancers execute a coordinated turn while holding hands in a circle."
+     },
+     {
+      "start_s": 242,
+      "end_s": 245,
+      "what": "The dancers perform a synchronized clap before moving into a new formation."
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
@@ -254,6 +307,6 @@
   "polished": false,
   "file": "episodes/kontredans.json"
  },
- "fingerprint": "6d24ece6d25bf6d1",
+ "fingerprint": "16090a0c7e271cfc",
  "updated": "2026-12-26"
 }

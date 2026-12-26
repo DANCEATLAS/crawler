@@ -62,8 +62,15 @@
  "attempts": 1,
  "identity": {
   "version": 2,
-  "asked_at": "2026-12-24T19:11:56Z",
-  "readings": [],
-  "verdict": "failed"
+  "asked_at": "2026-12-26T17:15:38Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "A performance of the traditional Philippine Tinikling dance.",
+    "why": "The video depicts dancers navigating between rhythmic bamboo poles, matching the specific movements, music, and cultural context of the Tinikling dance.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
  }
 }

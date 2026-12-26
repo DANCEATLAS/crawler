@@ -143,6 +143,7 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid fixed stances or 'locking' joints; do not turn your back to the partner without a defensive transition.
+NARRATION: Teachers of this dance warn against: crossing legs behind while doing ginga
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
@@ -210,6 +211,7 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid fixed stances or 'locking' joints; do not turn your back to the partner without a defensive transition.
+NARRATION: Teachers of this dance warn against: crossing legs behind while doing ginga
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
@@ -277,6 +279,7 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid fixed stances or 'locking' joints; do not turn your back to the partner without a defensive transition.
+NARRATION: Teachers of this dance warn against: crossing legs behind while doing ginga
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
@@ -320,7 +323,10 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Basis: family. no lesson of this dance has been studied; what the studied teachers of its family (ritual-sacred) do stands in pedagogy/teaching_patterns.json (by_family) and is not copied here
+Basis: this dance. 1 tutorial(s) of this dance studied · videos studied: 1
 Counting: 1-2, 1-2 (two beats a bar; practice pulse only)
+Demonstration: views used by most teachers: front, mirror; tempo progression: full
+Cues: stand with your feet slightly wider; keep your back straight; stay relax and lose; arm up to protect; do not cross your legs behind; protect your face; stand on the ball of the foot; full hand on the ground; work both sides; toes pointing up; push from the hips; don't rush
+Common mistakes the studied teachers name: crossing legs behind while doing ginga
 
 Sources (8): https://en.wikipedia.org/wiki/Capoeira; https://www.wikidata.org/wiki/Q159452; https://pt.wikipedia.org/wiki/Capoeira; https://es.wikipedia.org/wiki/Capoeira; https://fr.wikipedia.org/wiki/Capoeira; https://de.wikipedia.org/wiki/Capoeira; https://ich.unesco.org/en/RL/00892; https://archive.org/details/ERIC_ED459116

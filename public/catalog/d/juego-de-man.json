@@ -287,7 +287,7 @@
  },
  "readiness": {
   "standard": "AR-2",
-  "have": 12,
+  "have": 13,
   "of": 15,
   "missing": [
    {
@@ -295,16 +295,67 @@
     "label": "the steps with their counts"
    },
    {
-    "key": "rhythm",
-    "label": "tempo, meter or the teacher's count"
-   },
-   {
     "key": "study_video",
     "label": "a lesson the machine studied, with timestamps"
    }
   ],
+  "via": {
+   "rhythm": "performance"
+  },
   "ritual_context": true
  },
+ "performances": [
+  {
+   "youtube_id": "hMvwKZXoKYw",
+   "url": "https://www.youtube.com/watch?v=hMvwKZXoKYw",
+   "analysed_on": "2026-12-26",
+   "observation": {
+    "setting": "dance studio and stage performance",
+    "dancers": "mixed group of men and women, both in studio practice and on stage in a folk troupe",
+    "formation_and_space": "studio pairs and lines practicing movement; stage performance with couples and group formations moving across the space",
+    "posture": "athletic, low center of gravity with bent knees and forward-leaning torso",
+    "footwork": "quick stepping, shifting weight between feet, low crouching steps, lunges, and turns",
+    "arms_and_hands": "defensive positioning, striking motions, holding sticks, swinging and gesturing",
+    "hips_and_torso": "torso turns, bending, leaning, and evasive body shifts",
+    "partnering": "individual sparring, avoiding contact, grappling, and simulated combat interaction",
+    "levels_jumps_turns": "low crouching, floor touches, knee drops, and turns",
+    "costume_and_props": "casual practice wear in studio; stage performers wear folkloric costumes with ruffled skirts for women and headwraps, holding wooden sticks",
+    "cannot_infer": "fast footwork detail and exact weight transfer precision are obscured by video resolution and camera cuts",
+    "music_heard": {
+     "instruments": [
+      "conga drum",
+      "percussion",
+      "vocals"
+     ],
+     "vocals": "call and response",
+     "tempo_feel": "fast",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 32,
+      "end_s": 50,
+      "what": "Dancer demonstrates low stepping footwork in a crouching stance with arms guarding"
+     },
+     {
+      "start_s": 51,
+      "end_s": 60,
+      "what": "Practicing stick-fighting movements with evasive footwork and striking motions"
+     },
+     {
+      "start_s": 229,
+      "end_s": 257,
+      "what": "Stage performance of folk troupe wielding sticks, executing rapid turns, lunges, and crouching floor maneuvers"
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
@@ -314,6 +365,6 @@
   "polished": false,
   "file": "episodes/juego-de-man.json"
  },
- "fingerprint": "f164d782aec61c73",
+ "fingerprint": "3d1a342d51fe2184",
  "updated": "2026-12-26"
 }

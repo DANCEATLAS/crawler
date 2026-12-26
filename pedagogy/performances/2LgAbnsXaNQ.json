@@ -1,10 +1,11 @@
 {
  "youtube_id": "2LgAbnsXaNQ",
- "slug": "cueca",
+ "slug": "cueca-chile",
  "dance": "Cueca",
  "kind": "performance",
- "analysed_at": "2026-11-26T20:58:43Z",
+ "analysed_at": "2026-12-26T17:04:56Z",
  "url": "https://www.youtube.com/watch?v=2LgAbnsXaNQ",
+ "identity_card": false,
  "observation_window": {
   "start_s": 0,
   "end_s": 300,
@@ -14,56 +15,56 @@
  },
  "status": "ok",
  "observation": {
-  "setting": "Indoor stage with a painted floor, seated audience on the left, and a live band on the back of the stage.",
-  "dancers": "One couple in the center foreground (man and woman), with other couples entering and dancing in the background.",
-  "formation_and_space": "Couples dancing independently across the floor in circular paths and figure-eights facing each other.",
-  "posture": "Upright torso, relaxed knees, weight shifting between feet.",
-  "footwork": "Rhythmic stepping and tapping on the beat; exact foot mechanics cannot be seen clearly due to low resolution and long shot.",
-  "arms_and_hands": "Both dancers hold and wave white handkerchiefs overhead while circling each other.",
-  "hips_and_torso": "Torso remains upright with natural movement during turns and travel; no isolated hip movements.",
-  "partnering": "No body contact; partners dance near each other, facing and circling one another while waving handkerchiefs.",
-  "levels_jumps_turns": "Frequent turns and pivoting steps while traveling in circles.",
-  "costume_and_props": "Man wears a dark hat, patterned poncho, dark trousers, and boots. Woman wears a white dress with red patterned ruffles and sash. Both hold white handkerchiefs.",
-  "cannot_infer": "Exact foot placement and heel-toe articulation cannot be determined due to video resolution.",
+  "setting": "Indoors on a stage with a polished floor painted with a white star; seated audience on the left and a live band on the right under festive bunting and lighting.",
+  "dancers": "One couple featured prominently in the foreground, with other couples visible on the sides in traditional attire.",
+  "formation_and_space": "Couples dancing in independent circular or meandering paths across the stage area.",
+  "posture": "Upright torso, relaxed knees, weight shifting actively between feet.",
+  "footwork": "Brisk steps and heel taps moving on the upbeat of the music, turning and traveling in loops.",
+  "arms_and_hands": "Both dancers hold white handkerchiefs aloft in one hand, waving and circling them above their heads.",
+  "hips_and_torso": "Natural movement with fluid turns of the upper body facing the partner.",
+  "partnering": "Non-contact partnering with frequent circling around each other while maintaining eye contact and relative positions.",
+  "levels_jumps_turns": "Frequent pivoting turns on the spot and traveling loops; no floor work or high jumps.",
+  "costume_and_props": "Woman wears a wide flared white dress with red patterned trim, sash, and heeled shoes; man wears dark trousers, boots with spurs, patterned poncho, and black wide-brimmed hat. Both hold white handkerchiefs.",
+  "cannot_infer": "Exact foot placement details due to wide camera angles and low-resolution video compression.",
   "music_heard": {
    "instruments": [
     "guitar",
     "accordion",
-    "percussion",
-    "harp"
+    "harp",
+    "percussion"
    ],
-   "vocals": "male solo singing",
+   "vocals": "solo",
    "tempo_feel": "moderate",
    "meter_feel": "compound"
   },
   "signature_moments": [
    {
     "start_s": 51,
-    "end_s": 62,
-    "what": "The couple circles each other while waving white handkerchiefs above their heads."
+    "end_s": 59,
+    "what": "Dancers circle each other while holding handkerchiefs raised high, stepping in a light, rhythmic pattern."
    },
    {
     "start_s": 120,
-    "end_s": 127,
-    "what": "The dancers sweep past each other in opposite directions with continuous handkerchief waving and pivoting turns."
+    "end_s": 130,
+    "what": "Dancers perform sharp circular loops around one another, waving handkerchiefs overhead with dynamic footwork."
    },
    {
-    "start_s": 155,
-    "end_s": 165,
-    "what": "The dancers travel in a wide circular trajectory around each other with fast footwork and overhead handkerchiefs."
+    "start_s": 196,
+    "end_s": 204,
+    "what": "Dancers separate slightly, executing fast directional turns while maintaining handkerchief waving."
    }
   ]
  },
  "verification": "model_candidate",
- "attempts": 1,
+ "attempts": 2,
  "identity": {
   "version": 2,
-  "asked_at": "2026-12-06T20:17:05Z",
+  "asked_at": "2026-12-26T17:15:46Z",
   "readings": [
    {
     "verdict": "this_dance",
-    "shows": "A competitive performance of the Chilean cueca.",
-    "why": "The video features the characteristic handkerchief courtship movements, traditional attire, and musical instrumentation associated with the Chilean national dance.",
+    "shows": "A competitive performance of the Chilean national dance, the Cueca.",
+    "why": "The description details the characteristic handkerchief waving, circular footwork, rooster-and-hen courtship motif, and traditional attire consistent with the Chilean Cueca.",
     "model": "gemini-3.1-flash-lite"
    }
   ],

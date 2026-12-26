@@ -6,8 +6,8 @@
  "what_this_is": "the music card of this dance; music_cards.json says what a card is, what would fill each missing point, and what is never done",
  "points": {
   "held": 0,
-  "one_witness": 8,
-  "missing": 21
+  "one_witness": 10,
+  "missing": 19
  },
  "a_first_piece_could_be_asked_for": false,
  "the_music": {
@@ -62,7 +62,24 @@
    "state": "missing"
   },
   "where_the_steps_land": {
-   "state": "missing"
+   "state": "one witness",
+   "value": [
+    {
+     "step": "Seated movement",
+     "counts": "tu-wa-ga-pat",
+     "teacher": "Deena Verawati",
+     "lesson": "NVlPcN7WvRo"
+    },
+    {
+     "step": "Standing movement",
+     "counts": "tu-wa-ga-pat",
+     "teacher": "Deena Verawati",
+     "lesson": "NVlPcN7WvRo"
+    }
+   ],
+   "witnesses": [
+    "the teacher Deena Verawati, in a filmed lesson"
+   ]
   },
   "beat_grids": {
    "state": "missing"
@@ -133,7 +150,24 @@
  },
  "teaching": {
   "calls": {
-   "state": "missing"
+   "state": "one witness",
+   "value": [
+    {
+     "call": "Kepalanya ke kiri",
+     "teachers": 1
+    },
+    {
+     "call": "Tu-wa-ga-pat",
+     "teachers": 1
+    },
+    {
+     "call": "Tup-tup-ja",
+     "teachers": 1
+    }
+   ],
+   "witnesses": [
+    "teachers, in filmed lessons"
+   ]
   },
   "own_called_instruction": {
    "state": "missing"
@@ -157,5 +191,5 @@
   "the_tradition_is_named": "Indonesia, Bali",
   "inscribed_by_unesco": null
  },
- "updated": "2026-12-23"
+ "updated": "2026-12-26"
 }

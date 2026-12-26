@@ -1,0 +1,144 @@
+{
+ "slug": "sardana",
+ "version": 4,
+ "fingerprint": "932fefcc2a488801",
+ "asked_at": "2026-12-26T17:50:04Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Sardana",
+   "kind": "encyclopedia",
+   "chars": 16000
+  },
+  {
+   "url": "https://es.wikipedia.org/wiki/Sardana",
+   "kind": "encyclopedia",
+   "chars": 8000
+  },
+  {
+   "url": "https://fr.wikipedia.org/wiki/Sardane",
+   "kind": "encyclopedia",
+   "chars": 7965
+  },
+  {
+   "url": "https://pt.wikipedia.org/wiki/Sardana",
+   "kind": "encyclopedia",
+   "chars": 2605
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Sardana",
+   "kind": "encyclopedia",
+   "chars": 8000
+  },
+  {
+   "url": "https://doi.org/10.46272/2409-3416-2024-12-3-80-101",
+   "kind": "study",
+   "chars": 1808,
+   "index": "doaj",
+   "title": "The Symbolism of Catalan Nationalism: Origin, Preservation and Transformation"
+  },
+  {
+   "url": "https://doi.org/10.12797/Politeja.11.2014.31_1.12",
+   "kind": "study",
+   "chars": 1121,
+   "index": "doaj",
+   "title": "Taniec w kręgu: nowe i dawne communitas"
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of another dance",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "The sardana was modernized by Pep Ventura who fixed the cobla at 11 musicians.",
+   "stands_on": "https://en.wikipedia.org/wiki/Sardana",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The dance features two main step types: curts and llargs.",
+   "stands_on": "https://en.wikipedia.org/wiki/Sardana",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Dancers hold hands with arms down during curts and raised during llargs.",
+   "stands_on": "https://en.wikipedia.org/wiki/Sardana",
+   "said_too": [
+    {
+     "source": "https://de.wikipedia.org/wiki/Sardana",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Bei den «curts» halten alle Tänzer die Hände unten, während sie diese bei den «llargs» nach oben erheben."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "The cobla includes unique instruments like the tenora and tible.",
+   "stands_on": "https://de.wikipedia.org/wiki/Sardana",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The dance is a symbol of Catalan identity and democracy.",
+   "stands_on": "https://en.wikipedia.org/wiki/Sardana",
+   "said_too": [],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 5,
+  "names_nothing": 0,
+  "from_its_own_source": 0,
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 6,
+  "same": 1,
+  "otherwise": 0,
+  "part": 4,
+  "no": 0,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [
+  {
+   "statement": 0,
+   "source": "https://es.wikipedia.org/wiki/Sardana",
+   "quote": "corresponde principalmente a Pep Ventura la formación actual de la cobla y la estabilización del patrón rítmico fundamental en torno al compaseo en 6/8.",
+   "why": "part"
+  },
+  {
+   "statement": 1,
+   "source": "https://fr.wikipedia.org/wiki/Sardane",
+   "quote": "Chaque sardane est composée de deux airs musicaux différents : celui des « pas courts » (à ), et celui des « pas longs » (à ).",
+   "why": "part"
+  },
+  {
+   "statement": 3,
+   "source": "https://es.wikipedia.org/wiki/Sardana",
+   "quote": "Cuatro de estos instrumentos —tenora (xeremia, chirimía tenor), tible (tiple o tarota), flabiol y tamboril— son instrumentos típicamente catalanes o versiones diferenciadas solo usadas en Cataluña.",
+   "why": "part"
+  },
+  {
+   "statement": 4,
+   "source": "https://doi.org/10.46272/2409-3416-2024-12-3-80-101",
+   "quote": "The symbols of the rich and diverse Catalan cultural heritage include the National Day of Catalonia, or Diada (September 11th), the senyera flag, the anthem «Els Segadors», the sardana dance, the traditional hat called the barretina, the Mo",
+   "why": "part"
+  }
+ ],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 2,
+  "hal": 0,
+  "eric": 0
+ }
+}

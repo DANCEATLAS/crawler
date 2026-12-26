@@ -388,7 +388,7 @@
  },
  "readiness": {
   "standard": "AR-2",
-  "have": 12,
+  "have": 13,
   "of": 15,
   "missing": [
    {
@@ -396,15 +396,67 @@
     "label": "the steps with their counts"
    },
    {
-    "key": "signature_moves",
-    "label": "two or more signature moves"
-   },
-   {
     "key": "study_video",
     "label": "a lesson the machine studied, with timestamps"
    }
-  ]
+  ],
+  "via": {
+   "signature_moves": "performance"
+  }
  },
+ "performances": [
+  {
+   "youtube_id": "2LgAbnsXaNQ",
+   "url": "https://www.youtube.com/watch?v=2LgAbnsXaNQ",
+   "analysed_on": "2026-12-26",
+   "observation": {
+    "setting": "Indoors on a stage with a polished floor painted with a white star; seated audience on the left and a live band on the right under festive bunting and lighting.",
+    "dancers": "One couple featured prominently in the foreground, with other couples visible on the sides in traditional attire.",
+    "formation_and_space": "Couples dancing in independent circular or meandering paths across the stage area.",
+    "posture": "Upright torso, relaxed knees, weight shifting actively between feet.",
+    "footwork": "Brisk steps and heel taps moving on the upbeat of the music, turning and traveling in loops.",
+    "arms_and_hands": "Both dancers hold white handkerchiefs aloft in one hand, waving and circling them above their heads.",
+    "hips_and_torso": "Natural movement with fluid turns of the upper body facing the partner.",
+    "partnering": "Non-contact partnering with frequent circling around each other while maintaining eye contact and relative positions.",
+    "levels_jumps_turns": "Frequent pivoting turns on the spot and traveling loops; no floor work or high jumps.",
+    "costume_and_props": "Woman wears a wide flared white dress with red patterned trim, sash, and heeled shoes; man wears dark trousers, boots with spurs, patterned poncho, and black wide-brimmed hat. Both hold white handkerchiefs.",
+    "cannot_infer": "Exact foot placement details due to wide camera angles and low-resolution video compression.",
+    "music_heard": {
+     "instruments": [
+      "guitar",
+      "accordion",
+      "harp",
+      "percussion"
+     ],
+     "vocals": "solo",
+     "tempo_feel": "moderate",
+     "meter_feel": "compound"
+    },
+    "signature_moments": [
+     {
+      "start_s": 51,
+      "end_s": 59,
+      "what": "Dancers circle each other while holding handkerchiefs raised high, stepping in a light, rhythmic pattern."
+     },
+     {
+      "start_s": 120,
+      "end_s": 130,
+      "what": "Dancers perform sharp circular loops around one another, waving handkerchiefs overhead with dynamic footwork."
+     },
+     {
+      "start_s": 196,
+      "end_s": 204,
+      "what": "Dancers separate slightly, executing fast directional turns while maintaining handkerchief waving."
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
@@ -414,6 +466,6 @@
   "polished": false,
   "file": "episodes/cueca-chile.json"
  },
- "fingerprint": "3e5d9d8c00a8e12e",
+ "fingerprint": "9c8fbc132ea8c538",
  "updated": "2026-12-26"
 }

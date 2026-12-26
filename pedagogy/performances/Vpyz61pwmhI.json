@@ -1,0 +1,61 @@
+{
+ "youtube_id": "Vpyz61pwmhI",
+ "slug": "jenkka",
+ "dance": "Jenkka",
+ "kind": "performance",
+ "analysed_at": "2026-12-26T17:04:59Z",
+ "url": "https://www.youtube.com/watch?v=Vpyz61pwmhI",
+ "identity_card": false,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 300,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "observation": {
+  "setting": "indoor shopping mall corridor with a food court background",
+  "dancers": "group of mixed men and women in a single file chain",
+  "formation_and_space": "single line or train moving in a curved path, holding onto the waist of the person in front",
+  "posture": "upright torso with knees slightly bent, bouncing on the beats",
+  "footwork": "hopping/stepping steps travelling forward along with side-to-side kicks or heel digs visible on the beat",
+  "arms_and_hands": "each dancer has hands on the hips or waist of the person immediately preceding them",
+  "hips_and_torso": "bouncing motion in the torso corresponding to the steps",
+  "partnering": "chain hold where each person holds the waist of the person in front",
+  "levels_jumps_turns": "low hopping/bouncing jumps on the beat, curving path",
+  "costume_and_props": "casual everyday clothing: jackets, jeans, sweaters",
+  "cannot_infer": "exact foot placement details are obscured by camera movement and low resolution",
+  "music_heard": {
+   "instruments": [
+    "accordion",
+    "brass"
+   ],
+   "vocals": "chorus",
+   "tempo_feel": "fast",
+   "meter_feel": "duple"
+  },
+  "signature_moments": [
+   {
+    "start_s": 0,
+    "end_s": 15,
+    "what": "a single-file chain of people hopping and kicking in unison while holding each other's waists and moving in a curved path"
+   }
+  ]
+ },
+ "verification": "model_candidate",
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-26T17:15:50Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "Letkajenkka line dance",
+    "why": "The video shows the Letkajenkka, a line-dance evolution of the traditional Jenkka, which the library entry explicitly identifies as a phenomenon of the dance.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
+}

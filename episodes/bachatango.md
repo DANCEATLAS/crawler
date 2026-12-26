@@ -319,10 +319,10 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Basis: this dance. 1 tutorial(s) of this dance studied · videos studied: 1
+Basis: this dance. 2 tutorial(s) of this dance studied · videos studied: 2
 Counting: 5-6-7-8 and 1-2-3-4-5-6-7-8
-Demonstration: views used by most teachers: front; tempo progression: full
-Cues: open out; keep your body up
+Demonstration: views used by most teachers: front, back, side; tempo progression: full
+Cues: open out; keep your body up; ponovimo isto; sledi bachata del
 Common mistakes the studied teachers name: sitting too far down into the dish
 
 Sources (4): https://en.wikipedia.org/wiki/Bachatango; https://www.wikidata.org/wiki/Q927352; https://fr.wikipedia.org/wiki/Bachatango; https://it.wikipedia.org/wiki/Bachatango

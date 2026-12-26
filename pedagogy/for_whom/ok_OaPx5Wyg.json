@@ -32,6 +32,24 @@
    "said_otherwise": 0,
    "said_to_anyone": 3,
    "on": "2026-12-25"
+  },
+  {
+   "start": 600,
+   "end": 1251,
+   "status": "the checker failed the control: said elsewhere",
+   "without_the_learner_named": 0,
+   "reader": "gemini-3.5-flash-lite",
+   "proposed": 3,
+   "outside_the_stretch": 0,
+   "limits": "This stretch does not show any safety warnings, pace modifications, or specific instructions for learners with physical limitations.",
+   "made_for": "для начинающих",
+   "checker": "gemini-3.1-flash-lite",
+   "controls": [
+    "invented",
+    "said elsewhere",
+    "said to anyone"
+   ],
+   "on": "2026-12-26"
   }
  ],
  "moves": [
@@ -58,7 +76,9 @@
    "stretch": 0
   }
  ],
- "tries": {},
+ "tries": {
+  "600": 1
+ },
  "read_to": 600,
  "speakers": [],
  "people_of_the_craft": [],

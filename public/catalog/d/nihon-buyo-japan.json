@@ -439,19 +439,16 @@
  },
  "readiness": {
   "standard": "AR-2",
-  "have": 13,
+  "have": 14,
   "of": 15,
   "missing": [
    {
     "key": "footwork_counts",
     "label": "the steps with their counts"
-   },
-   {
-    "key": "posture",
-    "label": "posture"
    }
   ],
   "via": {
+   "posture": "performance",
    "signature_moves": "lesson",
    "rhythm": "lesson",
    "lesson_plan": "lesson",
@@ -1055,6 +1052,58 @@
    }
   }
  ],
+ "performances": [
+  {
+   "youtube_id": "bYmAalptKpI",
+   "url": "https://www.youtube.com/watch?v=bYmAalptKpI",
+   "analysed_on": "2026-12-26",
+   "observation": {
+    "setting": "Outdoor garden setting with green grass and blooming cherry blossom trees; a long red rug is laid on the grass where the dancer performs.",
+    "dancers": "Solo female dancer.",
+    "formation_and_space": "Solo performance, remaining on a red rug beneath a blossoming tree, turning and shifting position within a confined space.",
+    "posture": "Upright torso with slight forward lean, knees often softly bent with low center of gravity.",
+    "footwork": "Sliding, shuffling steps close to the ground, shifting weight smoothly between feet, cannot see exact heel-toe articulation due to long kimono hem.",
+    "arms_and_hands": "Graceful arm movements holding a folding fan in one hand and sleeve fabric in the other; fan opens and closes, sweeping in arcs.",
+    "hips_and_torso": "Controlled torso with subtle turns and bends, hips remain relatively level with soft knee flexion.",
+    "partnering": "None",
+    "levels_jumps_turns": "Low level changes through knee bending and occasional sinking; circular turns on the spot.",
+    "costume_and_props": "Traditional dark green and patterned kimono with wide obi sash and long sleeves; holding a folding paper fan with red and white sections.",
+    "cannot_infer": "Exact foot placement and weight transfer cannot be seen because the long kimono hem obscures the feet and ankles.",
+    "music_heard": {
+     "instruments": [
+      "shamisen",
+      "flute",
+      "percussion"
+     ],
+     "vocals": "solo",
+     "tempo_feel": "slow",
+     "meter_feel": ""
+    },
+    "signature_moments": [
+     {
+      "start_s": 1,
+      "end_s": 12,
+      "what": "Dancer stands holding an open fan in front of her face, slowly opening and closing it while shifting weight softly."
+     },
+     {
+      "start_s": 18,
+      "end_s": 27,
+      "what": "Dancer extends both arms upward with the fan held high, arching her torso slightly toward the flowering branches."
+     },
+     {
+      "start_s": 37,
+      "end_s": 44,
+      "what": "Dancer performs a low sweeping turn with the fan opening wide in an arc near the ground."
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
@@ -1064,6 +1113,6 @@
   "polished": false,
   "file": "episodes/nihon-buyo-japan.json"
  },
- "fingerprint": "dfa7f69ec3a008a0",
+ "fingerprint": "63b32d694dc8681b",
  "updated": "2026-12-26"
 }

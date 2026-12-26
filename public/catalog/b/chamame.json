@@ -228,50 +228,85 @@
     ]
    },
    "occasion": {
-    "grade": "one",
+    "grade": "general",
     "kinds": [
-     "words"
+     "words",
+     "film"
     ],
+    "in_their_words": {
+     "first": "social celebrations",
+     "second": "social gathering"
+    },
     "grades": [
      "care.where_it_belongs"
     ]
    },
    "dress": {
-    "grade": "one",
-    "kinds": [
-     "words"
-    ]
-   },
-   "formation": {
-    "grade": "one",
-    "kinds": [
-     "words"
-    ]
-   },
-   "partnering": {
-    "grade": "one",
-    "kinds": [
-     "words"
-    ]
-   },
-   "posture": {
-    "grade": "one",
-    "kinds": [
-     "words"
-    ]
-   },
-   "arms": {
-    "grade": "one",
-    "kinds": [
-     "words"
-    ]
-   },
-   "steps": {
-    "grade": "read",
+    "grade": "general",
     "kinds": [
      "words",
-     "lesson"
+     "film"
     ],
+    "in_their_words": {
+     "first": "regional gaucho attire",
+     "second": "traditional gaucho-style outfits"
+    }
+   },
+   "formation": {
+    "grade": "general",
+    "kinds": [
+     "words",
+     "film"
+    ],
+    "in_their_words": {
+     "first": "Couples move freely across the floor",
+     "second": "scattered couples dancing in a shared open space"
+    }
+   },
+   "partnering": {
+    "grade": "held",
+    "kinds": [
+     "words",
+     "film"
+    ],
+    "in_their_words": {
+     "first": "Closed couple dance with intimate upper body contact",
+     "second": "partner dance in close embrace"
+    }
+   },
+   "posture": {
+    "grade": "general",
+    "kinds": [
+     "words",
+     "film"
+    ],
+    "in_their_words": {
+     "first": "Upright",
+     "second": "upright torso"
+    }
+   },
+   "arms": {
+    "grade": "held",
+    "kinds": [
+     "words",
+     "film"
+    ],
+    "in_their_words": {
+     "first": "close embrace",
+     "second": "social dance embrace"
+    }
+   },
+   "steps": {
+    "grade": "general",
+    "kinds": [
+     "words",
+     "lesson",
+     "film"
+    ],
+    "in_their_words": {
+     "first": "A three-movement step involving opening the left foot, closing the right foot",
+     "second": "stepping side to side"
+    },
     "grades": [
      "core.basic_steps"
     ]
@@ -285,10 +320,20 @@
      "core.counted_steps_from_lessons"
     ]
    },
-   "instruments": {
+   "tempo": {
     "grade": "one",
     "kinds": [
-     "words"
+     "film"
+    ],
+    "grades": [
+     "core.tempo"
+    ]
+   },
+   "instruments": {
+    "grade": "not_compared",
+    "kinds": [
+     "words",
+     "film"
     ]
    },
    "songs": {
@@ -310,12 +355,12 @@
    }
   },
   "counts": {
-   "held": 1,
-   "general": 0,
+   "held": 3,
+   "general": 5,
    "otherwise": 0,
-   "read": 1,
-   "not_compared": 1,
-   "one": 9
+   "read": 0,
+   "not_compared": 2,
+   "one": 3
   }
  },
  "more": "d/chamame.json",

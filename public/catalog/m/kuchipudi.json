@@ -6,8 +6,8 @@
  "what_this_is": "the music card of this dance; music_cards.json says what a card is, what would fill each missing point, and what is never done",
  "points": {
   "held": 0,
-  "one_witness": 6,
-  "missing": 23
+  "one_witness": 7,
+  "missing": 22
  },
  "a_first_piece_could_be_asked_for": false,
  "the_music": {
@@ -54,7 +54,18 @@
    "state": "missing"
   },
   "where_the_steps_land": {
-   "state": "missing"
+   "state": "one witness",
+   "value": [
+    {
+     "step": "Kuchipudi Adavus",
+     "counts": "sam-digi-digi-tai",
+     "teacher": "Thrailokya Arts Association",
+     "lesson": "16z12hmPpME"
+    }
+   ],
+   "witnesses": [
+    "the teacher Thrailokya Arts Association, in a filmed lesson"
+   ]
   },
   "beat_grids": {
    "state": "missing"
@@ -149,5 +160,5 @@
   "the_tradition_is_named": "India, South Asia",
   "inscribed_by_unesco": null
  },
- "updated": "2026-12-23"
+ "updated": "2026-12-26"
 }

@@ -1,0 +1,161 @@
+{
+ "slug": "salsa",
+ "version": 4,
+ "fingerprint": "d0a9150b1de9c508",
+ "asked_at": "2026-12-26T17:47:27Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Salsa_(dance)",
+   "kind": "encyclopedia",
+   "chars": 10927
+  },
+  {
+   "url": "https://es.wikipedia.org/wiki/Salsa_(baile)",
+   "kind": "encyclopedia",
+   "chars": 8000
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Salsa_(Tanz)",
+   "kind": "encyclopedia",
+   "chars": 8000
+  },
+  {
+   "url": "https://it.wikipedia.org/wiki/Salsa_(danza)",
+   "kind": "encyclopedia",
+   "chars": 8000
+  },
+  {
+   "url": "https://doi.org/10.29014/ns.2020.38",
+   "kind": "study",
+   "chars": 1557,
+   "index": "doaj",
+   "title": "Dance therapy in neurology"
+  },
+  {
+   "url": "https://theses.hal.science/tel-05458562v1",
+   "kind": "study",
+   "chars": 3000,
+   "index": "hal",
+   "title": "Reconnaissance automatique d'actions et de pas de danse issus de scènes multimodales / Automatic recognition of actions and dance steps from multimodal scenes"
+  },
+  {
+   "url": "https://eric.ed.gov/?id=EJ1291417",
+   "kind": "study",
+   "chars": 1448,
+   "index": "eric",
+   "title": "Afro-Latin Dance as Reconstructive Gestural Discourse: The Figuration Philosophy of Dance on Salsa"
+  },
+  {
+   "url": "https://doi.org/10.1371/journal.pone.0121465",
+   "kind": "study",
+   "chars": 1609,
+   "index": "doaj",
+   "title": "Psychophysiological responses to Salsa dance."
+  },
+  {
+   "url": "https://hal.parisnanterre.fr/hal-04681916v1",
+   "kind": "study",
+   "chars": 2755,
+   "index": "hal",
+   "title": "Dance, Music Videos and Screens: Intermediality and Videochoreomorphosis in Mali and Benin"
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of another dance",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "The term salsa was popularized in New York in the 1960s and 1970s by Johnny Pacheco, Fania Records, and the Fania All-Stars.",
+   "stands_on": "https://en.wikipedia.org/wiki/Salsa_(dance)",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Salsa dance steps involve taking three steps for every four beats of music.",
+   "stands_on": "https://en.wikipedia.org/wiki/Salsa_(dance)",
+   "said_too": [
+    {
+     "source": "https://es.wikipedia.org/wiki/Salsa_(baile)",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "El paso básico de todos los estilos de salsa involucra tres cambios de peso, llamados pasos, cada cuatro medidas de tiempo."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "Salsa tempo ranges from approximately 150 to 250 beats per minute, with most dancing occurring between 160 and 220 bpm.",
+   "stands_on": "https://en.wikipedia.org/wiki/Salsa_(dance)",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Eddie Torres is credited with helping formalize and popularize New York on 2 salsa timing based on the tumbao rhythm.",
+   "stands_on": "https://en.wikipedia.org/wiki/Salsa_(dance)",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "In linear salsa, couples remain in their slot while exchanging positions.",
+   "stands_on": "https://en.wikipedia.org/wiki/Salsa_(dance)",
+   "said_too": [
+    {
+     "source": "https://es.wikipedia.org/wiki/Salsa_(baile)",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "En algunos estilos, los bailarines permanecen en un segmento, es decir, alineados cambiando lugares; mientras en otros, los bailarines giran uno alrededor del otro."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "Colombian salsa caleña features rapid footwork and skipping motions known as repique.",
+   "stands_on": "https://en.wikipedia.org/wiki/Salsa_(dance)",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "During weight shifts in salsa, the upper body stays level while the hips move through Cuban hip movement.",
+   "stands_on": "https://es.wikipedia.org/wiki/Salsa_(baile)",
+   "said_too": [],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 4,
+  "names_nothing": 0,
+  "from_its_own_source": 1,
+  "not_in_the_source": 1,
+  "reached_the_second_reader": 3,
+  "same": 2,
+  "otherwise": 0,
+  "part": 0,
+  "no": 0,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [
+  {
+   "statement": 6,
+   "source": "https://en.wikipedia.org/wiki/Salsa_(dance)",
+   "quote": "While a salsa dancer 'changes their weight', the upper body remains level and is almost unaffected. The hips are caught in the middle and end up moving considerably: it is the famous Cuban hip movement.",
+   "why": "not in the source word for word"
+  }
+ ],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 9,
+  "hal": 8,
+  "eric": 10
+ }
+}

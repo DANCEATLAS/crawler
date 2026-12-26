@@ -1,0 +1,75 @@
+{
+ "youtube_id": "XVNzEgmej3Y",
+ "slug": "sambai",
+ "dance": "Sambai",
+ "kind": "performance",
+ "analysed_at": "2026-12-26T17:09:13Z",
+ "url": "https://www.youtube.com/watch?v=XVNzEgmej3Y",
+ "identity_card": false,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 300,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "observation": {
+  "setting": "outdoors at night, around a bonfire",
+  "dancers": "a group of men, women, and children; soloists take turns in the center",
+  "formation_and_space": "a circle of people around a fire; soloists enter the center to dance near the flames",
+  "posture": "upright but flexible torso, knees slightly bent, weight shifting with the rhythm",
+  "footwork": "rhythmic stepping and shuffling, often in sync with the drum beats; some jumping and hopping",
+  "arms_and_hands": "arms are often raised or held out for balance; some clapping by the surrounding group",
+  "hips_and_torso": "natural movement of the hips and torso in response to the footwork and rhythm",
+  "partnering": "none; soloists dance individually in the center",
+  "levels_jumps_turns": "some jumping and hopping; occasional turns and low-level movements near the fire",
+  "costume_and_props": "casual modern clothing; the bonfire serves as a central prop",
+  "cannot_infer": "low light and camera distance make it difficult to see exact footwork and hand movements",
+  "music_heard": {
+   "instruments": [
+    "drums"
+   ],
+   "vocals": "call and response",
+   "tempo_feel": "fast",
+   "meter_feel": "duple"
+  },
+  "signature_moments": [
+   {
+    "start_s": 12,
+    "end_s": 18,
+    "what": "a soloist enters the circle and performs rhythmic jumps and shuffles near the fire"
+   },
+   {
+    "start_s": 34,
+    "end_s": 42,
+    "what": "a dancer performs a series of quick, rhythmic steps while circling the fire"
+   },
+   {
+    "start_s": 49,
+    "end_s": 55,
+    "what": "a soloist performs a low-level movement, almost touching the ground near the fire"
+   },
+   {
+    "start_s": 111,
+    "end_s": 118,
+    "what": "a dancer performs a series of jumps and hops in sync with the drum beats"
+   }
+  ]
+ },
+ "verification": "model_candidate",
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-26T17:19:03Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "Traditional Sambai dance performed around a bonfire in Gales Point Manatee.",
+    "why": "The video depicts the specific cultural context, location, bonfire setting, and call-and-response drumming characteristic of the traditional Sambai dance.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
+}

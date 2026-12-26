@@ -1,0 +1,71 @@
+{
+ "youtube_id": "3m-UN2KQdmI",
+ "slug": "liwa-gulf",
+ "dance": "Liwa",
+ "kind": "performance",
+ "analysed_at": "2026-12-26T17:06:55Z",
+ "url": "https://www.youtube.com/watch?v=3m-UN2KQdmI",
+ "identity_card": false,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 300,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "observation": {
+  "setting": "outdoor public plaza at night, surrounded by spectators and modern buildings",
+  "dancers": "group of adult men",
+  "formation_and_space": "circle formation moving counter-clockwise around musicians in the center",
+  "posture": "upright torso, slight knee bend, relaxed weight",
+  "footwork": "steady walking or light stepping forward on the beat, circling counter-clockwise",
+  "arms_and_hands": "arms swing loosely at sides or one hand gestures outward; musicians play drums and wind instruments",
+  "hips_and_torso": "minimal torso movement, slight swaying accompanying the step",
+  "partnering": "none",
+  "levels_jumps_turns": "none visible; upright level throughout",
+  "costume_and_props": "traditional kandura robes and head coverings",
+  "cannot_infer": "exact percussion instrument names beyond general drums and wind instrument; exact footwork details obscured by long robes",
+  "music_heard": {
+   "instruments": [
+    "drums",
+    "wind instrument"
+   ],
+   "vocals": "chorus",
+   "tempo_feel": "moderate",
+   "meter_feel": "duple"
+  },
+  "signature_moments": [
+   {
+    "start_s": 4,
+    "end_s": 15,
+    "what": "men walking in a circular line around seated and standing musicians playing drums"
+   },
+   {
+    "start_s": 140,
+    "end_s": 155,
+    "what": "musicians playing wind instruments while dancers circle around them"
+   },
+   {
+    "start_s": 220,
+    "end_s": 230,
+    "what": "close-up of footwork showing steady stepping on the paved ground"
+   }
+  ]
+ },
+ "verification": "model_candidate",
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-26T17:18:47Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "Traditional Liwa dance performance by men in a circle.",
+    "why": "The video features the characteristic circle formation, mizmar and drum accompaniment, and traditional attire consistent with the Liwa dance.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
+}

@@ -1,0 +1,157 @@
+{
+ "slug": "tamure",
+ "version": 4,
+ "fingerprint": "230dc0ba80d7a7f8",
+ "asked_at": "2026-12-26T17:52:56Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Tamure",
+   "kind": "encyclopedia",
+   "chars": 1970
+  },
+  {
+   "url": "https://es.wikipedia.org/wiki/Tamure",
+   "kind": "encyclopedia",
+   "chars": 2336
+  },
+  {
+   "url": "https://fr.wikipedia.org/wiki/Tamure",
+   "kind": "encyclopedia",
+   "chars": 7999
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of this dance with its year changed",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "Tamure is a dance from Tahiti and the Cook Islands performed by dancers wearing more made of purau bark fibers.",
+   "stands_on": "https://en.wikipedia.org/wiki/Tamure",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Boys shake their knees in a scissor motion called pa'oti while girls shake their hips in a movement driven by their knees.",
+   "stands_on": "https://en.wikipedia.org/wiki/Tamure",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Dancers keep their feet flat on the ground and their shoulders stationary.",
+   "stands_on": "https://en.wikipedia.org/wiki/Tamure",
+   "said_too": [
+    {
+     "source": "https://es.wikipedia.org/wiki/Tamure",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Sus pies permanecen fijos en el suelo y sus hombros no deben desplazarse."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "The circular hip movement in Tahiti is known as fa'arapu while Cook Islands tradition uses a side-to-side movement.",
+   "stands_on": "https://en.wikipedia.org/wiki/Tamure",
+   "said_too": [
+    {
+     "source": "https://es.wikipedia.org/wiki/Tamure",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Sin embargo tradicionalmente en Ote'a o en Ura Pa'u, en Tahití se sacuden las caderas con un movimiento circular (denominado el fa'arupu) mientras que en las islas Cook las caderas son desplazadas en un movimiento lateral."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "The traditional predecessor upa'upa was banned by LMS missionaries.",
+   "stands_on": "https://en.wikipedia.org/wiki/Tamure",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The word tamure comes from a fish in the Tuamotu and was popularized by song writer Louis Martin.",
+   "stands_on": "https://en.wikipedia.org/wiki/Tamure",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Ori Tahiti was inscribed on France's intangible cultural heritage inventory in 2017.",
+   "stands_on": "https://fr.wikipedia.org/wiki/Tamure",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Bans on traditional dance were issued by King Pomare II in 1819 and Queen Pomare IV in 1842.",
+   "stands_on": "https://fr.wikipedia.org/wiki/Tamure",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Madeleine Moua formed the first modern dance troupe Heiva in 1956.",
+   "stands_on": "https://fr.wikipedia.org/wiki/Tamure",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Coco Hotahota led the troupe Te Maeva for roughly sixty years as a major choreographer.",
+   "stands_on": "https://fr.wikipedia.org/wiki/Tamure",
+   "said_too": [],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 9,
+  "names_nothing": 0,
+  "from_its_own_source": 3,
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 7,
+  "same": 2,
+  "otherwise": 0,
+  "part": 4,
+  "no": 0,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [
+  {
+   "statement": 0,
+   "source": "https://es.wikipedia.org/wiki/Tamure",
+   "quote": "Tāmūrē, o Tamouré como se lo designó en numerosos discos de la década de 1960, es un tipo de danza de Tahití, Isla de Pascua y de las islas Cook",
+   "why": "part"
+  },
+  {
+   "statement": 1,
+   "source": "https://es.wikipedia.org/wiki/Tamure",
+   "quote": "Los varones sacuden sus rodillas (como tijeras, de donde proviene la palabra pāʻoti (tijera) para describir este movimiento), y las muchachas sacuden sus caderas (y sus largas cabelleras sueltas). En realidad es el movimiento de sus rodilla",
+   "why": "part"
+  },
+  {
+   "statement": 4,
+   "source": "https://es.wikipedia.org/wiki/Tamure",
+   "quote": "La danza predecesora del tāmūrē, el tradicional ʻupaʻupa fue prohibida por los misioneros religiosos por dicha razón.",
+   "why": "part"
+  },
+  {
+   "statement": 5,
+   "source": "https://es.wikipedia.org/wiki/Tamure",
+   "quote": "Tāmūrē es una palabra extranjera, el nombre de un tipo de pez en Tuamotu, el nombre real de la danza es ʻori Tahití (danza tahitiana). Poco después de concluir la Segunda Guerra Mundial Louis Martin un soldado del batallón del Pacífico, esc",
+   "why": "part"
+  }
+ ],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 0,
+  "hal": 0,
+  "eric": 0
+ }
+}

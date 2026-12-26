@@ -80,7 +80,7 @@ MUSIC: underscore
 ### 9. Try one step (60 s) · `first_step`
 NARRATION: Before we go, one step. Stand in a wide, stable stance with knees bent (parua).
 NARRATION: Wiri: Tremble the hands rapidly to represent the shimmering summer air.
-NARRATION: Count it: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).
+NARRATION: Count it: the teacher counts by lines of the chant rather than numeric.
 NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
@@ -108,7 +108,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3-4 then 5-6-7-8 (eight counts, two bars). The meter is 4/4.
+NARRATION: Count: the teacher counts by lines of the chant rather than numeric. The meter is 4/4.
 NARRATION: Rhythm pattern: Heavy downbeats on 1 and 3, with vocal syncopation on the 'and' of beats..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -120,17 +120,17 @@ NEEDS: tempo
 NARRATION: Step 1: Stand in a wide, stable stance with knees bent (parua).
 NARRATION: Step 2: Wiri: Tremble the hands rapidly to represent the shimmering summer air.
 NARRATION: Footwork from the sources: Vigorous rhythmic stamping (takahi). In the peruperu variant, high jumps with legs tucked under the body.
-ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
+COUNTS: the teacher counts by lines of the chant rather than numeric · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Pāpaki: Slap the hands against the thighs and chest in a sharp, rhythmic pulse.
 NARRATION: Step 4: Takahi: Stamp the right foot (or both) rhythmically against the ground.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
+COUNTS: the teacher counts by lines of the chant rather than numeric · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -142,11 +142,12 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid 'parodying' gestures or performing the whetero (tongue protrusion) if female; avoid lack of facial intensity as the face is central to the message.
+NARRATION: Teachers of this dance warn against: bending over instead of standing straight
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).
+NARRATION: Count-in: the teacher counts by lines of the chant rather than numeric.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -176,7 +177,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3-4 then 5-6-7-8 (eight counts, two bars). The meter is 4/4.
+NARRATION: Count: the teacher counts by lines of the chant rather than numeric. The meter is 4/4.
 NARRATION: Rhythm pattern: Heavy downbeats on 1 and 3, with vocal syncopation on the 'and' of beats..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -186,10 +187,10 @@ NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Pūkana: Open the eyes wide, showing the whites to express intensity.
-ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
+COUNTS: the teacher counts by lines of the chant rather than numeric · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Pūkana: Facial expression involving widening the eyes to show the whites.
@@ -197,7 +198,7 @@ NARRATION: Whetero: Protruding the tongue (men only) as a sign of defiance.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
+COUNTS: the teacher counts by lines of the chant rather than numeric · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -209,11 +210,12 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid 'parodying' gestures or performing the whetero (tongue protrusion) if female; avoid lack of facial intensity as the face is central to the message.
+NARRATION: Teachers of this dance warn against: bending over instead of standing straight
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).
+NARRATION: Count-in: the teacher counts by lines of the chant rather than numeric.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Performers stand in ranks (kapa), usually in a stationary block, though some variants involve sideways jumping.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -243,7 +245,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3-4 then 5-6-7-8 (eight counts, two bars). The meter is 4/4.
+NARRATION: Count: the teacher counts by lines of the chant rather than numeric. The meter is 4/4.
 NARRATION: Rhythm pattern: Heavy downbeats on 1 and 3, with vocal syncopation on the 'and' of beats..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -254,17 +256,17 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Takahi: Stamp the right foot (or both) rhythmically against the ground.
 NARRATION: Step 2: Pūkana: Open the eyes wide, showing the whites to express intensity.
-ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
+COUNTS: the teacher counts by lines of the chant rather than numeric · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Wiri: Rapid quivering of the hands representing the shimmering heat of Tāne-rore.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
+COUNTS: the teacher counts by lines of the chant rather than numeric · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -276,11 +278,12 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid 'parodying' gestures or performing the whetero (tongue protrusion) if female; avoid lack of facial intensity as the face is central to the message.
+NARRATION: Teachers of this dance warn against: bending over instead of standing straight
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).
+NARRATION: Count-in: the teacher counts by lines of the chant rather than numeric.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Performers stand in ranks (kapa), usually in a stationary block, though some variants involve sideways jumping.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -319,7 +322,10 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Basis: family. no lesson of this dance has been studied; what the studied teachers of its family (ritual-sacred) do stands in pedagogy/teaching_patterns.json (by_family) and is not copied here
-Counting: 1-2-3-4 then 5-6-7-8 (eight counts, two bars)
+Basis: this dance. 1 tutorial(s) of this dance studied · videos studied: 1
+Counting: the teacher counts by lines of the chant rather than numeric
+Demonstration: views used by most teachers: front; tempo progression: full; repetitions per step: about 3
+Cues: ringa pakia; ka mate ka mate; tenei te tangata; whaka whiti te ra; a upane ka upane
+Common mistakes the studied teachers name: bending over instead of standing straight
 
 Sources (7): https://en.wikipedia.org/wiki/Haka; https://www.wikidata.org/wiki/Q3595586; https://es.wikipedia.org/wiki/Haka; https://fr.wikipedia.org/wiki/Haka; https://pt.wikipedia.org/wiki/Haka; https://de.wikipedia.org/wiki/Haka; https://archive.org/details/NPCM19311208

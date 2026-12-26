@@ -562,19 +562,16 @@
  },
  "readiness": {
   "standard": "AR-2",
-  "have": 13,
+  "have": 14,
   "of": 15,
   "missing": [
-   {
-    "key": "footwork_counts",
-    "label": "the steps with their counts"
-   },
    {
     "key": "hero_video",
     "label": "a hero video that passed the vision check"
    }
   ],
   "via": {
+   "footwork_counts": "lesson",
    "study_video": "lesson"
   }
  },
@@ -849,6 +846,231 @@
     "to_s": 480,
     "checked_by_a_person": false
    }
+  },
+  {
+   "youtube_id": "zPdQ1gN7Ngo",
+   "url": "https://www.youtube.com/watch?v=zPdQ1gN7Ngo",
+   "title": "How to Breakdance | 6 Step | Footwork 101",
+   "channel": "VincaniTV",
+   "analysed_on": "2026-12-26",
+   "level": "beginner",
+   "language": "English",
+   "counting_scheme": "1-2-3-4-5-6",
+   "parts": [
+    {
+     "t": "0:15",
+     "seconds": 15,
+     "segment": "intro",
+     "note": "The teacher introduces the 6-step as a fundamental footwork move."
+    },
+    {
+     "t": "0:38",
+     "seconds": 38,
+     "segment": "breakdown",
+     "note": "The teacher breaks down the 6-step while standing."
+    },
+    {
+     "t": "1:16",
+     "seconds": 76,
+     "segment": "context",
+     "note": "The teacher explains the importance of hand placement and being on toes."
+    },
+    {
+     "t": "1:55",
+     "seconds": 115,
+     "segment": "breakdown",
+     "note": "The teacher breaks down the 6-step on the floor."
+    },
+    {
+     "t": "2:23",
+     "seconds": 143,
+     "segment": "layering",
+     "note": "The teacher explains the 6-step as two 3-step segments."
+    },
+    {
+     "t": "2:40",
+     "seconds": 160,
+     "segment": "music_practice",
+     "note": "The teacher performs the 6-step at full speed with music."
+    }
+   ],
+   "steps": [
+    {
+     "name": "Step 1",
+     "counts": "1",
+     "description": "Left foot steps forward; Standing position",
+     "t": "0:48",
+     "seconds": 48
+    },
+    {
+     "name": "Step 2",
+     "counts": "2",
+     "description": "Right foot steps behind left; Standing position",
+     "t": "0:52",
+     "seconds": 52
+    },
+    {
+     "name": "Step 3",
+     "counts": "3",
+     "description": "Left foot steps out to the side; Standing position",
+     "t": "0:55",
+     "seconds": 55
+    },
+    {
+     "name": "Step 4",
+     "counts": "4",
+     "description": "Right foot crosses over left; Standing position",
+     "t": "0:58",
+     "seconds": 58
+    },
+    {
+     "name": "Step 5",
+     "counts": "5",
+     "description": "Left foot steps back; Standing position",
+     "t": "1:00",
+     "seconds": 60
+    },
+    {
+     "name": "Step 6",
+     "counts": "6",
+     "description": "Right foot steps back; Standing position",
+     "t": "1:02",
+     "seconds": 62
+    },
+    {
+     "name": "Step 1",
+     "counts": "1",
+     "description": "Left leg kicks out to the side; Crouched position, weight on hands",
+     "t": "1:58",
+     "seconds": 118
+    },
+    {
+     "name": "Step 2",
+     "counts": "2",
+     "description": "Right leg tucks behind left; Crouched position, weight on hands",
+     "t": "2:01",
+     "seconds": 121
+    },
+    {
+     "name": "Step 3",
+     "counts": "3",
+     "description": "Left leg kicks out to the side; Crouched position, weight on hands",
+     "t": "2:03",
+     "seconds": 123
+    },
+    {
+     "name": "Step 4",
+     "counts": "4",
+     "description": "Right leg crosses over left; Crouched position, weight on hands",
+     "t": "2:06",
+     "seconds": 126
+    },
+    {
+     "name": "Step 5",
+     "counts": "5",
+     "description": "Left leg kicks back; Crouched position, weight on hands",
+     "t": "2:09",
+     "seconds": 129
+    },
+    {
+     "name": "Step 6",
+     "counts": "6",
+     "description": "Right leg kicks back; Crouched position, weight on hands",
+     "t": "2:12",
+     "seconds": 132
+    }
+   ],
+   "cues": [
+    "Step in front",
+    "Step behind",
+    "Step out",
+    "Cross",
+    "Step back"
+   ],
+   "images": [
+    "Imagine a big circle in front of you"
+   ],
+   "common_mistakes": [
+    "Being flat-handed",
+    "Being flat-footed"
+   ],
+   "safety": [
+    "Avoid being flat-handed to prevent wrist pain"
+   ],
+   "teacher_style": "The teacher provides clear, step-by-step instructions with a focus on technical form and safety. He breaks down complex movements into manageable segments, ensuring the viewer understands the mechanics of each step.",
+   "distinctive_method": "The teacher explicitly breaks down the 6-step into two 3-step segments based on which hand is supporting the body weight.",
+   "what_works": [
+    "Clear verbal cues",
+    "Logical breakdown of the movement",
+    "Emphasis on safety and technique"
+   ],
+   "what_hinders": [
+    "Limited camera angles"
+   ],
+   "evidence": [
+    {
+     "start_s": 0,
+     "end_s": 10,
+     "topic": "movement",
+     "observation": "The teacher performs a 6-step sequence in a narrow alleyway.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 48,
+     "end_s": 55,
+     "topic": "teaching",
+     "observation": "The teacher demonstrates the standing version of the 6-step, counting aloud.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 121,
+     "end_s": 130,
+     "topic": "teaching",
+     "observation": "The teacher shows the difference between flat-handed and on-fingertips hand placement.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 195,
+     "end_s": 215,
+     "topic": "movement",
+     "observation": "The teacher performs the 6-step on the floor, demonstrating the transition between counts.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 243,
+     "end_s": 250,
+     "topic": "movement",
+     "observation": "The teacher performs the 6-step at a faster tempo.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    }
+   ],
+   "steps_read": {
+    "readings": 2,
+    "by": [
+     "gemini-3.5-flash-lite",
+     "gemini-3.1-flash-lite"
+    ],
+    "counts_alike": 1.0,
+    "from_s": 18,
+    "to_s": 498,
+    "asked_on": "2026-12-26",
+    "checked_by_a_person": false
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
   }
  ],
  "episodes": {
@@ -860,6 +1082,6 @@
   "polished": false,
   "file": "episodes/breaking.json"
  },
- "fingerprint": "22dbf53b388b02ac",
+ "fingerprint": "538643912f99bdc5",
  "updated": "2026-12-26"
 }

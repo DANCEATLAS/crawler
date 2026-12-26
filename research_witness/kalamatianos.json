@@ -1,0 +1,151 @@
+{
+ "slug": "kalamatianos",
+ "version": 4,
+ "fingerprint": "cd0a45817a017fde",
+ "asked_at": "2026-12-26T17:41:57Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Kalamatianos",
+   "kind": "encyclopedia",
+   "chars": 4941
+  },
+  {
+   "url": "https://es.wikipedia.org/wiki/Kalamatianos",
+   "kind": "encyclopedia",
+   "chars": 2859
+  },
+  {
+   "url": "https://fr.wikipedia.org/wiki/Kalamatianos",
+   "kind": "encyclopedia",
+   "chars": 1301
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Kalamatianos",
+   "kind": "encyclopedia",
+   "chars": 2326
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of another dance",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "The dance is performed in an open circle with a counterclockwise rotation.",
+   "stands_on": "https://en.wikipedia.org/wiki/Kalamatianos",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The musical meter is 7/8, subdivided into 3+2+2 beats.",
+   "stands_on": "https://en.wikipedia.org/wiki/Kalamatianos",
+   "said_too": [
+    {
+     "source": "https://de.wikipedia.org/wiki/Kalamatianos",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Er ist im 7/8-Takt geschrieben mit dem tänzerischen Motiv (στα δύο, deutsch „auf zwei“) lang, kurz, kurz im Verhältnis 3:2:2 (επτάσημος)."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "The dance consists of 12 steps corresponding to 4 bars of music.",
+   "stands_on": "https://en.wikipedia.org/wiki/Kalamatianos",
+   "said_too": [
+    {
+     "source": "https://de.wikipedia.org/wiki/Kalamatianos",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Die Schrittfolge besteht aus 12 Schritten mit viermal drei Einheiten. Sie wird auf vier Takte getanzt und stimmt mit der musikalischen Phrase überein."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "The lead dancer uses a handkerchief to perform more complex movements.",
+   "stands_on": "https://en.wikipedia.org/wiki/Kalamatianos",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The name is derived from the town of Kalamata in the Peloponnese.",
+   "stands_on": "https://fr.wikipedia.org/wiki/Kalamatianos",
+   "said_too": [
+    {
+     "source": "https://es.wikipedia.org/wiki/Kalamatianos",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "El nombre parece indicar un origen en la ciudad de Kalamata, al sur del Peloponeso"
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "The dance is considered a living tradition practiced at social events.",
+   "stands_on": "https://es.wikipedia.org/wiki/Kalamatianos",
+   "said_too": [],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 9,
+  "names_nothing": 0,
+  "from_its_own_source": 1,
+  "not_in_the_source": 1,
+  "reached_the_second_reader": 8,
+  "same": 3,
+  "otherwise": 0,
+  "part": 3,
+  "no": 0,
+  "the_two_differed": 1,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [
+  {
+   "statement": 4,
+   "source": "https://de.wikipedia.org/wiki/Kalamatianos",
+   "quote": "Der Name „Kalamatianos“ stammt von einem Tanzlied mit dem Text „και αν πας στην Καλαμάτα und gibt einen Hinweis über die Herkunft dieses speziellen Tanzliedes, nämlich Kalamata auf dem Peloponnes.",
+   "why": "not in the source word for word"
+  },
+  {
+   "statement": 0,
+   "source": "https://fr.wikipedia.org/wiki/Kalamatianos",
+   "quote": "C'est l'une des danses les plus populaires, qui se danse en chaîne ouverte",
+   "why": "part"
+  },
+  {
+   "statement": 1,
+   "source": "https://es.wikipedia.org/wiki/Kalamatianos",
+   "quote": "Utiliza siempre un patrón rítmico de siete tiempos organizados de forma 3+2+2.",
+   "why": "part"
+  },
+  {
+   "statement": 2,
+   "source": "https://fr.wikipedia.org/wiki/Kalamatianos",
+   "quote": "et se compose de 4 mesures",
+   "why": "part"
+  },
+  {
+   "statement": 3,
+   "source": "https://fr.wikipedia.org/wiki/Kalamatianos",
+   "quote": "Le meneur a par ailleurs la possibilité d'exécuter des figures plus acrobatiques, s'appuyant sur le second danseur.",
+   "why": "the two readers differed"
+  }
+ ],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 0,
+  "hal": 0,
+  "eric": 0
+ }
+}

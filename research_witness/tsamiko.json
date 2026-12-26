@@ -1,0 +1,125 @@
+{
+ "slug": "tsamiko",
+ "version": 4,
+ "fingerprint": "563a3dd613c4b52a",
+ "asked_at": "2026-12-26T17:53:29Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Tsamiko",
+   "kind": "encyclopedia",
+   "chars": 3506
+  },
+  {
+   "url": "https://fr.wikipedia.org/wiki/Tsamikos",
+   "kind": "encyclopedia",
+   "chars": 1297
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Tsamikos",
+   "kind": "encyclopedia",
+   "chars": 1279
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of another dance",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "Tsamiko is a traditional Greek folk dance performed in 3/4 meter.",
+   "stands_on": "https://en.wikipedia.org/wiki/Tsamiko",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The dance places emphasis on style and grace rather than fast steps.",
+   "stands_on": "https://en.wikipedia.org/wiki/Tsamiko",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Dancers hold hands bent 90 degrees upwards at the elbows.",
+   "stands_on": "https://en.wikipedia.org/wiki/Tsamiko",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Musicologist Samuel Baud-Bovy noted Tsamiko was not danced among Cham Albanians.",
+   "stands_on": "https://en.wikipedia.org/wiki/Tsamiko",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Tsamiko was historically associated with klephts during the Greek War of Independence.",
+   "stands_on": "https://en.wikipedia.org/wiki/Tsamiko",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "In the Mani region, Tsamiko is known as Arvanitikos.",
+   "stands_on": "https://en.wikipedia.org/wiki/Tsamiko",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Dancers are arranged in a line or open circle held by elevated hands.",
+   "stands_on": "https://fr.wikipedia.org/wiki/Tsamikos",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The simplified educational version uses 8 measures instead of 6.",
+   "stands_on": "https://fr.wikipedia.org/wiki/Tsamikos",
+   "said_too": [],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 9,
+  "names_nothing": 0,
+  "from_its_own_source": 6,
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 4,
+  "same": 0,
+  "otherwise": 0,
+  "part": 3,
+  "no": 0,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [
+  {
+   "statement": 0,
+   "source": "https://fr.wikipedia.org/wiki/Tsamikos",
+   "quote": "Il s'agit d'une danse en chaîne ternaire à ,  ou ,",
+   "why": "part"
+  },
+  {
+   "statement": 0,
+   "source": "https://de.wikipedia.org/wiki/Tsamikos",
+   "quote": "Er wird im Dreivierteltakt im Kreis getanzt.",
+   "why": "part"
+  },
+  {
+   "statement": 6,
+   "source": "https://en.wikipedia.org/wiki/Tsamiko",
+   "quote": "The dancers hold each other from each other's hands, bent 90 degrees upwards at the elbows.",
+   "why": "part"
+  }
+ ],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 0,
+  "hal": 0,
+  "eric": 0
+ }
+}

@@ -243,49 +243,68 @@
     ]
    },
    "occasion": {
-    "grade": "one",
+    "grade": "read",
     "kinds": [
-     "words"
+     "words",
+     "film"
     ],
     "grades": [
      "care.where_it_belongs"
     ]
    },
    "dress": {
-    "grade": "one",
+    "grade": "read",
     "kinds": [
-     "words"
+     "words",
+     "film"
     ]
    },
    "formation": {
-    "grade": "one",
+    "grade": "general",
     "kinds": [
-     "words"
-    ]
+     "words",
+     "film"
+    ],
+    "in_their_words": {
+     "first": "Couples face each other",
+     "second": "facing each other"
+    }
    },
    "partnering": {
-    "grade": "one",
+    "grade": "held",
     "kinds": [
-     "words"
-    ]
+     "words",
+     "film"
+    ],
+    "in_their_words": {
+     "first": "Non-contact courtship",
+     "second": "non-contact partnering"
+    }
    },
    "posture": {
-    "grade": "one",
+    "grade": "general",
     "kinds": [
-     "words"
-    ]
+     "words",
+     "film"
+    ],
+    "in_their_words": {
+     "first": "Upright",
+     "second": "upright torso"
+    }
    },
    "arms": {
-    "grade": "one",
+    "grade": "read",
     "kinds": [
-     "words"
+     "words",
+     "film"
     ]
    },
    "steps": {
     "grade": "held",
     "kinds": [
      "words",
-     "lesson"
+     "lesson",
+     "film"
     ],
     "in_their_words": {
      "first": "Zapateado (percussive footwork)",
@@ -306,19 +325,25 @@
     ]
    },
    "tempo": {
-    "grade": "one",
+    "grade": "not_compared",
     "kinds": [
-     "words"
+     "words",
+     "film"
     ],
     "grades": [
      "core.tempo"
     ]
    },
    "instruments": {
-    "grade": "one",
+    "grade": "general",
     "kinds": [
-     "words"
-    ]
+     "words",
+     "film"
+    ],
+    "in_their_words": {
+     "first": "Castanets, Fiddle, Accordion, Frame drum",
+     "second": "percussion"
+    }
    },
    "songs": {
     "grade": "not_compared",
@@ -340,12 +365,12 @@
    }
   },
   "counts": {
-   "held": 1,
-   "general": 0,
+   "held": 2,
+   "general": 3,
    "otherwise": 0,
-   "read": 1,
-   "not_compared": 2,
-   "one": 9
+   "read": 4,
+   "not_compared": 3,
+   "one": 1
   }
  },
  "more": "d/fandango-spain.json",

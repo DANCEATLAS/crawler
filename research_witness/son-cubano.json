@@ -1,0 +1,132 @@
+{
+ "slug": "son-cubano",
+ "version": 4,
+ "fingerprint": "2c1d2487f39e819c",
+ "asked_at": "2026-12-26T17:51:13Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Son_cubano",
+   "kind": "encyclopedia",
+   "chars": 16000
+  },
+  {
+   "url": "https://es.wikipedia.org/wiki/Son_cubano",
+   "kind": "encyclopedia",
+   "chars": 8000
+  },
+  {
+   "url": "https://fr.wikipedia.org/wiki/Son_cubain",
+   "kind": "encyclopedia",
+   "chars": 8000
+  },
+  {
+   "url": "https://pt.wikipedia.org/wiki/Son_cubano",
+   "kind": "encyclopedia",
+   "chars": 1836
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Son_Cubano",
+   "kind": "encyclopedia",
+   "chars": 3312
+  },
+  {
+   "url": "https://doi.org/10.34096/cas.i11.4712",
+   "kind": "study",
+   "chars": 655,
+   "index": "doaj",
+   "title": "La reordenación urbana del disfrute"
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of this dance with its year changed",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "Son Cubano originated in the highlands of eastern Cuba in the late 19th century.",
+   "stands_on": "https://en.wikipedia.org/wiki/Son_cubano",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The dance is performed 'contratiempo', emphasizing beats 2, 3, and 4.",
+   "stands_on": "https://de.wikipedia.org/wiki/Son_Cubano",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The 1920s sextet format established the classic instrumentation of the genre.",
+   "stands_on": "https://en.wikipedia.org/wiki/Son_cubano",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The dance was initially considered immoral by the Cuban bourgeoisie due to its close contact.",
+   "stands_on": "https://fr.wikipedia.org/wiki/Son_cubain",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Son was inscribed on the UNESCO Intangible Cultural Heritage list in 2025.",
+   "stands_on": "https://es.wikipedia.org/wiki/Son_cubano",
+   "said_too": [
+    {
+     "source": "https://de.wikipedia.org/wiki/Son_Cubano",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Im Jahr 2025 wurde „Die Praxis des kubanischen Son“ von der UNESCO in die Repräsentative Liste des immateriellen Kulturerbes der Menschheit aufgenommen."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "The tres guitar is a fundamental Hispanic component of the son.",
+   "stands_on": "https://pt.wikipedia.org/wiki/Son_cubano",
+   "said_too": [
+    {
+     "source": "https://en.wikipedia.org/wiki/Son_cubano",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Among its fundamental Hispanic components are the vocal style, lyrical metre and the primacy of the tres, derived from the Spanish guitar."
+    }
+   ],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 7,
+  "names_nothing": 0,
+  "from_its_own_source": 4,
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 4,
+  "same": 2,
+  "otherwise": 0,
+  "part": 1,
+  "no": 0,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [
+  {
+   "statement": 0,
+   "source": "https://fr.wikipedia.org/wiki/Son_cubain",
+   "quote": "Selon les historiens de la musique cubaine, le son est originaire de la région orientale de Cuba à la fin du XIXe siècle.",
+   "why": "part"
+  }
+ ],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 1,
+  "hal": 0,
+  "eric": 0
+ }
+}

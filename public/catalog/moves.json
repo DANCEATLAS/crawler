@@ -2,16 +2,16 @@
  "contract": "da_moves_v1",
  "what_this_is": "The words that teachers of at least five dances use when they name a step, found by rule in the studied lessons. For each word: steps named with it across dances, what teachers say with it, what goes wrong, the pictures teachers use, what to take care of. For each dance: its words, and the dances whose teachers use at least three of the same words (same_words_as). A word is not a movement: \"turned out\" is found under turn. This is a way in and a measure, not yet the map.",
  "counts": {
-  "lessons": 1106,
-  "dances_with_a_studied_lesson": 613,
-  "steps_named": 3094,
-  "different_names": 2550,
-  "words_shared_by_five_dances": 118,
-  "words_with_what_teachers_say": 108,
-  "words_with_what_goes_wrong": 95,
-  "dances_with_a_shared_word": 415,
-  "dances_with_three_shared_words": 229,
-  "dances_whose_teachers_share_three_words_with_another": 143
+  "lessons": 1113,
+  "dances_with_a_studied_lesson": 614,
+  "steps_named": 3126,
+  "different_names": 2563,
+  "words_shared_by_five_dances": 121,
+  "words_with_what_teachers_say": 110,
+  "words_with_what_goes_wrong": 97,
+  "dances_with_a_shared_word": 419,
+  "dances_with_three_shared_words": 233,
+  "dances_whose_teachers_share_three_words_with_another": 145
  },
  "left_out": [
   "and",
@@ -33,7 +33,6 @@
   "movement",
   "one",
   "out",
-  "over",
   "part",
   "pas",
   "paso",
@@ -54,7 +53,7 @@
  ],
  "words": {
   "turn": {
-   "dances": 71,
+   "dances": 72,
    "steps": [
     {
      "dance": "jazz-dance",
@@ -523,7 +522,7 @@
    ]
   },
   "side": {
-   "dances": 51,
+   "dances": 53,
    "steps": [
     {
      "dance": "swing",
@@ -902,16 +901,16 @@
      "lesson": "loAhI3dPAng"
     },
     {
+     "text": "Being flat-handed",
+     "dances": 1,
+     "from": "breaking",
+     "lesson": "zPdQ1gN7Ngo"
+    },
+    {
      "text": "Moving arms along with the hands",
      "dances": 1,
      "from": "flamenco",
      "lesson": "iF60SihuJqk"
-    },
-    {
-     "text": "Hiding the face with hands",
-     "dances": 1,
-     "from": "voguing",
-     "lesson": "vySNZKVK2xY"
     }
    ],
    "pictures": [
@@ -972,15 +971,15 @@
      "lesson": "N5c5buh5YJk"
     },
     {
-     "text": "Your hands is also very important to balance your body",
+     "text": "Avoid being flat-handed to prevent wrist pain",
      "dances": 1,
-     "from": "attan",
-     "lesson": "DhP77vTpZy4"
+     "from": "breaking",
+     "lesson": "zPdQ1gN7Ngo"
     }
    ]
   },
   "back": {
-   "dances": 42,
+   "dances": 43,
    "steps": [
     {
      "dance": "contemporary-dance",
@@ -1025,18 +1024,18 @@
      "lesson": "D4_0HZ0UnGg"
     },
     {
-     "dance": "fancy-shawl-dance",
-     "name": "Fancy Shawl Dance",
-     "step": "Back cross spin",
-     "counts": "1-2",
-     "lesson": "2_ZJghlBSkQ"
-    },
-    {
      "dance": "treble-reel",
      "name": "Treble reel",
      "step": "Treble hop back",
      "counts": "7-2-3 and 8-2-3",
      "lesson": "pae0tBZg1v8"
+    },
+    {
+     "dance": "fancy-shawl-dance",
+     "name": "Fancy Shawl Dance",
+     "step": "Back cross spin",
+     "counts": "1-2",
+     "lesson": "2_ZJghlBSkQ"
     },
     {
      "dance": "big-apple",
@@ -1076,9 +1075,15 @@
     },
     {
      "text": "step back",
+     "dances": 4,
+     "from": "breaking",
+     "lesson": "zPdQ1gN7Ngo"
+    },
+    {
+     "text": "Keep your back straight",
      "dances": 3,
-     "from": "breaking-usa",
-     "lesson": "TDwSu2nfSXw"
+     "from": "kuchipudi-india",
+     "lesson": "4nI935oX7oo"
     },
     {
      "text": "Lean back",
@@ -1093,18 +1098,6 @@
      "lesson": "3N2RsCuzFPg"
     },
     {
-     "text": "Keep your back straight",
-     "dances": 2,
-     "from": "kuchipudi-india",
-     "lesson": "4nI935oX7oo"
-    },
-    {
-     "text": "Forward and back",
-     "dances": 2,
-     "from": "charleston-stroll",
-     "lesson": "TP-hnT_B1w4"
-    },
-    {
      "text": "rounded back over",
      "dances": 1,
      "from": "contemporary-dance",
@@ -1115,6 +1108,12 @@
      "dances": 1,
      "from": "electric-slide",
      "lesson": "Y-1sHRgy22Q"
+    },
+    {
+     "text": "brush back",
+     "dances": 1,
+     "from": "tap-dance-usa",
+     "lesson": "HZruz8wO0g8"
     }
    ],
    "goes_wrong": [
@@ -1208,9 +1207,9 @@
    "care": [
     {
      "text": "Keep your back straight",
-     "dances": 2,
-     "from": "nihon-buyo-japan",
-     "lesson": "uzg42APfN0M"
+     "dances": 3,
+     "from": "tamure",
+     "lesson": "O7xbn7LwkfY"
     },
     {
      "text": "Keep a flat back during stretches",
@@ -1233,7 +1232,7 @@
    ]
   },
   "walk": {
-   "dances": 41,
+   "dances": 40,
    "steps": [
     {
      "dance": "ballroom-dance",
@@ -1285,13 +1284,6 @@
      "lesson": "d4jXQmXnvzo"
     },
     {
-     "dance": "modern-dance",
-     "name": "Modern Dance",
-     "step": "Walking forward with chest pull",
-     "counts": "1-2-3-4",
-     "lesson": "0BmoHso6eq0"
-    },
-    {
      "dance": "stiletto-dance",
      "name": "Stiletto dance",
      "step": "The Walk",
@@ -1318,6 +1310,13 @@
      "step": "Walk & Pivot",
      "counts": "quick-quick-slow",
      "lesson": "9Sj-ePJNlGg"
+    },
+    {
+     "dance": "rhumba",
+     "name": "Rhumba",
+     "step": "Progressive Walks Forward and Back",
+     "counts": "4-1, 2, 3, 4-1, 2, 3",
+     "lesson": "9QN9ioeOK2w"
     }
    ],
    "teachers_say": [
@@ -1352,12 +1351,6 @@
      "lesson": "nN52QECLr2Q"
     },
     {
-     "text": "Take a walk forwards on your right leg",
-     "dances": 1,
-     "from": "modern-dance",
-     "lesson": "0BmoHso6eq0"
-    },
-    {
      "text": "Walk like a cat",
      "dances": 1,
      "from": "corridinho-portugal",
@@ -1368,6 +1361,12 @@
      "dances": 1,
      "from": "russian-folk-dance",
      "lesson": "0f6n1NEfMzE"
+    },
+    {
+     "text": "Walk four times",
+     "dances": 1,
+     "from": "armenian-dance",
+     "lesson": "jvzpnqYsLpw"
     }
    ],
    "goes_wrong": [
@@ -1460,8 +1459,249 @@
    ],
    "care": []
   },
-  "kick": {
+  "forward": {
    "dances": 38,
+   "steps": [
+    {
+     "dance": "latin-dance",
+     "name": "Latin dance",
+     "step": "Walk Forward and Back",
+     "counts": "1-2-3-4",
+     "lesson": "rvu7iNIrNa8"
+    },
+    {
+     "dance": "mambo-dance",
+     "name": "Mambo (dance)",
+     "step": "Mambo Forward & Back Basic Step",
+     "counts": "1-2-3-4",
+     "lesson": "--jqOdifXrw"
+    },
+    {
+     "dance": "salsa",
+     "name": "Salsa",
+     "step": "Forward and back basic",
+     "counts": "1-2-3, 5-6-7",
+     "lesson": "jpIJMKjxkQ0"
+    },
+    {
+     "dance": "big-apple",
+     "name": "Big Apple",
+     "step": "Boogie Forwards / Drunken Sailors",
+     "counts": "1-8",
+     "lesson": "grDYvkjIACw"
+    },
+    {
+     "dance": "tango",
+     "name": "Tango",
+     "step": "forward step",
+     "counts": "1-2",
+     "lesson": "qrdE4jqXq_k"
+    },
+    {
+     "dance": "cuban-rumba",
+     "name": "Cuban Rumba",
+     "step": "Traveling forward/back",
+     "counts": "press and step",
+     "lesson": "2FESL7iePec"
+    },
+    {
+     "dance": "rhumba",
+     "name": "Rhumba",
+     "step": "Progressive Walks Forward and Back",
+     "counts": "4-1, 2, 3, 4-1, 2, 3",
+     "lesson": "9QN9ioeOK2w"
+    },
+    {
+     "dance": "hora-romania",
+     "name": "Hora",
+     "step": "forward steps with heel",
+     "counts": "1-2-3-4 heel",
+     "lesson": "dKZX8kuuiL8"
+    },
+    {
+     "dance": "sequence-dance",
+     "name": "Sequence dance",
+     "step": "Walks forward with point",
+     "counts": "1-2-3-4",
+     "lesson": "rowQaQop-6g"
+    },
+    {
+     "dance": "carinosa",
+     "name": "Cariñosa",
+     "step": "3-Step Forward and Back to Back",
+     "counts": "1-2-3",
+     "lesson": "jaszm_kuY7I"
+    },
+    {
+     "dance": "russian-folk-dance",
+     "name": "Russian folk dance",
+     "step": "Walk Forward & Back",
+     "counts": "1-8",
+     "lesson": "0f6n1NEfMzE"
+    },
+    {
+     "dance": "lindy-hop",
+     "name": "Lindy Hop",
+     "step": "Forward and back",
+     "counts": "8-count",
+     "lesson": "EjaqRlmVMiQ"
+    }
+   ],
+   "teachers_say": [
+    {
+     "text": "walk forward",
+     "dances": 2,
+     "from": "foxtrot-usa",
+     "lesson": "uQl2tBdZlZc"
+    },
+    {
+     "text": "Step forward",
+     "dances": 2,
+     "from": "mambo-dance",
+     "lesson": "--jqOdifXrw"
+    },
+    {
+     "text": "Forward, side, together",
+     "dances": 1,
+     "from": "ballroom-dance",
+     "lesson": "1GrQzJWJgVw"
+    },
+    {
+     "text": "Left leg forward",
+     "dances": 1,
+     "from": "ballroom-dance",
+     "lesson": "u0oggGCS28g"
+    },
+    {
+     "text": "Keep your eye line forward",
+     "dances": 1,
+     "from": "ballet",
+     "lesson": "Uy67yin1ylI"
+    },
+    {
+     "text": "Step forward left, replace back right, close",
+     "dances": 1,
+     "from": "salsa",
+     "lesson": "C4MAFLeWY7c"
+    },
+    {
+     "text": "go back and forward and circle",
+     "dances": 1,
+     "from": "reggaeton",
+     "lesson": "D4_0HZ0UnGg"
+    },
+    {
+     "text": "take a small step forward",
+     "dances": 1,
+     "from": "samba",
+     "lesson": "rMsRzvei_AI"
+    }
+   ],
+   "goes_wrong": [
+    {
+     "text": "Leaning forward or back during a plié",
+     "dances": 1,
+     "from": "fouette",
+     "lesson": "Rq0ovsiB4MQ"
+    },
+    {
+     "text": "rolling in (weight shifting forward)",
+     "dances": 1,
+     "from": "ballet",
+     "lesson": "FD6bB3Mz7q0"
+    },
+    {
+     "text": "Leaning too far forward during the guapea.",
+     "dances": 1,
+     "from": "casino-cuban",
+     "lesson": "Wy4arKpPZE4"
+    },
+    {
+     "text": "pushing forward",
+     "dances": 1,
+     "from": "kizomba",
+     "lesson": "MCaKDMMf-Cw"
+    },
+    {
+     "text": "Collapsing forward during plié",
+     "dances": 1,
+     "from": "raqs-sharqi-egypt",
+     "lesson": "m-_LShBDrzQ"
+    },
+    {
+     "text": "Bending forward instead of keeping posture",
+     "dances": 1,
+     "from": "belly-dance",
+     "lesson": "zZ-LJxf3reI"
+    },
+    {
+     "text": "Losing posture when moving forward",
+     "dances": 1,
+     "from": "son-cubano",
+     "lesson": "fmPZaE3fL1c"
+    },
+    {
+     "text": "pitching forward during a sumo squat",
+     "dances": 1,
+     "from": "jazz-dance",
+     "lesson": "NnWVlVfrBeY"
+    }
+   ],
+   "pictures": [
+    {
+     "text": "flicking your feet forward",
+     "dances": 1,
+     "from": "big-apple",
+     "lesson": "8SR9nDmkldI"
+    },
+    {
+     "text": "the foot goes forward",
+     "dances": 1,
+     "from": "pentozali",
+     "lesson": "SUNQ1aWYKkI"
+    },
+    {
+     "text": "forward mambo",
+     "dances": 1,
+     "from": "bossa-nova",
+     "lesson": "-CsAAap-0GM"
+    },
+    {
+     "text": "brushing forward a bit like we're kicking a ball",
+     "dances": 1,
+     "from": "klompendansen",
+     "lesson": "tLZzIrFvnYQ"
+    }
+   ],
+   "care": [
+    {
+     "text": "bent knees and hinging forward at the hip so you don't lose your chest",
+     "dances": 1,
+     "from": "cuban-rumba",
+     "lesson": "2FESL7iePec"
+    },
+    {
+     "text": "Do a couple of shoulder rolls back and forward just to loosen up a bit",
+     "dances": 1,
+     "from": "lean-back",
+     "lesson": "mISJbbU-tMQ"
+    },
+    {
+     "text": "Maintain an upright posture and avoid leaning forward.",
+     "dances": 1,
+     "from": "son-de-los-diablos",
+     "lesson": "PqXz2YWwQZE"
+    },
+    {
+     "text": "後ろ過ギたも前えすぎてもいけませゞ (Cannot be too far back or too far forward)",
+     "dances": 1,
+     "from": "butoh",
+     "lesson": "J3KRtKrqTaY"
+    }
+   ]
+  },
+  "kick": {
+   "dances": 37,
    "steps": [
     {
      "dance": "jazz-dance",
@@ -1642,12 +1882,6 @@
      "dances": 1,
      "from": "nutbush",
      "lesson": "-ZE59UXHeTU"
-    },
-    {
-     "text": "Ninja kick",
-     "dances": 1,
-     "from": "grass-dance",
-     "lesson": "5F90nsHSqUs"
     }
    ],
    "care": [
@@ -1665,255 +1899,8 @@
     }
    ]
   },
-  "forward": {
-   "dances": 37,
-   "steps": [
-    {
-     "dance": "latin-dance",
-     "name": "Latin dance",
-     "step": "Walk Forward and Back",
-     "counts": "1-2-3-4",
-     "lesson": "rvu7iNIrNa8"
-    },
-    {
-     "dance": "mambo-dance",
-     "name": "Mambo (dance)",
-     "step": "Mambo Forward & Back Basic Step",
-     "counts": "1-2-3-4",
-     "lesson": "--jqOdifXrw"
-    },
-    {
-     "dance": "salsa",
-     "name": "Salsa",
-     "step": "Forward and back basic",
-     "counts": "1-2-3, 5-6-7",
-     "lesson": "jpIJMKjxkQ0"
-    },
-    {
-     "dance": "big-apple",
-     "name": "Big Apple",
-     "step": "Boogie Forwards / Drunken Sailors",
-     "counts": "1-8",
-     "lesson": "grDYvkjIACw"
-    },
-    {
-     "dance": "modern-dance",
-     "name": "Modern Dance",
-     "step": "Walking forward with chest pull",
-     "counts": "1-2-3-4",
-     "lesson": "0BmoHso6eq0"
-    },
-    {
-     "dance": "tango",
-     "name": "Tango",
-     "step": "forward step",
-     "counts": "1-2",
-     "lesson": "qrdE4jqXq_k"
-    },
-    {
-     "dance": "cuban-rumba",
-     "name": "Cuban Rumba",
-     "step": "Traveling forward/back",
-     "counts": "press and step",
-     "lesson": "2FESL7iePec"
-    },
-    {
-     "dance": "rhumba",
-     "name": "Rhumba",
-     "step": "Progressive Walks Forward and Back",
-     "counts": "4-1, 2, 3, 4-1, 2, 3",
-     "lesson": "9QN9ioeOK2w"
-    },
-    {
-     "dance": "hora-romania",
-     "name": "Hora",
-     "step": "forward steps with heel",
-     "counts": "1-2-3-4 heel",
-     "lesson": "dKZX8kuuiL8"
-    },
-    {
-     "dance": "sequence-dance",
-     "name": "Sequence dance",
-     "step": "Walks forward with point",
-     "counts": "1-2-3-4",
-     "lesson": "rowQaQop-6g"
-    },
-    {
-     "dance": "carinosa",
-     "name": "Cariñosa",
-     "step": "3-Step Forward and Back to Back",
-     "counts": "1-2-3",
-     "lesson": "jaszm_kuY7I"
-    },
-    {
-     "dance": "russian-folk-dance",
-     "name": "Russian folk dance",
-     "step": "Walk Forward & Back",
-     "counts": "1-8",
-     "lesson": "0f6n1NEfMzE"
-    }
-   ],
-   "teachers_say": [
-    {
-     "text": "walk forward",
-     "dances": 2,
-     "from": "foxtrot-usa",
-     "lesson": "uQl2tBdZlZc"
-    },
-    {
-     "text": "Step forward",
-     "dances": 2,
-     "from": "mambo-dance",
-     "lesson": "--jqOdifXrw"
-    },
-    {
-     "text": "Forward and back",
-     "dances": 2,
-     "from": "charleston-stroll",
-     "lesson": "TP-hnT_B1w4"
-    },
-    {
-     "text": "Forward, side, together",
-     "dances": 1,
-     "from": "ballroom-dance",
-     "lesson": "1GrQzJWJgVw"
-    },
-    {
-     "text": "Left leg forward",
-     "dances": 1,
-     "from": "ballroom-dance",
-     "lesson": "u0oggGCS28g"
-    },
-    {
-     "text": "Keep your eye line forward",
-     "dances": 1,
-     "from": "ballet",
-     "lesson": "Uy67yin1ylI"
-    },
-    {
-     "text": "Step forward left, replace back right, close",
-     "dances": 1,
-     "from": "salsa",
-     "lesson": "C4MAFLeWY7c"
-    },
-    {
-     "text": "go back and forward and circle",
-     "dances": 1,
-     "from": "reggaeton",
-     "lesson": "D4_0HZ0UnGg"
-    }
-   ],
-   "goes_wrong": [
-    {
-     "text": "Leaning forward or back during a plié",
-     "dances": 1,
-     "from": "fouette",
-     "lesson": "Rq0ovsiB4MQ"
-    },
-    {
-     "text": "rolling in (weight shifting forward)",
-     "dances": 1,
-     "from": "ballet",
-     "lesson": "FD6bB3Mz7q0"
-    },
-    {
-     "text": "Leaning too far forward during the guapea.",
-     "dances": 1,
-     "from": "casino-cuban",
-     "lesson": "Wy4arKpPZE4"
-    },
-    {
-     "text": "pushing forward",
-     "dances": 1,
-     "from": "kizomba",
-     "lesson": "MCaKDMMf-Cw"
-    },
-    {
-     "text": "Collapsing forward during plié",
-     "dances": 1,
-     "from": "raqs-sharqi-egypt",
-     "lesson": "m-_LShBDrzQ"
-    },
-    {
-     "text": "Bending forward instead of keeping posture",
-     "dances": 1,
-     "from": "belly-dance",
-     "lesson": "zZ-LJxf3reI"
-    },
-    {
-     "text": "Losing posture when moving forward",
-     "dances": 1,
-     "from": "son-cubano",
-     "lesson": "fmPZaE3fL1c"
-    },
-    {
-     "text": "pitching forward during a sumo squat",
-     "dances": 1,
-     "from": "jazz-dance",
-     "lesson": "NnWVlVfrBeY"
-    }
-   ],
-   "pictures": [
-    {
-     "text": "flicking your feet forward",
-     "dances": 1,
-     "from": "big-apple",
-     "lesson": "8SR9nDmkldI"
-    },
-    {
-     "text": "Imagine something is pulling you forwards",
-     "dances": 1,
-     "from": "modern-dance",
-     "lesson": "0BmoHso6eq0"
-    },
-    {
-     "text": "the foot goes forward",
-     "dances": 1,
-     "from": "pentozali",
-     "lesson": "SUNQ1aWYKkI"
-    },
-    {
-     "text": "forward mambo",
-     "dances": 1,
-     "from": "bossa-nova",
-     "lesson": "-CsAAap-0GM"
-    },
-    {
-     "text": "brushing forward a bit like we're kicking a ball",
-     "dances": 1,
-     "from": "klompendansen",
-     "lesson": "tLZzIrFvnYQ"
-    }
-   ],
-   "care": [
-    {
-     "text": "bent knees and hinging forward at the hip so you don't lose your chest",
-     "dances": 1,
-     "from": "cuban-rumba",
-     "lesson": "2FESL7iePec"
-    },
-    {
-     "text": "Do a couple of shoulder rolls back and forward just to loosen up a bit",
-     "dances": 1,
-     "from": "lean-back",
-     "lesson": "mISJbbU-tMQ"
-    },
-    {
-     "text": "Maintain an upright posture and avoid leaning forward.",
-     "dances": 1,
-     "from": "son-de-los-diablos",
-     "lesson": "PqXz2YWwQZE"
-    },
-    {
-     "text": "後ろ過ギたも前えすぎてもいけませゞ (Cannot be too far back or too far forward)",
-     "dances": 1,
-     "from": "butoh",
-     "lesson": "J3KRtKrqTaY"
-    }
-   ]
-  },
   "cross": {
-   "dances": 33,
+   "dances": 32,
    "steps": [
     {
      "dance": "bollywood",
@@ -2130,7 +2117,7 @@
    ]
   },
   "footwork": {
-   "dances": 30,
+   "dances": 29,
    "steps": [
     {
      "dance": "zapateado-spain",
@@ -2314,6 +2301,20 @@
      "lesson": "gLBJwpGVJFs"
     },
     {
+     "dance": "hit-dem-folks",
+     "name": "Hit Dem Folks",
+     "step": "Tree pose leg lift",
+     "counts": null,
+     "lesson": "t3fUNVIUotQ"
+    },
+    {
+     "dance": "watch-me-whip-nae-nae",
+     "name": "Watch Me (Whip/Nae Nae)",
+     "step": "Break your Legs",
+     "counts": null,
+     "lesson": "fI8PDrrTU4M"
+    },
+    {
      "dance": "acro-dance",
      "name": "Acro dance",
      "step": "Split your legs",
@@ -2326,20 +2327,6 @@
      "step": "Suzmeh leg movement",
      "counts": "1-2-3-4",
      "lesson": "7WRJt0byxyw"
-    },
-    {
-     "dance": "lezim",
-     "name": "Lezim",
-     "step": "Leg Movements Variation 1",
-     "counts": "1-8",
-     "lesson": "mqPkW4FBEnA"
-    },
-    {
-     "dance": "makossa",
-     "name": "makossa",
-     "step": "Leg Cross Step",
-     "counts": "5-6-7-8",
-     "lesson": "Ja_TLZrI-GU"
     }
    ],
    "teachers_say": [
@@ -2508,7 +2495,7 @@
    ]
   },
   "circle": {
-   "dances": 26,
+   "dances": 25,
    "steps": [
     {
      "dance": "bollywood",
@@ -2530,13 +2517,6 @@
      "step": "Hip circles",
      "counts": "slow circles around yourself",
      "lesson": "kmmW6cThRdo"
-    },
-    {
-     "dance": "modern-dance",
-     "name": "Modern Dance",
-     "step": "Big circle and clip",
-     "counts": "5-6-7-8",
-     "lesson": "0BmoHso6eq0"
     },
     {
      "dance": "belly-dance",
@@ -2593,6 +2573,13 @@
      "step": "Hip circle",
      "counts": "doom-doom tech doom tech",
      "lesson": "RjtdYTHWDlo"
+    },
+    {
+     "dance": "gloving",
+     "name": "Gloving",
+     "step": "circle move",
+     "counts": null,
+     "lesson": "2BfOBVhbAz4"
     }
    ],
    "teachers_say": [
@@ -2613,12 +2600,6 @@
      "dances": 1,
      "from": "tribal-fusion-belly-dance",
      "lesson": "kmmW6cThRdo"
-    },
-    {
-     "text": "Big circle round with the right foot",
-     "dances": 1,
-     "from": "modern-dance",
-     "lesson": "0BmoHso6eq0"
     },
     {
      "text": "try to make the head circle",
@@ -2643,6 +2624,12 @@
      "dances": 1,
      "from": "greek-dance",
      "lesson": "sufzux6dIyQ"
+    },
+    {
+     "text": "Draw a circle with our arms",
+     "dances": 1,
+     "from": "cabbage-patch",
+     "lesson": "d8OdqTcpuj8"
     }
    ],
    "goes_wrong": [
@@ -2691,6 +2678,12 @@
      "lesson": "hO1wab7pRCM"
     },
     {
+     "text": "Imagine a big circle in front of you",
+     "dances": 1,
+     "from": "breaking",
+     "lesson": "zPdQ1gN7Ngo"
+    },
+    {
      "text": "draw a circle",
      "dances": 1,
      "from": "aerial-dance",
@@ -2701,18 +2694,265 @@
      "dances": 1,
      "from": "aerial-dance",
      "lesson": "qoGsIUEHw8Y"
-    },
-    {
-     "text": "circle on the ground with your hips",
-     "dances": 1,
-     "from": "ura",
-     "lesson": "3FX0PqatzDk"
     }
    ],
    "care": []
   },
+  "hip": {
+   "dances": 24,
+   "steps": [
+    {
+     "dance": "latin-dance",
+     "name": "Latin dance",
+     "step": "Hip Circles",
+     "counts": "1-2-3-4",
+     "lesson": "rvu7iNIrNa8"
+    },
+    {
+     "dance": "tribal-fusion-belly-dance",
+     "name": "Tribal Fusion Belly Dance",
+     "step": "Hip circles",
+     "counts": "slow circles around yourself",
+     "lesson": "kmmW6cThRdo"
+    },
+    {
+     "dance": "aerial-dance",
+     "name": "Aerial dance",
+     "step": "Hip lock",
+     "counts": null,
+     "lesson": "qoGsIUEHw8Y"
+    },
+    {
+     "dance": "raqs-sharqi",
+     "name": "Raqs Sharqi",
+     "step": "hip accent",
+     "counts": "1-2",
+     "lesson": "ReH857LkcDM"
+    },
+    {
+     "dance": "stiletto-dance",
+     "name": "Stiletto dance",
+     "step": "Hip Deep Slide",
+     "counts": "1-2-3",
+     "lesson": "3gBbvQ_mgjw"
+    },
+    {
+     "dance": "toprock",
+     "name": "Toprock",
+     "step": "hip twists (Indian step)",
+     "counts": "1-and-2-and-3-and-4-and",
+     "lesson": "0iTG3H54nvg"
+    },
+    {
+     "dance": "belly-dance",
+     "name": "Belly dance",
+     "step": "Hip Shifts",
+     "counts": "4-3-2-1",
+     "lesson": "zZ-LJxf3reI"
+    },
+    {
+     "dance": "tarraxinha",
+     "name": "Tarraxinha",
+     "step": "Hip Isolation",
+     "counts": "1-2-3-4-5-6-7-8",
+     "lesson": "qtqs3Oni5yM"
+    },
+    {
+     "dance": "bandari-dance",
+     "name": "Bandari dance",
+     "step": "Cross & Hip Drop, Cross & Shoulder Roll",
+     "counts": "1-2-3-4-5-6-7-8",
+     "lesson": "Z1kVxUIUYRc"
+    },
+    {
+     "dance": "baladi",
+     "name": "Baladi",
+     "step": "Hip bumps to the side",
+     "counts": "doom-doom",
+     "lesson": "RjtdYTHWDlo"
+    },
+    {
+     "dance": "disco",
+     "name": "Disco",
+     "step": "Disco Hip & Shoulder Groove",
+     "counts": "1-2-3-4",
+     "lesson": "cgDppkLnImI"
+    },
+    {
+     "dance": "go-go-dancing",
+     "name": "go-go dancing",
+     "step": "hip circles with arm open",
+     "counts": "1-2-3-4",
+     "lesson": "nbXqJ8-5ipo"
+    }
+   ],
+   "teachers_say": [
+    {
+     "text": "Add a little hip",
+     "dances": 1,
+     "from": "latin-dance",
+     "lesson": "rvu7iNIrNa8"
+    },
+    {
+     "text": "figure 8 for the hips",
+     "dances": 1,
+     "from": "bachata-dance",
+     "lesson": "dhHGdBBF7Xk"
+    },
+    {
+     "text": "isolate the hip",
+     "dances": 1,
+     "from": "etighi",
+     "lesson": "rjHUO-GvWJE"
+    },
+    {
+     "text": "Push the hip up and release",
+     "dances": 1,
+     "from": "belly-dance",
+     "lesson": "EnA1R25vK_4"
+    },
+    {
+     "text": "pin your hands to your hips",
+     "dances": 1,
+     "from": "locking",
+     "lesson": "d4jXQmXnvzo"
+    },
+    {
+     "text": "sit in your hip",
+     "dances": 1,
+     "from": "locking",
+     "lesson": "d4jXQmXnvzo"
+    },
+    {
+     "text": "Deep slow hip circles",
+     "dances": 1,
+     "from": "tribal-fusion-belly-dance",
+     "lesson": "kmmW6cThRdo"
+    },
+    {
+     "text": "Hips to one side in little pulses",
+     "dances": 1,
+     "from": "tribal-fusion-belly-dance",
+     "lesson": "kmmW6cThRdo"
+    }
+   ],
+   "goes_wrong": [
+    {
+     "text": "Hula dancing with hips",
+     "dances": 1,
+     "from": "ballet",
+     "lesson": "Uy67yin1ylI"
+    },
+    {
+     "text": "Opening the outside hip incorrectly in lunges",
+     "dances": 1,
+     "from": "contemporary-dance",
+     "lesson": "uFojmxW_5Dw"
+    },
+    {
+     "text": "not isolating the hip enough",
+     "dances": 1,
+     "from": "etighi",
+     "lesson": "rjHUO-GvWJE"
+    },
+    {
+     "text": "Moving shoulders and back instead of hips",
+     "dances": 1,
+     "from": "bihu-dance",
+     "lesson": "hfocVCndlqg"
+    },
+    {
+     "text": "salsa-style hip movement",
+     "dances": 1,
+     "from": "raqs-sharqi",
+     "lesson": "ReH857LkcDM"
+    },
+    {
+     "text": "upper body movement during hip isolations",
+     "dances": 1,
+     "from": "raqs-sharqi",
+     "lesson": "ReH857LkcDM"
+    },
+    {
+     "text": "Moving shoulders or hips during chest lifts",
+     "dances": 1,
+     "from": "belly-dance",
+     "lesson": "6ur6ge5fvk0"
+    },
+    {
+     "text": "The teacher emphasizes that the hip movement is not just walking, but lifting the hip.",
+     "dances": 1,
+     "from": "bandari-dance",
+     "lesson": "Z1kVxUIUYRc"
+    }
+   ],
+   "pictures": [
+    {
+     "text": "press my hip into the floor",
+     "dances": 1,
+     "from": "rhumba",
+     "lesson": "x1tDen1HScw"
+    },
+    {
+     "text": "figure 8 for the hips",
+     "dances": 1,
+     "from": "bachata-dance",
+     "lesson": "dhHGdBBF7Xk"
+    },
+    {
+     "text": "The hip goes to the opposite upward diagonal",
+     "dances": 1,
+     "from": "belly-dance",
+     "lesson": "EnA1R25vK_4"
+    },
+    {
+     "text": "swing the hips like a pendulum",
+     "dances": 1,
+     "from": "raqs-sharqi",
+     "lesson": "ReH857LkcDM"
+    },
+    {
+     "text": "thrust your hip through the gap",
+     "dances": 1,
+     "from": "floss",
+     "lesson": "SUz4Jcvb0tw"
+    },
+    {
+     "text": "hips and pelvis in a bowl",
+     "dances": 1,
+     "from": "tribal-fusion-belly-dance",
+     "lesson": "wMxEO5_262E"
+    }
+   ],
+   "care": [
+    {
+     "text": "Keep your hips stable and avoid hula dancing",
+     "dances": 1,
+     "from": "ballet",
+     "lesson": "Uy67yin1ylI"
+    },
+    {
+     "text": "Try not to grip the hip flexor too hard",
+     "dances": 1,
+     "from": "fouette",
+     "lesson": "PYyWPSKggF0"
+    },
+    {
+     "text": "keep your hands to your hips to avoid confusion",
+     "dances": 1,
+     "from": "samba",
+     "lesson": "rMsRzvei_AI"
+    },
+    {
+     "text": "Stretch your hip flexors to increase range",
+     "dances": 1,
+     "from": "bhangra",
+     "lesson": "uZW5Sfk_MZE"
+    }
+   ]
+  },
   "right": {
-   "dances": 25,
+   "dances": 23,
    "steps": [
     {
      "dance": "electric-slide",
@@ -2893,10 +3133,10 @@
      "lesson": "sRAZmtcBlAw"
     },
     {
-     "text": "dancers never move from one place in as much as they make four steps to the left which they cancel by another four steps to the right",
+     "text": "Putting weight on the right foot too early on the fourth sirtos",
      "dances": 1,
-     "from": "branle",
-     "lesson": "BFFRWa0Cdj4"
+     "from": "koftos",
+     "lesson": "dCeqdPj9unU"
     }
    ],
    "pictures": [
@@ -2949,259 +3189,6 @@
      "dances": 1,
      "from": "sega",
      "lesson": "9bVn3o_Q_Ow"
-    }
-   ]
-  },
-  "hip": {
-   "dances": 24,
-   "steps": [
-    {
-     "dance": "latin-dance",
-     "name": "Latin dance",
-     "step": "Hip Circles",
-     "counts": "1-2-3-4",
-     "lesson": "rvu7iNIrNa8"
-    },
-    {
-     "dance": "tribal-fusion-belly-dance",
-     "name": "Tribal Fusion Belly Dance",
-     "step": "Hip circles",
-     "counts": "slow circles around yourself",
-     "lesson": "kmmW6cThRdo"
-    },
-    {
-     "dance": "aerial-dance",
-     "name": "Aerial dance",
-     "step": "Hip lock",
-     "counts": null,
-     "lesson": "qoGsIUEHw8Y"
-    },
-    {
-     "dance": "raqs-sharqi",
-     "name": "Raqs Sharqi",
-     "step": "hip accent",
-     "counts": "1-2",
-     "lesson": "ReH857LkcDM"
-    },
-    {
-     "dance": "stiletto-dance",
-     "name": "Stiletto dance",
-     "step": "Hip Deep Slide",
-     "counts": "1-2-3",
-     "lesson": "3gBbvQ_mgjw"
-    },
-    {
-     "dance": "toprock",
-     "name": "Toprock",
-     "step": "hip twists (Indian step)",
-     "counts": "1-and-2-and-3-and-4-and",
-     "lesson": "0iTG3H54nvg"
-    },
-    {
-     "dance": "belly-dance",
-     "name": "Belly dance",
-     "step": "Hip Shifts",
-     "counts": "4-3-2-1",
-     "lesson": "zZ-LJxf3reI"
-    },
-    {
-     "dance": "tarraxinha",
-     "name": "Tarraxinha",
-     "step": "Hip Isolation",
-     "counts": "1-2-3-4-5-6-7-8",
-     "lesson": "qtqs3Oni5yM"
-    },
-    {
-     "dance": "bandari-dance",
-     "name": "Bandari dance",
-     "step": "Cross & Hip Drop, Cross & Shoulder Roll",
-     "counts": "1-2-3-4-5-6-7-8",
-     "lesson": "Z1kVxUIUYRc"
-    },
-    {
-     "dance": "baladi",
-     "name": "Baladi",
-     "step": "Hip bumps to the side",
-     "counts": "doom-doom",
-     "lesson": "RjtdYTHWDlo"
-    },
-    {
-     "dance": "disco",
-     "name": "Disco",
-     "step": "Disco Hip & Shoulder Groove",
-     "counts": "1-2-3-4",
-     "lesson": "cgDppkLnImI"
-    },
-    {
-     "dance": "go-go-dancing",
-     "name": "go-go dancing",
-     "step": "hip circles with arm open",
-     "counts": "1-2-3-4",
-     "lesson": "nbXqJ8-5ipo"
-    }
-   ],
-   "teachers_say": [
-    {
-     "text": "Add a little hip",
-     "dances": 1,
-     "from": "latin-dance",
-     "lesson": "rvu7iNIrNa8"
-    },
-    {
-     "text": "figure 8 for the hips",
-     "dances": 1,
-     "from": "bachata-dance",
-     "lesson": "dhHGdBBF7Xk"
-    },
-    {
-     "text": "isolate the hip",
-     "dances": 1,
-     "from": "etighi",
-     "lesson": "rjHUO-GvWJE"
-    },
-    {
-     "text": "Push the hip up and release",
-     "dances": 1,
-     "from": "belly-dance",
-     "lesson": "EnA1R25vK_4"
-    },
-    {
-     "text": "pin your hands to your hips",
-     "dances": 1,
-     "from": "locking",
-     "lesson": "d4jXQmXnvzo"
-    },
-    {
-     "text": "sit in your hip",
-     "dances": 1,
-     "from": "locking",
-     "lesson": "d4jXQmXnvzo"
-    },
-    {
-     "text": "Deep slow hip circles",
-     "dances": 1,
-     "from": "tribal-fusion-belly-dance",
-     "lesson": "kmmW6cThRdo"
-    },
-    {
-     "text": "Hips to one side in little pulses",
-     "dances": 1,
-     "from": "tribal-fusion-belly-dance",
-     "lesson": "kmmW6cThRdo"
-    }
-   ],
-   "goes_wrong": [
-    {
-     "text": "Hula dancing with hips",
-     "dances": 1,
-     "from": "ballet",
-     "lesson": "Uy67yin1ylI"
-    },
-    {
-     "text": "Opening the outside hip incorrectly in lunges",
-     "dances": 1,
-     "from": "contemporary-dance",
-     "lesson": "uFojmxW_5Dw"
-    },
-    {
-     "text": "not isolating the hip enough",
-     "dances": 1,
-     "from": "etighi",
-     "lesson": "rjHUO-GvWJE"
-    },
-    {
-     "text": "Moving shoulders and back instead of hips",
-     "dances": 1,
-     "from": "bihu-dance",
-     "lesson": "hfocVCndlqg"
-    },
-    {
-     "text": "salsa-style hip movement",
-     "dances": 1,
-     "from": "raqs-sharqi",
-     "lesson": "ReH857LkcDM"
-    },
-    {
-     "text": "upper body movement during hip isolations",
-     "dances": 1,
-     "from": "raqs-sharqi",
-     "lesson": "ReH857LkcDM"
-    },
-    {
-     "text": "doing the movement with the back instead of the hips",
-     "dances": 1,
-     "from": "ura",
-     "lesson": "3FX0PqatzDk"
-    },
-    {
-     "text": "Moving shoulders or hips during chest lifts",
-     "dances": 1,
-     "from": "belly-dance",
-     "lesson": "6ur6ge5fvk0"
-    }
-   ],
-   "pictures": [
-    {
-     "text": "press my hip into the floor",
-     "dances": 1,
-     "from": "rhumba",
-     "lesson": "x1tDen1HScw"
-    },
-    {
-     "text": "figure 8 for the hips",
-     "dances": 1,
-     "from": "bachata-dance",
-     "lesson": "dhHGdBBF7Xk"
-    },
-    {
-     "text": "The hip goes to the opposite upward diagonal",
-     "dances": 1,
-     "from": "belly-dance",
-     "lesson": "EnA1R25vK_4"
-    },
-    {
-     "text": "swing the hips like a pendulum",
-     "dances": 1,
-     "from": "raqs-sharqi",
-     "lesson": "ReH857LkcDM"
-    },
-    {
-     "text": "thrust your hip through the gap",
-     "dances": 1,
-     "from": "floss",
-     "lesson": "SUz4Jcvb0tw"
-    },
-    {
-     "text": "hips and pelvis in a bowl",
-     "dances": 1,
-     "from": "tribal-fusion-belly-dance",
-     "lesson": "wMxEO5_262E"
-    }
-   ],
-   "care": [
-    {
-     "text": "Keep your hips stable and avoid hula dancing",
-     "dances": 1,
-     "from": "ballet",
-     "lesson": "Uy67yin1ylI"
-    },
-    {
-     "text": "Try not to grip the hip flexor too hard",
-     "dances": 1,
-     "from": "fouette",
-     "lesson": "PYyWPSKggF0"
-    },
-    {
-     "text": "keep your hands to your hips to avoid confusion",
-     "dances": 1,
-     "from": "samba",
-     "lesson": "rMsRzvei_AI"
-    },
-    {
-     "text": "Stretch your hip flexors to increase range",
-     "dances": 1,
-     "from": "bhangra",
-     "lesson": "uZW5Sfk_MZE"
     }
    ]
   },
@@ -3529,16 +3516,16 @@
      "lesson": "Q26yEnuqAj4"
     },
     {
-     "text": "Heel up to your hip",
-     "dances": 1,
-     "from": "modern-dance",
-     "lesson": "0BmoHso6eq0"
-    },
-    {
      "text": "Keep the heels off the ground",
      "dances": 1,
      "from": "tap-dance-usa",
      "lesson": "N5c5buh5YJk"
+    },
+    {
+     "text": "Heels two three four",
+     "dances": 1,
+     "from": "cotton-eyed-joe",
+     "lesson": "mJibj8L9RuY"
     }
    ],
    "goes_wrong": [
@@ -3644,169 +3631,8 @@
     }
    ]
   },
-  "touch": {
-   "dances": 21,
-   "steps": [
-    {
-     "dance": "line-dance",
-     "name": "Line dance",
-     "step": "Step Kick Step Touch",
-     "counts": "1-2-3-4",
-     "lesson": "EAP1E-B5qk8"
-    },
-    {
-     "dance": "cupid-shuffle",
-     "name": "Cupid Shuffle",
-     "step": "Heel touches",
-     "counts": "1-2-3-4",
-     "lesson": "TxkVizHNfn8"
-    },
-    {
-     "dance": "disco",
-     "name": "Disco",
-     "step": "Touch step",
-     "counts": "1-8",
-     "lesson": "UvEAnAZX_gI"
-    },
-    {
-     "dance": "hip-hop",
-     "name": "Hip Hop Dance",
-     "step": "In-Place Step Touch",
-     "counts": "1-8",
-     "lesson": "ujREEgxEP7g"
-    },
-    {
-     "dance": "electric-slide",
-     "name": "Electric Slide",
-     "step": "Step touch and step kick",
-     "counts": "1-2",
-     "lesson": "dv2qKpna3lM"
-    },
-    {
-     "dance": "circassian-dance",
-     "name": "Circassian dance",
-     "step": "Step touch / Basic walk",
-     "counts": "1-2",
-     "lesson": "8HdPJdtLeuk"
-    },
-    {
-     "dance": "kolo-serbia",
-     "name": "Kolo",
-     "step": "Touches",
-     "counts": "1-2-3",
-     "lesson": "HdcACqkWwg4"
-    },
-    {
-     "dance": "carinosa",
-     "name": "Cariñosa",
-     "step": "Touch Step",
-     "counts": "1-2-3",
-     "lesson": "jaszm_kuY7I"
-    },
-    {
-     "dance": "dancehall-jamaica",
-     "name": "Dancehall",
-     "step": "Touch",
-     "counts": "7-8",
-     "lesson": "JxyzExqQ2sM"
-    },
-    {
-     "dance": "cotton-eyed-joe",
-     "name": "Cotton-Eyed Joe",
-     "step": "Side touch pattern",
-     "counts": "5-8",
-     "lesson": "leQNxY_Vyj4"
-    },
-    {
-     "dance": "bossa-nova",
-     "name": "Bossa Nova",
-     "step": "side together side touch",
-     "counts": "1-2-3-4",
-     "lesson": "-CsAAap-0GM"
-    },
-    {
-     "dance": "crank-that-soulja-boy",
-     "name": "Crank That (Soulja Boy)",
-     "step": "Tap and Knee Touch",
-     "counts": "5-6-7-8",
-     "lesson": "xIz_gN8-Jv0"
-    }
-   ],
-   "teachers_say": [
-    {
-     "text": "step touch",
-     "dances": 4,
-     "from": "electric-slide",
-     "lesson": "dv2qKpna3lM"
-    },
-    {
-     "text": "left behind left touch",
-     "dances": 2,
-     "from": "electric-slide",
-     "lesson": "Y-1sHRgy22Q"
-    },
-    {
-     "text": "right behind right touch",
-     "dances": 2,
-     "from": "electric-slide",
-     "lesson": "Y-1sHRgy22Q"
-    },
-    {
-     "text": "back together back touch",
-     "dances": 1,
-     "from": "electric-slide",
-     "lesson": "Y-1sHRgy22Q"
-    },
-    {
-     "text": "step, kick, step, and touch",
-     "dances": 1,
-     "from": "line-dance",
-     "lesson": "EAP1E-B5qk8"
-    },
-    {
-     "text": "Kick it or touch",
-     "dances": 1,
-     "from": "cupid-shuffle",
-     "lesson": "TxkVizHNfn8"
-    },
-    {
-     "text": "Touch step",
-     "dances": 1,
-     "from": "disco",
-     "lesson": "UvEAnAZX_gI"
-    },
-    {
-     "text": "Touch the floor with our big toe",
-     "dances": 1,
-     "from": "irish-dance",
-     "lesson": "jPepekmtZss"
-    }
-   ],
-   "goes_wrong": [],
-   "pictures": [
-    {
-     "text": "Imagine that you are touching something",
-     "dances": 1,
-     "from": "lezginka",
-     "lesson": "F14Bn12Z6kI"
-    },
-    {
-     "text": "Touch the belly",
-     "dances": 1,
-     "from": "coupe-decale",
-     "lesson": "5SGfutVESDs"
-    },
-    {
-     "text": "脚の裏が地面についている (Soles of the feet stay touching the floor)",
-     "dances": 1,
-     "from": "butoh",
-     "lesson": "J3KRtKrqTaY"
-    }
-   ],
-   "care": []
-  },
   "open": {
-   "dances": 20,
+   "dances": 21,
    "steps": [
     {
      "dance": "bollywood",
@@ -4040,6 +3866,167 @@
     }
    ]
   },
+  "touch": {
+   "dances": 21,
+   "steps": [
+    {
+     "dance": "line-dance",
+     "name": "Line dance",
+     "step": "Step Kick Step Touch",
+     "counts": "1-2-3-4",
+     "lesson": "EAP1E-B5qk8"
+    },
+    {
+     "dance": "cupid-shuffle",
+     "name": "Cupid Shuffle",
+     "step": "Heel touches",
+     "counts": "1-2-3-4",
+     "lesson": "TxkVizHNfn8"
+    },
+    {
+     "dance": "disco",
+     "name": "Disco",
+     "step": "Touch step",
+     "counts": "1-8",
+     "lesson": "UvEAnAZX_gI"
+    },
+    {
+     "dance": "hip-hop",
+     "name": "Hip Hop Dance",
+     "step": "In-Place Step Touch",
+     "counts": "1-8",
+     "lesson": "ujREEgxEP7g"
+    },
+    {
+     "dance": "electric-slide",
+     "name": "Electric Slide",
+     "step": "Step touch and step kick",
+     "counts": "1-2",
+     "lesson": "dv2qKpna3lM"
+    },
+    {
+     "dance": "circassian-dance",
+     "name": "Circassian dance",
+     "step": "Step touch / Basic walk",
+     "counts": "1-2",
+     "lesson": "8HdPJdtLeuk"
+    },
+    {
+     "dance": "kolo-serbia",
+     "name": "Kolo",
+     "step": "Touches",
+     "counts": "1-2-3",
+     "lesson": "HdcACqkWwg4"
+    },
+    {
+     "dance": "carinosa",
+     "name": "Cariñosa",
+     "step": "Touch Step",
+     "counts": "1-2-3",
+     "lesson": "jaszm_kuY7I"
+    },
+    {
+     "dance": "dancehall-jamaica",
+     "name": "Dancehall",
+     "step": "Touch",
+     "counts": "7-8",
+     "lesson": "JxyzExqQ2sM"
+    },
+    {
+     "dance": "cotton-eyed-joe",
+     "name": "Cotton-Eyed Joe",
+     "step": "Side touch pattern",
+     "counts": "5-8",
+     "lesson": "leQNxY_Vyj4"
+    },
+    {
+     "dance": "bossa-nova",
+     "name": "Bossa Nova",
+     "step": "side together side touch",
+     "counts": "1-2-3-4",
+     "lesson": "-CsAAap-0GM"
+    },
+    {
+     "dance": "crank-that-soulja-boy",
+     "name": "Crank That (Soulja Boy)",
+     "step": "Tap and Knee Touch",
+     "counts": "5-6-7-8",
+     "lesson": "xIz_gN8-Jv0"
+    }
+   ],
+   "teachers_say": [
+    {
+     "text": "step touch",
+     "dances": 4,
+     "from": "electric-slide",
+     "lesson": "dv2qKpna3lM"
+    },
+    {
+     "text": "left behind left touch",
+     "dances": 2,
+     "from": "electric-slide",
+     "lesson": "Y-1sHRgy22Q"
+    },
+    {
+     "text": "right behind right touch",
+     "dances": 2,
+     "from": "electric-slide",
+     "lesson": "Y-1sHRgy22Q"
+    },
+    {
+     "text": "back together back touch",
+     "dances": 1,
+     "from": "electric-slide",
+     "lesson": "Y-1sHRgy22Q"
+    },
+    {
+     "text": "step, kick, step, and touch",
+     "dances": 1,
+     "from": "line-dance",
+     "lesson": "EAP1E-B5qk8"
+    },
+    {
+     "text": "Kick it or touch",
+     "dances": 1,
+     "from": "cupid-shuffle",
+     "lesson": "TxkVizHNfn8"
+    },
+    {
+     "text": "Touch step",
+     "dances": 1,
+     "from": "disco",
+     "lesson": "UvEAnAZX_gI"
+    },
+    {
+     "text": "Touch the floor with our big toe",
+     "dances": 1,
+     "from": "irish-dance",
+     "lesson": "jPepekmtZss"
+    }
+   ],
+   "goes_wrong": [],
+   "pictures": [
+    {
+     "text": "Imagine that you are touching something",
+     "dances": 1,
+     "from": "lezginka",
+     "lesson": "F14Bn12Z6kI"
+    },
+    {
+     "text": "Touch the belly",
+     "dances": 1,
+     "from": "coupe-decale",
+     "lesson": "5SGfutVESDs"
+    },
+    {
+     "text": "脚の裏が地面についている (Soles of the feet stay touching the floor)",
+     "dances": 1,
+     "from": "butoh",
+     "lesson": "J3KRtKrqTaY"
+    }
+   ],
+   "care": []
+  },
   "hop": {
    "dances": 18,
    "steps": [
@@ -4214,8 +4201,417 @@
    ],
    "care": []
   },
-  "left": {
+  "roll": {
    "dances": 18,
+   "steps": [
+    {
+     "dance": "contemporary-dance",
+     "name": "Contemporary dance",
+     "step": "shoulder roll",
+     "counts": "7-8",
+     "lesson": "H-QVJpZn8bw"
+    },
+    {
+     "dance": "bollywood",
+     "name": "Bollywood",
+     "step": "Shoulders Roll",
+     "counts": "1-8",
+     "lesson": "-UqOkg4NBd4"
+    },
+    {
+     "dance": "west-coast-swing",
+     "name": "West Coast Swing",
+     "step": "<rolling pass>",
+     "counts": "<1-2-3-and-4-5-6>",
+     "lesson": "hEzyT0LJ8F4"
+    },
+    {
+     "dance": "hip-hop-dance",
+     "name": "Hip-Hop Dance",
+     "step": "Roll down",
+     "counts": "7-8",
+     "lesson": "Kd-Va1m4s1E"
+    },
+    {
+     "dance": "waacking",
+     "name": "Waacking",
+     "step": "Single Arm Roll",
+     "counts": "1-2-3-4",
+     "lesson": "Z5ZKDmc6sNE"
+    },
+    {
+     "dance": "tarraxinha",
+     "name": "Tarraxinha",
+     "step": "Shoulder Roll with Taps",
+     "counts": "1-2-3",
+     "lesson": "qtqs3Oni5yM"
+    },
+    {
+     "dance": "sega",
+     "name": "Sega",
+     "step": "Basic roll",
+     "counts": null,
+     "lesson": "5zWhcMRjHoI"
+    },
+    {
+     "dance": "bandari-dance",
+     "name": "Bandari dance",
+     "step": "Cross & Hip Drop, Cross & Shoulder Roll",
+     "counts": "1-2-3-4-5-6-7-8",
+     "lesson": "Z1kVxUIUYRc"
+    },
+    {
+     "dance": "dancehall",
+     "name": "Dancehall",
+     "step": "Chest Roll",
+     "counts": "8 counts",
+     "lesson": "OnSeQLJVPYQ"
+    },
+    {
+     "dance": "gloving",
+     "name": "Gloving",
+     "step": "Downward Finger Roll",
+     "counts": null,
+     "lesson": "SG-w8ubvJNU"
+    },
+    {
+     "dance": "funana",
+     "name": "Funaná",
+     "step": "Squat with hip roll",
+     "counts": "1-2-3",
+     "lesson": "s3zoVhxxq8E"
+    },
+    {
+     "dance": "kuduro-angola",
+     "name": "Kuduro",
+     "step": "Alternating side steps with arm rolls",
+     "counts": "1-2-3-4",
+     "lesson": "KfMDxy5BWdg"
+    }
+   ],
+   "teachers_say": [
+    {
+     "text": "Roll it up",
+     "dances": 2,
+     "from": "pointe-technique",
+     "lesson": "rYwgiLRS0-E"
+    },
+    {
+     "text": "shoulder roll",
+     "dances": 1,
+     "from": "contemporary-dance",
+     "lesson": "H-QVJpZn8bw"
+    },
+    {
+     "text": "SHOULDERS ROLL",
+     "dances": 1,
+     "from": "bollywood",
+     "lesson": "-UqOkg4NBd4"
+    },
+    {
+     "text": "Roll it down",
+     "dances": 1,
+     "from": "pointe-technique",
+     "lesson": "rYwgiLRS0-E"
+    },
+    {
+     "text": "Roll through the feet",
+     "dances": 1,
+     "from": "pointe-technique",
+     "lesson": "rYwgiLRS0-E"
+    },
+    {
+     "text": "don't roll in",
+     "dances": 1,
+     "from": "ballet",
+     "lesson": "FD6bB3Mz7q0"
+    },
+    {
+     "text": "Belly rolls both directions",
+     "dances": 1,
+     "from": "tribal-fusion-belly-dance",
+     "lesson": "kmmW6cThRdo"
+    },
+    {
+     "text": "Roll through the spine",
+     "dances": 1,
+     "from": "tribal-fusion-belly-dance",
+     "lesson": "kmmW6cThRdo"
+    }
+   ],
+   "goes_wrong": [
+    {
+     "text": "Rolling on the arches",
+     "dances": 1,
+     "from": "pointe-technique",
+     "lesson": "GWGPOHZazgY"
+    },
+    {
+     "text": "rolling in (weight shifting forward)",
+     "dances": 1,
+     "from": "ballet",
+     "lesson": "FD6bB3Mz7q0"
+    },
+    {
+     "text": "Chest gets lifted during shoulder rolls",
+     "dances": 1,
+     "from": "belly-dance",
+     "lesson": "6ur6ge5fvk0"
+    },
+    {
+     "text": "Rushing the finger rolls before building muscle memory",
+     "dances": 1,
+     "from": "gloving",
+     "lesson": "SG-w8ubvJNU"
+    },
+    {
+     "text": "If you can't roll, just do a variation of it or wine as some people call it",
+     "dances": 1,
+     "from": "makossa",
+     "lesson": "bWLOg3cZohc"
+    },
+    {
+     "text": "Rolling the eyes instead of looking in the direction of the sleeve movement.",
+     "dances": 1,
+     "from": "seungmu",
+     "lesson": "ky2oJ8OR4X4"
+    }
+   ],
+   "pictures": [
+    {
+     "text": "roll like a roly-poly",
+     "dances": 1,
+     "from": "contemporary-dance",
+     "lesson": "Ka6EJtQEiVk"
+    },
+    {
+     "text": "rolling over on the side or lateral part of the ankle",
+     "dances": 1,
+     "from": "step-dance-ireland",
+     "lesson": "KV4ZH0meh10"
+    },
+    {
+     "text": "Dive down, roll through the spine",
+     "dances": 1,
+     "from": "tribal-fusion-belly-dance",
+     "lesson": "kmmW6cThRdo"
+    },
+    {
+     "text": "Rolling up sleeves to catch a frog",
+     "dances": 1,
+     "from": "ganggangsullae",
+     "lesson": "Y-JkP7B6MmY"
+    },
+    {
+     "text": "rolling the ball of the foot",
+     "dances": 1,
+     "from": "boogie-woogie",
+     "lesson": "d1ZgFiq0psY"
+    },
+    {
+     "text": "the 'rolling count' allows your body to move",
+     "dances": 1,
+     "from": "hand-dancing",
+     "lesson": "o2Rl4Z_kyAo"
+    }
+   ],
+   "care": [
+    {
+     "text": "Roll ankles if uncomfortable.",
+     "dances": 1,
+     "from": "pas-de-deux",
+     "lesson": "VbhQl9KQp_Q"
+    },
+    {
+     "text": "Do a couple of shoulder rolls back and forward just to loosen up a bit",
+     "dances": 1,
+     "from": "lean-back",
+     "lesson": "mISJbbU-tMQ"
+    }
+   ]
+  },
+  "tap": {
+   "dances": 18,
+   "steps": [
+    {
+     "dance": "raqs-sharqi",
+     "name": "Raqs Sharqi",
+     "step": "step-and-tap",
+     "counts": "1-2",
+     "lesson": "ReH857LkcDM"
+    },
+    {
+     "dance": "kizomba-angola",
+     "name": "Kizomba",
+     "step": "side step with a tap",
+     "counts": "1-2-3-4-5-6-7-8",
+     "lesson": "LuX6k2KqLkw"
+    },
+    {
+     "dance": "tarraxinha",
+     "name": "Tarraxinha",
+     "step": "Shoulder Roll with Taps",
+     "counts": "1-2-3",
+     "lesson": "qtqs3Oni5yM"
+    },
+    {
+     "dance": "greek-dance",
+     "name": "Greek dance",
+     "step": "Step, Step, Tap Behind",
+     "counts": "1-2-3-4-5-6-7-8",
+     "lesson": "sufzux6dIyQ"
+    },
+    {
+     "dance": "azonto-ghana",
+     "name": "Azonto",
+     "step": "Basic step and tap",
+     "counts": null,
+     "lesson": "Uf1b2imKYL0"
+    },
+    {
+     "dance": "tap-dance",
+     "name": "Tap dance",
+     "step": "Toe Taps",
+     "counts": "1-8",
+     "lesson": "y60nqyhwYoM"
+    },
+    {
+     "dance": "charleston",
+     "name": "Charleston",
+     "step": "Double Tap",
+     "counts": null,
+     "lesson": "SoKZDs4EHPc"
+    },
+    {
+     "dance": "lavani",
+     "name": "Lavani",
+     "step": "heel tap step",
+     "counts": "1-6",
+     "lesson": "2QDZsk8Vy1w"
+    },
+    {
+     "dance": "crank-that-soulja-boy",
+     "name": "Crank That (Soulja Boy)",
+     "step": "Tap and Knee Touch",
+     "counts": "5-6-7-8",
+     "lesson": "xIz_gN8-Jv0"
+    },
+    {
+     "dance": "klompendansen",
+     "name": "Klompendansen",
+     "step": "taps",
+     "counts": "tap-step",
+     "lesson": "tLZzIrFvnYQ"
+    },
+    {
+     "dance": "biguine-martinique",
+     "name": "Biguine (Martinique)",
+     "step": "Side tap with wiggling arms",
+     "counts": "1 to 8",
+     "lesson": "bcADy9A9BzM"
+    },
+    {
+     "dance": "charleston-stroll",
+     "name": "Charleston Stroll",
+     "step": "Side taps and turn",
+     "counts": "1-2-3-4-5-6-7-8",
+     "lesson": "1szsYNt1K_w"
+    }
+   ],
+   "teachers_say": [
+    {
+     "text": "step and tap",
+     "dances": 2,
+     "from": "azonto-ghana",
+     "lesson": "Uf1b2imKYL0"
+    },
+    {
+     "text": "1, 2, 3, tap",
+     "dances": 1,
+     "from": "bachata-dance",
+     "lesson": "dhHGdBBF7Xk"
+    },
+    {
+     "text": "5, 6, 7, tap",
+     "dances": 1,
+     "from": "bachata-dance",
+     "lesson": "dhHGdBBF7Xk"
+    },
+    {
+     "text": "Abre, cierra, abre, tap",
+     "dances": 1,
+     "from": "bachata-dance",
+     "lesson": "wVWLsoBN0YA"
+    },
+    {
+     "text": "tap step",
+     "dances": 1,
+     "from": "casino-cuban",
+     "lesson": "9Sj-ePJNlGg"
+    },
+    {
+     "text": "one, two, tap, accent with left shoulder",
+     "dances": 1,
+     "from": "tarraxinha",
+     "lesson": "qtqs3Oni5yM"
+    },
+    {
+     "text": "Step, step, tap behind",
+     "dances": 1,
+     "from": "greek-dance",
+     "lesson": "sufzux6dIyQ"
+    },
+    {
+     "text": "one two three tap five six seven tap",
+     "dances": 1,
+     "from": "bachata",
+     "lesson": "uYogZ8wGrv0"
+    }
+   ],
+   "goes_wrong": [
+    {
+     "text": "tapping instead of stepping and changing weight",
+     "dances": 1,
+     "from": "swing",
+     "lesson": "RUCbV8C9CVE"
+    },
+    {
+     "text": "Just tapping instead of putting weight into the foot",
+     "dances": 1,
+     "from": "salsa",
+     "lesson": "C4MAFLeWY7c"
+    },
+    {
+     "text": "Levantar demasiado las piernas en el tap",
+     "dances": 1,
+     "from": "bachata-dance",
+     "lesson": "wVWLsoBN0YA"
+    }
+   ],
+   "pictures": [
+    {
+     "text": "Tap toolbox",
+     "dances": 1,
+     "from": "tap-dance-usa",
+     "lesson": "N5c5buh5YJk"
+    },
+    {
+     "text": "The Shim Sham is the tap dancer's National Anthem.",
+     "dances": 1,
+     "from": "shim-sham",
+     "lesson": "Lr5teQ6TL9w"
+    },
+    {
+     "text": "Tapping a drum with your knees in front of you",
+     "dances": 1,
+     "from": "blues-dancing",
+     "lesson": "pnRIZPhJ138"
+    }
+   ],
+   "care": []
+  },
+  "left": {
+   "dances": 17,
    "steps": [
     {
      "dance": "electric-slide",
@@ -4431,415 +4827,6 @@
     }
    ]
   },
-  "roll": {
-   "dances": 18,
-   "steps": [
-    {
-     "dance": "contemporary-dance",
-     "name": "Contemporary dance",
-     "step": "shoulder roll",
-     "counts": "7-8",
-     "lesson": "H-QVJpZn8bw"
-    },
-    {
-     "dance": "bollywood",
-     "name": "Bollywood",
-     "step": "Shoulders Roll",
-     "counts": "1-8",
-     "lesson": "-UqOkg4NBd4"
-    },
-    {
-     "dance": "west-coast-swing",
-     "name": "West Coast Swing",
-     "step": "<rolling pass>",
-     "counts": "<1-2-3-and-4-5-6>",
-     "lesson": "hEzyT0LJ8F4"
-    },
-    {
-     "dance": "hip-hop-dance",
-     "name": "Hip-Hop Dance",
-     "step": "Roll down",
-     "counts": "7-8",
-     "lesson": "Kd-Va1m4s1E"
-    },
-    {
-     "dance": "waacking",
-     "name": "Waacking",
-     "step": "Single Arm Roll",
-     "counts": "1-2-3-4",
-     "lesson": "Z5ZKDmc6sNE"
-    },
-    {
-     "dance": "tarraxinha",
-     "name": "Tarraxinha",
-     "step": "Shoulder Roll with Taps",
-     "counts": "1-2-3",
-     "lesson": "qtqs3Oni5yM"
-    },
-    {
-     "dance": "sega",
-     "name": "Sega",
-     "step": "Basic roll",
-     "counts": null,
-     "lesson": "5zWhcMRjHoI"
-    },
-    {
-     "dance": "bandari-dance",
-     "name": "Bandari dance",
-     "step": "Cross & Hip Drop, Cross & Shoulder Roll",
-     "counts": "1-2-3-4-5-6-7-8",
-     "lesson": "Z1kVxUIUYRc"
-    },
-    {
-     "dance": "dancehall",
-     "name": "Dancehall",
-     "step": "Chest Roll",
-     "counts": "8 counts",
-     "lesson": "OnSeQLJVPYQ"
-    },
-    {
-     "dance": "funana",
-     "name": "Funaná",
-     "step": "Squat with hip roll",
-     "counts": "1-2-3",
-     "lesson": "s3zoVhxxq8E"
-    },
-    {
-     "dance": "kuduro-angola",
-     "name": "Kuduro",
-     "step": "Alternating side steps with arm rolls",
-     "counts": "1-2-3-4",
-     "lesson": "KfMDxy5BWdg"
-    },
-    {
-     "dance": "makossa",
-     "name": "makossa",
-     "step": "Part 4 roll",
-     "counts": "1-2-3-4",
-     "lesson": "bWLOg3cZohc"
-    }
-   ],
-   "teachers_say": [
-    {
-     "text": "Roll it up",
-     "dances": 2,
-     "from": "pointe-technique",
-     "lesson": "rYwgiLRS0-E"
-    },
-    {
-     "text": "shoulder roll",
-     "dances": 1,
-     "from": "contemporary-dance",
-     "lesson": "H-QVJpZn8bw"
-    },
-    {
-     "text": "SHOULDERS ROLL",
-     "dances": 1,
-     "from": "bollywood",
-     "lesson": "-UqOkg4NBd4"
-    },
-    {
-     "text": "Roll it down",
-     "dances": 1,
-     "from": "pointe-technique",
-     "lesson": "rYwgiLRS0-E"
-    },
-    {
-     "text": "Roll through the feet",
-     "dances": 1,
-     "from": "pointe-technique",
-     "lesson": "rYwgiLRS0-E"
-    },
-    {
-     "text": "don't roll in",
-     "dances": 1,
-     "from": "ballet",
-     "lesson": "FD6bB3Mz7q0"
-    },
-    {
-     "text": "Belly rolls both directions",
-     "dances": 1,
-     "from": "tribal-fusion-belly-dance",
-     "lesson": "kmmW6cThRdo"
-    },
-    {
-     "text": "Roll through the spine",
-     "dances": 1,
-     "from": "tribal-fusion-belly-dance",
-     "lesson": "kmmW6cThRdo"
-    }
-   ],
-   "goes_wrong": [
-    {
-     "text": "Rolling on the arches",
-     "dances": 1,
-     "from": "pointe-technique",
-     "lesson": "GWGPOHZazgY"
-    },
-    {
-     "text": "rolling in (weight shifting forward)",
-     "dances": 1,
-     "from": "ballet",
-     "lesson": "FD6bB3Mz7q0"
-    },
-    {
-     "text": "Chest gets lifted during shoulder rolls",
-     "dances": 1,
-     "from": "belly-dance",
-     "lesson": "6ur6ge5fvk0"
-    },
-    {
-     "text": "If you can't roll, just do a variation of it or wine as some people call it",
-     "dances": 1,
-     "from": "makossa",
-     "lesson": "bWLOg3cZohc"
-    },
-    {
-     "text": "Rolling the eyes instead of looking in the direction of the sleeve movement.",
-     "dances": 1,
-     "from": "seungmu",
-     "lesson": "ky2oJ8OR4X4"
-    },
-    {
-     "text": "Rushing the finger rolls before building muscle memory",
-     "dances": 1,
-     "from": "gloving",
-     "lesson": "SG-w8ubvJNU"
-    }
-   ],
-   "pictures": [
-    {
-     "text": "roll like a roly-poly",
-     "dances": 1,
-     "from": "contemporary-dance",
-     "lesson": "Ka6EJtQEiVk"
-    },
-    {
-     "text": "rolling over on the side or lateral part of the ankle",
-     "dances": 1,
-     "from": "step-dance-ireland",
-     "lesson": "KV4ZH0meh10"
-    },
-    {
-     "text": "Dive down, roll through the spine",
-     "dances": 1,
-     "from": "tribal-fusion-belly-dance",
-     "lesson": "kmmW6cThRdo"
-    },
-    {
-     "text": "rolling the ball of the foot",
-     "dances": 1,
-     "from": "boogie-woogie",
-     "lesson": "d1ZgFiq0psY"
-    },
-    {
-     "text": "Rolling up sleeves to catch a frog",
-     "dances": 1,
-     "from": "ganggangsullae",
-     "lesson": "Y-JkP7B6MmY"
-    },
-    {
-     "text": "the 'rolling count' allows your body to move",
-     "dances": 1,
-     "from": "hand-dancing",
-     "lesson": "o2Rl4Z_kyAo"
-    }
-   ],
-   "care": [
-    {
-     "text": "Roll ankles if uncomfortable.",
-     "dances": 1,
-     "from": "pas-de-deux",
-     "lesson": "VbhQl9KQp_Q"
-    },
-    {
-     "text": "Do a couple of shoulder rolls back and forward just to loosen up a bit",
-     "dances": 1,
-     "from": "lean-back",
-     "lesson": "mISJbbU-tMQ"
-    }
-   ]
-  },
-  "tap": {
-   "dances": 18,
-   "steps": [
-    {
-     "dance": "raqs-sharqi",
-     "name": "Raqs Sharqi",
-     "step": "step-and-tap",
-     "counts": "1-2",
-     "lesson": "ReH857LkcDM"
-    },
-    {
-     "dance": "kizomba-angola",
-     "name": "Kizomba",
-     "step": "side step with a tap",
-     "counts": "1-2-3-4-5-6-7-8",
-     "lesson": "LuX6k2KqLkw"
-    },
-    {
-     "dance": "tarraxinha",
-     "name": "Tarraxinha",
-     "step": "Shoulder Roll with Taps",
-     "counts": "1-2-3",
-     "lesson": "qtqs3Oni5yM"
-    },
-    {
-     "dance": "greek-dance",
-     "name": "Greek dance",
-     "step": "Step, Step, Tap Behind",
-     "counts": "1-2-3-4-5-6-7-8",
-     "lesson": "sufzux6dIyQ"
-    },
-    {
-     "dance": "azonto-ghana",
-     "name": "Azonto",
-     "step": "Basic step and tap",
-     "counts": null,
-     "lesson": "Uf1b2imKYL0"
-    },
-    {
-     "dance": "tap-dance",
-     "name": "Tap dance",
-     "step": "Toe Taps",
-     "counts": "1-8",
-     "lesson": "y60nqyhwYoM"
-    },
-    {
-     "dance": "charleston",
-     "name": "Charleston",
-     "step": "Double Tap",
-     "counts": null,
-     "lesson": "SoKZDs4EHPc"
-    },
-    {
-     "dance": "lavani",
-     "name": "Lavani",
-     "step": "heel tap step",
-     "counts": "1-6",
-     "lesson": "2QDZsk8Vy1w"
-    },
-    {
-     "dance": "crank-that-soulja-boy",
-     "name": "Crank That (Soulja Boy)",
-     "step": "Tap and Knee Touch",
-     "counts": "5-6-7-8",
-     "lesson": "xIz_gN8-Jv0"
-    },
-    {
-     "dance": "klompendansen",
-     "name": "Klompendansen",
-     "step": "taps",
-     "counts": "tap-step",
-     "lesson": "tLZzIrFvnYQ"
-    },
-    {
-     "dance": "biguine-martinique",
-     "name": "Biguine (Martinique)",
-     "step": "Side tap with wiggling arms",
-     "counts": "1 to 8",
-     "lesson": "bcADy9A9BzM"
-    },
-    {
-     "dance": "charleston-stroll",
-     "name": "Charleston Stroll",
-     "step": "Side taps and turn",
-     "counts": "1-2-3-4-5-6-7-8",
-     "lesson": "1szsYNt1K_w"
-    }
-   ],
-   "teachers_say": [
-    {
-     "text": "step and tap",
-     "dances": 2,
-     "from": "azonto-ghana",
-     "lesson": "Uf1b2imKYL0"
-    },
-    {
-     "text": "1, 2, 3, tap",
-     "dances": 1,
-     "from": "bachata-dance",
-     "lesson": "dhHGdBBF7Xk"
-    },
-    {
-     "text": "5, 6, 7, tap",
-     "dances": 1,
-     "from": "bachata-dance",
-     "lesson": "dhHGdBBF7Xk"
-    },
-    {
-     "text": "Abre, cierra, abre, tap",
-     "dances": 1,
-     "from": "bachata-dance",
-     "lesson": "wVWLsoBN0YA"
-    },
-    {
-     "text": "tap step",
-     "dances": 1,
-     "from": "casino-cuban",
-     "lesson": "9Sj-ePJNlGg"
-    },
-    {
-     "text": "one, two, tap, accent with left shoulder",
-     "dances": 1,
-     "from": "tarraxinha",
-     "lesson": "qtqs3Oni5yM"
-    },
-    {
-     "text": "Step, step, tap behind",
-     "dances": 1,
-     "from": "greek-dance",
-     "lesson": "sufzux6dIyQ"
-    },
-    {
-     "text": "one two three tap five six seven tap",
-     "dances": 1,
-     "from": "bachata",
-     "lesson": "uYogZ8wGrv0"
-    }
-   ],
-   "goes_wrong": [
-    {
-     "text": "tapping instead of stepping and changing weight",
-     "dances": 1,
-     "from": "swing",
-     "lesson": "RUCbV8C9CVE"
-    },
-    {
-     "text": "Just tapping instead of putting weight into the foot",
-     "dances": 1,
-     "from": "salsa",
-     "lesson": "C4MAFLeWY7c"
-    },
-    {
-     "text": "Levantar demasiado las piernas en el tap",
-     "dances": 1,
-     "from": "bachata-dance",
-     "lesson": "wVWLsoBN0YA"
-    }
-   ],
-   "pictures": [
-    {
-     "text": "Tap toolbox",
-     "dances": 1,
-     "from": "tap-dance-usa",
-     "lesson": "N5c5buh5YJk"
-    },
-    {
-     "text": "The Shim Sham is the tap dancer's National Anthem.",
-     "dances": 1,
-     "from": "shim-sham",
-     "lesson": "Lr5teQ6TL9w"
-    },
-    {
-     "text": "Tapping a drum with your knees in front of you",
-     "dances": 1,
-     "from": "blues-dancing",
-     "lesson": "pnRIZPhJ138"
-    }
-   ],
-   "care": []
-  },
   "shuffle": {
    "dances": 17,
    "steps": [
@@ -4936,6 +4923,12 @@
      "lesson": "tLZzIrFvnYQ"
     },
     {
+     "text": "shuffle step",
+     "dances": 1,
+     "from": "tropanka",
+     "lesson": "O_xNBl3Hk5I"
+    },
+    {
      "text": "Keep shuffling",
      "dances": 1,
      "from": "sokkie",
@@ -4946,12 +4939,6 @@
      "dances": 1,
      "from": "cajun-music",
      "lesson": "pLFS6jSme44"
-    },
-    {
-     "text": "shuffle step",
-     "dances": 1,
-     "from": "tropanka",
-     "lesson": "O_xNBl3Hk5I"
     },
     {
      "text": "toe step shuffle hop down",
@@ -5127,10 +5114,10 @@
      "lesson": "jPepekmtZss"
     },
     {
-     "text": "grip your toes onto the floor",
+     "text": "heel toe",
      "dances": 1,
-     "from": "ura",
-     "lesson": "3FX0PqatzDk"
+     "from": "crip-walk",
+     "lesson": "nL8g1yUgmO8"
     }
    ],
    "goes_wrong": [
@@ -5332,12 +5319,6 @@
      "lesson": "8SR9nDmkldI"
     },
     {
-     "text": "Jump two feet to one",
-     "dances": 1,
-     "from": "modern-dance",
-     "lesson": "0BmoHso6eq0"
-    },
-    {
      "text": "Jump right, jump left, jump back",
      "dances": 1,
      "from": "cotton-eyed-joe",
@@ -5366,6 +5347,12 @@
      "dances": 1,
      "from": "dancehall",
      "lesson": "CPFfZxM1bMY"
+    },
+    {
+     "text": "Add the jump or bounce",
+     "dances": 1,
+     "from": "french-cancan",
+     "lesson": "HL2g1WuuqKU"
     }
    ],
    "goes_wrong": [
@@ -5380,6 +5367,12 @@
      "dances": 1,
      "from": "pointe-technique",
      "lesson": "hMcXXGL5--s"
+    },
+    {
+     "text": "jumping instead of stepping down",
+     "dances": 1,
+     "from": "festejo",
+     "lesson": "pKzy9g8Al8c"
     },
     {
      "text": "Jumping instead of bouncing",
@@ -5410,12 +5403,6 @@
      "dances": 1,
      "from": "xibelani",
      "lesson": "Rg5ikmylkrM"
-    },
-    {
-     "text": "Jumping up and down instead of keeping weight on the earth",
-     "dances": 1,
-     "from": "kalbelia-india",
-     "lesson": "taDnjYl5b38"
     }
    ],
    "pictures": [
@@ -5715,18 +5702,25 @@
      "lesson": "qNKvmp4lnLc"
     },
     {
-     "dance": "dikir-barat",
-     "name": "Dikir barat",
-     "step": "Clapping",
-     "counts": "1-2-3-4",
-     "lesson": "b_tezycsR8w"
-    },
-    {
      "dance": "yarkhushta",
      "name": "Yarkhushta",
      "step": "Clapping step",
      "counts": "1-2-3-4",
      "lesson": "cZg93ZLGbAY"
+    },
+    {
+     "dance": "ganggangsullae",
+     "name": "Ganggangsullae",
+     "step": "Clapping and kicking",
+     "counts": "1-2-3-4",
+     "lesson": "Y-JkP7B6MmY"
+    },
+    {
+     "dance": "dikir-barat",
+     "name": "Dikir barat",
+     "step": "Clapping",
+     "counts": "1-2-3-4",
+     "lesson": "b_tezycsR8w"
     },
     {
      "dance": "bon-odori-japan",
@@ -5741,13 +5735,6 @@
      "step": "Didong clapping pattern",
      "counts": "not specified",
      "lesson": "-ZMzeABH4EM"
-    },
-    {
-     "dance": "ganggangsullae",
-     "name": "Ganggangsullae",
-     "step": "Clapping and kicking",
-     "counts": "1-2-3-4",
-     "lesson": "Y-JkP7B6MmY"
     },
     {
      "dance": "kuichaa",
@@ -5850,22 +5837,129 @@
    ],
    "care": []
   },
-  "spin": {
+  "lateral": {
    "dances": 14,
    "steps": [
     {
-     "dance": "fancy-shawl-dance",
-     "name": "Fancy Shawl Dance",
-     "step": "Back cross spin",
-     "counts": "1-2",
-     "lesson": "2_ZJghlBSkQ"
+     "dance": "mexican-cumbia",
+     "name": "Mexican cumbia",
+     "step": "lateral",
+     "counts": "1-2-3 / 5-6-7",
+     "lesson": "1PaHXhCUzR8"
     },
+    {
+     "dance": "bachata",
+     "name": "Bachata",
+     "step": "Lateral Basic",
+     "counts": "1-2-3-4",
+     "lesson": "oj-S6T4oZeU"
+    },
+    {
+     "dance": "forro",
+     "name": "Forro",
+     "step": "Lateral em dois tempos com três passos",
+     "counts": "1-2-3-and",
+     "lesson": "SGI8bkmTOyw"
+    },
+    {
+     "dance": "chilena-mexico",
+     "name": "Chilena",
+     "step": "Zapateado de tres hacia laterales",
+     "counts": "1-2-3",
+     "lesson": "99c1p2y-STM"
+    },
+    {
+     "dance": "maculele-brazil",
+     "name": "Maculelê",
+     "step": "Batida lateral",
+     "counts": "1-2",
+     "lesson": "vdexZYQjyek"
+    },
+    {
+     "dance": "passacaglia",
+     "name": "passacaglia",
+     "step": "Cadereio Lateral con Asento",
+     "counts": "1-2-3-4",
+     "lesson": "2EjKQifABew"
+    },
+    {
+     "dance": "samba-de-gafieira",
+     "name": "Samba de Gafieira",
+     "step": "Saída lateral",
+     "counts": "1-2-3",
+     "lesson": "hP8LH0UztW4"
+    },
+    {
+     "dance": "bambuco",
+     "name": "Bambuco",
+     "step": "Lateral derecho",
+     "counts": "1-2-3",
+     "lesson": "b9COPHYcx4M"
+    },
+    {
+     "dance": "brazilian-zouk",
+     "name": "Brazilian Zouk",
+     "step": "Lateral",
+     "counts": "1-3-5-7",
+     "lesson": "b0NOG0_Pox8"
+    },
+    {
+     "dance": "pasillo",
+     "name": "Pasillo",
+     "step": "Triple bajo lateral",
+     "counts": "1-2-3",
+     "lesson": "p2Af4_KVWqI"
+    },
+    {
+     "dance": "capoeira",
+     "name": "Capoeira",
+     "step": "Esquiva Lateral",
+     "counts": null,
+     "lesson": "SYCkpOTcONY"
+    },
+    {
+     "dance": "morenada",
+     "name": "Morenada",
+     "step": "Laterales",
+     "counts": null,
+     "lesson": "vgXxCLErxec"
+    }
+   ],
+   "teachers_say": [
+    {
+     "text": "Saída lateral",
+     "dances": 1,
+     "from": "samba-de-gafieira",
+     "lesson": "hP8LH0UztW4"
+    }
+   ],
+   "goes_wrong": [],
+   "pictures": [
+    {
+     "text": "rolling over on the side or lateral part of the ankle",
+     "dances": 1,
+     "from": "step-dance-ireland",
+     "lesson": "KV4ZH0meh10"
+    }
+   ],
+   "care": []
+  },
+  "spin": {
+   "dances": 14,
+   "steps": [
     {
      "dance": "quickstep-england",
      "name": "Quickstep",
      "step": "Natural Spin Turn",
      "counts": "slow-quick-quick-slow",
      "lesson": "KIsaBN_2Tl0"
+    },
+    {
+     "dance": "fancy-shawl-dance",
+     "name": "Fancy Shawl Dance",
+     "step": "Back cross spin",
+     "counts": "1-2",
+     "lesson": "2_ZJghlBSkQ"
     },
     {
      "dance": "cotton-eyed-joe",
@@ -5917,6 +6011,13 @@
      "lesson": "ylX3R5o9-Ds"
     },
     {
+     "dance": "syrtos",
+     "name": "Syrtos",
+     "step": "Left foot vima with spin",
+     "counts": "1-2-3",
+     "lesson": "0oh04-5BXOI"
+    },
+    {
      "dance": "virginia-reel",
      "name": "Virginia reel",
      "step": "Both hands spin",
@@ -5929,13 +6030,6 @@
      "step": "Turn spin out",
      "counts": "5-6-7-8",
      "lesson": "_xO-bojKCJQ"
-    },
-    {
-     "dance": "er-ren-zhuan",
-     "name": "Er ren zhuan",
-     "step": "Handkerchief spin",
-     "counts": "1-2-3",
-     "lesson": "PFloOrU728w"
     }
    ],
    "teachers_say": [
@@ -6439,6 +6533,12 @@
    ],
    "teachers_say": [
     {
+     "text": "Step in front",
+     "dances": 2,
+     "from": "breaking",
+     "lesson": "zPdQ1gN7Ngo"
+    },
+    {
      "text": "rocking front-back-front",
      "dances": 1,
      "from": "step-dance-ireland",
@@ -6449,12 +6549,6 @@
      "dances": 1,
      "from": "latin-dance",
      "lesson": "e5rW7qjd3BY"
-    },
-    {
-     "text": "scoop in the front",
-     "dances": 1,
-     "from": "ura",
-     "lesson": "3FX0PqatzDk"
     },
     {
      "text": "Back front together",
@@ -6531,10 +6625,10 @@
      "lesson": "ryWGbu7Ubr8"
     },
     {
-     "text": "bringing hands in front of the face",
+     "text": "Not keeping the face of the fan to the front",
      "dances": 1,
-     "from": "reng",
-     "lesson": "A3pOHKdYeBw"
+     "from": "buchaechum-korea",
+     "lesson": "pG-Ehiala80"
     }
    ],
    "pictures": [
@@ -6543,6 +6637,12 @@
      "dances": 1,
      "from": "hornpipe-britain",
      "lesson": "5MPo8IE7Nyg"
+    },
+    {
+     "text": "Imagine a big circle in front of you",
+     "dances": 1,
+     "from": "breaking",
+     "lesson": "zPdQ1gN7Ngo"
     },
     {
      "text": "Pulling a bra strap in the front up",
@@ -6567,12 +6667,6 @@
      "dances": 1,
      "from": "blues-dancing",
      "lesson": "pnRIZPhJ138"
-    },
-    {
-     "text": "The hands should be positioned as if there is a pillar in front of the dancer.",
-     "dances": 1,
-     "from": "khon-thailand",
-     "lesson": "tsZvMOYtaXs"
     }
    ],
    "care": [
@@ -6836,113 +6930,6 @@
      "lesson": "EnA1R25vK_4"
     }
    ]
-  },
-  "lateral": {
-   "dances": 13,
-   "steps": [
-    {
-     "dance": "mexican-cumbia",
-     "name": "Mexican cumbia",
-     "step": "lateral",
-     "counts": "1-2-3 / 5-6-7",
-     "lesson": "1PaHXhCUzR8"
-    },
-    {
-     "dance": "bachata",
-     "name": "Bachata",
-     "step": "Lateral Basic",
-     "counts": "1-2-3-4",
-     "lesson": "oj-S6T4oZeU"
-    },
-    {
-     "dance": "forro",
-     "name": "Forro",
-     "step": "Lateral em dois tempos com três passos",
-     "counts": "1-2-3-and",
-     "lesson": "SGI8bkmTOyw"
-    },
-    {
-     "dance": "chilena-mexico",
-     "name": "Chilena",
-     "step": "Zapateado de tres hacia laterales",
-     "counts": "1-2-3",
-     "lesson": "99c1p2y-STM"
-    },
-    {
-     "dance": "maculele-brazil",
-     "name": "Maculelê",
-     "step": "Batida lateral",
-     "counts": "1-2",
-     "lesson": "vdexZYQjyek"
-    },
-    {
-     "dance": "passacaglia",
-     "name": "passacaglia",
-     "step": "Cadereio Lateral con Asento",
-     "counts": "1-2-3-4",
-     "lesson": "2EjKQifABew"
-    },
-    {
-     "dance": "samba-de-gafieira",
-     "name": "Samba de Gafieira",
-     "step": "Saída lateral",
-     "counts": "1-2-3",
-     "lesson": "hP8LH0UztW4"
-    },
-    {
-     "dance": "bambuco",
-     "name": "Bambuco",
-     "step": "Lateral derecho",
-     "counts": "1-2-3",
-     "lesson": "b9COPHYcx4M"
-    },
-    {
-     "dance": "brazilian-zouk",
-     "name": "Brazilian Zouk",
-     "step": "Lateral",
-     "counts": "1-3-5-7",
-     "lesson": "b0NOG0_Pox8"
-    },
-    {
-     "dance": "pasillo",
-     "name": "Pasillo",
-     "step": "Triple bajo lateral",
-     "counts": "1-2-3",
-     "lesson": "p2Af4_KVWqI"
-    },
-    {
-     "dance": "morenada",
-     "name": "Morenada",
-     "step": "Laterales",
-     "counts": null,
-     "lesson": "vgXxCLErxec"
-    },
-    {
-     "dance": "saya",
-     "name": "Saya",
-     "step": "Avance Lateral",
-     "counts": null,
-     "lesson": "xCjtk9ggEWI"
-    }
-   ],
-   "teachers_say": [
-    {
-     "text": "Saída lateral",
-     "dances": 1,
-     "from": "samba-de-gafieira",
-     "lesson": "hP8LH0UztW4"
-    }
-   ],
-   "goes_wrong": [],
-   "pictures": [
-    {
-     "text": "rolling over on the side or lateral part of the ankle",
-     "dances": 1,
-     "from": "step-dance-ireland",
-     "lesson": "KV4ZH0meh10"
-    }
-   ],
-   "care": []
   },
   "shoulder": {
    "dances": 13,
@@ -7426,6 +7413,13 @@
      "lesson": "r_EFeRL1X4o"
     },
     {
+     "dance": "goralski",
+     "name": "Goralski",
+     "step": "passo dell'orso",
+     "counts": "1-2-3",
+     "lesson": "U4jnZ6CXIMI"
+    },
+    {
      "dance": "bumba-meu-boi",
      "name": "Bumba-meu-boi",
      "step": "Passo 1",
@@ -7487,13 +7481,6 @@
      "step": "Passo 1",
      "counts": "4 counts",
      "lesson": "sd2ci6UoMLk"
-    },
-    {
-     "dance": "goralski",
-     "name": "Goralski",
-     "step": "passo dell'orso",
-     "counts": "1-2-3",
-     "lesson": "U4jnZ6CXIMI"
     }
    ],
    "teachers_say": [
@@ -7777,6 +7764,13 @@
      "lesson": "ZUSvzz7ZhPA"
     },
     {
+     "dance": "hit-dem-folks",
+     "name": "Hit Dem Folks",
+     "step": "Chest/body hit",
+     "counts": null,
+     "lesson": "t3fUNVIUotQ"
+    },
+    {
      "dance": "afro-fusion",
      "name": "Afro fusion",
      "step": "Gweta Upper Body",
@@ -7817,16 +7811,15 @@
      "step": "Arm and Body Movements",
      "counts": "1-4",
      "lesson": "pcmXR3rhQ1Q"
-    },
-    {
-     "dance": "hit-dem-folks",
-     "name": "Hit Dem Folks",
-     "step": "Chest/body hit",
-     "counts": null,
-     "lesson": "t3fUNVIUotQ"
     }
    ],
    "teachers_say": [
+    {
+     "text": "Keep your upper body still",
+     "dances": 2,
+     "from": "tamure",
+     "lesson": "O7xbn7LwkfY"
+    },
     {
      "text": "Change body weight",
      "dances": 1,
@@ -7868,12 +7861,6 @@
      "dances": 1,
      "from": "aerial-dance",
      "lesson": "YXneG5jMgrI"
-    },
-    {
-     "text": "opposite arm drives the upper body movement",
-     "dances": 1,
-     "from": "cuban-rumba",
-     "lesson": "2FESL7iePec"
     }
    ],
    "goes_wrong": [
@@ -7988,6 +7975,252 @@
      "dances": 1,
      "from": "airflare",
      "lesson": "SgN-LUtnwJk"
+    }
+   ]
+  },
+  "down": {
+   "dances": 11,
+   "steps": [
+    {
+     "dance": "treble-reel",
+     "name": "Treble reel",
+     "step": "treble hop toe heel down",
+     "counts": "1-2-3-4-5-6-7",
+     "lesson": "UP8ZTDLfirc"
+    },
+    {
+     "dance": "landler",
+     "name": "Landler",
+     "step": "Step 2: Down, step, hop",
+     "counts": "down-step-hop",
+     "lesson": "YnRqNmuaa_s"
+    },
+    {
+     "dance": "hip-hop-dance",
+     "name": "Hip-Hop Dance",
+     "step": "Roll down",
+     "counts": "7-8",
+     "lesson": "Kd-Va1m4s1E"
+    },
+    {
+     "dance": "azonto-ghana",
+     "name": "Azonto",
+     "step": "Azonto Foot + Up and Down",
+     "counts": "uncounted",
+     "lesson": "PaFsc5wH3Kw"
+    },
+    {
+     "dance": "sipi-tau",
+     "name": "Sipi Tau",
+     "step": "Point and bring down",
+     "counts": "4",
+     "lesson": "PNEntsH08Mg"
+    },
+    {
+     "dance": "blues-dancing",
+     "name": "Blues dancing",
+     "step": "Down pulse",
+     "counts": "1-2-3-4",
+     "lesson": "pnRIZPhJ138"
+    },
+    {
+     "dance": "jonkonnu",
+     "name": "Jonkonnu",
+     "step": "Up-and-down",
+     "counts": "1-2-3-4 / 5-6-7-8",
+     "lesson": "Yxn9h7S8FXY"
+    },
+    {
+     "dance": "khaleegy",
+     "name": "Khaleegy",
+     "step": "Hip up and down",
+     "counts": "1-2-3",
+     "lesson": "lD7DBBBZ8jM"
+    },
+    {
+     "dance": "tranky-doo",
+     "name": "Tranky Doo",
+     "step": "Shuffle Forward Low Downs",
+     "counts": "8 counts",
+     "lesson": "JhPMSzEuebM"
+    },
+    {
+     "dance": "sammi",
+     "name": "Sammi",
+     "step": "Arms down",
+     "counts": "4-5-6",
+     "lesson": "Gd7c4T3Fj30"
+    },
+    {
+     "dance": "twist",
+     "name": "Twist",
+     "step": "Twist Up & Down",
+     "counts": null,
+     "lesson": "XGGm3QK0OWQ"
+    }
+   ],
+   "teachers_say": [
+    {
+     "text": "up down",
+     "dances": 2,
+     "from": "crip-walk",
+     "lesson": "nL8g1yUgmO8"
+    },
+    {
+     "text": "go down",
+     "dances": 2,
+     "from": "baladi",
+     "lesson": "RjtdYTHWDlo"
+    },
+    {
+     "text": "slow down",
+     "dances": 2,
+     "from": "go-go-dancing",
+     "lesson": "79DcpO0_4-U"
+    },
+    {
+     "text": "down and up",
+     "dances": 2,
+     "from": "jacking",
+     "lesson": "_6ksBUSzQLE"
+    },
+    {
+     "text": "Drop your shoulders down",
+     "dances": 1,
+     "from": "contemporary-dance",
+     "lesson": "uFojmxW_5Dw"
+    },
+    {
+     "text": "press down with your palms",
+     "dances": 1,
+     "from": "contemporary-dance",
+     "lesson": "Ka6EJtQEiVk"
+    },
+    {
+     "text": "shoulders down",
+     "dances": 1,
+     "from": "ballet",
+     "lesson": "FYSHg3SajIY"
+    },
+    {
+     "text": "Slow it down",
+     "dances": 1,
+     "from": "jazz-dance",
+     "lesson": "KmVMInvINt4"
+    }
+   ],
+   "goes_wrong": [
+    {
+     "text": "Looking down at feet",
+     "dances": 2,
+     "from": "salsa",
+     "lesson": "jpIJMKjxkQ0"
+    },
+    {
+     "text": "Putting legs flat down on the ground instead of staying on toes",
+     "dances": 1,
+     "from": "hip-hop",
+     "lesson": "ujREEgxEP7g"
+    },
+    {
+     "text": "letting the heel drop down instead of staying up on the ball of the foot in the back",
+     "dances": 1,
+     "from": "samba",
+     "lesson": "cPexT93vhK4"
+    },
+    {
+     "text": "Leaning down on partner's arm",
+     "dances": 1,
+     "from": "two-step",
+     "lesson": "yy4buT2AYvk"
+    },
+    {
+     "text": "Tripping yourself over when bringing the leg down",
+     "dances": 1,
+     "from": "irish-dance",
+     "lesson": "jPepekmtZss"
+    },
+    {
+     "text": "Picking up the foot and stopping it down during the 'Appel' instead of a full, grounded step.",
+     "dances": 1,
+     "from": "paso-doble",
+     "lesson": "nN52QECLr2Q"
+    },
+    {
+     "text": "Slams foot down with the entire foot, which can hurt the shin",
+     "dances": 1,
+     "from": "bhangra",
+     "lesson": "uZW5Sfk_MZE"
+    },
+    {
+     "text": "just going up and down on the toe instead of hopping",
+     "dances": 1,
+     "from": "pentozali",
+     "lesson": "SUNQ1aWYKkI"
+    }
+   ],
+   "pictures": [
+    {
+     "text": "slide down that rhythm",
+     "dances": 1,
+     "from": "treble-reel",
+     "lesson": "UP8ZTDLfirc"
+    },
+    {
+     "text": "Dive down, roll through the spine",
+     "dances": 1,
+     "from": "tribal-fusion-belly-dance",
+     "lesson": "kmmW6cThRdo"
+    },
+    {
+     "text": "Pulling a bra strap in the back down",
+     "dances": 1,
+     "from": "solea",
+     "lesson": "LQcX7FgRvyM"
+    },
+    {
+     "text": "up and down",
+     "dances": 1,
+     "from": "international-standard-waltz",
+     "lesson": "NBKTN6c_MEQ"
+    },
+    {
+     "text": "gravity pull you down",
+     "dances": 1,
+     "from": "jazz-dance",
+     "lesson": "NnWVlVfrBeY"
+    },
+    {
+     "text": "Melt down",
+     "dances": 1,
+     "from": "lyrical-dance",
+     "lesson": "VcOWz5fnZ-Y"
+    }
+   ],
+   "care": [
+    {
+     "text": "bend down a little bit",
+     "dances": 1,
+     "from": "etighi",
+     "lesson": "rjHUO-GvWJE"
+    },
+    {
+     "text": "Do not slam your whole foot down to avoid injury",
+     "dances": 1,
+     "from": "bhangra",
+     "lesson": "uZW5Sfk_MZE"
+    },
+    {
+     "text": "keep elbows down to prevent accidents from happening",
+     "dances": 1,
+     "from": "merengue",
+     "lesson": "daaHi0jtHlw"
+    },
+    {
+     "text": "Keep your back straight and bent down",
+     "dances": 1,
+     "from": "fa-ataupati",
+     "lesson": "44SQSjciofc"
     }
    ]
   },
@@ -8320,16 +8553,16 @@
      "lesson": "Ms2JthzixXw"
     },
     {
-     "text": "point the thumb out",
-     "dances": 1,
-     "from": "gloving",
-     "lesson": "2BfOBVhbAz4"
-    },
-    {
      "text": "Point your toe tip",
      "dances": 1,
      "from": "kuchipudi-india",
      "lesson": "4nI935oX7oo"
+    },
+    {
+     "text": "point the thumb out",
+     "dances": 1,
+     "from": "gloving",
+     "lesson": "2BfOBVhbAz4"
     }
    ],
    "goes_wrong": [
@@ -8863,245 +9096,9 @@
    ],
    "care": []
   },
-  "chest": {
+  "foot": {
    "dances": 10,
    "steps": [
-    {
-     "dance": "reggaeton",
-     "name": "Reggaeton",
-     "step": "Back to Chest Position Move",
-     "counts": "1-2-3 and 4 and 5-6-7 and 8",
-     "lesson": "D4_0HZ0UnGg"
-    },
-    {
-     "dance": "modern-dance",
-     "name": "Modern Dance",
-     "step": "Walking forward with chest pull",
-     "counts": "1-2-3-4",
-     "lesson": "0BmoHso6eq0"
-    },
-    {
-     "dance": "tribal-fusion-belly-dance",
-     "name": "Tribal Fusion Belly Dance",
-     "step": "torso/chest undulations",
-     "counts": null,
-     "lesson": "wMxEO5_262E"
-    },
-    {
-     "dance": "belly-dance",
-     "name": "Belly dance",
-     "step": "Chest Circles",
-     "counts": "side-up-side-down",
-     "lesson": "6ur6ge5fvk0"
-    },
-    {
-     "dance": "sipi-tau",
-     "name": "Sipi Tau",
-     "step": "Punch and hit chest",
-     "counts": "5",
-     "lesson": "PNEntsH08Mg"
-    },
-    {
-     "dance": "dancehall",
-     "name": "Dancehall",
-     "step": "Chest Roll",
-     "counts": "8 counts",
-     "lesson": "OnSeQLJVPYQ"
-    },
-    {
-     "dance": "stiletto-dance",
-     "name": "Stiletto dance",
-     "step": "Chest and back squeeze",
-     "counts": "1-2-double",
-     "lesson": "Ju1YfemWj4s"
-    },
-    {
-     "dance": "buyo",
-     "name": "Buyo (Nihon Buyo)",
-     "step": "Chest open and chin tuck",
-     "counts": null,
-     "lesson": "lgSQeK1BRBo"
-    },
-    {
-     "dance": "saman-aceh-indonesia",
-     "name": "Saman Dance",
-     "step": "Chest and floor percussions",
-     "counts": "left-right",
-     "lesson": "3TzcjV8rGjY"
-    },
-    {
-     "dance": "hit-dem-folks",
-     "name": "Hit Dem Folks",
-     "step": "Chest/body hit",
-     "counts": null,
-     "lesson": "t3fUNVIUotQ"
-    }
-   ],
-   "teachers_say": [
-    {
-     "text": "thread hand to chest",
-     "dances": 1,
-     "from": "contemporary-dance",
-     "lesson": "H-QVJpZn8bw"
-    },
-    {
-     "text": "Shake them, do it, shake the chest",
-     "dances": 1,
-     "from": "bollywood",
-     "lesson": "YqEaEz2yUhg"
-    },
-    {
-     "text": "Chest lifted, lower abs in",
-     "dances": 1,
-     "from": "belly-dance",
-     "lesson": "EnA1R25vK_4"
-    },
-    {
-     "text": "pull your knees to your chest",
-     "dances": 1,
-     "from": "breaking-usa",
-     "lesson": "izg50nID8as"
-    },
-    {
-     "text": "bringing my knees to chest",
-     "dances": 1,
-     "from": "aerial-dance",
-     "lesson": "QPL0pohBeUo"
-    },
-    {
-     "text": "Lift the chest",
-     "dances": 1,
-     "from": "raqs-sharqi-egypt",
-     "lesson": "m-_LShBDrzQ"
-    },
-    {
-     "text": "Bring your knees to your chest",
-     "dances": 1,
-     "from": "breaking",
-     "lesson": "0dB7JjpBMtI"
-    },
-    {
-     "text": "Open up the chest",
-     "dances": 1,
-     "from": "soca",
-     "lesson": "fSxbYZMleNw"
-    }
-   ],
-   "goes_wrong": [
-    {
-     "text": "losing chest posture when bending knees",
-     "dances": 1,
-     "from": "cuban-rumba",
-     "lesson": "2FESL7iePec"
-    },
-    {
-     "text": "Chest gets lifted during shoulder rolls",
-     "dances": 1,
-     "from": "belly-dance",
-     "lesson": "6ur6ge5fvk0"
-    },
-    {
-     "text": "Moving shoulders during chest glides",
-     "dances": 1,
-     "from": "belly-dance",
-     "lesson": "6ur6ge5fvk0"
-    },
-    {
-     "text": "Moving shoulders or hips during chest lifts",
-     "dances": 1,
-     "from": "belly-dance",
-     "lesson": "6ur6ge5fvk0"
-    },
-    {
-     "text": "not moving the chest",
-     "dances": 1,
-     "from": "dougie",
-     "lesson": "Gw_3dGCARGY"
-    },
-    {
-     "text": "Hips or chest sticking out",
-     "dances": 1,
-     "from": "ganggangsullae",
-     "lesson": "8Fbmr0gepw0"
-    },
-    {
-     "text": "Not keeping the chest facing forward.",
-     "dances": 1,
-     "from": "classical-persian-dance",
-     "lesson": "eTv6rdfh3ng"
-    },
-    {
-     "text": "Spreading out chest or shoulders too much",
-     "dances": 1,
-     "from": "ganggangsullae",
-     "lesson": "8Fbmr0gepw0"
-    }
-   ],
-   "pictures": [
-    {
-     "text": "Everything is an extension of the chest",
-     "dances": 1,
-     "from": "semba",
-     "lesson": "Ar-1m55XsyQ"
-    },
-    {
-     "text": "Pull a blanket over your chest",
-     "dances": 1,
-     "from": "hip-hop-dance",
-     "lesson": "Kd-Va1m4s1E"
-    },
-    {
-     "text": "Keep your back straight and chest up while squatting.",
-     "dances": 1,
-     "from": "dabke",
-     "lesson": "DzEeQdo9h_Y"
-    },
-    {
-     "text": "pop your chest",
-     "dances": 1,
-     "from": "tommy-the-clown",
-     "lesson": "ZapIC367dvs"
-    }
-   ],
-   "care": [
-    {
-     "text": "bent knees and hinging forward at the hip so you don't lose your chest",
-     "dances": 1,
-     "from": "cuban-rumba",
-     "lesson": "2FESL7iePec"
-    },
-    {
-     "text": "Keep your back straight and chest up while squatting to maintain balance.",
-     "dances": 1,
-     "from": "dabke",
-     "lesson": "DzEeQdo9h_Y"
-    }
-   ]
-  },
-  "down": {
-   "dances": 10,
-   "steps": [
-    {
-     "dance": "treble-reel",
-     "name": "Treble reel",
-     "step": "treble hop toe heel down",
-     "counts": "1-2-3-4-5-6-7",
-     "lesson": "UP8ZTDLfirc"
-    },
-    {
-     "dance": "landler",
-     "name": "Landler",
-     "step": "Step 2: Down, step, hop",
-     "counts": "down-step-hop",
-     "lesson": "YnRqNmuaa_s"
-    },
-    {
-     "dance": "hip-hop-dance",
-     "name": "Hip-Hop Dance",
-     "step": "Roll down",
-     "counts": "7-8",
-     "lesson": "Kd-Va1m4s1E"
-    },
     {
      "dance": "azonto-ghana",
      "name": "Azonto",
@@ -9110,110 +9107,131 @@
      "lesson": "PaFsc5wH3Kw"
     },
     {
-     "dance": "sipi-tau",
-     "name": "Sipi Tau",
-     "step": "Point and bring down",
-     "counts": "4",
-     "lesson": "PNEntsH08Mg"
+     "dance": "robot",
+     "name": "robot",
+     "step": "Foot Pivot",
+     "counts": "7-8",
+     "lesson": "A5W6d-ocn1I"
     },
     {
-     "dance": "blues-dancing",
-     "name": "Blues dancing",
-     "step": "Down pulse",
+     "dance": "lezim",
+     "name": "Lezim",
+     "step": "Front Foot",
+     "counts": "1-2-3-4-5-6-7-8",
+     "lesson": "8JEAKIb4XUg"
+    },
+    {
+     "dance": "kuduro-angola",
+     "name": "Kuduro",
+     "step": "Right foot cross and open steps",
      "counts": "1-2-3-4",
-     "lesson": "pnRIZPhJ138"
+     "lesson": "KfMDxy5BWdg"
     },
     {
-     "dance": "khaleegy",
-     "name": "Khaleegy",
-     "step": "Hip up and down",
+     "dance": "syrtos",
+     "name": "Syrtos",
+     "step": "Left foot vima",
      "counts": "1-2-3",
-     "lesson": "lD7DBBBZ8jM"
+     "lesson": "0oh04-5BXOI"
     },
     {
-     "dance": "tranky-doo",
-     "name": "Tranky Doo",
-     "step": "Shuffle Forward Low Downs",
-     "counts": "8 counts",
-     "lesson": "JhPMSzEuebM"
+     "dance": "zeibekiko",
+     "name": "Zeibekiko",
+     "step": "Cross step starting with left foot",
+     "counts": "1-2-3-4-5-6-7-8-9",
+     "lesson": "phzD_CBCzmQ"
     },
     {
-     "dance": "sammi",
-     "name": "Sammi",
-     "step": "Arms down",
-     "counts": "4-5-6",
-     "lesson": "Gd7c4T3Fj30"
+     "dance": "uzundara",
+     "name": "Uzundara",
+     "step": "Foot exercise",
+     "counts": "1-2-3-4",
+     "lesson": "C2qgSPolxes"
     },
     {
-     "dance": "twist",
-     "name": "Twist",
-     "step": "Twist Up & Down",
+     "dance": "chari-dance",
+     "name": "Chari Dance",
+     "step": "Chari basic arm and foot movement",
      "counts": null,
-     "lesson": "XGGm3QK0OWQ"
+     "lesson": "wMrNcQoqHak"
+    },
+    {
+     "dance": "csardas",
+     "name": "Csardas",
+     "step": "Cross-foot travel",
+     "counts": null,
+     "lesson": "fvb64DBgLwE"
+    },
+    {
+     "dance": "montea",
+     "name": "Montea",
+     "step": "foot shuffling",
+     "counts": null,
+     "lesson": "zvUlt-Z4Ft0"
     }
    ],
    "teachers_say": [
     {
-     "text": "up down",
+     "text": "Right foot, left foot, right foot",
      "dances": 2,
-     "from": "crip-walk",
-     "lesson": "nL8g1yUgmO8"
+     "from": "yarkhushta",
+     "lesson": "cZg93ZLGbAY"
     },
     {
-     "text": "go down",
-     "dances": 2,
-     "from": "baladi",
-     "lesson": "RjtdYTHWDlo"
-    },
-    {
-     "text": "slow down",
-     "dances": 2,
-     "from": "go-go-dancing",
-     "lesson": "79DcpO0_4-U"
-    },
-    {
-     "text": "down and up",
-     "dances": 2,
-     "from": "jacking",
-     "lesson": "_6ksBUSzQLE"
-    },
-    {
-     "text": "Drop your shoulders down",
-     "dances": 1,
-     "from": "contemporary-dance",
-     "lesson": "uFojmxW_5Dw"
-    },
-    {
-     "text": "press down with your palms",
-     "dances": 1,
-     "from": "contemporary-dance",
-     "lesson": "Ka6EJtQEiVk"
-    },
-    {
-     "text": "shoulders down",
-     "dances": 1,
-     "from": "ballet",
-     "lesson": "FYSHg3SajIY"
-    },
-    {
-     "text": "Slow it down",
+     "text": "Brush the foot",
      "dances": 1,
      "from": "jazz-dance",
-     "lesson": "KmVMInvINt4"
+     "lesson": "dX7Tz_VBfK0"
+    },
+    {
+     "text": "lady starts with left foot back",
+     "dances": 1,
+     "from": "international-standard-waltz",
+     "lesson": "9S0444vc8I8"
+    },
+    {
+     "text": "man starts with right foot forward",
+     "dances": 1,
+     "from": "international-standard-waltz",
+     "lesson": "9S0444vc8I8"
+    },
+    {
+     "text": "Push off your back foot",
+     "dances": 1,
+     "from": "irish-dance",
+     "lesson": "jPepekmtZss"
+    },
+    {
+     "text": "Right foot point",
+     "dances": 1,
+     "from": "irish-dance",
+     "lesson": "jPepekmtZss"
+    },
+    {
+     "text": "Weight on the left foot",
+     "dances": 1,
+     "from": "cha-cha-cha-dance",
+     "lesson": "O5_s1OUizfQ"
+    },
+    {
+     "text": "weight on the ball of your foot",
+     "dances": 1,
+     "from": "kizomba",
+     "lesson": "MCaKDMMf-Cw"
     }
    ],
    "goes_wrong": [
     {
-     "text": "Looking down at feet",
+     "text": "Incorrect foot placement",
      "dances": 2,
-     "from": "salsa",
-     "lesson": "jpIJMKjxkQ0"
+     "from": "jarabe-tapatio",
+     "lesson": "VfxKafFipa8"
     },
     {
-     "text": "Putting legs flat down on the ground instead of staying on toes",
+     "text": "Just tapping instead of putting weight into the foot",
      "dances": 1,
-     "from": "hip-hop",
-     "lesson": "ujREEgxEP7g"
+     "from": "salsa",
+     "lesson": "C4MAFLeWY7c"
     },
     {
      "text": "letting the heel drop down instead of staying up on the ball of the foot in the back",
@@ -9222,80 +9240,80 @@
      "lesson": "cPexT93vhK4"
     },
     {
-     "text": "Leaning down on partner's arm",
+     "text": "Not relaxing the upper body or back foot during Cumbia and Merengue",
      "dances": 1,
-     "from": "two-step",
-     "lesson": "yy4buT2AYvk"
+     "from": "latin-dance",
+     "lesson": "e5rW7qjd3BY"
     },
     {
-     "text": "Tripping yourself over when bringing the leg down",
+     "text": "Dropping the heel instead of staying on the top of the foot",
      "dances": 1,
-     "from": "irish-dance",
-     "lesson": "jPepekmtZss"
+     "from": "hornpipe-britain",
+     "lesson": "5MPo8IE7Nyg"
     },
     {
-     "text": "Picking up the foot and stopping it down during the 'Appel' instead of a full, grounded step.",
+     "text": "No limp fish (letting the foot go limp during treble)",
      "dances": 1,
-     "from": "paso-doble",
-     "lesson": "nN52QECLr2Q"
+     "from": "hornpipe-britain",
+     "lesson": "5MPo8IE7Nyg"
     },
     {
-     "text": "Slams foot down with the entire foot, which can hurt the shin",
+     "text": "sickling the foot",
      "dances": 1,
-     "from": "bhangra",
-     "lesson": "uZW5Sfk_MZE"
+     "from": "jig",
+     "lesson": "3N2RsCuzFPg"
     },
     {
-     "text": "just going up and down on the toe instead of hopping",
+     "text": "Lifting up feet on counts instead of transferring weight on the ball of the foot",
      "dances": 1,
-     "from": "pentozali",
-     "lesson": "SUNQ1aWYKkI"
+     "from": "salsa",
+     "lesson": "aVtWSZOttC0"
     }
    ],
    "pictures": [
     {
-     "text": "slide down that rhythm",
+     "text": "The shoe is part of your foot",
      "dances": 1,
-     "from": "treble-reel",
-     "lesson": "UP8ZTDLfirc"
+     "from": "pointe-technique",
+     "lesson": "GWGPOHZazgY"
     },
     {
-     "text": "Dive down, roll through the spine",
+     "text": "Elevator ride front foot",
      "dances": 1,
-     "from": "tribal-fusion-belly-dance",
-     "lesson": "kmmW6cThRdo"
+     "from": "hornpipe-britain",
+     "lesson": "5MPo8IE7Nyg"
     },
     {
-     "text": "Pulling a bra strap in the back down",
+     "text": "pulling the rug out from under the other foot",
      "dances": 1,
-     "from": "solea",
-     "lesson": "LQcX7FgRvyM"
+     "from": "pachanga",
+     "lesson": "zycZkE64EO8"
     },
     {
-     "text": "up and down",
+     "text": "the foot goes back",
      "dances": 1,
-     "from": "international-standard-waltz",
-     "lesson": "NBKTN6c_MEQ"
+     "from": "pentozali",
+     "lesson": "SUNQ1aWYKkI"
     },
     {
-     "text": "gravity pull you down",
+     "text": "the foot goes forward",
      "dances": 1,
-     "from": "jazz-dance",
-     "lesson": "NnWVlVfrBeY"
+     "from": "pentozali",
+     "lesson": "SUNQ1aWYKkI"
     },
     {
-     "text": "Melt down",
+     "text": "Basically draw an arch with your foot",
      "dances": 1,
-     "from": "lyrical-dance",
-     "lesson": "VcOWz5fnZ-Y"
+     "from": "capoeira",
+     "lesson": "SYCkpOTcONY"
     }
    ],
    "care": [
     {
-     "text": "bend down a little bit",
+     "text": "keep weight evenly distributed on the foot",
      "dances": 1,
-     "from": "etighi",
-     "lesson": "rjHUO-GvWJE"
+     "from": "ballet",
+     "lesson": "FD6bB3Mz7q0"
     },
     {
      "text": "Do not slam your whole foot down to avoid injury",
@@ -9304,16 +9322,16 @@
      "lesson": "uZW5Sfk_MZE"
     },
     {
-     "text": "keep elbows down to prevent accidents from happening",
+     "text": "avoid crossing the foot",
      "dances": 1,
-     "from": "merengue",
-     "lesson": "daaHi0jtHlw"
+     "from": "currulao",
+     "lesson": "RSvawKDFCsI"
     },
     {
-     "text": "Keep your back straight and bent down",
+     "text": "if that hurts or if you have balance issues feel free to land on your full flat foot",
      "dances": 1,
-     "from": "fa-ataupati",
-     "lesson": "44SQSjciofc"
+     "from": "clog-dance",
+     "lesson": "LkoxEk3mm1U"
     }
    ]
   },
@@ -9566,6 +9584,13 @@
      "lesson": "sufzux6dIyQ"
     },
     {
+     "dance": "hit-dem-folks",
+     "name": "Hit Dem Folks",
+     "step": "Tree pose leg lift",
+     "counts": null,
+     "lesson": "t3fUNVIUotQ"
+    },
+    {
      "dance": "malipenga",
      "name": "Malipenga",
      "step": "Leg lift",
@@ -9592,13 +9617,6 @@
      "step": "Knee lift and strike",
      "counts": "chant-based",
      "lesson": "ReDVK4yUW7g"
-    },
-    {
-     "dance": "hit-dem-folks",
-     "name": "Hit Dem Folks",
-     "step": "Tree pose leg lift",
-     "counts": null,
-     "lesson": "t3fUNVIUotQ"
     },
     {
      "dance": "twist",
@@ -9922,6 +9940,20 @@
      "lesson": "d5wvG8NdQ60"
     },
     {
+     "dance": "flamenco",
+     "name": "Flamenco",
+     "step": "Movimiento de manos",
+     "counts": null,
+     "lesson": "C5VlzU07Pis"
+    },
+    {
+     "dance": "garrotin",
+     "name": "Garrotín",
+     "step": "Movimiento del sombrero",
+     "counts": "1-2",
+     "lesson": "ZyLn7x4Le1M"
+    },
+    {
      "dance": "candombe",
      "name": "Candombe",
      "step": "Movimiento base / Estribillo",
@@ -9962,20 +9994,6 @@
      "step": "Movimiento de brazos",
      "counts": null,
      "lesson": "KIrDZDbNhSk"
-    },
-    {
-     "dance": "flamenco",
-     "name": "Flamenco",
-     "step": "Movimiento de manos",
-     "counts": null,
-     "lesson": "C5VlzU07Pis"
-    },
-    {
-     "dance": "garrotin",
-     "name": "Garrotín",
-     "step": "Movimiento del sombrero",
-     "counts": "1-2",
-     "lesson": "ZyLn7x4Le1M"
     }
    ],
    "teachers_say": [
@@ -10079,6 +10097,13 @@
      "lesson": "hCYSITp-qhg"
     },
     {
+     "dance": "huayno",
+     "name": "Huayno",
+     "step": "Zapateo triple",
+     "counts": "1-2-3-4-5-hey",
+     "lesson": "VoK47l1UUzM"
+    },
+    {
      "dance": "chilena-mexico",
      "name": "Chilena",
      "step": "Triple al aire con gancho",
@@ -10091,13 +10116,6 @@
      "step": "triple step",
      "counts": "1-2-3",
      "lesson": "o2Rl4Z_kyAo"
-    },
-    {
-     "dance": "huayno",
-     "name": "Huayno",
-     "step": "Zapateo triple",
-     "counts": "1-2-3-4-5-hey",
-     "lesson": "VoK47l1UUzM"
     },
     {
      "dance": "tarantella",
@@ -10472,235 +10490,211 @@
     }
    ]
   },
-  "foot": {
+  "chest": {
    "dances": 9,
    "steps": [
     {
-     "dance": "azonto-ghana",
-     "name": "Azonto",
-     "step": "Azonto Foot + Up and Down",
-     "counts": "uncounted",
-     "lesson": "PaFsc5wH3Kw"
+     "dance": "reggaeton",
+     "name": "Reggaeton",
+     "step": "Back to Chest Position Move",
+     "counts": "1-2-3 and 4 and 5-6-7 and 8",
+     "lesson": "D4_0HZ0UnGg"
     },
     {
-     "dance": "robot",
-     "name": "robot",
-     "step": "Foot Pivot",
-     "counts": "7-8",
-     "lesson": "A5W6d-ocn1I"
-    },
-    {
-     "dance": "lezim",
-     "name": "Lezim",
-     "step": "Front Foot",
-     "counts": "1-2-3-4-5-6-7-8",
-     "lesson": "8JEAKIb4XUg"
-    },
-    {
-     "dance": "kuduro-angola",
-     "name": "Kuduro",
-     "step": "Right foot cross and open steps",
-     "counts": "1-2-3-4",
-     "lesson": "KfMDxy5BWdg"
-    },
-    {
-     "dance": "zeibekiko",
-     "name": "Zeibekiko",
-     "step": "Cross step starting with left foot",
-     "counts": "1-2-3-4-5-6-7-8-9",
-     "lesson": "phzD_CBCzmQ"
-    },
-    {
-     "dance": "uzundara",
-     "name": "Uzundara",
-     "step": "Foot exercise",
-     "counts": "1-2-3-4",
-     "lesson": "C2qgSPolxes"
-    },
-    {
-     "dance": "chari-dance",
-     "name": "Chari Dance",
-     "step": "Chari basic arm and foot movement",
+     "dance": "tribal-fusion-belly-dance",
+     "name": "Tribal Fusion Belly Dance",
+     "step": "torso/chest undulations",
      "counts": null,
-     "lesson": "wMrNcQoqHak"
+     "lesson": "wMxEO5_262E"
     },
     {
-     "dance": "csardas",
-     "name": "Csardas",
-     "step": "Cross-foot travel",
-     "counts": null,
-     "lesson": "fvb64DBgLwE"
+     "dance": "belly-dance",
+     "name": "Belly dance",
+     "step": "Chest Circles",
+     "counts": "side-up-side-down",
+     "lesson": "6ur6ge5fvk0"
     },
     {
-     "dance": "montea",
-     "name": "Montea",
-     "step": "foot shuffling",
+     "dance": "sipi-tau",
+     "name": "Sipi Tau",
+     "step": "Punch and hit chest",
+     "counts": "5",
+     "lesson": "PNEntsH08Mg"
+    },
+    {
+     "dance": "dancehall",
+     "name": "Dancehall",
+     "step": "Chest Roll",
+     "counts": "8 counts",
+     "lesson": "OnSeQLJVPYQ"
+    },
+    {
+     "dance": "stiletto-dance",
+     "name": "Stiletto dance",
+     "step": "Chest and back squeeze",
+     "counts": "1-2-double",
+     "lesson": "Ju1YfemWj4s"
+    },
+    {
+     "dance": "buyo",
+     "name": "Buyo (Nihon Buyo)",
+     "step": "Chest open and chin tuck",
      "counts": null,
-     "lesson": "zvUlt-Z4Ft0"
+     "lesson": "lgSQeK1BRBo"
+    },
+    {
+     "dance": "hit-dem-folks",
+     "name": "Hit Dem Folks",
+     "step": "Chest/body hit",
+     "counts": null,
+     "lesson": "t3fUNVIUotQ"
+    },
+    {
+     "dance": "saman-aceh-indonesia",
+     "name": "Saman Dance",
+     "step": "Chest and floor percussions",
+     "counts": "left-right",
+     "lesson": "3TzcjV8rGjY"
     }
    ],
    "teachers_say": [
     {
-     "text": "Right foot, left foot, right foot",
-     "dances": 2,
-     "from": "polka",
-     "lesson": "fYm-N2qiV_Q"
+     "text": "thread hand to chest",
+     "dances": 1,
+     "from": "contemporary-dance",
+     "lesson": "H-QVJpZn8bw"
     },
     {
-     "text": "Brush the foot",
+     "text": "Shake them, do it, shake the chest",
      "dances": 1,
-     "from": "jazz-dance",
-     "lesson": "dX7Tz_VBfK0"
+     "from": "bollywood",
+     "lesson": "YqEaEz2yUhg"
     },
     {
-     "text": "lady starts with left foot back",
+     "text": "Chest lifted, lower abs in",
      "dances": 1,
-     "from": "international-standard-waltz",
-     "lesson": "9S0444vc8I8"
+     "from": "belly-dance",
+     "lesson": "EnA1R25vK_4"
     },
     {
-     "text": "man starts with right foot forward",
+     "text": "pull your knees to your chest",
      "dances": 1,
-     "from": "international-standard-waltz",
-     "lesson": "9S0444vc8I8"
+     "from": "breaking-usa",
+     "lesson": "izg50nID8as"
     },
     {
-     "text": "Push off your back foot",
+     "text": "bringing my knees to chest",
      "dances": 1,
-     "from": "irish-dance",
-     "lesson": "jPepekmtZss"
+     "from": "aerial-dance",
+     "lesson": "QPL0pohBeUo"
     },
     {
-     "text": "Right foot point",
+     "text": "Lift the chest",
      "dances": 1,
-     "from": "irish-dance",
-     "lesson": "jPepekmtZss"
+     "from": "raqs-sharqi-egypt",
+     "lesson": "m-_LShBDrzQ"
     },
     {
-     "text": "Weight on the left foot",
+     "text": "Bring your knees to your chest",
      "dances": 1,
-     "from": "cha-cha-cha-dance",
-     "lesson": "O5_s1OUizfQ"
+     "from": "breaking",
+     "lesson": "0dB7JjpBMtI"
     },
     {
-     "text": "Big circle round with the right foot",
+     "text": "Open up the chest",
      "dances": 1,
-     "from": "modern-dance",
-     "lesson": "0BmoHso6eq0"
+     "from": "soca",
+     "lesson": "fSxbYZMleNw"
     }
    ],
    "goes_wrong": [
     {
-     "text": "Incorrect foot placement",
-     "dances": 2,
-     "from": "jarabe-tapatio",
-     "lesson": "VfxKafFipa8"
+     "text": "losing chest posture when bending knees",
+     "dances": 1,
+     "from": "cuban-rumba",
+     "lesson": "2FESL7iePec"
     },
     {
-     "text": "Just tapping instead of putting weight into the foot",
+     "text": "Chest gets lifted during shoulder rolls",
      "dances": 1,
-     "from": "salsa",
-     "lesson": "C4MAFLeWY7c"
+     "from": "belly-dance",
+     "lesson": "6ur6ge5fvk0"
     },
     {
-     "text": "letting the heel drop down instead of staying up on the ball of the foot in the back",
+     "text": "Moving shoulders during chest glides",
      "dances": 1,
-     "from": "samba",
-     "lesson": "cPexT93vhK4"
+     "from": "belly-dance",
+     "lesson": "6ur6ge5fvk0"
     },
     {
-     "text": "Not relaxing the upper body or back foot during Cumbia and Merengue",
+     "text": "Moving shoulders or hips during chest lifts",
      "dances": 1,
-     "from": "latin-dance",
-     "lesson": "e5rW7qjd3BY"
+     "from": "belly-dance",
+     "lesson": "6ur6ge5fvk0"
     },
     {
-     "text": "Dropping the heel instead of staying on the top of the foot",
+     "text": "not moving the chest",
      "dances": 1,
-     "from": "hornpipe-britain",
-     "lesson": "5MPo8IE7Nyg"
+     "from": "dougie",
+     "lesson": "Gw_3dGCARGY"
     },
     {
-     "text": "No limp fish (letting the foot go limp during treble)",
+     "text": "Hips or chest sticking out",
      "dances": 1,
-     "from": "hornpipe-britain",
-     "lesson": "5MPo8IE7Nyg"
+     "from": "ganggangsullae",
+     "lesson": "8Fbmr0gepw0"
     },
     {
-     "text": "sickling the foot",
+     "text": "Spreading out chest or shoulders too much",
      "dances": 1,
-     "from": "jig",
-     "lesson": "3N2RsCuzFPg"
+     "from": "ganggangsullae",
+     "lesson": "8Fbmr0gepw0"
     },
     {
-     "text": "Lifting up feet on counts instead of transferring weight on the ball of the foot",
+     "text": "Not keeping the chest facing forward.",
      "dances": 1,
-     "from": "salsa",
-     "lesson": "aVtWSZOttC0"
+     "from": "classical-persian-dance",
+     "lesson": "eTv6rdfh3ng"
     }
    ],
    "pictures": [
     {
-     "text": "The shoe is part of your foot",
+     "text": "Everything is an extension of the chest",
      "dances": 1,
-     "from": "pointe-technique",
-     "lesson": "GWGPOHZazgY"
+     "from": "semba",
+     "lesson": "Ar-1m55XsyQ"
     },
     {
-     "text": "Elevator ride front foot",
+     "text": "Pull a blanket over your chest",
      "dances": 1,
-     "from": "hornpipe-britain",
-     "lesson": "5MPo8IE7Nyg"
+     "from": "hip-hop-dance",
+     "lesson": "Kd-Va1m4s1E"
     },
     {
-     "text": "pulling the rug out from under the other foot",
+     "text": "Keep your back straight and chest up while squatting.",
      "dances": 1,
-     "from": "pachanga",
-     "lesson": "zycZkE64EO8"
+     "from": "dabke",
+     "lesson": "DzEeQdo9h_Y"
     },
     {
-     "text": "the foot goes back",
+     "text": "pop your chest",
      "dances": 1,
-     "from": "pentozali",
-     "lesson": "SUNQ1aWYKkI"
-    },
-    {
-     "text": "the foot goes forward",
-     "dances": 1,
-     "from": "pentozali",
-     "lesson": "SUNQ1aWYKkI"
-    },
-    {
-     "text": "dangle foot in the air",
-     "dances": 1,
-     "from": "allemande-germany",
-     "lesson": "yRGNV2LhESg"
+     "from": "tommy-the-clown",
+     "lesson": "ZapIC367dvs"
     }
    ],
    "care": [
     {
-     "text": "keep weight evenly distributed on the foot",
+     "text": "bent knees and hinging forward at the hip so you don't lose your chest",
      "dances": 1,
-     "from": "ballet",
-     "lesson": "FD6bB3Mz7q0"
+     "from": "cuban-rumba",
+     "lesson": "2FESL7iePec"
     },
     {
-     "text": "Do not slam your whole foot down to avoid injury",
+     "text": "Keep your back straight and chest up while squatting to maintain balance.",
      "dances": 1,
-     "from": "bhangra",
-     "lesson": "uZW5Sfk_MZE"
-    },
-    {
-     "text": "Advice to plant the foot firmly when pivoting to avoid slipping",
-     "dances": 1,
-     "from": "grass-dance",
-     "lesson": "5F90nsHSqUs"
-    },
-    {
-     "text": "avoid crossing the foot",
-     "dances": 1,
-     "from": "currulao",
-     "lesson": "RSvawKDFCsI"
+     "from": "dabke",
+     "lesson": "DzEeQdo9h_Y"
     }
    ]
   },
@@ -10805,12 +10799,110 @@
    ],
    "goes_wrong": [],
    "pictures": [],
+   "care": []
+  },
+  "plie": {
+   "dances": 9,
+   "steps": [
+    {
+     "dance": "jazz-dance",
+     "name": "Jazz dance",
+     "step": "Plie",
+     "counts": "1-2-3-4",
+     "lesson": "KmVMInvINt4"
+    },
+    {
+     "dance": "ballet",
+     "name": "Ballet",
+     "step": "Plié",
+     "counts": "1-2-3-4",
+     "lesson": "Uy67yin1ylI"
+    },
+    {
+     "dance": "contemporary-dance",
+     "name": "Contemporary dance",
+     "step": "plie frame",
+     "counts": "2",
+     "lesson": "H-QVJpZn8bw"
+    },
+    {
+     "dance": "pointe-technique",
+     "name": "Pointe technique",
+     "step": "Plié Relevé",
+     "counts": "1-4",
+     "lesson": "GWGPOHZazgY"
+    },
+    {
+     "dance": "raqs-sharqi-egypt",
+     "name": "Raqs Sharqi",
+     "step": "Plié with Pelvic Rock",
+     "counts": "4 counts",
+     "lesson": "m-_LShBDrzQ"
+    },
+    {
+     "dance": "belly-dance",
+     "name": "Belly dance",
+     "step": "Plie Stretch Warmup",
+     "counts": null,
+     "lesson": "zZ-LJxf3reI"
+    },
+    {
+     "dance": "grand-pas",
+     "name": "Grand pas",
+     "step": "demi-plie",
+     "counts": "5-6-7-8",
+     "lesson": "XVJCB0wOZ1s"
+    },
+    {
+     "dance": "classical-ballet",
+     "name": "Classical Ballet",
+     "step": "grand plié",
+     "counts": null,
+     "lesson": "CEeKwg91lVc"
+    },
+    {
+     "dance": "acharuli",
+     "name": "Acharuli",
+     "step": "Backward step with demi-plié",
+     "counts": "1-8",
+     "lesson": "xkTsRZ67xdw"
+    }
+   ],
+   "teachers_say": [
+    {
+     "text": "make the plie",
+     "dances": 1,
+     "from": "tribal-fusion-belly-dance",
+     "lesson": "wMxEO5_262E"
+    }
+   ],
+   "goes_wrong": [
+    {
+     "text": "Leaning forward or back during a plié",
+     "dances": 1,
+     "from": "fouette",
+     "lesson": "Rq0ovsiB4MQ"
+    },
+    {
+     "text": "weight not centered during plié",
+     "dances": 1,
+     "from": "ballet",
+     "lesson": "FYSHg3SajIY"
+    },
+    {
+     "text": "Collapsing forward during plié",
+     "dances": 1,
+     "from": "raqs-sharqi-egypt",
+     "lesson": "m-_LShBDrzQ"
+    }
+   ],
+   "pictures": [],
    "care": [
     {
-     "text": "Advice to plant the foot firmly when pivoting to avoid slipping",
+     "text": "Make sure your knee is directly over your toe when you plié.",
      "dances": 1,
-     "from": "grass-dance",
-     "lesson": "5F90nsHSqUs"
+     "from": "fouette",
+     "lesson": "Rq0ovsiB4MQ"
     }
    ]
   },
@@ -10867,18 +10959,18 @@
      "lesson": "xIz_gN8-Jv0"
     },
     {
-     "dance": "csardas",
-     "name": "Csardas",
-     "step": "Dramatic Poses",
-     "counts": null,
-     "lesson": "fvb64DBgLwE"
-    },
-    {
      "dance": "hit-dem-folks",
      "name": "Hit Dem Folks",
      "step": "Tree pose leg lift",
      "counts": null,
      "lesson": "t3fUNVIUotQ"
+    },
+    {
+     "dance": "csardas",
+     "name": "Csardas",
+     "step": "Dramatic Poses",
+     "counts": null,
+     "lesson": "fvb64DBgLwE"
     }
    ],
    "teachers_say": [
@@ -11242,6 +11334,13 @@
    "dances": 9,
    "steps": [
     {
+     "dance": "huayno",
+     "name": "Huayno",
+     "step": "Zapateo básico",
+     "counts": "1-2",
+     "lesson": "VoK47l1UUzM"
+    },
+    {
      "dance": "chacarera",
      "name": "Chacarera",
      "step": "Zapateo y zarandeo",
@@ -11268,13 +11367,6 @@
      "step": "Zapateo",
      "counts": "1-2-3",
      "lesson": "2i37-yC1d3s"
-    },
-    {
-     "dance": "huayno",
-     "name": "Huayno",
-     "step": "Zapateo básico",
-     "counts": "1-2",
-     "lesson": "VoK47l1UUzM"
     },
     {
      "dance": "joropo",
@@ -11496,6 +11588,13 @@
      "lesson": "jlY_nxpQJIQ"
     },
     {
+     "dance": "watch-me-whip-nae-nae",
+     "name": "Watch Me (Whip/Nae Nae)",
+     "step": "Break your Legs",
+     "counts": null,
+     "lesson": "fI8PDrrTU4M"
+    },
+    {
      "dance": "ceroc",
      "name": "Ceroc",
      "step": "Man Break-through",
@@ -11508,13 +11607,6 @@
      "step": "Break Step",
      "counts": "8-1-2-3-4-5-6-7-8",
      "lesson": "tfYE7kBQMbI"
-    },
-    {
-     "dance": "watch-me-whip-nae-nae",
-     "name": "Watch Me (Whip/Nae Nae)",
-     "step": "Break your Legs",
-     "counts": null,
-     "lesson": "fI8PDrrTU4M"
     }
    ],
    "teachers_say": [
@@ -11525,16 +11617,16 @@
      "lesson": "jlY_nxpQJIQ"
     },
     {
-     "text": "Break step",
-     "dances": 1,
-     "from": "tranky-doo",
-     "lesson": "tfYE7kBQMbI"
-    },
-    {
      "text": "Break your legs",
      "dances": 1,
      "from": "watch-me-whip-nae-nae",
      "lesson": "fI8PDrrTU4M"
+    },
+    {
+     "text": "Break step",
+     "dances": 1,
+     "from": "tranky-doo",
+     "lesson": "tfYE7kBQMbI"
     }
    ],
    "goes_wrong": [
@@ -11578,12 +11670,6 @@
     }
    ],
    "care": [
-    {
-     "text": "take breaks as needed",
-     "dances": 1,
-     "from": "ura",
-     "lesson": "3FX0PqatzDk"
-    },
     {
      "text": "If at any time in this workout, in this dance, you need to grab some water, take a break, do that, then come right back and join me",
      "dances": 1,
@@ -11680,12 +11766,6 @@
    ],
    "goes_wrong": [
     {
-     "text": "holding the fan incorrectly",
-     "dances": 1,
-     "from": "kipas-pakarena",
-     "lesson": "45OOMh3MaMc"
-    },
-    {
      "text": "Not keeping the face of the fan to the front",
      "dances": 1,
      "from": "buchaechum-korea",
@@ -11696,6 +11776,12 @@
      "dances": 1,
      "from": "buchaechum-korea",
      "lesson": "pG-Ehiala80"
+    },
+    {
+     "text": "holding the fan incorrectly",
+     "dances": 1,
+     "from": "kipas-pakarena",
+     "lesson": "45OOMh3MaMc"
     }
    ],
    "pictures": [
@@ -11815,104 +11901,6 @@
    "goes_wrong": [],
    "pictures": [],
    "care": []
-  },
-  "plie": {
-   "dances": 8,
-   "steps": [
-    {
-     "dance": "jazz-dance",
-     "name": "Jazz dance",
-     "step": "Plie",
-     "counts": "1-2-3-4",
-     "lesson": "KmVMInvINt4"
-    },
-    {
-     "dance": "ballet",
-     "name": "Ballet",
-     "step": "Plié",
-     "counts": "1-2-3-4",
-     "lesson": "Uy67yin1ylI"
-    },
-    {
-     "dance": "contemporary-dance",
-     "name": "Contemporary dance",
-     "step": "plie frame",
-     "counts": "2",
-     "lesson": "H-QVJpZn8bw"
-    },
-    {
-     "dance": "pointe-technique",
-     "name": "Pointe technique",
-     "step": "Plié Relevé",
-     "counts": "1-4",
-     "lesson": "GWGPOHZazgY"
-    },
-    {
-     "dance": "raqs-sharqi-egypt",
-     "name": "Raqs Sharqi",
-     "step": "Plié with Pelvic Rock",
-     "counts": "4 counts",
-     "lesson": "m-_LShBDrzQ"
-    },
-    {
-     "dance": "belly-dance",
-     "name": "Belly dance",
-     "step": "Plie Stretch Warmup",
-     "counts": null,
-     "lesson": "zZ-LJxf3reI"
-    },
-    {
-     "dance": "grand-pas",
-     "name": "Grand pas",
-     "step": "demi-plie",
-     "counts": "5-6-7-8",
-     "lesson": "XVJCB0wOZ1s"
-    },
-    {
-     "dance": "classical-ballet",
-     "name": "Classical Ballet",
-     "step": "grand plié",
-     "counts": null,
-     "lesson": "CEeKwg91lVc"
-    }
-   ],
-   "teachers_say": [
-    {
-     "text": "make the plie",
-     "dances": 1,
-     "from": "tribal-fusion-belly-dance",
-     "lesson": "wMxEO5_262E"
-    }
-   ],
-   "goes_wrong": [
-    {
-     "text": "Leaning forward or back during a plié",
-     "dances": 1,
-     "from": "fouette",
-     "lesson": "Rq0ovsiB4MQ"
-    },
-    {
-     "text": "weight not centered during plié",
-     "dances": 1,
-     "from": "ballet",
-     "lesson": "FYSHg3SajIY"
-    },
-    {
-     "text": "Collapsing forward during plié",
-     "dances": 1,
-     "from": "raqs-sharqi-egypt",
-     "lesson": "m-_LShBDrzQ"
-    }
-   ],
-   "pictures": [],
-   "care": [
-    {
-     "text": "Make sure your knee is directly over your toe when you plié.",
-     "dances": 1,
-     "from": "fouette",
-     "lesson": "Rq0ovsiB4MQ"
-    }
-   ]
   },
   "swing": {
    "dances": 8,
@@ -12072,6 +12060,13 @@
      "lesson": "362T3sE2-qk"
     },
     {
+     "dance": "ganggangsullae",
+     "name": "Ganggangsullae",
+     "step": "Waist Wrapping",
+     "counts": "1-2-3-4",
+     "lesson": "8Fbmr0gepw0"
+    },
+    {
      "dance": "kuduro-angola",
      "name": "Kuduro",
      "step": "Waist roll with hands behind head",
@@ -12098,13 +12093,6 @@
      "step": "waist movement",
      "counts": "1-and-2",
      "lesson": "0Kj3wWKjMSQ"
-    },
-    {
-     "dance": "ganggangsullae",
-     "name": "Ganggangsullae",
-     "step": "Waist Wrapping",
-     "counts": "1-2-3-4",
-     "lesson": "8Fbmr0gepw0"
     },
     {
      "dance": "borborbor",
@@ -12238,6 +12226,176 @@
     }
    ]
   },
+  "backward": {
+   "dances": 7,
+   "steps": [
+    {
+     "dance": "milonga",
+     "name": "Milonga",
+     "step": "forward and backward step",
+     "counts": "1-2-3-4",
+     "lesson": "E5HjwTNI3cI"
+    },
+    {
+     "dance": "gloving",
+     "name": "Gloving",
+     "step": "Backward Whips",
+     "counts": null,
+     "lesson": "Fk_Fuh_8c2U"
+    },
+    {
+     "dance": "minuet-france",
+     "name": "Minuet",
+     "step": "Pas de Minuet Backwards",
+     "counts": "1-2-3-4-5-6",
+     "lesson": "rR5s339qbC4"
+    },
+    {
+     "dance": "gay-gordons",
+     "name": "Gay Gordons",
+     "step": "Forward and backward steps",
+     "counts": "1-2-3-4",
+     "lesson": "7YIqMg8jnpE"
+    },
+    {
+     "dance": "acharuli",
+     "name": "Acharuli",
+     "step": "Backward step and turn",
+     "counts": "1-8",
+     "lesson": "xkTsRZ67xdw"
+    },
+    {
+     "dance": "pavane",
+     "name": "Pavane",
+     "step": "backward double step",
+     "counts": "1-2-3-close",
+     "lesson": "XnoaUNBycMA"
+    },
+    {
+     "dance": "regency-dance",
+     "name": "Regency dance",
+     "step": "Steps Forward and Backward",
+     "counts": "1-2-3-4",
+     "lesson": "vmu6zM0N45Y"
+    }
+   ],
+   "teachers_say": [
+    {
+     "text": "forward and backward",
+     "dances": 1,
+     "from": "lindy-hop-usa",
+     "lesson": "XRmwURoKFrQ"
+    },
+    {
+     "text": "jump backwards on seven",
+     "dances": 1,
+     "from": "big-apple",
+     "lesson": "8SR9nDmkldI"
+    },
+    {
+     "text": "Forwards, left, backwards, right",
+     "dances": 1,
+     "from": "ndombolo",
+     "lesson": "rz7x3j7UKCg"
+    },
+    {
+     "text": "Backwards 2 3 stop",
+     "dances": 1,
+     "from": "gay-gordons",
+     "lesson": "7YIqMg8jnpE"
+    },
+    {
+     "text": "4 steps backward",
+     "dances": 1,
+     "from": "regency-dance",
+     "lesson": "vmu6zM0N45Y"
+    },
+    {
+     "text": "Try to kick your shoulders forward and backward",
+     "dances": 1,
+     "from": "classical-persian-dance",
+     "lesson": "eTv6rdfh3ng"
+    },
+    {
+     "text": "Weight is always backwards",
+     "dances": 1,
+     "from": "samba-ballroom-dance",
+     "lesson": "RGN5UJTP-0U"
+    }
+   ],
+   "goes_wrong": [
+    {
+     "text": "Leaning upper body backward instead of keeping continuous body position to the front",
+     "dances": 1,
+     "from": "charleston",
+     "lesson": "Q26yEnuqAj4"
+    },
+    {
+     "text": "Uncomfortable about going backwards while facing away from your partner.",
+     "dances": 1,
+     "from": "contra-dance",
+     "lesson": "lNatvaD9YKM"
+    },
+    {
+     "text": "Don't anticipate the backward movement",
+     "dances": 1,
+     "from": "morris-dance",
+     "lesson": "TdydTTBYMZc"
+    },
+    {
+     "text": "Placing the point too far forward or backward",
+     "dances": 1,
+     "from": "lezginka",
+     "lesson": "QqBmBoKoyGk"
+    },
+    {
+     "text": "putting the kain backward",
+     "dances": 1,
+     "from": "topeng-cirebon-java",
+     "lesson": "kBV6sDDPQfE"
+    },
+    {
+     "text": "putting the kroong backward",
+     "dances": 1,
+     "from": "topeng-cirebon-java",
+     "lesson": "kBV6sDDPQfE"
+    },
+    {
+     "text": "sending the entire body backwards",
+     "dances": 1,
+     "from": "currulao",
+     "lesson": "RSvawKDFCsI"
+    },
+    {
+     "text": "Walking backward instead of taking half-steps",
+     "dances": 1,
+     "from": "samba-ballroom-dance",
+     "lesson": "ZkC_EjZl9z0"
+    }
+   ],
+   "pictures": [
+    {
+     "text": "jump backwards on seven",
+     "dances": 1,
+     "from": "big-apple",
+     "lesson": "8SR9nDmkldI"
+    },
+    {
+     "text": "triple step going backwards",
+     "dances": 1,
+     "from": "pony",
+     "lesson": "_LLUGEFYlFM"
+    }
+   ],
+   "care": [
+    {
+     "text": "avoid sending the entire body backwards as if you were going to fall",
+     "dances": 1,
+     "from": "currulao",
+     "lesson": "RSvawKDFCsI"
+    }
+   ]
+  },
   "behind": {
    "dances": 7,
    "steps": [
@@ -12293,6 +12451,12 @@
    ],
    "teachers_say": [
     {
+     "text": "step behind",
+     "dances": 3,
+     "from": "breaking",
+     "lesson": "zPdQ1gN7Ngo"
+    },
+    {
      "text": "left behind left touch",
      "dances": 2,
      "from": "electric-slide",
@@ -12303,12 +12467,6 @@
      "dances": 2,
      "from": "electric-slide",
      "lesson": "Y-1sHRgy22Q"
-    },
-    {
-     "text": "step behind",
-     "dances": 2,
-     "from": "kalamatianos",
-     "lesson": "3-xCX6EuCpM"
     },
     {
      "text": "side behind replace",
@@ -12377,6 +12535,12 @@
      "dances": 1,
      "from": "mexican-cumbia",
      "lesson": "zVi2p5aXsEk"
+    },
+    {
+     "text": "Crossing legs behind while doing Ginga",
+     "dances": 1,
+     "from": "capoeira",
+     "lesson": "SYCkpOTcONY"
     },
     {
      "text": "Letting one of the legs trail behind when travelling",
@@ -12469,16 +12633,16 @@
    ],
    "teachers_say": [
     {
-     "text": "bow to your partner",
-     "dances": 1,
-     "from": "virginia-reel-dance",
-     "lesson": "_u-VWOmOZrs"
-    },
-    {
      "text": "curtsy and bow",
      "dances": 1,
      "from": "renaissance-dance",
      "lesson": "5Bbl5wt9jmM"
+    },
+    {
+     "text": "bow to your partner",
+     "dances": 1,
+     "from": "virginia-reel-dance",
+     "lesson": "_u-VWOmOZrs"
     }
    ],
    "goes_wrong": [],
@@ -12544,6 +12708,18 @@
      "dances": 1,
      "from": "punta",
      "lesson": "TWbZn1_frlg"
+    },
+    {
+     "text": "Mueve las caderas",
+     "dances": 1,
+     "from": "festejo",
+     "lesson": "pKzy9g8Al8c"
+    },
+    {
+     "text": "Primero solamente hacemos pasito y cadera",
+     "dances": 1,
+     "from": "zamacueca",
+     "lesson": "5d7LA6bcok4"
     },
     {
      "text": "Empujar la cadera",
@@ -12633,18 +12809,18 @@
      "lesson": "lgSQeK1BRBo"
     },
     {
-     "dance": "hand-jive",
-     "name": "Hand Jive",
-     "step": "Shocking fingers",
-     "counts": "1-2-3-4",
-     "lesson": "AsINOD9YjI0"
-    },
-    {
      "dance": "gloving",
      "name": "Gloving",
      "step": "Downward Finger Roll",
      "counts": null,
      "lesson": "SG-w8ubvJNU"
+    },
+    {
+     "dance": "hand-jive",
+     "name": "Hand Jive",
+     "step": "Shocking fingers",
+     "counts": "1-2-3-4",
+     "lesson": "AsINOD9YjI0"
     }
    ],
    "teachers_say": [
@@ -12679,10 +12855,10 @@
      "lesson": "lgSQeK1BRBo"
     },
     {
-     "text": "Left hand has droopy fingers situation",
+     "text": "Snap your fingers",
      "dances": 1,
-     "from": "dunhuang-dance",
-     "lesson": "o0PHvfs3Ybw"
+     "from": "snap-yo-fingers",
+     "lesson": "rjMd-Cxl0tk"
     },
     {
      "text": "Open one finger at a time",
@@ -12691,10 +12867,10 @@
      "lesson": "SG-w8ubvJNU"
     },
     {
-     "text": "Point your fingers to your ears",
+     "text": "Left hand has droopy fingers situation",
      "dances": 1,
-     "from": "voguing",
-     "lesson": "mlYUWmEbrdQ"
+     "from": "dunhuang-dance",
+     "lesson": "o0PHvfs3Ybw"
     }
    ],
    "goes_wrong": [
@@ -12779,6 +12955,120 @@
      "lesson": "MHqVLBjJRts"
     }
    ],
+   "care": []
+  },
+  "frente": {
+   "dances": 7,
+   "steps": [
+    {
+     "dance": "argentine-tango",
+     "name": "Argentine Tango",
+     "step": "Ocho Al Frente",
+     "counts": null,
+     "lesson": "9WyB6fnVsKk"
+    },
+    {
+     "dance": "forro",
+     "name": "Forro",
+     "step": "Marcação frente e trás",
+     "counts": "1-2-3",
+     "lesson": "SGI8bkmTOyw"
+    },
+    {
+     "dance": "chilena-mexico",
+     "name": "Chilena",
+     "step": "Zapateado de tres hacia frente",
+     "counts": "1-2-3",
+     "lesson": "99c1p2y-STM"
+    },
+    {
+     "dance": "marinera-nortena",
+     "name": "Marinera Norteña",
+     "step": "Cepillado de Frente",
+     "counts": "1-2-3",
+     "lesson": "0kEdmfEi1fM"
+    },
+    {
+     "dance": "samba-ballroom-dance",
+     "name": "Samba (ballroom dance)",
+     "step": "Trás-frente-trás",
+     "counts": "1-2-3",
+     "lesson": "ZkC_EjZl9z0"
+    },
+    {
+     "dance": "capoeira",
+     "name": "Capoeira",
+     "step": "Esquiva de Frente",
+     "counts": null,
+     "lesson": "SYCkpOTcONY"
+    },
+    {
+     "dance": "frevo",
+     "name": "Frevo",
+     "step": "Chute pra frente",
+     "counts": null,
+     "lesson": "8ZB1mnAwYeo"
+    }
+   ],
+   "teachers_say": [
+    {
+     "text": "Joga pra frente",
+     "dances": 1,
+     "from": "rebolation",
+     "lesson": "r_EFeRL1X4o"
+    },
+    {
+     "text": "Al frente, atrás",
+     "dances": 1,
+     "from": "plena",
+     "lesson": "ItDK7locpNo"
+    },
+    {
+     "text": "Anda pra frente, joga o pé",
+     "dances": 1,
+     "from": "charme",
+     "lesson": "9lAO800Toko"
+    },
+    {
+     "text": "Cambio al frente",
+     "dances": 1,
+     "from": "porro",
+     "lesson": "1BAZij83Fwg"
+    },
+    {
+     "text": "Frente e pra trás",
+     "dances": 1,
+     "from": "bumba-meu-boi",
+     "lesson": "nk9lFzGhNHg"
+    },
+    {
+     "text": "hacia el frente",
+     "dances": 1,
+     "from": "bomba-del-chota",
+     "lesson": "KU-PdyJpl3s"
+    },
+    {
+     "text": "Manos al frente",
+     "dances": 1,
+     "from": "macarena-dance",
+     "lesson": "wBroZqTxhd8"
+    },
+    {
+     "text": "marcando al frente",
+     "dances": 1,
+     "from": "polka-paraguaya",
+     "lesson": "NU1elcen4yM"
+    }
+   ],
+   "goes_wrong": [
+    {
+     "text": "Sacar al frente en lugar de de lado a lado",
+     "dances": 1,
+     "from": "mapale",
+     "lesson": "NtPxPGZxmQM"
+    }
+   ],
+   "pictures": [],
    "care": []
   },
   "gerak": {
@@ -13064,16 +13354,16 @@
      "lesson": "SUz4Jcvb0tw"
     },
     {
+     "text": "Push those hips",
+     "dances": 1,
+     "from": "tamure",
+     "lesson": "O7xbn7LwkfY"
+    },
+    {
      "text": "Push the drums in",
      "dances": 1,
      "from": "son-cubano",
      "lesson": "fmPZaE3fL1c"
-    },
-    {
-     "text": "push it away",
-     "dances": 1,
-     "from": "waacking",
-     "lesson": "Z5ZKDmc6sNE"
     }
    ],
    "goes_wrong": [
@@ -13134,16 +13424,16 @@
      "lesson": "ZUudSbf69gQ"
     },
     {
-     "text": "Push your pelvis to the ceiling",
-     "dances": 1,
-     "from": "acro-dance",
-     "lesson": "uuq6UbhrgM4"
-    },
-    {
      "text": "pushing into the ground",
      "dances": 1,
      "from": "watusi",
      "lesson": "T1gw3XOC5Zs"
+    },
+    {
+     "text": "Push your pelvis to the ceiling",
+     "dances": 1,
+     "from": "acro-dance",
+     "lesson": "uuq6UbhrgM4"
     }
    ],
    "care": [
@@ -13698,168 +13988,56 @@
     }
    ]
   },
-  "backward": {
+  "avance": {
    "dances": 6,
    "steps": [
     {
-     "dance": "milonga",
-     "name": "Milonga",
-     "step": "forward and backward step",
-     "counts": "1-2-3-4",
-     "lesson": "E5HjwTNI3cI"
+     "dance": "festejo",
+     "name": "Festejo",
+     "step": "Básico de avance",
+     "counts": "1-2-3",
+     "lesson": "pKzy9g8Al8c"
     },
     {
-     "dance": "gloving",
-     "name": "Gloving",
-     "step": "Backward Whips",
+     "dance": "chacarera",
+     "name": "Chacarera",
+     "step": "Avance y retroceso",
+     "counts": "4 compases",
+     "lesson": "nitnxuMFu-I"
+    },
+    {
+     "dance": "huayno",
+     "name": "Huayno",
+     "step": "Avance y retroceso",
+     "counts": "1-2-3-4",
+     "lesson": "wf_u2LSZBoY"
+    },
+    {
+     "dance": "tondero",
+     "name": "Tondero",
+     "step": "Picadito con avance",
+     "counts": "1-2-3",
+     "lesson": "Wk8gppGHBwg"
+    },
+    {
+     "dance": "milonga-dance",
+     "name": "Milonga (dance)",
+     "step": "Salida con avance",
+     "counts": "1-2-3-4",
+     "lesson": "XmkYAIP2scI"
+    },
+    {
+     "dance": "saya",
+     "name": "Saya",
+     "step": "Avance Lateral",
      "counts": null,
-     "lesson": "Fk_Fuh_8c2U"
-    },
-    {
-     "dance": "minuet-france",
-     "name": "Minuet",
-     "step": "Pas de Minuet Backwards",
-     "counts": "1-2-3-4-5-6",
-     "lesson": "rR5s339qbC4"
-    },
-    {
-     "dance": "gay-gordons",
-     "name": "Gay Gordons",
-     "step": "Forward and backward steps",
-     "counts": "1-2-3-4",
-     "lesson": "7YIqMg8jnpE"
-    },
-    {
-     "dance": "pavane",
-     "name": "Pavane",
-     "step": "backward double step",
-     "counts": "1-2-3-close",
-     "lesson": "XnoaUNBycMA"
-    },
-    {
-     "dance": "regency-dance",
-     "name": "Regency dance",
-     "step": "Steps Forward and Backward",
-     "counts": "1-2-3-4",
-     "lesson": "vmu6zM0N45Y"
+     "lesson": "xCjtk9ggEWI"
     }
    ],
-   "teachers_say": [
-    {
-     "text": "forward and backward",
-     "dances": 1,
-     "from": "lindy-hop-usa",
-     "lesson": "XRmwURoKFrQ"
-    },
-    {
-     "text": "jump backwards on seven",
-     "dances": 1,
-     "from": "big-apple",
-     "lesson": "8SR9nDmkldI"
-    },
-    {
-     "text": "Forwards, left, backwards, right",
-     "dances": 1,
-     "from": "ndombolo",
-     "lesson": "rz7x3j7UKCg"
-    },
-    {
-     "text": "Backwards 2 3 stop",
-     "dances": 1,
-     "from": "gay-gordons",
-     "lesson": "7YIqMg8jnpE"
-    },
-    {
-     "text": "4 steps backward",
-     "dances": 1,
-     "from": "regency-dance",
-     "lesson": "vmu6zM0N45Y"
-    },
-    {
-     "text": "Try to kick your shoulders forward and backward",
-     "dances": 1,
-     "from": "classical-persian-dance",
-     "lesson": "eTv6rdfh3ng"
-    },
-    {
-     "text": "Weight is always backwards",
-     "dances": 1,
-     "from": "samba-ballroom-dance",
-     "lesson": "RGN5UJTP-0U"
-    }
-   ],
-   "goes_wrong": [
-    {
-     "text": "Leaning upper body backward instead of keeping continuous body position to the front",
-     "dances": 1,
-     "from": "charleston",
-     "lesson": "Q26yEnuqAj4"
-    },
-    {
-     "text": "Uncomfortable about going backwards while facing away from your partner.",
-     "dances": 1,
-     "from": "contra-dance",
-     "lesson": "lNatvaD9YKM"
-    },
-    {
-     "text": "Don't anticipate the backward movement",
-     "dances": 1,
-     "from": "morris-dance",
-     "lesson": "TdydTTBYMZc"
-    },
-    {
-     "text": "Placing the point too far forward or backward",
-     "dances": 1,
-     "from": "lezginka",
-     "lesson": "QqBmBoKoyGk"
-    },
-    {
-     "text": "putting the kain backward",
-     "dances": 1,
-     "from": "topeng-cirebon-java",
-     "lesson": "kBV6sDDPQfE"
-    },
-    {
-     "text": "putting the kroong backward",
-     "dances": 1,
-     "from": "topeng-cirebon-java",
-     "lesson": "kBV6sDDPQfE"
-    },
-    {
-     "text": "sending the entire body backwards",
-     "dances": 1,
-     "from": "currulao",
-     "lesson": "RSvawKDFCsI"
-    },
-    {
-     "text": "Walking backward instead of taking half-steps",
-     "dances": 1,
-     "from": "samba-ballroom-dance",
-     "lesson": "ZkC_EjZl9z0"
-    }
-   ],
-   "pictures": [
-    {
-     "text": "jump backwards on seven",
-     "dances": 1,
-     "from": "big-apple",
-     "lesson": "8SR9nDmkldI"
-    },
-    {
-     "text": "triple step going backwards",
-     "dances": 1,
-     "from": "pony",
-     "lesson": "_LLUGEFYlFM"
-    }
-   ],
-   "care": [
-    {
-     "text": "avoid sending the entire body backwards as if you were going to fall",
-     "dances": 1,
-     "from": "currulao",
-     "lesson": "RSvawKDFCsI"
-    }
-   ]
+   "teachers_say": [],
+   "goes_wrong": [],
+   "pictures": [],
+   "care": []
   },
   "chasse": {
    "dances": 6,
@@ -14235,113 +14413,6 @@
     }
    ]
   },
-  "frente": {
-   "dances": 6,
-   "steps": [
-    {
-     "dance": "argentine-tango",
-     "name": "Argentine Tango",
-     "step": "Ocho Al Frente",
-     "counts": null,
-     "lesson": "9WyB6fnVsKk"
-    },
-    {
-     "dance": "forro",
-     "name": "Forro",
-     "step": "Marcação frente e trás",
-     "counts": "1-2-3",
-     "lesson": "SGI8bkmTOyw"
-    },
-    {
-     "dance": "chilena-mexico",
-     "name": "Chilena",
-     "step": "Zapateado de tres hacia frente",
-     "counts": "1-2-3",
-     "lesson": "99c1p2y-STM"
-    },
-    {
-     "dance": "marinera-nortena",
-     "name": "Marinera Norteña",
-     "step": "Cepillado de Frente",
-     "counts": "1-2-3",
-     "lesson": "0kEdmfEi1fM"
-    },
-    {
-     "dance": "samba-ballroom-dance",
-     "name": "Samba (ballroom dance)",
-     "step": "Trás-frente-trás",
-     "counts": "1-2-3",
-     "lesson": "ZkC_EjZl9z0"
-    },
-    {
-     "dance": "frevo",
-     "name": "Frevo",
-     "step": "Chute pra frente",
-     "counts": null,
-     "lesson": "8ZB1mnAwYeo"
-    }
-   ],
-   "teachers_say": [
-    {
-     "text": "Joga pra frente",
-     "dances": 1,
-     "from": "rebolation",
-     "lesson": "r_EFeRL1X4o"
-    },
-    {
-     "text": "Al frente, atrás",
-     "dances": 1,
-     "from": "plena",
-     "lesson": "ItDK7locpNo"
-    },
-    {
-     "text": "Anda pra frente, joga o pé",
-     "dances": 1,
-     "from": "charme",
-     "lesson": "9lAO800Toko"
-    },
-    {
-     "text": "Cambio al frente",
-     "dances": 1,
-     "from": "porro",
-     "lesson": "1BAZij83Fwg"
-    },
-    {
-     "text": "Frente e pra trás",
-     "dances": 1,
-     "from": "bumba-meu-boi",
-     "lesson": "nk9lFzGhNHg"
-    },
-    {
-     "text": "hacia el frente",
-     "dances": 1,
-     "from": "bomba-del-chota",
-     "lesson": "KU-PdyJpl3s"
-    },
-    {
-     "text": "Manos al frente",
-     "dances": 1,
-     "from": "macarena-dance",
-     "lesson": "wBroZqTxhd8"
-    },
-    {
-     "text": "Passa pra frente",
-     "dances": 1,
-     "from": "bumba-meu-boi",
-     "lesson": "yOdncKAHVTg"
-    }
-   ],
-   "goes_wrong": [
-    {
-     "text": "Sacar al frente en lugar de de lado a lado",
-     "dances": 1,
-     "from": "mapale",
-     "lesson": "NtPxPGZxmQM"
-    }
-   ],
-   "pictures": [],
-   "care": []
-  },
   "kanan": {
    "dances": 6,
    "steps": [
@@ -14526,16 +14597,16 @@
      "lesson": "pcmXR3rhQ1Q"
     },
     {
+     "text": "Kepalanya ke kiri",
+     "dances": 1,
+     "from": "legong",
+     "lesson": "NVlPcN7WvRo"
+    },
+    {
      "text": "putar tangan kiri",
      "dances": 1,
      "from": "pajoge",
      "lesson": "a0y4MMuhuWM"
-    },
-    {
-     "text": "Puteri mabuk kiri dan pusing",
-     "dances": 1,
-     "from": "mek-mulung",
-     "lesson": "b7fWpJHobY4"
     }
    ],
    "goes_wrong": [],
@@ -14939,199 +15010,6 @@
    ],
    "care": []
   },
-  "pull": {
-   "dances": 6,
-   "steps": [
-    {
-     "dance": "bollywood",
-     "name": "Bollywood",
-     "step": "Shoulder Pull",
-     "counts": "1-8",
-     "lesson": "-UqOkg4NBd4"
-    },
-    {
-     "dance": "modern-dance",
-     "name": "Modern Dance",
-     "step": "Walking forward with chest pull",
-     "counts": "1-2-3-4",
-     "lesson": "0BmoHso6eq0"
-    },
-    {
-     "dance": "hip-hop-dance",
-     "name": "Hip-Hop Dance",
-     "step": "Knee pull",
-     "counts": "5-6",
-     "lesson": "Kd-Va1m4s1E"
-    },
-    {
-     "dance": "azonto-ghana",
-     "name": "Azonto",
-     "step": "Reach and pull",
-     "counts": null,
-     "lesson": "Uf1b2imKYL0"
-    },
-    {
-     "dance": "tecktonik",
-     "name": "Tecktonik",
-     "step": "One-Hand Point and Pull",
-     "counts": "1-6",
-     "lesson": "gKUNfdaoOXU"
-    },
-    {
-     "dance": "soran-bushi",
-     "name": "Soran Bushi",
-     "step": "Grab and Pull",
-     "counts": "1-2",
-     "lesson": "jRi4ASsghXk"
-    }
-   ],
-   "teachers_say": [
-    {
-     "text": "SHOULDER PULL",
-     "dances": 1,
-     "from": "bollywood",
-     "lesson": "-UqOkg4NBd4"
-    },
-    {
-     "text": "Pull it down",
-     "dances": 1,
-     "from": "flexing",
-     "lesson": "kmqmdx3QT-U"
-    },
-    {
-     "text": "Pull your shoulder muscle out",
-     "dances": 1,
-     "from": "flexing",
-     "lesson": "kmqmdx3QT-U"
-    },
-    {
-     "text": "Pull her straight forward",
-     "dances": 1,
-     "from": "country-swing-dance",
-     "lesson": "loAhI3dPAng"
-    },
-    {
-     "text": "pull your knees to your chest",
-     "dances": 1,
-     "from": "breaking-usa",
-     "lesson": "izg50nID8as"
-    },
-    {
-     "text": "Keep those abs pulled in",
-     "dances": 1,
-     "from": "solea",
-     "lesson": "LQcX7FgRvyM"
-    },
-    {
-     "text": "Pull that belly button in",
-     "dances": 1,
-     "from": "raqs-sharqi-egypt",
-     "lesson": "m-_LShBDrzQ"
-    },
-    {
-     "text": "Pull it in",
-     "dances": 1,
-     "from": "hip-hop-dance",
-     "lesson": "Kd-Va1m4s1E"
-    }
-   ],
-   "goes_wrong": [
-    {
-     "text": "pulling retire to the back of the knee instead of underneath",
-     "dances": 1,
-     "from": "ballet",
-     "lesson": "FYSHg3SajIY"
-    },
-    {
-     "text": "pulling on the frame instead of keeping it constant",
-     "dances": 1,
-     "from": "waltz",
-     "lesson": "-ewZ4bWRkVo"
-    },
-    {
-     "text": "not pulling up enough",
-     "dances": 1,
-     "from": "treble-reel",
-     "lesson": "UP8ZTDLfirc"
-    },
-    {
-     "text": "Slanted side-to-side movement instead of pulling",
-     "dances": 1,
-     "from": "belly-dance",
-     "lesson": "zZ-LJxf3reI"
-    },
-    {
-     "text": "giving small, unwanted pulls when marking",
-     "dances": 1,
-     "from": "rumba-flamenca",
-     "lesson": "9yErBeNqkrQ"
-    },
-    {
-     "text": "pulling back too hard on the lady's arm",
-     "dances": 1,
-     "from": "schottische-bohemia",
-     "lesson": "JHWQUEEEcLQ"
-    }
-   ],
-   "pictures": [
-    {
-     "text": "Imagine something is pulling you forwards",
-     "dances": 1,
-     "from": "modern-dance",
-     "lesson": "0BmoHso6eq0"
-    },
-    {
-     "text": "Pulling a bra strap in the back down",
-     "dances": 1,
-     "from": "solea",
-     "lesson": "LQcX7FgRvyM"
-    },
-    {
-     "text": "Pulling a bra strap in the front up",
-     "dances": 1,
-     "from": "solea",
-     "lesson": "LQcX7FgRvyM"
-    },
-    {
-     "text": "pulling the rug out from under the other foot",
-     "dances": 1,
-     "from": "pachanga",
-     "lesson": "zycZkE64EO8"
-    },
-    {
-     "text": "Pull a blanket over your chest",
-     "dances": 1,
-     "from": "hip-hop-dance",
-     "lesson": "Kd-Va1m4s1E"
-    },
-    {
-     "text": "gravity pull you down",
-     "dances": 1,
-     "from": "jazz-dance",
-     "lesson": "NnWVlVfrBeY"
-    }
-   ],
-   "care": [
-    {
-     "text": "make sure you have already stretched and warmed up so you do not pull anything",
-     "dances": 1,
-     "from": "go-go-dancing",
-     "lesson": "79DcpO0_4-U"
-    },
-    {
-     "text": "do not pull your hands into your body",
-     "dances": 1,
-     "from": "halay",
-     "lesson": "__rydEGjhX0"
-    },
-    {
-     "text": "Keep your stomach pulled in to protect your back",
-     "dances": 1,
-     "from": "lezginka",
-     "lesson": "QqBmBoKoyGk"
-    }
-   ]
-  },
   "remate": {
    "dances": 6,
    "steps": [
@@ -15141,6 +15019,13 @@
      "step": "remates",
      "counts": "1-2-3-4",
      "lesson": "VfxKafFipa8"
+    },
+    {
+     "dance": "alegras",
+     "name": "Alegrías",
+     "step": "Remate de zapateado",
+     "counts": "12-beat cycle",
+     "lesson": "vJV8QJSLAj4"
     },
     {
      "dance": "bulerias",
@@ -15162,13 +15047,6 @@
      "step": "Remate",
      "counts": null,
      "lesson": "GIp48luydZ4"
-    },
-    {
-     "dance": "alegras",
-     "name": "Alegrías",
-     "step": "Remate de zapateado",
-     "counts": "12-beat cycle",
-     "lesson": "vJV8QJSLAj4"
     },
     {
      "dance": "siguiriyas",
@@ -15232,7 +15110,7 @@
    "teachers_say": [
     {
      "text": "Shift your weight",
-     "dances": 4,
+     "dances": 3,
      "from": "salsa",
      "lesson": "jpIJMKjxkQ0"
     },
@@ -15293,6 +15171,12 @@
      "lesson": "CDgbEOnaksE"
     },
     {
+     "text": "Shifting weight incorrectly on strike sequences",
+     "dances": 1,
+     "from": "zapateado-spain",
+     "lesson": "FlphNPEp1Nk"
+    },
+    {
      "text": "Followers shifting weight to one leg before the dance begins.",
      "dances": 1,
      "from": "milonga-dance",
@@ -15303,12 +15187,6 @@
      "dances": 1,
      "from": "sokkie",
      "lesson": "Gq0rq4URf4Q"
-    },
-    {
-     "text": "Shifting weight incorrectly on strike sequences",
-     "dances": 1,
-     "from": "zapateado-spain",
-     "lesson": "FlphNPEp1Nk"
     }
    ],
    "pictures": [],
@@ -15384,163 +15262,6 @@
     }
    ],
    "care": []
-  },
-  "stretch": {
-   "dances": 6,
-   "steps": [
-    {
-     "dance": "bollywood",
-     "name": "Bollywood",
-     "step": "Arms Stretches",
-     "counts": null,
-     "lesson": "rFLYjdk3qi0"
-    },
-    {
-     "dance": "belly-dance",
-     "name": "Belly dance",
-     "step": "Hip Side Stretch",
-     "counts": "4-3-2-1",
-     "lesson": "zZ-LJxf3reI"
-    },
-    {
-     "dance": "greek-dance",
-     "name": "Greek dance",
-     "step": "Sit and Stretch",
-     "counts": "1-2-3-4-5-6-7-8",
-     "lesson": "sufzux6dIyQ"
-    },
-    {
-     "dance": "armenian-dance",
-     "name": "Armenian dance",
-     "step": "Walk X 4, Bounce & Stretch",
-     "counts": "1-8",
-     "lesson": "jvzpnqYsLpw"
-    },
-    {
-     "dance": "worship-dance",
-     "name": "Worship dance",
-     "step": "Fondue position with arm stretch and turn",
-     "counts": "1-2-3-4",
-     "lesson": "gF1DMEjqqdY"
-    },
-    {
-     "dance": "dab",
-     "name": "Dab",
-     "step": "Stretch",
-     "counts": null,
-     "lesson": "UqoszwFlXq8"
-    }
-   ],
-   "teachers_say": [
-    {
-     "text": "<anchor and stretch>",
-     "dances": 1,
-     "from": "west-coast-swing",
-     "lesson": "hEzyT0LJ8F4"
-    },
-    {
-     "text": "Sit and stretch",
-     "dances": 1,
-     "from": "greek-dance",
-     "lesson": "sufzux6dIyQ"
-    },
-    {
-     "text": "Stretch one and two",
-     "dances": 1,
-     "from": "worship-dance",
-     "lesson": "gF1DMEjqqdY"
-    },
-    {
-     "text": "keep the arm stretched",
-     "dances": 1,
-     "from": "strathspey-scotland",
-     "lesson": "_70yAmbEeY4"
-    },
-    {
-     "text": "Keep your upright position and hands stretched.",
-     "dances": 1,
-     "from": "sirtaki",
-     "lesson": "yH8zd542eXY"
-    },
-    {
-     "text": "Stretch bend parallel stretch",
-     "dances": 1,
-     "from": "hip-hop",
-     "lesson": "1WIA6Yvj8Yg"
-    },
-    {
-     "text": "stretch your stretchy band up",
-     "dances": 1,
-     "from": "american-smooth",
-     "lesson": "biqTE4iqxW8"
-    }
-   ],
-   "goes_wrong": [
-    {
-     "text": "Rounding the back during a stretch",
-     "dances": 1,
-     "from": "jazz-dance",
-     "lesson": "KmVMInvINt4"
-    },
-    {
-     "text": "stretching too much in the beginning",
-     "dances": 1,
-     "from": "tribal-fusion-belly-dance",
-     "lesson": "fbPJIHvtkvE"
-    },
-    {
-     "text": "crunched up back during a pyramid stretch",
-     "dances": 1,
-     "from": "jazz-dance",
-     "lesson": "NnWVlVfrBeY"
-    },
-    {
-     "text": "Not keeping arms stretched and high",
-     "dances": 1,
-     "from": "sirtaki",
-     "lesson": "yH8zd542eXY"
-    },
-    {
-     "text": "Not stretching the ankle enough, leading to ankle strain",
-     "dances": 1,
-     "from": "chula-portugal",
-     "lesson": "0_DbhlofnuA"
-    }
-   ],
-   "pictures": [
-    {
-     "text": "It's like stretching a rubber band",
-     "dances": 1,
-     "from": "west-coast-swing",
-     "lesson": "hO1wab7pRCM"
-    }
-   ],
-   "care": [
-    {
-     "text": "Keep a flat back during stretches",
-     "dances": 1,
-     "from": "jazz-dance",
-     "lesson": "KmVMInvINt4"
-    },
-    {
-     "text": "Stretch your hip flexors to increase range",
-     "dances": 1,
-     "from": "bhangra",
-     "lesson": "uZW5Sfk_MZE"
-    },
-    {
-     "text": "If your body starts to hurt, especially your lower back, stop and work on stretching your back and engaging your abs.",
-     "dances": 1,
-     "from": "solea",
-     "lesson": "LQcX7FgRvyM"
-    },
-    {
-     "text": "stretch out your spine as much as you can",
-     "dances": 1,
-     "from": "dancesport",
-     "lesson": "jlY_nxpQJIQ"
-    }
-   ]
   },
   "under": {
    "dances": 6,
@@ -15730,7 +15451,7 @@
    "teachers_say": [
     {
      "text": "Shift your weight",
-     "dances": 4,
+     "dances": 3,
      "from": "salsa",
      "lesson": "jpIJMKjxkQ0"
     },
@@ -15974,6 +15695,12 @@
    "pictures": [],
    "care": [
     {
+     "text": "Avoid being flat-handed to prevent wrist pain",
+     "dances": 1,
+     "from": "breaking",
+     "lesson": "zPdQ1gN7Ngo"
+    },
+    {
      "text": "protect the wrist",
      "dances": 1,
      "from": "bachata",
@@ -15990,62 +15717,19 @@
      "dances": 1,
      "from": "allemande",
      "lesson": "ydBLBAxe4gY"
-    },
-    {
-     "text": "Make sure you're not forcing their wrist into something really uncomfortable",
-     "dances": 1,
-     "from": "allemande",
-     "lesson": "ydBLBAxe4gY"
     }
    ]
-  },
-  "avance": {
-   "dances": 5,
-   "steps": [
-    {
-     "dance": "chacarera",
-     "name": "Chacarera",
-     "step": "Avance y retroceso",
-     "counts": "4 compases",
-     "lesson": "nitnxuMFu-I"
-    },
-    {
-     "dance": "huayno",
-     "name": "Huayno",
-     "step": "Avance y retroceso",
-     "counts": "1-2-3-4",
-     "lesson": "wf_u2LSZBoY"
-    },
-    {
-     "dance": "tondero",
-     "name": "Tondero",
-     "step": "Picadito con avance",
-     "counts": "1-2-3",
-     "lesson": "Wk8gppGHBwg"
-    },
-    {
-     "dance": "milonga-dance",
-     "name": "Milonga (dance)",
-     "step": "Salida con avance",
-     "counts": "1-2-3-4",
-     "lesson": "XmkYAIP2scI"
-    },
-    {
-     "dance": "saya",
-     "name": "Saya",
-     "step": "Avance Lateral",
-     "counts": null,
-     "lesson": "xCjtk9ggEWI"
-    }
-   ],
-   "teachers_say": [],
-   "goes_wrong": [],
-   "pictures": [],
-   "care": []
   },
   "brazos": {
    "dances": 5,
    "steps": [
+    {
+     "dance": "flamenco",
+     "name": "Flamenco",
+     "step": "Brazos básicos",
+     "counts": null,
+     "lesson": "C5VlzU07Pis"
+    },
     {
      "dance": "mapale",
      "name": "Mapale",
@@ -16073,16 +15757,15 @@
      "step": "Movimiento de brazos",
      "counts": null,
      "lesson": "KIrDZDbNhSk"
-    },
-    {
-     "dance": "flamenco",
-     "name": "Flamenco",
-     "step": "Brazos básicos",
-     "counts": null,
-     "lesson": "C5VlzU07Pis"
     }
    ],
    "teachers_say": [
+    {
+     "text": "Abre bien los brazos",
+     "dances": 1,
+     "from": "festejo",
+     "lesson": "pKzy9g8Al8c"
+    },
     {
      "text": "Colocamos los brazos encima de nuestra cabeza",
      "dances": 1,
@@ -16336,6 +16019,12 @@
    ],
    "teachers_say": [
     {
+     "text": "Hacer círculos hacia dentro y hacia fuera",
+     "dances": 1,
+     "from": "flamenco",
+     "lesson": "C5VlzU07Pis"
+    },
+    {
      "text": "Círculo grande",
      "dances": 1,
      "from": "marinera-nortena",
@@ -16346,12 +16035,6 @@
      "dances": 1,
      "from": "bullerengue",
      "lesson": "Qo0mRc-Z8m8"
-    },
-    {
-     "text": "Hacer círculos hacia dentro y hacia fuera",
-     "dances": 1,
-     "from": "flamenco",
-     "lesson": "C5VlzU07Pis"
     },
     {
      "text": "haciendo un pequeño círculo",
@@ -16422,6 +16105,12 @@
      "dances": 1,
      "from": "fouette",
      "lesson": "Rq0ovsiB4MQ"
+    },
+    {
+     "text": "Get your hands as high as you could",
+     "dances": 1,
+     "from": "jonkonnu",
+     "lesson": "Yxn9h7S8FXY"
     }
    ],
    "goes_wrong": [
@@ -16500,6 +16189,12 @@
      "dances": 1,
      "from": "dappankuthu",
      "lesson": "CvOX5mAZ2PY"
+    },
+    {
+     "text": "In costumes, sometimes we are limited, but you get your hands as high as you could get them.",
+     "dances": 1,
+     "from": "jonkonnu",
+     "lesson": "Yxn9h7S8FXY"
     }
    ]
   },
@@ -16528,18 +16223,18 @@
      "lesson": "-CsAAap-0GM"
     },
     {
-     "dance": "cotillion-france",
-     "name": "Cotillion",
-     "step": "Entrance and hand hold",
-     "counts": "1-2-3",
-     "lesson": "-P3BWBy7Wwo"
-    },
-    {
      "dance": "ganggangsullae",
      "name": "Ganggangsullae",
      "step": "Hand-holding",
      "counts": null,
      "lesson": "Y-JkP7B6MmY"
+    },
+    {
+     "dance": "cotillion-france",
+     "name": "Cotillion",
+     "step": "Entrance and hand hold",
+     "counts": "1-2-3",
+     "lesson": "-P3BWBy7Wwo"
     }
    ],
    "teachers_say": [
@@ -16782,6 +16477,12 @@
    ],
    "pictures": [
     {
+     "text": "formar un ocho",
+     "dances": 1,
+     "from": "festejo",
+     "lesson": "pKzy9g8Al8c"
+    },
+    {
      "text": "el movimiento más clásico es el que dibuja un ocho en el aire",
      "dances": 1,
      "from": "zamba-music",
@@ -16939,6 +16640,192 @@
     }
    ]
   },
+  "pull": {
+   "dances": 5,
+   "steps": [
+    {
+     "dance": "bollywood",
+     "name": "Bollywood",
+     "step": "Shoulder Pull",
+     "counts": "1-8",
+     "lesson": "-UqOkg4NBd4"
+    },
+    {
+     "dance": "hip-hop-dance",
+     "name": "Hip-Hop Dance",
+     "step": "Knee pull",
+     "counts": "5-6",
+     "lesson": "Kd-Va1m4s1E"
+    },
+    {
+     "dance": "azonto-ghana",
+     "name": "Azonto",
+     "step": "Reach and pull",
+     "counts": null,
+     "lesson": "Uf1b2imKYL0"
+    },
+    {
+     "dance": "tecktonik",
+     "name": "Tecktonik",
+     "step": "One-Hand Point and Pull",
+     "counts": "1-6",
+     "lesson": "gKUNfdaoOXU"
+    },
+    {
+     "dance": "soran-bushi",
+     "name": "Soran Bushi",
+     "step": "Grab and Pull",
+     "counts": "1-2",
+     "lesson": "jRi4ASsghXk"
+    }
+   ],
+   "teachers_say": [
+    {
+     "text": "SHOULDER PULL",
+     "dances": 1,
+     "from": "bollywood",
+     "lesson": "-UqOkg4NBd4"
+    },
+    {
+     "text": "Pull it down",
+     "dances": 1,
+     "from": "flexing",
+     "lesson": "kmqmdx3QT-U"
+    },
+    {
+     "text": "Pull your shoulder muscle out",
+     "dances": 1,
+     "from": "flexing",
+     "lesson": "kmqmdx3QT-U"
+    },
+    {
+     "text": "Pull her straight forward",
+     "dances": 1,
+     "from": "country-swing-dance",
+     "lesson": "loAhI3dPAng"
+    },
+    {
+     "text": "pull your knees to your chest",
+     "dances": 1,
+     "from": "breaking-usa",
+     "lesson": "izg50nID8as"
+    },
+    {
+     "text": "Keep those abs pulled in",
+     "dances": 1,
+     "from": "solea",
+     "lesson": "LQcX7FgRvyM"
+    },
+    {
+     "text": "Pull that belly button in",
+     "dances": 1,
+     "from": "raqs-sharqi-egypt",
+     "lesson": "m-_LShBDrzQ"
+    },
+    {
+     "text": "Pull it in",
+     "dances": 1,
+     "from": "hip-hop-dance",
+     "lesson": "Kd-Va1m4s1E"
+    }
+   ],
+   "goes_wrong": [
+    {
+     "text": "pulling retire to the back of the knee instead of underneath",
+     "dances": 1,
+     "from": "ballet",
+     "lesson": "FYSHg3SajIY"
+    },
+    {
+     "text": "pulling on the frame instead of keeping it constant",
+     "dances": 1,
+     "from": "waltz",
+     "lesson": "-ewZ4bWRkVo"
+    },
+    {
+     "text": "not pulling up enough",
+     "dances": 1,
+     "from": "treble-reel",
+     "lesson": "UP8ZTDLfirc"
+    },
+    {
+     "text": "Slanted side-to-side movement instead of pulling",
+     "dances": 1,
+     "from": "belly-dance",
+     "lesson": "zZ-LJxf3reI"
+    },
+    {
+     "text": "giving small, unwanted pulls when marking",
+     "dances": 1,
+     "from": "rumba-flamenca",
+     "lesson": "9yErBeNqkrQ"
+    },
+    {
+     "text": "pulling back too hard on the lady's arm",
+     "dances": 1,
+     "from": "schottische-bohemia",
+     "lesson": "JHWQUEEEcLQ"
+    }
+   ],
+   "pictures": [
+    {
+     "text": "Pulling a bra strap in the back down",
+     "dances": 1,
+     "from": "solea",
+     "lesson": "LQcX7FgRvyM"
+    },
+    {
+     "text": "Pulling a bra strap in the front up",
+     "dances": 1,
+     "from": "solea",
+     "lesson": "LQcX7FgRvyM"
+    },
+    {
+     "text": "pulling the rug out from under the other foot",
+     "dances": 1,
+     "from": "pachanga",
+     "lesson": "zycZkE64EO8"
+    },
+    {
+     "text": "Pull a blanket over your chest",
+     "dances": 1,
+     "from": "hip-hop-dance",
+     "lesson": "Kd-Va1m4s1E"
+    },
+    {
+     "text": "gravity pull you down",
+     "dances": 1,
+     "from": "jazz-dance",
+     "lesson": "NnWVlVfrBeY"
+    },
+    {
+     "text": "pulling up the hip, letting it fall down",
+     "dances": 1,
+     "from": "tarraxinha",
+     "lesson": "qtqs3Oni5yM"
+    }
+   ],
+   "care": [
+    {
+     "text": "make sure you have already stretched and warmed up so you do not pull anything",
+     "dances": 1,
+     "from": "go-go-dancing",
+     "lesson": "79DcpO0_4-U"
+    },
+    {
+     "text": "do not pull your hands into your body",
+     "dances": 1,
+     "from": "halay",
+     "lesson": "__rydEGjhX0"
+    },
+    {
+     "text": "Keep your stomach pulled in to protect your back",
+     "dances": 1,
+     "from": "lezginka",
+     "lesson": "QqBmBoKoyGk"
+    }
+   ]
+  },
   "raise": {
    "dances": 5,
    "steps": [
@@ -17085,6 +16972,75 @@
    ],
    "care": []
   },
+  "rotation": {
+   "dances": 5,
+   "steps": [
+    {
+     "dance": "bollywood",
+     "name": "Bollywood",
+     "step": "Rotations",
+     "counts": null,
+     "lesson": "YqEaEz2yUhg"
+    },
+    {
+     "dance": "ndombolo",
+     "name": "Ndombolo",
+     "step": "Hip Rotation",
+     "counts": "forwards, left, backwards, right",
+     "lesson": "rz7x3j7UKCg"
+    },
+    {
+     "dance": "dutty-wine",
+     "name": "Dutty Wine",
+     "step": "Full Rotation",
+     "counts": "1-8",
+     "lesson": "rfW-EqHTjP0"
+    },
+    {
+     "dance": "afro-fusion",
+     "name": "Afro fusion",
+     "step": "Rotation",
+     "counts": "1-2-3-4",
+     "lesson": "fwwvrYnl1hk"
+    },
+    {
+     "dance": "meringue-haiti",
+     "name": "Haitian Meringue",
+     "step": "Rotation",
+     "counts": "1-2-3-4-5-6-7-8",
+     "lesson": "cMLl40z9ssw"
+    }
+   ],
+   "teachers_say": [],
+   "goes_wrong": [
+    {
+     "text": "Moving legs incorrectly during hip rotation instead of keeping the lower body stable",
+     "dances": 1,
+     "from": "ndombolo",
+     "lesson": "rz7x3j7UKCg"
+    },
+    {
+     "text": "Confusing the direction of rotation with standard waltz progression",
+     "dances": 1,
+     "from": "musette",
+     "lesson": "wDSnODR8WVg"
+    },
+    {
+     "text": "Starting on the wrong foot for the line dance rotation",
+     "dances": 1,
+     "from": "hully-gully",
+     "lesson": "BDBCZ8hdUfY"
+    },
+    {
+     "text": "The group is doing three rotations instead of two.",
+     "dances": 1,
+     "from": "soke",
+     "lesson": "k9shEL4DPyI"
+    }
+   ],
+   "pictures": [],
+   "care": []
+  },
   "run": {
    "dances": 5,
    "steps": [
@@ -17110,18 +17066,18 @@
      "lesson": "r408kWSr1qU"
     },
     {
-     "dance": "carioca-dance",
-     "name": "Carioca (dance)",
-     "step": "Carioca Run",
-     "counts": "a-1-a-2",
-     "lesson": "nT1N5wumGCg"
-    },
-    {
      "dance": "ganggangsullae",
      "name": "Ganggangsullae",
      "step": "Running",
      "counts": "1-2-3-4",
      "lesson": "Y-JkP7B6MmY"
+    },
+    {
+     "dance": "carioca-dance",
+     "name": "Carioca (dance)",
+     "step": "Carioca Run",
+     "counts": "a-1-a-2",
+     "lesson": "nT1N5wumGCg"
     }
    ],
    "teachers_say": [
@@ -17609,6 +17565,312 @@
    "pictures": [],
    "care": []
   },
+  "stand": {
+   "dances": 5,
+   "steps": [
+    {
+     "dance": "contemporary-dance",
+     "name": "Contemporary dance",
+     "step": "stand",
+     "counts": "7-8",
+     "lesson": "Ka6EJtQEiVk"
+    },
+    {
+     "dance": "raqs-sharqi-egypt",
+     "name": "Raqs Sharqi",
+     "step": "Standing Cat and Cow",
+     "counts": "4 counts",
+     "lesson": "m-_LShBDrzQ"
+    },
+    {
+     "dance": "acro-dance",
+     "name": "Acro dance",
+     "step": "Rock to stand up",
+     "counts": "3",
+     "lesson": "uuq6UbhrgM4"
+    },
+    {
+     "dance": "legong",
+     "name": "Legong",
+     "step": "Standing movement",
+     "counts": "tu-wa-ga-pat",
+     "lesson": "NVlPcN7WvRo"
+    },
+    {
+     "dance": "nihon-buyo-japan",
+     "name": "Nihon Buyo",
+     "step": "Standing",
+     "counts": null,
+     "lesson": "uzg42APfN0M"
+    }
+   ],
+   "teachers_say": [
+    {
+     "text": "stand all the way up",
+     "dances": 1,
+     "from": "contemporary-dance",
+     "lesson": "Ka6EJtQEiVk"
+    },
+    {
+     "text": "Stand like a soldier",
+     "dances": 1,
+     "from": "fouette",
+     "lesson": "Rq0ovsiB4MQ"
+    },
+    {
+     "text": "make sure that you are standing properly",
+     "dances": 1,
+     "from": "xibelani",
+     "lesson": "362T3sE2-qk"
+    },
+    {
+     "text": "Stand close together",
+     "dances": 1,
+     "from": "ganggangsullae",
+     "lesson": "Y-JkP7B6MmY"
+    },
+    {
+     "text": "Stand on the ball of the foot",
+     "dances": 1,
+     "from": "capoeira",
+     "lesson": "SYCkpOTcONY"
+    },
+    {
+     "text": "stand with feet apart",
+     "dances": 1,
+     "from": "soukous",
+     "lesson": "woU81W7HjNE"
+    },
+    {
+     "text": "Stand with your feet slightly wider",
+     "dances": 1,
+     "from": "capoeira",
+     "lesson": "SYCkpOTcONY"
+    }
+   ],
+   "goes_wrong": [
+    {
+     "text": "Standing still while pushing the hoop, which reduces energy",
+     "dances": 1,
+     "from": "hooping",
+     "lesson": "JW-Wph0msuw"
+    },
+    {
+     "text": "Standing and lifting instead of maintaining the half-seated posture",
+     "dances": 1,
+     "from": "kuchipudi-india",
+     "lesson": "4nI935oX7oo"
+    },
+    {
+     "text": "standing up straight while doing the twist",
+     "dances": 1,
+     "from": "azonto-ghana",
+     "lesson": "Uf1b2imKYL0"
+    },
+    {
+     "text": "Bending over instead of standing straight",
+     "dances": 1,
+     "from": "haka",
+     "lesson": "H2deYzImsT0"
+    },
+    {
+     "text": "Standing too straight on the wave arm movement",
+     "dances": 1,
+     "from": "street-dance",
+     "lesson": "BwW86DjobrA"
+    },
+    {
+     "text": "Standing up too straight without enough bounce or hip relaxation",
+     "dances": 1,
+     "from": "biguine-martinique",
+     "lesson": "bcADy9A9BzM"
+    },
+    {
+     "text": "standing up too tall during the movements",
+     "dances": 1,
+     "from": "ula",
+     "lesson": "hya96wChhYQ"
+    }
+   ],
+   "pictures": [
+    {
+     "text": "Stand like a soldier",
+     "dances": 1,
+     "from": "fouette",
+     "lesson": "Rq0ovsiB4MQ"
+    },
+    {
+     "text": "she has this circle, right? so she's standing in this circle",
+     "dances": 1,
+     "from": "west-coast-swing",
+     "lesson": "_W1ntFc1BSE"
+    },
+    {
+     "text": "Standing cat and cow",
+     "dances": 1,
+     "from": "raqs-sharqi-egypt",
+     "lesson": "m-_LShBDrzQ"
+    }
+   ],
+   "care": [
+    {
+     "text": "Make sure you are standing in an absolutely comfortable position",
+     "dances": 1,
+     "from": "belly-dance",
+     "lesson": "6ur6ge5fvk0"
+    },
+    {
+     "text": "Stand with your back straight to be nice and solid",
+     "dances": 1,
+     "from": "haka",
+     "lesson": "H2deYzImsT0"
+    }
+   ]
+  },
+  "stretch": {
+   "dances": 5,
+   "steps": [
+    {
+     "dance": "bollywood",
+     "name": "Bollywood",
+     "step": "Arms Stretches",
+     "counts": null,
+     "lesson": "rFLYjdk3qi0"
+    },
+    {
+     "dance": "belly-dance",
+     "name": "Belly dance",
+     "step": "Hip Side Stretch",
+     "counts": "4-3-2-1",
+     "lesson": "zZ-LJxf3reI"
+    },
+    {
+     "dance": "greek-dance",
+     "name": "Greek dance",
+     "step": "Sit and Stretch",
+     "counts": "1-2-3-4-5-6-7-8",
+     "lesson": "sufzux6dIyQ"
+    },
+    {
+     "dance": "armenian-dance",
+     "name": "Armenian dance",
+     "step": "Walk X 4, Bounce & Stretch",
+     "counts": "1-8",
+     "lesson": "jvzpnqYsLpw"
+    },
+    {
+     "dance": "dab",
+     "name": "Dab",
+     "step": "Stretch",
+     "counts": null,
+     "lesson": "UqoszwFlXq8"
+    }
+   ],
+   "teachers_say": [
+    {
+     "text": "<anchor and stretch>",
+     "dances": 1,
+     "from": "west-coast-swing",
+     "lesson": "hEzyT0LJ8F4"
+    },
+    {
+     "text": "Sit and stretch",
+     "dances": 1,
+     "from": "greek-dance",
+     "lesson": "sufzux6dIyQ"
+    },
+    {
+     "text": "keep the arm stretched",
+     "dances": 1,
+     "from": "strathspey-scotland",
+     "lesson": "_70yAmbEeY4"
+    },
+    {
+     "text": "Keep your upright position and hands stretched.",
+     "dances": 1,
+     "from": "sirtaki",
+     "lesson": "yH8zd542eXY"
+    },
+    {
+     "text": "Stretch bend parallel stretch",
+     "dances": 1,
+     "from": "hip-hop",
+     "lesson": "1WIA6Yvj8Yg"
+    },
+    {
+     "text": "stretch your stretchy band up",
+     "dances": 1,
+     "from": "american-smooth",
+     "lesson": "biqTE4iqxW8"
+    }
+   ],
+   "goes_wrong": [
+    {
+     "text": "Rounding the back during a stretch",
+     "dances": 1,
+     "from": "jazz-dance",
+     "lesson": "KmVMInvINt4"
+    },
+    {
+     "text": "stretching too much in the beginning",
+     "dances": 1,
+     "from": "tribal-fusion-belly-dance",
+     "lesson": "fbPJIHvtkvE"
+    },
+    {
+     "text": "crunched up back during a pyramid stretch",
+     "dances": 1,
+     "from": "jazz-dance",
+     "lesson": "NnWVlVfrBeY"
+    },
+    {
+     "text": "Not keeping arms stretched and high",
+     "dances": 1,
+     "from": "sirtaki",
+     "lesson": "yH8zd542eXY"
+    },
+    {
+     "text": "Not stretching the ankle enough, leading to ankle strain",
+     "dances": 1,
+     "from": "chula-portugal",
+     "lesson": "0_DbhlofnuA"
+    }
+   ],
+   "pictures": [
+    {
+     "text": "It's like stretching a rubber band",
+     "dances": 1,
+     "from": "west-coast-swing",
+     "lesson": "hO1wab7pRCM"
+    }
+   ],
+   "care": [
+    {
+     "text": "Keep a flat back during stretches",
+     "dances": 1,
+     "from": "jazz-dance",
+     "lesson": "KmVMInvINt4"
+    },
+    {
+     "text": "Stretch your hip flexors to increase range",
+     "dances": 1,
+     "from": "bhangra",
+     "lesson": "uZW5Sfk_MZE"
+    },
+    {
+     "text": "If your body starts to hurt, especially your lower back, stop and work on stretching your back and engaging your abs.",
+     "dances": 1,
+     "from": "solea",
+     "lesson": "LQcX7FgRvyM"
+    },
+    {
+     "text": "stretch out your spine as much as you can",
+     "dances": 1,
+     "from": "dancesport",
+     "lesson": "jlY_nxpQJIQ"
+    }
+   ]
+  },
   "time": {
    "dances": 5,
    "steps": [
@@ -17813,6 +18075,99 @@
     }
    ]
   },
+  "tres": {
+   "dances": 5,
+   "steps": [
+    {
+     "dance": "zamacueca",
+     "name": "Zamacueca",
+     "step": "Paso tres",
+     "counts": "1-2-3",
+     "lesson": "5d7LA6bcok4"
+    },
+    {
+     "dance": "forro",
+     "name": "Forro",
+     "step": "Lateral em dois tempos com três passos",
+     "counts": "1-2-3-and",
+     "lesson": "SGI8bkmTOyw"
+    },
+    {
+     "dance": "chilena-mexico",
+     "name": "Chilena",
+     "step": "Zapateado de tres con acento",
+     "counts": "1-2-3",
+     "lesson": "99c1p2y-STM"
+    },
+    {
+     "dance": "muneira",
+     "name": "Muneira",
+     "step": "Tres abro pecho",
+     "counts": "1-2-3",
+     "lesson": "tvZx3TPEShk"
+    },
+    {
+     "dance": "sanjuanero",
+     "name": "Sanjuanero",
+     "step": "Tres Cuartos",
+     "counts": null,
+     "lesson": "32tP4292r6A"
+    }
+   ],
+   "teachers_say": [
+    {
+     "text": "Un dos tres",
+     "dances": 8,
+     "from": "zapateado-spain",
+     "lesson": "MNhax1i24Wg"
+    },
+    {
+     "text": "Un dos tres un dos tres",
+     "dances": 2,
+     "from": "cueca",
+     "lesson": "uwOtOHK1jOw"
+    },
+    {
+     "text": "Y uno dos tres cuatro",
+     "dances": 1,
+     "from": "quebradita",
+     "lesson": "BGsD92DDFR4"
+    },
+    {
+     "text": "Y uno dos tres cuatro cinco seis siete ocho",
+     "dances": 1,
+     "from": "bomba",
+     "lesson": "4nFyLdsyIgk"
+    },
+    {
+     "text": "Paso número tres",
+     "dances": 1,
+     "from": "zamacueca",
+     "lesson": "5d7LA6bcok4"
+    },
+    {
+     "text": "Un, dos, tres, cuatro, cinco, seis",
+     "dances": 1,
+     "from": "sevillanas",
+     "lesson": "KWpbsoVo33g"
+    },
+    {
+     "text": "Tres, cuatro, cinco, seis",
+     "dances": 1,
+     "from": "alegras",
+     "lesson": "vJV8QJSLAj4"
+    },
+    {
+     "text": "en tres tiempos",
+     "dances": 1,
+     "from": "tondero",
+     "lesson": "Wk8gppGHBwg"
+    }
+   ],
+   "goes_wrong": [],
+   "pictures": [],
+   "care": []
+  },
   "waltz": {
    "dances": 5,
    "steps": [
@@ -17875,13 +18230,6 @@
      "lesson": "MNhax1i24Wg"
     },
     {
-     "dance": "chilena-mexico",
-     "name": "Chilena",
-     "step": "Zapateado de tres con acento",
-     "counts": "1-2-3",
-     "lesson": "99c1p2y-STM"
-    },
-    {
      "dance": "alegras",
      "name": "Alegrías",
      "step": "Remate de zapateado",
@@ -17894,6 +18242,13 @@
      "step": "Zapateado",
      "counts": "1-2",
      "lesson": "ZyLn7x4Le1M"
+    },
+    {
+     "dance": "chilena-mexico",
+     "name": "Chilena",
+     "step": "Zapateado de tres con acento",
+     "counts": "1-2-3",
+     "lesson": "99c1p2y-STM"
     },
     {
      "dance": "la-raspa",
@@ -17923,12 +18278,78 @@
   }
  },
  "dances": {
+  "acharuli": {
+   "name": "Acharuli",
+   "words": [
+    "arm",
+    "backward",
+    "forward",
+    "open",
+    "plie",
+    "turn"
+   ],
+   "same_words_as": [
+    {
+     "slug": "bachata",
+     "name": "Bachata",
+     "ready": true,
+     "words": [
+      "arm",
+      "forward",
+      "open",
+      "turn"
+     ]
+    },
+    {
+     "slug": "rhumba",
+     "name": "Rhumba",
+     "ready": true,
+     "words": [
+      "arm",
+      "forward",
+      "open",
+      "turn"
+     ]
+    },
+    {
+     "slug": "gay-gordons",
+     "name": "Gay Gordons",
+     "ready": true,
+     "words": [
+      "backward",
+      "forward",
+      "turn"
+     ]
+    },
+    {
+     "slug": "milonga",
+     "name": "Milonga",
+     "ready": true,
+     "words": [
+      "backward",
+      "forward",
+      "turn"
+     ]
+    },
+    {
+     "slug": "russian-folk-dance",
+     "name": "Russian folk dance",
+     "ready": false,
+     "words": [
+      "forward",
+      "open",
+      "turn"
+     ]
+    }
+   ]
+  },
   "acro-dance": {
    "name": "Acro dance",
    "words": [
     "kick",
     "leg",
-    "rock"
+    "rock",
+    "stand"
    ],
    "same_words_as": []
   },
@@ -17976,7 +18397,8 @@
    "name": "Afro fusion",
    "words": [
     "body",
-    "footwork"
+    "footwork",
+    "rotation"
    ],
    "same_words_as": []
   },
@@ -18820,6 +19242,7 @@
     "pull",
     "raise",
     "roll",
+    "rotation",
     "run",
     "shift",
     "shoulder",
@@ -19292,6 +19715,14 @@
    "words": [
     "base",
     "movimiento"
+   ],
+   "same_words_as": []
+  },
+  "capoeira": {
+   "name": "Capoeira",
+   "words": [
+    "frente",
+    "lateral"
    ],
    "same_words_as": []
   },
@@ -19900,10 +20331,22 @@
     "frente",
     "giro",
     "lateral",
+    "tres",
     "triple",
     "zapateado"
    ],
-   "same_words_as": []
+   "same_words_as": [
+    {
+     "slug": "forro",
+     "name": "Forro",
+     "ready": true,
+     "words": [
+      "frente",
+      "lateral",
+      "tres"
+     ]
+    }
+   ]
   },
   "chula-portugal": {
    "name": "Chula",
@@ -20060,6 +20503,7 @@
     "plie",
     "roll",
     "shoulder",
+    "stand",
     "sway"
    ],
    "same_words_as": [
@@ -20632,6 +21076,13 @@
    ],
    "same_words_as": []
   },
+  "dutty-wine": {
+   "name": "Dutty Wine",
+   "words": [
+    "rotation"
+   ],
+   "same_words_as": []
+  },
   "ekitaguriro": {
    "name": "Ekitaguriro",
    "words": [
@@ -20824,6 +21275,13 @@
    ],
    "same_words_as": []
   },
+  "festejo": {
+   "name": "Festejo",
+   "words": [
+    "avance"
+   ],
+   "same_words_as": []
+  },
   "finger-tutting": {
    "name": "Finger Tutting",
    "words": [
@@ -20874,9 +21332,21 @@
    "words": [
     "frente",
     "lateral",
-    "passo"
+    "passo",
+    "tres"
    ],
-   "same_words_as": []
+   "same_words_as": [
+    {
+     "slug": "chilena-mexico",
+     "name": "Chilena",
+     "ready": true,
+     "words": [
+      "frente",
+      "lateral",
+      "tres"
+     ]
+    }
+   ]
   },
   "fouette": {
    "name": "Fouetté",
@@ -21037,12 +21507,12 @@
      ]
     },
     {
-     "slug": "latin-dance",
-     "name": "Latin dance",
+     "slug": "baladi",
+     "name": "Baladi",
      "ready": false,
      "words": [
-      "forward",
       "hip",
+      "kick",
       "side"
      ]
     }
@@ -21136,6 +21606,16 @@
      ]
     },
     {
+     "slug": "acharuli",
+     "name": "Acharuli",
+     "ready": true,
+     "words": [
+      "backward",
+      "forward",
+      "turn"
+     ]
+    },
+    {
      "slug": "milonga",
      "name": "Milonga",
      "ready": true,
@@ -21159,16 +21639,6 @@
      "slug": "russian-folk-dance",
      "name": "Russian folk dance",
      "ready": false,
-     "words": [
-      "forward",
-      "turn",
-      "walk"
-     ]
-    },
-    {
-     "slug": "sequence-dance",
-     "name": "Sequence dance",
-     "ready": true,
      "words": [
       "forward",
       "turn",
@@ -21258,69 +21728,6 @@
     "plie"
    ],
    "same_words_as": []
-  },
-  "grass-dance": {
-   "name": "Grass dance",
-   "words": [
-    "cross",
-    "kick",
-    "left",
-    "right",
-    "spin"
-   ],
-   "same_words_as": [
-    {
-     "slug": "cotton-eyed-joe",
-     "name": "Cotton-Eyed Joe",
-     "ready": true,
-     "words": [
-      "kick",
-      "left",
-      "right",
-      "spin"
-     ]
-    },
-    {
-     "slug": "virginia-reel",
-     "name": "Virginia reel",
-     "ready": true,
-     "words": [
-      "left",
-      "right",
-      "spin"
-     ]
-    },
-    {
-     "slug": "virginia-reel-dance",
-     "name": "Virginia reel (dance)",
-     "ready": false,
-     "words": [
-      "cross",
-      "left",
-      "right"
-     ]
-    },
-    {
-     "slug": "cupid-shuffle",
-     "name": "Cupid Shuffle",
-     "ready": true,
-     "words": [
-      "kick",
-      "left",
-      "right"
-     ]
-    },
-    {
-     "slug": "electric-slide",
-     "name": "Electric Slide",
-     "ready": false,
-     "words": [
-      "kick",
-      "left",
-      "right"
-     ]
-    }
-   ]
   },
   "greek-dance": {
    "name": "Greek dance",
@@ -21863,13 +22270,6 @@
    ],
    "same_words_as": []
   },
-  "huiyen-lallong": {
-   "name": "Huyen Lallong",
-   "words": [
-    "footwork"
-   ],
-   "same_words_as": []
-  },
   "hully-gully": {
    "name": "Hully Gully",
    "words": [
@@ -22226,6 +22626,15 @@
    "name": "Jive",
    "words": [
     "footwork"
+   ],
+   "same_words_as": []
+  },
+  "jonkonnu": {
+   "name": "Jonkonnu",
+   "words": [
+    "down",
+    "side",
+    "turn"
    ],
    "same_words_as": []
   },
@@ -22845,6 +23254,13 @@
    ],
    "same_words_as": []
   },
+  "legong": {
+   "name": "Legong",
+   "words": [
+    "stand"
+   ],
+   "same_words_as": []
+  },
   "lezginka": {
    "name": "Lezginka",
    "words": [
@@ -23458,6 +23874,67 @@
    ],
    "same_words_as": []
   },
+  "meringue-haiti": {
+   "name": "Haitian Meringue",
+   "words": [
+    "back",
+    "forward",
+    "rotation",
+    "side"
+   ],
+   "same_words_as": [
+    {
+     "slug": "bachata",
+     "name": "Bachata",
+     "ready": true,
+     "words": [
+      "back",
+      "forward",
+      "side"
+     ]
+    },
+    {
+     "slug": "cuban-rumba",
+     "name": "Cuban Rumba",
+     "ready": true,
+     "words": [
+      "back",
+      "forward",
+      "side"
+     ]
+    },
+    {
+     "slug": "latin-dance",
+     "name": "Latin dance",
+     "ready": false,
+     "words": [
+      "back",
+      "forward",
+      "side"
+     ]
+    },
+    {
+     "slug": "rhumba",
+     "name": "Rhumba",
+     "ready": true,
+     "words": [
+      "back",
+      "forward",
+      "side"
+     ]
+    },
+    {
+     "slug": "salsa",
+     "name": "Salsa",
+     "ready": true,
+     "words": [
+      "back",
+      "forward",
+      "side"
+     ]
+    }
+   ]
+  },
   "mexican-cumbia": {
    "name": "Mexican cumbia",
    "words": [
@@ -23484,6 +23961,16 @@
     "turn"
    ],
    "same_words_as": [
+    {
+     "slug": "acharuli",
+     "name": "Acharuli",
+     "ready": true,
+     "words": [
+      "backward",
+      "forward",
+      "turn"
+     ]
+    },
     {
      "slug": "gay-gordons",
      "name": "Gay Gordons",
@@ -23519,38 +24006,6 @@
       "backward",
       "forward",
       "left"
-     ]
-    }
-   ]
-  },
-  "modern-dance": {
-   "name": "Modern Dance",
-   "words": [
-    "chest",
-    "circle",
-    "forward",
-    "pull",
-    "walk"
-   ],
-   "same_words_as": [
-    {
-     "slug": "bollywood",
-     "name": "Bollywood",
-     "ready": false,
-     "words": [
-      "circle",
-      "pull",
-      "walk"
-     ]
-    },
-    {
-     "slug": "latin-dance",
-     "name": "Latin dance",
-     "ready": false,
-     "words": [
-      "circle",
-      "forward",
-      "walk"
      ]
     }
    ]
@@ -23592,6 +24047,7 @@
    "words": [
     "base",
     "brazos",
+    "tres",
     "vuelta"
    ],
    "same_words_as": []
@@ -23602,7 +24058,8 @@
     "arm",
     "hip",
     "leg",
-    "posture"
+    "posture",
+    "rotation"
    ],
    "same_words_as": []
   },
@@ -23622,6 +24079,7 @@
     "hand",
     "sit",
     "slide",
+    "stand",
     "turn",
     "walk"
    ],
@@ -24187,7 +24645,8 @@
    "name": "Raqs Sharqi",
    "words": [
     "plie",
-    "rock"
+    "rock",
+    "stand"
    ],
    "same_words_as": []
   },
@@ -24735,6 +25194,13 @@
     }
    ]
   },
+  "sanjuanero": {
+   "name": "Sanjuanero",
+   "words": [
+    "tres"
+   ],
+   "same_words_as": []
+  },
   "sasa": {
    "name": "Sasa",
    "words": [
@@ -25216,6 +25682,16 @@
      ]
     },
     {
+     "slug": "acharuli",
+     "name": "Acharuli",
+     "ready": true,
+     "words": [
+      "forward",
+      "open",
+      "turn"
+     ]
+    },
+    {
      "slug": "bachata",
      "name": "Bachata",
      "ready": true,
@@ -25229,16 +25705,6 @@
      "slug": "rhumba",
      "name": "Rhumba",
      "ready": true,
-     "words": [
-      "forward",
-      "open",
-      "turn"
-     ]
-    },
-    {
-     "slug": "russian-folk-dance",
-     "name": "Russian folk dance",
-     "ready": false,
      "words": [
       "forward",
       "open",
@@ -25444,8 +25910,9 @@
   "syrtos": {
    "name": "Syrtos",
    "words": [
+    "foot",
     "left",
-    "right"
+    "spin"
    ],
    "same_words_as": []
   },
@@ -26300,9 +26767,9 @@
      ]
     },
     {
-     "slug": "rhumba",
-     "name": "Rhumba",
-     "ready": true,
+     "slug": "meringue-haiti",
+     "name": "Haitian Meringue",
+     "ready": false,
      "words": [
       "back",
       "forward",
@@ -26310,8 +26777,8 @@
      ]
     },
     {
-     "slug": "salsa",
-     "name": "Salsa",
+     "slug": "rhumba",
+     "name": "Rhumba",
      "ready": true,
      "words": [
       "back",
@@ -26514,16 +26981,6 @@
      ]
     },
     {
-     "slug": "grass-dance",
-     "name": "Grass dance",
-     "ready": false,
-     "words": [
-      "left",
-      "right",
-      "spin"
-     ]
-    },
-    {
      "slug": "regency-dance",
      "name": "Regency dance",
      "ready": true,
@@ -26539,6 +26996,16 @@
      "ready": false,
      "words": [
       "back",
+      "left",
+      "right"
+     ]
+    },
+    {
+     "slug": "virginia-reel-dance",
+     "name": "Virginia reel (dance)",
+     "ready": false,
+     "words": [
+      "hand",
       "left",
       "right"
      ]
@@ -26565,16 +27032,6 @@
       "arm",
       "cross",
       "hand",
-      "right"
-     ]
-    },
-    {
-     "slug": "grass-dance",
-     "name": "Grass dance",
-     "ready": false,
-     "words": [
-      "cross",
-      "left",
       "right"
      ]
     },
@@ -26606,6 +27063,16 @@
       "bow",
       "hand",
       "turn"
+     ]
+    },
+    {
+     "slug": "west-coast-swing",
+     "name": "West Coast Swing",
+     "ready": false,
+     "words": [
+      "arm",
+      "left",
+      "right"
      ]
     }
    ]
@@ -26820,12 +27287,12 @@
      ]
     },
     {
-     "slug": "bon-odori-japan",
-     "name": "Bon Odori",
-     "ready": false,
+     "slug": "cotton-eyed-joe",
+     "name": "Cotton-Eyed Joe",
+     "ready": true,
      "words": [
-      "arm",
-      "push",
+      "left",
+      "right",
       "side"
      ]
     }
@@ -26842,15 +27309,6 @@
    "name": "Wititi",
    "words": [
     "vuelta"
-   ],
-   "same_words_as": []
-  },
-  "worship-dance": {
-   "name": "Worship dance",
-   "words": [
-    "arm",
-    "stretch",
-    "turn"
    ],
    "same_words_as": []
   },
@@ -26905,7 +27363,8 @@
    "name": "Zamacueca",
    "words": [
     "cadera",
-    "movimiento"
+    "movimiento",
+    "tres"
    ],
    "same_words_as": []
   },
@@ -27033,5 +27492,5 @@
    "same_words_as": []
   }
  },
- "updated": "2026-12-25"
+ "updated": "2026-12-26"
 }

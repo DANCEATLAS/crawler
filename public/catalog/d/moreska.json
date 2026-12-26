@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "moreska",
  "name": "Moreška",
- "state": "teaching_withheld",
+ "state": "story_ready_teaching_withheld",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "HR"
@@ -233,14 +233,13 @@
  },
  "readiness": {
   "standard": "AR-2",
-  "have": 5,
+  "have": 6,
   "of": 6,
-  "missing": [
-   {
-    "key": "sound",
-    "label": "the instruments and what the music sounds like"
-   }
-  ]
+  "via": {
+   "posture": "performance",
+   "rhythm": "performance",
+   "sound": "performance"
+  }
  },
  "teaching_withheld": "Another entry of this dance in the atlas is withheld as sacred or restricted (Moreska): the story is told, the dance is not taught under any of its entries.",
  "episodes": {
@@ -252,6 +251,6 @@
   "polished": false,
   "file": "episodes/moreska.json"
  },
- "fingerprint": "07a3cb83f14a61e6",
- "updated": "2026-12-24"
+ "fingerprint": "72b7ec91551447d2",
+ "updated": "2026-12-26"
 }

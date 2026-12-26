@@ -1,7 +1,24 @@
 {
   "candidate_material": {
-    "interaction_profile": {},
-    "movement_profile": {},
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "not described in sources",
+      "difficulty": "intermediate",
+      "footwork": "not described in sources",
+      "formation_and_space": "not described in sources",
+      "hips_and_torso": "not described in sources",
+      "levels_and_jumps": "not described in sources",
+      "partnering": "not described in sources",
+      "posture": "not described in sources",
+      "signature_moves": [],
+      "tempo_feel": "not described in sources",
+      "what_to_avoid": "not described in sources"
+    },
     "music_profile": {
       "instruments": [
         "steel drums",
@@ -35,10 +52,15 @@
       "tempo_bpm": "",
       "vocal_style": "highly rhythmic and harmonic vocals with pidgin English inflections"
     },
-    "teaching": {}
+    "teaching": {
+      "basic_steps": [],
+      "formation": "not described in sources",
+      "level_notes": "not described in sources",
+      "rhythm": "2/4 synkopierten Calypsorhythmus"
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "e8c0b51bf55114740bb6e46a40ebe6130384680412e062063c4a2b5c9bd7ed1b",
+  "fingerprint": "f3dfef2c1366fe6ca726dd325bb559cd535a54fe448eb29b4c4506d0f3f91edd",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -105,6 +127,6 @@
     "https://de.wikipedia.org/wiki/Calypso_(Musik)",
     "https://archive.org/details/BNA-DIG-ARUBIANA-3835"
   ],
-  "state": "teaching_withheld",
+  "state": "researching",
   "video_evidence": []
 }

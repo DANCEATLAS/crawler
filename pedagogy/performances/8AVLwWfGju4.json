@@ -1,10 +1,11 @@
 {
  "youtube_id": "8AVLwWfGju4",
- "slug": "balinese-dance",
- "dance": "Balinese dance",
+ "slug": "legong-bali-indonesia",
+ "dance": "Legong",
  "kind": "performance",
- "analysed_at": "2026-11-25T04:34:25Z",
+ "analysed_at": "2026-12-26T17:05:15Z",
  "url": "https://www.youtube.com/watch?v=8AVLwWfGju4",
+ "identity_card": false,
  "observation_window": {
   "start_s": 0,
   "end_s": 300,
@@ -14,23 +15,22 @@
  },
  "status": "ok",
  "observation": {
-  "setting": "on a wooden stage decorated with traditional Balinese floral arrangements, offerings, and umbrellas, in front of an ornate temple gateway with stone guardian statues; musicians seated on the right side",
+  "setting": "Indonesian stage decorated with traditional architectural elements, carved pillars, and palm leaf ornaments, with seated musicians on the right",
   "dancers": "two female dancers, performing as a pair",
-  "formation_and_space": "symmetric side-by-side positioning, mirroring each other's movements across the stage space",
-  "posture": "low, wide stance with deep knee bends, torso upright with pronounced lower back curve and chest lifted",
-  "footwork": "frequent quick shuffles and steps on the balls of the feet coordinated with rapid percussive changes in weight; precise rhythmic foot placement matching the gamelan beats",
-  "arms_and_hands": "arms held wide with elbows bent at shoulder height, wrists flexed sharply, and fingers articulated in expressive gestures (mudras); holding traditional gold folding fans in one hand",
-  "hips_and_torso": "sharp lateral hip shifts and torso twists, matching the angular movements of head and eyes",
-  "partnering": "none; independent synchronized movement",
-  "levels_jumps_turns": "transitions between standing in deep plié and kneeling low to the ground; subtle turns and pivots without jumps",
-  "costume_and_props": "ornate gold and purple patterned traditional Balinese dance costumes with elaborate collars and long sashes (stagen), elaborate gilded headdresses adorned with yellow and white flowers, heavy makeup with expressive eyebrow styling; holding gold folding fans",
-  "cannot_infer": "exact subtleties of footwork articulation and fast toe-heel weight shifts obscured by distance and stage lighting",
+  "formation_and_space": "symmetric side-by-side positioning, mirroring each other's movements across the stage",
+  "posture": "deeply bent knees with low center of gravity, highly arched backs, and expressive head tilts",
+  "footwork": "intricate, rapid micro-steps, toe-heel shifts, and low crouches synchronized with percussion accents",
+  "arms_and_hands": "arms extended with elbows raised, highly articulated fingers flexing outward, holding and fluttering gold folding fans",
+  "hips_and_torso": "sharp lateral hip shifts and expressive torso sways in coordination with head movements",
+  "partnering": "none, independent parallel choreography",
+  "levels_jumps_turns": "low level and floor-adjacent kneeling postures, quick pivots and turns while maintaining low stance",
+  "costume_and_props": "elaborate patterned and gold-trimmed traditional Indonesian dance costumes with matching ornate floral headdresses and gold folding fans",
+  "cannot_infer": "exact foot placement details are obscured by long skirts and floor angles",
   "music_heard": {
    "instruments": [
-    "gamelan percussion ensemble",
-    "gongs",
-    "drums",
-    "cymbals"
+    "gong",
+    "metallophones",
+    "drums"
    ],
    "vocals": "none",
    "tempo_feel": "moderate",
@@ -38,32 +38,27 @@
   },
   "signature_moments": [
    {
-    "start_s": 21,
-    "end_s": 28,
-    "what": "dancers enter from the gateway in a low, wide squat, arms extended wide with fluttering fan gestures and rapid eye movements"
+    "start_s": 38,
+    "end_s": 48,
+    "what": "Dancers sit low on the floor with wide stance, rapidly fluttering gold fans while performing sharp eye and head darts."
    },
    {
-    "start_s": 36,
-    "end_s": 47,
-    "what": "synchronous descent to a low kneeling position while keeping fans and fingers articulating sharply to the music"
-   },
-   {
-    "start_s": 130,
-    "end_s": 145,
-    "what": "prolonged kneeling sequence with intricate hand articulation and sharp head turns to right and left"
+    "start_s": 131,
+    "end_s": 142,
+    "what": "Dancers remain seated in a low squat, holding arms out to the sides with fluttering fingers and coordinated head tilts."
    }
   ]
  },
  "verification": "model_candidate",
- "attempts": 1,
+ "attempts": 2,
  "identity": {
   "version": 2,
-  "asked_at": "2026-12-05T20:21:36Z",
+  "asked_at": "2026-12-26T17:15:59Z",
   "readings": [
    {
     "verdict": "this_dance",
-    "shows": "Legong, a refined genre of traditional Balinese dance",
-    "why": "The video depicts Legong, one of the three UNESCO-inscribed genres of Balinese dance, featuring traditional costumes, gamelan music, and characteristic angular movements.",
+    "shows": "A performance of the Legong dance, specifically the Legong Semarandhana style.",
+    "why": "The description details classic Legong elements: synchronized mirror movements, gold fans, intricate finger articulation, rapid eye movements, and traditional Balinese gamelan accompaniment.",
     "model": "gemini-3.1-flash-lite"
    }
   ],

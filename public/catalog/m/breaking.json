@@ -6,8 +6,8 @@
  "what_this_is": "the music card of this dance; music_cards.json says what a card is, what would fill each missing point, and what is never done",
  "points": {
   "held": 0,
-  "one_witness": 12,
-  "missing": 17
+  "one_witness": 11,
+  "missing": 18
  },
  "a_first_piece_could_be_asked_for": false,
  "the_music": {
@@ -39,17 +39,7 @@
  },
  "time": {
   "tempo": {
-   "state": "one witness",
-   "value": "its music runs at Typically 90-115 BPM",
-   "witnesses": [
-    "the dance's research"
-   ],
-   "beats_a_minute": [
-    90,
-    115
-   ],
-   "measured": [],
-   "say_otherwise": 0
+   "state": "missing"
   },
   "meter": {
    "state": "one witness",
@@ -85,6 +75,36 @@
      "counts": "1-5",
      "teacher": "VincaniTV",
      "lesson": "swId_MFHywI"
+    },
+    {
+     "step": "Step 1",
+     "counts": "1",
+     "teacher": "VincaniTV",
+     "lesson": "zPdQ1gN7Ngo"
+    },
+    {
+     "step": "Step 2",
+     "counts": "2",
+     "teacher": "VincaniTV",
+     "lesson": "zPdQ1gN7Ngo"
+    },
+    {
+     "step": "Step 3",
+     "counts": "3",
+     "teacher": "VincaniTV",
+     "lesson": "zPdQ1gN7Ngo"
+    },
+    {
+     "step": "Step 4",
+     "counts": "4",
+     "teacher": "VincaniTV",
+     "lesson": "zPdQ1gN7Ngo"
+    },
+    {
+     "step": "Step 5",
+     "counts": "5",
+     "teacher": "VincaniTV",
+     "lesson": "zPdQ1gN7Ngo"
     }
    ],
    "witnesses": [
@@ -161,7 +181,27 @@
    "state": "one witness",
    "value": [
     {
+     "call": "Cross",
+     "teachers": 1
+    },
+    {
      "call": "Pop your hips",
+     "teachers": 1
+    },
+    {
+     "call": "Step back",
+     "teachers": 1
+    },
+    {
+     "call": "Step behind",
+     "teachers": 1
+    },
+    {
+     "call": "Step in front",
+     "teachers": 1
+    },
+    {
+     "call": "Step out",
      "teachers": 1
     },
     {
@@ -195,5 +235,5 @@
   "the_tradition_is_named": "United States, North America",
   "inscribed_by_unesco": null
  },
- "updated": "2026-12-25"
+ "updated": "2026-12-26"
 }

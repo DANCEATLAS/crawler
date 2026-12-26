@@ -123,5 +123,70 @@
    }
   ],
   "verdict": "this_dance"
+ },
+ "steps_study": {
+  "version": 3,
+  "asked_at": "2026-12-26T16:59:13Z",
+  "window": {
+   "start_s": 39,
+   "end_s": 519,
+   "resolution": "low"
+  },
+  "human_verified": false,
+  "readings": [
+   {
+    "teaches_steps": true,
+    "counts_aloud": true,
+    "counting": "1-2-3-4-5-6-7-8",
+    "steps": [
+     {
+      "t": "1:26",
+      "name": "Side step and rotate",
+      "counts": "1-2",
+      "feet": "Step to the side, then rotate",
+      "body": "Right hand on partner's shoulder blade, left hand down"
+     },
+     {
+      "t": "1:31",
+      "name": "Across and rotate",
+      "counts": "3-4",
+      "feet": "Step across, then rotate",
+      "body": "Give partner rotation"
+     },
+     {
+      "t": "1:45",
+      "name": "Tap and replace",
+      "counts": "5-6",
+      "feet": "Tap in front, then replace weight",
+      "body": "Lead partner back"
+     },
+     {
+      "t": "1:49",
+      "name": "Bring around",
+      "counts": "7-8",
+      "feet": "Step and pivot",
+      "body": "Bring partner around"
+     },
+     {
+      "t": "1:59",
+      "name": "Step in",
+      "counts": "1-2-3-4",
+      "feet": "Step towards partner",
+      "body": "Hand and body come down to waist, arm wider"
+     },
+     {
+      "t": "2:27",
+      "name": "Lunge",
+      "counts": "5-6-7-8",
+      "feet": "Lunge out to the side",
+      "body": "Keep body up, arm up, transfer weight"
+     }
+    ],
+    "pattern": "The steps form a continuous sequence that repeats, starting from a closed hold position.",
+    "cannot_tell": "None",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "status": "one_reading"
  }
 }

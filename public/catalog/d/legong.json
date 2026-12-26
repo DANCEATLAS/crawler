@@ -510,24 +510,146 @@
  },
  "readiness": {
   "standard": "AR-2",
-  "have": 12,
+  "have": 14,
   "of": 15,
   "missing": [
    {
-    "key": "footwork_counts",
-    "label": "the steps with their counts"
-   },
-   {
     "key": "hero_video",
     "label": "a hero video that passed the vision check"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson the machine studied, with timestamps"
    }
   ],
+  "via": {
+   "footwork_counts": "lesson",
+   "study_video": "lesson"
+  },
   "ritual_context": true
  },
+ "lessons": [
+  {
+   "youtube_id": "NVlPcN7WvRo",
+   "url": "https://www.youtube.com/watch?v=NVlPcN7WvRo",
+   "title": "I challenged myself to learn Balinese Legong Dance in just a few weeks",
+   "channel": "Deena Verawati",
+   "analysed_on": "2026-12-26",
+   "level": "intermediate",
+   "language": "Indonesian",
+   "counting_scheme": "the teacher uses verbal cues like 'tup-tup-ja' and 'tu-wa-ga",
+   "parts": [
+    {
+     "t": "0:13",
+     "seconds": 13,
+     "segment": "breakdown",
+     "note": "The teacher demonstrates specific hand and arm movements while the student follows."
+    },
+    {
+     "t": "0:43",
+     "seconds": 43,
+     "segment": "breakdown",
+     "note": "The teacher corrects the student's head and neck alignment."
+    },
+    {
+     "t": "1:09",
+     "seconds": 69,
+     "segment": "follow_along",
+     "note": "The teacher leads a group of students through a sequence of movements."
+    },
+    {
+     "t": "1:46",
+     "seconds": 106,
+     "segment": "breakdown",
+     "note": "The teacher demonstrates and explains the seated movements."
+    },
+    {
+     "t": "3:03",
+     "seconds": 183,
+     "segment": "breakdown",
+     "note": "The teacher provides detailed physical corrections for the student's stance and arm positioning."
+    }
+   ],
+   "steps": [
+    {
+     "name": "Seated movement",
+     "counts": "tu-wa-ga-pat",
+     "description": "A sequence of arm and hand movements performed while in a seated position."
+    },
+    {
+     "name": "Standing movement",
+     "counts": "tu-wa-ga-pat",
+     "description": "A sequence of arm and hand movements performed while standing."
+    }
+   ],
+   "cues": [
+    "Kepalanya ke kiri",
+    "Tup-tup-ja",
+    "Tu-wa-ga-pat"
+   ],
+   "common_mistakes": [
+    "Incorrect head and neck alignment",
+    "Improper arm and hand positioning"
+   ],
+   "teacher_style": "The teacher provides direct, hands-on guidance, often physically adjusting the student's posture and limbs to ensure precision. He maintains a focused, serious atmosphere, emphasizing the technical accuracy required for the dance.",
+   "distinctive_method": "The teacher uses a combination of verbal rhythmic cues and direct physical manipulation to guide the student's movements.",
+   "what_works": [
+    "The teacher's hands-on corrections provide immediate feedback.",
+    "The repetition of movements helps in muscle memory."
+   ],
+   "what_hinders": [
+    "The complexity of the movements and the lack of verbal explanations for the underlying technique."
+   ],
+   "evidence": [
+    {
+     "start_s": 0,
+     "end_s": 10,
+     "topic": "movement",
+     "observation": "The teacher demonstrates a sequence of arm and hand movements while the student follows.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 43,
+     "end_s": 50,
+     "topic": "teaching",
+     "observation": "The teacher physically adjusts the student's head and neck position.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 109,
+     "end_s": 120,
+     "topic": "movement",
+     "observation": "The teacher leads a group of students through a sequence of movements.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 146,
+     "end_s": 155,
+     "topic": "movement",
+     "observation": "The teacher demonstrates and explains the seated movements.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 303,
+     "end_s": 315,
+     "topic": "teaching",
+     "observation": "The teacher provides detailed physical corrections for the student's stance and arm positioning.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
@@ -537,6 +659,6 @@
   "polished": false,
   "file": "episodes/legong.json"
  },
- "fingerprint": "16742888781dd496",
+ "fingerprint": "ac57cedd70b250c5",
  "updated": "2026-12-26"
 }

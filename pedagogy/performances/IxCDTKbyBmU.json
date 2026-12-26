@@ -1,0 +1,71 @@
+{
+ "youtube_id": "IxCDTKbyBmU",
+ "slug": "fisounis",
+ "dance": "Fisounis",
+ "kind": "performance",
+ "analysed_at": "2026-12-26T17:10:43Z",
+ "url": "https://www.youtube.com/watch?v=IxCDTKbyBmU",
+ "identity_card": false,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 300,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "observation": {
+  "setting": "indoor room with pale walls, a potted plant on the left and a wardrobe on the right",
+  "dancers": "one male solo dancer",
+  "formation_and_space": "solo dancer dancing in place, occasionally turning or traveling slightly side to side",
+  "posture": "upright torso, knees slightly bent during springy steps and lifts",
+  "footwork": "fast, light steps and hops in place, crossing steps, toe taps, and kicks, landing rhythmically with the music",
+  "arms_and_hands": "arms held wide out to the sides at shoulder height, elbows slightly soft, hands open",
+  "hips_and_torso": "torso remains upright and relatively stable while legs execute steps and kicks",
+  "partnering": "none",
+  "levels_jumps_turns": "hops and low springy jumps, leg extensions and high kicks to the front and side, occasional pivoting turns",
+  "costume_and_props": "black long-sleeved shirt, black trousers tucked into white socks with black shoes, and a dark sash wrapped around the waist",
+  "cannot_infer": "exact weight distribution on the floor due to static camera angle and low resolution",
+  "music_heard": {
+   "instruments": [
+    "accordion",
+    "percussion"
+   ],
+   "vocals": "none",
+   "tempo_feel": "fast",
+   "meter_feel": "duple"
+  },
+  "signature_moments": [
+   {
+    "start_s": 15,
+    "end_s": 27,
+    "what": "The dancer crosses one leg in front of the other while kicking and hopping rhythmically."
+   },
+   {
+    "start_s": 40,
+    "end_s": 52,
+    "what": "Extended high kicks crossing side to side with springing hops on the supporting leg."
+   },
+   {
+    "start_s": 118,
+    "end_s": 128,
+    "what": "Repeated side-to-side kicks with traveling steps and wide arms."
+   }
+  ]
+ },
+ "verification": "model_candidate",
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-26T17:20:12Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "A male solo performance of a traditional Greek dance from Epirus.",
+    "why": "The title and regional context match the dance, and the movements are consistent with traditional Greek solo dance styles from the Epirus region.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
+}

@@ -100,5 +100,122 @@
   ],
   "distinctive_method": "Continuous simultaneous chanting and movement practice without verbal breakdowns."
  },
- "attempts": 1
+ "attempts": 1,
+ "steps_study": {
+  "version": 3,
+  "asked_at": "2026-12-26T16:58:38Z",
+  "window": {
+   "start_s": 0,
+   "end_s": 480,
+   "resolution": "low"
+  },
+  "human_verified": false,
+  "readings": [
+   {
+    "teaches_steps": false,
+    "counts_aloud": false,
+    "counting": "",
+    "steps": [],
+    "pattern": "",
+    "cannot_tell": "The video shows a group rehearsal of a Noh dance accompanied by chanting, without a step-by-step breakdown.",
+    "model": "gemini-3.5-flash-lite"
+   },
+   {
+    "teaches_steps": true,
+    "counts_aloud": false,
+    "counting": "",
+    "steps": [
+     {
+      "t": "0:23",
+      "name": "Rising from kneeling",
+      "counts": "",
+      "feet": "Pushing up from kneeling position to standing",
+      "body": "Arms extend out to the sides, holding a fan in the right hand"
+     },
+     {
+      "t": "0:34",
+      "name": "Arm extension",
+      "counts": "",
+      "feet": "Standing, weight on both feet",
+      "body": "Arms extend horizontally to the sides, then move forward"
+     },
+     {
+      "t": "0:44",
+      "name": "Arm lift",
+      "counts": "",
+      "feet": "Standing, weight on both feet",
+      "body": "Arms lift above the head, then lower to the sides"
+     },
+     {
+      "t": "0:53",
+      "name": "Forward step",
+      "counts": "",
+      "feet": "Step forward with the right foot",
+      "body": "Arms extend forward, holding the fan in the right hand"
+     },
+     {
+      "t": "1:07",
+      "name": "Turn",
+      "counts": "",
+      "feet": "Pivot on the feet to turn the body",
+      "body": "Arms move in a circular motion, then extend forward"
+     },
+     {
+      "t": "1:16",
+      "name": "Forward step",
+      "counts": "",
+      "feet": "Step forward with the left foot",
+      "body": "Arms extend forward, holding the fan in the right hand"
+     },
+     {
+      "t": "1:30",
+      "name": "Fan movement",
+      "counts": "",
+      "feet": "Standing, weight on both feet",
+      "body": "Right hand brings the fan to the face, then extends forward"
+     },
+     {
+      "t": "1:44",
+      "name": "Turn",
+      "counts": "",
+      "feet": "Pivot on the feet to turn the body",
+      "body": "Arms move in a circular motion, then extend forward"
+     },
+     {
+      "t": "1:51",
+      "name": "Forward step",
+      "counts": "",
+      "feet": "Step forward with the right foot",
+      "body": "Arms extend forward, holding the fan in the right hand"
+     },
+     {
+      "t": "2:08",
+      "name": "Fan movement",
+      "counts": "",
+      "feet": "Standing, weight on both feet",
+      "body": "Right hand brings the fan to the face, then extends forward"
+     },
+     {
+      "t": "2:23",
+      "name": "Arm lift",
+      "counts": "",
+      "feet": "Standing, weight on both feet",
+      "body": "Arms lift above the head, then lower to the sides"
+     },
+     {
+      "t": "2:34",
+      "name": "Kneeling",
+      "counts": "",
+      "feet": "Lowering to a kneeling position",
+      "body": "Arms lower to the sides, then bring the fan to the lap"
+     }
+    ],
+    "pattern": "The dance consists of a series of forward steps, turns, and arm movements, repeating in a sequence.",
+    "cannot_tell": "The specific counts for each step are not provided by the teacher, and the video does not show the feet clearly at all times.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "status": "no_counts",
+  "likeness": 0.0
+ }
 }

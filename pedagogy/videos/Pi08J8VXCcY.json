@@ -96,5 +96,59 @@
   ],
   "distinctive_method": "Teaching traditional bamboo dance directly on stage during a wedding reception with live participants."
  },
- "attempts": 1
+ "attempts": 1,
+ "steps_study": {
+  "version": 3,
+  "asked_at": "2026-12-26T16:52:35Z",
+  "window": {
+   "start_s": 20,
+   "end_s": 500,
+   "resolution": "low"
+  },
+  "human_verified": false,
+  "readings": [
+   {
+    "teaches_steps": false,
+    "counts_aloud": false,
+    "counting": "",
+    "steps": [],
+    "pattern": "",
+    "cannot_tell": "The video shows guests attempting to learn and perform the dance along with instructors, but there is no formal step-by-step breakdown or verbal counting given.",
+    "model": "gemini-3.5-flash-lite"
+   },
+   {
+    "teaches_steps": true,
+    "counts_aloud": true,
+    "counting": "1-2-3-4",
+    "steps": [
+     {
+      "t": "0:33",
+      "name": "stepping between bamboo poles",
+      "counts": "1-2-3-4",
+      "feet": "step in and out of the space between the poles, alternating feet",
+      "body": "upright posture, arms at sides"
+     },
+     {
+      "t": "1:22",
+      "name": "jumping between bamboo poles",
+      "counts": "1-2-3-4",
+      "feet": "jump with both feet into the space between the poles, then jump out",
+      "body": "arms raised and moving rhythmically"
+     },
+     {
+      "t": "1:40",
+      "name": "stepping and jumping combination",
+      "counts": "1-2-3-4",
+      "feet": "alternate between stepping and jumping into the space between the poles",
+      "body": "arms moving in coordination with the steps"
+     }
+    ],
+    "pattern": "The dancers step or jump between the bamboo poles as they are rhythmically clapped together by others, repeating the sequence until they exit the poles.",
+    "cannot_tell": "The exact rhythm of the bamboo clapping and the specific names of the steps are not provided.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "status": "differ",
+  "likeness": 0.0
+ }
 }

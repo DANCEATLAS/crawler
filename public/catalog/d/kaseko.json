@@ -239,36 +239,16 @@
  },
  "readiness": {
   "standard": "AR-2",
-  "have": 4,
+  "have": 9,
   "of": 15,
   "missing": [
-   {
-    "key": "story",
-    "label": "origins, meaning and occasions, dress and setting — written from sources"
-   },
    {
     "key": "footwork_counts",
     "label": "the steps with their counts"
    },
    {
-    "key": "posture",
-    "label": "posture"
-   },
-   {
-    "key": "arms",
-    "label": "arms and hands"
-   },
-   {
-    "key": "formation",
-    "label": "formation and use of space"
-   },
-   {
     "key": "signature_moves",
     "label": "two or more signature moves"
-   },
-   {
-    "key": "rhythm",
-    "label": "tempo, meter or the teacher's count"
    },
    {
     "key": "lesson_plan",
@@ -286,8 +266,56 @@
     "key": "picture",
     "label": "a licensed picture or licensed footage"
    }
-  ]
+  ],
+  "via": {
+   "posture": "performance",
+   "arms": "performance",
+   "formation": "performance",
+   "rhythm": "performance"
+  }
  },
+ "performances": [
+  {
+   "youtube_id": "ncIjq3huO3o",
+   "url": "https://www.youtube.com/watch?v=ncIjq3huO3o",
+   "analysed_on": "2026-12-26",
+   "observation": {
+    "setting": "outdoor public park or field, daytime, likely a cultural festival or community event",
+    "dancers": "mixed group of women, solo and in pairs",
+    "formation_and_space": "informal, loose group, dancers move freely in a shared space",
+    "posture": "upright, relaxed, with slight knee bends and weight shifts",
+    "footwork": "rhythmic stepping, shifting weight from side to side, small steps, cannot see feet clearly due to grass and distance",
+    "arms_and_hands": "arms move naturally with the body, some dancers hold fans or small objects, one dancer holds a cane",
+    "hips_and_torso": "gentle swaying of hips and torso, fluid movements",
+    "partnering": "none, dancers move independently or alongside each other",
+    "levels_jumps_turns": "mostly upright, no jumps or floor work, occasional small turns",
+    "costume_and_props": "casual clothing, some in traditional-style patterned dresses, one woman with a cane, some holding fans",
+    "cannot_infer": "footwork details are obscured by grass and distance, exact weight transfer is difficult to determine",
+    "music_heard": {
+     "instruments": [
+      "drums",
+      "percussion",
+      "wind instrument"
+     ],
+     "vocals": "chorus",
+     "tempo_feel": "moderate",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 0,
+      "end_s": 10,
+      "what": "rhythmic swaying of the hips and torso while taking small, side-to-side steps"
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
@@ -297,6 +325,6 @@
   "polished": false,
   "file": "episodes/kaseko.json"
  },
- "fingerprint": "b670edd1b8838d48",
+ "fingerprint": "0ea3204e1021fad3",
  "updated": "2026-12-26"
 }

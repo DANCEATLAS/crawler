@@ -133,5 +133,95 @@
   ],
   "distinctive_method": "Breaking down the upper body arm circles separately for men and women due to costume differences."
  },
- "attempts": 1
+ "attempts": 1,
+ "steps_study": {
+  "version": 3,
+  "asked_at": "2026-12-26T16:55:21Z",
+  "window": {
+   "start_s": 0,
+   "end_s": 480,
+   "resolution": "low"
+  },
+  "human_verified": false,
+  "readings": [
+   {
+    "teaches_steps": true,
+    "counts_aloud": true,
+    "counting": "3-2-1",
+    "steps": [
+     {
+      "t": "0:17",
+      "name": "Posture",
+      "counts": "",
+      "feet": "Feet apart at shoulder width and knees slightly bent",
+      "body": "Hands on hips"
+     },
+     {
+      "t": "0:29",
+      "name": "Adelante - atrás",
+      "counts": "",
+      "feet": "Stepping forward and back, primarily with the right foot",
+      "body": "Arms relaxed at the sides"
+     },
+     {
+      "t": "0:44",
+      "name": "Kimba",
+      "counts": "",
+      "feet": "Forward and back step with a slight hip movement (kimba)",
+      "body": "Arms relaxed at the sides"
+     },
+     {
+      "t": "1:11",
+      "name": "Arm circles",
+      "counts": "",
+      "feet": "Maintaining the basic step",
+      "body": "Arms moving in circles at chest height"
+     }
+    ],
+    "pattern": "The basic steps (forward-back, kimba, and arm circles) are combined in a repeating sequence in the basic festejo posture.",
+    "cannot_tell": "",
+    "model": "gemini-3.5-flash-lite"
+   },
+   {
+    "teaches_steps": true,
+    "counts_aloud": true,
+    "counting": "3-2-1",
+    "steps": [
+     {
+      "t": "0:30",
+      "name": "forward and backward step",
+      "counts": "",
+      "feet": "right foot steps forward, then right foot steps backward",
+      "body": "arms are at the sides"
+     },
+     {
+      "t": "0:45",
+      "name": "forward and backward step with a shimmy",
+      "counts": "",
+      "feet": "right foot steps forward, then right foot steps backward with a small shimmy",
+      "body": "arms are at the sides"
+     },
+     {
+      "t": "1:11",
+      "name": "arm circles",
+      "counts": "",
+      "feet": "feet are stationary",
+      "body": "arms move in circles at chest height"
+     },
+     {
+      "t": "1:34",
+      "name": "full basic step",
+      "counts": "3-2-1",
+      "feet": "right foot steps forward, then right foot steps backward with a shimmy",
+      "body": "arms move in circles at chest height"
+     }
+    ],
+    "pattern": "The basic step is a combination of the forward-backward footwork and the arm circles, repeated in a continuous loop.",
+    "cannot_tell": "The exact tempo of the music is not specified, and the full range of motion for the arm circles is sometimes partially obscured by the camera angle.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "status": "no_counts",
+  "likeness": 0.0
+ }
 }

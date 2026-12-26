@@ -249,31 +249,131 @@
  },
  "readiness": {
   "standard": "AR-2",
-  "have": 11,
+  "have": 14,
   "of": 15,
   "missing": [
    {
-    "key": "footwork_counts",
-    "label": "the steps with their counts"
-   },
-   {
-    "key": "lesson_plan",
-    "label": "ordered basic steps or a lesson ladder"
-   },
-   {
     "key": "mistakes",
     "label": "what to avoid: common mistakes or safety"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson the machine studied, with timestamps"
    }
   ],
   "via": {
+   "footwork_counts": "lesson",
    "posture": "performance",
-   "signature_moves": "performance"
+   "signature_moves": "lesson",
+   "lesson_plan": "lesson",
+   "study_video": "lesson"
   }
  },
+ "lessons": [
+  {
+   "youtube_id": "NU1elcen4yM",
+   "url": "https://www.youtube.com/watch?v=NU1elcen4yM",
+   "title": "Pasos básicos de la Polka Paraguaya",
+   "channel": "Petra",
+   "analysed_on": "2026-12-26",
+   "level": "beginner",
+   "language": "Spanish",
+   "counting_scheme": "the teacher does not use a formal counting scheme, but rathe",
+   "parts": [
+    {
+     "t": "0:00",
+     "seconds": 0,
+     "segment": "full_demo",
+     "note": "The teacher performs the basic step of the Polka Paraguaya."
+    },
+    {
+     "t": "0:25",
+     "seconds": 25,
+     "segment": "context",
+     "note": "The teacher explains the meaning of the term 'guaraní' and how it relates to the dance."
+    },
+    {
+     "t": "0:35",
+     "seconds": 35,
+     "segment": "breakdown",
+     "note": "The teacher breaks down the basic step of the Polka Paraguaya."
+    },
+    {
+     "t": "1:11",
+     "seconds": 71,
+     "segment": "context",
+     "note": "The teacher introduces the 'polca yerutú' and explains its meaning."
+    },
+    {
+     "t": "1:29",
+     "seconds": 89,
+     "segment": "breakdown",
+     "note": "The teacher breaks down the steps for the 'polca yerutú'."
+    }
+   ],
+   "steps": [
+    {
+     "name": "paso básico",
+     "counts": "3",
+     "description": "Three movements performed while dragging the feet along the floor."
+    },
+    {
+     "name": "polca yerutú",
+     "counts": "3",
+     "description": "Three movements: one forward, one in place, and one backward."
+    }
+   ],
+   "cues": [
+    "arrastrados a ras del piso",
+    "marcando al frente",
+    "en el lugar",
+    "retrocediendo"
+   ],
+   "images": [
+    "como si estuvieran clavando o fijando algo en el piso"
+   ],
+   "teacher_style": "The teacher provides clear, concise explanations of the steps and their cultural context. He demonstrates the movements slowly and methodically, ensuring the viewer understands the mechanics of each step.",
+   "distinctive_method": "The teacher uses the meaning of the dance's name to explain the mechanics of the steps, such as 'guaraní' meaning 'to slide or drag' and 'yerutú' meaning 'nailed'.",
+   "what_works": [
+    "The teacher's clear and concise explanations",
+    "The slow and methodical demonstration of the steps"
+   ],
+   "what_hinders": [
+    "The lack of a formal counting scheme",
+    "The absence of music during the breakdown of the steps"
+   ],
+   "evidence": [
+    {
+     "start_s": 0,
+     "end_s": 24,
+     "topic": "movement",
+     "observation": "The teacher performs the basic step of the Polka Paraguaya, dragging his feet along the floor.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 35,
+     "end_s": 45,
+     "topic": "teaching",
+     "observation": "The teacher explains the basic step of the Polka Paraguaya, emphasizing the dragging movement.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 129,
+     "end_s": 150,
+     "topic": "movement",
+     "observation": "The teacher demonstrates the steps for the 'polca yerutú', moving forward, in place, and backward.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "performances": [
   {
    "youtube_id": "83WILv8HZBw",
@@ -330,6 +430,6 @@
   "polished": false,
   "file": "episodes/polka-paraguaya.json"
  },
- "fingerprint": "3f1cdb37c2e37c2c",
+ "fingerprint": "f73cc565fa298404",
  "updated": "2026-12-26"
 }

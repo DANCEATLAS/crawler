@@ -1,10 +1,11 @@
 {
  "youtube_id": "Y2hSomidg54",
- "slug": "brazilian-zouk",
- "dance": "Brazilian Zouk",
+ "slug": "zouk",
+ "dance": "Zouk",
  "kind": "performance",
- "analysed_at": "2026-11-25T21:36:24Z",
+ "analysed_at": "2026-12-26T17:05:33Z",
  "url": "https://www.youtube.com/watch?v=Y2hSomidg54",
+ "identity_card": false,
  "observation_window": {
   "start_s": 0,
   "end_s": 300,
@@ -14,21 +15,21 @@
  },
  "status": "ok",
  "observation": {
-  "setting": "A large, indoor room with a wooden dance floor, likely a workshop or studio, with an audience sitting on the floor around the perimeter.",
-  "dancers": "One couple, a man and a woman.",
-  "formation_and_space": "The couple dances in a small, central area, moving in a circular and linear path, often rotating.",
-  "posture": "The dancers maintain a flexible, upright torso with soft, bent knees, allowing for fluid weight shifts.",
-  "footwork": "The footwork is intricate and fast, involving small, quick steps that are difficult to track due to the camera's distance and movement. The dancers often use a side-to-side or forward-and-back weight transfer.",
-  "arms_and_hands": "The arms and hands are used for leading and following, with the man guiding the woman's movements. They often hold each other, with the man's hand on the woman's back or waist and the woman's hand on the man's shoulder or arm.",
-  "hips_and_torso": "The dancers exhibit fluid, continuous hip and torso movement, including isolations and gentle, rhythmic swaying.",
-  "partnering": "The dance is a close-contact partner dance, with the man leading and the woman following, characterized by constant, fluid connection.",
-  "levels_jumps_turns": "The dance includes frequent, fluid turns, spins, and dips, with the woman often being led into these movements by the man.",
-  "costume_and_props": "The man wears a black t-shirt and white pants with black stripes, and the woman wears a black crop top and white pants.",
-  "cannot_infer": "The fast, intricate footwork and subtle weight transfers are difficult to see clearly due to the camera's distance and movement.",
+  "setting": "a parquet-floored dance studio with spectators sitting and standing around the perimeter filming with phones and cameras",
+  "dancers": "one couple: one man and one woman",
+  "formation_and_space": "a single couple dancing in the center of the room, shifting positions and occasionally turning in place",
+  "posture": "upright torsos, knees slightly bent to allow smooth weight shifts and hip movement, close contact in upper body",
+  "footwork": "weight shifts and steps on beat, but rapid footwork is obscured by long trousers and camera angles",
+  "arms_and_hands": "the couple holds each other in a closed or semi-closed social dance embrace, with arms adjusting to guide turns and dips",
+  "hips_and_torso": "fluid hip movement and torso flexibility, with the woman executing sharp hair-whips and upper body rolls",
+  "partnering": "close partner dance with leading and following, spins, dips, and waist or shoulder holds",
+  "levels_jumps_turns": "frequent spins, full-body dips, and arched upper body bends",
+  "costume_and_props": "man wears a black t-shirt and white athletic pants with stripes; woman wears a cropped black t-shirt, white trousers, and heeled dance shoes",
+  "cannot_infer": "exact footwork placement and rapid weight transfers due to camera angles and long clothing obscuring the feet",
   "music_heard": {
    "instruments": [
     "synthesizer",
-    "drums"
+    "electronic drums"
    ],
    "vocals": "solo",
    "tempo_feel": "moderate",
@@ -36,42 +37,37 @@
   },
   "signature_moments": [
    {
-    "start_s": 0,
-    "end_s": 5,
-    "what": "The man leads the woman into a close embrace, followed by a series of fluid, rhythmic steps."
+    "start_s": 4,
+    "end_s": 9,
+    "what": "the man leads the woman into a close embrace with an upper body arch"
    },
    {
-    "start_s": 15,
-    "end_s": 20,
-    "what": "The man leads the woman into a spin, with her hair flowing as she turns."
+    "start_s": 14,
+    "end_s": 19,
+    "what": "a continuous spinning sequence with the woman whipping her hair"
    },
    {
-    "start_s": 40,
-    "end_s": 45,
-    "what": "The man leads the woman into a deep, controlled dip."
+    "start_s": 38,
+    "end_s": 42,
+    "what": "a deep backwards dip of the woman supported by the man"
    },
    {
     "start_s": 115,
     "end_s": 120,
-    "what": "The man leads the woman into a series of quick, fluid turns."
-   },
-   {
-    "start_s": 235,
-    "end_s": 240,
-    "what": "The man leads the woman into a close, intimate embrace, followed by a series of fluid, rhythmic steps."
+    "what": "a rapid turn under the arm leading into a body roll"
    }
   ]
  },
  "verification": "model_candidate",
- "attempts": 1,
+ "attempts": 2,
  "identity": {
   "version": 2,
-  "asked_at": "2026-12-06T20:14:40Z",
+  "asked_at": "2026-12-26T17:18:04Z",
   "readings": [
    {
     "verdict": "this_dance",
-    "shows": "A Brazilian Zouk partner dance performance.",
-    "why": "The description of fluid connection, spins, and deep dips matches the characteristic movements and partnering style of Brazilian Zouk.",
+    "shows": "Brazilian Zouk partner dance",
+    "why": "The video shows a couple performing Brazilian Zouk, which the library description explicitly identifies as a variant of Zouk incorporating fluid movements and cambrés.",
     "model": "gemini-3.1-flash-lite"
    }
   ],

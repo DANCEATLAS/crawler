@@ -212,49 +212,68 @@
     ]
    },
    "occasion": {
-    "grade": "one",
+    "grade": "read",
     "kinds": [
-     "words"
+     "words",
+     "film"
     ],
     "grades": [
      "care.where_it_belongs"
     ]
    },
    "dress": {
-    "grade": "one",
+    "grade": "general",
     "kinds": [
-     "words"
-    ]
+     "words",
+     "film"
+    ],
+    "in_their_words": {
+     "first": "everyday attire",
+     "second": "casual wear"
+    }
    },
    "formation": {
-    "grade": "one",
+    "grade": "general",
     "kinds": [
-     "words"
-    ]
+     "words",
+     "film"
+    ],
+    "in_their_words": {
+     "first": "group circles",
+     "second": "group dancing"
+    }
    },
    "partnering": {
-    "grade": "one",
+    "grade": "not_compared",
     "kinds": [
-     "words"
+     "words",
+     "film"
     ]
    },
    "posture": {
-    "grade": "one",
+    "grade": "general",
     "kinds": [
-     "words"
-    ]
+     "words",
+     "film"
+    ],
+    "in_their_words": {
+     "first": "knees bent",
+     "second": "knees bent"
+    }
    },
    "arms": {
-    "grade": "one",
+    "grade": "not_compared",
     "kinds": [
-     "words"
+     "words",
+     "film"
     ]
    },
    "steps": {
     "grade": "held",
     "kinds": [
      "words",
-     "lesson"
+     "lesson",
+     "film"
     ],
     "in_their_words": {
      "first": "resting the opposite foot on the ball to pivot and twist",
@@ -274,19 +293,25 @@
     ]
    },
    "tempo": {
-    "grade": "one",
+    "grade": "not_compared",
     "kinds": [
-     "words"
+     "words",
+     "film"
     ],
     "grades": [
      "core.tempo"
     ]
    },
    "instruments": {
-    "grade": "one",
+    "grade": "held",
     "kinds": [
-     "words"
-    ]
+     "words",
+     "film"
+    ],
+    "in_their_words": {
+     "first": "Electronic synthesizers",
+     "second": "synthesizer"
+    }
    },
    "songs": {
     "grade": "not_compared",
@@ -312,12 +337,12 @@
    }
   },
   "counts": {
-   "held": 1,
-   "general": 0,
+   "held": 2,
+   "general": 3,
    "otherwise": 1,
-   "read": 0,
-   "not_compared": 1,
-   "one": 10
+   "read": 1,
+   "not_compared": 4,
+   "one": 2
   }
  },
  "more": "d/azonto-ghana.json",

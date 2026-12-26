@@ -162,7 +162,7 @@
  "attempts": 1,
  "steps_study": {
   "version": 3,
-  "asked_at": "2026-12-24T18:54:03Z",
+  "asked_at": "2026-12-26T16:58:16Z",
   "window": {
    "start_s": 120,
    "end_s": 600,
@@ -173,35 +173,60 @@
    {
     "teaches_steps": true,
     "counts_aloud": true,
-    "counting": "1-2-3-4 / ta-ta-ta",
+    "counting": "1-2-3-4",
     "steps": [
      {
-      "t": "06:16",
-      "name": "palmas a compas",
+      "t": "6:16",
+      "name": "marcaje básico frontal",
       "counts": "1-2-3-4",
-      "feet": "weight shifts slightly, knees slightly flexed",
-      "body": "hands clap rhythmically in front of chest"
+      "feet": "golpes de planta del pie alternados con desplazamiento ligero",
+      "body": "manos juntas al pecho dando palmas sordas, rodillas ligeramente flexionadas"
      },
      {
-      "t": "07:25",
-      "name": "marcaje frontal básico con toda la planta",
+      "t": "9:30",
+      "name": "marcaje lateral",
       "counts": "1-2-3-4",
-      "feet": "stamp with whole foot, then slide the other foot slightly",
-      "body": "knees slightly bent, arms relaxed in flamenco posture"
+      "feet": "golpes con pie derecho al ir hacia la derecha y con pie izquierdo al ir hacia la izquierda, deslizando el otro pie ras del suelo",
+      "body": "brazos relajados, alternando dirección de desplazamiento"
+     }
+    ],
+    "pattern": "el baile se compone de una introducción con palmas y repeticiones del marcaje frontal y del marcaje lateral",
+    "cannot_tell": "",
+    "model": "gemini-3.5-flash-lite"
+   },
+   {
+    "teaches_steps": true,
+    "counts_aloud": true,
+    "counting": "1-2-3-4",
+    "steps": [
+     {
+      "t": "04:42",
+      "name": "Marcaje básico frontal",
+      "counts": "1-2-3-4",
+      "feet": "Alternating foot taps with weight shift",
+      "body": "Arms held in front, clapping on counts"
+     },
+     {
+      "t": "07:42",
+      "name": "Marcaje básico frontal con toda la planta",
+      "counts": "1-2-3-4",
+      "feet": "Full foot strikes with slight slide",
+      "body": "Arms held in front, clapping on counts"
      },
      {
       "t": "09:11",
-      "name": "marcaje lateral",
+      "name": "Marcaje lateral",
       "counts": "1-2-3-4",
-      "feet": "stamp with foot toward the side, slide the other foot along the floor, alternating right and left",
-      "body": "stepping to the right and left, torso upright, arms by sides"
+      "feet": "Strike with one foot, slide with the other, alternating sides",
+      "body": "Arms held in front, clapping on counts"
      }
     ],
-    "pattern": "The teacher starts with body posture tips, introduces palmas a compas (clapping), then teaches the basic frontal marcaje with whole foot, and finally the lateral marcaje, repeating each pattern for practice.",
-    "cannot_tell": "none",
-    "model": "gemini-3.5-flash-lite"
+    "pattern": "The dance consists of repeating sequences of 4 counts, alternating between frontal and lateral marcaje steps.",
+    "cannot_tell": "The exact tempo of the music is not specified, and the video is a mirror view.",
+    "model": "gemini-3.1-flash-lite"
    }
   ],
-  "status": "one_reading"
+  "status": "differ",
+  "likeness": 0.8
  }
 }

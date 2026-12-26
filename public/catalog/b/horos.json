@@ -123,9 +123,9 @@
     ]
    },
    {
-    "slug": "hasaposerviko",
-    "name": "Hasaposerviko",
-    "ready": false,
+    "slug": "kalamatianos",
+    "name": "Kalamatianos",
+    "ready": true,
     "why": [
      "one is a variant of the other",
      "same country",
@@ -135,6 +135,16 @@
    {
     "slug": "syrtos",
     "name": "Syrtos",
+    "ready": true,
+    "why": [
+     "one is a variant of the other",
+     "same country",
+     "same family of dances"
+    ]
+   },
+   {
+    "slug": "hasapiko",
+    "name": "Hasapiko",
     "ready": false,
     "why": [
      "one is a variant of the other",
@@ -149,16 +159,6 @@
     "why": [
      "they share music",
      "same region",
-     "same family of dances"
-    ]
-   },
-   {
-    "slug": "tsamiko",
-    "name": "Tsamiko",
-    "ready": true,
-    "why": [
-     "listed as related on Horos's page",
-     "same country",
      "same family of dances"
     ]
    }
@@ -232,11 +232,15 @@
     ]
    },
    "steps": {
-    "grade": "not_compared",
+    "grade": "general",
     "kinds": [
      "words",
      "lesson"
     ],
+    "in_their_words": {
+     "first": "Step with deliberate weight",
+     "second": "step right, step left"
+    },
     "grades": [
      "core.basic_steps"
     ]
@@ -269,10 +273,10 @@
   },
   "counts": {
    "held": 0,
-   "general": 0,
+   "general": 1,
    "otherwise": 0,
    "read": 0,
-   "not_compared": 1,
+   "not_compared": 0,
    "one": 9
   }
  },

@@ -1,10 +1,11 @@
 {
  "youtube_id": "qHqzjQty7aY",
- "slug": "bush-dance",
- "dance": "Bush dance",
+ "slug": "nutbush",
+ "dance": "Nutbush",
  "kind": "performance",
- "analysed_at": "2026-11-17T21:33:06Z",
+ "analysed_at": "2026-12-26T17:11:57Z",
  "url": "https://www.youtube.com/watch?v=qHqzjQty7aY",
+ "identity_card": false,
  "observation_window": {
   "start_s": 0,
   "end_s": 300,
@@ -12,67 +13,53 @@
   "sampling": "provider default; not continuous motion capture",
   "human_verified": false
  },
- "status": "not_the_dance",
+ "status": "ok",
  "observation": {
-  "setting": "Outdoors in a rural, dry, scrubby field with trees and a tractor in the background.",
-  "dancers": "Three dancers: two men and one woman.",
-  "formation_and_space": "The dancers are in a line, facing the camera, and they move in place.",
-  "posture": "Upright torso, knees slightly bent, weight shifts from side to side.",
-  "footwork": "The dancers perform a repetitive step-touch pattern, alternating weight between feet on the beat. They also perform a kick-step sequence where they lift one knee and then extend the leg forward.",
-  "arms_and_hands": "Arms are used for rhythmic gestures, including clapping overhead, swinging to the sides, and placing hands on hips.",
-  "hips_and_torso": "The torso remains relatively still, with slight swaying to match the footwork.",
-  "partnering": "None; the dancers perform the same movements independently.",
-  "levels_jumps_turns": "The dancers stay at a standing level, with no jumps, squats, or turns.",
-  "costume_and_props": "Casual clothing: jeans, shirts, and hats. The woman wears denim overalls.",
-  "cannot_infer": "The low-resolution video makes it difficult to see the precise weight transfer or the exact footwork.",
+  "setting": "outdoors in a rural landscape with sparse vegetation and trees, in front of a tractor",
+  "dancers": "three dancers: two men and one woman",
+  "formation_and_space": "a single line facing forward, side by side",
+  "posture": "upright torso with soft knees, weight shifting from side to side",
+  "footwork": "side taps, knee raises, and rhythmic stepping in place synchronized to the beat",
+  "arms_and_hands": "hands on hips, arms swinging naturally, or raised above the head clapping",
+  "hips_and_torso": "minimal hip movement with slight upper body lean corresponding to foot steps",
+  "partnering": "none",
+  "levels_jumps_turns": "standing level with occasional knee lifts and gentle bouncing",
+  "costume_and_props": "casual clothing including shirts, trousers, shorts, and hats",
+  "cannot_infer": "exact foot placement details and precise weight distribution are difficult to ascertain due to distance and angle of the camera",
   "music_heard": {
    "instruments": [
-    "Guitar",
-    "Drums",
-    "Bass"
+    "percussion",
+    "keyboard",
+    "guitar"
    ],
-   "vocals": "solo",
+   "vocals": "chorus",
    "tempo_feel": "moderate",
    "meter_feel": "duple"
   },
   "signature_moments": [
    {
-    "start_s": 0,
-    "end_s": 5,
-    "what": "The dancers stand in a line and perform a synchronized step-touch pattern with hands on hips."
-   },
-   {
-    "start_s": 15,
-    "end_s": 20,
-    "what": "The dancers clap their hands overhead in time with the music."
+    "start_s": 16,
+    "end_s": 25,
+    "what": "arms raised above the head clapping to the rhythm"
    },
    {
     "start_s": 32,
     "end_s": 37,
-    "what": "The dancers perform a kick-step sequence, lifting one knee and then extending the leg forward."
+    "what": "marching in place with high knee raises and arm swings"
+   },
+   {
+    "start_s": 56,
+    "end_s": 62,
+    "what": "stepping side to side with knee lifts and alternating arm swings"
    }
   ]
  },
  "verification": "model_candidate",
- "attempts": 1,
+ "attempts": 2,
  "identity": {
   "version": 2,
-  "asked_at": "2026-12-05T20:10:56Z",
-  "readings": [
-   {
-    "verdict": "another",
-    "shows": "a choreographed line dance routine to a song",
-    "why": "The video shows independent line dancing without the communal formations, social interaction, or traditional bush band music characteristic of Australian bush dance.",
-    "model": "gemini-3.1-flash-lite"
-   },
-   {
-    "verdict": "another",
-    "shows": "A line dance or country fitness routine",
-    "why": "The video shows independent line dancing with step-touches and kick-steps, not Australian community social bush dance sets or quadrilles.",
-    "model": "gemini-3.5-flash-lite"
-   }
-  ],
-  "verdict": "another"
- },
- "status_before_identity": "ok"
+  "asked_at": "2026-12-26T17:13:11Z",
+  "readings": [],
+  "verdict": "failed"
+ }
 }

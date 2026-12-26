@@ -2,25 +2,25 @@
  "contract": "da_crossref_v1",
  "what_this_is": "For each dance, statements compared across witnesses that do not depend on each other, by rule. counted: how teachers of different channels count the dance aloud (what they say, not the meter). said: what its profile states in words, each statement with the sources of another kind that state the same and those that state it otherwise, as two models read them (pipeline/witness.py); the encyclopedia in another language is counted on its own and holds nothing. tempo: how fast its music is, by the dance's research and by the measured tempo of recordings offered for it. held is true when at least two witnesses agree and outnumber those who say otherwise; say_otherwise names the dissent. One witness is not a conclusion.",
  "counts": {
-  "dances_whose_teachers_count_aloud": 509,
-  "counted_and_held_by_two_teachers": 138,
-  "counted_by_one_teacher_waiting_for_a_second": 333,
+  "dances_whose_teachers_count_aloud": 507,
+  "counted_and_held_by_two_teachers": 140,
+  "counted_by_one_teacher_waiting_for_a_second": 329,
   "counted_and_the_teachers_do_not_agree": 38,
-  "counted_held_with_a_teacher_who_says_otherwise": 14,
-  "dances_with_a_tempo_from_the_research_or_a_measure": 340,
-  "tempo_held_by_two_witnesses": 26,
-  "tempo_with_one_witness_waiting_for_a_second": 294,
-  "tempo_where_the_measure_says_otherwise": 20,
-  "tempo_where_the_research_span_is_too_wide_to_test": 37,
-  "statements_the_profiles_make_in_words": 10823,
+  "counted_held_with_a_teacher_who_says_otherwise": 15,
+  "dances_with_a_tempo_from_the_research_or_a_measure": 170,
+  "tempo_held_by_two_witnesses": 19,
+  "tempo_with_one_witness_waiting_for_a_second": 137,
+  "tempo_where_the_measure_says_otherwise": 14,
+  "tempo_where_the_research_span_is_too_wide_to_test": 15,
+  "statements_the_profiles_make_in_words": 10767,
   "statements_held_by_a_second_source_of_another_kind": 99,
   "statements_another_kind_of_source_says_in_the_same_words": 15,
-  "statements_the_same_encyclopedia_says_too_in_another_language": 474,
-  "statements_a_source_says_otherwise": 81,
-  "statements_on_one_source": 10235,
-  "dances_read_for_a_second_witness": 408,
-  "dances_waiting_to_be_read_for_one": 671,
-  "dances_researched_from_one_text": 535
+  "statements_the_same_encyclopedia_says_too_in_another_language": 514,
+  "statements_a_source_says_otherwise": 88,
+  "statements_on_one_source": 10139,
+  "dances_read_for_a_second_witness": 446,
+  "dances_waiting_to_be_read_for_one": 627,
+  "dances_researched_from_one_text": 531
  },
  "dances": {
   "aati-kalenja": {
@@ -76,10 +76,43 @@
     "statements": 7,
     "held": 0,
     "another_kind_says_it_in_the_same_words": 0,
-    "the_same_encyclopedia_says_it_too": 0,
+    "the_same_encyclopedia_says_it_too": 1,
     "a_source_says_otherwise": 0,
-    "on_one_source": 7,
-    "waits": "to be read against the other sources gathered for it"
+    "on_one_source": 6,
+    "read_on": "2026-12-26",
+    "found": [
+     {
+      "says": "Adjaruli is executed in a cheerful atmosphere depicting flirtation and lightness.",
+      "stands_on": "encyclopedia",
+      "held": false,
+      "witnesses": [],
+      "in_the_same_words": [],
+      "the_same_encyclopedia_says_it_too": [
+       {
+        "source": "https://en.wikipedia.org/wiki/Georgian_dance",
+        "kind": "encyclopedia",
+        "quote": "Acharuli (აჭარული) is a bright and cheerful dance that originates from the Adjara region of Georgia. It portrays playful flirtation between men and women."
+       }
+      ],
+      "say_otherwise": []
+     }
+    ]
+   },
+   "counted": {
+    "says": "teachers count it aloud to two, four or eight",
+    "count": 8,
+    "held_by": 1,
+    "against": 0,
+    "held": false,
+    "witnesses": [
+     {
+      "teacher": "KavkazBars",
+      "lesson": "xkTsRZ67xdw",
+      "says": "1-2-3-4-5-6-7-8",
+      "count": 8
+     }
+    ],
+    "say_otherwise": []
    },
    "name": "Acharuli"
   },
@@ -573,25 +606,6 @@
     "on_one_source": 7,
     "waits": "nothing was gathered to read it against: it was researched from one text"
    },
-   "tempo": {
-    "says": "its music runs at 70-120",
-    "beats_a_minute": [
-     70,
-     120
-    ],
-    "witnesses": [
-     {
-      "who": "the dance's research",
-      "says": "70-120"
-     }
-    ],
-    "too_wide_for_a_measure_to_test": "the research gives a span whose top is about twice its bottom or more: every tempo lies in it at some reading, so it names several forms and a measure can neither confirm nor refuse it",
-    "measured": [],
-    "held_by": 1,
-    "against": 0,
-    "held": false,
-    "say_otherwise": []
-   },
    "name": "Akdağmadeni halay"
   },
   "akiu-no-taue-odori": {
@@ -672,18 +686,6 @@
     ]
    },
    "name": "Akiu no Taue Odori"
-  },
-  "akogo": {
-   "said": {
-    "statements": 6,
-    "held": 0,
-    "another_kind_says_it_in_the_same_words": 0,
-    "the_same_encyclopedia_says_it_too": 0,
-    "a_source_says_otherwise": 0,
-    "on_one_source": 6,
-    "waits": "nothing was gathered to read it against: it was researched from one text"
-   },
-   "name": "Akogo"
   },
   "al-ayyala": {
    "said": {
@@ -818,24 +820,6 @@
     "a_source_says_otherwise": 0,
     "on_one_source": 6,
     "waits": "nothing was gathered to read it against: it was researched from one text"
-   },
-   "tempo": {
-    "says": "its music runs at 120",
-    "beats_a_minute": [
-     120,
-     120
-    ],
-    "witnesses": [
-     {
-      "who": "the dance's research",
-      "says": "120"
-     }
-    ],
-    "measured": [],
-    "held_by": 1,
-    "against": 0,
-    "held": false,
-    "say_otherwise": []
    },
    "name": "Aleke"
   },
@@ -991,35 +975,17 @@
     ],
     "say_otherwise": []
    },
-   "tempo": {
-    "says": "its music runs at 80-100",
-    "beats_a_minute": [
-     80,
-     100
-    ],
-    "witnesses": [
-     {
-      "who": "the dance's research",
-      "says": "80-100"
-     }
-    ],
-    "measured": [],
-    "held_by": 1,
-    "against": 0,
-    "held": false,
-    "say_otherwise": []
-   },
    "name": "Allemande"
   },
   "amaggunju": {
    "said": {
-    "statements": 6,
+    "statements": 8,
     "held": 0,
     "another_kind_says_it_in_the_same_words": 0,
     "the_same_encyclopedia_says_it_too": 0,
     "a_source_says_otherwise": 0,
-    "on_one_source": 6,
-    "waits": "nothing was gathered to read it against: it was researched from one text"
+    "on_one_source": 8,
+    "waits": "to be read against the other sources gathered for it"
    },
    "name": "Amaggunju"
   },
@@ -1050,25 +1016,6 @@
       "count": 8
      }
     ],
-    "say_otherwise": []
-   },
-   "tempo": {
-    "says": "its music runs at Varies by dance: waltz ~84-90 bpm, Viennese waltz ~180 bpm, foxtrot ~120 bpm, ta",
-    "beats_a_minute": [
-     84,
-     180
-    ],
-    "witnesses": [
-     {
-      "who": "the dance's research",
-      "says": "Varies by dance: waltz ~84-90 bpm, Viennese waltz ~180 bpm, foxtrot ~120 bpm, ta"
-     }
-    ],
-    "too_wide_for_a_measure_to_test": "the research gives a span whose top is about twice its bottom or more: every tempo lies in it at some reading, so it names several forms and a measure can neither confirm nor refuse it",
-    "measured": [],
-    "held_by": 1,
-    "against": 0,
-    "held": false,
     "say_otherwise": []
    },
    "name": "American Smooth"
@@ -1182,11 +1129,21 @@
       "says": "90"
      }
     ],
-    "measured": [],
+    "measured": [
+     98.3
+    ],
     "held_by": 1,
-    "against": 0,
+    "against": 1,
     "held": false,
-    "say_otherwise": []
+    "say_otherwise": [
+     {
+      "bpm": 98.3,
+      "performer": "Alan Stivell",
+      "title": "An dro",
+      "recording": "c8514f8d-f20b-4a17-9f9e-bd7fab6b78ae",
+      "named_by": "research"
+     }
+    ]
    },
    "name": "An Dro"
   },
@@ -1377,24 +1334,12 @@
     "waits": "to be read against the other sources gathered for it"
    },
    "tempo": {
-    "says": "its music runs at 90",
+    "says": "its music runs at about 101 beats a minute (or half, or double)",
     "beats_a_minute": [
-     90,
-     90
+     93,
+     109
     ],
     "witnesses": [
-     {
-      "who": "the dance's research",
-      "says": "90"
-     }
-    ],
-    "measured": [
-     101.0
-    ],
-    "held_by": 1,
-    "against": 1,
-    "held": false,
-    "say_otherwise": [
      {
       "bpm": 101.0,
       "performer": "Gilda",
@@ -1402,7 +1347,14 @@
       "recording": "b03651a4-f38c-443c-a405-1b795c1962e5",
       "named_by": "research"
      }
-    ]
+    ],
+    "measured": [
+     101.0
+    ],
+    "held_by": 1,
+    "against": 0,
+    "held": false,
+    "say_otherwise": []
    },
    "name": "Argentine cumbia"
   },
@@ -1501,24 +1453,6 @@
     "on_one_source": 8,
     "waits": "to be read against the other sources gathered for it"
    },
-   "tempo": {
-    "says": "its music runs at 120-160",
-    "beats_a_minute": [
-     120,
-     160
-    ],
-    "witnesses": [
-     {
-      "who": "the dance's research",
-      "says": "120-160"
-     }
-    ],
-    "measured": [],
-    "held_by": 1,
-    "against": 0,
-    "held": false,
-    "say_otherwise": []
-   },
    "name": "Arkan"
   },
   "armenian-dance": {
@@ -1589,24 +1523,6 @@
     "on_one_source": 8,
     "waits": "to be read against the other sources gathered for it"
    },
-   "tempo": {
-    "says": "its music runs at Up-tempo (approx 110-130 BPM)",
-    "beats_a_minute": [
-     110,
-     130
-    ],
-    "witnesses": [
-     {
-      "who": "the dance's research",
-      "says": "Up-tempo (approx 110-130 BPM)"
-     }
-    ],
-    "measured": [],
-    "held_by": 1,
-    "against": 0,
-    "held": false,
-    "say_otherwise": []
-   },
    "name": "Assiko"
   },
   "assiko-cameroon": {
@@ -1618,24 +1534,6 @@
     "a_source_says_otherwise": 0,
     "on_one_source": 8,
     "waits": "to be read against the other sources gathered for it"
-   },
-   "tempo": {
-    "says": "its music runs at 120",
-    "beats_a_minute": [
-     120,
-     120
-    ],
-    "witnesses": [
-     {
-      "who": "the dance's research",
-      "says": "120"
-     }
-    ],
-    "measured": [],
-    "held_by": 1,
-    "against": 0,
-    "held": false,
-    "say_otherwise": []
    },
    "name": "Assiko"
   },
@@ -1769,6 +1667,41 @@
     "waits": "to be read against the other sources gathered for it"
    },
    "name": "Attan"
+  },
+  "avari": {
+   "said": {
+    "statements": 5,
+    "held": 0,
+    "another_kind_says_it_in_the_same_words": 0,
+    "the_same_encyclopedia_says_it_too": 0,
+    "a_source_says_otherwise": 0,
+    "on_one_source": 5,
+    "waits": "to be read against the other sources gathered for it"
+   },
+   "tempo": {
+    "says": "its music runs at about 119 beats a minute (or half, or double)",
+    "beats_a_minute": [
+     109,
+     128
+    ],
+    "witnesses": [
+     {
+      "bpm": 118.7,
+      "performer": "Yazoo",
+      "title": "Don't Go",
+      "recording": "b3d40a60-52d5-4b9f-b9e2-15dea4c8948f",
+      "named_by": "research"
+     }
+    ],
+    "measured": [
+     118.7
+    ],
+    "held_by": 1,
+    "against": 0,
+    "held": false,
+    "say_otherwise": []
+   },
+   "name": "Avari"
   },
   "awa-odori": {
    "said": {
@@ -1931,24 +1864,6 @@
       "count": 4
      }
     ],
-    "say_otherwise": []
-   },
-   "tempo": {
-    "says": "its music runs at 120",
-    "beats_a_minute": [
-     120,
-     120
-    ],
-    "witnesses": [
-     {
-      "who": "the dance's research",
-      "says": "120"
-     }
-    ],
-    "measured": [],
-    "held_by": 1,
-    "against": 0,
-    "held": false,
     "say_otherwise": []
    },
    "name": "Azonto"
@@ -2267,14 +2182,20 @@
    "counted": {
     "says": "teachers count it aloud to two, four or eight",
     "count": 8,
-    "held_by": 1,
+    "held_by": 2,
     "against": 0,
-    "held": false,
+    "held": true,
     "witnesses": [
      {
       "teacher": "Dance With Me Online",
       "lesson": "8A0XTKI237I",
       "says": "5-6-7-8 and 1-2-3-4-5-6-7-8",
+      "count": 8
+     },
+     {
+      "teacher": "Igor Terzic",
+      "lesson": "T1Zo5dk6YX8",
+      "says": "1-2-3-4-5-6-7-8",
       "count": 8
      }
     ],
@@ -2689,24 +2610,6 @@
     "on_one_source": 6,
     "waits": "to be read against the other sources gathered for it"
    },
-   "tempo": {
-    "says": "its music runs at 110-130",
-    "beats_a_minute": [
-     110,
-     130
-    ],
-    "witnesses": [
-     {
-      "who": "the dance's research",
-      "says": "110-130"
-     }
-    ],
-    "measured": [],
-    "held_by": 1,
-    "against": 0,
-    "held": false,
-    "say_otherwise": []
-   },
    "name": "ball de bastons"
   },
   "ball-dels-cossiers": {
@@ -2727,36 +2630,26 @@
     "held": 0,
     "another_kind_says_it_in_the_same_words": 0,
     "the_same_encyclopedia_says_it_too": 1,
-    "a_source_says_otherwise": 1,
+    "a_source_says_otherwise": 0,
     "on_one_source": 5,
-    "read_on": "2026-12-18",
+    "read_on": "2026-12-26",
     "found": [
      {
-      "says": "Louis XIV founded the Académie Royale de Danse in 1661 to establish standards and certify dance instructors.",
-      "stands_on": "encyclopedia",
-      "held": false,
-      "witnesses": [],
-      "in_the_same_words": [],
-      "the_same_encyclopedia_says_it_too": [],
-      "say_otherwise": [
-       {
-        "source": "https://pt.wikipedia.org/wiki/Balé",
-        "kind": "encyclopedia",
-        "quote": "Luís XIV tentando aperfeiçoar e unificar esta dança no mundo, na década de 1670 criou a primeira escola de balé na Accademie Royale de Musique"
-       }
-      ]
-     },
-     {
-      "says": "La Sylphide is widely considered to be the first romantic ballet and Coppélia the last.",
+      "says": "The term ballet derives from the Italian balletto, a diminutive of ballo.",
       "stands_on": "encyclopedia",
       "held": false,
       "witnesses": [],
       "in_the_same_words": [],
       "the_same_encyclopedia_says_it_too": [
        {
-        "source": "https://es.wikipedia.org/wiki/Ballet",
+        "source": "https://en.wikipedia.org/wiki/Ballet",
         "kind": "encyclopedia",
-        "quote": "El ballet de 1827 La Sylphide se considera el primero, y el ballet de 1870 Coppélia se considera el último."
+        "quote": "Ballet is a French word which had its origin in Italian balletto, a diminutive of ballo (dance)"
+       },
+       {
+        "source": "https://pt.wikipedia.org/wiki/Balé",
+        "kind": "encyclopedia",
+        "quote": "o termo balé é um aportuguesamento do francês \"ballet\"; que por sua vez teve origem na palavra italiana \"balletto\", que é o diminutivo de \"ballo\""
        }
       ],
       "say_otherwise": []
@@ -2823,6 +2716,18 @@
     "found": []
    },
    "name": "Ballo"
+  },
+  "ballo-sardo": {
+   "said": {
+    "statements": 7,
+    "held": 0,
+    "another_kind_says_it_in_the_same_words": 0,
+    "the_same_encyclopedia_says_it_too": 0,
+    "a_source_says_otherwise": 0,
+    "on_one_source": 7,
+    "waits": "to be read against the other sources gathered for it"
+   },
+   "name": "Ballo Sardo"
   },
   "ballos": {
    "said": {
@@ -3008,24 +2913,6 @@
       "count": 8
      }
     ],
-    "say_otherwise": []
-   },
-   "tempo": {
-    "says": "its music runs at 100-130",
-    "beats_a_minute": [
-     100,
-     130
-    ],
-    "witnesses": [
-     {
-      "who": "the dance's research",
-      "says": "100-130"
-     }
-    ],
-    "measured": [],
-    "held_by": 1,
-    "against": 0,
-    "held": false,
     "say_otherwise": []
    },
    "name": "Bandari dance"
@@ -3387,31 +3274,26 @@
     "waits": "to be read against the other sources gathered for it"
    },
    "tempo": {
-    "says": "its music runs at 110-130 BPM",
+    "says": "its music runs at about 135 beats a minute (or half, or double)",
     "beats_a_minute": [
-     110,
-     130
+     124,
+     146
     ],
     "witnesses": [
-     {
-      "who": "the dance's research",
-      "says": "110-130 BPM"
-     },
      {
       "bpm": 135.2,
       "performer": "The Orlons",
       "title": "The Wah-Watusi",
       "recording": "b9ed24f8-e4d0-404e-86b2-5effa6565e0a",
-      "named_by": "research",
-      "how": "as measured"
+      "named_by": "research"
      }
     ],
     "measured": [
      135.2
     ],
-    "held_by": 2,
+    "held_by": 1,
     "against": 0,
-    "held": true,
+    "held": false,
     "say_otherwise": []
    },
    "name": "Batusi"
@@ -3589,24 +3471,6 @@
       "count": 4
      }
     ],
-    "say_otherwise": []
-   },
-   "tempo": {
-    "says": "its music runs at 90",
-    "beats_a_minute": [
-     90,
-     90
-    ],
-    "witnesses": [
-     {
-      "who": "the dance's research",
-      "says": "90"
-     }
-    ],
-    "measured": [],
-    "held_by": 1,
-    "against": 0,
-    "held": false,
     "say_otherwise": []
    },
    "name": "Belly dance"
@@ -4210,13 +4074,13 @@
   },
   "bird-dance": {
    "said": {
-    "statements": 5,
+    "statements": 6,
     "held": 0,
     "another_kind_says_it_in_the_same_words": 0,
     "the_same_encyclopedia_says_it_too": 0,
     "a_source_says_otherwise": 0,
-    "on_one_source": 5,
-    "read_on": "2026-12-23",
+    "on_one_source": 6,
+    "read_on": "2026-12-26",
     "found": []
    },
    "name": "Bird Dance"
@@ -4360,31 +4224,26 @@
     "waits": "to be read against the other sources gathered for it"
    },
    "tempo": {
-    "says": "its music runs at 200-240",
+    "says": "its music runs at about 129 beats a minute (or half, or double)",
     "beats_a_minute": [
-     200,
-     240
+     118,
+     139
     ],
     "witnesses": [
-     {
-      "who": "the dance's research",
-      "says": "200-240"
-     },
      {
       "bpm": 128.8,
       "performer": "Jelly Roll Morton",
       "title": "Black Bottom Stomp",
       "recording": "ce5ed387-9aba-4377-93d8-b893005d53c5",
-      "named_by": "research",
-      "how": "at double"
+      "named_by": "research"
      }
     ],
     "measured": [
      128.8
     ],
-    "held_by": 2,
+    "held_by": 1,
     "against": 0,
-    "held": true,
+    "held": false,
     "say_otherwise": []
    },
    "name": "Black Bottom (dance)"
@@ -4781,25 +4640,6 @@
     ],
     "say_otherwise": []
    },
-   "tempo": {
-    "says": "its music runs at 70-160",
-    "beats_a_minute": [
-     70,
-     160
-    ],
-    "witnesses": [
-     {
-      "who": "the dance's research",
-      "says": "70-160"
-     }
-    ],
-    "too_wide_for_a_measure_to_test": "the research gives a span whose top is about twice its bottom or more: every tempo lies in it at some reading, so it names several forms and a measure can neither confirm nor refuse it",
-    "measured": [],
-    "held_by": 1,
-    "against": 0,
-    "held": false,
-    "say_otherwise": []
-   },
    "name": "Bomba"
   },
   "bomba-del-chota": {
@@ -4997,24 +4837,6 @@
     "on_one_source": 6,
     "waits": "to be read against the other sources gathered for it"
    },
-   "tempo": {
-    "says": "its music runs at 80-120",
-    "beats_a_minute": [
-     80,
-     120
-    ],
-    "witnesses": [
-     {
-      "who": "the dance's research",
-      "says": "80-120"
-     }
-    ],
-    "measured": [],
-    "held_by": 1,
-    "against": 0,
-    "held": false,
-    "say_otherwise": []
-   },
    "name": "Bon Odori"
   },
   "bon-odori-japan": {
@@ -5171,24 +4993,6 @@
     "on_one_source": 7,
     "waits": "nothing was gathered to read it against: it was researched from one text"
    },
-   "tempo": {
-    "says": "its music runs at 110-128",
-    "beats_a_minute": [
-     110,
-     128
-    ],
-    "witnesses": [
-     {
-      "who": "the dance's research",
-      "says": "110-128"
-     }
-    ],
-    "measured": [],
-    "held_by": 1,
-    "against": 0,
-    "held": false,
-    "say_otherwise": []
-   },
    "name": "Border Morris"
   },
   "boria": {
@@ -5264,31 +5068,25 @@
     "say_otherwise": []
    },
    "tempo": {
-    "says": "its music runs at 60",
+    "says": "its music runs at about 120 beats a minute (or half, or double)",
     "beats_a_minute": [
-     60,
-     60
+     110,
+     130
     ],
     "witnesses": [
-     {
-      "who": "the dance's research",
-      "says": "60"
-     },
      {
       "bpm": 120.1,
       "performer": "Stan Getz & João Gilberto",
       "title": "Garôta de Ipanema (The Girl from Ipanema)",
       "recording": "5dfca6e0-fdeb-4767-8bd1-128dca46b3cb",
-      "named_by": "research",
-      "how": "at half"
+      "named_by": "research"
      },
      {
       "bpm": 126.0,
       "performer": "João Gilberto",
       "title": "Garota de Ipanema",
       "recording": "6b9855bf-7ee5-45cb-92bd-34f66c318945",
-      "named_by": "catalogues",
-      "how": "at half"
+      "named_by": "catalogues"
      }
     ],
     "measured": [
@@ -5296,7 +5094,7 @@
      126.0,
      153.6
     ],
-    "held_by": 3,
+    "held_by": 2,
     "against": 1,
     "held": true,
     "say_otherwise": [
@@ -5445,24 +5243,6 @@
     ],
     "say_otherwise": []
    },
-   "tempo": {
-    "says": "its music runs at 110",
-    "beats_a_minute": [
-     110,
-     110
-    ],
-    "witnesses": [
-     {
-      "who": "the dance's research",
-      "says": "110"
-     }
-    ],
-    "measured": [],
-    "held_by": 1,
-    "against": 0,
-    "held": false,
-    "say_otherwise": []
-   },
    "name": "Branle"
   },
   "branle-france": {
@@ -5511,24 +5291,6 @@
       "say_otherwise": []
      }
     ]
-   },
-   "tempo": {
-    "says": "its music runs at 110",
-    "beats_a_minute": [
-     110,
-     110
-    ],
-    "witnesses": [
-     {
-      "who": "the dance's research",
-      "says": "110"
-     }
-    ],
-    "measured": [],
-    "held_by": 1,
-    "against": 0,
-    "held": false,
-    "say_otherwise": []
    },
    "name": "Branle"
   },
@@ -5605,24 +5367,6 @@
     ],
     "say_otherwise": []
    },
-   "tempo": {
-    "says": "its music runs at 160-200",
-    "beats_a_minute": [
-     160,
-     200
-    ],
-    "witnesses": [
-     {
-      "who": "the dance's research",
-      "says": "160-200"
-     }
-    ],
-    "measured": [],
-    "held_by": 1,
-    "against": 0,
-    "held": false,
-    "say_otherwise": []
-   },
    "name": "Breakaway"
   },
   "breaking": {
@@ -5688,24 +5432,6 @@
     ],
     "say_otherwise": []
    },
-   "tempo": {
-    "says": "its music runs at Typically 90-115 BPM",
-    "beats_a_minute": [
-     90,
-     115
-    ],
-    "witnesses": [
-     {
-      "who": "the dance's research",
-      "says": "Typically 90-115 BPM"
-     }
-    ],
-    "measured": [],
-    "held_by": 1,
-    "against": 0,
-    "held": false,
-    "say_otherwise": []
-   },
    "name": "Breaking"
   },
   "breaking-bboying": {
@@ -5719,31 +5445,26 @@
     "waits": "to be read against the other sources gathered for it"
    },
    "tempo": {
-    "says": "its music runs at 110",
+    "says": "its music runs at about 118 beats a minute (or half, or double)",
     "beats_a_minute": [
-     110,
-     110
+     109,
+     128
     ],
     "witnesses": [
-     {
-      "who": "the dance's research",
-      "says": "110"
-     },
      {
       "bpm": 118.4,
       "performer": "The Jimmy Castor Bunch",
       "title": "It’s Just Begun",
       "recording": "3b3061ef-bdbe-44ce-83c2-d2790dc93690",
-      "named_by": "research",
-      "how": "as measured"
+      "named_by": "research"
      }
     ],
     "measured": [
      118.4
     ],
-    "held_by": 2,
+    "held_by": 1,
     "against": 0,
-    "held": true,
+    "held": false,
     "say_otherwise": []
    },
    "name": "Breaking (B-boying)"
@@ -5851,24 +5572,6 @@
     ],
     "say_otherwise": []
    },
-   "tempo": {
-    "says": "its music runs at 110",
-    "beats_a_minute": [
-     110,
-     110
-    ],
-    "witnesses": [
-     {
-      "who": "the dance's research",
-      "says": "110"
-     }
-    ],
-    "measured": [],
-    "held_by": 1,
-    "against": 0,
-    "held": false,
-    "say_otherwise": []
-   },
    "name": "Breaking (B-boying)"
   },
   "breton-dance": {
@@ -5953,24 +5656,6 @@
     "on_one_source": 6,
     "waits": "to be read against the other sources gathered for it"
    },
-   "tempo": {
-    "says": "its music runs at 80",
-    "beats_a_minute": [
-     80,
-     80
-    ],
-    "witnesses": [
-     {
-      "who": "the dance's research",
-      "says": "80"
-     }
-    ],
-    "measured": [],
-    "held_by": 1,
-    "against": 0,
-    "held": false,
-    "say_otherwise": []
-   },
    "name": "Buchaechum (Fan dance)"
   },
   "buchaechum-korea": {
@@ -6022,25 +5707,6 @@
       "count": 4
      }
     ]
-   },
-   "tempo": {
-    "says": "its music runs at 60-120 BPM",
-    "beats_a_minute": [
-     60,
-     120
-    ],
-    "witnesses": [
-     {
-      "who": "the dance's research",
-      "says": "60-120 BPM"
-     }
-    ],
-    "too_wide_for_a_measure_to_test": "the research gives a span whose top is about twice its bottom or more: every tempo lies in it at some reading, so it names several forms and a measure can neither confirm nor refuse it",
-    "measured": [],
-    "held_by": 1,
-    "against": 0,
-    "held": false,
-    "say_otherwise": []
    },
    "name": "Buchaechum"
   },
@@ -6373,25 +6039,6 @@
       "count": 4
      }
     ],
-    "say_otherwise": []
-   },
-   "tempo": {
-    "says": "its music runs at 60-180",
-    "beats_a_minute": [
-     60,
-     180
-    ],
-    "witnesses": [
-     {
-      "who": "the dance's research",
-      "says": "60-180"
-     }
-    ],
-    "too_wide_for_a_measure_to_test": "the research gives a span whose top is about twice its bottom or more: every tempo lies in it at some reading, so it names several forms and a measure can neither confirm nor refuse it",
-    "measured": [],
-    "held_by": 1,
-    "against": 0,
-    "held": false,
     "say_otherwise": []
    },
    "name": "Bulgarian Folk Dance"
@@ -7339,24 +6986,6 @@
     "on_one_source": 7,
     "waits": "nothing was gathered to read it against: it was researched from one text"
    },
-   "tempo": {
-    "says": "its music runs at 115-130",
-    "beats_a_minute": [
-     115,
-     130
-    ],
-    "witnesses": [
-     {
-      "who": "the dance's research",
-      "says": "115-130"
-     }
-    ],
-    "measured": [],
-    "held_by": 1,
-    "against": 0,
-    "held": false,
-    "say_otherwise": []
-   },
    "name": "Canadian stepdance"
   },
   "candombe": {
@@ -7486,24 +7115,6 @@
      }
     ]
    },
-   "tempo": {
-    "says": "its music runs at 100-120",
-    "beats_a_minute": [
-     100,
-     120
-    ],
-    "witnesses": [
-     {
-      "who": "the dance's research",
-      "says": "100-120"
-     }
-    ],
-    "measured": [],
-    "held_by": 1,
-    "against": 0,
-    "held": false,
-    "say_otherwise": []
-   },
    "name": "Candombe"
   },
   "capoeira": {
@@ -7562,24 +7173,6 @@
       "say_otherwise": []
      }
     ]
-   },
-   "tempo": {
-    "says": "its music runs at 90",
-    "beats_a_minute": [
-     90,
-     90
-    ],
-    "witnesses": [
-     {
-      "who": "the dance's research",
-      "says": "90"
-     }
-    ],
-    "measured": [],
-    "held_by": 1,
-    "against": 0,
-    "held": false,
-    "say_otherwise": []
    },
    "name": "Capoeira"
   },
@@ -7650,24 +7243,6 @@
     "a_source_says_otherwise": 0,
     "on_one_source": 7,
     "waits": "to be read against the other sources gathered for it"
-   },
-   "tempo": {
-    "says": "its music runs at 120",
-    "beats_a_minute": [
-     120,
-     120
-    ],
-    "witnesses": [
-     {
-      "who": "the dance's research",
-      "says": "120"
-     }
-    ],
-    "measured": [],
-    "held_by": 1,
-    "against": 0,
-    "held": false,
-    "say_otherwise": []
    },
    "name": "Carimbó"
   },
@@ -8397,24 +7972,6 @@
      }
     ]
    },
-   "tempo": {
-    "says": "its music runs at 120",
-    "beats_a_minute": [
-     120,
-     120
-    ],
-    "witnesses": [
-     {
-      "who": "the dance's research",
-      "says": "120"
-     }
-    ],
-    "measured": [],
-    "held_by": 1,
-    "against": 0,
-    "held": false,
-    "say_otherwise": []
-   },
    "name": "Chacarera"
   },
   "chaconne-spain": {
@@ -8862,24 +8419,6 @@
      }
     ]
    },
-   "tempo": {
-    "says": "its music runs at 95-130 BPM shifting to higher frequency in el espeluque",
-    "beats_a_minute": [
-     95,
-     130
-    ],
-    "witnesses": [
-     {
-      "who": "the dance's research",
-      "says": "95-130 BPM shifting to higher frequency in el espeluque"
-     }
-    ],
-    "measured": [],
-    "held_by": 1,
-    "against": 0,
-    "held": false,
-    "say_otherwise": []
-   },
    "name": "Champeta"
   },
   "champeta-colombia": {
@@ -8960,24 +8499,6 @@
     "a_source_says_otherwise": 0,
     "on_one_source": 8,
     "waits": "to be read against the other sources gathered for it"
-   },
-   "tempo": {
-    "says": "its music runs at 110",
-    "beats_a_minute": [
-     110,
-     110
-    ],
-    "witnesses": [
-     {
-      "who": "the dance's research",
-      "says": "110"
-     }
-    ],
-    "measured": [],
-    "held_by": 1,
-    "against": 0,
-    "held": false,
-    "say_otherwise": []
    },
    "name": "Chapelloise"
   },
@@ -9871,24 +9392,6 @@
     "on_one_source": 6,
     "waits": "to be read against the other sources gathered for it"
    },
-   "tempo": {
-    "says": "its music runs at 110",
-    "beats_a_minute": [
-     110,
-     110
-    ],
-    "witnesses": [
-     {
-      "who": "the dance's research",
-      "says": "110"
-     }
-    ],
-    "measured": [],
-    "held_by": 1,
-    "against": 0,
-    "held": false,
-    "say_otherwise": []
-   },
    "name": "Chobi"
   },
   "choobazi": {
@@ -10327,24 +9830,6 @@
     ],
     "say_otherwise": []
    },
-   "tempo": {
-    "says": "its music runs at 120-132",
-    "beats_a_minute": [
-     120,
-     132
-    ],
-    "witnesses": [
-     {
-      "who": "the dance's research",
-      "says": "120-132"
-     }
-    ],
-    "measured": [],
-    "held_by": 1,
-    "against": 0,
-    "held": false,
-    "say_otherwise": []
-   },
    "name": "clog dance"
   },
   "clogging": {
@@ -10651,24 +10136,6 @@
     "on_one_source": 7,
     "waits": "to be read against the other sources gathered for it"
    },
-   "tempo": {
-    "says": "its music runs at 110-130",
-    "beats_a_minute": [
-     110,
-     130
-    ],
-    "witnesses": [
-     {
-      "who": "the dance's research",
-      "says": "110-130"
-     }
-    ],
-    "measured": [],
-    "held_by": 1,
-    "against": 0,
-    "held": false,
-    "say_otherwise": []
-   },
    "name": "Conga line"
   },
   "contact-improvisation": {
@@ -10758,24 +10225,6 @@
       "count": 3
      }
     ],
-    "say_otherwise": []
-   },
-   "tempo": {
-    "says": "its music runs at 110-124 bpm",
-    "beats_a_minute": [
-     110,
-     124
-    ],
-    "witnesses": [
-     {
-      "who": "the dance's research",
-      "says": "110-124 bpm"
-     }
-    ],
-    "measured": [],
-    "held_by": 1,
-    "against": 0,
-    "held": false,
     "say_otherwise": []
    },
    "name": "Contra Dance"
@@ -10893,24 +10342,6 @@
     "a_source_says_otherwise": 0,
     "on_one_source": 7,
     "waits": "to be read against the other sources gathered for it"
-   },
-   "tempo": {
-    "says": "its music runs at 120-160",
-    "beats_a_minute": [
-     120,
-     160
-    ],
-    "witnesses": [
-     {
-      "who": "the dance's research",
-      "says": "120-160"
-     }
-    ],
-    "measured": [],
-    "held_by": 1,
-    "against": 0,
-    "held": false,
-    "say_otherwise": []
    },
    "name": "Corridinho"
   },
@@ -11112,24 +10543,6 @@
     ],
     "say_otherwise": []
    },
-   "tempo": {
-    "says": "its music runs at 130-145 BPM",
-    "beats_a_minute": [
-     130,
-     145
-    ],
-    "witnesses": [
-     {
-      "who": "the dance's research",
-      "says": "130-145 BPM"
-     }
-    ],
-    "measured": [],
-    "held_by": 1,
-    "against": 0,
-    "held": false,
-    "say_otherwise": []
-   },
    "name": "Cotton-Eyed Joe"
   },
   "country-dance": {
@@ -11217,31 +10630,26 @@
     "say_otherwise": []
    },
    "tempo": {
-    "says": "its music runs at 125-135",
+    "says": "its music runs at about 130 beats a minute (or half, or double)",
     "beats_a_minute": [
-     125,
-     135
+     119,
+     140
     ],
     "witnesses": [
-     {
-      "who": "the dance's research",
-      "says": "125-135"
-     },
      {
       "bpm": 129.8,
       "performer": "Douk Saga",
       "title": "Sagacité",
       "recording": "c793658f-17a4-41f7-94c7-b5fc285958a7",
-      "named_by": "research",
-      "how": "as measured"
+      "named_by": "research"
      }
     ],
     "measured": [
      129.8
     ],
-    "held_by": 2,
+    "held_by": 1,
     "against": 0,
-    "held": true,
+    "held": false,
     "say_otherwise": []
    },
    "name": "Coupe-Decale"
@@ -11329,24 +10737,6 @@
       "count": 8
      }
     ]
-   },
-   "tempo": {
-    "says": "its music runs at approx 140 BPM",
-    "beats_a_minute": [
-     140,
-     140
-    ],
-    "witnesses": [
-     {
-      "who": "the dance's research",
-      "says": "approx 140 BPM"
-     }
-    ],
-    "measured": [],
-    "held_by": 1,
-    "against": 0,
-    "held": false,
-    "say_otherwise": []
    },
    "name": "Crank That (Soulja Boy)"
   },
@@ -11495,25 +10885,6 @@
       "say_otherwise": []
      }
     ]
-   },
-   "tempo": {
-    "says": "its music runs at Varies from slow lassú (~60-80 BPM) to fast friss (140+ BPM)",
-    "beats_a_minute": [
-     60,
-     140
-    ],
-    "witnesses": [
-     {
-      "who": "the dance's research",
-      "says": "Varies from slow lassú (~60-80 BPM) to fast friss (140+ BPM)"
-     }
-    ],
-    "too_wide_for_a_measure_to_test": "the research gives a span whose top is about twice its bottom or more: every tempo lies in it at some reading, so it names several forms and a measure can neither confirm nor refuse it",
-    "measured": [],
-    "held_by": 1,
-    "against": 0,
-    "held": false,
-    "say_otherwise": []
    },
    "name": "Csardas"
   },
@@ -11943,24 +11314,12 @@
     "say_otherwise": []
    },
    "tempo": {
-    "says": "its music runs at 120",
+    "says": "its music runs at about 72 beats a minute (or half, or double)",
     "beats_a_minute": [
-     120,
-     120
+     66,
+     78
     ],
     "witnesses": [
-     {
-      "who": "the dance's research",
-      "says": "120"
-     }
-    ],
-    "measured": [
-     143.7
-    ],
-    "held_by": 1,
-    "against": 1,
-    "held": false,
-    "say_otherwise": [
      {
       "bpm": 143.7,
       "performer": "Cupid",
@@ -11968,7 +11327,14 @@
       "recording": "c30e1574-1ae9-4fa8-9ea7-5fcaee1099f3",
       "named_by": "research"
      }
-    ]
+    ],
+    "measured": [
+     143.7
+    ],
+    "held_by": 1,
+    "against": 0,
+    "held": false,
+    "say_otherwise": []
    },
    "name": "Cupid Shuffle"
   },
@@ -12026,24 +11392,6 @@
     "a_source_says_otherwise": 0,
     "on_one_source": 6,
     "waits": "to be read against the other sources gathered for it"
-   },
-   "tempo": {
-    "says": "its music runs at 140",
-    "beats_a_minute": [
-     140,
-     140
-    ],
-    "witnesses": [
-     {
-      "who": "the dance's research",
-      "says": "140"
-     }
-    ],
-    "measured": [],
-    "held_by": 1,
-    "against": 0,
-    "held": false,
-    "say_otherwise": []
    },
    "name": "Dab"
   },
@@ -12152,24 +11500,6 @@
      }
     ]
    },
-   "tempo": {
-    "says": "its music runs at Variable, typically 110-130 BPM",
-    "beats_a_minute": [
-     110,
-     130
-    ],
-    "witnesses": [
-     {
-      "who": "the dance's research",
-      "says": "Variable, typically 110-130 BPM"
-     }
-    ],
-    "measured": [],
-    "held_by": 1,
-    "against": 0,
-    "held": false,
-    "say_otherwise": []
-   },
    "name": "Dabke"
   },
   "dabus": {
@@ -12195,9 +11525,6 @@
     "waits": "to be read against the other sources gathered for it"
    },
    "name": "Daggering"
-  },
-  "dai-peacock-dance": {
-   "name": "Peacock Dance of the Dai"
   },
   "dainichido-bugaku": {
    "said": {
@@ -12555,24 +11882,6 @@
     ],
     "say_otherwise": []
    },
-   "tempo": {
-    "says": "its music runs at 26-62 bpm (varies by dance)",
-    "beats_a_minute": [
-     62,
-     62
-    ],
-    "witnesses": [
-     {
-      "who": "the dance's research",
-      "says": "26-62 bpm (varies by dance)"
-     }
-    ],
-    "measured": [],
-    "held_by": 1,
-    "against": 0,
-    "held": false,
-    "say_otherwise": []
-   },
    "name": "Dancesport"
   },
   "danda-nata": {
@@ -12675,18 +11984,6 @@
    },
    "name": "Danza de la Botella"
   },
-  "danza-de-la-pluma": {
-   "said": {
-    "statements": 6,
-    "held": 0,
-    "another_kind_says_it_in_the_same_words": 0,
-    "the_same_encyclopedia_says_it_too": 0,
-    "a_source_says_otherwise": 0,
-    "on_one_source": 6,
-    "waits": "to be read against the other sources gathered for it"
-   },
-   "name": "Danza de la Pluma"
-  },
   "danza-de-las-tijeras": {
    "said": {
     "statements": 7,
@@ -12747,19 +12044,6 @@
    },
    "name": "Danza de Tijeras"
   },
-  "danza-prima": {
-   "said": {
-    "statements": 5,
-    "held": 0,
-    "another_kind_says_it_in_the_same_words": 0,
-    "the_same_encyclopedia_says_it_too": 0,
-    "a_source_says_otherwise": 0,
-    "on_one_source": 5,
-    "read_on": "2026-12-18",
-    "found": []
-   },
-   "name": "Danza Prima"
-  },
   "dappankuthu": {
    "said": {
     "statements": 7,
@@ -12790,24 +12074,6 @@
       "count": 8
      }
     ],
-    "say_otherwise": []
-   },
-   "tempo": {
-    "says": "its music runs at 120-160",
-    "beats_a_minute": [
-     120,
-     160
-    ],
-    "witnesses": [
-     {
-      "who": "the dance's research",
-      "says": "120-160"
-     }
-    ],
-    "measured": [],
-    "held_by": 1,
-    "against": 0,
-    "held": false,
     "say_otherwise": []
    },
    "name": "Dappankuthu"
@@ -12850,24 +12116,6 @@
     ],
     "say_otherwise": []
    },
-   "tempo": {
-    "says": "its music runs at 110",
-    "beats_a_minute": [
-     110,
-     110
-    ],
-    "witnesses": [
-     {
-      "who": "the dance's research",
-      "says": "110"
-     }
-    ],
-    "measured": [],
-    "held_by": 1,
-    "against": 0,
-    "held": false,
-    "say_otherwise": []
-   },
    "name": "Dashing White Sergeant"
   },
   "daychovo-horo": {
@@ -12885,24 +12133,6 @@
       "count": 4
      }
     ],
-    "say_otherwise": []
-   },
-   "tempo": {
-    "says": "its music runs at 120-140",
-    "beats_a_minute": [
-     120,
-     140
-    ],
-    "witnesses": [
-     {
-      "who": "the dance's research",
-      "says": "120-140"
-     }
-    ],
-    "measured": [],
-    "held_by": 1,
-    "against": 0,
-    "held": false,
     "say_otherwise": []
    },
    "name": "Daychovo horo"
@@ -13180,32 +12410,6 @@
    "name": "Dirk dance"
   },
   "disco": {
-   "said": {
-    "statements": 6,
-    "held": 0,
-    "another_kind_says_it_in_the_same_words": 0,
-    "the_same_encyclopedia_says_it_too": 0,
-    "a_source_says_otherwise": 1,
-    "on_one_source": 6,
-    "read_on": "2026-12-19",
-    "found": [
-     {
-      "says": "Disco emerged in the late 1960s from the United States urban nightlife scene.",
-      "stands_on": "encyclopedia",
-      "held": false,
-      "witnesses": [],
-      "in_the_same_words": [],
-      "the_same_encyclopedia_says_it_too": [],
-      "say_otherwise": [
-       {
-        "source": "https://fr.wikipedia.org/wiki/Disco",
-        "kind": "encyclopedia",
-        "quote": "Le disco est un genre musical et une danse ayant émergé au milieu des années 1970 aux États-Unis."
-       }
-      ]
-     }
-    ]
-   },
    "counted": {
     "says": "teachers count it aloud to two, four or eight",
     "count": 8,
@@ -13575,24 +12779,6 @@
     ],
     "say_otherwise": []
    },
-   "tempo": {
-    "says": "its music runs at 60-90",
-    "beats_a_minute": [
-     60,
-     90
-    ],
-    "witnesses": [
-     {
-      "who": "the dance's research",
-      "says": "60-90"
-     }
-    ],
-    "measured": [],
-    "held_by": 1,
-    "against": 0,
-    "held": false,
-    "say_otherwise": []
-   },
    "name": "Dunhuang dance"
   },
   "duranguense": {
@@ -13649,24 +12835,6 @@
     ],
     "say_otherwise": []
    },
-   "tempo": {
-    "says": "its music runs at 100-115 BPM",
-    "beats_a_minute": [
-     100,
-     115
-    ],
-    "witnesses": [
-     {
-      "who": "the dance's research",
-      "says": "100-115 BPM"
-     }
-    ],
-    "measured": [],
-    "held_by": 1,
-    "against": 0,
-    "held": false,
-    "say_otherwise": []
-   },
    "name": "Dutty Wine"
   },
   "earl-of-erroll": {
@@ -13680,24 +12848,6 @@
     "read_on": "2026-12-24",
     "found": []
    },
-   "tempo": {
-    "says": "its music runs at 100",
-    "beats_a_minute": [
-     100,
-     100
-    ],
-    "witnesses": [
-     {
-      "who": "the dance's research",
-      "says": "100"
-     }
-    ],
-    "measured": [],
-    "held_by": 1,
-    "against": 0,
-    "held": false,
-    "say_otherwise": []
-   },
    "name": "Earl of Erroll"
   },
   "earsdon-sword-dance": {
@@ -13709,24 +12859,6 @@
     "a_source_says_otherwise": 0,
     "on_one_source": 6,
     "waits": "nothing was gathered to read it against: it was researched from one text"
-   },
-   "tempo": {
-    "says": "its music runs at 110",
-    "beats_a_minute": [
-     110,
-     110
-    ],
-    "witnesses": [
-     {
-      "who": "the dance's research",
-      "says": "110"
-     }
-    ],
-    "measured": [],
-    "held_by": 1,
-    "against": 0,
-    "held": false,
-    "say_otherwise": []
    },
    "name": "Earsdon Sword Dance"
   },
@@ -13958,24 +13090,6 @@
     "read_on": "2026-12-19",
     "found": []
    },
-   "tempo": {
-    "says": "its music runs at 110",
-    "beats_a_minute": [
-     110,
-     110
-    ],
-    "witnesses": [
-     {
-      "who": "the dance's research",
-      "says": "110"
-     }
-    ],
-    "measured": [],
-    "held_by": 1,
-    "against": 0,
-    "held": false,
-    "say_otherwise": []
-   },
    "name": "English country dance"
   },
   "engolo": {
@@ -14092,24 +13206,6 @@
     "on_one_source": 7,
     "waits": "to be read against the other sources gathered for it"
    },
-   "tempo": {
-    "says": "its music runs at 120",
-    "beats_a_minute": [
-     120,
-     120
-    ],
-    "witnesses": [
-     {
-      "who": "the dance's research",
-      "says": "120"
-     }
-    ],
-    "measured": [],
-    "held_by": 1,
-    "against": 0,
-    "held": false,
-    "say_otherwise": []
-   },
    "name": "Estampie"
   },
   "estonian-folk-dance": {
@@ -14121,24 +13217,6 @@
     "a_source_says_otherwise": 0,
     "on_one_source": 6,
     "waits": "to be read against the other sources gathered for it"
-   },
-   "tempo": {
-    "says": "its music runs at 80-120",
-    "beats_a_minute": [
-     80,
-     120
-    ],
-    "witnesses": [
-     {
-      "who": "the dance's research",
-      "says": "80-120"
-     }
-    ],
-    "measured": [],
-    "held_by": 1,
-    "against": 0,
-    "held": false,
-    "say_otherwise": []
    },
    "name": "Estonian folk dance"
   },
@@ -14415,24 +13493,6 @@
     ],
     "say_otherwise": []
    },
-   "tempo": {
-    "says": "its music runs at 120",
-    "beats_a_minute": [
-     120,
-     120
-    ],
-    "witnesses": [
-     {
-      "who": "the dance's research",
-      "says": "120"
-     }
-    ],
-    "measured": [],
-    "held_by": 1,
-    "against": 0,
-    "held": false,
-    "say_otherwise": []
-   },
    "name": "Fandango Jarocho"
   },
   "fandango-spain": {
@@ -14663,31 +13723,94 @@
     "statements": 6,
     "held": 0,
     "another_kind_says_it_in_the_same_words": 0,
-    "the_same_encyclopedia_says_it_too": 0,
+    "the_same_encyclopedia_says_it_too": 3,
     "a_source_says_otherwise": 0,
-    "on_one_source": 6,
-    "waits": "to be read against the other sources gathered for it"
+    "on_one_source": 3,
+    "read_on": "2026-12-26",
+    "found": [
+     {
+      "says": "The original choreography was largely lost by the early 20th century.",
+      "stands_on": "encyclopedia",
+      "held": false,
+      "witnesses": [],
+      "in_the_same_words": [],
+      "the_same_encyclopedia_says_it_too": [
+       {
+        "source": "https://es.wikipedia.org/wiki/Festejo",
+        "kind": "encyclopedia",
+        "quote": "Según el musicólogo William Tompkins, para inicios del siglo XX, la coreografía original casi se había perdido por completo."
+       },
+       {
+        "source": "https://fr.wikipedia.org/wiki/Festejo",
+        "kind": "encyclopedia",
+        "quote": "Selon le musicologue William Tompkins, au début des années 1900, la chorégraphie originale était presque complètement perdue."
+       }
+      ],
+      "say_otherwise": []
+     },
+     {
+      "says": "Standardized choreography began to be developed in 1949.",
+      "stands_on": "encyclopedia",
+      "held": false,
+      "witnesses": [],
+      "in_the_same_words": [],
+      "the_same_encyclopedia_says_it_too": [
+       {
+        "source": "https://es.wikipedia.org/wiki/Festejo",
+        "kind": "encyclopedia",
+        "quote": "A partir de 1949 se empieza a generar una coreografía estándar para el festejo en la Escuela de Música y Danza Folklórica Peruana (hoy Escuela Nacional Superior de Folklore José María Arguedas), gestado por el maestro Porfirio Vásquez."
+       },
+       {
+        "source": "https://fr.wikipedia.org/wiki/Festejo",
+        "kind": "encyclopedia",
+        "quote": "C'est à partir de 1949, qu'une chorégraphie standard pour la célébration commence à être générée dans «l'École de musique et de danse folklorique péruvienne» (aujourd'hui l'École nationale supérieure de folklore José María Arguedas)."
+       }
+      ],
+      "say_otherwise": []
+     },
+     {
+      "says": "The dance is currently performed in its traditional form in San Luis de Cañete and El Carmen.",
+      "stands_on": "encyclopedia",
+      "held": false,
+      "witnesses": [],
+      "in_the_same_words": [],
+      "the_same_encyclopedia_says_it_too": [
+       {
+        "source": "https://it.wikipedia.org/wiki/Festejo",
+        "kind": "encyclopedia",
+        "quote": "Si può osservare nella sua forma più tradizionale tra la gente di San Luis de Cañete e di El Carmen."
+       }
+      ],
+      "say_otherwise": []
+     }
+    ]
    },
    "counted": {
-    "says": "teachers count it aloud to three or six",
-    "count": 3,
-    "held_by": 1,
+    "says": "teachers count it aloud to two, four or eight",
+    "count": 8,
+    "held_by": 2,
     "against": 1,
-    "held": false,
+    "held": true,
     "witnesses": [
      {
-      "teacher": "Elenco San Juan de Dios Cusco",
-      "lesson": "mD3NusJQ_X8",
-      "says": "3-2-1",
-      "count": 3
-     }
-    ],
-    "say_otherwise": [
+      "teacher": "Dancefit Perú",
+      "lesson": "pKzy9g8Al8c",
+      "says": "1-2-3 / 1-2-3-4-5-6-7-8",
+      "count": 8
+     },
      {
       "teacher": "Evan Livingstone",
       "lesson": "PK2TbtquNr4",
       "says": "1-2-3-4-5-6-7-8",
       "count": 8
+     }
+    ],
+    "say_otherwise": [
+     {
+      "teacher": "Elenco San Juan de Dios Cusco",
+      "lesson": "mD3NusJQ_X8",
+      "says": "3-2-1",
+      "count": 3
      }
     ]
    },
@@ -14723,24 +13846,6 @@
       "count": 4
      }
     ],
-    "say_otherwise": []
-   },
-   "tempo": {
-    "says": "its music runs at 80-120 BPM",
-    "beats_a_minute": [
-     80,
-     120
-    ],
-    "witnesses": [
-     {
-      "who": "the dance's research",
-      "says": "80-120 BPM"
-     }
-    ],
-    "measured": [],
-    "held_by": 1,
-    "against": 0,
-    "held": false,
     "say_otherwise": []
    },
    "name": "Finger Tutting"
@@ -14831,18 +13936,27 @@
     "say_otherwise": []
    },
    "tempo": {
-    "says": "its music runs at 60-200",
+    "says": "its music runs at about 87 beats a minute (or half, or double)",
     "beats_a_minute": [
-     60,
-     200
+     80,
+     94
     ],
     "witnesses": [
      {
-      "who": "the dance's research",
-      "says": "60-200"
+      "bpm": 92.0,
+      "performer": "ROSALÍA",
+      "title": "DI MI NOMBRE (Cap.8: Éxtasis)",
+      "recording": "1a5978a4-eeb1-46b9-88c9-3e1d9bae747c",
+      "named_by": "catalogues"
+     },
+     {
+      "bpm": 163.7,
+      "performer": "ROSALÍA",
+      "title": "Juro que",
+      "recording": "6452b467-a078-4efd-94c0-629075757f23",
+      "named_by": "catalogues"
      }
     ],
-    "too_wide_for_a_measure_to_test": "the research gives a span whose top is about twice its bottom or more: every tempo lies in it at some reading, so it names several forms and a measure can neither confirm nor refuse it",
     "measured": [
      92.0,
      163.7
@@ -15064,24 +14178,6 @@
     "on_one_source": 8,
     "waits": "to be read against the other sources gathered for it"
    },
-   "tempo": {
-    "says": "its music runs at Varies by dance style; e.g., Cha Cha ~120 bpm, Waltz ~84 bpm",
-    "beats_a_minute": [
-     84,
-     120
-    ],
-    "witnesses": [
-     {
-      "who": "the dance's research",
-      "says": "Varies by dance style; e.g., Cha Cha ~120 bpm, Waltz ~84 bpm"
-     }
-    ],
-    "measured": [],
-    "held_by": 1,
-    "against": 0,
-    "held": false,
-    "say_otherwise": []
-   },
    "name": "Formation dance"
   },
   "forro": {
@@ -15296,24 +14392,6 @@
     "on_one_source": 8,
     "waits": "to be read against the other sources gathered for it"
    },
-   "tempo": {
-    "says": "its music runs at 140-180 bpm",
-    "beats_a_minute": [
-     140,
-     180
-    ],
-    "witnesses": [
-     {
-      "who": "the dance's research",
-      "says": "140-180 bpm"
-     }
-    ],
-    "measured": [],
-    "held_by": 1,
-    "against": 0,
-    "held": false,
-    "say_otherwise": []
-   },
    "name": "French Cancan"
   },
   "frevo": {
@@ -15357,24 +14435,6 @@
       ]
      }
     ]
-   },
-   "tempo": {
-    "says": "its music runs at 150",
-    "beats_a_minute": [
-     150,
-     150
-    ],
-    "witnesses": [
-     {
-      "who": "the dance's research",
-      "says": "150"
-     }
-    ],
-    "measured": [],
-    "held_by": 1,
-    "against": 0,
-    "held": false,
-    "say_otherwise": []
    },
    "name": "Frevo"
   },
@@ -15480,24 +14540,6 @@
     "on_one_source": 7,
     "waits": "to be read against the other sources gathered for it"
    },
-   "tempo": {
-    "says": "its music runs at 140",
-    "beats_a_minute": [
-     140,
-     140
-    ],
-    "witnesses": [
-     {
-      "who": "the dance's research",
-      "says": "140"
-     }
-    ],
-    "measured": [],
-    "held_by": 1,
-    "against": 0,
-    "held": false,
-    "say_otherwise": []
-   },
    "name": "Furiant"
   },
   "furlana": {
@@ -15572,18 +14614,6 @@
     "waits": "nothing was gathered to read it against: it was researched from one text"
    },
    "name": "Gadhika"
-  },
-  "gaga-rd": {
-   "said": {
-    "statements": 6,
-    "held": 0,
-    "another_kind_says_it_in_the_same_words": 0,
-    "the_same_encyclopedia_says_it_too": 0,
-    "a_source_says_otherwise": 0,
-    "on_one_source": 6,
-    "waits": "to be read against the other sources gathered for it"
-   },
-   "name": "Gaga"
   },
   "gainjeonmokdan": {
    "said": {
@@ -15983,25 +15013,6 @@
       "say_otherwise": []
      }
     ]
-   },
-   "tempo": {
-    "says": "its music runs at 60-140",
-    "beats_a_minute": [
-     60,
-     140
-    ],
-    "witnesses": [
-     {
-      "who": "the dance's research",
-      "says": "60-140"
-     }
-    ],
-    "too_wide_for_a_measure_to_test": "the research gives a span whose top is about twice its bottom or more: every tempo lies in it at some reading, so it names several forms and a measure can neither confirm nor refuse it",
-    "measured": [],
-    "held_by": 1,
-    "against": 0,
-    "held": false,
-    "say_otherwise": []
    },
    "name": "Ganggangsullae"
   },
@@ -16539,24 +15550,6 @@
      }
     ]
    },
-   "tempo": {
-    "says": "its music runs at 72",
-    "beats_a_minute": [
-     72,
-     72
-    ],
-    "witnesses": [
-     {
-      "who": "the dance's research",
-      "says": "72"
-     }
-    ],
-    "measured": [],
-    "held_by": 1,
-    "against": 0,
-    "held": false,
-    "say_otherwise": []
-   },
    "name": "Gavotte"
   },
   "gay-gordons": {
@@ -16640,25 +15633,6 @@
     "on_one_source": 8,
     "read_on": "2026-12-25",
     "found": []
-   },
-   "tempo": {
-    "says": "its music runs at 60-140",
-    "beats_a_minute": [
-     60,
-     140
-    ],
-    "witnesses": [
-     {
-      "who": "the dance's research",
-      "says": "60-140"
-     }
-    ],
-    "too_wide_for_a_measure_to_test": "the research gives a span whose top is about twice its bottom or more: every tempo lies in it at some reading, so it names several forms and a measure can neither confirm nor refuse it",
-    "measured": [],
-    "held_by": 1,
-    "against": 0,
-    "held": false,
-    "say_otherwise": []
    },
    "name": "Geommu"
   },
@@ -17065,24 +16039,6 @@
       "count": 4
      }
     ],
-    "say_otherwise": []
-   },
-   "tempo": {
-    "says": "its music runs at 120-150",
-    "beats_a_minute": [
-     120,
-     150
-    ],
-    "witnesses": [
-     {
-      "who": "the dance's research",
-      "says": "120-150"
-     }
-    ],
-    "measured": [],
-    "held_by": 1,
-    "against": 0,
-    "held": false,
     "say_otherwise": []
    },
    "name": "Gloving"
@@ -17647,9 +16603,6 @@
    },
    "name": "Grand pas"
   },
-  "grass-dance": {
-   "name": "Grass dance"
-  },
   "greek-dance": {
    "said": {
     "statements": 6,
@@ -17813,24 +16766,6 @@
       "count": 8
      }
     ],
-    "say_otherwise": []
-   },
-   "tempo": {
-    "says": "its music runs at 180",
-    "beats_a_minute": [
-     180,
-     180
-    ],
-    "witnesses": [
-     {
-      "who": "the dance's research",
-      "says": "180"
-     }
-    ],
-    "measured": [],
-    "held_by": 1,
-    "against": 0,
-    "held": false,
     "say_otherwise": []
    },
    "name": "Guaracha"
@@ -18114,24 +17049,6 @@
     ],
     "say_otherwise": []
    },
-   "tempo": {
-    "says": "its music runs at 110-130",
-    "beats_a_minute": [
-     110,
-     130
-    ],
-    "witnesses": [
-     {
-      "who": "the dance's research",
-      "says": "110-130"
-     }
-    ],
-    "measured": [],
-    "held_by": 1,
-    "against": 0,
-    "held": false,
-    "say_otherwise": []
-   },
    "name": "Gumboot"
   },
   "gumboot-dance": {
@@ -18192,9 +17109,6 @@
     "waits": "nothing was gathered to read it against: it was researched from one text"
    },
    "name": "Gumrag"
-  },
-  "gurdjieff-movements": {
-   "name": "Gurdjieff movements"
   },
   "gusadi": {
    "said": {
@@ -18363,31 +17277,26 @@
     ]
    },
    "tempo": {
-    "says": "its music runs at 120",
+    "says": "its music runs at about 115 beats a minute (or half, or double)",
     "beats_a_minute": [
-     120,
-     120
+     106,
+     125
     ],
     "witnesses": [
-     {
-      "who": "the dance's research",
-      "says": "120"
-     },
      {
       "bpm": 115.3,
       "performer": "Pātea Māori Club",
       "title": "Poi E",
       "recording": "e384af22-da69-46ad-b009-454f5d8c7e48",
-      "named_by": "research",
-      "how": "as measured"
+      "named_by": "research"
      }
     ],
     "measured": [
      115.3
     ],
-    "held_by": 2,
+    "held_by": 1,
     "against": 0,
-    "held": true,
+    "held": false,
     "say_otherwise": []
    },
    "name": "Haka"
@@ -18427,10 +17336,47 @@
     "statements": 6,
     "held": 0,
     "another_kind_says_it_in_the_same_words": 0,
-    "the_same_encyclopedia_says_it_too": 0,
+    "the_same_encyclopedia_says_it_too": 2,
     "a_source_says_otherwise": 0,
-    "on_one_source": 6,
-    "waits": "to be read against the other sources gathered for it"
+    "on_one_source": 4,
+    "read_on": "2026-12-26",
+    "found": [
+     {
+      "says": "Halay dancers form a circle or line, holding fingers, hands, or shoulders, led by a dancer holding a mendil handkerchief.",
+      "stands_on": "encyclopedia",
+      "held": false,
+      "witnesses": [],
+      "in_the_same_words": [],
+      "the_same_encyclopedia_says_it_too": [
+       {
+        "source": "https://es.wikipedia.org/wiki/Halay",
+        "kind": "encyclopedia",
+        "quote": "Típicamente, los bailarines de Halay forman un círculo o una línea, mientras se sostienen unos a otros de muchas maneras, como dedo a dedo, hombro a hombro, o incluso mano a mano. El último y el primer jugador pueden sostener un pedazo de t"
+       }
+      ],
+      "say_otherwise": []
+     },
+     {
+      "says": "The dance begins slowly and gradually accelerates in tempo.",
+      "stands_on": "encyclopedia",
+      "held": false,
+      "witnesses": [],
+      "in_the_same_words": [],
+      "the_same_encyclopedia_says_it_too": [
+       {
+        "source": "https://es.wikipedia.org/wiki/Halay",
+        "kind": "encyclopedia",
+        "quote": "Por lo general, comienza lento y se acelera."
+       },
+       {
+        "source": "https://de.wikipedia.org/wiki/Halay",
+        "kind": "encyclopedia",
+        "quote": "Männer oder Frauen tanzen gemeinsam und bewegen sich in abwechslungsreichen Rhythmen, vom langsamen in schnelles Tempo übergehend."
+       }
+      ],
+      "say_otherwise": []
+     }
+    ]
    },
    "counted": {
     "says": "teachers count it aloud to two, four or eight",
@@ -18446,25 +17392,6 @@
       "count": 8
      }
     ],
-    "say_otherwise": []
-   },
-   "tempo": {
-    "says": "its music runs at 60-150",
-    "beats_a_minute": [
-     60,
-     150
-    ],
-    "witnesses": [
-     {
-      "who": "the dance's research",
-      "says": "60-150"
-     }
-    ],
-    "too_wide_for_a_measure_to_test": "the research gives a span whose top is about twice its bottom or more: every tempo lies in it at some reading, so it names several forms and a measure can neither confirm nor refuse it",
-    "measured": [],
-    "held_by": 1,
-    "against": 0,
-    "held": false,
     "say_otherwise": []
    },
    "name": "Halay"
@@ -18771,6 +17698,15 @@
    "name": "Harul"
   },
   "hasapiko": {
+   "said": {
+    "statements": 7,
+    "held": 0,
+    "another_kind_says_it_in_the_same_words": 0,
+    "the_same_encyclopedia_says_it_too": 0,
+    "a_source_says_otherwise": 0,
+    "on_one_source": 7,
+    "waits": "to be read against the other sources gathered for it"
+   },
    "counted": {
     "says": "teachers count it aloud to nine",
     "count": 9,
@@ -19334,24 +18270,12 @@
     "waits": "nothing was gathered to read it against: it was researched from one text"
    },
    "tempo": {
-    "says": "its music runs at 90",
+    "says": "its music runs at about 108 beats a minute (or half, or double)",
     "beats_a_minute": [
-     90,
-     90
+     100,
+     117
     ],
     "witnesses": [
-     {
-      "who": "the dance's research",
-      "says": "90"
-     }
-    ],
-    "measured": [
-     108.3
-    ],
-    "held_by": 1,
-    "against": 1,
-    "held": false,
-    "say_otherwise": [
      {
       "bpm": 108.3,
       "performer": "James Brown",
@@ -19359,7 +18283,14 @@
       "recording": "898b7e74-cb2e-4aff-9d89-5f37b07438c3",
       "named_by": "research"
      }
-    ]
+    ],
+    "measured": [
+     108.3
+    ],
+    "held_by": 1,
+    "against": 0,
+    "held": false,
+    "say_otherwise": []
    },
    "name": "History of hip-hop dance"
   },
@@ -19408,31 +18339,26 @@
     "waits": "nothing was gathered to read it against: it was researched from one text"
    },
    "tempo": {
-    "says": "its music runs at 110-130",
+    "says": "its music runs at about 137 beats a minute (or half, or double)",
     "beats_a_minute": [
-     110,
-     130
+     126,
+     148
     ],
     "witnesses": [
-     {
-      "who": "the dance's research",
-      "says": "110-130"
-     },
      {
       "bpm": 136.9,
       "performer": "Vanity Fare",
       "title": "Hitchin’ a Ride",
       "recording": "9b57cab6-3d7c-4ed7-a5cc-189f3ff5d5e3",
-      "named_by": "research",
-      "how": "as measured"
+      "named_by": "research"
      }
     ],
     "measured": [
      136.9
     ],
-    "held_by": 2,
+    "held_by": 1,
     "against": 0,
-    "held": true,
+    "held": false,
     "say_otherwise": []
    },
    "name": "Hitch hike"
@@ -19604,25 +18530,6 @@
      }
     ]
    },
-   "tempo": {
-    "says": "its music runs at 60-140 BPM (varies from slow 3/8 gait to fast duple sprint)",
-    "beats_a_minute": [
-     60,
-     140
-    ],
-    "witnesses": [
-     {
-      "who": "the dance's research",
-      "says": "60-140 BPM (varies from slow 3/8 gait to fast duple sprint)"
-     }
-    ],
-    "too_wide_for_a_measure_to_test": "the research gives a span whose top is about twice its bottom or more: every tempo lies in it at some reading, so it names several forms and a measure can neither confirm nor refuse it",
-    "measured": [],
-    "held_by": 1,
-    "against": 0,
-    "held": false,
-    "say_otherwise": []
-   },
    "name": "Hora (dance)"
   },
   "hora-israeli": {
@@ -19714,24 +18621,6 @@
       "count": 4
      }
     ],
-    "say_otherwise": []
-   },
-   "tempo": {
-    "says": "its music runs at 110-140",
-    "beats_a_minute": [
-     110,
-     140
-    ],
-    "witnesses": [
-     {
-      "who": "the dance's research",
-      "says": "110-140"
-     }
-    ],
-    "measured": [],
-    "held_by": 1,
-    "against": 0,
-    "held": false,
     "say_otherwise": []
    },
    "name": "Hora"
@@ -19884,6 +18773,22 @@
     "a_source_says_otherwise": 0,
     "on_one_source": 9,
     "waits": "to be read against the other sources gathered for it"
+   },
+   "counted": {
+    "says": "teachers count it aloud to twelve",
+    "count": 10,
+    "held_by": 1,
+    "against": 0,
+    "held": false,
+    "witnesses": [
+     {
+      "teacher": "Dance with Devrim ",
+      "lesson": "-f_uw9jXw2k",
+      "says": "1-2-3-4-5-6-7-8-9-10",
+      "count": 10
+     }
+    ],
+    "say_otherwise": []
    },
    "name": "Horon"
   },
@@ -20094,24 +18999,6 @@
     ],
     "say_otherwise": []
    },
-   "tempo": {
-    "says": "its music runs at 120-180",
-    "beats_a_minute": [
-     120,
-     180
-    ],
-    "witnesses": [
-     {
-      "who": "the dance's research",
-      "says": "120-180"
-     }
-    ],
-    "measured": [],
-    "held_by": 1,
-    "against": 0,
-    "held": false,
-    "say_otherwise": []
-   },
    "name": "Huapango"
   },
   "huaylarsh": {
@@ -20243,24 +19130,6 @@
      }
     ]
    },
-   "tempo": {
-    "says": "its music runs at 80-120",
-    "beats_a_minute": [
-     80,
-     120
-    ],
-    "witnesses": [
-     {
-      "who": "the dance's research",
-      "says": "80-120"
-     }
-    ],
-    "measured": [],
-    "held_by": 1,
-    "against": 0,
-    "held": false,
-    "say_otherwise": []
-   },
    "name": "Huayno"
   },
   "hudoq": {
@@ -20274,9 +19143,6 @@
     "waits": "to be read against the other sources gathered for it"
    },
    "name": "Hudoq"
-  },
-  "huiyen-lallong": {
-   "name": "Huyen Lallong"
   },
   "hula": {
    "said": {
@@ -20590,36 +19456,6 @@
    },
    "name": "Huteng"
   },
-  "hutsulka": {
-   "said": {
-    "statements": 7,
-    "held": 0,
-    "another_kind_says_it_in_the_same_words": 0,
-    "the_same_encyclopedia_says_it_too": 0,
-    "a_source_says_otherwise": 0,
-    "on_one_source": 7,
-    "waits": "to be read against the other sources gathered for it"
-   },
-   "tempo": {
-    "says": "its music runs at 110-160",
-    "beats_a_minute": [
-     110,
-     160
-    ],
-    "witnesses": [
-     {
-      "who": "the dance's research",
-      "says": "110-160"
-     }
-    ],
-    "measured": [],
-    "held_by": 1,
-    "against": 0,
-    "held": false,
-    "say_otherwise": []
-   },
-   "name": "Hutsulka"
-  },
   "hyporchema": {
    "said": {
     "statements": 7,
@@ -20714,25 +19550,6 @@
     "on_one_source": 8,
     "read_on": "2026-12-20",
     "found": []
-   },
-   "tempo": {
-    "says": "its music runs at 60-160",
-    "beats_a_minute": [
-     60,
-     160
-    ],
-    "witnesses": [
-     {
-      "who": "the dance's research",
-      "says": "60-160"
-     }
-    ],
-    "too_wide_for_a_measure_to_test": "the research gives a span whose top is about twice its bottom or more: every tempo lies in it at some reading, so it names several forms and a measure can neither confirm nor refuse it",
-    "measured": [],
-    "held_by": 1,
-    "against": 0,
-    "held": false,
-    "say_otherwise": []
    },
    "name": "international folk dance"
   },
@@ -21196,24 +20013,6 @@
     "on_one_source": 7,
     "waits": "nothing was gathered to read it against: it was researched from one text"
    },
-   "tempo": {
-    "says": "its music runs at 100",
-    "beats_a_minute": [
-     100,
-     100
-    ],
-    "witnesses": [
-     {
-      "who": "the dance's research",
-      "says": "100"
-     }
-    ],
-    "measured": [],
-    "held_by": 1,
-    "against": 0,
-    "held": false,
-    "say_otherwise": []
-   },
    "name": "J-Setting"
   },
   "jacking": {
@@ -21431,24 +20230,6 @@
     ],
     "say_otherwise": []
    },
-   "tempo": {
-    "says": "its music runs at 120",
-    "beats_a_minute": [
-     120,
-     120
-    ],
-    "witnesses": [
-     {
-      "who": "the dance's research",
-      "says": "120"
-     }
-    ],
-    "measured": [],
-    "held_by": 1,
-    "against": 0,
-    "held": false,
-    "say_otherwise": []
-   },
    "name": "Jarabe Tapatio"
   },
   "jathilan": {
@@ -21580,24 +20361,6 @@
       "count": 4
      }
     ],
-    "say_otherwise": []
-   },
-   "tempo": {
-    "says": "its music runs at varies widely, commonly 100-160 bpm",
-    "beats_a_minute": [
-     100,
-     160
-    ],
-    "witnesses": [
-     {
-      "who": "the dance's research",
-      "says": "varies widely, commonly 100-160 bpm"
-     }
-    ],
-    "measured": [],
-    "held_by": 1,
-    "against": 0,
-    "held": false,
     "say_otherwise": []
    },
    "name": "Jazz dance"
@@ -21753,7 +20516,8 @@
     "the_same_encyclopedia_says_it_too": 0,
     "a_source_says_otherwise": 0,
     "on_one_source": 6,
-    "waits": "to be read against the other sources gathered for it"
+    "read_on": "2026-12-26",
+    "found": []
    },
    "counted": {
     "says": "teachers count it aloud to two, four or eight",
@@ -22027,24 +20791,6 @@
     ],
     "say_otherwise": []
    },
-   "tempo": {
-    "says": "its music runs at 120-160",
-    "beats_a_minute": [
-     120,
-     160
-    ],
-    "witnesses": [
-     {
-      "who": "the dance's research",
-      "says": "120-160"
-     }
-    ],
-    "measured": [],
-    "held_by": 1,
-    "against": 0,
-    "held": false,
-    "say_otherwise": []
-   },
    "name": "Joget"
   },
   "jongo-brazil": {
@@ -22069,6 +20815,22 @@
     "on_one_source": 8,
     "read_on": "2026-12-24",
     "found": []
+   },
+   "counted": {
+    "says": "teachers count it aloud to two, four or eight",
+    "count": 8,
+    "held_by": 1,
+    "against": 0,
+    "held": false,
+    "witnesses": [
+     {
+      "teacher": "Ann Higgins",
+      "lesson": "Yxn9h7S8FXY",
+      "says": "5-6-7-8 / 1-2-3-4 / 5-6-7-8",
+      "count": 8
+     }
+    ],
+    "say_otherwise": []
    },
    "name": "Jonkonnu"
   },
@@ -22769,24 +21531,6 @@
     ],
     "say_otherwise": []
    },
-   "tempo": {
-    "says": "its music runs at 140-180",
-    "beats_a_minute": [
-     140,
-     180
-    ],
-    "witnesses": [
-     {
-      "who": "the dance's research",
-      "says": "140-180"
-     }
-    ],
-    "measured": [],
-    "held_by": 1,
-    "against": 0,
-    "held": false,
-    "say_otherwise": []
-   },
    "name": "kachāshī"
   },
   "kachchhi-ghodi-dance": {
@@ -22940,6 +21684,62 @@
    "name": "Kaladja"
   },
   "kalamatianos": {
+   "said": {
+    "statements": 6,
+    "held": 0,
+    "another_kind_says_it_in_the_same_words": 0,
+    "the_same_encyclopedia_says_it_too": 3,
+    "a_source_says_otherwise": 0,
+    "on_one_source": 3,
+    "read_on": "2026-12-26",
+    "found": [
+     {
+      "says": "The musical meter is 7/8, subdivided into 3+2+2 beats.",
+      "stands_on": "encyclopedia",
+      "held": false,
+      "witnesses": [],
+      "in_the_same_words": [],
+      "the_same_encyclopedia_says_it_too": [
+       {
+        "source": "https://de.wikipedia.org/wiki/Kalamatianos",
+        "kind": "encyclopedia",
+        "quote": "Er ist im 7/8-Takt geschrieben mit dem tänzerischen Motiv (στα δύο, deutsch „auf zwei“) lang, kurz, kurz im Verhältnis 3:2:2 (επτάσημος)."
+       }
+      ],
+      "say_otherwise": []
+     },
+     {
+      "says": "The dance consists of 12 steps corresponding to 4 bars of music.",
+      "stands_on": "encyclopedia",
+      "held": false,
+      "witnesses": [],
+      "in_the_same_words": [],
+      "the_same_encyclopedia_says_it_too": [
+       {
+        "source": "https://de.wikipedia.org/wiki/Kalamatianos",
+        "kind": "encyclopedia",
+        "quote": "Die Schrittfolge besteht aus 12 Schritten mit viermal drei Einheiten. Sie wird auf vier Takte getanzt und stimmt mit der musikalischen Phrase überein."
+       }
+      ],
+      "say_otherwise": []
+     },
+     {
+      "says": "The name is derived from the town of Kalamata in the Peloponnese.",
+      "stands_on": "encyclopedia",
+      "held": false,
+      "witnesses": [],
+      "in_the_same_words": [],
+      "the_same_encyclopedia_says_it_too": [
+       {
+        "source": "https://es.wikipedia.org/wiki/Kalamatianos",
+        "kind": "encyclopedia",
+        "quote": "El nombre parece indicar un origen en la ciudad de Kalamata, al sur del Peloponeso"
+       }
+      ],
+      "say_otherwise": []
+     }
+    ]
+   },
    "counted": {
     "says": "teachers count it aloud to twelve",
     "count": 12,
@@ -23058,39 +21858,7 @@
     ],
     "say_otherwise": []
    },
-   "tempo": {
-    "says": "its music runs at 80-180+",
-    "beats_a_minute": [
-     80,
-     180
-    ],
-    "witnesses": [
-     {
-      "who": "the dance's research",
-      "says": "80-180+"
-     }
-    ],
-    "too_wide_for_a_measure_to_test": "the research gives a span whose top is about twice its bottom or more: every tempo lies in it at some reading, so it names several forms and a measure can neither confirm nor refuse it",
-    "measured": [],
-    "held_by": 1,
-    "against": 0,
-    "held": false,
-    "say_otherwise": []
-   },
    "name": "Kalbelia"
-  },
-  "kalela": {
-   "said": {
-    "statements": 6,
-    "held": 0,
-    "another_kind_says_it_in_the_same_words": 0,
-    "the_same_encyclopedia_says_it_too": 0,
-    "a_source_says_otherwise": 0,
-    "on_one_source": 6,
-    "read_on": "2026-12-20",
-    "found": []
-   },
-   "name": "Kalela"
   },
   "kalela-dance": {
    "said": {
@@ -23150,24 +21918,6 @@
     "a_source_says_otherwise": 0,
     "on_one_source": 6,
     "waits": "to be read against the other sources gathered for it"
-   },
-   "tempo": {
-    "says": "its music runs at 115-135",
-    "beats_a_minute": [
-     115,
-     135
-    ],
-    "witnesses": [
-     {
-      "who": "the dance's research",
-      "says": "115-135"
-     }
-    ],
-    "measured": [],
-    "held_by": 1,
-    "against": 0,
-    "held": false,
-    "say_otherwise": []
    },
    "name": "Kamilierikos"
   },
@@ -23324,24 +22074,6 @@
     "a_source_says_otherwise": 0,
     "on_one_source": 6,
     "waits": "nothing was gathered to read it against: it was researched from one text"
-   },
-   "tempo": {
-    "says": "its music runs at 90-120",
-    "beats_a_minute": [
-     90,
-     120
-    ],
-    "witnesses": [
-     {
-      "who": "the dance's research",
-      "says": "90-120"
-     }
-    ],
-    "measured": [],
-    "held_by": 1,
-    "against": 0,
-    "held": false,
-    "say_otherwise": []
    },
    "name": "Kara Jorgo"
   },
@@ -23692,36 +22424,6 @@
    },
    "name": "Kathakali"
   },
-  "katrilli": {
-   "said": {
-    "statements": 5,
-    "held": 0,
-    "another_kind_says_it_in_the_same_words": 0,
-    "the_same_encyclopedia_says_it_too": 0,
-    "a_source_says_otherwise": 0,
-    "on_one_source": 5,
-    "waits": "to be read against the other sources gathered for it"
-   },
-   "tempo": {
-    "says": "its music runs at 110",
-    "beats_a_minute": [
-     110,
-     110
-    ],
-    "witnesses": [
-     {
-      "who": "the dance's research",
-      "says": "110"
-     }
-    ],
-    "measured": [],
-    "held_by": 1,
-    "against": 0,
-    "held": false,
-    "say_otherwise": []
-   },
-   "name": "Katrilli"
-  },
   "kavadi-aattam": {
    "said": {
     "statements": 6,
@@ -23812,24 +22514,6 @@
     ],
     "say_otherwise": []
    },
-   "tempo": {
-    "says": "its music runs at 240",
-    "beats_a_minute": [
-     240,
-     240
-    ],
-    "witnesses": [
-     {
-      "who": "the dance's research",
-      "says": "240"
-     }
-    ],
-    "measured": [],
-    "held_by": 1,
-    "against": 0,
-    "held": false,
-    "say_otherwise": []
-   },
    "name": "Kebyar duduk"
   },
   "kecak": {
@@ -23855,27 +22539,6 @@
     "waits": "to be read against the other sources gathered for it"
    },
    "name": "Kecak"
-  },
-  "kechagiadikos": {
-   "tempo": {
-    "says": "its music runs at 100",
-    "beats_a_minute": [
-     100,
-     100
-    ],
-    "witnesses": [
-     {
-      "who": "the dance's research",
-      "says": "100"
-     }
-    ],
-    "measured": [],
-    "held_by": 1,
-    "against": 0,
-    "held": false,
-    "say_otherwise": []
-   },
-   "name": "Kechagiadikos"
   },
   "kemusan": {
    "said": {
@@ -24009,24 +22672,6 @@
     "a_source_says_otherwise": 0,
     "on_one_source": 6,
     "waits": "nothing was gathered to read it against: it was researched from one text"
-   },
-   "tempo": {
-    "says": "its music runs at 120",
-    "beats_a_minute": [
-     120,
-     120
-    ],
-    "witnesses": [
-     {
-      "who": "the dance's research",
-      "says": "120"
-     }
-    ],
-    "measured": [],
-    "held_by": 1,
-    "against": 0,
-    "held": false,
-    "say_otherwise": []
    },
    "name": "Khanchobany"
   },
@@ -24358,31 +23003,26 @@
     "say_otherwise": []
    },
    "tempo": {
-    "says": "its music runs at 85-105",
+    "says": "its music runs at about 90 beats a minute (or half, or double)",
     "beats_a_minute": [
-     85,
-     105
+     83,
+     97
     ],
     "witnesses": [
-     {
-      "who": "the dance's research",
-      "says": "85-105"
-     },
      {
       "bpm": 89.9,
       "performer": "Anselmo Ralph",
       "title": "Não me toca",
       "recording": "0567af3c-c96c-4f90-a45b-f40c12fc21ac",
-      "named_by": "research",
-      "how": "as measured"
+      "named_by": "research"
      }
     ],
     "measured": [
      89.9
     ],
-    "held_by": 2,
+    "held_by": 1,
     "against": 0,
-    "held": true,
+    "held": false,
     "say_otherwise": []
    },
    "name": "Kizomba"
@@ -24734,24 +23374,6 @@
     "on_one_source": 6,
     "waits": "to be read against the other sources gathered for it"
    },
-   "tempo": {
-    "says": "its music runs at 120",
-    "beats_a_minute": [
-     120,
-     120
-    ],
-    "witnesses": [
-     {
-      "who": "the dance's research",
-      "says": "120"
-     }
-    ],
-    "measured": [],
-    "held_by": 1,
-    "against": 0,
-    "held": false,
-    "say_otherwise": []
-   },
    "name": "Kolo"
   },
   "kolo-dance": {
@@ -24779,24 +23401,6 @@
       "count": 8
      }
     ],
-    "say_otherwise": []
-   },
-   "tempo": {
-    "says": "its music runs at 120-160 BPM",
-    "beats_a_minute": [
-     120,
-     160
-    ],
-    "witnesses": [
-     {
-      "who": "the dance's research",
-      "says": "120-160 BPM"
-     }
-    ],
-    "measured": [],
-    "held_by": 1,
-    "against": 0,
-    "held": false,
     "say_otherwise": []
    },
    "name": "Kolo (dance)"
@@ -25006,24 +23610,6 @@
       "say_otherwise": []
      }
     ]
-   },
-   "tempo": {
-    "says": "its music runs at 120-160",
-    "beats_a_minute": [
-     120,
-     160
-    ],
-    "witnesses": [
-     {
-      "who": "the dance's research",
-      "says": "120-160"
-     }
-    ],
-    "measured": [],
-    "held_by": 1,
-    "against": 0,
-    "held": false,
-    "say_otherwise": []
    },
    "name": "Kolomyika"
   },
@@ -25243,24 +23829,6 @@
       "count": 8
      }
     ],
-    "say_otherwise": []
-   },
-   "tempo": {
-    "says": "its music runs at 120-140",
-    "beats_a_minute": [
-     120,
-     140
-    ],
-    "witnesses": [
-     {
-      "who": "the dance's research",
-      "says": "120-140"
-     }
-    ],
-    "measured": [],
-    "held_by": 1,
-    "against": 0,
-    "held": false,
     "say_otherwise": []
    },
    "name": "Krakowiak"
@@ -25627,24 +24195,6 @@
     ],
     "say_otherwise": []
    },
-   "tempo": {
-    "says": "its music runs at 90-110",
-    "beats_a_minute": [
-     90,
-     110
-    ],
-    "witnesses": [
-     {
-      "who": "the dance's research",
-      "says": "90-110"
-     }
-    ],
-    "measured": [],
-    "held_by": 1,
-    "against": 0,
-    "held": false,
-    "say_otherwise": []
-   },
    "name": "Kullawada"
   },
   "kumha-pyakhan-dance": {
@@ -25915,24 +24465,6 @@
     ],
     "say_otherwise": []
    },
-   "tempo": {
-    "says": "its music runs at 120",
-    "beats_a_minute": [
-     120,
-     120
-    ],
-    "witnesses": [
-     {
-      "who": "the dance's research",
-      "says": "120"
-     }
-    ],
-    "measured": [],
-    "held_by": 1,
-    "against": 0,
-    "held": false,
-    "say_otherwise": []
-   },
    "name": "La Raspa"
   },
   "laathi-nach": {
@@ -26090,24 +24622,6 @@
      }
     ]
    },
-   "tempo": {
-    "says": "its music runs at 80",
-    "beats_a_minute": [
-     80,
-     80
-    ],
-    "witnesses": [
-     {
-      "who": "the dance's research",
-      "says": "80"
-     }
-    ],
-    "measured": [],
-    "held_by": 1,
-    "against": 0,
-    "held": false,
-    "say_otherwise": []
-   },
    "name": "Lakalaka"
   },
   "lakhe-dance-nepal": {
@@ -26246,40 +24760,34 @@
     "say_otherwise": []
    },
    "tempo": {
-    "says": "its music runs at 110-160",
+    "says": "its music runs at about 116 beats a minute (or half, or double)",
     "beats_a_minute": [
-     110,
-     160
+     107,
+     125
     ],
     "witnesses": [
-     {
-      "who": "the dance's research",
-      "says": "110-160"
-     },
      {
       "bpm": 112.0,
       "performer": "Kaoma",
       "title": "Danca Tago Mago",
       "recording": "733679e3-d6ba-4ecd-a17a-438c2bef7e72",
-      "named_by": "catalogues",
-      "how": "as measured"
+      "named_by": "catalogues"
      },
      {
       "bpm": 120.1,
       "performer": "Kaoma",
       "title": "Mélodie d'Amour",
       "recording": "d3612a89-dab5-4b90-89b4-7cbf379240a5",
-      "named_by": "catalogues",
-      "how": "as measured"
+      "named_by": "catalogues"
      }
     ],
     "measured": [
      112.0,
      120.1
     ],
-    "held_by": 2,
+    "held_by": 1,
     "against": 0,
-    "held": true,
+    "held": false,
     "say_otherwise": []
    },
    "name": "Lambada"
@@ -26293,24 +24801,6 @@
     "a_source_says_otherwise": 0,
     "on_one_source": 5,
     "waits": "to be read against the other sources gathered for it"
-   },
-   "tempo": {
-    "says": "its music runs at 100",
-    "beats_a_minute": [
-     100,
-     100
-    ],
-    "witnesses": [
-     {
-      "who": "the dance's research",
-      "says": "100"
-     }
-    ],
-    "measured": [],
-    "held_by": 1,
-    "against": 0,
-    "held": false,
-    "say_otherwise": []
    },
    "name": "Lambada"
   },
@@ -26341,7 +24831,8 @@
     "the_same_encyclopedia_says_it_too": 0,
     "a_source_says_otherwise": 0,
     "on_one_source": 5,
-    "waits": "to be read against the other sources gathered for it"
+    "read_on": "2026-12-26",
+    "found": []
    },
    "tempo": {
     "says": "its music runs at 60 to 180 beats per minute",
@@ -26614,24 +25105,6 @@
     "a_source_says_otherwise": 0,
     "on_one_source": 6,
     "waits": "nothing was gathered to read it against: it was researched from one text"
-   },
-   "tempo": {
-    "says": "its music runs at 80",
-    "beats_a_minute": [
-     80,
-     80
-    ],
-    "witnesses": [
-     {
-      "who": "the dance's research",
-      "says": "80"
-     }
-    ],
-    "measured": [],
-    "held_by": 1,
-    "against": 0,
-    "held": false,
-    "say_otherwise": []
    },
    "name": "Lean wit It, Rock wit It"
   },
@@ -27106,24 +25579,6 @@
     ],
     "say_otherwise": []
    },
-   "tempo": {
-    "says": "its music runs at 120-160",
-    "beats_a_minute": [
-     120,
-     160
-    ],
-    "witnesses": [
-     {
-      "who": "the dance's research",
-      "says": "120-160"
-     }
-    ],
-    "measured": [],
-    "held_by": 1,
-    "against": 0,
-    "held": false,
-    "say_otherwise": []
-   },
    "name": "Lezim"
   },
   "likok-pulo": {
@@ -27318,7 +25773,8 @@
     "the_same_encyclopedia_says_it_too": 0,
     "a_source_says_otherwise": 0,
     "on_one_source": 6,
-    "waits": "to be read against the other sources gathered for it"
+    "read_on": "2026-12-26",
+    "found": []
    },
    "counted": {
     "says": "teachers count it aloud to two, four or eight",
@@ -27712,24 +26168,6 @@
     ],
     "say_otherwise": []
    },
-   "tempo": {
-    "says": "its music runs at 100-125 BPM",
-    "beats_a_minute": [
-     100,
-     125
-    ],
-    "witnesses": [
-     {
-      "who": "the dance's research",
-      "says": "100-125 BPM"
-     }
-    ],
-    "measured": [],
-    "held_by": 1,
-    "against": 0,
-    "held": false,
-    "say_otherwise": []
-   },
    "name": "Locking"
   },
   "logari": {
@@ -27890,25 +26328,6 @@
     "a_source_says_otherwise": 0,
     "on_one_source": 7,
     "waits": "to be read against the other sources gathered for it"
-   },
-   "tempo": {
-    "says": "its music runs at 70-140 BPM (accelerating progressively)",
-    "beats_a_minute": [
-     70,
-     140
-    ],
-    "witnesses": [
-     {
-      "who": "the dance's research",
-      "says": "70-140 BPM (accelerating progressively)"
-     }
-    ],
-    "too_wide_for_a_measure_to_test": "the research gives a span whose top is about twice its bottom or more: every tempo lies in it at some reading, so it names several forms and a measure can neither confirm nor refuse it",
-    "measured": [],
-    "held_by": 1,
-    "against": 0,
-    "held": false,
-    "say_otherwise": []
    },
    "name": "Lurish dances"
   },
@@ -28150,24 +26569,6 @@
     "a_source_says_otherwise": 0,
     "on_one_source": 7,
     "waits": "to be read against the other sources gathered for it"
-   },
-   "tempo": {
-    "says": "its music runs at 100-130 BPM",
-    "beats_a_minute": [
-     100,
-     130
-    ],
-    "witnesses": [
-     {
-      "who": "the dance's research",
-      "says": "100-130 BPM"
-     }
-    ],
-    "measured": [],
-    "held_by": 1,
-    "against": 0,
-    "held": false,
-    "say_otherwise": []
    },
    "name": "Maculelê (dance)"
   },
@@ -28952,24 +27353,6 @@
     "on_one_source": 7,
     "waits": "nothing was gathered to read it against: it was researched from one text"
    },
-   "tempo": {
-    "says": "its music runs at 110",
-    "beats_a_minute": [
-     110,
-     110
-    ],
-    "witnesses": [
-     {
-      "who": "the dance's research",
-      "says": "110"
-     }
-    ],
-    "measured": [],
-    "held_by": 1,
-    "against": 0,
-    "held": false,
-    "say_otherwise": []
-   },
    "name": "mangambeu"
   },
   "manipuri": {
@@ -29247,24 +27630,6 @@
     ],
     "say_otherwise": []
    },
-   "tempo": {
-    "says": "its music runs at 140",
-    "beats_a_minute": [
-     140,
-     140
-    ],
-    "witnesses": [
-     {
-      "who": "the dance's research",
-      "says": "140"
-     }
-    ],
-    "measured": [],
-    "held_by": 1,
-    "against": 0,
-    "held": false,
-    "say_otherwise": []
-   },
    "name": "Marfa"
   },
   "margamkali": {
@@ -29423,24 +27788,6 @@
     "a_source_says_otherwise": 0,
     "on_one_source": 6,
     "waits": "to be read against the other sources gathered for it"
-   },
-   "tempo": {
-    "says": "its music runs at 110-130 BPM",
-    "beats_a_minute": [
-     110,
-     130
-    ],
-    "witnesses": [
-     {
-      "who": "the dance's research",
-      "says": "110-130 BPM"
-     }
-    ],
-    "measured": [],
-    "held_by": 1,
-    "against": 0,
-    "held": false,
-    "say_otherwise": []
    },
    "name": "Maskarada of Soule"
   },
@@ -29604,24 +27951,6 @@
       "count": 5
      }
     ],
-    "say_otherwise": []
-   },
-   "tempo": {
-    "says": "its music runs at 100-120 BPM",
-    "beats_a_minute": [
-     100,
-     120
-    ],
-    "witnesses": [
-     {
-      "who": "the dance's research",
-      "says": "100-120 BPM"
-     }
-    ],
-    "measured": [],
-    "held_by": 1,
-    "against": 0,
-    "held": false,
     "say_otherwise": []
    },
    "name": "Maypole dance"
@@ -29901,25 +28230,6 @@
     "on_one_source": 8,
     "waits": "to be read against the other sources gathered for it"
    },
-   "tempo": {
-    "says": "its music runs at Starts slow (approx. 60-80 BPM) and accelerates steadily to fast tempo (120+ BPM",
-    "beats_a_minute": [
-     60,
-     120
-    ],
-    "witnesses": [
-     {
-      "who": "the dance's research",
-      "says": "Starts slow (approx. 60-80 BPM) and accelerates steadily to fast tempo (120+ BPM"
-     }
-    ],
-    "too_wide_for_a_measure_to_test": "the research gives a span whose top is about twice its bottom or more: every tempo lies in it at some reading, so it names several forms and a measure can neither confirm nor refuse it",
-    "measured": [],
-    "held_by": 1,
-    "against": 0,
-    "held": false,
-    "say_otherwise": []
-   },
    "name": "Me'etu'upaki"
   },
   "mek-mulung": {
@@ -30024,24 +28334,6 @@
     "a_source_says_otherwise": 0,
     "on_one_source": 6,
     "waits": "to be read against the other sources gathered for it"
-   },
-   "tempo": {
-    "says": "its music runs at 110",
-    "beats_a_minute": [
-     110,
-     110
-    ],
-    "witnesses": [
-     {
-      "who": "the dance's research",
-      "says": "110"
-     }
-    ],
-    "measured": [],
-    "held_by": 1,
-    "against": 0,
-    "held": false,
-    "say_otherwise": []
    },
    "name": "Mento"
   },
@@ -30327,24 +28619,6 @@
       "count": 4
      }
     ],
-    "say_otherwise": []
-   },
-   "tempo": {
-    "says": "its music runs at 80-116",
-    "beats_a_minute": [
-     80,
-     116
-    ],
-    "witnesses": [
-     {
-      "who": "the dance's research",
-      "says": "80-116"
-     }
-    ],
-    "measured": [],
-    "held_by": 1,
-    "against": 0,
-    "held": false,
     "say_otherwise": []
    },
    "name": "Haitian Meringue"
@@ -30788,22 +29062,6 @@
      }
     ]
    },
-   "counted": {
-    "says": "teachers count it aloud to two, four or eight",
-    "count": 8,
-    "held_by": 1,
-    "against": 0,
-    "held": false,
-    "witnesses": [
-     {
-      "teacher": "DanceClassVideo",
-      "lesson": "0BmoHso6eq0",
-      "says": "1-2-3-4-5-6-7-8",
-      "count": 8
-     }
-    ],
-    "say_otherwise": []
-   },
    "name": "Modern Dance"
   },
   "modern-dance-in-the-united-states": {
@@ -30852,24 +29110,6 @@
     "on_one_source": 6,
     "waits": "nothing was gathered to read it against: it was researched from one text"
    },
-   "tempo": {
-    "says": "its music runs at 100-120",
-    "beats_a_minute": [
-     100,
-     120
-    ],
-    "witnesses": [
-     {
-      "who": "the dance's research",
-      "says": "100-120"
-     }
-    ],
-    "measured": [],
-    "held_by": 1,
-    "against": 0,
-    "held": false,
-    "say_otherwise": []
-   },
    "name": "Molly dance"
   },
   "money-musk": {
@@ -30910,24 +29150,6 @@
     "a_source_says_otherwise": 0,
     "on_one_source": 6,
     "waits": "to be read against the other sources gathered for it"
-   },
-   "tempo": {
-    "says": "its music runs at 120-140",
-    "beats_a_minute": [
-     120,
-     140
-    ],
-    "witnesses": [
-     {
-      "who": "the dance's research",
-      "says": "120-140"
-     }
-    ],
-    "measured": [],
-    "held_by": 1,
-    "against": 0,
-    "held": false,
-    "say_otherwise": []
    },
    "name": "Monferrina"
   },
@@ -31109,24 +29331,6 @@
     "on_one_source": 6,
     "waits": "to be read against the other sources gathered for it"
    },
-   "tempo": {
-    "says": "its music runs at 120-140",
-    "beats_a_minute": [
-     120,
-     140
-    ],
-    "witnesses": [
-     {
-      "who": "the dance's research",
-      "says": "120-140"
-     }
-    ],
-    "measured": [],
-    "held_by": 1,
-    "against": 0,
-    "held": false,
-    "say_otherwise": []
-   },
    "name": "Monodiplos"
   },
   "montea": {
@@ -31150,24 +29354,6 @@
     "a_source_says_otherwise": 0,
     "on_one_source": 7,
     "waits": "nothing was gathered to read it against: it was researched from one text"
-   },
-   "tempo": {
-    "says": "its music runs at 115-130 BPM",
-    "beats_a_minute": [
-     115,
-     130
-    ],
-    "witnesses": [
-     {
-      "who": "the dance's research",
-      "says": "115-130 BPM"
-     }
-    ],
-    "measured": [],
-    "held_by": 1,
-    "against": 0,
-    "held": false,
-    "say_otherwise": []
    },
    "name": "Mopacho"
   },
@@ -31207,24 +29393,6 @@
       "count": 6
      }
     ],
-    "say_otherwise": []
-   },
-   "tempo": {
-    "says": "its music runs at 80-100 BPM",
-    "beats_a_minute": [
-     80,
-     100
-    ],
-    "witnesses": [
-     {
-      "who": "the dance's research",
-      "says": "80-100 BPM"
-     }
-    ],
-    "measured": [],
-    "held_by": 1,
-    "against": 0,
-    "held": false,
     "say_otherwise": []
    },
    "name": "Morenada"
@@ -31400,24 +29568,6 @@
     ],
     "say_otherwise": []
    },
-   "tempo": {
-    "says": "its music runs at 110",
-    "beats_a_minute": [
-     110,
-     110
-    ],
-    "witnesses": [
-     {
-      "who": "the dance's research",
-      "says": "110"
-     }
-    ],
-    "measured": [],
-    "held_by": 1,
-    "against": 0,
-    "held": false,
-    "say_otherwise": []
-   },
    "name": "Morris dance"
   },
   "moshing": {
@@ -31464,18 +29614,20 @@
     "say_otherwise": []
    },
    "tempo": {
-    "says": "its music runs at 140-200 (punk/metal) or 70-90 (half-time breakdowns)",
+    "says": "its music runs at about 103 beats a minute (or half, or double)",
     "beats_a_minute": [
-     70,
-     200
+     95,
+     112
     ],
     "witnesses": [
      {
-      "who": "the dance's research",
-      "says": "140-200 (punk/metal) or 70-90 (half-time breakdowns)"
+      "bpm": 103.3,
+      "performer": "Anthrax",
+      "title": "Caught in a Mosh",
+      "recording": "a3435c0d-d743-4f58-af41-747ee3b8f845",
+      "named_by": "research"
      }
     ],
-    "too_wide_for_a_measure_to_test": "the research gives a span whose top is about twice its bottom or more: every tempo lies in it at some reading, so it names several forms and a measure can neither confirm nor refuse it",
     "measured": [
      103.3
     ],
@@ -31658,10 +29810,42 @@
     "statements": 8,
     "held": 0,
     "another_kind_says_it_in_the_same_words": 0,
-    "the_same_encyclopedia_says_it_too": 0,
+    "the_same_encyclopedia_says_it_too": 2,
     "a_source_says_otherwise": 0,
-    "on_one_source": 8,
-    "waits": "to be read against the other sources gathered for it"
+    "on_one_source": 6,
+    "read_on": "2026-12-26",
+    "found": [
+     {
+      "says": "The muiñeira is played in a fast and lively tempo, usually in 6/8 time.",
+      "stands_on": "encyclopedia",
+      "held": false,
+      "witnesses": [],
+      "in_the_same_words": [],
+      "the_same_encyclopedia_says_it_too": [
+       {
+        "source": "https://es.wikipedia.org/wiki/Muñeira",
+        "kind": "encyclopedia",
+        "quote": "Musicalmente se caracteriza por su compás de 6/8, de ritmo vivo y marcado"
+       }
+      ],
+      "say_otherwise": []
+     },
+     {
+      "says": "The dance is performed with gaita, percussion, and sometimes scallop shells rubbed together.",
+      "stands_on": "encyclopedia",
+      "held": false,
+      "witnesses": [],
+      "in_the_same_words": [],
+      "the_same_encyclopedia_says_it_too": [
+       {
+        "source": "https://es.wikipedia.org/wiki/Muñeira",
+        "kind": "encyclopedia",
+        "quote": "La danza suele ejecutarse al son de la gaita gallega, acompañada por instrumentos de percusión tradicionales como el tambor, el bombo, la pandereta (pandeireta), el pandero (pandeiro), los ferriños, el charrasco y, ocasionalmente, las vieir"
+       }
+      ],
+      "say_otherwise": []
+     }
+    ]
    },
    "counted": {
     "says": "teachers count it aloud to three or six",
@@ -31690,24 +29874,6 @@
     "a_source_says_otherwise": 0,
     "on_one_source": 8,
     "waits": "to be read against the other sources gathered for it"
-   },
-   "tempo": {
-    "says": "its music runs at 100-120 bpm",
-    "beats_a_minute": [
-     100,
-     120
-    ],
-    "witnesses": [
-     {
-      "who": "the dance's research",
-      "says": "100-120 bpm"
-     }
-    ],
-    "measured": [],
-    "held_by": 1,
-    "against": 0,
-    "held": false,
-    "say_otherwise": []
    },
    "name": "Murga"
   },
@@ -32283,24 +30449,6 @@
     "on_one_source": 7,
     "waits": "to be read against the other sources gathered for it"
    },
-   "tempo": {
-    "says": "its music runs at 90-140",
-    "beats_a_minute": [
-     90,
-     140
-    ],
-    "witnesses": [
-     {
-      "who": "the dance's research",
-      "says": "90-140"
-     }
-    ],
-    "measured": [],
-    "held_by": 1,
-    "against": 0,
-    "held": false,
-    "say_otherwise": []
-   },
    "name": "Nisiotika"
   },
   "noh": {
@@ -32312,25 +30460,6 @@
     "a_source_says_otherwise": 0,
     "on_one_source": 6,
     "waits": "to be read against the other sources gathered for it"
-   },
-   "tempo": {
-    "says": "its music runs at Variable (starts very slow, approx 30-40 bpm, accelerating to 120+ bpm in kyū se",
-    "beats_a_minute": [
-     30,
-     120
-    ],
-    "witnesses": [
-     {
-      "who": "the dance's research",
-      "says": "Variable (starts very slow, approx 30-40 bpm, accelerating to 120+ bpm in kyū se"
-     }
-    ],
-    "too_wide_for_a_measure_to_test": "the research gives a span whose top is about twice its bottom or more: every tempo lies in it at some reading, so it names several forms and a measure can neither confirm nor refuse it",
-    "measured": [],
-    "held_by": 1,
-    "against": 0,
-    "held": false,
-    "say_otherwise": []
    },
    "name": "Noh"
   },
@@ -32394,24 +30523,6 @@
       "count": 2
      }
     ],
-    "say_otherwise": []
-   },
-   "tempo": {
-    "says": "its music runs at 115-120 BPM",
-    "beats_a_minute": [
-     115,
-     120
-    ],
-    "witnesses": [
-     {
-      "who": "the dance's research",
-      "says": "115-120 BPM"
-     }
-    ],
-    "measured": [],
-    "held_by": 1,
-    "against": 0,
-    "held": false,
     "say_otherwise": []
    },
    "name": "Nutbush"
@@ -32783,10 +30894,27 @@
     "statements": 6,
     "held": 0,
     "another_kind_says_it_in_the_same_words": 0,
-    "the_same_encyclopedia_says_it_too": 0,
+    "the_same_encyclopedia_says_it_too": 1,
     "a_source_says_otherwise": 0,
-    "on_one_source": 6,
-    "waits": "to be read against the other sources gathered for it"
+    "on_one_source": 5,
+    "read_on": "2026-12-26",
+    "found": [
+     {
+      "says": "The real name of the dance is ʻori Tahiti (Tahitian dance).",
+      "stands_on": "encyclopedia",
+      "held": false,
+      "witnesses": [],
+      "in_the_same_words": [],
+      "the_same_encyclopedia_says_it_too": [
+       {
+        "source": "https://fr.wikipedia.org/wiki/’Ori_tahiti",
+        "kind": "encyclopedia",
+        "quote": "Le terme 'ori tahiti se traduit littéralement par « danse ('ori) tahitienne (tahiti) »."
+       }
+      ],
+      "say_otherwise": []
+     }
+    ]
    },
    "counted": {
     "says": "teachers count it aloud to two, four or eight",
@@ -32996,9 +31124,46 @@
     "held": 0,
     "another_kind_says_it_in_the_same_words": 0,
     "the_same_encyclopedia_says_it_too": 0,
-    "a_source_says_otherwise": 0,
+    "a_source_says_otherwise": 2,
     "on_one_source": 6,
-    "waits": "to be read against the other sources gathered for it"
+    "read_on": "2026-12-26",
+    "found": [
+     {
+      "says": "Pachanga originated in Cuba in the 1950s.",
+      "stands_on": "encyclopedia",
+      "held": false,
+      "witnesses": [],
+      "in_the_same_words": [],
+      "the_same_encyclopedia_says_it_too": [],
+      "say_otherwise": [
+       {
+        "source": "https://fr.wikipedia.org/wiki/Pachanga",
+        "kind": "encyclopedia",
+        "quote": "La pachanga est un genre musical, un mélange de merengue et de conga (merenconga), créé au début des années 1960 à Cuba"
+       }
+      ]
+     },
+     {
+      "says": "La pachanga is a mixture of son montuno and merengue.",
+      "stands_on": "encyclopedia",
+      "held": false,
+      "witnesses": [],
+      "in_the_same_words": [],
+      "the_same_encyclopedia_says_it_too": [],
+      "say_otherwise": [
+       {
+        "source": "https://fr.wikipedia.org/wiki/Pachanga",
+        "kind": "encyclopedia",
+        "quote": "La pachanga est un genre musical, un mélange de merengue et de conga (merenconga)"
+       },
+       {
+        "source": "https://de.wikipedia.org/wiki/Pachanga_(Genre)",
+        "kind": "encyclopedia",
+        "quote": "Wie der Name „Merenconga“ andeutet, handelt es sich musikalisch um eine Mischung aus Conga und Merengue."
+       }
+      ]
+     }
+    ]
    },
    "counted": {
     "says": "teachers count it aloud to two, four or eight",
@@ -33092,24 +31257,6 @@
     "a_source_says_otherwise": 0,
     "on_one_source": 6,
     "waits": "to be read against the other sources gathered for it"
-   },
-   "tempo": {
-    "says": "its music runs at 120",
-    "beats_a_minute": [
-     120,
-     120
-    ],
-    "witnesses": [
-     {
-      "who": "the dance's research",
-      "says": "120"
-     }
-    ],
-    "measured": [],
-    "held_by": 1,
-    "against": 0,
-    "held": false,
-    "say_otherwise": []
    },
    "name": "Palo de Mayo"
   },
@@ -33251,24 +31398,6 @@
     "a_source_says_otherwise": 0,
     "on_one_source": 5,
     "waits": "to be read against the other sources gathered for it"
-   },
-   "tempo": {
-    "says": "its music runs at 90",
-    "beats_a_minute": [
-     90,
-     90
-    ],
-    "witnesses": [
-     {
-      "who": "the dance's research",
-      "says": "90"
-     }
-    ],
-    "measured": [],
-    "held_by": 1,
-    "against": 0,
-    "held": false,
-    "say_otherwise": []
    },
    "name": "Panthi"
   },
@@ -33583,10 +31712,42 @@
     "statements": 7,
     "held": 0,
     "another_kind_says_it_in_the_same_words": 0,
-    "the_same_encyclopedia_says_it_too": 0,
-    "a_source_says_otherwise": 0,
-    "on_one_source": 7,
-    "waits": "to be read against the other sources gathered for it"
+    "the_same_encyclopedia_says_it_too": 1,
+    "a_source_says_otherwise": 1,
+    "on_one_source": 6,
+    "read_on": "2026-12-26",
+    "found": [
+     {
+      "says": "The speed of the march allowed for 120 steps per minute.",
+      "stands_on": "encyclopedia",
+      "held": false,
+      "witnesses": [],
+      "in_the_same_words": [],
+      "the_same_encyclopedia_says_it_too": [
+       {
+        "source": "https://es.wikipedia.org/wiki/Pasodoble",
+        "kind": "encyclopedia",
+        "quote": "con una característica especial que hace que la tropa pueda llevar el paso ordinario: 120 pasos por minuto."
+       }
+      ],
+      "say_otherwise": []
+     },
+     {
+      "says": "In competition, the tempo is strictly regulated between 56 and 62 bars per minute.",
+      "stands_on": "encyclopedia",
+      "held": false,
+      "witnesses": [],
+      "in_the_same_words": [],
+      "the_same_encyclopedia_says_it_too": [],
+      "say_otherwise": [
+       {
+        "source": "https://fr.wikipedia.org/wiki/Paso_doble",
+        "kind": "encyclopedia",
+        "quote": "Elle est toujours de rythme binaire, à , et de 60 à 62 battements à la minute au métronome."
+       }
+      ]
+     }
+    ]
    },
    "counted": {
     "says": "teachers count it aloud to two, four or eight",
@@ -33677,24 +31838,6 @@
       "count": 8
      }
     ],
-    "say_otherwise": []
-   },
-   "tempo": {
-    "says": "its music runs at 106",
-    "beats_a_minute": [
-     106,
-     106
-    ],
-    "witnesses": [
-     {
-      "who": "the dance's research",
-      "says": "106"
-     }
-    ],
-    "measured": [],
-    "held_by": 1,
-    "against": 0,
-    "held": false,
     "say_otherwise": []
    },
    "name": "passacaglia"
@@ -33977,24 +32120,12 @@
     "say_otherwise": []
    },
    "tempo": {
-    "says": "its music runs at 60-80",
+    "says": "its music runs at about 105 beats a minute (or half, or double)",
     "beats_a_minute": [
-     60,
-     80
+     97,
+     114
     ],
     "witnesses": [
-     {
-      "who": "the dance's research",
-      "says": "60-80"
-     }
-    ],
-    "measured": [
-     105.1
-    ],
-    "held_by": 1,
-    "against": 1,
-    "held": false,
-    "say_otherwise": [
      {
       "bpm": 105.1,
       "performer": "Maurice Ravel",
@@ -34002,7 +32133,14 @@
       "recording": "4bd07714-4715-4ace-bcdd-cb5520f9d7d1",
       "named_by": "research"
      }
-    ]
+    ],
+    "measured": [
+     105.1
+    ],
+    "held_by": 1,
+    "against": 0,
+    "held": false,
+    "say_otherwise": []
    },
    "name": "Pavane"
   },
@@ -34087,18 +32225,20 @@
     "say_otherwise": []
    },
    "tempo": {
-    "says": "its music runs at 100-120+ BPM (exceeding 50 measures per minute in 2/4 or 4/4)",
+    "says": "its music runs at about 136 beats a minute (or half, or double)",
     "beats_a_minute": [
-     50,
-     120
+     125,
+     147
     ],
     "witnesses": [
      {
-      "who": "the dance's research",
-      "says": "100-120+ BPM (exceeding 50 measures per minute in 2/4 or 4/4)"
+      "bpm": 136.0,
+      "performer": "Glen Gray",
+      "title": "Maniac's Ball",
+      "recording": "f9324d65-ea0a-4cbf-a33f-efe8b0323c10",
+      "named_by": "research"
      }
     ],
-    "too_wide_for_a_measure_to_test": "the research gives a span whose top is about twice its bottom or more: every tempo lies in it at some reading, so it names several forms and a measure can neither confirm nor refuse it",
     "measured": [
      136.0
     ],
@@ -34201,27 +32341,6 @@
     "say_otherwise": []
    },
    "name": "Pentozali"
-  },
-  "pericon": {
-   "tempo": {
-    "says": "its music runs at 90-108",
-    "beats_a_minute": [
-     90,
-     108
-    ],
-    "witnesses": [
-     {
-      "who": "the dance's research",
-      "says": "90-108"
-     }
-    ],
-    "measured": [],
-    "held_by": 1,
-    "against": 0,
-    "held": false,
-    "say_otherwise": []
-   },
-   "name": "Pericon"
   },
   "perini-shivatandavam": {
    "said": {
@@ -34426,24 +32545,6 @@
      }
     ]
    },
-   "tempo": {
-    "says": "its music runs at 140",
-    "beats_a_minute": [
-     140,
-     140
-    ],
-    "witnesses": [
-     {
-      "who": "the dance's research",
-      "says": "140"
-     }
-    ],
-    "measured": [],
-    "held_by": 1,
-    "against": 0,
-    "held": false,
-    "say_otherwise": []
-   },
    "name": "Pizzica"
   },
   "plena": {
@@ -34479,24 +32580,6 @@
      }
     ]
    },
-   "tempo": {
-    "says": "its music runs at 90-120",
-    "beats_a_minute": [
-     90,
-     120
-    ],
-    "witnesses": [
-     {
-      "who": "the dance's research",
-      "says": "90-120"
-     }
-    ],
-    "measured": [],
-    "held_by": 1,
-    "against": 0,
-    "held": false,
-    "say_otherwise": []
-   },
    "name": "Plena"
   },
   "plena-pr": {
@@ -34520,24 +32603,6 @@
     "a_source_says_otherwise": 0,
     "on_one_source": 6,
     "waits": "to be read against the other sources gathered for it"
-   },
-   "tempo": {
-    "says": "its music runs at 80-120 BPM",
-    "beats_a_minute": [
-     80,
-     120
-    ],
-    "witnesses": [
-     {
-      "who": "the dance's research",
-      "says": "80-120 BPM"
-     }
-    ],
-    "measured": [],
-    "held_by": 1,
-    "against": 0,
-    "held": false,
-    "say_otherwise": []
    },
    "name": "Plena"
   },
@@ -34654,24 +32719,6 @@
     "on_one_source": 6,
     "waits": "to be read against the other sources gathered for it"
    },
-   "tempo": {
-    "says": "its music runs at 140-180",
-    "beats_a_minute": [
-     140,
-     180
-    ],
-    "witnesses": [
-     {
-      "who": "the dance's research",
-      "says": "140-180"
-     }
-    ],
-    "measured": [],
-    "held_by": 1,
-    "against": 0,
-    "held": false,
-    "say_otherwise": []
-   },
    "name": "Pogo"
   },
   "pogonishte": {
@@ -34710,10 +32757,42 @@
     "statements": 6,
     "held": 0,
     "another_kind_says_it_in_the_same_words": 0,
-    "the_same_encyclopedia_says_it_too": 0,
-    "a_source_says_otherwise": 0,
-    "on_one_source": 6,
-    "waits": "to be read against the other sources gathered for it"
+    "the_same_encyclopedia_says_it_too": 1,
+    "a_source_says_otherwise": 1,
+    "on_one_source": 5,
+    "read_on": "2026-12-26",
+    "found": [
+     {
+      "says": "Geneviève Gosselin executed early pointe technique in 1813.",
+      "stands_on": "encyclopedia",
+      "held": false,
+      "witnesses": [],
+      "in_the_same_words": [],
+      "the_same_encyclopedia_says_it_too": [
+       {
+        "source": "https://it.wikipedia.org/wiki/En_pointe",
+        "kind": "encyclopedia",
+        "quote": "La prima danzatrice a indossarle fu infatti la sua allieva Geneviève Gosselin nel 1813"
+       }
+      ],
+      "say_otherwise": []
+     },
+     {
+      "says": "Marie Taglioni danced part of La Sylphide en pointe in 1832.",
+      "stands_on": "encyclopedia",
+      "held": false,
+      "witnesses": [],
+      "in_the_same_words": [],
+      "the_same_encyclopedia_says_it_too": [],
+      "say_otherwise": [
+       {
+        "source": "https://it.wikipedia.org/wiki/En_pointe",
+        "kind": "encyclopedia",
+        "quote": "Maria Taglioni eseguì l'intero balletto La Sylphide \"en pointe\""
+       }
+      ]
+     }
+    ]
    },
    "counted": {
     "says": "teachers count it aloud to three or six",
@@ -34737,25 +32816,6 @@
       "count": 8
      }
     ]
-   },
-   "tempo": {
-    "says": "its music runs at 60-160 BPM",
-    "beats_a_minute": [
-     60,
-     160
-    ],
-    "witnesses": [
-     {
-      "who": "the dance's research",
-      "says": "60-160 BPM"
-     }
-    ],
-    "too_wide_for_a_measure_to_test": "the research gives a span whose top is about twice its bottom or more: every tempo lies in it at some reading, so it names several forms and a measure can neither confirm nor refuse it",
-    "measured": [],
-    "held_by": 1,
-    "against": 0,
-    "held": false,
-    "say_otherwise": []
    },
    "name": "Pointe technique"
   },
@@ -35045,24 +33105,6 @@
     ],
     "say_otherwise": []
    },
-   "tempo": {
-    "says": "its music runs at 120-140 BPM",
-    "beats_a_minute": [
-     120,
-     140
-    ],
-    "witnesses": [
-     {
-      "who": "the dance's research",
-      "says": "120-140 BPM"
-     }
-    ],
-    "measured": [],
-    "held_by": 1,
-    "against": 0,
-    "held": false,
-    "say_otherwise": []
-   },
    "name": "Pom Squad"
   },
   "pontic-greek-folk-dance": {
@@ -35126,24 +33168,6 @@
       "count": 4
      }
     ],
-    "say_otherwise": []
-   },
-   "tempo": {
-    "says": "its music runs at 115-130",
-    "beats_a_minute": [
-     115,
-     130
-    ],
-    "witnesses": [
-     {
-      "who": "the dance's research",
-      "says": "115-130"
-     }
-    ],
-    "measured": [],
-    "held_by": 1,
-    "against": 0,
-    "held": false,
     "say_otherwise": []
    },
    "name": "Pony"
@@ -35299,10 +33323,27 @@
     "statements": 6,
     "held": 0,
     "another_kind_says_it_in_the_same_words": 0,
-    "the_same_encyclopedia_says_it_too": 0,
+    "the_same_encyclopedia_says_it_too": 1,
     "a_source_says_otherwise": 0,
-    "on_one_source": 6,
-    "waits": "to be read against the other sources gathered for it"
+    "on_one_source": 5,
+    "read_on": "2026-12-26",
+    "found": [
+     {
+      "says": "Porro is a musical style and dance from the Caribbean region of Colombia, specifically Córdoba, Sucre, and Bolívar.",
+      "stands_on": "encyclopedia",
+      "held": false,
+      "witnesses": [],
+      "in_the_same_words": [],
+      "the_same_encyclopedia_says_it_too": [
+       {
+        "source": "https://fr.wikipedia.org/wiki/Porro_(musique)",
+        "kind": "encyclopedia",
+        "quote": "Le porro est un rythme musical et un genre de danse de la région Caraïbe colombienne, traditionnel dans les départements de Córdoba, Sucre et Bolívar."
+       }
+      ],
+      "say_otherwise": []
+     }
+    ]
    },
    "counted": {
     "says": "teachers count it aloud to two, four or eight",
@@ -35324,24 +33365,6 @@
       "count": 2
      }
     ],
-    "say_otherwise": []
-   },
-   "tempo": {
-    "says": "its music runs at 90-120",
-    "beats_a_minute": [
-     90,
-     120
-    ],
-    "witnesses": [
-     {
-      "who": "the dance's research",
-      "says": "90-120"
-     }
-    ],
-    "measured": [],
-    "held_by": 1,
-    "against": 0,
-    "held": false,
     "say_otherwise": []
    },
    "name": "Porro"
@@ -35463,19 +33486,6 @@
     "say_otherwise": []
    },
    "name": "Progressive Double Two"
-  },
-  "pryvit": {
-   "said": {
-    "statements": 7,
-    "held": 0,
-    "another_kind_says_it_in_the_same_words": 0,
-    "the_same_encyclopedia_says_it_too": 0,
-    "a_source_says_otherwise": 0,
-    "on_one_source": 7,
-    "read_on": "2026-12-22",
-    "found": []
-   },
-   "name": "Pryvit"
   },
   "pukkumina": {
    "said": {
@@ -35812,7 +33822,8 @@
     "the_same_encyclopedia_says_it_too": 0,
     "a_source_says_otherwise": 0,
     "on_one_source": 6,
-    "waits": "to be read against the other sources gathered for it"
+    "read_on": "2026-12-26",
+    "found": []
    },
    "counted": {
     "says": "teachers count it aloud to two, four or eight",
@@ -35860,10 +33871,97 @@
     "statements": 6,
     "held": 0,
     "another_kind_says_it_in_the_same_words": 0,
-    "the_same_encyclopedia_says_it_too": 0,
-    "a_source_says_otherwise": 0,
-    "on_one_source": 6,
-    "waits": "to be read against the other sources gathered for it"
+    "the_same_encyclopedia_says_it_too": 2,
+    "a_source_says_otherwise": 3,
+    "on_one_source": 4,
+    "read_on": "2026-12-26",
+    "found": [
+     {
+      "says": "Queer Tango was founded in Hamburg, Germany, where the first gay-lesbian milonga was organized in 2001.",
+      "stands_on": "encyclopedia",
+      "held": false,
+      "witnesses": [],
+      "in_the_same_words": [],
+      "the_same_encyclopedia_says_it_too": [],
+      "say_otherwise": [
+       {
+        "source": "https://es.wikipedia.org/wiki/Tango_queer",
+        "kind": "encyclopedia",
+        "quote": "Este movimiento nació en Alemania a fines del año 2000."
+       }
+      ]
+     },
+     {
+      "says": "Augusto Balizano opened the first queer milonga in Buenos Aires, La Marshall, in 2002.",
+      "stands_on": "encyclopedia",
+      "held": false,
+      "witnesses": [],
+      "in_the_same_words": [],
+      "the_same_encyclopedia_says_it_too": [],
+      "say_otherwise": [
+       {
+        "source": "https://es.wikipedia.org/wiki/Tango_queer",
+        "kind": "encyclopedia",
+        "quote": "En el año 2007 Mariana Docampo, Roxana Gargano y Augusto Balizano organizan el primer Festival Internacional de Tango Queer de Buenos Aires"
+       }
+      ]
+     },
+     {
+      "says": "Mariana Docampo started a weekly milonga called Tango Queer in 2005.",
+      "stands_on": "encyclopedia",
+      "held": false,
+      "witnesses": [],
+      "in_the_same_words": [],
+      "the_same_encyclopedia_says_it_too": [],
+      "say_otherwise": [
+       {
+        "source": "https://es.wikipedia.org/wiki/Tango_queer",
+        "kind": "encyclopedia",
+        "quote": "En el año 2006 se utiliza por primera vez el término \"tango queer\" en Buenos Aires para denominar una práctica devenida luego milonga, organizada por la profesora y bailarina Mariana Docampo."
+       }
+      ]
+     },
+     {
+      "says": "Queer Tango allows for the exchange of leader and follower roles regardless of gender.",
+      "stands_on": "encyclopedia",
+      "held": false,
+      "witnesses": [],
+      "in_the_same_words": [],
+      "the_same_encyclopedia_says_it_too": [
+       {
+        "source": "https://en.wikipedia.org/wiki/Queer_Tango",
+        "kind": "encyclopedia",
+        "quote": "Queer Tango (or Tango Queer) is dancing Argentine tango without regard to the traditional heteronormative roles of the dancers, and often to exchange the leader and follower roles."
+       },
+       {
+        "source": "https://fr.wikipedia.org/wiki/Tango_queer",
+        "kind": "encyclopedia",
+        "quote": "Dans le tango queer, les danseu·reuse·s ne tiennent pas compte de ces rôles hétéronormatifs, les échangent et peuvent évoluer en couple de même genre."
+       }
+      ],
+      "say_otherwise": []
+     },
+     {
+      "says": "The movement includes heterosexual dancers who wish to learn open role reverse.",
+      "stands_on": "encyclopedia",
+      "held": false,
+      "witnesses": [],
+      "in_the_same_words": [],
+      "the_same_encyclopedia_says_it_too": [
+       {
+        "source": "https://en.wikipedia.org/wiki/Queer_Tango",
+        "kind": "encyclopedia",
+        "quote": "By way of queer tango teaching, heterosexuals dancers can learn the open role reverse and enhance their competences in tango."
+       },
+       {
+        "source": "https://de.wikipedia.org/wiki/Queer_Tango",
+        "kind": "encyclopedia",
+        "quote": "Queer steht in diesem Zusammenhang nicht nur als Selbstbezeichnung für die LGBT-Gemeinschaft (vgl. Queer-Theorie), sondern schließt mit dem Begriff auch heterosexuelle Tanzpaare ein, die die konventionellen Geschlechterrollen ignorieren."
+       }
+      ],
+      "say_otherwise": []
+     }
+    ]
    },
    "counted": {
     "says": "teachers count it aloud to two, four or eight",
@@ -36070,10 +34168,42 @@
     "statements": 8,
     "held": 0,
     "another_kind_says_it_in_the_same_words": 0,
-    "the_same_encyclopedia_says_it_too": 0,
+    "the_same_encyclopedia_says_it_too": 2,
     "a_source_says_otherwise": 0,
-    "on_one_source": 8,
-    "waits": "to be read against the other sources gathered for it"
+    "on_one_source": 6,
+    "read_on": "2026-12-26",
+    "found": [
+     {
+      "says": "The performance incorporates music, singing, dance, drama, and the martial art of silat.",
+      "stands_on": "encyclopedia",
+      "held": false,
+      "witnesses": [],
+      "in_the_same_words": [],
+      "the_same_encyclopedia_says_it_too": [
+       {
+        "source": "https://fr.wikipedia.org/wiki/Randai",
+        "kind": "encyclopedia",
+        "quote": "il mêle musique, danse, chant, théâtre et un art martial, le silat."
+       }
+      ],
+      "say_otherwise": []
+     },
+     {
+      "says": "Complex stories in Randai can take several nights to complete.",
+      "stands_on": "encyclopedia",
+      "held": false,
+      "witnesses": [],
+      "in_the_same_words": [],
+      "the_same_encyclopedia_says_it_too": [
+       {
+        "source": "https://en.wikipedia.org/wiki/Randai",
+        "kind": "encyclopedia",
+        "quote": "complex stories may span a number of nights."
+       }
+      ],
+      "say_otherwise": []
+     }
+    ]
    },
    "counted": {
     "says": "teachers count it aloud to three or six",
@@ -36168,10 +34298,57 @@
     "statements": 7,
     "held": 0,
     "another_kind_says_it_in_the_same_words": 0,
-    "the_same_encyclopedia_says_it_too": 0,
+    "the_same_encyclopedia_says_it_too": 3,
     "a_source_says_otherwise": 0,
-    "on_one_source": 7,
-    "waits": "to be read against the other sources gathered for it"
+    "on_one_source": 4,
+    "read_on": "2026-12-26",
+    "found": [
+     {
+      "says": "Baladi taqsim features structured musical improvisation typically between a tabla player and an accordionist or saxophonist.",
+      "stands_on": "encyclopedia",
+      "held": false,
+      "witnesses": [],
+      "in_the_same_words": [],
+      "the_same_encyclopedia_says_it_too": [
+       {
+        "source": "https://it.wikipedia.org/wiki/Baladi",
+        "kind": "encyclopedia",
+        "quote": "Questa è una forma strutturata di improvvisazione musicale, di solito tra un suonatore di tabla e un fisarmonicista o un sassofonista (sebbene occasionalmente il ney possa essere lo strumento principale)."
+       }
+      ],
+      "say_otherwise": []
+     },
+     {
+      "says": "Raqs Baladi is more stationary than Raqs Sharqi, with limited arm use and focus on grounded hip movements.",
+      "stands_on": "encyclopedia",
+      "held": false,
+      "witnesses": [],
+      "in_the_same_words": [],
+      "the_same_encyclopedia_says_it_too": [
+       {
+        "source": "https://it.wikipedia.org/wiki/Baladi",
+        "kind": "encyclopedia",
+        "quote": "È più stazionario del raqs sharqi, con un uso limitato delle braccia e l'attenzione è rivolta ai movimenti dell'anca."
+       }
+      ],
+      "say_otherwise": []
+     },
+     {
+      "says": "Fifi Abdou is a legend of 20th-century Egyptian bellydance known for her baladi style.",
+      "stands_on": "encyclopedia",
+      "held": false,
+      "witnesses": [],
+      "in_the_same_words": [],
+      "the_same_encyclopedia_says_it_too": [
+       {
+        "source": "https://it.wikipedia.org/wiki/Baladi",
+        "kind": "encyclopedia",
+        "quote": "Fifi Abdou, una delle leggende della danza del ventre egiziana del XX secolo, viene spesso descritta come ballerina in stile baladi."
+       }
+      ],
+      "say_otherwise": []
+     }
+    ]
    },
    "counted": {
     "says": "teachers count it aloud to two, four or eight",
@@ -36187,24 +34364,6 @@
       "count": 4
      }
     ],
-    "say_otherwise": []
-   },
-   "tempo": {
-    "says": "its music runs at 80-135 BPM",
-    "beats_a_minute": [
-     80,
-     135
-    ],
-    "witnesses": [
-     {
-      "who": "the dance's research",
-      "says": "80-135 BPM"
-     }
-    ],
-    "measured": [],
-    "held_by": 1,
-    "against": 0,
-    "held": false,
     "say_otherwise": []
    },
    "name": "Baladi (Raqs Baladi)"
@@ -36245,7 +34404,8 @@
     "the_same_encyclopedia_says_it_too": 0,
     "a_source_says_otherwise": 0,
     "on_one_source": 6,
-    "waits": "to be read against the other sources gathered for it"
+    "read_on": "2026-12-26",
+    "found": []
    },
    "counted": {
     "says": "teachers count it aloud to two, four or eight",
@@ -36529,36 +34689,12 @@
     "say_otherwise": []
    },
    "tempo": {
-    "says": "its music runs at 90",
+    "says": "its music runs at about 105 beats a minute (or half, or double)",
     "beats_a_minute": [
-     90,
-     90
+     97,
+     113
     ],
     "witnesses": [
-     {
-      "who": "the dance's research",
-      "says": "90"
-     },
-     {
-      "bpm": 89.0,
-      "performer": "Luis Fonsi & Daddy Yankee",
-      "title": "Despacito",
-      "recording": "1109d8da-ce4a-4739-9414-242dc3e9b81c",
-      "named_by": "research",
-      "how": "as measured"
-     }
-    ],
-    "measured": [
-     89.0,
-     101.0,
-     105.0,
-     105.9,
-     110.0
-    ],
-    "held_by": 2,
-    "against": 4,
-    "held": false,
-    "say_otherwise": [
      {
       "bpm": 105.9,
       "performer": "J Balvin & Pitbull & Camila Cabello",
@@ -36586,6 +34722,25 @@
       "title": "Del mar",
       "recording": "c67536b7-5d63-40d0-bc52-fdcb3e393c3f",
       "named_by": "catalogues"
+     }
+    ],
+    "measured": [
+     89.0,
+     101.0,
+     105.0,
+     105.9,
+     110.0
+    ],
+    "held_by": 4,
+    "against": 1,
+    "held": true,
+    "say_otherwise": [
+     {
+      "bpm": 89.0,
+      "performer": "Luis Fonsi & Daddy Yankee",
+      "title": "Despacito",
+      "recording": "1109d8da-ce4a-4739-9414-242dc3e9b81c",
+      "named_by": "research"
      }
     ]
    },
@@ -36890,24 +35045,6 @@
      }
     ]
    },
-   "tempo": {
-    "says": "its music runs at 110-130",
-    "beats_a_minute": [
-     110,
-     130
-    ],
-    "witnesses": [
-     {
-      "who": "the dance's research",
-      "says": "110-130"
-     }
-    ],
-    "measured": [],
-    "held_by": 1,
-    "against": 0,
-    "held": false,
-    "say_otherwise": []
-   },
    "name": "Rigaudon"
   },
   "rigodon": {
@@ -36951,24 +35088,6 @@
       "count": 4
      }
     ],
-    "say_otherwise": []
-   },
-   "tempo": {
-    "says": "its music runs at 110",
-    "beats_a_minute": [
-     110,
-     110
-    ],
-    "witnesses": [
-     {
-      "who": "the dance's research",
-      "says": "110"
-     }
-    ],
-    "measured": [],
-    "held_by": 1,
-    "against": 0,
-    "held": false,
     "say_otherwise": []
    },
    "name": "Rigodon"
@@ -37149,7 +35268,8 @@
     "the_same_encyclopedia_says_it_too": 0,
     "a_source_says_otherwise": 0,
     "on_one_source": 7,
-    "waits": "to be read against the other sources gathered for it"
+    "read_on": "2026-12-26",
+    "found": []
    },
    "counted": {
     "says": "teachers count it aloud to two, four or eight",
@@ -37198,10 +35318,42 @@
     "statements": 6,
     "held": 0,
     "another_kind_says_it_in_the_same_words": 0,
-    "the_same_encyclopedia_says_it_too": 0,
+    "the_same_encyclopedia_says_it_too": 2,
     "a_source_says_otherwise": 0,
-    "on_one_source": 6,
-    "waits": "to be read against the other sources gathered for it"
+    "on_one_source": 4,
+    "read_on": "2026-12-26",
+    "found": [
+     {
+      "says": "Casino danced with multiple partners in a circular fashion emerged in the late 1950s under the name 'Rueda del Casino'.",
+      "stands_on": "encyclopedia",
+      "held": false,
+      "witnesses": [],
+      "in_the_same_words": [],
+      "the_same_encyclopedia_says_it_too": [
+       {
+        "source": "https://en.wikipedia.org/wiki/Rueda_de_Casino",
+        "kind": "encyclopedia",
+        "quote": "Casino danced with multiple partners in a circular fashion emerged in the late 1950s under the name \"Rueda del Casino\"."
+       }
+      ],
+      "say_otherwise": []
+     },
+     {
+      "says": "In 2017, the International Rueda de Casino Multi Flash Mob drew 230 unique groups dancing Rueda de Casino.",
+      "stands_on": "encyclopedia",
+      "held": false,
+      "witnesses": [],
+      "in_the_same_words": [],
+      "the_same_encyclopedia_says_it_too": [
+       {
+        "source": "https://en.wikipedia.org/wiki/Rueda_de_Casino",
+        "kind": "encyclopedia",
+        "quote": "In 2017, the International Rueda de Casino Multi Flash Mob drew 230 unique groups dancing Rueda de Casino."
+       }
+      ],
+      "say_otherwise": []
+     }
+    ]
    },
    "counted": {
     "says": "teachers count it aloud to two, four or eight",
@@ -37368,24 +35520,6 @@
     ],
     "say_otherwise": []
    },
-   "tempo": {
-    "says": "its music runs at Variable, often very fast (120-160+ BPM)",
-    "beats_a_minute": [
-     120,
-     160
-    ],
-    "witnesses": [
-     {
-      "who": "the dance's research",
-      "says": "Variable, often very fast (120-160+ BPM)"
-     }
-    ],
-    "measured": [],
-    "held_by": 1,
-    "against": 0,
-    "held": false,
-    "say_otherwise": []
-   },
    "name": "Sabar"
   },
   "sabar-senegal": {
@@ -37511,10 +35645,42 @@
     "statements": 7,
     "held": 0,
     "another_kind_says_it_in_the_same_words": 0,
-    "the_same_encyclopedia_says_it_too": 0,
+    "the_same_encyclopedia_says_it_too": 2,
     "a_source_says_otherwise": 0,
-    "on_one_source": 7,
-    "waits": "to be read against the other sources gathered for it"
+    "on_one_source": 5,
+    "read_on": "2026-12-26",
+    "found": [
+     {
+      "says": "Salsa dance steps involve taking three steps for every four beats of music.",
+      "stands_on": "encyclopedia",
+      "held": false,
+      "witnesses": [],
+      "in_the_same_words": [],
+      "the_same_encyclopedia_says_it_too": [
+       {
+        "source": "https://es.wikipedia.org/wiki/Salsa_(baile)",
+        "kind": "encyclopedia",
+        "quote": "El paso básico de todos los estilos de salsa involucra tres cambios de peso, llamados pasos, cada cuatro medidas de tiempo."
+       }
+      ],
+      "say_otherwise": []
+     },
+     {
+      "says": "In linear salsa, couples remain in their slot while exchanging positions.",
+      "stands_on": "encyclopedia",
+      "held": false,
+      "witnesses": [],
+      "in_the_same_words": [],
+      "the_same_encyclopedia_says_it_too": [
+       {
+        "source": "https://es.wikipedia.org/wiki/Salsa_(baile)",
+        "kind": "encyclopedia",
+        "quote": "En algunos estilos, los bailarines permanecen en un segmento, es decir, alineados cambiando lugares; mientras en otros, los bailarines giran uno alrededor del otro."
+       }
+      ],
+      "say_otherwise": []
+     }
+    ]
    },
    "counted": {
     "says": "teachers count it aloud to two, four or eight",
@@ -37597,10 +35763,52 @@
     "statements": 6,
     "held": 0,
     "another_kind_says_it_in_the_same_words": 0,
-    "the_same_encyclopedia_says_it_too": 0,
+    "the_same_encyclopedia_says_it_too": 2,
     "a_source_says_otherwise": 0,
-    "on_one_source": 6,
-    "waits": "to be read against the other sources gathered for it"
+    "on_one_source": 4,
+    "read_on": "2026-12-26",
+    "found": [
+     {
+      "says": "The saltarello is named after the Italian verb for jumping.",
+      "stands_on": "encyclopedia",
+      "held": false,
+      "witnesses": [],
+      "in_the_same_words": [],
+      "the_same_encyclopedia_says_it_too": [
+       {
+        "source": "https://es.wikipedia.org/wiki/Saltarello",
+        "kind": "encyclopedia",
+        "quote": "Toma su nombre del verbo italiano saltare (‘saltar’) por su peculiar paso saltado."
+       },
+       {
+        "source": "https://fr.wikipedia.org/wiki/Saltarello",
+        "kind": "encyclopedia",
+        "quote": "C'est une danse à trois temps, nommée à partir d'un de ses pas particulier, d'après le verbe italien saltare (sauter)."
+       }
+      ],
+      "say_otherwise": []
+     },
+     {
+      "says": "The earliest mention of the dance is in a 14th-century manuscript.",
+      "stands_on": "encyclopedia",
+      "held": false,
+      "witnesses": [],
+      "in_the_same_words": [],
+      "the_same_encyclopedia_says_it_too": [
+       {
+        "source": "https://it.wikipedia.org/wiki/Saltarello",
+        "kind": "encyclopedia",
+        "quote": "Il saltarello è un ballo di origine italiana, le cui prime fonti risalgono al XIV secolo"
+       },
+       {
+        "source": "https://de.wikipedia.org/wiki/Saltarello",
+        "kind": "encyclopedia",
+        "quote": "Der Saltarello (gelegentlich auch Saltarella und Saltarell) ist ein lebhafter Tanz, der in Italien erstmals im 14. Jahrhundert erwähnt wird."
+       }
+      ],
+      "say_otherwise": []
+     }
+    ]
    },
    "counted": {
     "says": "teachers count it aloud to two, four or eight",
@@ -37616,24 +35824,6 @@
       "count": 8
      }
     ],
-    "say_otherwise": []
-   },
-   "tempo": {
-    "says": "its music runs at 160",
-    "beats_a_minute": [
-     160,
-     160
-    ],
-    "witnesses": [
-     {
-      "who": "the dance's research",
-      "says": "160"
-     }
-    ],
-    "measured": [],
-    "held_by": 1,
-    "against": 0,
-    "held": false,
     "say_otherwise": []
    },
    "name": "Saltarello"
@@ -37676,25 +35866,6 @@
       "say_otherwise": []
      }
     ]
-   },
-   "tempo": {
-    "says": "its music runs at Starts at ~80 BPM and accelerates to over 160 BPM",
-    "beats_a_minute": [
-     80,
-     160
-    ],
-    "witnesses": [
-     {
-      "who": "the dance's research",
-      "says": "Starts at ~80 BPM and accelerates to over 160 BPM"
-     }
-    ],
-    "too_wide_for_a_measure_to_test": "the research gives a span whose top is about twice its bottom or more: every tempo lies in it at some reading, so it names several forms and a measure can neither confirm nor refuse it",
-    "measured": [],
-    "held_by": 1,
-    "against": 0,
-    "held": false,
-    "say_otherwise": []
    },
    "name": "Saman"
   },
@@ -37893,10 +36064,27 @@
     "statements": 6,
     "held": 0,
     "another_kind_says_it_in_the_same_words": 0,
-    "the_same_encyclopedia_says_it_too": 0,
+    "the_same_encyclopedia_says_it_too": 1,
     "a_source_says_otherwise": 0,
-    "on_one_source": 6,
-    "waits": "to be read against the other sources gathered for it"
+    "on_one_source": 5,
+    "read_on": "2026-12-26",
+    "found": [
+     {
+      "says": "The standard syllabus excludes acrobatic elements where both feet leave the ground.",
+      "stands_on": "encyclopedia",
+      "held": false,
+      "witnesses": [],
+      "in_the_same_words": [],
+      "the_same_encyclopedia_says_it_too": [
+       {
+        "source": "https://es.wikipedia.org/wiki/Samba_de_Gafieira",
+        "kind": "encyclopedia",
+        "quote": "El plan de estudios votado excluyó los pasos acrobáticos, es decir, aquellos en los que los dos pies de un bailarín están fuera del suelo."
+       }
+      ],
+      "say_otherwise": []
+     }
+    ]
    },
    "counted": {
     "says": "teachers count it aloud to two, four or eight",
@@ -37989,24 +36177,6 @@
     "a_source_says_otherwise": 0,
     "on_one_source": 6,
     "waits": "to be read against the other sources gathered for it"
-   },
-   "tempo": {
-    "says": "its music runs at 90-115",
-    "beats_a_minute": [
-     90,
-     115
-    ],
-    "witnesses": [
-     {
-      "who": "the dance's research",
-      "says": "90-115"
-     }
-    ],
-    "measured": [],
-    "held_by": 1,
-    "against": 0,
-    "held": false,
-    "say_otherwise": []
    },
    "name": "Samba funk"
   },
@@ -38143,7 +36313,8 @@
     "the_same_encyclopedia_says_it_too": 0,
     "a_source_says_otherwise": 0,
     "on_one_source": 7,
-    "waits": "to be read against the other sources gathered for it"
+    "read_on": "2026-12-26",
+    "found": []
    },
    "counted": {
     "says": "teachers count it aloud to two, four or eight",
@@ -38323,24 +36494,6 @@
      }
     ]
    },
-   "tempo": {
-    "says": "its music runs at 50-80 BPM (slow baroque court form) or faster in 16th-century popular variants",
-    "beats_a_minute": [
-     50,
-     80
-    ],
-    "witnesses": [
-     {
-      "who": "the dance's research",
-      "says": "50-80 BPM (slow baroque court form) or faster in 16th-century popular variants"
-     }
-    ],
-    "measured": [],
-    "held_by": 1,
-    "against": 0,
-    "held": false,
-    "say_otherwise": []
-   },
    "name": "Sarabande"
   },
   "sarai-dance": {
@@ -38360,10 +36513,27 @@
     "statements": 5,
     "held": 0,
     "another_kind_says_it_in_the_same_words": 0,
-    "the_same_encyclopedia_says_it_too": 0,
+    "the_same_encyclopedia_says_it_too": 1,
     "a_source_says_otherwise": 0,
-    "on_one_source": 5,
-    "waits": "to be read against the other sources gathered for it"
+    "on_one_source": 4,
+    "read_on": "2026-12-26",
+    "found": [
+     {
+      "says": "Dancers hold hands with arms down during curts and raised during llargs.",
+      "stands_on": "encyclopedia",
+      "held": false,
+      "witnesses": [],
+      "in_the_same_words": [],
+      "the_same_encyclopedia_says_it_too": [
+       {
+        "source": "https://de.wikipedia.org/wiki/Sardana",
+        "kind": "encyclopedia",
+        "quote": "Bei den «curts» halten alle Tänzer die Hände unten, während sie diese bei den «llargs» nach oben erheben."
+       }
+      ],
+      "say_otherwise": []
+     }
+    ]
    },
    "counted": {
     "says": "teachers count it aloud to three or six",
@@ -38590,24 +36760,6 @@
      }
     ]
    },
-   "tempo": {
-    "says": "its music runs at 80-110 BPM",
-    "beats_a_minute": [
-     80,
-     110
-    ],
-    "witnesses": [
-     {
-      "who": "the dance's research",
-      "says": "80-110 BPM"
-     }
-    ],
-    "measured": [],
-    "held_by": 1,
-    "against": 0,
-    "held": false,
-    "say_otherwise": []
-   },
    "name": "Schottische"
   },
   "schuhplattler": {
@@ -38744,10 +36896,27 @@
     "statements": 6,
     "held": 0,
     "another_kind_says_it_in_the_same_words": 0,
-    "the_same_encyclopedia_says_it_too": 0,
+    "the_same_encyclopedia_says_it_too": 1,
     "a_source_says_otherwise": 0,
-    "on_one_source": 6,
-    "waits": "to be read against the other sources gathered for it"
+    "on_one_source": 5,
+    "read_on": "2026-12-26",
+    "found": [
+     {
+      "says": "Sean-nós dance is an older style of traditional solo Irish dance.",
+      "stands_on": "encyclopedia",
+      "held": false,
+      "witnesses": [],
+      "in_the_same_words": [],
+      "the_same_encyclopedia_says_it_too": [
+       {
+        "source": "https://de.wikipedia.org/wiki/Sean-nós-Tanz",
+        "kind": "encyclopedia",
+        "quote": "Sean-nós-Tanz (irisch damhsa ar an sean-nós, hierbei: sean-nós „alter Stil“, Aussprache: [ˈʃan.noːs], englisch sean-nós dance) ist traditioneller irischer Solotanz alten Stils."
+       }
+      ],
+      "say_otherwise": []
+     }
+    ]
    },
    "counted": {
     "says": "teachers count it aloud to three or six",
@@ -38914,24 +37083,6 @@
       ]
      }
     ]
-   },
-   "tempo": {
-    "says": "its music runs at 60",
-    "beats_a_minute": [
-     60,
-     60
-    ],
-    "witnesses": [
-     {
-      "who": "the dance's research",
-      "says": "60"
-     }
-    ],
-    "measured": [],
-    "held_by": 1,
-    "against": 0,
-    "held": false,
-    "say_otherwise": []
    },
    "name": "Seguidilla"
   },
@@ -39286,9 +37437,26 @@
     "held": 0,
     "another_kind_says_it_in_the_same_words": 0,
     "the_same_encyclopedia_says_it_too": 0,
-    "a_source_says_otherwise": 0,
+    "a_source_says_otherwise": 1,
     "on_one_source": 5,
-    "waits": "to be read against the other sources gathered for it"
+    "read_on": "2026-12-26",
+    "found": [
+     {
+      "says": "Seungmu is a Korean dance performed by Buddhist monks, designated as South Korea's important intangible cultural asset number 27 in 1969.",
+      "stands_on": "encyclopedia",
+      "held": false,
+      "witnesses": [],
+      "in_the_same_words": [],
+      "the_same_encyclopedia_says_it_too": [],
+      "say_otherwise": [
+       {
+        "source": "https://es.wikipedia.org/wiki/Seungmu",
+        "kind": "encyclopedia",
+        "quote": "Es el baile más famoso de las danzas coreanas y fue registrado por sus importantes propiedades culturales intangibles en 1967."
+       }
+      ]
+     }
+    ]
    },
    "name": "Seungmu"
   },
@@ -39449,7 +37617,8 @@
     "the_same_encyclopedia_says_it_too": 0,
     "a_source_says_otherwise": 0,
     "on_one_source": 6,
-    "waits": "to be read against the other sources gathered for it"
+    "read_on": "2026-12-26",
+    "found": []
    },
    "counted": {
     "says": "teachers count it aloud to two, four or eight",
@@ -39503,36 +37672,6 @@
     "say_otherwise": []
    },
    "name": "Shim Sham"
-  },
-  "shmoney-dance": {
-   "said": {
-    "statements": 7,
-    "held": 0,
-    "another_kind_says_it_in_the_same_words": 0,
-    "the_same_encyclopedia_says_it_too": 0,
-    "a_source_says_otherwise": 0,
-    "on_one_source": 7,
-    "waits": "to be read against the other sources gathered for it"
-   },
-   "tempo": {
-    "says": "its music runs at 84",
-    "beats_a_minute": [
-     84,
-     84
-    ],
-    "witnesses": [
-     {
-      "who": "the dance's research",
-      "says": "84"
-     }
-    ],
-    "measured": [],
-    "held_by": 1,
-    "against": 0,
-    "held": false,
-    "say_otherwise": []
-   },
-   "name": "Shmoney dance"
   },
   "shoulder-pole-dance": {
    "said": {
@@ -39780,9 +37919,26 @@
     "held": 0,
     "another_kind_says_it_in_the_same_words": 0,
     "the_same_encyclopedia_says_it_too": 0,
-    "a_source_says_otherwise": 0,
+    "a_source_says_otherwise": 1,
     "on_one_source": 6,
-    "waits": "to be read against the other sources gathered for it"
+    "read_on": "2026-12-26",
+    "found": [
+     {
+      "says": "The choreography of the dance for the film has been attributed to Giorgos Provias.",
+      "stands_on": "encyclopedia",
+      "held": false,
+      "witnesses": [],
+      "in_the_same_words": [],
+      "the_same_encyclopedia_says_it_too": [],
+      "say_otherwise": [
+       {
+        "source": "https://fr.wikipedia.org/wiki/Sirtaki",
+        "kind": "encyclopedia",
+        "quote": "Le sirtaki n'est pas une danse authentiquement traditionnelle : il fut créé en 1964 par Jean Vassilis (alias Jacques Suissa) qui en élabora la chorégraphie complète."
+       }
+      ]
+     }
+    ]
    },
    "counted": {
     "says": "teachers count it aloud to three or six",
@@ -39931,24 +38087,6 @@
     "on_one_source": 7,
     "waits": "to be read against the other sources gathered for it"
    },
-   "tempo": {
-    "says": "its music runs at 90-120",
-    "beats_a_minute": [
-     90,
-     120
-    ],
-    "witnesses": [
-     {
-      "who": "the dance's research",
-      "says": "90-120"
-     }
-    ],
-    "measured": [],
-    "held_by": 1,
-    "against": 0,
-    "held": false,
-    "say_otherwise": []
-   },
    "name": "Skudrinka"
   },
   "slangpolska": {
@@ -40040,19 +38178,6 @@
    },
    "name": "Snap Yo Fingers"
   },
-  "sneak-up-dance": {
-   "said": {
-    "statements": 6,
-    "held": 0,
-    "another_kind_says_it_in_the_same_words": 0,
-    "the_same_encyclopedia_says_it_too": 0,
-    "a_source_says_otherwise": 0,
-    "on_one_source": 6,
-    "read_on": "2026-12-21",
-    "found": []
-   },
-   "name": "Sneak-Up Dance"
-  },
   "snoa": {
    "said": {
     "statements": 6,
@@ -40073,7 +38198,8 @@
     "the_same_encyclopedia_says_it_too": 0,
     "a_source_says_otherwise": 0,
     "on_one_source": 6,
-    "waits": "to be read against the other sources gathered for it"
+    "read_on": "2026-12-26",
+    "found": []
    },
    "counted": {
     "says": "teachers count it aloud to two, four or eight",
@@ -40147,7 +38273,8 @@
     "the_same_encyclopedia_says_it_too": 0,
     "a_source_says_otherwise": 0,
     "on_one_source": 8,
-    "waits": "to be read against the other sources gathered for it"
+    "read_on": "2026-12-26",
+    "found": []
    },
    "counted": {
     "says": "teachers count it aloud to two, four or eight",
@@ -40212,10 +38339,57 @@
     "statements": 6,
     "held": 0,
     "another_kind_says_it_in_the_same_words": 0,
-    "the_same_encyclopedia_says_it_too": 0,
+    "the_same_encyclopedia_says_it_too": 3,
     "a_source_says_otherwise": 0,
-    "on_one_source": 6,
-    "waits": "to be read against the other sources gathered for it"
+    "on_one_source": 3,
+    "read_on": "2026-12-26",
+    "found": [
+     {
+      "says": "The Soleá is often called the 'mother of palos'.",
+      "stands_on": "encyclopedia",
+      "held": false,
+      "witnesses": [],
+      "in_the_same_words": [],
+      "the_same_encyclopedia_says_it_too": [
+       {
+        "source": "https://fr.wikipedia.org/wiki/Soleá",
+        "kind": "encyclopedia",
+        "quote": "Ces thèses contredisent d'autres théories selon lesquelles la soleá serait à l'origine des autres palos flamencos et était dès le début un genre sérieux et solennel, selon l'expression : « Que la soleá est la mère du cante »."
+       }
+      ],
+      "say_otherwise": []
+     },
+     {
+      "says": "The compás of the Soleá consists of 12 beats.",
+      "stands_on": "encyclopedia",
+      "held": false,
+      "witnesses": [],
+      "in_the_same_words": [],
+      "the_same_encyclopedia_says_it_too": [
+       {
+        "source": "https://fr.wikipedia.org/wiki/Soleá",
+        "kind": "encyclopedia",
+        "quote": "Ce compas comprend 12 battements."
+       }
+      ],
+      "say_otherwise": []
+     },
+     {
+      "says": "The Soleá is typically performed by a solo dancer who uses expressive arm movements and zapateado.",
+      "stands_on": "encyclopedia",
+      "held": false,
+      "witnesses": [],
+      "in_the_same_words": [],
+      "the_same_encyclopedia_says_it_too": [
+       {
+        "source": "https://it.wikipedia.org/wiki/Soleá_(ballo)",
+        "kind": "encyclopedia",
+        "quote": "La soleá (in dialetto andaluso soledad) è un ballo flamenco, abitualmente ballato da una ballerina (bailaora) solista, di grande espressività. Ballo molto incentrato sulla bellezza delle figure (lucimiento) della bailaora, che può eseguire "
+       }
+      ],
+      "say_otherwise": []
+     }
+    ]
    },
    "counted": {
     "says": "teachers count it aloud to twelve",
@@ -40240,10 +38414,42 @@
     "statements": 6,
     "held": 0,
     "another_kind_says_it_in_the_same_words": 0,
-    "the_same_encyclopedia_says_it_too": 0,
+    "the_same_encyclopedia_says_it_too": 2,
     "a_source_says_otherwise": 0,
-    "on_one_source": 6,
-    "waits": "to be read against the other sources gathered for it"
+    "on_one_source": 4,
+    "read_on": "2026-12-26",
+    "found": [
+     {
+      "says": "Son was inscribed on the UNESCO Intangible Cultural Heritage list in 2025.",
+      "stands_on": "encyclopedia",
+      "held": false,
+      "witnesses": [],
+      "in_the_same_words": [],
+      "the_same_encyclopedia_says_it_too": [
+       {
+        "source": "https://de.wikipedia.org/wiki/Son_Cubano",
+        "kind": "encyclopedia",
+        "quote": "Im Jahr 2025 wurde „Die Praxis des kubanischen Son“ von der UNESCO in die Repräsentative Liste des immateriellen Kulturerbes der Menschheit aufgenommen."
+       }
+      ],
+      "say_otherwise": []
+     },
+     {
+      "says": "The tres guitar is a fundamental Hispanic component of the son.",
+      "stands_on": "encyclopedia",
+      "held": false,
+      "witnesses": [],
+      "in_the_same_words": [],
+      "the_same_encyclopedia_says_it_too": [
+       {
+        "source": "https://en.wikipedia.org/wiki/Son_cubano",
+        "kind": "encyclopedia",
+        "quote": "Among its fundamental Hispanic components are the vocal style, lyrical metre and the primacy of the tres, derived from the Spanish guitar."
+       }
+      ],
+      "say_otherwise": []
+     }
+    ]
    },
    "counted": {
     "says": "teachers count it aloud to two, four or eight",
@@ -40262,24 +38468,12 @@
     "say_otherwise": []
    },
    "tempo": {
-    "says": "its music runs at 80",
+    "says": "its music runs at about 93 beats a minute (or half, or double)",
     "beats_a_minute": [
-     80,
-     80
+     86,
+     100
     ],
     "witnesses": [
-     {
-      "who": "the dance's research",
-      "says": "80"
-     }
-    ],
-    "measured": [
-     93.0
-    ],
-    "held_by": 1,
-    "against": 1,
-    "held": false,
-    "say_otherwise": [
      {
       "bpm": 93.0,
       "performer": "Trío Matamoros",
@@ -40287,7 +38481,14 @@
       "recording": "5ce6d08a-0d29-4cad-bb54-9a60b31af08a",
       "named_by": "research"
      }
-    ]
+    ],
+    "measured": [
+     93.0
+    ],
+    "held_by": 1,
+    "against": 0,
+    "held": false,
+    "say_otherwise": []
    },
    "name": "Son Cubano"
   },
@@ -40299,7 +38500,8 @@
     "the_same_encyclopedia_says_it_too": 0,
     "a_source_says_otherwise": 0,
     "on_one_source": 7,
-    "waits": "to be read against the other sources gathered for it"
+    "read_on": "2026-12-26",
+    "found": []
    },
    "counted": {
     "says": "teachers count it aloud to three or six",
@@ -40329,24 +38531,6 @@
     "on_one_source": 7,
     "waits": "to be read against the other sources gathered for it"
    },
-   "tempo": {
-    "says": "its music runs at Variable (typically 120-180)",
-    "beats_a_minute": [
-     120,
-     180
-    ],
-    "witnesses": [
-     {
-      "who": "the dance's research",
-      "says": "Variable (typically 120-180)"
-     }
-    ],
-    "measured": [],
-    "held_by": 1,
-    "against": 0,
-    "held": false,
-    "say_otherwise": []
-   },
    "name": "Son Jarocho"
   },
   "songpasandaenori": {
@@ -40366,10 +38550,27 @@
     "statements": 5,
     "held": 0,
     "another_kind_says_it_in_the_same_words": 0,
-    "the_same_encyclopedia_says_it_too": 0,
+    "the_same_encyclopedia_says_it_too": 1,
     "a_source_says_otherwise": 0,
-    "on_one_source": 5,
-    "waits": "to be read against the other sources gathered for it"
+    "on_one_source": 4,
+    "read_on": "2026-12-26",
+    "found": [
+     {
+      "says": "The commonly known version of the song and dance is called Nanchū Sōran (南中ソーラン) and was created in 1991 at the Wakkanai Minami Junior High School.",
+      "stands_on": "encyclopedia",
+      "held": false,
+      "witnesses": [],
+      "in_the_same_words": [],
+      "the_same_encyclopedia_says_it_too": [
+       {
+        "source": "https://es.wikipedia.org/wiki/Sōran_Bushi",
+        "kind": "encyclopedia",
+        "quote": "La versión comúnmente conocida de la canción y el baile se llama Nanchū Sōran (南中ソーラン) y fue creada en el año 1991 en la escuela secundaria Wakkanai Minami Junior."
+       }
+      ],
+      "say_otherwise": []
+     }
+    ]
    },
    "counted": {
     "says": "teachers count it aloud to two, four or eight",
@@ -40464,24 +38665,6 @@
     ],
     "say_otherwise": []
    },
-   "tempo": {
-    "says": "its music runs at 120",
-    "beats_a_minute": [
-     120,
-     120
-    ],
-    "witnesses": [
-     {
-      "who": "the dance's research",
-      "says": "120"
-     }
-    ],
-    "measured": [],
-    "held_by": 1,
-    "against": 0,
-    "held": false,
-    "say_otherwise": []
-   },
    "name": "soukous"
   },
   "sourashtra-folk-dance": {
@@ -40533,24 +38716,6 @@
     "a_source_says_otherwise": 0,
     "on_one_source": 6,
     "waits": "nothing was gathered to read it against: it was researched from one text"
-   },
-   "tempo": {
-    "says": "its music runs at 110-120 (Reels), 115-125 (Jigs)",
-    "beats_a_minute": [
-     110,
-     125
-    ],
-    "witnesses": [
-     {
-      "who": "the dance's research",
-      "says": "110-120 (Reels), 115-125 (Jigs)"
-     }
-    ],
-    "measured": [],
-    "held_by": 1,
-    "against": 0,
-    "held": false,
-    "say_otherwise": []
    },
    "name": "South Galway Set"
   },
@@ -40696,24 +38861,6 @@
     "on_one_source": 7,
     "waits": "nothing was gathered to read it against: it was researched from one text"
    },
-   "tempo": {
-    "says": "its music runs at 110-125 BPM",
-    "beats_a_minute": [
-     110,
-     125
-    ],
-    "witnesses": [
-     {
-      "who": "the dance's research",
-      "says": "110-125 BPM"
-     }
-    ],
-    "measured": [],
-    "held_by": 1,
-    "against": 0,
-    "held": false,
-    "say_otherwise": []
-   },
    "name": "Stave dancing"
   },
   "step-dance": {
@@ -40731,24 +38878,6 @@
       "count": 8
      }
     ],
-    "say_otherwise": []
-   },
-   "tempo": {
-    "says": "its music runs at Varies by style; Irish stepdance often 90-120 bpm",
-    "beats_a_minute": [
-     90,
-     120
-    ],
-    "witnesses": [
-     {
-      "who": "the dance's research",
-      "says": "Varies by style; Irish stepdance often 90-120 bpm"
-     }
-    ],
-    "measured": [],
-    "held_by": 1,
-    "against": 0,
-    "held": false,
     "say_otherwise": []
    },
    "name": "Step dance"
@@ -40916,24 +39045,6 @@
      }
     ]
    },
-   "tempo": {
-    "says": "its music runs at 90-128",
-    "beats_a_minute": [
-     90,
-     128
-    ],
-    "witnesses": [
-     {
-      "who": "the dance's research",
-      "says": "90-128"
-     }
-    ],
-    "measured": [],
-    "held_by": 1,
-    "against": 0,
-    "held": false,
-    "say_otherwise": []
-   },
    "name": "Stiletto dance"
   },
   "stomp-dance": {
@@ -41036,24 +39147,6 @@
     "on_one_source": 7,
     "waits": "nothing was gathered to read it against: it was researched from one text"
    },
-   "tempo": {
-    "says": "its music runs at 110-130 BPM",
-    "beats_a_minute": [
-     110,
-     130
-    ],
-    "witnesses": [
-     {
-      "who": "the dance's research",
-      "says": "110-130 BPM"
-     }
-    ],
-    "measured": [],
-    "held_by": 1,
-    "against": 0,
-    "held": false,
-    "say_otherwise": []
-   },
    "name": "Strip the willow"
   },
   "suahongi": {
@@ -41101,24 +39194,6 @@
     "a_source_says_otherwise": 0,
     "on_one_source": 5,
     "waits": "nothing was gathered to read it against: it was researched from one text"
-   },
-   "tempo": {
-    "says": "its music runs at 120-140",
-    "beats_a_minute": [
-     120,
-     140
-    ],
-    "witnesses": [
-     {
-      "who": "the dance's research",
-      "says": "120-140"
-     }
-    ],
-    "measured": [],
-    "held_by": 1,
-    "against": 0,
-    "held": false,
-    "say_otherwise": []
    },
    "name": "Suleiman Aga"
   },
@@ -41432,24 +39507,6 @@
     ],
     "say_otherwise": []
    },
-   "tempo": {
-    "says": "its music runs at 110",
-    "beats_a_minute": [
-     110,
-     110
-    ],
-    "witnesses": [
-     {
-      "who": "the dance's research",
-      "says": "110"
-     }
-    ],
-    "measured": [],
-    "held_by": 1,
-    "against": 0,
-    "held": false,
-    "say_otherwise": []
-   },
    "name": "Sword dance"
   },
   "syabru-dance": {
@@ -41472,7 +39529,8 @@
     "the_same_encyclopedia_says_it_too": 0,
     "a_source_says_otherwise": 0,
     "on_one_source": 6,
-    "waits": "to be read against the other sources gathered for it"
+    "read_on": "2026-12-26",
+    "found": []
    },
    "counted": {
     "says": "teachers count it aloud to three or six",
@@ -41488,24 +39546,6 @@
       "count": 3
      }
     ],
-    "say_otherwise": []
-   },
-   "tempo": {
-    "says": "its music runs at 80-120",
-    "beats_a_minute": [
-     80,
-     120
-    ],
-    "witnesses": [
-     {
-      "who": "the dance's research",
-      "says": "80-120"
-     }
-    ],
-    "measured": [],
-    "held_by": 1,
-    "against": 0,
-    "held": false,
     "say_otherwise": []
    },
    "name": "Syrtos"
@@ -41682,60 +39722,13 @@
   },
   "tamborito-panama": {
    "said": {
-    "statements": 7,
+    "statements": 9,
     "held": 0,
     "another_kind_says_it_in_the_same_words": 0,
-    "the_same_encyclopedia_says_it_too": 3,
+    "the_same_encyclopedia_says_it_too": 0,
     "a_source_says_otherwise": 0,
-    "on_one_source": 4,
-    "read_on": "2026-12-19",
-    "found": [
-     {
-      "says": "The tamborito dates back as early as the 17th century.",
-      "stands_on": "encyclopedia",
-      "held": false,
-      "witnesses": [],
-      "in_the_same_words": [],
-      "the_same_encyclopedia_says_it_too": [
-       {
-        "source": "https://it.wikipedia.org/wiki/Tamborito",
-        "kind": "encyclopedia",
-        "quote": "Il Tamborito, tradotto letteralmente in \"piccolo tamburo\", è un genere di musica e danza folcloristica panamense e anche colombiano (Tamborito Chocoano), risalente al XVII secolo."
-       }
-      ],
-      "say_otherwise": []
-     },
-     {
-      "says": "The drum ensemble consists of three native Panamanian drums: caja, repujador, and repicador.",
-      "stands_on": "encyclopedia",
-      "held": false,
-      "witnesses": [],
-      "in_the_same_words": [],
-      "the_same_encyclopedia_says_it_too": [
-       {
-        "source": "https://it.wikipedia.org/wiki/Tamborito",
-        "kind": "encyclopedia",
-        "quote": "Ci sono tre tamburi, originari di Panama, usati nell'esibizione del Tamborito: il \"Caja\", il \"Repujador\" e il \"Repicador\"."
-       }
-      ],
-      "say_otherwise": []
-     },
-     {
-      "says": "Women wear la pollera and men wear el montuno.",
-      "stands_on": "encyclopedia",
-      "held": false,
-      "witnesses": [],
-      "in_the_same_words": [],
-      "the_same_encyclopedia_says_it_too": [
-       {
-        "source": "https://it.wikipedia.org/wiki/Tamborito",
-        "kind": "encyclopedia",
-        "quote": "Le donne indossano un abito ricamato noto come La Pollera e gli uomini indossano un costume chiamato El Montuno."
-       }
-      ],
-      "say_otherwise": []
-     }
-    ]
+    "on_one_source": 9,
+    "waits": "to be read against the other sources gathered for it"
    },
    "counted": {
     "says": "teachers count it aloud to two, four or eight",
@@ -41825,27 +39818,57 @@
     "statements": 10,
     "held": 0,
     "another_kind_says_it_in_the_same_words": 0,
-    "the_same_encyclopedia_says_it_too": 0,
+    "the_same_encyclopedia_says_it_too": 2,
     "a_source_says_otherwise": 0,
-    "on_one_source": 10,
-    "waits": "to be read against the other sources gathered for it"
-   },
-   "tempo": {
-    "says": "its music runs at 130",
-    "beats_a_minute": [
-     130,
-     130
-    ],
-    "witnesses": [
+    "on_one_source": 8,
+    "read_on": "2026-12-26",
+    "found": [
      {
-      "who": "the dance's research",
-      "says": "130"
+      "says": "Dancers keep their feet flat on the ground and their shoulders stationary.",
+      "stands_on": "encyclopedia",
+      "held": false,
+      "witnesses": [],
+      "in_the_same_words": [],
+      "the_same_encyclopedia_says_it_too": [
+       {
+        "source": "https://es.wikipedia.org/wiki/Tamure",
+        "kind": "encyclopedia",
+        "quote": "Sus pies permanecen fijos en el suelo y sus hombros no deben desplazarse."
+       }
+      ],
+      "say_otherwise": []
+     },
+     {
+      "says": "The circular hip movement in Tahiti is known as fa'arapu while Cook Islands tradition uses a side-to-side movement.",
+      "stands_on": "encyclopedia",
+      "held": false,
+      "witnesses": [],
+      "in_the_same_words": [],
+      "the_same_encyclopedia_says_it_too": [
+       {
+        "source": "https://es.wikipedia.org/wiki/Tamure",
+        "kind": "encyclopedia",
+        "quote": "Sin embargo tradicionalmente en Ote'a o en Ura Pa'u, en Tahití se sacuden las caderas con un movimiento circular (denominado el fa'arupu) mientras que en las islas Cook las caderas son desplazadas en un movimiento lateral."
+       }
+      ],
+      "say_otherwise": []
      }
-    ],
-    "measured": [],
+    ]
+   },
+   "counted": {
+    "says": "teachers count it aloud to two, four or eight",
+    "count": 8,
     "held_by": 1,
     "against": 0,
     "held": false,
+    "witnesses": [
+     {
+      "teacher": "Tahiti Dance Fitness",
+      "lesson": "O7xbn7LwkfY",
+      "says": "1-2-3-4-5-6-7-8",
+      "count": 8
+     }
+    ],
     "say_otherwise": []
    },
    "name": "Tamure (Tahitian dance)"
@@ -42186,24 +40209,6 @@
     "on_one_source": 6,
     "waits": "to be read against the other sources gathered for it"
    },
-   "tempo": {
-    "says": "its music runs at Starts slow (approx 60-80 BPM) and accelerates to a high speed",
-    "beats_a_minute": [
-     60,
-     80
-    ],
-    "witnesses": [
-     {
-      "who": "the dance's research",
-      "says": "Starts slow (approx 60-80 BPM) and accelerates to a high speed"
-     }
-    ],
-    "measured": [],
-    "held_by": 1,
-    "against": 0,
-    "held": false,
-    "say_otherwise": []
-   },
    "name": "Tappa dance"
   },
   "taquirari": {
@@ -42297,24 +40302,6 @@
     ],
     "say_otherwise": []
    },
-   "tempo": {
-    "says": "its music runs at 140",
-    "beats_a_minute": [
-     140,
-     140
-    ],
-    "witnesses": [
-     {
-      "who": "the dance's research",
-      "says": "140"
-     }
-    ],
-    "measured": [],
-    "held_by": 1,
-    "against": 0,
-    "held": false,
-    "say_otherwise": []
-   },
    "name": "Tarantella"
   },
   "tarantella-italy": {
@@ -42342,24 +40329,6 @@
       "count": 8
      }
     ],
-    "say_otherwise": []
-   },
-   "tempo": {
-    "says": "its music runs at 140-180 BPM",
-    "beats_a_minute": [
-     140,
-     180
-    ],
-    "witnesses": [
-     {
-      "who": "the dance's research",
-      "says": "140-180 BPM"
-     }
-    ],
-    "measured": [],
-    "held_by": 1,
-    "against": 0,
-    "held": false,
     "say_otherwise": []
    },
    "name": "Tarantella"
@@ -42637,24 +40606,6 @@
     ],
     "say_otherwise": []
    },
-   "tempo": {
-    "says": "its music runs at 80",
-    "beats_a_minute": [
-     80,
-     80
-    ],
-    "witnesses": [
-     {
-      "who": "the dance's research",
-      "says": "80"
-     }
-    ],
-    "measured": [],
-    "held_by": 1,
-    "against": 0,
-    "held": false,
-    "say_otherwise": []
-   },
    "name": "Tautoga"
   },
   "te-buki": {
@@ -42832,10 +40783,42 @@
     "statements": 7,
     "held": 0,
     "another_kind_says_it_in_the_same_words": 0,
-    "the_same_encyclopedia_says_it_too": 0,
+    "the_same_encyclopedia_says_it_too": 2,
     "a_source_says_otherwise": 0,
-    "on_one_source": 7,
-    "waits": "to be read against the other sources gathered for it"
+    "on_one_source": 5,
+    "read_on": "2026-12-26",
+    "found": [
+     {
+      "says": "Johnny Peters, an African American, developed the dance prior to 1910.",
+      "stands_on": "encyclopedia",
+      "held": false,
+      "witnesses": [],
+      "in_the_same_words": [],
+      "the_same_encyclopedia_says_it_too": [
+       {
+        "source": "https://fr.wikipedia.org/wiki/Texas_Tommy",
+        "kind": "encyclopedia",
+        "quote": "Certains historiens disent que Johnny Peters, un Afro-Américain, développe le Texas Tommy quelque temps avant 1910."
+       }
+      ],
+      "say_otherwise": []
+     },
+     {
+      "says": "Sheet music for The Texas Tommy Swing was published on February 1, 1911.",
+      "stands_on": "encyclopedia",
+      "held": false,
+      "witnesses": [],
+      "in_the_same_words": [],
+      "the_same_encyclopedia_says_it_too": [
+       {
+        "source": "https://fr.wikipedia.org/wiki/Texas_Tommy",
+        "kind": "encyclopedia",
+        "quote": "après la publication de la partition de The Texas Tommy Swing le 1er février 1911"
+       }
+      ],
+      "say_otherwise": []
+     }
+    ]
    },
    "counted": {
     "says": "teachers count it aloud to two, four or eight",
@@ -42865,24 +40848,6 @@
       "count": 10
      }
     ]
-   },
-   "tempo": {
-    "says": "its music runs at 110-130",
-    "beats_a_minute": [
-     110,
-     130
-    ],
-    "witnesses": [
-     {
-      "who": "the dance's research",
-      "says": "110-130"
-     }
-    ],
-    "measured": [],
-    "held_by": 1,
-    "against": 0,
-    "held": false,
-    "say_otherwise": []
    },
    "name": "Texas Tommy (dance)"
   },
@@ -42933,24 +40898,6 @@
     "on_one_source": 8,
     "waits": "to be read against the other sources gathered for it"
    },
-   "tempo": {
-    "says": "its music runs at 110",
-    "beats_a_minute": [
-     110,
-     110
-    ],
-    "witnesses": [
-     {
-      "who": "the dance's research",
-      "says": "110"
-     }
-    ],
-    "measured": [],
-    "held_by": 1,
-    "against": 0,
-    "held": false,
-    "say_otherwise": []
-   },
    "name": "The Chicken"
   },
   "the-freddie": {
@@ -42962,24 +40909,6 @@
     "a_source_says_otherwise": 0,
     "on_one_source": 7,
     "waits": "to be read against the other sources gathered for it"
-   },
-   "tempo": {
-    "says": "its music runs at 120",
-    "beats_a_minute": [
-     120,
-     120
-    ],
-    "witnesses": [
-     {
-      "who": "the dance's research",
-      "says": "120"
-     }
-    ],
-    "measured": [],
-    "held_by": 1,
-    "against": 0,
-    "held": false,
-    "say_otherwise": []
    },
    "name": "The Freddie"
   },
@@ -42994,24 +40923,12 @@
     "waits": "nothing was gathered to read it against: it was researched from one text"
    },
    "tempo": {
-    "says": "its music runs at 110-130",
+    "says": "its music runs at about 89 beats a minute (or half, or double)",
     "beats_a_minute": [
-     110,
-     130
+     82,
+     96
     ],
     "witnesses": [
-     {
-      "who": "the dance's research",
-      "says": "110-130"
-     }
-    ],
-    "measured": [
-     178.2
-    ],
-    "held_by": 1,
-    "against": 1,
-    "held": false,
-    "say_otherwise": [
      {
       "bpm": 178.2,
       "performer": "The B‐52s",
@@ -43019,7 +40936,14 @@
       "recording": "8d07e9fb-e2f7-424b-b18b-3dc855ff5146",
       "named_by": "research"
      }
-    ]
+    ],
+    "measured": [
+     178.2
+    ],
+    "held_by": 1,
+    "against": 0,
+    "held": false,
+    "say_otherwise": []
    },
    "name": "The Frug"
   },
@@ -43108,24 +41032,6 @@
     ],
     "say_otherwise": []
    },
-   "tempo": {
-    "says": "its music runs at 115-130 BPM",
-    "beats_a_minute": [
-     115,
-     130
-    ],
-    "witnesses": [
-     {
-      "who": "the dance's research",
-      "says": "115-130 BPM"
-     }
-    ],
-    "measured": [],
-    "held_by": 1,
-    "against": 0,
-    "held": false,
-    "say_otherwise": []
-   },
    "name": "The Lambeth Walk"
   },
   "the-mule": {
@@ -43162,24 +41068,6 @@
     "a_source_says_otherwise": 0,
     "on_one_source": 8,
     "waits": "to be read against the other sources gathered for it"
-   },
-   "tempo": {
-    "says": "its music runs at 80-100",
-    "beats_a_minute": [
-     80,
-     100
-    ],
-    "witnesses": [
-     {
-      "who": "the dance's research",
-      "says": "80-100"
-     }
-    ],
-    "measured": [],
-    "held_by": 1,
-    "against": 0,
-    "held": false,
-    "say_otherwise": []
    },
    "name": "The Stroll"
   },
@@ -43317,24 +41205,6 @@
     ],
     "say_otherwise": []
    },
-   "tempo": {
-    "says": "its music runs at 100",
-    "beats_a_minute": [
-     100,
-     100
-    ],
-    "witnesses": [
-     {
-      "who": "the dance's research",
-      "says": "100"
-     }
-    ],
-    "measured": [],
-    "held_by": 1,
-    "against": 0,
-    "held": false,
-    "say_otherwise": []
-   },
    "name": "Tinikling"
   },
   "tinikling-philippines": {
@@ -43417,7 +41287,8 @@
     "the_same_encyclopedia_says_it_too": 0,
     "a_source_says_otherwise": 0,
     "on_one_source": 6,
-    "waits": "to be read against the other sources gathered for it"
+    "read_on": "2026-12-26",
+    "found": []
    },
    "counted": {
     "says": "teachers count it aloud to three or six",
@@ -43461,10 +41332,27 @@
     "statements": 7,
     "held": 0,
     "another_kind_says_it_in_the_same_words": 0,
-    "the_same_encyclopedia_says_it_too": 0,
+    "the_same_encyclopedia_says_it_too": 1,
     "a_source_says_otherwise": 0,
-    "on_one_source": 7,
-    "waits": "to be read against the other sources gathered for it"
+    "on_one_source": 6,
+    "read_on": "2026-12-26",
+    "found": [
+     {
+      "says": "The dance is structured into three parts: glosa, dulce, and fuga.",
+      "stands_on": "encyclopedia",
+      "held": false,
+      "witnesses": [],
+      "in_the_same_words": [],
+      "the_same_encyclopedia_says_it_too": [
+       {
+        "source": "https://it.wikipedia.org/wiki/Tondero",
+        "kind": "encyclopedia",
+        "quote": "Il Tondero è composto da tre parti: 1) glosa 2) dulce e 3) fuga."
+       }
+      ],
+      "say_otherwise": []
+     }
+    ]
    },
    "counted": {
     "says": "teachers count it aloud to three or six",
@@ -43541,25 +41429,6 @@
     ],
     "say_otherwise": []
    },
-   "tempo": {
-    "says": "its music runs at 40-120",
-    "beats_a_minute": [
-     40,
-     120
-    ],
-    "witnesses": [
-     {
-      "who": "the dance's research",
-      "says": "40-120"
-     }
-    ],
-    "too_wide_for_a_measure_to_test": "the research gives a span whose top is about twice its bottom or more: every tempo lies in it at some reading, so it names several forms and a measure can neither confirm nor refuse it",
-    "measured": [],
-    "held_by": 1,
-    "against": 0,
-    "held": false,
-    "say_otherwise": []
-   },
    "name": "Cirebonese Mask Dance"
   },
   "toprock": {
@@ -43623,24 +41492,6 @@
     "a_source_says_otherwise": 0,
     "on_one_source": 5,
     "waits": "to be read against the other sources gathered for it"
-   },
-   "tempo": {
-    "says": "its music runs at 120",
-    "beats_a_minute": [
-     120,
-     120
-    ],
-    "witnesses": [
-     {
-      "who": "the dance's research",
-      "says": "120"
-     }
-    ],
-    "measured": [],
-    "held_by": 1,
-    "against": 0,
-    "held": false,
-    "say_otherwise": []
    },
    "name": "Tourdion"
   },
@@ -43788,24 +41639,6 @@
     ],
     "say_otherwise": []
    },
-   "tempo": {
-    "says": "its music runs at 140",
-    "beats_a_minute": [
-     140,
-     140
-    ],
-    "witnesses": [
-     {
-      "who": "the dance's research",
-      "says": "140"
-     }
-    ],
-    "measured": [],
-    "held_by": 1,
-    "against": 0,
-    "held": false,
-    "say_otherwise": []
-   },
    "name": "Tranky Doo"
   },
   "tranos-choros": {
@@ -43891,10 +41724,27 @@
     "statements": 6,
     "held": 0,
     "another_kind_says_it_in_the_same_words": 0,
-    "the_same_encyclopedia_says_it_too": 0,
+    "the_same_encyclopedia_says_it_too": 1,
     "a_source_says_otherwise": 0,
-    "on_one_source": 6,
-    "waits": "to be read against the other sources gathered for it"
+    "on_one_source": 5,
+    "read_on": "2026-12-26",
+    "found": [
+     {
+      "says": "Reel music consists largely of eighth note movement accented on the first and third beats.",
+      "stands_on": "encyclopedia",
+      "held": false,
+      "witnesses": [],
+      "in_the_same_words": [],
+      "the_same_encyclopedia_says_it_too": [
+       {
+        "source": "https://it.wikipedia.org/wiki/Reel",
+        "kind": "encyclopedia",
+        "quote": "I reel sono caratterizzati da una struttura prestabilita, composta per larga parte da ottavi, con l'accento sul primo e il terzo quarto della battuta."
+       }
+      ],
+      "say_otherwise": []
+     }
+    ]
    },
    "counted": {
     "says": "teachers count it aloud to three or six",
@@ -44012,7 +41862,8 @@
     "the_same_encyclopedia_says_it_too": 0,
     "a_source_says_otherwise": 0,
     "on_one_source": 6,
-    "waits": "to be read against the other sources gathered for it"
+    "read_on": "2026-12-26",
+    "found": []
    },
    "name": "Tribal Fusion Belly Dance"
   },
@@ -44112,24 +41963,6 @@
     "on_one_source": 8,
     "waits": "to be read against the other sources gathered for it"
    },
-   "tempo": {
-    "says": "its music runs at 140",
-    "beats_a_minute": [
-     140,
-     140
-    ],
-    "witnesses": [
-     {
-      "who": "the dance's research",
-      "says": "140"
-     }
-    ],
-    "measured": [],
-    "held_by": 1,
-    "against": 0,
-    "held": false,
-    "say_otherwise": []
-   },
    "name": "tropak"
   },
   "tropanka": {
@@ -44192,7 +42025,8 @@
     "the_same_encyclopedia_says_it_too": 0,
     "a_source_says_otherwise": 0,
     "on_one_source": 8,
-    "waits": "to be read against the other sources gathered for it"
+    "read_on": "2026-12-26",
+    "found": []
    },
    "counted": {
     "says": "teachers count it aloud to two, four or eight",
@@ -44208,24 +42042,6 @@
       "count": 7
      }
     ],
-    "say_otherwise": []
-   },
-   "tempo": {
-    "says": "its music runs at 70-100 BPM",
-    "beats_a_minute": [
-     70,
-     100
-    ],
-    "witnesses": [
-     {
-      "who": "the dance's research",
-      "says": "70-100 BPM"
-     }
-    ],
-    "measured": [],
-    "held_by": 1,
-    "against": 0,
-    "held": false,
     "say_otherwise": []
    },
    "name": "Tsamiko"
@@ -44341,18 +42157,6 @@
    },
    "name": "Tufo"
   },
-  "tuljak": {
-   "said": {
-    "statements": 6,
-    "held": 0,
-    "another_kind_says_it_in_the_same_words": 0,
-    "the_same_encyclopedia_says_it_too": 0,
-    "a_source_says_otherwise": 0,
-    "on_one_source": 6,
-    "waits": "nothing was gathered to read it against: it was researched from one text"
-   },
-   "name": "Tuljak"
-  },
   "tumba-francesa": {
    "said": {
     "statements": 6,
@@ -44439,24 +42243,6 @@
       "say_otherwise": []
      }
     ]
-   },
-   "tempo": {
-    "says": "its music runs at 110",
-    "beats_a_minute": [
-     110,
-     110
-    ],
-    "witnesses": [
-     {
-      "who": "the dance's research",
-      "says": "110"
-     }
-    ],
-    "measured": [],
-    "held_by": 1,
-    "against": 0,
-    "held": false,
-    "say_otherwise": []
    },
    "name": "Tumba Francesa"
   },
@@ -44554,24 +42340,6 @@
       "count": 4
      }
     ],
-    "say_otherwise": []
-   },
-   "tempo": {
-    "says": "its music runs at 120",
-    "beats_a_minute": [
-     120,
-     120
-    ],
-    "witnesses": [
-     {
-      "who": "the dance's research",
-      "says": "120"
-     }
-    ],
-    "measured": [],
-    "held_by": 1,
-    "against": 0,
-    "held": false,
     "say_otherwise": []
    },
    "name": "Twist"
@@ -45199,7 +42967,8 @@
     "the_same_encyclopedia_says_it_too": 0,
     "a_source_says_otherwise": 0,
     "on_one_source": 6,
-    "waits": "to be read against the other sources gathered for it"
+    "read_on": "2026-12-26",
+    "found": []
    },
    "counted": {
     "says": "teachers count it aloud to two, four or eight",
@@ -45462,24 +43231,6 @@
     ],
     "say_otherwise": []
    },
-   "tempo": {
-    "says": "its music runs at 110",
-    "beats_a_minute": [
-     110,
-     110
-    ],
-    "witnesses": [
-     {
-      "who": "the dance's research",
-      "says": "110"
-     }
-    ],
-    "measured": [],
-    "held_by": 1,
-    "against": 0,
-    "held": false,
-    "say_otherwise": []
-   },
    "name": "Virginia reel"
   },
   "virginia-reel-dance": {
@@ -45546,24 +43297,6 @@
       "count": 8
      }
     ],
-    "say_otherwise": []
-   },
-   "tempo": {
-    "says": "its music runs at 120-130",
-    "beats_a_minute": [
-     120,
-     130
-    ],
-    "witnesses": [
-     {
-      "who": "the dance's research",
-      "says": "120-130"
-     }
-    ],
-    "measured": [],
-    "held_by": 1,
-    "against": 0,
-    "held": false,
     "say_otherwise": []
    },
    "name": "Vogueing"
@@ -45676,24 +43409,6 @@
     "on_one_source": 6,
     "waits": "to be read against the other sources gathered for it"
    },
-   "tempo": {
-    "says": "its music runs at 135",
-    "beats_a_minute": [
-     135,
-     135
-    ],
-    "witnesses": [
-     {
-      "who": "the dance's research",
-      "says": "135"
-     }
-    ],
-    "measured": [],
-    "held_by": 1,
-    "against": 0,
-    "held": false,
-    "say_otherwise": []
-   },
    "name": "Volta (La Volta)"
   },
   "vranjanka": {
@@ -45758,24 +43473,6 @@
       "count": 8
      }
     ],
-    "say_otherwise": []
-   },
-   "tempo": {
-    "says": "its music runs at 120-135",
-    "beats_a_minute": [
-     120,
-     135
-    ],
-    "witnesses": [
-     {
-      "who": "the dance's research",
-      "says": "120-135"
-     }
-    ],
-    "measured": [],
-    "held_by": 1,
-    "against": 0,
-    "held": false,
     "say_otherwise": []
    },
    "name": "Waacking"
@@ -46054,7 +43751,7 @@
     "witnesses": [
      {
       "teacher": "Trac Cymru",
-      "lesson": "kP2fCx3-EX0",
+      "lesson": "O440aKV2kQU",
       "says": "1-2-3-4",
       "count": 4
      }
@@ -46286,9 +43983,6 @@
    },
    "name": "Wolosso"
   },
-  "worship-dance": {
-   "name": "Worship dance"
-  },
   "wotagei": {
    "said": {
     "statements": 8,
@@ -46441,24 +44135,6 @@
       "count": 8
      }
     ],
-    "say_otherwise": []
-   },
-   "tempo": {
-    "says": "its music runs at 120",
-    "beats_a_minute": [
-     120,
-     120
-    ],
-    "witnesses": [
-     {
-      "who": "the dance's research",
-      "says": "120"
-     }
-    ],
-    "measured": [],
-    "held_by": 1,
-    "against": 0,
-    "held": false,
     "say_otherwise": []
    },
    "name": "Yablochko"
@@ -46766,18 +44442,6 @@
    },
    "name": "Yein"
   },
-  "yemaya-dance": {
-   "said": {
-    "statements": 6,
-    "held": 0,
-    "another_kind_says_it_in_the_same_words": 0,
-    "the_same_encyclopedia_says_it_too": 0,
-    "a_source_says_otherwise": 0,
-    "on_one_source": 6,
-    "waits": "to be read against the other sources gathered for it"
-   },
-   "name": "Yemaya dance"
-  },
   "yingge-dance": {
    "said": {
     "statements": 6,
@@ -46896,38 +44560,27 @@
     "waits": "to be read against the other sources gathered for it"
    },
    "counted": {
-    "says": "teachers count it aloud to two, four or eight",
-    "count": 4,
+    "says": "teachers count it aloud to three or six",
+    "count": 3,
     "held_by": 1,
-    "against": 0,
+    "against": 1,
     "held": false,
     "witnesses": [
+     {
+      "teacher": "Dancefit Perú",
+      "lesson": "5d7LA6bcok4",
+      "says": "1-2-3 and / 1-2",
+      "count": 3
+     }
+    ],
+    "say_otherwise": [
      {
       "teacher": "Cultura PUCP",
       "lesson": "2e-faja40ys",
       "says": "1-2-3 / 1-2-3-4",
       "count": 4
      }
-    ],
-    "say_otherwise": []
-   },
-   "tempo": {
-    "says": "its music runs at 100",
-    "beats_a_minute": [
-     100,
-     100
-    ],
-    "witnesses": [
-     {
-      "who": "the dance's research",
-      "says": "100"
-     }
-    ],
-    "measured": [],
-    "held_by": 1,
-    "against": 0,
-    "held": false,
-    "say_otherwise": []
+    ]
    },
    "name": "Zamacueca"
   },
@@ -47339,18 +44992,6 @@
    },
    "name": "Zaramo (dance)"
   },
-  "zat-pwe-myanmar": {
-   "said": {
-    "statements": 7,
-    "held": 0,
-    "another_kind_says_it_in_the_same_words": 0,
-    "the_same_encyclopedia_says_it_too": 0,
-    "a_source_says_otherwise": 0,
-    "on_one_source": 7,
-    "waits": "nothing was gathered to read it against: it was researched from one text"
-   },
-   "name": "Zat Pwe"
-  },
   "zbojnicki": {
    "said": {
     "statements": 7,
@@ -47437,25 +45078,6 @@
     "a_source_says_otherwise": 0,
     "on_one_source": 9,
     "waits": "to be read against the other sources gathered for it"
-   },
-   "tempo": {
-    "says": "its music runs at 60-140 BPM depending on variant (Ağır vs Kıvrak)",
-    "beats_a_minute": [
-     60,
-     140
-    ],
-    "witnesses": [
-     {
-      "who": "the dance's research",
-      "says": "60-140 BPM depending on variant (Ağır vs Kıvrak)"
-     }
-    ],
-    "too_wide_for_a_measure_to_test": "the research gives a span whose top is about twice its bottom or more: every tempo lies in it at some reading, so it names several forms and a measure can neither confirm nor refuse it",
-    "measured": [],
-    "held_by": 1,
-    "against": 0,
-    "held": false,
-    "say_otherwise": []
    },
    "name": "Zeybek"
   },
@@ -47560,24 +45182,6 @@
     "on_one_source": 7,
     "waits": "to be read against the other sources gathered for it"
    },
-   "tempo": {
-    "says": "its music runs at 160-200",
-    "beats_a_minute": [
-     160,
-     200
-    ],
-    "witnesses": [
-     {
-      "who": "the dance's research",
-      "says": "160-200"
-     }
-    ],
-    "measured": [],
-    "held_by": 1,
-    "against": 0,
-    "held": false,
-    "say_otherwise": []
-   },
    "name": "Zwiefacher"
   },
   "zydeco": {
@@ -47621,5 +45225,5 @@
    "name": "Zydeco (dance)"
   }
  },
- "updated": "2026-12-25"
+ "updated": "2026-12-26"
 }

@@ -63,8 +63,15 @@
  "attempts": 1,
  "identity": {
   "version": 2,
-  "asked_at": "2026-12-24T19:09:54Z",
-  "readings": [],
-  "verdict": "failed"
+  "asked_at": "2026-12-26T17:15:21Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "Ethiopian Eskista dance performed in various settings",
+    "why": "The video features the characteristic rapid shoulder isolations and chest movements central to Eskista, performed by people in both traditional and casual attire.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
  }
 }

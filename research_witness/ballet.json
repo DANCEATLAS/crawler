@@ -1,8 +1,8 @@
 {
  "slug": "ballet",
  "version": 4,
- "fingerprint": "fd66f5417bb8bc5d",
- "asked_at": "2026-12-18T19:14:07Z",
+ "fingerprint": "c001122917efc014",
+ "asked_at": "2026-12-26T17:38:56Z",
  "human_verified": false,
  "read_against": [
   {
@@ -11,7 +11,7 @@
    "chars": 16000
   },
   {
-   "url": "https://it.wikipedia.org/wiki/Balletto",
+   "url": "https://fr.wikipedia.org/wiki/Ballet",
    "kind": "encyclopedia",
    "chars": 8000
   },
@@ -21,19 +21,19 @@
    "chars": 8000
   },
   {
-   "url": "https://fr.wikipedia.org/wiki/Ballet",
+   "url": "https://pt.wikipedia.org/wiki/Balé",
    "kind": "encyclopedia",
    "chars": 8000
   },
   {
-   "url": "https://pt.wikipedia.org/wiki/Balé",
+   "url": "https://de.wikipedia.org/wiki/Ballett",
    "kind": "encyclopedia",
    "chars": 8000
   },
   {
    "url": "https://ich.unesco.org/en/RL/00060",
    "kind": "register",
-   "chars": 1886
+   "chars": 1882
   },
   {
    "url": "https://archive.org/details/gramaticadelale00bourgoog",
@@ -97,65 +97,64 @@
  ],
  "statements": [
   {
-   "text": "Ballet originated in the Italian Renaissance courts of the fifteenth and sixteenth centuries.",
+   "text": "Ballet originated in the Italian Renaissance courts of the 15th and 16th centuries.",
    "stands_on": "https://en.wikipedia.org/wiki/Ballet",
    "said_too": [],
    "said_otherwise": []
   },
   {
-   "text": "Louis XIV founded the Académie Royale de Danse in 1661 to establish standards and certify dance instructors.",
+   "text": "Louis XIV founded the Académie Royale de Danse in 1661 to establish standards.",
    "stands_on": "https://en.wikipedia.org/wiki/Ballet",
    "said_too": [],
-   "said_otherwise": [
+   "said_otherwise": []
+  },
+  {
+   "text": "Pierre Beauchamp is credited with creating the five major positions of the feet.",
+   "stands_on": "https://en.wikipedia.org/wiki/Ballet",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The 1832 ballet La Sylphide is considered the first of the Romantic era.",
+   "stands_on": "https://en.wikipedia.org/wiki/Ballet",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The Vaganova method is a fusion of French, Italian, and Russian styles.",
+   "stands_on": "https://en.wikipedia.org/wiki/Ballet",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The term ballet derives from the Italian balletto, a diminutive of ballo.",
+   "stands_on": "https://fr.wikipedia.org/wiki/Ballet",
+   "said_too": [
+    {
+     "source": "https://en.wikipedia.org/wiki/Ballet",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Ballet is a French word which had its origin in Italian balletto, a diminutive of ballo (dance)"
+    },
     {
      "source": "https://pt.wikipedia.org/wiki/Balé",
      "kind": "encyclopedia",
      "the_same_encyclopedia": true,
-     "quote": "Luís XIV tentando aperfeiçoar e unificar esta dança no mundo, na década de 1670 criou a primeira escola de balé na Accademie Royale de Musique"
-    }
-   ]
-  },
-  {
-   "text": "Classical ballet is based on total and absolute control of the body.",
-   "stands_on": "https://es.wikipedia.org/wiki/Ballet",
-   "said_too": [],
-   "said_otherwise": []
-  },
-  {
-   "text": "The Ballet comique de la reine was choreographed by Balthazar de Beaujoyeulx and presented in Paris in 1581.",
-   "stands_on": "https://fr.wikipedia.org/wiki/Ballet",
-   "said_too": [],
-   "said_otherwise": []
-  },
-  {
-   "text": "In the 17th century, ballet reached its height in French courts under the reign of Louis XIV.",
-   "stands_on": "https://pt.wikipedia.org/wiki/Balé",
-   "said_too": [],
-   "said_otherwise": []
-  },
-  {
-   "text": "La Sylphide is widely considered to be the first romantic ballet and Coppélia the last.",
-   "stands_on": "https://en.wikipedia.org/wiki/Ballet",
-   "said_too": [
-    {
-     "source": "https://es.wikipedia.org/wiki/Ballet",
-     "kind": "encyclopedia",
-     "the_same_encyclopedia": true,
-     "quote": "El ballet de 1827 La Sylphide se considera el primero, y el ballet de 1870 Coppélia se considera el último."
+     "quote": "o termo balé é um aportuguesamento do francês \"ballet\"; que por sua vez teve origem na palavra italiana \"balletto\", que é o diminutivo de \"ballo\""
     }
    ],
    "said_otherwise": []
   }
  ],
  "tally": {
-  "offered": 7,
+  "offered": 10,
   "names_nothing": 0,
-  "from_its_own_source": 0,
+  "from_its_own_source": 1,
   "not_in_the_source": 0,
-  "reached_the_second_reader": 8,
-  "same": 1,
-  "otherwise": 1,
-  "part": 4,
+  "reached_the_second_reader": 10,
+  "same": 2,
+  "otherwise": 0,
+  "part": 7,
   "no": 0,
   "the_two_differed": 0,
   "not_judged": 0,
@@ -169,21 +168,39 @@
    "why": "part"
   },
   {
+   "statement": 0,
+   "source": "https://pt.wikipedia.org/wiki/Balé",
+   "quote": "Na arte, o balé (/baˈlɛ/, do francês ballet, italiano balletto, grego ballizo: \"dançar\") é um estilo de dança criado nas cortes da Itália renascentista no século XV",
+   "why": "part"
+  },
+  {
    "statement": 1,
    "source": "https://fr.wikipedia.org/wiki/Ballet",
    "quote": "Louis XIV crée l'Académie royale de danse en 1661",
    "why": "part"
   },
   {
-   "statement": 3,
-   "source": "https://it.wikipedia.org/wiki/Balletto",
-   "quote": "Gli storici del balletto considerano uno degli spettacoli di Belgioioso, il Ballet Comique de la Reine (orig. Balet comique de la Royne), come primo vero balletto. Era uno spettacolo sontuoso che durava circa cinque ore e mezza, rappresenta",
+   "statement": 1,
+   "source": "https://es.wikipedia.org/wiki/Ballet",
+   "quote": "Fue en Francia durante el reinado de Luis XIV donde surge la necesidad de la profesionalización y en 1661 se crea la primera escuela de baile: la Académie Royale de la Dance.",
    "why": "part"
   },
   {
-   "statement": 4,
+   "statement": 2,
    "source": "https://fr.wikipedia.org/wiki/Ballet",
-   "quote": "Au XVIIe siècle, le développement important qu'a connu le ballet à la cour de Louis XIV explique l'origine française de la plupart des termes de vocabulaire de la danse.",
+   "quote": "Pierre Beauchamp, danseur et chorégraphe à la cour, codifie les cinq positions classiques",
+   "why": "part"
+  },
+  {
+   "statement": 3,
+   "source": "https://fr.wikipedia.org/wiki/Ballet",
+   "quote": "En 1832, Marie Taglioni danse à l'Opéra de Paris le ballet La Sylphide chorégraphié par son père Filippo Taglioni, où apparaissent à la fois le tutu romantique et la technique des pointes.",
+   "why": "part"
+  },
+  {
+   "statement": 3,
+   "source": "https://de.wikipedia.org/wiki/Ballett",
+   "quote": "Die Epoche des romantischen Balletts (in der Zeit der Französischen Romantik) begann mit Filippo Taglionis Choreografie La Sylphide (1832).",
    "why": "part"
   }
  ],
@@ -191,7 +208,7 @@
  "scholarship_asked": true,
  "scholarship": {
   "openalex": "not asked: it answers only with a key, and none is set",
-  "doaj": 8,
+  "doaj": 9,
   "hal": 10,
   "eric": 10
  }

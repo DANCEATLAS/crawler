@@ -5,10 +5,10 @@
  "title": "Самый лёгкий танец для новичков за 10 мин",
  "teacher": "АНТОН АСТАФЬЕВ УЧИТЕЛЬ ТАНЦЕВ",
  "teacher_key": "unknown",
- "teacher_score": 98.1,
- "analysed_at": "2026-11-25T21:09:43Z",
+ "teacher_score": 98.5,
+ "analysed_at": "2026-12-26T16:34:03Z",
  "url": "https://www.youtube.com/watch?v=iIZTgea3lZI",
- "comments_read": 60,
+ "comments_read": 0,
  "schema": 3,
  "window": {
   "start_s": 0,
@@ -17,67 +17,79 @@
   "human_verified": false
  },
  "method": {
-  "teacher_system": "The teacher breaks down a simple dance sequence into small, manageable chunks. He teaches the basic bounce, then the footwork, then adds arm movements, and finally combines them into a routine. He uses simple, relatable imagery to explain the movements.",
-  "signature": "The teacher uses a 'video game' analogy to explain the rhythm and movement, helping learners visualize the timing and the 'hit' of the beat.",
+  "teacher_system": "The teacher breaks down a simple dance sequence into four distinct components: a basic bounce, a two-step, arm movements, and variations. He teaches each component individually, then combines them into a final routine, and finally has the learner practice the full sequence with music.",
+  "signature": "The teacher uses a 'Breakout' video game analogy to help the learner visualize the rhythm and timing of the movements.",
   "screen": {
    "views": [
+    "front",
     "mirror"
    ],
    "on_screen": [
-    "counts"
+    "step_names",
+    "counts",
+    "arrows_or_diagrams"
    ],
    "editing": []
   },
   "practices": [
    {
-    "tag": "chunking",
+    "tag": "feel_and_groove",
     "t": "0:18",
-    "what": "The teacher introduces the basic bounce, explaining how to bend and straighten the knees without locking them."
+    "what": "The teacher introduces a basic bounce by bending and straightening the knees without fully locking them, emphasizing an upward accent."
+   },
+   {
+    "tag": "imagery",
+    "t": "0:56",
+    "what": "The teacher uses the image of balancing a ball on the head to explain the upward energy of the bounce."
    },
    {
     "tag": "chunking",
     "t": "1:25",
-    "what": "The teacher introduces the '2-step' footwork, explaining it as the most basic step in hip-hop."
+    "what": "The teacher introduces the 'two-step' as a basic side-to-side movement."
+   },
+   {
+    "tag": "layering",
+    "t": "1:55",
+    "what": "The teacher combines the bounce and the two-step into a single sequence."
    },
    {
     "tag": "chunking",
     "t": "3:55",
-    "what": "The teacher adds arm movements, specifically a 'snap' or click, to the 2-step."
+    "what": "The teacher adds arm movements, specifically a 'snap' or click, to the two-step."
    },
    {
     "tag": "progression",
-    "t": "5:07",
-    "what": "The teacher introduces variations by changing the footwork to step on the heel."
+    "t": "5:06",
+    "what": "The teacher introduces variations by changing the footwork to step forward on the heel."
    },
    {
     "tag": "progression",
     "t": "6:05",
-    "what": "The teacher introduces a variation with backward steps."
+    "what": "The teacher introduces a second variation by stepping backward."
+   },
+   {
+    "tag": "repetition",
+    "t": "8:27",
+    "what": "The teacher leads the learner through the full, combined sequence with music."
    }
   ],
   "adaptations": [
    {
     "t": "3:15",
-    "difficulty": "The 2-step movement might be difficult for beginners.",
-    "adjustment": "The teacher suggests practicing the steps in place first.",
-    "kind": "easier"
-   },
-   {
-    "t": "3:35",
-    "difficulty": "The movement might feel too large or uncoordinated.",
-    "adjustment": "The teacher advises using a smaller amplitude for the steps.",
+    "difficulty": "The learner may struggle with the coordination of the steps.",
+    "adjustment": "The teacher suggests starting with the steps in place before moving side-to-side.",
     "kind": "easier"
    },
    {
     "t": "6:10",
-    "difficulty": "Stepping backward might be hard for those wearing certain shoes.",
-    "adjustment": "The teacher suggests placing the foot flat if wearing shoes, or on the ball of the foot if barefoot.",
+    "difficulty": "The learner may be wearing shoes that make it difficult to step backward.",
+    "adjustment": "The teacher suggests placing the foot down flat if wearing shoes, or on the ball of the foot if barefoot.",
     "kind": "other"
    }
   ],
   "entry_points": [
    "rhythm_first",
-   "feet_first"
+   "feel_first"
   ],
   "pace": {
    "talk_vs_move": "balanced",
@@ -96,7 +108,7 @@
    "beliefs": [
     {
      "t": "0:02",
-     "belief": "The teacher believes this dance is suitable for anyone, regardless of age or skill level.",
+     "belief": "The teacher believes that anyone can learn to dance, regardless of their current skill level or age.",
      "about": "who_can_dance"
     },
     {
@@ -140,40 +152,16 @@
    ]
   },
   "learner_voice": {
-   "struggles": [
-    {
-     "theme": "Difficulty with coordination and movement",
-     "tag": "other",
-     "count": 2
-    }
-   ],
-   "clicked": [
-    {
-     "theme": "Clear and detailed explanations",
-     "tag": "other",
-     "count": 15
-    }
-   ],
-   "requests": [
-    {
-     "theme": "More dance lessons, especially from the 20th century",
-     "tag": "other",
-     "count": 1
-    }
-   ],
-   "meant": [
-    {
-     "theme": "Feeling joyful, motivated, and physically active",
-     "tag": "other",
-     "count": 10
-    }
-   ]
+   "struggles": [],
+   "clicked": [],
+   "requests": [],
+   "meant": []
   },
-  "limits": "The video is filmed in a single, static mirror view, which is helpful for copying but limits the ability to see the teacher from different angles."
+  "limits": "The video does not show the learner's perspective or provide feedback on the learner's performance."
  },
  "kind": "lesson",
  "status": "ok",
- "attempts": 2,
+ "attempts": 3,
  "mentor_look": {
   "at": "2026-11-17T21:43:29Z",
   "attempts": 1,

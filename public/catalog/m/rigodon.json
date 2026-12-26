@@ -6,14 +6,14 @@
  "what_this_is": "the music card of this dance; music_cards.json says what a card is, what would fill each missing point, and what is never done",
  "points": {
   "held": 0,
-  "one_witness": 11,
-  "missing": 18
+  "one_witness": 10,
+  "missing": 19
  },
  "a_first_piece_could_be_asked_for": false,
  "the_music": {
   "danced_to": {
    "state": "missing",
-   "the_catalogues_were_asked": false
+   "the_catalogues_were_asked": true
   },
   "tradition": {
    "state": "one witness",
@@ -39,17 +39,7 @@
  },
  "time": {
   "tempo": {
-   "state": "one witness",
-   "value": "its music runs at 110",
-   "witnesses": [
-    "the dance's research"
-   ],
-   "beats_a_minute": [
-    110,
-    110
-   ],
-   "measured": [],
-   "say_otherwise": 0
+   "state": "missing"
   },
   "meter": {
    "state": "one witness",
@@ -160,7 +150,7 @@
   },
   "free_recordings": {
    "state": "missing",
-   "candidates_not_read": 0
+   "candidates_not_read": 2
   }
  },
  "teaching": {
@@ -189,5 +179,5 @@
   "the_tradition_is_named": "France, Provence/Dauphine",
   "inscribed_by_unesco": null
  },
- "updated": "2026-12-25"
+ "updated": "2026-12-26"
 }

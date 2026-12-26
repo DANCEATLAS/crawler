@@ -43,6 +43,27 @@
    "limits": "This stretch of the video shows only continuous dance movements and choreography without any spoken instructions or modifications tailored specifically to older learners.",
    "made_for": "Adultos Mayores",
    "on": "2026-12-25"
+  },
+  {
+   "start": 1200,
+   "end": 1800,
+   "status": "read",
+   "without_the_learner_named": 0,
+   "reader": "gemini-3.1-flash-lite",
+   "proposed": 3,
+   "outside_the_stretch": 0,
+   "limits": "This stretch does not show any specific instructions for learners with limited mobility or those who need to remain seated.",
+   "made_for": "Adultos Mayores",
+   "checker": "gemini-3.5-flash-lite",
+   "controls": [
+    "said elsewhere",
+    "invented",
+    "said to anyone"
+   ],
+   "not_said": 0,
+   "said_otherwise": 0,
+   "said_to_anyone": 0,
+   "on": "2026-12-26"
   }
  ],
  "moves": [
@@ -56,10 +77,43 @@
    "reader": "gemini-3.5-flash-lite",
    "checker": "gemini-3.1-flash-lite",
    "stretch": 0
+  },
+  {
+   "t": "23:02",
+   "who": "",
+   "kind": "because_of_who",
+   "says": "The teacher explains that he does not sit down after an intense dance class to avoid a sudden drop in heart rate, which could be dangerous for these learners.",
+   "cue": "",
+   "case": "These learners are older adults.",
+   "reader": "gemini-3.1-flash-lite",
+   "checker": "gemini-3.5-flash-lite",
+   "stretch": 1200
+  },
+  {
+   "t": "24:19",
+   "who": "",
+   "kind": "safety",
+   "says": "The teacher instructs the learners to stand up slowly after a forward bend to prevent them from feeling dizzy.",
+   "cue": "subimos despacito",
+   "case": "These learners are older adults.",
+   "reader": "gemini-3.1-flash-lite",
+   "checker": "gemini-3.5-flash-lite",
+   "stretch": 1200
+  },
+  {
+   "t": "25:16",
+   "who": "",
+   "kind": "safety",
+   "says": "The teacher reminds the learners to ensure that all movements are comfortable and do not cause any pain.",
+   "cue": "que no les vaya a doler nada",
+   "case": "These learners are older adults.",
+   "reader": "gemini-3.1-flash-lite",
+   "checker": "gemini-3.5-flash-lite",
+   "stretch": 1200
   }
  ],
  "tries": {},
- "read_to": 1200,
+ "read_to": 1800,
  "speakers": [],
  "people_of_the_craft": [],
  "made_for": "Adultos Mayores"

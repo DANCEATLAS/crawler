@@ -84,5 +84,37 @@
   ],
   "distinctive_method": "The teacher uses a communal, experiential approach, where the dance is learned through active participation in a group setting rather than through formal instruction."
  },
- "attempts": 1
+ "attempts": 1,
+ "steps_study": {
+  "version": 3,
+  "asked_at": "2026-12-26T16:50:13Z",
+  "window": {
+   "start_s": 0,
+   "end_s": 480,
+   "resolution": "low"
+  },
+  "human_verified": false,
+  "readings": [
+   {
+    "teaches_steps": false,
+    "counts_aloud": false,
+    "counting": "",
+    "steps": [],
+    "pattern": "",
+    "cannot_tell": "The video shows a group performance/dance event outdoors rather than a tutorial. There is no step-by-step breakdown by a teacher.",
+    "model": "gemini-3.5-flash-lite"
+   },
+   {
+    "teaches_steps": false,
+    "counts_aloud": false,
+    "counting": "",
+    "steps": [],
+    "pattern": "The dancers form a circle, holding each other's shoulders, and move in a rhythmic, hopping step while traveling in a circle.",
+    "cannot_tell": "The video shows a group of people dancing in a circle, but there is no teacher breaking down the steps or counting them aloud.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "status": "no_counts",
+  "likeness": 0.0
+ }
 }

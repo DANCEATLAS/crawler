@@ -5,8 +5,8 @@
  "on_the_starting_line": false,
  "what_this_is": "the music card of this dance; music_cards.json says what a card is, what would fill each missing point, and what is never done",
  "points": {
-  "held": 1,
-  "one_witness": 13,
+  "held": 0,
+  "one_witness": 14,
   "missing": 15
  },
  "a_first_piece_could_be_asked_for": false,
@@ -39,15 +39,14 @@
  },
  "time": {
   "tempo": {
-   "state": "held",
-   "value": "its music runs at 120",
+   "state": "one witness",
+   "value": "its music runs at about 115 beats a minute (or half, or double)",
    "witnesses": [
-    "the dance's research",
     "a measure of Poi E, Pātea Māori Club"
    ],
    "beats_a_minute": [
-    120,
-    120
+    106,
+    125
    ],
    "measured": [
     115.3
@@ -180,7 +179,20 @@
  },
  "teaching": {
   "calls": {
-   "state": "missing"
+   "state": "one witness",
+   "value": [
+    {
+     "call": "Ringa pakia",
+     "teachers": 1
+    },
+    {
+     "call": "Tenei te tangata",
+     "teachers": 1
+    }
+   ],
+   "witnesses": [
+    "teachers, in filmed lessons"
+   ]
   },
   "own_called_instruction": {
    "state": "missing"
@@ -191,13 +203,7 @@
  },
  "judgement": {
   "by_measure": {
-   "state": "one witness",
-   "value": [
-    "its tempo lies in the span the style holds"
-   ],
-   "witnesses": [
-    "what this card holds twice"
-   ]
+   "state": "missing"
   },
   "by_those_who_know": {
    "state": "missing"
@@ -210,5 +216,5 @@
   "the_tradition_is_named": "New Zealand, Pacific",
   "inscribed_by_unesco": null
  },
- "updated": "2026-12-23"
+ "updated": "2026-12-26"
 }

@@ -2,8 +2,9 @@
  "contract": "da_dance_v1",
  "slug": "bakisimba",
  "name": "Bakisimba",
- "state": "story_ready_teaching_withheld",
+ "state": "teaching_withheld",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
+ "same_as": "bakisimba-uganda",
  "countries": [
   "UG"
  ],
@@ -298,12 +299,14 @@
  },
  "readiness": {
   "standard": "AR-2",
-  "have": 6,
+  "have": 5,
   "of": 6,
-  "via": {
-   "posture": "performance",
-   "rhythm": "performance"
-  }
+  "missing": [
+   {
+    "key": "story",
+    "label": "origins, meaning and occasions, dress and setting — written from sources"
+   }
+  ]
  },
  "teaching_withheld": "Historically performed to honor spirits and ancestors; outsiders should approach with respect for its role in ancestral veneration.",
  "episodes": {
@@ -315,6 +318,6 @@
   "polished": false,
   "file": "episodes/bakisimba.json"
  },
- "fingerprint": "63133f7433bb66b6",
+ "fingerprint": "b7ae3b9607ff0a99",
  "updated": "2026-12-26"
 }

@@ -1,10 +1,11 @@
 {
  "youtube_id": "8NURzPZRNs8",
- "slug": "candombe",
+ "slug": "candombe-uruguay",
  "dance": "Candombe",
  "kind": "performance",
- "analysed_at": "2026-11-25T21:39:23Z",
+ "analysed_at": "2026-12-26T17:03:58Z",
  "url": "https://www.youtube.com/watch?v=8NURzPZRNs8",
+ "identity_card": false,
  "observation_window": {
   "start_s": 0,
   "end_s": 300,
@@ -14,53 +15,53 @@
  },
  "status": "ok",
  "observation": {
-  "setting": "Urban street with graffiti-covered wall, public performance.",
-  "dancers": "7 people: 5 men playing drums, 1 woman dancing, 1 man dancing with a cane.",
-  "formation_and_space": "The drummers are in a line against the wall; the dancers move in front of them.",
-  "posture": "Upright torso, knees slightly bent, weight shifts between feet.",
-  "footwork": "Small, rhythmic steps, often on the balls of the feet, keeping time with the drum beat.",
-  "arms_and_hands": "Arms move rhythmically, often bent at the elbows; the man with the cane uses it as a prop.",
-  "hips_and_torso": "Subtle hip movements and torso swaying in time with the music.",
-  "partnering": "None; the dancers interact with the drummers and the space.",
-  "levels_jumps_turns": "Mostly at one level, with small, quick steps and occasional turns.",
-  "costume_and_props": "Drummers wear white shirts and ties; one dancer wears a white top and black pants, the other a suit with a top hat and cane; one woman in the background wears a traditional white dress.",
-  "cannot_infer": "The video is low-resolution, making it difficult to see precise footwork or weight transfer.",
+  "setting": "outdoor street setting with a graffiti mural background featuring the words 'YO MI BARRIO' and artistic designs",
+  "dancers": "mixed group of seven individuals, including men and women of various ages",
+  "formation_and_space": "linear arrangement of drummers lined up against the wall while dancers move in front of them along the street pavement",
+  "posture": "upright with a relaxed, slightly forward lean and softly bent knees",
+  "footwork": "rhythmic weight shifts, stepping side-to-side, and rapid foot articulation synchronized with the drum beats",
+  "arms_and_hands": "arms move freely with the rhythm, clapping, holding flags, or hanging loosely; one male dancer holds the Uruguayan flag while stepping",
+  "hips_and_torso": "gentle hip movement and torso sways synchronized with the drum rhythms",
+  "partnering": "none",
+  "levels_jumps_turns": "upright level maintained with occasional small dips in posture, no jumps or significant turns",
+  "costume_and_props": "costumes include a woman in a traditional white dress with multi-colored trim, men in white shirts and ties, one man in a blue vest waving a Uruguayan flag, a man with a fake white beard and top hat carrying a cane, and another woman in casual attire; drums (tamboriles) are held and played",
+  "cannot_infer": "exact foot placement details are obscured by low camera resolution and fast action",
   "music_heard": {
    "instruments": [
-    "Candombe drums"
+    "tamboriles"
    ],
-   "vocals": "none",
+   "vocals": "chorus",
    "tempo_feel": "moderate",
    "meter_feel": "duple"
   },
   "signature_moments": [
    {
     "start_s": 0,
-    "end_s": 10,
-    "what": "The man with the cane performs a rhythmic step while moving his cane in time with the music."
+    "end_s": 6,
+    "what": "Dancers step rhythmically in place facing the drummers while clapping hands in time with the percussion"
    },
    {
-    "start_s": 45,
-    "end_s": 55,
-    "what": "The woman performs a series of small, rhythmic steps while moving her arms."
+    "start_s": 46,
+    "end_s": 53,
+    "what": "A female dancer in black pants and white top steps dynamically with swinging arm movements and hip action"
    },
    {
-    "start_s": 220,
-    "end_s": 230,
-    "what": "The man with the cane performs a series of rhythmic steps, emphasizing the beat with his cane."
+    "start_s": 218,
+    "end_s": 242,
+    "what": "A man wearing a blue vest and holding a national flag executes lively side-steps with bended knees and expressive arm gestures"
    }
   ]
  },
  "verification": "model_candidate",
- "attempts": 1,
+ "attempts": 2,
  "identity": {
   "version": 2,
-  "asked_at": "2026-12-06T20:15:23Z",
+  "asked_at": "2026-12-26T17:15:16Z",
   "readings": [
    {
     "verdict": "this_dance",
-    "shows": "Street performance of Candombe in Montevideo, Uruguay.",
-    "why": "Candombe is a shared Afro-Río de la Plata tradition; the Montevideo style is the primary living form of this drum-and-dance heritage.",
+    "shows": "Afro-Uruguayan Candombe street procession with drummers and traditional stock characters",
+    "why": "The video features the characteristic tamboriles, street setting, and specific stock characters like the Gramillero, which are central to the Candombe tradition.",
     "model": "gemini-3.1-flash-lite"
    }
   ],

@@ -331,7 +331,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Basis: this dance. 1 tutorial(s) of this dance studied · videos studied: 1
+Basis: this dance. 2 tutorial(s) of this dance studied · videos studied: 2
 Counting: 9/4
 Demonstration: views used by most teachers: front; tempo progression: full
 Cues: leme; bas - ek; kol sallama; gezinleme; hazrlk; dz; selam; eme - 1; eme - 2; atik

@@ -246,19 +246,16 @@
  },
  "readiness": {
   "standard": "AR-2",
-  "have": 13,
+  "have": 14,
   "of": 15,
   "missing": [
-   {
-    "key": "footwork_counts",
-    "label": "the steps with their counts"
-   },
    {
     "key": "picture",
     "label": "a licensed picture or licensed footage"
    }
   ],
   "via": {
+   "footwork_counts": "lesson",
    "posture": "performance",
    "sound": "performance",
    "mistakes": "lesson",
@@ -333,9 +330,25 @@
    ],
    "steps": [
     {
-     "name": "Kopanitsa basic step",
+     "name": "First step",
      "counts": "1-2-3-4-5",
-     "description": "A series of steps and hops in an 11/16 rhythm."
+     "description": "Right foot steps forward, then left foot steps, then right foot lifts, then left foot steps, then right foot steps.; Hands on hips, facing forward.",
+     "t": "0:59",
+     "seconds": 59
+    },
+    {
+     "name": "Second step",
+     "counts": "1-2-3-4-5",
+     "description": "Right foot steps forward, then left foot steps, then right foot steps, then left foot steps, then right foot steps.; Hands on hips, turning to the side.",
+     "t": "1:30",
+     "seconds": 90
+    },
+    {
+     "name": "Third step",
+     "counts": "1-2-3-4-5",
+     "description": "Left foot steps, then right foot steps behind, then left foot steps, then right foot steps in front, then left foot steps.; Hands on hips, facing away.",
+     "t": "2:01",
+     "seconds": 121
     }
    ],
    "cues": [
@@ -415,6 +428,18 @@
      "verification": "model_candidate"
     }
    ],
+   "steps_read": {
+    "readings": 2,
+    "by": [
+     "gemini-3.5-flash-lite",
+     "gemini-3.1-flash-lite"
+    ],
+    "counts_alike": 0.43,
+    "from_s": 25,
+    "to_s": 505,
+    "asked_on": "2026-12-26",
+    "checked_by_a_person": false
+   },
    "seen": {
     "from_s": 0,
     "to_s": 480,
@@ -483,6 +508,6 @@
   "polished": false,
   "file": "episodes/kopanitsa.json"
  },
- "fingerprint": "9c12fe53e3fe6dcb",
+ "fingerprint": "1bdfe21dcce520c5",
  "updated": "2026-12-26"
 }

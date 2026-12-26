@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: The Rhythm of the Oasis: Sanam
 NARRATION: This is Sanam. Traditional to present.
-ON SCREEN: Hero video, first 10 seconds (mknorMS1gY0)
+ON SCREEN: Hero video, first 10 seconds (6hRUoaXM4Vc)
 ON SCREEN: Title card: Sanam · China · Traditional to present
 MUSIC: theme (30 s)
 
@@ -35,7 +35,7 @@ NARRATION: The dance is improvisational, with performers following the tempo of 
 NARRATION: Movements include characteristic neck slides and specific gestures of the elbows, eyes, and fingers.
 NARRATION: Dancers and singers remain separated during the performance.
 NARRATION: Watch for Neck movements, Upper body gestures.
-ON SCREEN: Hero video full screen, 30–45 s (mknorMS1gY0)
+ON SCREEN: Hero video full screen, 30–45 s (6hRUoaXM4Vc)
 ON SCREEN: Captions name each signature move as it appears
 ON SCREEN: Formation: Dancers and singers are separated.
 MUSIC: diegetic (the video's own sound), underscore under narration
@@ -288,7 +288,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources — from the sources: Sanam is commonly performed during weddings, festive occasions, and parties within the oasis towns of Xinjiang.
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: {'youtube_id': 'mknorMS1gY0', 'checked_by_vision_model': False, 'title': "Dance India Dance Season 3 Grand Finale April 21 '12 - Sanam"}
+Hero video: {'youtube_id': '6hRUoaXM4Vc', 'checked_by_vision_model': False, 'title': "Roza और Sanam का 'Laal Ishq' पर एक Intense Act | Malaika | India's Best Dancer |Romantic Performance"}
 Images: 0 licensed
 Footage: MISSING
 Motifs: Oasis town landscapes, Naghra and sunay instruments, Close-ups of hand and neck movements

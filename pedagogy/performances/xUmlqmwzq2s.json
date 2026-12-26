@@ -56,8 +56,15 @@
  "attempts": 1,
  "identity": {
   "version": 2,
-  "asked_at": "2026-12-24T19:21:43Z",
-  "readings": [],
-  "verdict": "failed"
+  "asked_at": "2026-12-26T17:20:18Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "A group performance of traditional Ugandan dance, specifically Amaggunju.",
+    "why": "The video features traditional Ugandan attire, rhythmic drumming, and movements consistent with the cultural context and performance style of the Baganda people's royal dance.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
  }
 }

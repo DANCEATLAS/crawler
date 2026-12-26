@@ -1,0 +1,71 @@
+{
+ "youtube_id": "ouNR8PXczYQ",
+ "slug": "elaz-g-dik-halay",
+ "dance": "Elazığ dik halay",
+ "kind": "performance",
+ "analysed_at": "2026-12-26T17:10:37Z",
+ "url": "https://www.youtube.com/watch?v=ouNR8PXczYQ",
+ "identity_card": false,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 300,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "observation": {
+  "setting": "indoor stage performance with a large Turkish flag backdrop and candles arranged on the floor",
+  "dancers": "eight men in a group",
+  "formation_and_space": "a single horizontal line facing forward, linked at the waist/hands, remaining in place on the stage",
+  "posture": "upright torso with slight forward lean during deep knee bends and high kicks, knees flexing and lifting",
+  "footwork": "stepping side-to-side, tapping heels and toes, and powerful high knee lifts and stomps on the beat",
+  "arms_and_hands": "dancers hold each other around the waist or by hands; the leader on the far right holds and waves a white handkerchief",
+  "hips_and_torso": "minimal hip movement, torso bents forward slightly during synchronized knee lifts",
+  "partnering": "group line hold with arms around adjacent dancers' waists",
+  "levels_jumps_turns": "upright standing level with periodic deep knee dips and high leg lifts",
+  "costume_and_props": "traditional male attire including dark flat caps, white long-sleeved shirts, black waistcoats, wide colorful sashes (cummerbunds), black baggy trousers (shalwar), and black shoes; a white handkerchief held by the lead dancer",
+  "cannot_infer": "exact foot placement on the floor and fast weight transfers are partially obscured by long trousers and low-resolution framing",
+  "music_heard": {
+   "instruments": [
+    "davul",
+    "zurna"
+   ],
+   "vocals": "none",
+   "tempo_feel": "moderate",
+   "meter_feel": "duple"
+  },
+  "signature_moments": [
+   {
+    "start_s": 101,
+    "end_s": 113,
+    "what": "dancers bend forward slightly while rapidly stepping and lifting their knees high in unison"
+   },
+   {
+    "start_s": 140,
+    "end_s": 150,
+    "what": "powerful synchronized high knee kicks with a strong stamp on each beat"
+   },
+   {
+    "start_s": 204,
+    "end_s": 210,
+    "what": "dancers link hands and perform a deep squat while maintaining the line formation"
+   }
+  ]
+ },
+ "verification": "model_candidate",
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-26T17:20:11Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "Turkish folk dance performance of Elazığ Dik Halayı",
+    "why": "The video features a traditional Turkish line dance with characteristic knee lifts and stomps, matching the regional folk dance description.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
+}

@@ -37144,7 +37144,7 @@
   "performers": [],
   "the_tag_means_this_music": false,
   "second_catalogue": false,
-  "asked_on": "2026-12-24",
+  "asked_on": "2026-12-26",
   "rules": 3,
   "asked_as": "Khattak Dance"
  },
@@ -40016,7 +40016,7 @@
   "performers": [],
   "the_tag_means_this_music": false,
   "second_catalogue": false,
-  "asked_on": "2026-12-23",
+  "asked_on": "2026-12-26",
   "rules": 3,
   "asked_as": "Western swing"
  },
@@ -42827,8 +42827,8 @@
   "albums": [],
   "performers": [],
   "the_tag_means_this_music": false,
-  "second_catalogue": false,
-  "asked_on": "2026-12-23",
+  "second_catalogue": true,
+  "asked_on": "2026-12-26",
   "rules": 3,
   "asked_as": "Ma'ulu'ulu"
  },
@@ -43654,8 +43654,8 @@
   "albums": [],
   "performers": [],
   "the_tag_means_this_music": false,
-  "second_catalogue": false,
-  "asked_on": "2026-12-23",
+  "second_catalogue": true,
+  "asked_on": "2026-12-26",
   "rules": 3,
   "asked_as": "Linđo"
  },
@@ -44033,7 +44033,7 @@
   "performers": [],
   "the_tag_means_this_music": false,
   "second_catalogue": false,
-  "asked_on": "2026-12-23",
+  "asked_on": "2026-12-26",
   "rules": 3,
   "asked_as": "Red River Jig"
  },
@@ -44060,10 +44060,18 @@
  "seis-puerto-rico": {
   "songs": [],
   "albums": [],
-  "performers": [],
+  "performers": [
+   {
+    "name": "MEGARA",
+    "mbid": "b25bf0cf-ee0e-45b5-8b54-27e1064401a7",
+    "tagged": 1,
+    "strongest_tag": 2,
+    "strength": 0
+   }
+  ],
   "the_tag_means_this_music": false,
-  "second_catalogue": false,
-  "asked_on": "2026-12-23",
+  "second_catalogue": true,
+  "asked_on": "2026-12-26",
   "rules": 3,
   "asked_as": "Seis"
  },
@@ -44219,8 +44227,8 @@
   "albums": [],
   "performers": [],
   "the_tag_means_this_music": false,
-  "second_catalogue": false,
-  "asked_on": "2026-12-23",
+  "second_catalogue": true,
+  "asked_on": "2026-12-26",
   "rules": 3,
   "asked_as": "Tibetan Opera"
  },
@@ -44239,8 +44247,8 @@
   "albums": [],
   "performers": [],
   "the_tag_means_this_music": false,
-  "second_catalogue": false,
-  "asked_on": "2026-12-23",
+  "second_catalogue": true,
+  "asked_on": "2026-12-26",
   "rules": 3,
   "asked_as": "Welsh stepdance"
  },
@@ -44359,8 +44367,8 @@
   "albums": [],
   "performers": [],
   "the_tag_means_this_music": false,
-  "second_catalogue": false,
-  "asked_on": "2026-12-24",
+  "second_catalogue": true,
+  "asked_on": "2026-12-26",
   "rules": 3,
   "asked_as": "Kpanlogo"
  },
@@ -44403,9 +44411,11 @@
     "articles": 18,
     "genres": 1,
     "wikidata": "Q806079",
-    "witnesses": [],
-    "strength": 1,
-    "two_sources": false
+    "witnesses": [
+     "its performer is tagged with the style in MusicBrainz"
+    ],
+    "strength": 2,
+    "two_sources": true
    },
    {
     "title": "Jamaica Farewell",
@@ -44416,12 +44426,29 @@
     "articles": 4,
     "genres": 1,
     "wikidata": "Q6127294",
-    "witnesses": [],
-    "strength": 1,
-    "two_sources": false
+    "witnesses": [
+     "its performer is tagged with the style in MusicBrainz"
+    ],
+    "strength": 2,
+    "two_sources": true
    }
   ],
   "albums": [
+   {
+    "title": "Calypso",
+    "performers": [
+     "Harry Belafonte"
+    ],
+    "year": "1956",
+    "articles": 7,
+    "genres": 1,
+    "wikidata": "Q1403177",
+    "witnesses": [
+     "its performer is tagged with the style in MusicBrainz"
+    ],
+    "strength": 2,
+    "two_sources": true
+   },
    {
     "title": "Pop 'n' Mento",
     "performers": [
@@ -44432,29 +44459,39 @@
     "genres": 1,
     "wikidata": "Q116894158",
     "witnesses": [
+     "its performer is tagged with the style in MusicBrainz",
      "its own title names the style"
     ],
     "strength": 2,
     "two_sources": true
-   },
-   {
-    "title": "Calypso",
-    "performers": [
-     "Harry Belafonte"
-    ],
-    "year": "1956",
-    "articles": 7,
-    "genres": 1,
-    "wikidata": "Q1403177",
-    "witnesses": [],
-    "strength": 1,
-    "two_sources": false
    }
   ],
-  "performers": [],
-  "the_tag_means_this_music": false,
-  "second_catalogue": false,
-  "asked_on": "2026-12-23",
+  "performers": [
+   {
+    "name": "Harry Belafonte",
+    "mbid": "49c48b7f-1ff1-4f02-a1aa-ca1254b46ef2",
+    "tagged": 2,
+    "strongest_tag": 4,
+    "strength": 2
+   },
+   {
+    "name": "The Jolly Boys",
+    "mbid": "9e7065ee-71a4-4ee3-9b68-dc8d21779bfe",
+    "tagged": 2,
+    "strongest_tag": 2,
+    "strength": 2
+   },
+   {
+    "name": "NYC Ska Orchestra",
+    "mbid": "b0b343bf-cebf-4612-883c-e01b8da92d89",
+    "tagged": 1,
+    "strongest_tag": 1,
+    "strength": 1
+   }
+  ],
+  "the_tag_means_this_music": true,
+  "second_catalogue": true,
+  "asked_on": "2026-12-26",
   "rules": 3,
   "asked_as": "Mento"
  },
@@ -44981,7 +45018,7 @@
   "performers": [],
   "the_tag_means_this_music": false,
   "second_catalogue": false,
-  "asked_on": "2026-12-23",
+  "asked_on": "2026-12-26",
   "rules": 3,
   "asked_as": "Irish stepdance"
  },
@@ -45560,8 +45597,8 @@
   "albums": [],
   "performers": [],
   "the_tag_means_this_music": false,
-  "second_catalogue": false,
-  "asked_on": "2026-12-24",
+  "second_catalogue": true,
+  "asked_on": "2026-12-26",
   "rules": 3,
   "asked_as": "Kuchipudi"
  },
@@ -45586,14 +45623,15 @@
    {
     "title": "Sound of Kuduro",
     "performers": [
-     "M.I.A.",
-     "Buraka Som Sistema"
+     "Buraka Som Sistema",
+     "M.I.A."
     ],
     "year": "2008",
     "articles": 3,
     "genres": 1,
     "wikidata": "Q7564773",
     "witnesses": [
+     "its performer is tagged with the style in MusicBrainz",
      "its own title names the style"
     ],
     "strength": 2,
@@ -45667,9 +45705,26 @@
     "articles": 6,
     "genres": 1,
     "wikidata": "Q784842",
-    "witnesses": [],
-    "strength": 1,
-    "two_sources": false
+    "witnesses": [
+     "its performer is tagged with the style in MusicBrainz"
+    ],
+    "strength": 2,
+    "two_sources": true
+   },
+   {
+    "title": "FabricLive.49",
+    "performers": [
+     "Buraka Som Sistema"
+    ],
+    "year": "2009",
+    "articles": 1,
+    "genres": 2,
+    "wikidata": "Q5428028",
+    "witnesses": [
+     "its performer is tagged with the style in MusicBrainz"
+    ],
+    "strength": 2,
+    "two_sources": true
    },
    {
     "title": "Emigrante del Mundo",
@@ -45696,25 +45751,104 @@
     "witnesses": [],
     "strength": 0,
     "two_sources": false
-   },
-   {
-    "title": "FabricLive.49",
-    "performers": [
-     "Buraka Som Sistema"
-    ],
-    "year": "2009",
-    "articles": 1,
-    "genres": 2,
-    "wikidata": "Q5428028",
-    "witnesses": [],
-    "strength": 0,
-    "two_sources": false
    }
   ],
-  "performers": [],
-  "the_tag_means_this_music": false,
-  "second_catalogue": false,
-  "asked_on": "2026-12-24",
+  "performers": [
+   {
+    "name": "Buraka Som Sistema",
+    "mbid": "2061f628-01cd-4343-a078-900f639d67fe",
+    "tagged": 5,
+    "strongest_tag": 5,
+    "strength": 2
+   },
+   {
+    "name": "Kaysha",
+    "mbid": "2eecd1cd-31ae-42f3-9e30-300ffbd7f2ef",
+    "tagged": 2,
+    "strongest_tag": 2,
+    "strength": 1
+   },
+   {
+    "name": "Bateu Matou",
+    "mbid": "73ec721b-aa51-4fe6-9cb6-affc5e1e6845",
+    "tagged": 1,
+    "strongest_tag": 1,
+    "strength": 1
+   },
+   {
+    "name": "Caboclo Mestiço",
+    "mbid": "ea25c60b-1081-4746-9c8c-16aee335f096",
+    "tagged": 1,
+    "strongest_tag": 1,
+    "strength": 1
+   },
+   {
+    "name": "DJ Kadu",
+    "mbid": "797c5aa1-ffc1-494b-99e1-57a5a43f7d2b",
+    "tagged": 1,
+    "strongest_tag": 1,
+    "strength": 1
+   },
+   {
+    "name": "DJ Laton Júnior",
+    "mbid": "86a5ba9e-41c4-499a-aebf-7da7da1ae2a4",
+    "tagged": 1,
+    "strongest_tag": 1,
+    "strength": 1
+   },
+   {
+    "name": "Langley Foundation",
+    "mbid": "6254400b-a05c-47d8-bc88-a50775fba26e",
+    "tagged": 1,
+    "strongest_tag": 1,
+    "strength": 1
+   },
+   {
+    "name": "Magnésio",
+    "mbid": "9c6e34e9-57c2-45a2-8a09-53dc43f72115",
+    "tagged": 1,
+    "strongest_tag": 1,
+    "strength": 1
+   },
+   {
+    "name": "Munchi",
+    "mbid": "804ab621-6327-4411-be19-b74dba69bfd3",
+    "tagged": 1,
+    "strongest_tag": 1,
+    "strength": 1
+   },
+   {
+    "name": "N1L",
+    "mbid": "15c965f8-a94f-4070-b332-d919d60fcb7a",
+    "tagged": 1,
+    "strongest_tag": 1,
+    "strength": 1
+   },
+   {
+    "name": "Nuevos Rios",
+    "mbid": "a1d41469-2f99-4bf9-957f-8918f9519f14",
+    "tagged": 1,
+    "strongest_tag": 1,
+    "strength": 1
+   },
+   {
+    "name": "Titica",
+    "mbid": "d27e9cdf-9b74-4a6c-9ced-df3b1e659474",
+    "tagged": 1,
+    "strongest_tag": 1,
+    "strength": 1
+   },
+   {
+    "name": "bendeiz",
+    "mbid": "45c0336b-c362-4e5f-8c9b-660d7970edb4",
+    "tagged": 1,
+    "strongest_tag": 1,
+    "strength": 1
+   }
+  ],
+  "the_tag_means_this_music": true,
+  "second_catalogue": true,
+  "asked_on": "2026-12-26",
   "rules": 3,
   "asked_as": "Kuduro"
  },
@@ -45724,7 +45858,7 @@
   "performers": [],
   "the_tag_means_this_music": false,
   "second_catalogue": false,
-  "asked_on": "2026-12-24",
+  "asked_on": "2026-12-26",
   "rules": 3,
   "asked_as": "Lam Vong"
  },
@@ -45857,7 +45991,7 @@
   "performers": [],
   "the_tag_means_this_music": false,
   "second_catalogue": false,
-  "asked_on": "2026-12-23",
+  "asked_on": "2026-12-26",
   "rules": 3,
   "asked_as": "Lambada"
  },
@@ -45885,7 +46019,7 @@
   "performers": [],
   "the_tag_means_this_music": false,
   "second_catalogue": false,
-  "asked_on": "2026-12-23",
+  "asked_on": "2026-12-26",
   "rules": 3,
   "asked_as": "Maculelê"
  },
@@ -45894,8 +46028,8 @@
   "albums": [],
   "performers": [],
   "the_tag_means_this_music": false,
-  "second_catalogue": false,
-  "asked_on": "2026-12-23",
+  "second_catalogue": true,
+  "asked_on": "2026-12-26",
   "rules": 3,
   "asked_as": "Mbende Jerusarema"
  },
@@ -45904,8 +46038,8 @@
   "albums": [],
   "performers": [],
   "the_tag_means_this_music": false,
-  "second_catalogue": false,
-  "asked_on": "2026-12-23",
+  "second_catalogue": true,
+  "asked_on": "2026-12-26",
   "rules": 3,
   "asked_as": "Haitian Meringue"
  },
@@ -45914,8 +46048,8 @@
   "albums": [],
   "performers": [],
   "the_tag_means_this_music": false,
-  "second_catalogue": false,
-  "asked_on": "2026-12-23",
+  "second_catalogue": true,
+  "asked_on": "2026-12-26",
   "rules": 3,
   "asked_as": "Muchongoyo dance"
  },
@@ -45934,8 +46068,8 @@
   "albums": [],
   "performers": [],
   "the_tag_means_this_music": false,
-  "second_catalogue": false,
-  "asked_on": "2026-12-23",
+  "second_catalogue": true,
+  "asked_on": "2026-12-26",
   "rules": 3,
   "asked_as": "Polka Paraguaya"
  },
@@ -46023,7 +46157,7 @@
   "performers": [],
   "the_tag_means_this_music": false,
   "second_catalogue": false,
-  "asked_on": "2026-12-23",
+  "asked_on": "2026-12-26",
   "rules": 3,
   "asked_as": "rumba flamenca"
  },
@@ -46032,8 +46166,8 @@
   "albums": [],
   "performers": [],
   "the_tag_means_this_music": false,
-  "second_catalogue": false,
-  "asked_on": "2026-12-23",
+  "second_catalogue": true,
+  "asked_on": "2026-12-26",
   "rules": 3,
   "asked_as": "Thabal Chongba"
  },
@@ -46042,8 +46176,8 @@
   "albums": [],
   "performers": [],
   "the_tag_means_this_music": false,
-  "second_catalogue": false,
-  "asked_on": "2026-12-23",
+  "second_catalogue": true,
+  "asked_on": "2026-12-26",
   "rules": 3,
   "asked_as": "Tinikling"
  },
@@ -46052,8 +46186,8 @@
   "albums": [],
   "performers": [],
   "the_tag_means_this_music": false,
-  "second_catalogue": false,
-  "asked_on": "2026-12-23",
+  "second_catalogue": true,
+  "asked_on": "2026-12-26",
   "rules": 3,
   "asked_as": "Verbunkos"
  },
@@ -46062,8 +46196,8 @@
   "albums": [],
   "performers": [],
   "the_tag_means_this_music": false,
-  "second_catalogue": false,
-  "asked_on": "2026-12-23",
+  "second_catalogue": true,
+  "asked_on": "2026-12-26",
   "rules": 3,
   "asked_as": "Xibelani"
  },
@@ -46746,8 +46880,8 @@
   "albums": [],
   "performers": [],
   "the_tag_means_this_music": false,
-  "second_catalogue": false,
-  "asked_on": "2026-12-24",
+  "second_catalogue": true,
+  "asked_on": "2026-12-26",
   "rules": 3,
   "asked_as": "Kozachok"
  },
@@ -46756,8 +46890,8 @@
   "albums": [],
   "performers": [],
   "the_tag_means_this_music": false,
-  "second_catalogue": false,
-  "asked_on": "2026-12-24",
+  "second_catalogue": true,
+  "asked_on": "2026-12-26",
   "rules": 3,
   "asked_as": "Krakowiak"
  },
@@ -46818,8 +46952,8 @@
   ],
   "performers": [],
   "the_tag_means_this_music": false,
-  "second_catalogue": false,
-  "asked_on": "2026-12-24",
+  "second_catalogue": true,
+  "asked_on": "2026-12-26",
   "rules": 3,
   "asked_as": "Liscio"
  },
@@ -46829,7 +46963,7 @@
   "performers": [],
   "the_tag_means_this_music": false,
   "second_catalogue": false,
-  "asked_on": "2026-12-24",
+  "asked_on": "2026-12-26",
   "rules": 3,
   "asked_as": "Monferrina"
  },
@@ -46838,8 +46972,8 @@
   "albums": [],
   "performers": [],
   "the_tag_means_this_music": false,
-  "second_catalogue": false,
-  "asked_on": "2026-12-24",
+  "second_catalogue": true,
+  "asked_on": "2026-12-26",
   "rules": 3,
   "asked_as": "Ngoma"
  },
@@ -46848,8 +46982,8 @@
   "albums": [],
   "performers": [],
   "the_tag_means_this_music": false,
-  "second_catalogue": false,
-  "asked_on": "2026-12-24",
+  "second_catalogue": true,
+  "asked_on": "2026-12-26",
   "rules": 3,
   "asked_as": "Nijemo Kolo"
  },
@@ -46858,8 +46992,8 @@
   "albums": [],
   "performers": [],
   "the_tag_means_this_music": false,
-  "second_catalogue": false,
-  "asked_on": "2026-12-24",
+  "second_catalogue": true,
+  "asked_on": "2026-12-26",
   "rules": 3,
   "asked_as": "Oberek"
  },
@@ -46869,7 +47003,7 @@
   "performers": [],
   "the_tag_means_this_music": false,
   "second_catalogue": false,
-  "asked_on": "2026-12-24",
+  "asked_on": "2026-12-26",
   "rules": 3,
   "asked_as": "Paoa"
  },
@@ -46878,8 +47012,8 @@
   "albums": [],
   "performers": [],
   "the_tag_means_this_music": false,
-  "second_catalogue": false,
-  "asked_on": "2026-12-24",
+  "second_catalogue": true,
+  "asked_on": "2026-12-26",
   "rules": 3,
   "asked_as": "Sambai"
  },
@@ -46902,8 +47036,8 @@
   "albums": [],
   "performers": [],
   "the_tag_means_this_music": false,
-  "second_catalogue": false,
-  "asked_on": "2026-12-24",
+  "second_catalogue": true,
+  "asked_on": "2026-12-26",
   "rules": 3,
   "asked_as": "Sandungueo"
  },
@@ -46912,8 +47046,8 @@
   "albums": [],
   "performers": [],
   "the_tag_means_this_music": false,
-  "second_catalogue": false,
-  "asked_on": "2026-12-24",
+  "second_catalogue": true,
+  "asked_on": "2026-12-26",
   "rules": 3,
   "asked_as": "Simdi"
  },
@@ -46932,8 +47066,8 @@
   "albums": [],
   "performers": [],
   "the_tag_means_this_music": false,
-  "second_catalogue": false,
-  "asked_on": "2026-12-24",
+  "second_catalogue": true,
+  "asked_on": "2026-12-26",
   "rules": 3,
   "asked_as": "Viennese Waltz"
  },
@@ -46943,7 +47077,7 @@
   "performers": [],
   "the_tag_means_this_music": false,
   "second_catalogue": false,
-  "asked_on": "2026-12-24",
+  "asked_on": "2026-12-26",
   "rules": 3,
   "asked_as": "Vogueing"
  },
@@ -46952,8 +47086,8 @@
   "albums": [],
   "performers": [],
   "the_tag_means_this_music": false,
-  "second_catalogue": false,
-  "asked_on": "2026-12-24",
+  "second_catalogue": true,
+  "asked_on": "2026-12-26",
   "rules": 3,
   "asked_as": "Yein"
  },
@@ -46963,7 +47097,7 @@
   "performers": [],
   "the_tag_means_this_music": false,
   "second_catalogue": false,
-  "asked_on": "2026-12-25",
+  "asked_on": "2026-12-26",
   "rules": 3,
   "asked_as": "Zamacueca"
  },
@@ -47517,8 +47651,8 @@
   "albums": [],
   "performers": [],
   "the_tag_means_this_music": false,
-  "second_catalogue": false,
-  "asked_on": "2026-12-25",
+  "second_catalogue": true,
+  "asked_on": "2026-12-26",
   "rules": 3,
   "asked_as": "Raqs Sharqi"
  },
@@ -48364,6 +48498,292 @@
   "asked_on": "2026-12-25",
   "rules": 3,
   "asked_as": "Zwiefacher"
+ },
+ "an-dro": {
+  "songs": [],
+  "albums": [],
+  "performers": [],
+  "the_tag_means_this_music": false,
+  "second_catalogue": true,
+  "asked_on": "2026-12-26",
+  "rules": 3,
+  "asked_as": "An Dro"
+ },
+ "halay": {
+  "songs": [],
+  "albums": [],
+  "performers": [],
+  "the_tag_means_this_music": false,
+  "second_catalogue": true,
+  "asked_on": "2026-12-26",
+  "rules": 3,
+  "asked_as": "Halay"
+ },
+ "rigodon": {
+  "songs": [],
+  "albums": [],
+  "performers": [],
+  "the_tag_means_this_music": false,
+  "second_catalogue": false,
+  "asked_on": "2026-12-26",
+  "rules": 3,
+  "asked_as": "Rigodon"
+ },
+ "arkan": {
+  "songs": [],
+  "albums": [],
+  "performers": [],
+  "the_tag_means_this_music": false,
+  "second_catalogue": true,
+  "asked_on": "2026-12-26",
+  "rules": 3,
+  "asked_as": "Arkan"
+ },
+ "bulgarian-folk-dance": {
+  "songs": [],
+  "albums": [],
+  "performers": [],
+  "the_tag_means_this_music": false,
+  "second_catalogue": true,
+  "asked_on": "2026-12-26",
+  "rules": 3,
+  "asked_as": "Bulgarian Folk Dance"
+ },
+ "corridinho": {
+  "songs": [],
+  "albums": [],
+  "performers": [],
+  "the_tag_means_this_music": false,
+  "second_catalogue": false,
+  "asked_on": "2026-12-26",
+  "rules": 3,
+  "asked_as": "Corridinho"
+ },
+ "discofox": {
+  "songs": [],
+  "albums": [],
+  "performers": [
+   {
+    "name": "DeeJay Chris",
+    "mbid": "e84c7195-8257-488e-bf61-0711d4707242",
+    "tagged": 1,
+    "strongest_tag": 1,
+    "strength": 0
+   },
+   {
+    "name": "Sabbotage",
+    "mbid": "e05e1466-66bd-4dab-9583-47cbce643208",
+    "tagged": 1,
+    "strongest_tag": 1,
+    "strength": 0
+   }
+  ],
+  "the_tag_means_this_music": false,
+  "second_catalogue": true,
+  "asked_on": "2026-12-26",
+  "rules": 3,
+  "asked_as": "Discofox"
+ },
+ "juego-de-man": {
+  "songs": [],
+  "albums": [],
+  "performers": [],
+  "the_tag_means_this_music": false,
+  "second_catalogue": true,
+  "asked_on": "2026-12-26",
+  "rules": 3,
+  "asked_as": "Juego de mani"
+ },
+ "kartuli": {
+  "songs": [],
+  "albums": [],
+  "performers": [],
+  "the_tag_means_this_music": false,
+  "second_catalogue": false,
+  "asked_on": "2026-12-26",
+  "rules": 3,
+  "asked_as": "Kartuli"
+ },
+ "mayim-mayim": {
+  "songs": [],
+  "albums": [],
+  "performers": [],
+  "the_tag_means_this_music": false,
+  "second_catalogue": true,
+  "asked_on": "2026-12-26",
+  "rules": 3,
+  "asked_as": "Mayim Mayim"
+ },
+ "musette": {
+  "songs": [],
+  "albums": [],
+  "performers": [
+   {
+    "name": "Adolphe Deprince",
+    "mbid": "5dfa1f3f-0aa6-4061-bf1e-57f3811d2b87",
+    "tagged": 1,
+    "strongest_tag": 1,
+    "strength": 0
+   },
+   {
+    "name": "Alain Musichini",
+    "mbid": "acee86a7-ed08-4116-993f-780b68b1238b",
+    "tagged": 1,
+    "strongest_tag": 1,
+    "strength": 0
+   },
+   {
+    "name": "Albert Huard",
+    "mbid": "4618a8f8-0853-4d3f-92eb-6c8ff930aa38",
+    "tagged": 1,
+    "strongest_tag": 1,
+    "strength": 0
+   },
+   {
+    "name": "André Astier",
+    "mbid": "dda5dd0b-497b-4ece-a613-40ab3bb72f2a",
+    "tagged": 1,
+    "strongest_tag": 1,
+    "strength": 0
+   },
+   {
+    "name": "Carine Ray",
+    "mbid": "8144511d-7a10-4e5e-9010-6a7fde3a8ed1",
+    "tagged": 1,
+    "strongest_tag": 1,
+    "strength": 0
+   },
+   {
+    "name": "Frédo Gardoni",
+    "mbid": "b72e6c3e-a2e1-430d-a034-abbb40c18267",
+    "tagged": 1,
+    "strongest_tag": 1,
+    "strength": 0
+   },
+   {
+    "name": "Gus Viseur",
+    "mbid": "d5c4d5fe-f8c0-41f5-aed5-48a3760cddbb",
+    "tagged": 1,
+    "strongest_tag": 1,
+    "strength": 0
+   },
+   {
+    "name": "Jacqueline François",
+    "mbid": "29c181c9-9069-41ec-a91d-82f50c7cd2a9",
+    "tagged": 1,
+    "strongest_tag": 2,
+    "strength": 0
+   },
+   {
+    "name": "Jane Styck",
+    "mbid": "49b03ef0-22f9-4c0d-8794-ac5c72e039c5",
+    "tagged": 1,
+    "strongest_tag": 1,
+    "strength": 0
+   },
+   {
+    "name": "Jean Vaissade",
+    "mbid": "430e07eb-23db-4874-b77f-4f09b7ac575a",
+    "tagged": 1,
+    "strongest_tag": 1,
+    "strength": 0
+   },
+   {
+    "name": "Jo Privat",
+    "mbid": "a470515d-d664-48e8-a183-663d951c07f4",
+    "tagged": 1,
+    "strongest_tag": 1,
+    "strength": 0
+   },
+   {
+    "name": "Les Frères Péguri",
+    "mbid": "4c2de148-ebda-4a12-9afd-f810f088a916",
+    "tagged": 1,
+    "strongest_tag": 1,
+    "strength": 0
+   },
+   {
+    "name": "Les Szgaboonistes",
+    "mbid": "d6ff356d-a89a-49ca-adbc-cd5b11e57090",
+    "tagged": 1,
+    "strongest_tag": 1,
+    "strength": 0
+   },
+   {
+    "name": "Louis Ferrari",
+    "mbid": "76ed0940-73a8-4d4f-9e19-729c20898830",
+    "tagged": 1,
+    "strongest_tag": 1,
+    "strength": 0
+   },
+   {
+    "name": "Loulou Legrand",
+    "mbid": "2dedeb1c-eafb-4bcc-a0b7-3378e423dc41",
+    "tagged": 1,
+    "strongest_tag": 1,
+    "strength": 0
+   }
+  ],
+  "the_tag_means_this_music": false,
+  "second_catalogue": true,
+  "asked_on": "2026-12-26",
+  "rules": 3,
+  "asked_as": "Musette"
+ },
+ "pentozali": {
+  "songs": [],
+  "albums": [],
+  "performers": [],
+  "the_tag_means_this_music": false,
+  "second_catalogue": true,
+  "asked_on": "2026-12-26",
+  "rules": 3,
+  "asked_as": "Pentozali"
+ },
+ "pontic-greek-folk-dance": {
+  "songs": [],
+  "albums": [],
+  "performers": [],
+  "the_tag_means_this_music": false,
+  "second_catalogue": true,
+  "asked_on": "2026-12-26",
+  "rules": 3,
+  "asked_as": "Pontic Greek Folk Dance"
+ },
+ "syrtos": {
+  "songs": [
+   {
+    "title": "Barbayianakis",
+    "performers": [
+     "Haris Alexiou"
+    ],
+    "year": null,
+    "articles": 2,
+    "genres": 1,
+    "wikidata": "Q28136407",
+    "witnesses": [],
+    "strength": 1,
+    "two_sources": false
+   },
+   {
+    "title": "Ti mou stelneis grammata",
+    "performers": [],
+    "year": null,
+    "articles": 1,
+    "genres": 1,
+    "wikidata": "Q30324064",
+    "witnesses": [],
+    "strength": 1,
+    "two_sources": false
+   }
+  ],
+  "albums": [],
+  "performers": [],
+  "the_tag_means_this_music": false,
+  "second_catalogue": true,
+  "asked_on": "2026-12-26",
+  "rules": 3,
+  "asked_as": "Syrtos"
  },
  "_about": "For each dance whose music carries its name: songs and albums that Wikidata files under the style, and performers that MusicBrainz users tagged with it. strength 2 (two_sources): two witnesses, named under witnesses: the work's performer is tagged with the style in MusicBrainz too (not by a stray tag), or the work's own title names the style. Only these are looked up and offered. strength 1: one catalogue, and the style is the work's only genre. strength 0: one genre of several. A performer: 2 made a work held through the tag; 1 carries a tag that two works show to mean this music; 0 the tag is not shown to mean this music, offered to nobody. Made by rule; nobody listened."
 }

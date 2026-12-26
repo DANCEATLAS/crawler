@@ -1,0 +1,131 @@
+{
+ "slug": "pachanga",
+ "version": 4,
+ "fingerprint": "2225f2c52c66672b",
+ "asked_at": "2026-12-26T17:42:48Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Pachanga",
+   "kind": "encyclopedia",
+   "chars": 7982
+  },
+  {
+   "url": "https://es.wikipedia.org/wiki/Pachanga_(música)",
+   "kind": "encyclopedia",
+   "chars": 1786
+  },
+  {
+   "url": "https://fr.wikipedia.org/wiki/Pachanga",
+   "kind": "encyclopedia",
+   "chars": 2137
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Pachanga_(Genre)",
+   "kind": "encyclopedia",
+   "chars": 1292
+  },
+  {
+   "url": "https://it.wikipedia.org/wiki/Pachanga",
+   "kind": "encyclopedia",
+   "chars": 1775
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of this dance with its year changed",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "Pachanga originated in Cuba in the 1950s.",
+   "stands_on": "https://en.wikipedia.org/wiki/Pachanga",
+   "said_too": [],
+   "said_otherwise": [
+    {
+     "source": "https://fr.wikipedia.org/wiki/Pachanga",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "La pachanga est un genre musical, un mélange de merengue et de conga (merenconga), créé au début des années 1960 à Cuba"
+    }
+   ]
+  },
+  {
+   "text": "A basic pachanga step consists of a bending and straightening of the knees.",
+   "stands_on": "https://en.wikipedia.org/wiki/Pachanga",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The Bronx's Caravana Club is commonly thought of as the home of Pachanga.",
+   "stands_on": "https://en.wikipedia.org/wiki/Pachanga",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "La pachanga is a mixture of son montuno and merengue.",
+   "stands_on": "https://es.wikipedia.org/wiki/Pachanga_(música)",
+   "said_too": [],
+   "said_otherwise": [
+    {
+     "source": "https://fr.wikipedia.org/wiki/Pachanga",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "La pachanga est un genre musical, un mélange de merengue et de conga (merenconga)"
+    },
+    {
+     "source": "https://de.wikipedia.org/wiki/Pachanga_(Genre)",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Wie der Name „Merenconga“ andeutet, handelt es sich musikalisch um eine Mischung aus Conga und Merengue."
+    }
+   ]
+  },
+  {
+   "text": "The shift in weight from one foot to the other gives the illusion of gliding, similar to a moonwalk.",
+   "stands_on": "https://en.wikipedia.org/wiki/Pachanga",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Pachanga dance today is mainly seen incorporated into salsa shines or footwork.",
+   "stands_on": "https://en.wikipedia.org/wiki/Pachanga",
+   "said_too": [],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 6,
+  "names_nothing": 0,
+  "from_its_own_source": 1,
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 6,
+  "same": 0,
+  "otherwise": 3,
+  "part": 1,
+  "no": 0,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [
+  {
+   "statement": 0,
+   "source": "https://es.wikipedia.org/wiki/Pachanga_(música)",
+   "quote": "El uso del término para referirse a este género musical comenzó en Cuba en 1959.",
+   "why": "part"
+  }
+ ],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 0,
+  "hal": 0,
+  "eric": 0
+ }
+}

@@ -5,9 +5,9 @@
  "on_the_starting_line": false,
  "what_this_is": "the music card of this dance; music_cards.json says what a card is, what would fill each missing point, and what is never done",
  "points": {
-  "held": 2,
+  "held": 1,
   "one_witness": 13,
-  "missing": 14
+  "missing": 15
  },
  "a_first_piece_could_be_asked_for": false,
  "the_music": {
@@ -39,15 +39,14 @@
  },
  "time": {
   "tempo": {
-   "state": "held",
-   "value": "its music runs at 110-130",
+   "state": "one witness",
+   "value": "its music runs at about 137 beats a minute (or half, or double)",
    "witnesses": [
-    "the dance's research",
     "a measure of Hitchin’ a Ride, Vanity Fare"
    ],
    "beats_a_minute": [
-    110,
-    130
+    126,
+    148
    ],
    "measured": [
     136.9
@@ -217,13 +216,7 @@
  },
  "judgement": {
   "by_measure": {
-   "state": "one witness",
-   "value": [
-    "its tempo lies in the span the style holds"
-   ],
-   "witnesses": [
-    "what this card holds twice"
-   ]
+   "state": "missing"
   },
   "by_those_who_know": {
    "state": "missing"
@@ -236,5 +229,5 @@
   "the_tradition_is_named": "United States, North America",
   "inscribed_by_unesco": null
  },
- "updated": "2026-12-11"
+ "updated": "2026-12-26"
 }

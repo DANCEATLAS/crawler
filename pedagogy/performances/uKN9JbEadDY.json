@@ -1,0 +1,72 @@
+{
+ "youtube_id": "uKN9JbEadDY",
+ "slug": "phulpati-dance",
+ "dance": "Phulpati Dance",
+ "kind": "performance",
+ "analysed_at": "2026-12-26T17:08:43Z",
+ "url": "https://www.youtube.com/watch?v=uKN9JbEadDY",
+ "identity_card": false,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 300,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "observation": {
+  "setting": "Outdoor public fair ground or festival with spectator seating and a ferris wheel in the background",
+  "dancers": "Multiple groups performance: first line of mixed men and women, followed by groups of women/girls dancing in a line and circular open space",
+  "formation_and_space": "Straight line formation advancing forward slowly, transitioning to an open circle/scattered formation in later segments",
+  "posture": "Upright torso with gentle knee bends and relaxed posture",
+  "footwork": "Rhythmic side-to-side stepping, synchronized heel touches, forward steps, and gentle low knee lifts",
+  "arms_and_hands": "Arms reaching forward, palms together in greeting motion (Namaste gesture), side arm extensions, and gesturing with small handheld leafy branches or plates",
+  "hips_and_torso": "Natural fluid motion with gentle waist twists and body sways",
+  "partnering": "None, individual movement within a group structure",
+  "levels_jumps_turns": "Low level squats down to the knees, low jumps/hops, and full body turns on the spot",
+  "costume_and_props": "Traditional regional attire: women in dark skirts with bright sashes/shawls and headwear, men in dark coats and hats; leafy branches used as props",
+  "cannot_infer": "Exact foot placement obscured by distance and ground perspective; precise weight shifts cannot be determined from wide shots",
+  "music_heard": {
+   "instruments": [
+    "flute",
+    "percussion",
+    "drums"
+   ],
+   "vocals": "solo",
+   "tempo_feel": "moderate",
+   "meter_feel": "duple"
+  },
+  "signature_moments": [
+   {
+    "start_s": 0,
+    "end_s": 10,
+    "what": "Mixed group in a line performing side-stepping footwork while holding hands or arm-in-arm"
+   },
+   {
+    "start_s": 100,
+    "end_s": 108,
+    "what": "Dancers bringing palms together in front of chest in a Namaste gesture while stepping rhythmatically"
+   },
+   {
+    "start_s": 138,
+    "end_s": 143,
+    "what": "Dancers dropping into a low squat on the beat before rising back up"
+   }
+  ]
+ },
+ "verification": "model_candidate",
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-26T17:18:59Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "A group folk dance performed by women and men in a festival",
+    "why": "The video depicts a regional folk dance in a festival setting, consistent with the communal and celebratory nature of the Phulpati dance tradition.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
+}

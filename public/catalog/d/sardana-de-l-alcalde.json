@@ -207,7 +207,7 @@
  },
  "readiness": {
   "standard": "AR-2",
-  "have": 5,
+  "have": 9,
   "of": 15,
   "missing": [
    {
@@ -215,24 +215,8 @@
     "label": "the steps with their counts"
    },
    {
-    "key": "posture",
-    "label": "posture"
-   },
-   {
-    "key": "arms",
-    "label": "arms and hands"
-   },
-   {
     "key": "signature_moves",
     "label": "two or more signature moves"
-   },
-   {
-    "key": "rhythm",
-    "label": "tempo, meter or the teacher's count"
-   },
-   {
-    "key": "sound",
-    "label": "the instruments and what the music sounds like"
    },
    {
     "key": "lesson_plan",
@@ -251,8 +235,58 @@
     "label": "a licensed picture or licensed footage"
    }
   ],
+  "via": {
+   "posture": "performance",
+   "arms": "performance",
+   "rhythm": "performance",
+   "sound": "performance"
+  },
   "ritual_context": true
  },
+ "performances": [
+  {
+   "youtube_id": "1ogeOs9whnU",
+   "url": "https://www.youtube.com/watch?v=1ogeOs9whnU",
+   "analysed_on": "2026-12-26",
+   "observation": {
+    "setting": "A large, open-air town square at night, surrounded by buildings with balconies, during a public festival or celebration.",
+    "dancers": "A large group of men and women of various ages, dancing in a large circle.",
+    "formation_and_space": "A large, single circle formation, with dancers holding hands and moving in a counter-clockwise direction.",
+    "posture": "Upright torso, relaxed knees, and weight distributed evenly on the feet.",
+    "footwork": "A rhythmic, repetitive stepping pattern involving small, precise steps on the beat. The exact footwork is difficult to see due to the distance and camera angle.",
+    "arms_and_hands": "Dancers hold hands at shoulder height, with arms slightly bent and moving in a rhythmic, swaying motion.",
+    "hips_and_torso": "The torso remains relatively still, with minimal hip movement.",
+    "partnering": "No individual partnering; the dancers are connected as a group through their held hands.",
+    "levels_jumps_turns": "The dance is performed at a single level, with no jumps, squats, or complex turns visible.",
+    "costume_and_props": "Dancers are wearing casual, everyday clothing, such as dresses, skirts, trousers, and shirts. No specific props are used.",
+    "cannot_infer": "The exact footwork and weight transfer are difficult to determine due to the distance and camera angle.",
+    "music_heard": {
+     "instruments": [
+      "flute",
+      "clarinet",
+      "trumpet",
+      "trombone",
+      "double bass"
+     ],
+     "vocals": "none",
+     "tempo_feel": "moderate",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 0,
+      "end_s": 10,
+      "what": "The entire group moves in a synchronized, rhythmic, counter-clockwise circle, holding hands at shoulder height."
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
@@ -262,6 +296,6 @@
   "polished": false,
   "file": "episodes/sardana-de-l-alcalde.json"
  },
- "fingerprint": "2f2acb1889451a28",
+ "fingerprint": "7c190bf2039c4734",
  "updated": "2026-12-26"
 }

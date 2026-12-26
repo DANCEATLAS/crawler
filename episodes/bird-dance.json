@@ -1,0 +1,362 @@
+{
+ "slug": "bird-dance",
+ "name": "Bird Dance",
+ "pack_version": "e2",
+ "built_at": "2026-12-26T17:37:13Z",
+ "researched_at": "2026-12-26T16:13:59Z",
+ "qc_score": 9.7,
+ "status": "withheld-chapters",
+ "release_status": "not_validated",
+ "sacred": true,
+ "chapters_note": "withheld: sacred or restricted dance — Episode 1 only",
+ "formula": {
+  "episode_1": [
+   "hook",
+   "where",
+   "occasion",
+   "watch",
+   "music",
+   "costume",
+   "people",
+   "family",
+   "first_step",
+   "close"
+  ],
+  "chapter": [
+   "welcome",
+   "body",
+   "count",
+   "step_a",
+   "step_b",
+   "combine",
+   "mistakes",
+   "music_run",
+   "close"
+  ]
+ },
+ "voice": {
+  "narrator": {
+   "role": "narrator",
+   "name": "The Atlas narrator",
+   "voice": "warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly",
+   "rule": "The narrator only says what the profile says. Every sentence can be traced to a section, a claim or the music/movement DNA.",
+   "identity": "one narrator for the whole atlas: the same face and animation everywhere; a native-speaker voice of the same character per language (studio-grade); the viewer chooses the language",
+   "wardrobe": "in each episode the narrator wears the traditional apparel associated with the dance, reconstructed with meticulous care from the profile's costume notes and the licensed images — genuine and respectful, never a caricature; sacred, ceremonial or restricted attire is never worn (the narrator stays in neutral dress with a respectful nod in colour and fabric); the pack's visual_brief.wardrobe says which",
+   "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
+  },
+  "instructor": null,
+  "pronunciation": [
+   "Bird Dance",
+   "Cocopa Bird Dance",
+   "Mohave Bird Dance"
+  ]
+ },
+ "episode_1": {
+  "title": "Meet Bird Dance",
+  "scenes": [
+   {
+    "code": "hook",
+    "title": "Cold open",
+    "duration_s": 35,
+    "narration": [
+     "The All-Night Migration",
+     "This is Bird Dance. Traditional."
+    ],
+    "on_screen": [
+     "Hero video, first 10 seconds (KZOHfMIHth0)",
+     "Title card: Bird Dance · USA · Traditional"
+    ],
+    "music": "theme (30 s)"
+   },
+   {
+    "code": "where",
+    "title": "Where and when",
+    "duration_s": 70,
+    "narration": [
+     "The Bird Dance is rooted in the ancestral traditions of the Yuman-speaking peoples, including the Cocopa and Mohave.",
+     "The songs are often described as being in an 'old language' and are sometimes believed to be received through dreams or inherited through family lineages.",
+     "Historically, the Cocopa songs were learned through a formal apprenticeship where a 'helper' would study under a lead singer."
+    ],
+    "on_screen": [
+     "Map: USA · North America",
+     "Image 1 with attribution"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "occasion",
+    "title": "When it is danced",
+    "duration_s": 60,
+    "narration": [
+     "The Bird Dance can be held before or during social events.",
+     "It serves as a communal performance that links the present community to its past through the use of 'old language' lyrics and inherited song cycles.",
+     "It is a marathon performance, lasting from dusk until dawn.",
+     "Today it is a living tradition."
+    ],
+    "on_screen": [
+     "Footage — MISSING (use images)"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "watch",
+    "title": "Watch it",
+    "duration_s": 75,
+    "narration": [
+     "The dance is performed by young women, typically one to five at a time, who stand in a row facing the singers.",
+     "The fundamental movement consists of the row moving backward and forward over a distance of approximately 15 feet.",
+     "This movement is rhythmic and coordinated with the pulse of the gourd rattles held by the singers.",
+     "Watch for Back-and-forth row."
+    ],
+    "on_screen": [
+     "Hero video full screen, 30–45 s (KZOHfMIHth0)",
+     "Captions name each signature move as it appears",
+     "Formation: Dancers stand in a row facing the singers."
+    ],
+    "music": "diegetic (the video's own sound), underscore under narration"
+   },
+   {
+    "code": "music",
+    "title": "Listen",
+    "duration_s": 70,
+    "narration": [
+     "The primary musical accompaniment is the gourd rattle, played by the lead singer and his helpers.",
+     "The songs follow a strict nocturnal sequence, with specific melodies designated for before and after midnight.",
+     "Listen for the Gourd rattle.",
+     "The pulse is 5-8.",
+     "The sound is dominated by the sharp, rhythmic pulse of multiple gourd rattles accompanying a lead male vocalist and his helpers. The songs often start quietly in the early night, building in intensity and volume toward dawn, featuring melodies that may consist of ascending and descending minor thirds."
+    ],
+    "on_screen": [
+     "Instrument names on screen as each is mentioned",
+     "Verified recording — MISSING",
+     "Waveform or rhythm-pattern graphic: Rattle approximately in eighth notes with frequent syncopation."
+    ],
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "tempo"
+    ]
+   },
+   {
+    "code": "costume",
+    "title": "The costume and the setting",
+    "duration_s": 60,
+    "narration": [
+     "The dance is a nocturnal event, traditionally held in a village setting.",
+     "While specific ceremonial costumes are not detailed in the primary source, the dancers are described as young women performing in a row.",
+     "The singers are seated during the performance."
+    ],
+    "on_screen": [
+     "Image gallery: 4 licensed images with attribution",
+     "Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "people",
+    "title": "The people",
+    "duration_s": 60,
+    "narration": [
+     "Numa’wasoa’t is recorded as a lead singer who learned the Cocopa Bird Dance songs as a helper.",
+     "Leonard Cleveland is noted as an educated Mohave who recorded Bird Dance songs for researchers.",
+     "The Cocopa variant involves songs learned through apprenticeship and inherited lineages, while the Mohave Bird Dance songs are considered common property known to the whole tribe.",
+     "The dance belongs to the Yuman cultural complex."
+    ],
+    "on_screen": [
+     "Names on screen as they are spoken",
+     "Variant names as a small list"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "family",
+    "title": "Family tree",
+    "duration_s": 40,
+    "narration": [],
+    "on_screen": [
+     "Connections — MISSING"
+    ],
+    "music": "underscore",
+    "needs": [
+     "connections"
+    ]
+   },
+   {
+    "code": "first_step",
+    "title": "A respectful note",
+    "duration_s": 30,
+    "narration": [
+     "While the songs are in an 'old language' and some are inherited through dreams, the source does not explicitly label the dance as a restricted sacred rite."
+    ],
+    "on_screen": [
+     "Calm wide shot, no demonstration"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "close",
+    "title": "Until next time",
+    "duration_s": 25,
+    "narration": [
+     "Follow the Cocopa singers and dancers through a marathon nocturnal ritual where ancient songs guide a rhythmic journey that only ends with the sunrise.",
+     "Sources: 7 references are listed with the profile."
+    ],
+    "on_screen": [
+     "Credits: sources, image and footage licences, music provenance"
+    ],
+    "music": "theme (20 s)"
+   }
+  ],
+  "runtime_s": 525
+ },
+ "chapters": [],
+ "music_brief": {
+  "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
+  "rights_status": "not_assessed",
+  "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
+  "tempo_bpm": null,
+  "meter": "5-8",
+  "rhythm_pattern": "Rattle approximately in eighth notes with frequent syncopation.",
+  "instruments": [
+   "Gourd rattle"
+  ],
+  "vocal_style": "Begun softly and gradually increasing in volume; lyrics in 'old language'.",
+  "musical_form": "Regular sequence of songs throughout the night; repeated portions sung four times.",
+  "mood": [
+   "nocturnal",
+   "rhythmic",
+   "evolving",
+   "traditional"
+  ],
+  "sound_description": "The sound is dominated by the sharp, rhythmic pulse of multiple gourd rattles accompanying a lead male vocalist and his helpers. The songs often start quietly in the early night, building in intensity and volume toward dawn, featuring melodies that may consist of ascending and descending minor thirds.",
+  "listen_before_composing": [],
+  "prompt": "Original instrumental composition in the musical world of Bird Dance (USA). Meter 5-8. Rhythm pattern: Rattle approximately in eighth notes with frequent syncopation.. Instruments: Gourd rattle. Vocal style: Begun softly and gradually increasing in volume; lyrics in 'old language'.. Form: Regular sequence of songs throughout the night; repeated portions sung four times.. Mood: nocturnal, rhythmic, evolving, traditional. It should sound like this: The sound is dominated by the sharp, rhythmic pulse of multiple gourd rattles accompanying a lead male vocalist and his helpers. The songs often start quietly in the early night, building in intensity and volume toward dawn, featuring melodies that may consist of ascending and descending minor thirds. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "tracks": [
+   {
+    "id": "theme",
+    "use": "cold open and closing",
+    "length_s": 30
+   },
+   {
+    "id": "underscore",
+    "use": "narration bed, low dynamics",
+    "length_s": 180
+   },
+   {
+    "id": "lesson_slow",
+    "use": "chapters: step practice",
+    "length_s": 240,
+    "tempo_bpm": null
+   },
+   {
+    "id": "lesson_full",
+    "use": "chapters: dance it to the music",
+    "length_s": 240,
+    "tempo_bpm": null
+   }
+  ],
+  "rules": [
+   "Original composition only — no sampling, no melody of any existing recording, no lyrics from any song.",
+   "Traditional public-domain tunes may be used only when the profile names them and a public-domain source is on file; otherwise compose new material in the idiom.",
+   "Keep the proportions true: the meter, the tempo range and the instrument roles the sources describe.",
+   "Label every generated track with the tool, the date and this brief, so provenance is always clear."
+  ]
+ },
+ "visual_brief": {
+  "hero_video": {
+   "youtube_id": "KZOHfMIHth0",
+   "checked_by_vision_model": true,
+   "title": "MM - Incredible Bird Dancing to an awesome song"
+  },
+  "wardrobe": {
+   "policy": "neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred",
+   "dress_the_narrator": false,
+   "restricted_attire": true,
+   "from_sources": "The dance is a nocturnal event, traditionally held in a village setting. While specific ceremonial costumes are not detailed in the primary source, the dancers are described as young women performing in a row. The singers are seated during the performance.",
+   "reference_images": [
+    "https://commons.wikimedia.org/wiki/File%3AMartha_Graham_Bertram_Ross_1961.jpg",
+    "https://commons.wikimedia.org/wiki/File%3AIsadora_Duncan_1903.jpg",
+    "https://commons.wikimedia.org/wiki/File%3ALaban_and_pupils.jpg"
+   ],
+   "care": [
+    "every element traceable to the costume notes or a licensed image; nothing added for effect",
+    "no caricature, no exaggeration, no mixing of regions or eras",
+    "a culture bearer reviews the wardrobe before production; the review is recorded in the pack",
+    "credits name the tradition and the sources of the reconstruction"
+   ]
+  },
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Martha_Graham_Bertram_Ross_1961.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Martha_Graham_Bertram_Ross_1961.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "attribution": "Carl Van Vechten / Wikimedia Commons / Public domain",
+    "license": "Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AMartha_Graham_Bertram_Ross_1961.jpg",
+    "description": "Martha Graham mit Bertram Ross in Visionary recital, aufgenommen von Carl van Vechten am 27. Juni 1961."
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Isadora_Duncan_1903.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Isadora_Duncan_1903.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "attribution": "Raymond Duncan / Wikimedia Commons / Public domain",
+    "license": "Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AIsadora_Duncan_1903.jpg",
+    "description": "Isadora Duncan at Theatre of Dionysus, Athens"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/8d/Laban_and_pupils.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/8/8d/Laban_and_pupils.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "attribution": "AnonymousUnknown author / Wikimedia Commons / Public domain",
+    "license": "Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ALaban_and_pupils.jpg",
+    "description": "Rudolf von Laban (1879-1958) in the centre of his pupils."
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Alvin_Ailey_-_Revelations.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Alvin_Ailey_-_Revelations.jpg/1280px-Alvin_Ailey_-_Revelations.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Knight Foundation / Wikimedia Commons / CC BY-SA 2.0",
+    "license": "CC BY-SA 2.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AAlvin_Ailey_-_Revelations.jpg",
+    "description": "Alvin Ailey American Dance Theatre performs legendary Alvin Ailey's Revelations in Miami's Adrienne Arsht Center for the Performing Arts."
+   }
+  ],
+  "footage": [],
+  "motifs": [
+   "Gourd rattles",
+   "A 15-foot path worn into the ground",
+   "The transition from firelight to dawn",
+   "A row of dancers moving in unison"
+  ],
+  "costume_notes": "The dance is a nocturnal event, traditionally held in a village setting. While specific ceremonial costumes are not detailed in the primary source, the dancers are described as young women performing in a row. The singers are seated during the performance.",
+  "setting_notes": "The Bird Dance can be held before or during social events. It serves as a communal performance that links the present community to its past through the use of 'old language' lyrics and inherited song cycles. It is a marathon performance, lasting from dusk until dawn.",
+  "map": {
+   "country": "USA",
+   "region": "North America",
+   "coords": null
+  },
+  "generation_rules": [
+   "Generated imagery reconstructs costume and setting ONLY from the costume notes above and the licensed images; it is labelled 'reconstruction' on screen.",
+   "No likeness of a real, named person. No sacred objects or ceremonies beyond what the sources describe.",
+   "Licensed images and footage are shown with their attribution and licence text."
+  ]
+ },
+ "teaching_formula": null,
+ "gaps": [
+  "tempo (bpm)",
+  "a verified recording to listen to",
+  "licensed reference footage",
+  "two or more connections"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Modern_dance",
+  "https://www.wikidata.org/wiki/Q850130",
+  "https://de.wikipedia.org/wiki/Modern_Dance",
+  "https://es.wikipedia.org/wiki/Danza_moderna",
+  "https://fr.wikipedia.org/wiki/Danse_moderne",
+  "https://pt.wikipedia.org/wiki/Dança_moderna",
+  "https://archive.org/details/yumanyaquimusic00dens"
+ ],
+ "claims_verified": 6,
+ "claims": 6,
+ "polished": false,
+ "input_fingerprint": "bb81503b4301e7877116587ce6db8b14ecdbcd08c6b6aaa79e4494b3031a2570",
+ "hero_checked": "pass"
+}

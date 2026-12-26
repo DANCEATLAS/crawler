@@ -2,7 +2,7 @@
  "slug": "zwiefacher",
  "name": "Zwiefacher",
  "pack_version": "e2",
- "built_at": "2026-12-26T07:57:21Z",
+ "built_at": "2026-12-26T17:37:14Z",
  "researched_at": "2026-12-24T17:49:46Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -79,7 +79,7 @@
     "narration": [],
     "on_screen": [
      "Map: Germany · Europe",
-     "Image — MISSING"
+     "Image 1 with attribution"
     ],
     "music": "underscore",
     "needs": [
@@ -144,13 +144,12 @@
     "duration_s": 60,
     "narration": [],
     "on_screen": [
-     "Images — MISSING",
+     "Image gallery: 3 licensed images with attribution",
      "Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'"
     ],
     "music": "underscore",
     "needs": [
-     "costume_and_setting",
-     "images"
+     "costume_and_setting"
     ]
    },
    {
@@ -707,7 +706,11 @@
    "dress_the_narrator": false,
    "restricted_attire": false,
    "from_sources": null,
-   "reference_images": [],
+   "reference_images": [
+    "https://www.flickr.com/photos/26445715@N00/14283253482",
+    "https://www.flickr.com/photos/26445715@N00/14305457443",
+    "https://www.flickr.com/photos/26445715@N00/14098613729"
+   ],
    "care": [
     "every element traceable to the costume notes or a licensed image; nothing added for effect",
     "no caricature, no exaggeration, no mixing of regions or eras",
@@ -715,7 +718,32 @@
     "credits name the tradition and the sources of the reconstruction"
    ]
   },
-  "images": [],
+  "images": [
+   {
+    "url": "https://live.staticflickr.com/3779/14283253482_719cd75f1c_b.jpg",
+    "thumb": "https://live.staticflickr.com/3779/14283253482_719cd75f1c_b.jpg",
+    "attribution": "\"Chippenham Folk Festival 2014 - Zwiefacher workshop with Seth Tepfer\" by muffinn is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. Source: https://www.flickr.com/photos/26445715@N00/14283253482",
+    "license": "CC BY 2.0",
+    "source_page": "https://www.flickr.com/photos/26445715@N00/14283253482",
+    "description": ""
+   },
+   {
+    "url": "https://live.staticflickr.com/3686/14305457443_fce8b9f10e_b.jpg",
+    "thumb": "https://live.staticflickr.com/3686/14305457443_fce8b9f10e_b.jpg",
+    "attribution": "\"Chippenham Folk Festival 2014 - Zwiefacher workshop with Seth Tepfer\" by muffinn is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. Source: https://www.flickr.com/photos/26445715@N00/14305457443",
+    "license": "CC BY 2.0",
+    "source_page": "https://www.flickr.com/photos/26445715@N00/14305457443",
+    "description": ""
+   },
+   {
+    "url": "https://live.staticflickr.com/3731/14098613729_e2ab877010_b.jpg",
+    "thumb": "https://live.staticflickr.com/3731/14098613729_e2ab877010_b.jpg",
+    "attribution": "\"Chippenham Folk Festival 2014 - Zwiefacher workshop with Seth Tepfer\" by muffinn is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. Source: https://www.flickr.com/photos/26445715@N00/14098613729",
+    "license": "CC BY 2.0",
+    "source_page": "https://www.flickr.com/photos/26445715@N00/14098613729",
+    "description": ""
+   }
+  ],
   "footage": [],
   "motifs": [
    "Couples spinning continuously on tavern dance floors",
@@ -746,7 +774,6 @@
  "gaps": [
   "tempo (bpm)",
   "a verified recording to listen to",
-  "licensed images (3 needed)",
   "licensed reference footage",
   "the origins & history section",
   "the occasions & meaning section",
@@ -766,6 +793,6 @@
  "claims_verified": 7,
  "claims": 7,
  "polished": false,
- "input_fingerprint": "3fdd5c50b06a9416756fc3cb28499dee03da33d4caec467ca61f3053aa406422",
+ "input_fingerprint": "fbacfae4476cd7240872bacf2c6d06da6d635ec2745063c62b9408da52e33861",
  "hero_checked": "pass"
 }

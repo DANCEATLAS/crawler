@@ -163,5 +163,137 @@
   ],
   "distinctive_method": "Combining narrative context of courtship with structured categorization of the three basic steps and eight figures"
  },
- "attempts": 1
+ "attempts": 1,
+ "steps_study": {
+  "version": 3,
+  "asked_at": "2026-12-26T17:01:28Z",
+  "window": {
+   "start_s": 68,
+   "end_s": 548,
+   "resolution": "low"
+  },
+  "human_verified": false,
+  "readings": [
+   {
+    "teaches_steps": true,
+    "counts_aloud": false,
+    "counting": "",
+    "steps": [
+     {
+      "t": "1:30",
+      "name": "El caminado",
+      "counts": "",
+      "feet": "point then heel to the front, place, left point then heel, place",
+      "body": "hands on waist or holding skirt out"
+     },
+     {
+      "t": "2:11",
+      "name": "El bambuqueo",
+      "counts": "",
+      "feet": "right leg to the right side, left leg in front of right leg with slight flexion, then left leg to the left, right leg flexing, and jump from side to side",
+      "body": "hands on waist or holding skirt out"
+     },
+     {
+      "t": "3:07",
+      "name": "Tres cuartos",
+      "counts": "",
+      "feet": "right leg to the right side, flexing left leg, advancing two steps forward; flex right leg extending left leg and advancing two steps forward",
+      "body": "hands on waist or holding skirt out"
+     }
+    ],
+    "pattern": "The dance consists of three basic steps (El caminado, El bambuqueo, Tres cuartos) and eight figures (Invitación, Ochos, Coqueteos, Arrodillada, Levantada del pie, Arrastrada del ala, El secreto, Salida final) which combine into a courtship narrative.",
+    "cannot_tell": "exact counting per step as numbers were not spoken aloud",
+    "model": "gemini-3.5-flash-lite"
+   },
+   {
+    "teaches_steps": true,
+    "counts_aloud": false,
+    "counting": "",
+    "steps": [
+     {
+      "t": "1:31",
+      "name": "El Caminado",
+      "counts": "",
+      "feet": "The dancer extends one leg forward, touching the floor with the toe, then the heel, and then returns the foot to the starting position. This is repeated with the other foot.",
+      "body": "The dancer keeps their hands on their waist, and the skirt is held out to the sides."
+     },
+     {
+      "t": "2:12",
+      "name": "El Bambuqueo",
+      "counts": "",
+      "feet": "The dancer steps to the side with one foot, then brings the other foot in front of the first, with a slight knee bend. This is repeated on the other side, with a small jump from one side to the other.",
+      "body": "The dancer keeps their hands on their waist, and the skirt is held out to the sides."
+     },
+     {
+      "t": "3:08",
+      "name": "Tres Cuartos",
+      "counts": "",
+      "feet": "The dancer extends one leg to the side, bending the other knee, and then takes two steps forward. This is repeated with the other leg.",
+      "body": "The dancer keeps their hands on their waist, and the skirt is held out to the sides."
+     },
+     {
+      "t": "4:21",
+      "name": "Invitación",
+      "counts": "",
+      "feet": "The dancers walk forward together, with the man leading the woman in a turn.",
+      "body": "The man holds his hat in one hand and extends his other hand to the woman, who holds her skirt out to the sides."
+     },
+     {
+      "t": "4:40",
+      "name": "Ochos",
+      "counts": "",
+      "feet": "The dancers walk in a figure-eight pattern, crossing each other in the center.",
+      "body": "The man holds his hat in one hand, and the woman holds her skirt out to the sides."
+     },
+     {
+      "t": "4:54",
+      "name": "Coqueteos",
+      "counts": "",
+      "feet": "The woman takes the man's hat and dances around him, then returns it to him.",
+      "body": "The woman holds the man's hat, and the man keeps his hands on his waist."
+     },
+     {
+      "t": "5:12",
+      "name": "Arrodillada",
+      "counts": "",
+      "feet": "The man kneels, and the woman dances around him.",
+      "body": "The man holds one end of a red handkerchief, and the woman holds the other end while dancing around him."
+     },
+     {
+      "t": "5:42",
+      "name": "Levantada del pie",
+      "counts": "",
+      "feet": "The dancers walk forward, then lift their feet alternately, keeping the toes pointed downward.",
+      "body": "The dancers hold each other's hands, and the woman holds her skirt out to the sides."
+     },
+     {
+      "t": "6:03",
+      "name": "Arrastrada del ala",
+      "counts": "",
+      "feet": "The woman places the man's hat on the floor and dances around it, using her foot to drag the brim of the hat.",
+      "body": "The woman holds her skirt out to the sides, and the man holds a red handkerchief."
+     },
+     {
+      "t": "6:33",
+      "name": "El Secreto",
+      "counts": "",
+      "feet": "The dancers walk forward together, covering their faces with the man's hat.",
+      "body": "The woman holds the man's hat, and the man whispers in her ear."
+     },
+     {
+      "t": "6:59",
+      "name": "Salida Final",
+      "counts": "",
+      "feet": "The dancers walk forward together, with the man holding the woman by the waist.",
+      "body": "The man holds the woman by the waist, and the woman holds her skirt out to the sides."
+     }
+    ],
+    "pattern": "The dance consists of a series of steps that are performed in a specific order, with each step being repeated several times.",
+    "cannot_tell": "The speed of the dance and the specific counts for each step are not explicitly stated.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "status": "no_counts",
+  "likeness": 0.0
+ }
 }

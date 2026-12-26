@@ -1,0 +1,97 @@
+{
+ "slug": "seungmu",
+ "version": 4,
+ "fingerprint": "d0ca5cc541f885e8",
+ "asked_at": "2026-12-26T17:50:12Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Seungmu",
+   "kind": "encyclopedia",
+   "chars": 6721
+  },
+  {
+   "url": "https://es.wikipedia.org/wiki/Seungmu",
+   "kind": "encyclopedia",
+   "chars": 1243
+  },
+  {
+   "url": "https://hal.campus-aar.fr/medihal-01357817v1",
+   "kind": "study",
+   "chars": 950,
+   "index": "hal",
+   "title": "A la découverte de la danse traditionnelle coréenne."
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of this dance with its year changed",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "Seungmu is a Korean dance performed by Buddhist monks, designated as South Korea's important intangible cultural asset number 27 in 1969.",
+   "stands_on": "https://en.wikipedia.org/wiki/Seungmu",
+   "said_too": [],
+   "said_otherwise": [
+    {
+     "source": "https://es.wikipedia.org/wiki/Seungmu",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Es el baile más famoso de las danzas coreanas y fue registrado por sus importantes propiedades culturales intangibles en 1967."
+    }
+   ]
+  },
+  {
+   "text": "The dance was refashioned into stage art in 1936 by Han Sŏngjun.",
+   "stands_on": "https://en.wikipedia.org/wiki/Seungmu",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The dance integrates eight rhythmic cycles: yeombul, dodeuri, taryeong, jajin taryeong, gutgeori, dwit gutgeori, gujeong nori, and saesanjo.",
+   "stands_on": "https://en.wikipedia.org/wiki/Seungmu",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The dancer wears a robe (jangsam) with long sleeves and a white hood (gokkal).",
+   "stands_on": "https://en.wikipedia.org/wiki/Seungmu",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The dance is considered a living tradition preserved by Human Cultural Treasures.",
+   "stands_on": "https://en.wikipedia.org/wiki/Seungmu",
+   "said_too": [],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 3,
+  "names_nothing": 0,
+  "from_its_own_source": 1,
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 3,
+  "same": 0,
+  "otherwise": 1,
+  "part": 0,
+  "no": 0,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 0,
+  "hal": 1,
+  "eric": 0
+ }
+}

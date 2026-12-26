@@ -1,61 +1,36 @@
 {
   "candidate_material": {
-    "adaptations": {
-      "derived": true,
-      "withheld": "the sources do not describe the footwork: no version for older people or for children is derived"
-    },
-    "interaction_profile": {
-      "feedback_rules": [],
-      "learning_units": [],
-      "prerequisites": [],
-      "social_formats": []
-    },
-    "movement_profile": {
-      "arms_and_hands": "not described in sources",
-      "difficulty": "intermediate",
-      "footwork": "not described in sources",
-      "formation_and_space": "not described in sources",
-      "hips_and_torso": "not described in sources",
-      "levels_and_jumps": "not described in sources",
-      "partnering": "not described in sources",
-      "posture": "not described in sources",
-      "signature_moves": [],
-      "tempo_feel": "not described in sources",
-      "what_to_avoid": "not described in sources"
-    },
+    "interaction_profile": {},
+    "movement_profile": {},
     "music_profile": {
       "instruments": [
-        "Drums",
-        "Vocalists"
+        "royal drums",
+        "engalabi",
+        "ennanga",
+        "entongoli",
+        "madinda",
+        "kadingidi",
+        "lamellophones",
+        "aerophones",
+        "idiophones"
       ],
       "meter": "not described in sources",
       "mood_keywords": [
-        "cultural",
-        "traditional",
         "royal",
-        "rhythmic"
+        "vibrant",
+        "ceremonial"
       ],
-      "musical_form": "Traditional roots folk music from Buganda",
-      "reference_recordings": [
-        {
-          "artist": "Annet Nandujja",
-          "title": "Etooke"
-        }
-      ],
+      "musical_form": "not described in sources",
+      "reference_recordings": [],
       "rhythm_pattern": "not described in sources",
-      "sound_description": "The sound is characterized by traditional Luganda vocals and the percussive drive of Kiganda folk music, focusing on the 'roots' style of the Buganda kingdom.",
-      "tempo_bpm": "",
-      "vocal_style": "Luganda folk singing"
+      "sound_description": "A dense, polyrhythmic acoustic sound driven by royal drums and the long engalabi, layered with melodic ostinatos from the madinda xylophone, ennanga harp, entongoli lyre, or kadingidi fiddle, accompanied by call-and-response singing.",
+      "tempo_bpm": "not described in sources",
+      "vocal_style": "call and response"
     },
-    "teaching": {
-      "basic_steps": [],
-      "formation": "not described in sources",
-      "level_notes": "Requires significant hip flexibility and rhythmic synchronization with Kiganda drumming.",
-      "rhythm": "not described in sources"
-    }
+    "teaching": {}
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "f19254c5be2d60c03fd02bf52afacd39dfd9cc8bfc2f93ec57da208eeaaa74c7",
+  "fingerprint": "4c2954465a8d9b27ccc34f2e66a5d7d00b86d7177957102c57af59812e5b0910",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -63,10 +38,10 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
+      "movement: footwork, posture, what_to_avoid",
       "music_structure: meter, rhythm_pattern",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
-      "Investigate: What is the specific drum notation or rhythmic pattern used for Amaggunju? Evidence needed: https://en.wikipedia.org/wiki/Annet_Nandujja"
+      "interaction: learning_units, feedback_rules, prerequisites",
+      "Investigate: What are the specific choreography, footwork counts, and symbolic royal gestures performed during Amaggunju? Evidence needed: Specialised ethnochoreological publications on Buganda court dances or Kabaka palace ceremonial archives."
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -83,7 +58,7 @@
     "video": [
       "Timestamped movement and teaching evidence with observation limits",
       "Compare independent teachers/variants; preserve unique methods",
-      "Investigate: What are the specific footwork patterns and hip isolations that distinguish Amaggunju from Bakisimba? Evidence needed: https://en.wikipedia.org/wiki/Annet_Nandujja"
+      "Investigate: How are the sacred royal drums and the engalabi coordinated choreographically with the dancers in contemporary performances by troupes like the Ndere Troupe or Nandujja's ensemble? Evidence needed: Documentary or archival video footage of Ndere Troupe or Nandujja performing Amaggunju."
     ]
   },
   "id": "atlas:amaggunju",
@@ -96,22 +71,22 @@
   "name": "Amaggunju",
   "open_questions": [
     {
-      "domain": "video",
-      "id": "a804d8c8a13498d8",
-      "next_evidence": "https://en.wikipedia.org/wiki/Annet_Nandujja",
-      "question": "What are the specific footwork patterns and hip isolations that distinguish Amaggunju from Bakisimba?",
-      "source": "https://en.wikipedia.org/wiki/Annet_Nandujja",
+      "domain": "research",
+      "id": "06321794d508f7b4",
+      "next_evidence": "Specialised ethnochoreological publications on Buganda court dances or Kabaka palace ceremonial archives.",
+      "question": "What are the specific choreography, footwork counts, and symbolic royal gestures performed during Amaggunju?",
+      "source": "https://en.wikipedia.org/wiki/Music_of_Uganda",
       "status": "candidate_unreviewed",
-      "why_needed": "The sources group these dances together but do not provide the technical differentiation required for teaching."
+      "why_needed": "Movement profiles, teaching steps, and interactive feedback require precise kinematic descriptions missing from broad national music overviews."
     },
     {
-      "domain": "research",
-      "id": "16528914ec53cda7",
-      "next_evidence": "https://en.wikipedia.org/wiki/Annet_Nandujja",
-      "question": "What is the specific drum notation or rhythmic pattern used for Amaggunju?",
-      "source": "https://en.wikipedia.org/wiki/Annet_Nandujja",
+      "domain": "video",
+      "id": "6f6379cc6a8f001b",
+      "next_evidence": "Documentary or archival video footage of Ndere Troupe or Nandujja performing Amaggunju.",
+      "question": "How are the sacred royal drums and the engalabi coordinated choreographically with the dancers in contemporary performances by troupes like the Ndere Troupe or Nandujja's ensemble?",
+      "source": "https://it.wikipedia.org/wiki/Musica_dell'Uganda",
       "status": "candidate_unreviewed",
-      "why_needed": "To recreate the music profile accurately for a composer or student."
+      "why_needed": "Accurate tempo feel, spatial patterning, and movement dynamics must be verified against actual performance recordings."
     }
   ],
   "research_file": "research_results/amaggunju.json",
@@ -125,9 +100,11 @@
   },
   "slug": "amaggunju",
   "sources": [
-    "https://en.wikipedia.org/wiki/Annet_Nandujja",
-    "https://www.wikidata.org/wiki/Q56222345"
+    "https://en.wikipedia.org/wiki/Music_of_Uganda",
+    "https://www.wikidata.org/wiki/Q3868597",
+    "https://es.wikipedia.org/wiki/Música_de_Uganda",
+    "https://it.wikipedia.org/wiki/Musica_dell'Uganda"
   ],
-  "state": "researching",
+  "state": "teaching_withheld",
   "video_evidence": []
 }

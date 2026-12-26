@@ -1,8 +1,8 @@
 {
  "slug": "tamborito-panama",
  "version": 4,
- "fingerprint": "367dbf44db34fab8",
- "asked_at": "2026-12-19T18:43:13Z",
+ "fingerprint": "b58e805e911bbf40",
+ "asked_at": "2026-12-26T17:39:21Z",
  "human_verified": false,
  "read_against": [
   {
@@ -23,7 +23,7 @@
   {
    "url": "https://archive.org/details/ERIC_ED342705",
    "kind": "book",
-   "chars": 4332
+   "chars": 3844
   },
   {
    "url": "https://eric.ed.gov/?id=ED342705",
@@ -36,112 +36,18 @@
  "not_fetched": [],
  "control": {
   "how": "a statement of this dance with its year changed",
-  "came_out": "not stated by any source"
+  "came_out": "not asked about"
  },
- "readers": [
-  "gemini-3.1-flash-lite",
-  "gemini-3.5-flash-lite"
- ],
- "statements": [
-  {
-   "text": "The tamborito dates back as early as the 17th century.",
-   "stands_on": "https://en.wikipedia.org/wiki/Tamborito",
-   "said_too": [
-    {
-     "source": "https://it.wikipedia.org/wiki/Tamborito",
-     "kind": "encyclopedia",
-     "the_same_encyclopedia": true,
-     "quote": "Il Tamborito, tradotto letteralmente in \"piccolo tamburo\", è un genere di musica e danza folcloristica panamense e anche colombiano (Tamborito Chocoano), risalente al XVII secolo."
-    }
-   ],
-   "said_otherwise": []
-  },
-  {
-   "text": "The drum ensemble consists of three native Panamanian drums: caja, repujador, and repicador.",
-   "stands_on": "https://en.wikipedia.org/wiki/Tamborito",
-   "said_too": [
-    {
-     "source": "https://it.wikipedia.org/wiki/Tamborito",
-     "kind": "encyclopedia",
-     "the_same_encyclopedia": true,
-     "quote": "Ci sono tre tamburi, originari di Panama, usati nell'esibizione del Tamborito: il \"Caja\", il \"Repujador\" e il \"Repicador\"."
-    }
-   ],
-   "said_otherwise": []
-  },
-  {
-   "text": "The female dancer performs three curtseys called quiebres in response to three drum knocks.",
-   "stands_on": "https://en.wikipedia.org/wiki/Tamborito",
-   "said_too": [],
-   "said_otherwise": []
-  },
-  {
-   "text": "The male dancer kneels three times in gestures known as golpes magistrales.",
-   "stands_on": "https://en.wikipedia.org/wiki/Tamborito",
-   "said_too": [],
-   "said_otherwise": []
-  },
-  {
-   "text": "Panama's most famous tamborito was written in 1918 by Juan Pastor Paredes and put to music by Carmen Lagnon.",
-   "stands_on": "https://en.wikipedia.org/wiki/Tamborito",
-   "said_too": [],
-   "said_otherwise": []
-  },
-  {
-   "text": "Women wear la pollera and men wear el montuno.",
-   "stands_on": "https://en.wikipedia.org/wiki/Tamborito",
-   "said_too": [
-    {
-     "source": "https://it.wikipedia.org/wiki/Tamborito",
-     "kind": "encyclopedia",
-     "the_same_encyclopedia": true,
-     "quote": "Le donne indossano un abito ricamato noto come La Pollera e gli uomini indossano un costume chiamato El Montuno."
-    }
-   ],
-   "said_otherwise": []
-  },
-  {
-   "text": "The tamborito is currently practiced today as a living tradition in Panama and Colombia.",
-   "stands_on": "https://es.wikipedia.org/wiki/Tamborito",
-   "said_too": [],
-   "said_otherwise": []
-  }
- ],
+ "readers": [],
+ "statements": [],
  "tally": {
-  "offered": 8,
+  "offered": 0,
   "names_nothing": 0,
-  "from_its_own_source": 1,
-  "not_in_the_source": 0,
-  "reached_the_second_reader": 8,
-  "same": 3,
-  "otherwise": 0,
-  "part": 3,
-  "no": 0,
-  "the_two_differed": 0,
-  "not_judged": 0,
-  "in_the_same_words": 0
+  "from_its_own_source": 0,
+  "not_in_the_source": 0
  },
- "refused": [
-  {
-   "statement": 2,
-   "source": "https://it.wikipedia.org/wiki/Tamborito",
-   "quote": "In risposta, la danzatrice farà alla banda di percussioni tre riverenze, conosciute come quiebres, l'ultima delle quali si traduce in un roteare del corpo delle ballerine.",
-   "why": "part"
-  },
-  {
-   "statement": 3,
-   "source": "https://it.wikipedia.org/wiki/Tamborito",
-   "quote": "Il ballerino maschio si inginocchierà tre volte, gesto conosciuto come golpes magistrales, iniziando così la danza del Tamborito.",
-   "why": "part"
-  },
-  {
-   "statement": 6,
-   "source": "https://it.wikipedia.org/wiki/Tamborito",
-   "quote": "Il Tamborito, tradotto letteralmente in \"piccolo tamburo\", è un genere di musica e danza folcloristica panamense e anche colombiano (Tamborito Chocoano)",
-   "why": "part"
-  }
- ],
- "verdict": "read",
+ "refused": [],
+ "verdict": "failed",
  "scholarship_asked": true,
  "scholarship": {
   "openalex": "not asked: it answers only with a key, and none is set",

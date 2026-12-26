@@ -2,7 +2,7 @@
  "slug": "halay",
  "version": 4,
  "fingerprint": "b07694e85219f74c",
- "asked_at": "2026-12-25T18:08:44Z",
+ "asked_at": "2026-12-26T17:41:42Z",
  "human_verified": false,
  "read_against": [
   {
@@ -50,18 +50,105 @@
  "not_fetched": [],
  "control": {
   "how": "a statement of another dance",
-  "came_out": "not asked about"
+  "came_out": "not stated by any source"
  },
- "readers": [],
- "statements": [],
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "Halay is performed in Turkey at weddings and festive gatherings, traditionally accompanied by zurna and davul.",
+   "stands_on": "https://en.wikipedia.org/wiki/Halay",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The earliest known written definition of halay appears in 1932, while an earlier reference from 1928 logs the dance Çenber from Sivas Province.",
+   "stands_on": "https://en.wikipedia.org/wiki/Halay",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Halay dancers form a circle or line, holding fingers, hands, or shoulders, led by a dancer holding a mendil handkerchief.",
+   "stands_on": "https://en.wikipedia.org/wiki/Halay",
+   "said_too": [
+    {
+     "source": "https://es.wikipedia.org/wiki/Halay",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Típicamente, los bailarines de Halay forman un círculo o una línea, mientras se sostienen unos a otros de muchas maneras, como dedo a dedo, hombro a hombro, o incluso mano a mano. El último y el primer jugador pueden sostener un pedazo de tela."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "The dance begins slowly and gradually accelerates in tempo.",
+   "stands_on": "https://en.wikipedia.org/wiki/Halay",
+   "said_too": [
+    {
+     "source": "https://es.wikipedia.org/wiki/Halay",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Por lo general, comienza lento y se acelera."
+    },
+    {
+     "source": "https://de.wikipedia.org/wiki/Halay",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Männer oder Frauen tanzen gemeinsam und bewegen sich in abwechslungsreichen Rhythmen, vom langsamen in schnelles Tempo übergehend."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "Slow halay is played in 4/4 and 6/8 meter, while medium to fast halay is in 2/4 meter.",
+   "stands_on": "https://de.wikipedia.org/wiki/Halay",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "During COVID-19 pandemic restrictions in Turkey, sticks were used between wedding dancers instead of hands.",
+   "stands_on": "https://es.wikipedia.org/wiki/Halay",
+   "said_too": [],
+   "said_otherwise": []
+  }
+ ],
  "tally": {
-  "offered": 0,
+  "offered": 6,
   "names_nothing": 0,
   "from_its_own_source": 0,
-  "not_in_the_source": 0
+  "not_in_the_source": 1,
+  "reached_the_second_reader": 6,
+  "same": 3,
+  "otherwise": 0,
+  "part": 2,
+  "no": 0,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
  },
- "refused": [],
- "verdict": "failed",
+ "refused": [
+  {
+   "statement": 2,
+   "source": "https://de.wikipedia.org/wiki/Halay",
+   "quote": "Typischerweise wird er nebeneinander in Reihe getanzt (Kettentanz), wobei sich die Tänzerinnen und Tänzer mit den kleinen Fingern einhaken, an der Hand halten oder sich an den Schultern fassen. [...] Die Reihe der Tänzerinnen und Tänzer wir",
+   "why": "not in the source word for word"
+  },
+  {
+   "statement": 0,
+   "source": "https://es.wikipedia.org/wiki/Halay",
+   "quote": "Estas danzas se encuentran principalmente en las bodas y generalmente acompañadas de zurna y davul",
+   "why": "part"
+  },
+  {
+   "statement": 0,
+   "source": "https://de.wikipedia.org/wiki/Halay",
+   "quote": "Begleitet wird er von Musik, die beispielsweise auf einer Zurna und einer Davul gespielt wird.",
+   "why": "part"
+  }
+ ],
+ "verdict": "read",
  "scholarship_asked": true,
  "scholarship": {
   "openalex": "not asked: it answers only with a key, and none is set",

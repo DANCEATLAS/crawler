@@ -2,7 +2,7 @@
  "slug": "daggering",
  "name": "Daggering",
  "pack_version": "e2",
- "built_at": "2026-12-26T07:57:19Z",
+ "built_at": "2026-12-26T17:37:13Z",
  "researched_at": "2026-11-11T18:20:14Z",
  "qc_score": 7.7,
  "status": "draft",
@@ -64,7 +64,7 @@
      "This is Daggering. 21st century."
     ],
     "on_screen": [
-     "Hero video — MISSING",
+     "Hero video, first 10 seconds (jM7QZClxpqA)",
      "Title card: Daggering · Jamaica · 21st century"
     ],
     "music": "theme (30 s)"
@@ -105,7 +105,7 @@
      "Watch for Crotch-to-buttocks contact."
     ],
     "on_screen": [
-     "Hero video — MISSING",
+     "Hero video full screen, 30–45 s (jM7QZClxpqA)",
      "Captions name each signature move as it appears"
     ],
     "music": "diegetic (the video's own sound), underscore under narration",
@@ -677,7 +677,11 @@
   ]
  },
  "visual_brief": {
-  "hero_video": null,
+  "hero_video": {
+   "youtube_id": "jM7QZClxpqA",
+   "checked_by_vision_model": true,
+   "title": "RDX - Daggering (Dance Video) #dance #vibes #happy #old dancehall #dancehall"
+  },
   "wardrobe": {
    "policy": "neutral dress: the sources do not describe the costume yet",
    "dress_the_narrator": false,
@@ -732,7 +736,6 @@
   "meter",
   "instruments",
   "a verified recording to listen to",
-  "a hero video",
   "licensed images (3 needed)",
   "posture, arms and hands",
   "the how-it-is-danced section",
@@ -748,6 +751,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "5f9d438f68959e674a8cb142c184cd8a0a48f060022a41ea17d45b199624e366",
- "hero_checked": "fail"
+ "input_fingerprint": "4aaecd5de830db735c7458d7547b4d17503d1d7b32ffe37732882856084fd3c8",
+ "hero_checked": "pass"
 }

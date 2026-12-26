@@ -5,15 +5,15 @@
  "on_the_starting_line": true,
  "what_this_is": "the music card of this dance; music_cards.json says what a card is, what would fill each missing point, and what is never done",
  "points": {
-  "held": 0,
-  "one_witness": 12,
-  "missing": 17
+  "held": 1,
+  "one_witness": 15,
+  "missing": 13
  },
  "a_first_piece_could_be_asked_for": false,
  "the_music": {
   "danced_to": {
    "state": "missing",
-   "the_catalogues_were_asked": false
+   "the_catalogues_were_asked": true
   },
   "tradition": {
    "state": "one witness",
@@ -48,8 +48,10 @@
     90,
     90
    ],
-   "measured": [],
-   "say_otherwise": 0
+   "measured": [
+    98.3
+   ],
+   "say_otherwise": 1
   },
   "meter": {
    "state": "one witness",
@@ -92,7 +94,14 @@
    ]
   },
   "beat_grids": {
-   "state": "missing"
+   "state": "one witness",
+   "value": 1,
+   "witnesses": [
+    "a measure of the sound of 1 recordings by 1 performers (AcousticBrainz)"
+   ],
+   "recordings": [
+    "c8514f8d-f20b-4a17-9f9e-bd7fab6b78ae"
+   ]
   }
  },
  "sound": {
@@ -118,7 +127,17 @@
    ]
   },
   "key_and_mode": {
-   "state": "missing"
+   "state": "one witness",
+   "value": {
+    "major": 0,
+    "minor": 1,
+    "keys": {
+     "C minor": 1
+    }
+   },
+   "witnesses": [
+    "a measure of the sound of 1 recordings (AcousticBrainz)"
+   ]
   },
   "harmony": {
    "state": "missing"
@@ -136,7 +155,15 @@
    ]
   },
   "length": {
-   "state": "missing"
+   "state": "one witness",
+   "value": {
+    "shortest": 187,
+    "middle": 187,
+    "longest": 187
+   },
+   "witnesses": [
+    "the length of 1 real recordings"
+   ]
   }
  },
  "canon": {
@@ -150,7 +177,20 @@
    "state": "missing"
   },
   "recordings": {
-   "state": "missing"
+   "state": "held",
+   "value": [
+    {
+     "title": "An dro",
+     "performer": "Alan Stivell",
+     "musicbrainz": "c8514f8d-f20b-4a17-9f9e-bd7fab6b78ae",
+     "named_by": "the dance's research",
+     "the_name_stands_in_a_checked_source": true
+    }
+   ],
+   "witnesses": [
+    "MusicBrainz, where each was found",
+    "the catalogues or a checked source that name it"
+   ]
   },
   "free_recordings": {
    "state": "missing",
@@ -196,5 +236,5 @@
   "the_tradition_is_named": "France, Brittany",
   "inscribed_by_unesco": null
  },
- "updated": "2026-12-25"
+ "updated": "2026-12-26"
 }

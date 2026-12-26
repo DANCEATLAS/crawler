@@ -1,0 +1,73 @@
+{
+ "youtube_id": "nOEEhCkJ1bM",
+ "slug": "branyo",
+ "dance": "Branyo",
+ "kind": "performance",
+ "analysed_at": "2026-12-26T17:10:25Z",
+ "url": "https://www.youtube.com/watch?v=nOEEhCkJ1bM",
+ "identity_card": false,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 300,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "observation": {
+  "setting": "A school stage during a graduation ceremony, decorated with flowers and banners.",
+  "dancers": "Eight dancers: four men and four women, arranged in four couples.",
+  "formation_and_space": "The dancers start in a line, then move into couples, and occasionally form a circle or change positions on the stage.",
+  "posture": "Upright torso, with knees slightly bent and flexible, maintaining a light and lively posture.",
+  "footwork": "The footwork is rhythmic and lively, involving steps that align with the beat. It includes side-to-side movements, small hops, and turns. The exact details of the footwork are difficult to see due to the camera angle and distance.",
+  "arms_and_hands": "The arms and hands are used expressively, often held in a graceful, slightly raised position. The dancers sometimes hold their skirts or use their hands to gesture in time with the music.",
+  "hips_and_torso": "The hips and torso are used with subtle, rhythmic movements that complement the footwork, adding to the overall grace and liveliness of the dance.",
+  "partnering": "The dancers perform in couples, with some contact and coordinated movements, suggesting a lead-and-follow dynamic, although they also dance independently within their pairs.",
+  "levels_jumps_turns": "The dance includes small jumps, turns, and occasional changes in level, such as bending the knees or crouching slightly.",
+  "costume_and_props": "The women wear long, flowing skirts and headscarves, while the men wear vests over shirts and trousers. The costumes are colorful and traditional in style.",
+  "cannot_infer": "The exact footwork and weight transfer are difficult to determine due to the camera distance and the resolution of the video.",
+  "music_heard": {
+   "instruments": [
+    "Violin",
+    "Accordion",
+    "Guitar",
+    "Percussion"
+   ],
+   "vocals": "chorus",
+   "tempo_feel": "moderate",
+   "meter_feel": "duple"
+  },
+  "signature_moments": [
+   {
+    "start_s": 20,
+    "end_s": 30,
+    "what": "The dancers perform a synchronized step-and-turn sequence while moving in their couple formations."
+   },
+   {
+    "start_s": 120,
+    "end_s": 130,
+    "what": "The couples perform a graceful, coordinated turn while holding hands."
+   },
+   {
+    "start_s": 215,
+    "end_s": 225,
+    "what": "The dancers perform a rhythmic, synchronized footwork pattern while moving in a circle."
+   }
+  ]
+ },
+ "verification": "model_candidate",
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-26T17:19:30Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "A performance of the traditional Malaysian Branyo dance by students.",
+    "why": "The performance features the characteristic couple-based structure, traditional attire, and rhythmic musical accompaniment associated with the Portuguese-Eurasian Branyo dance of Malacca.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
+}

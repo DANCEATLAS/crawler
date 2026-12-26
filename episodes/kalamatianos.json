@@ -1,0 +1,861 @@
+{
+ "slug": "kalamatianos",
+ "name": "Kalamatianos",
+ "pack_version": "e2",
+ "built_at": "2026-12-26T17:37:13Z",
+ "researched_at": "2026-12-26T16:27:25Z",
+ "qc_score": 10.0,
+ "status": "draft",
+ "release_status": "not_validated",
+ "sacred": false,
+ "chapters_note": null,
+ "formula": {
+  "episode_1": [
+   "hook",
+   "where",
+   "occasion",
+   "watch",
+   "music",
+   "costume",
+   "people",
+   "family",
+   "first_step",
+   "close"
+  ],
+  "chapter": [
+   "welcome",
+   "body",
+   "count",
+   "step_a",
+   "step_b",
+   "combine",
+   "mistakes",
+   "music_run",
+   "close"
+  ]
+ },
+ "voice": {
+  "narrator": {
+   "role": "narrator",
+   "name": "The Atlas narrator",
+   "voice": "warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly",
+   "rule": "The narrator only says what the profile says. Every sentence can be traced to a section, a claim or the music/movement DNA.",
+   "identity": "one narrator for the whole atlas: the same face and animation everywhere; a native-speaker voice of the same character per language (studio-grade); the viewer chooses the language",
+   "wardrobe": "in each episode the narrator wears the traditional apparel associated with the dance, reconstructed with meticulous care from the profile's costume notes and the licensed images — genuine and respectful, never a caricature; sacred, ceremonial or restricted attire is never worn (the narrator stays in neutral dress with a respectful nod in colour and fabric); the pack's visual_brief.wardrobe says which",
+   "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
+  },
+  "instructor": {
+   "how_it_teaches": "not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)"
+  },
+  "pronunciation": [
+   "Kalamatianos",
+   "Kalamatiano",
+   "Syrtos ho Peloponnēsios",
+   "Syrto-kalamatianos"
+  ]
+ },
+ "episode_1": {
+  "title": "Meet Kalamatianos",
+  "scenes": [
+   {
+    "code": "hook",
+    "title": "Cold open",
+    "duration_s": 35,
+    "narration": [
+     "The Rhythm of the Seven Beats",
+     "This is Kalamatianos. Ancient roots; modern form stabilized by the 19th century."
+    ],
+    "on_screen": [
+     "Hero video, first 10 seconds (ryWGbu7Ubr8)",
+     "Title card: Kalamatianos · Greece · Ancient roots; modern form stabilized by the 19th century"
+    ],
+    "music": "theme (30 s)"
+   },
+   {
+    "code": "where",
+    "title": "Where and when",
+    "duration_s": 70,
+    "narration": [
+     "The roots of the dance are traced to antiquity, specifically the 'hormos' described by Xenophon as a syrto-style dance where a woman led a man using a handkerchief.",
+     "Homer also describes circular dances in the Iliad.",
+     "In the 19th century, it was known as 'Syrtos ho Peloponnēsios.' The modern name is believed to have originated from the town of Kalamata, following the Greek custom of naming dances after their place of origin or specific song lyrics mentioning the location."
+    ],
+    "on_screen": [
+     "Map: Greece · Europe",
+     "Image — MISSING"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "occasion",
+    "title": "When it is danced",
+    "duration_s": 60,
+    "narration": [
+     "The Kalamatianos is a festive and joyous dance used to celebrate communal milestones.",
+     "It is 'pan-Hellenic,' meaning it is not restricted to one region but serves as a national dance.",
+     "It represents social cohesion, with men, women, and children all participating in the same circle.",
+     "Today it is a living tradition."
+    ],
+    "on_screen": [
+     "Footage: File:Kalamatianos.webm (https://upload.wikimedia.org/wikipedia/commons/f/f5/Kalamatianos.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original)"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "watch",
+    "title": "Watch it",
+    "duration_s": 75,
+    "narration": [
+     "Dancers form an open chain and move counterclockwise.",
+     "The sequence consists of 12 steps over 4 bars of 7/8 music.",
+     "The first two measures involve six steps progressing forward (right-left-right, then left-right-left).",
+     "Watch for Handkerchief Lead."
+    ],
+    "on_screen": [
+     "Hero video full screen, 30–45 s (ryWGbu7Ubr8)",
+     "Captions name each signature move as it appears",
+     "Formation: Open circle moving counterclockwise; requires enough space for the leader to circle back or leap."
+    ],
+    "music": "diegetic (the video's own sound), underscore under narration"
+   },
+   {
+    "code": "music",
+    "title": "Listen",
+    "duration_s": 70,
+    "narration": [
+     "The dance is defined by a 7/8 meter (3+2+2).",
+     "Traditional instrumentation includes the clarinet, violin, and laouto.",
+     "Listen for the Clarinet, Violin, Laouto, Drums.",
+     "The pulse is 7/8.",
+     "A bright, driving sound dominated by the piercing timbre of the clarinet and the rhythmic strumming of the laouto. The 7/8 meter creates a 'limping' but upbeat pulse that feels asymmetrical yet fluid."
+    ],
+    "on_screen": [
+     "Instrument names on screen as each is mentioned",
+     "Listen later: Mekapses Yitonissa — National Geographic Music of Greece (1968); Samiotissa — Nana Mouskouri; Milo Mou Kokkino — Petros Gaitanos",
+     "Waveform or rhythm-pattern graphic: 3+2+2 (Long-Short-Short)"
+    ],
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "tempo"
+    ]
+   },
+   {
+    "code": "costume",
+    "title": "The costume and the setting",
+    "duration_s": 60,
+    "narration": [
+     "Performed at social gatherings, weddings, and religious festivals like Easter.",
+     "While modern participants wear contemporary clothing, traditional performances often feature regional Greek folk costumes.",
+     "A central prop is the handkerchief (mandili), which the lead dancer holds to stay connected to the line while performing acrobatics."
+    ],
+    "on_screen": [
+     "Images — MISSING",
+     "Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'"
+    ],
+    "music": "underscore",
+    "needs": [
+     "images"
+    ]
+   },
+   {
+    "code": "people",
+    "title": "The people",
+    "duration_s": 60,
+    "narration": [
+     "Lead dancers (protochoreftis) are the primary focus for improvisation.",
+     "International figures like Cat Stevens (Yusuf Islam) and Dave Brubeck have utilized the rhythm in their compositions.",
+     "While the basic 12-step structure is consistent, variations exist across Greece and Cyprus.",
+     "The dance is a member of the Syrtos family."
+    ],
+    "on_screen": [
+     "Names on screen as they are spoken",
+     "Variant names as a small list"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "family",
+    "title": "Family tree",
+    "duration_s": 40,
+    "narration": [
+     "Kalamatianos is sibling of Syrtos: Shares identical footwork but uses a 4/4 meter instead of 7/8.",
+     "Kalamatianos is variant of Tsamiko: Another major Greek national dance, often performed alongside Kalamatianos.",
+     "Kalamatianos is shares music of Unsquare Dance: Dave Brubeck composition inspired by the Kalamatianos rhythm."
+    ],
+    "on_screen": [
+     "Graph: the connections with their relation labels"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "first_step",
+    "title": "Try one step",
+    "duration_s": 60,
+    "narration": [
+     "Before we go, one step. Measure 1: Step forward on the right foot (beats 1-3), step forward on the left (4-5), step forward on the right (6-7).",
+     "Measure 2: Step forward on the left foot (beats 1-3), step forward on the right (4-5), step forward on the left (6-7).",
+     "Count it: 1-2-3 / 4-5-6 / 7-8-9 / 10-11-12.",
+     "Chapter 1 takes it slowly from here."
+    ],
+    "on_screen": [
+     "Instructor, front view, slow",
+     "Count on screen"
+    ],
+    "music": "lesson_slow"
+   },
+   {
+    "code": "close",
+    "title": "Until next time",
+    "duration_s": 25,
+    "narration": [
+     "From ancient Spartan training to modern wedding floors, discover how a 'limping' 7/8 beat became the heartbeat of Greece.",
+     "Sources: 5 references are listed with the profile."
+    ],
+    "on_screen": [
+     "Credits: sources, image and footage licences, music provenance"
+    ],
+    "music": "theme (20 s)"
+   }
+  ],
+  "runtime_s": 555
+ },
+ "chapters": [
+  {
+   "chapter": 1,
+   "title": "First steps",
+   "goal": "the first steps of Kalamatianos",
+   "level": null,
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 1 — First steps. Today: the first steps of Kalamatianos.",
+      "Level: beginner. Difficulty of the dance overall: beginner."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Upright and proud; women often dance with more modest, controlled movements while men may be more vigorous.",
+      "Dancers hold hands in a chain; the leader holds the second dancer's hand via a handkerchief.",
+      "Generally stable, with movement focused on the legs and feet, though the leader may twist and turn during acrobatics."
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2-3 / 4-5-6 / 7-8-9 / 10-11-12. The meter is 7/8.",
+      "Rhythm pattern: 3+2+2 (Long-Short-Short).",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Measure 1: Step forward on the right foot (beats 1-3), step forward on the left (4-5), step forward on the right (6-7).",
+      "Step 2: Measure 2: Step forward on the left foot (beats 1-3), step forward on the right (4-5), step forward on the left (6-7).",
+      "Footwork from the sources: 12 steps total: 10 steps progressing counterclockwise (forward) and 2 steps moving clockwise or in place."
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 3",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3 / 4-5-6 / 7-8-9 / 10-11-12",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Step 3: Measure 3: Step to the right side with the right foot (beats 1-3), then touch the left toe in front of the right (4-7).",
+      "Step 4: Measure 4: Step to the left side with the left foot (beats 1-3), then touch the right toe in front of the left (4-7)."
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3 / 4-5-6 / 7-8-9 / 10-11-12",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid confusing the 7/8 rhythm with a standard 4/4 march; do not break the chain unless you are the leader.",
+      "Teachers of this dance warn against: landing on the left foot",
+      "Teachers of this dance warn against: going to the front or back of the dance circle incorrectly"
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction"
+     ],
+     "music": "silence",
+     "options": [],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2-3 / 4-5-6 / 7-8-9 / 10-11-12.",
+      "Full tempo, the whole sequence, twice."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: the first steps of Kalamatianos.",
+      "The Kalamatianos is a festive and joyous dance used to celebrate communal milestones.",
+      "Next: Chapter 2."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "title": "Building the dance",
+   "goal": "the building the dance of Kalamatianos",
+   "level": null,
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 2 — Building the dance. Today: the building the dance of Kalamatianos.",
+      "Level: intermediate. Difficulty of the dance overall: beginner."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Upright and proud; women often dance with more modest, controlled movements while men may be more vigorous.",
+      "Dancers hold hands in a chain; the leader holds the second dancer's hand via a handkerchief.",
+      "Generally stable, with movement focused on the legs and feet, though the leader may twist and turn during acrobatics."
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2-3 / 4-5-6 / 7-8-9 / 10-11-12. The meter is 7/8.",
+      "Rhythm pattern: 3+2+2 (Long-Short-Short).",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Measure 1: Step forward on the right foot (beats 1-3), step forward on the left (4-5), step forward on the right (6-7).",
+      "Step 2: Measure 2: Step forward on the left foot (beats 1-3), step forward on the right (4-5), step forward on the left (6-7)."
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 3",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3 / 4-5-6 / 7-8-9 / 10-11-12",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Step 3: Measure 3: Step to the right side with the right foot (beats 1-3), then touch the left toe in front of the right (4-7).",
+      "Step 4: Measure 4: Step to the left side with the left foot (beats 1-3), then touch the right toe in front of the left (4-7).",
+      "Handkerchief Lead: The lead dancer performs leaps and squats while holding a handkerchief to stay connected to the line."
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3 / 4-5-6 / 7-8-9 / 10-11-12",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid confusing the 7/8 rhythm with a standard 4/4 march; do not break the chain unless you are the leader.",
+      "Teachers of this dance warn against: landing on the left foot",
+      "Teachers of this dance warn against: going to the front or back of the dance circle incorrectly"
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction"
+     ],
+     "music": "silence",
+     "options": [],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2-3 / 4-5-6 / 7-8-9 / 10-11-12.",
+      "Full tempo, the whole sequence, twice. Formation: Open circle moving counterclockwise; requires enough space for the leader to circle back or leap."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: the building the dance of Kalamatianos.",
+      "Lead dancers (protochoreftis) are the primary focus for improvisation.",
+      "Next: Chapter 3."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "title": "Dancing it fully",
+   "goal": "the dancing it fully of Kalamatianos",
+   "level": null,
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 3 — Dancing it fully. Today: the dancing it fully of Kalamatianos.",
+      "Level: advanced. Difficulty of the dance overall: beginner."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Upright and proud; women often dance with more modest, controlled movements while men may be more vigorous.",
+      "Dancers hold hands in a chain; the leader holds the second dancer's hand via a handkerchief.",
+      "Generally stable, with movement focused on the legs and feet, though the leader may twist and turn during acrobatics."
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2-3 / 4-5-6 / 7-8-9 / 10-11-12. The meter is 7/8.",
+      "Rhythm pattern: 3+2+2 (Long-Short-Short).",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Measure 3: Step to the right side with the right foot (beats 1-3), then touch the left toe in front of the right (4-7).",
+      "Step 2: Measure 4: Step to the left side with the left foot (beats 1-3), then touch the right toe in front of the left (4-7)."
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 3",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3 / 4-5-6 / 7-8-9 / 10-11-12",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Handkerchief Lead: The lead dancer performs leaps and squats while holding a handkerchief to stay connected to the line."
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3 / 4-5-6 / 7-8-9 / 10-11-12",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid confusing the 7/8 rhythm with a standard 4/4 march; do not break the chain unless you are the leader.",
+      "Teachers of this dance warn against: landing on the left foot",
+      "Teachers of this dance warn against: going to the front or back of the dance circle incorrectly"
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction"
+     ],
+     "music": "silence",
+     "options": [],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2-3 / 4-5-6 / 7-8-9 / 10-11-12.",
+      "Full tempo, the whole sequence, twice. Formation: Open circle moving counterclockwise; requires enough space for the leader to circle back or leap."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: the dancing it fully of Kalamatianos.",
+      "The dance is a member of the Syrtos family.",
+      "You know the dance. Go and dance it with people."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  }
+ ],
+ "music_brief": {
+  "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
+  "rights_status": "not_assessed",
+  "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
+  "tempo_bpm": null,
+  "meter": "7/8",
+  "rhythm_pattern": "3+2+2 (Long-Short-Short)",
+  "instruments": [
+   "Clarinet",
+   "Violin",
+   "Laouto",
+   "Drums",
+   "Bouzouki"
+  ],
+  "vocal_style": "Traditional folk singing, often responsorial or solo with clear melodic lines.",
+  "musical_form": "Strophic with repeating melodic phrases corresponding to the 4-bar dance cycle.",
+  "mood": [
+   "joyous",
+   "festive",
+   "energetic",
+   "communal"
+  ],
+  "sound_description": "A bright, driving sound dominated by the piercing timbre of the clarinet and the rhythmic strumming of the laouto. The 7/8 meter creates a 'limping' but upbeat pulse that feels asymmetrical yet fluid.",
+  "listen_before_composing": [
+   "Mekapses Yitonissa — National Geographic Music of Greece (1968)",
+   "Samiotissa — Nana Mouskouri",
+   "Milo Mou Kokkino — Petros Gaitanos",
+   "Anne Kaffeekanne — Fredrik Vahle (1990)"
+  ],
+  "prompt": "Original instrumental composition in the musical world of Kalamatianos (Greece). Meter 7/8. Rhythm pattern: 3+2+2 (Long-Short-Short). Instruments: Clarinet, Violin, Laouto, Drums, Bouzouki. Vocal style: Traditional folk singing, often responsorial or solo with clear melodic lines.. Form: Strophic with repeating melodic phrases corresponding to the 4-bar dance cycle.. Mood: joyous, festive, energetic, communal. It should sound like this: A bright, driving sound dominated by the piercing timbre of the clarinet and the rhythmic strumming of the laouto. The 7/8 meter creates a 'limping' but upbeat pulse that feels asymmetrical yet fluid. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "tracks": [
+   {
+    "id": "theme",
+    "use": "cold open and closing",
+    "length_s": 30
+   },
+   {
+    "id": "underscore",
+    "use": "narration bed, low dynamics",
+    "length_s": 180
+   },
+   {
+    "id": "lesson_slow",
+    "use": "chapters: step practice",
+    "length_s": 240,
+    "tempo_bpm": null
+   },
+   {
+    "id": "lesson_full",
+    "use": "chapters: dance it to the music",
+    "length_s": 240,
+    "tempo_bpm": null
+   }
+  ],
+  "rules": [
+   "Original composition only — no sampling, no melody of any existing recording, no lyrics from any song.",
+   "Traditional public-domain tunes may be used only when the profile names them and a public-domain source is on file; otherwise compose new material in the idiom.",
+   "Keep the proportions true: the meter, the tempo range and the instrument roles the sources describe.",
+   "Label every generated track with the tool, the date and this brief, so provenance is always clear."
+  ]
+ },
+ "visual_brief": {
+  "hero_video": {
+   "youtube_id": "ryWGbu7Ubr8",
+   "checked_by_vision_model": true,
+   "title": "Mandili Kalamatiano"
+  },
+  "wardrobe": {
+   "policy": "neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred",
+   "dress_the_narrator": false,
+   "restricted_attire": true,
+   "from_sources": "Performed at social gatherings, weddings, and religious festivals like Easter. While modern participants wear contemporary clothing, traditional performances often feature regional Greek folk costumes. A central prop is the handkerchief (mandili), which the lead dancer holds to stay connected to the line while performing acrobatics.",
+   "reference_images": [],
+   "care": [
+    "every element traceable to the costume notes or a licensed image; nothing added for effect",
+    "no caricature, no exaggeration, no mixing of regions or eras",
+    "a culture bearer reviews the wardrobe before production; the review is recorded in the pack",
+    "credits name the tradition and the sources of the reconstruction"
+   ]
+  },
+  "images": [],
+  "footage": [
+   {
+    "title": "File:Kalamatianos.webm",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Kalamatianos.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "year": null,
+    "license": "CC BY-SA 4.0",
+    "attribution": "Don Wiss / Wikimedia Commons / CC BY-SA 4.0"
+   },
+   {
+    "title": "File:Καλαματιανός χορός Kalamatianos dance.webm",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/38/%CE%9A%CE%B1%CE%BB%CE%B1%CE%BC%CE%B1%CF%84%CE%B9%CE%B1%CE%BD%CF%8C%CF%82_%CF%87%CE%BF%CF%81%CF%8C%CF%82_Kalamatianos_dance.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "year": null,
+    "license": "CC0",
+    "attribution": "MythsOfAesop / Wikimedia Commons / CC0"
+   }
+  ],
+  "motifs": [
+   "The white handkerchief (mandili) connecting two dancers.",
+   "The circular formation of the 'chain' (alysida).",
+   "The rhythmic 'limp' of the 7/8 step."
+  ],
+  "costume_notes": "Performed at social gatherings, weddings, and religious festivals like Easter. While modern participants wear contemporary clothing, traditional performances often feature regional Greek folk costumes. A central prop is the handkerchief (mandili), which the lead dancer holds to stay connected to the line while performing acrobatics.",
+  "setting_notes": "The Kalamatianos is a festive and joyous dance used to celebrate communal milestones. It is 'pan-Hellenic,' meaning it is not restricted to one region but serves as a national dance. It represents social cohesion, with men, women, and children all participating in the same circle.",
+  "map": {
+   "country": "Greece",
+   "region": "Europe",
+   "coords": null
+  },
+  "generation_rules": [
+   "Generated imagery reconstructs costume and setting ONLY from the costume notes above and the licensed images; it is labelled 'reconstruction' on screen.",
+   "No likeness of a real, named person. No sacred objects or ceremonies beyond what the sources describe.",
+   "Licensed images and footage are shown with their attribution and licence text."
+  ]
+ },
+ "teaching_formula": {
+  "basis": "this dance",
+  "source": "3 tutorial(s) of this dance studied",
+  "videos_studied": 3,
+  "counting": "1-2-3 / 4-5-6 / 7-8-9 / 10-11-12",
+  "counting_basis": "studied dance-specific tutorial",
+  "demonstration": [
+   "views used by most teachers: back, front",
+   "tempo progression: slow → full",
+   "repetitions per step: about 3"
+  ],
+  "cues": [
+   "step behind",
+   "step up",
+   "rocking horse",
+   "step forward with our right",
+   "cross and walk four steps",
+   "open back step open back step",
+   "1 behind 2",
+   "7 8 rocker step"
+  ],
+  "common_mistakes": [
+   "landing on the left foot",
+   "going to the front or back of the dance circle incorrectly"
+  ],
+  "segment_order": [
+   "intro",
+   "count_in",
+   "breakdown",
+   "context",
+   "full_demo",
+   "music_practice"
+  ],
+  "steps_as_taught": [
+   {
+    "name": "Kalamatiano step 1-3",
+    "counts": "1-2-3",
+    "description": "Step forward and behind in a sequence of three steps"
+   },
+   {
+    "name": "Kalamatiano step 4-6",
+    "counts": "4-5-6",
+    "description": "Continuing walking steps forward"
+   },
+   {
+    "name": "Kalamatiano step 7-9",
+    "counts": "7-8-9",
+    "description": "Step, step up, and rocking horse back"
+   },
+   {
+    "name": "Kalamatiano step 10-12",
+    "counts": "10-11-12",
+    "description": "Planting next to feet and rocking horse backwards"
+   },
+   {
+    "name": "First six steps",
+    "counts": "1-2-3-4-5-6",
+    "description": "Step forward with the right, place the left slightly to the right, then cross and walk four steps."
+   },
+   {
+    "name": "Second six steps",
+    "counts": "1-2-3-1-2-3",
+    "description": "Open, back step, open, back step."
+   },
+   {
+    "name": "Kalamatianos Basic Steps",
+    "counts": "1 to 12",
+    "description": "A 12-step traditional Greek dance featuring a step behind and a rocker step."
+   }
+  ]
+ },
+ "gaps": [
+  "tempo (bpm)",
+  "licensed images (3 needed)"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Kalamatianos",
+  "https://www.wikidata.org/wiki/Q1721946",
+  "https://es.wikipedia.org/wiki/Kalamatianos",
+  "https://fr.wikipedia.org/wiki/Kalamatianos",
+  "https://de.wikipedia.org/wiki/Kalamatianos"
+ ],
+ "claims_verified": 6,
+ "claims": 6,
+ "polished": false,
+ "input_fingerprint": "470faf4f5beed781eeb28ddf6b01528ba5891bfd5da90c057ed8f6fb614c3410",
+ "hero_checked": "pass"
+}

@@ -1,0 +1,136 @@
+{
+ "slug": "treble-reel",
+ "version": 4,
+ "fingerprint": "bd3d7847282c564c",
+ "asked_at": "2026-12-26T17:53:18Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Reel_(dance)",
+   "kind": "encyclopedia",
+   "chars": 3265
+  },
+  {
+   "url": "https://es.wikipedia.org/wiki/Reel",
+   "kind": "encyclopedia",
+   "chars": 1089
+  },
+  {
+   "url": "https://fr.wikipedia.org/wiki/Reel",
+   "kind": "encyclopedia",
+   "chars": 2558
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Reel",
+   "kind": "encyclopedia",
+   "chars": 8000
+  },
+  {
+   "url": "https://it.wikipedia.org/wiki/Reel",
+   "kind": "encyclopedia",
+   "chars": 2549
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of this dance with its year changed",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "The earliest reference to the reel dates to a Scottish trial of 1590.",
+   "stands_on": "https://en.wikipedia.org/wiki/Reel_(dance)",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "In Irish stepdance, the treble reel is danced in hard shoes to reel music.",
+   "stands_on": "https://en.wikipedia.org/wiki/Reel_(dance)",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Reel music consists largely of eighth note movement accented on the first and third beats.",
+   "stands_on": "https://en.wikipedia.org/wiki/Reel_(dance)",
+   "said_too": [
+    {
+     "source": "https://it.wikipedia.org/wiki/Reel",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "I reel sono caratterizzati da una struttura prestabilita, composta per larga parte da ottavi, con l'accento sul primo e il terzo quarto della battuta."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "The treble reel is an energetic and fast Irish competition dance performed in hard shoes.",
+   "stands_on": "https://fr.wikipedia.org/wiki/Reel",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Reels are fast pieces in 2/2 time typically played at tempos between 85 and 120 bpm.",
+   "stands_on": "https://de.wikipedia.org/wiki/Reel",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Reels introduced to Ireland in the late 18th century became the most popular traditional dance style.",
+   "stands_on": "https://fr.wikipedia.org/wiki/Reel",
+   "said_too": [],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 5,
+  "names_nothing": 0,
+  "from_its_own_source": 0,
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 6,
+  "same": 1,
+  "otherwise": 0,
+  "part": 4,
+  "no": 0,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [
+  {
+   "statement": 0,
+   "source": "https://de.wikipedia.org/wiki/Reel",
+   "quote": "Der erste Beleg für den Namen stammt aus dem Jahr 1590.",
+   "why": "part"
+  },
+  {
+   "statement": 3,
+   "source": "https://en.wikipedia.org/wiki/Reel_(dance)",
+   "quote": "There is also a treble reel, danced in hard shoes to reel music.",
+   "why": "part"
+  },
+  {
+   "statement": 4,
+   "source": "https://it.wikipedia.org/wiki/Reel",
+   "quote": "la media generalmente varia tra gli 85 e i 120 bpm a seconda del reel e delle preferenze degli esecutori.",
+   "why": "part"
+  },
+  {
+   "statement": 5,
+   "source": "https://en.wikipedia.org/wiki/Reel_(dance)",
+   "quote": "After being introduced to Ireland in the late eighteenth century it thrived.",
+   "why": "part"
+  }
+ ],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 0,
+  "hal": 0,
+  "eric": 0
+ }
+}

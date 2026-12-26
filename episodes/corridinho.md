@@ -2,7 +2,7 @@
 
 *Status: draft · built 2026-12-26 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; licensed images (3 needed); licensed reference footage; notable figures; lineage
+**Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; licensed reference footage; notable figures; lineage
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)
@@ -22,7 +22,7 @@ NARRATION: The corridinho is a Portuguese folk dance originating from the Algarv
 NARRATION: Its name stems from the verb correr, meaning 'to run'.
 NARRATION: The dance spread internationally through Portuguese trade and colonial routes, leaving historical legacies in Goa, Daman and Diu, Dadra and Nagar Haveli, Mangalore, Sri Lanka (as Baila), Macau, and Malaysia, where it evolved into Kristang Branyo and influenced the Malay Joget dance.
 ON SCREEN: Map: Portugal · Europe
-ON SCREEN: Image — MISSING
+ON SCREEN: Image 1 with attribution
 MUSIC: underscore
 
 ### 3. When it is danced (60 s) · `occasion`
@@ -58,10 +58,9 @@ NEEDS: tempo
 ### 6. The costume and the setting (60 s) · `costume`
 NARRATION: Historically performed outdoors in open-air settings, the corridinho is strongly linked to Algarvian community life.
 NARRATION: In modern Portugal, it is regularly performed by ranchos folclóricos (folk performance groups) wearing regional traditional dress during local municipality events and cultural displays.
-ON SCREEN: Images — MISSING
+ON SCREEN: Image gallery: 3 licensed images with attribution
 ON SCREEN: Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'
 MUSIC: underscore
-NEEDS: images
 
 ### 7. The people (60 s) · `people`
 NARRATION: Regional and international adaptations include the Portuguese-Macaense folk dance in Macau, Baila in Sri Lanka, and Kristang Branyo in Malacca, Malaysia.
@@ -307,7 +306,7 @@ Narrator's wardrobe: the narrator wears the dance's traditional apparel, reconst
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
 Hero video: {'youtube_id': 'a9klDOiiv4Q', 'checked_by_vision_model': True, 'title': None}
-Images: 0 licensed
+Images: 3 licensed — "CORRIDINHO 'Ò MALHAO'" by joegoauk73 is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. Source: https://www.flickr.com/photos/95914901@N08/38943897461 (CC BY-SA 2.0); "CORRIDINHO 'Ò MALHAO'" by joegoauk73 is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. Source: https://www.flickr.com/photos/95914901@N08/38943901871 (CC BY-SA 2.0); "CORRIDINHO 'Ò MALHAO'" by joegoauk73 is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. Source: https://www.flickr.com/photos/95914901@N08/27166486549 (CC BY-SA 2.0)
 Footage: MISSING
 Motifs: Couples rotating in a large outdoor circle, Accordion keys moving rapidly, Feet stamping in unison on the ground
 Costume notes: Historically performed outdoors in open-air settings, the corridinho is strongly linked to Algarvian community life. In modern Portugal, it is regularly performed by ranchos folclóricos (folk performance groups) wearing regional traditional dress during local municipality events and cultural displays.

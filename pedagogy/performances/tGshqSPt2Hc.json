@@ -1,0 +1,71 @@
+{
+ "youtube_id": "tGshqSPt2Hc",
+ "slug": "jikey",
+ "dance": "Jikey",
+ "kind": "performance",
+ "analysed_at": "2026-12-26T17:06:41Z",
+ "url": "https://www.youtube.com/watch?v=tGshqSPt2Hc",
+ "identity_card": false,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 300,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "observation": {
+  "setting": "television studio stage with blue and white geometric backdrop, seated musicians and standing male performers",
+  "dancers": "solo male dancers performing sequentially, accompanied by seated male musicians",
+  "formation_and_space": "individual soloists dancing in front of seated musicians, moving around the stage floor",
+  "posture": "upright torso, slight knee bends, upright weight distribution",
+  "footwork": "quick alternating step-taps and shuffles on the beat, advancing and retreating",
+  "arms_and_hands": "arms extended or gesturing expressively with hands open, sometimes holding a stick or keris",
+  "hips_and_torso": "minimal hip movement, torso remains upright with slight upper body swaying",
+  "partnering": "none",
+  "levels_jumps_turns": "standing level with occasional low crouching steps and simple pivots",
+  "costume_and_props": "traditional Malay attire: baju melayu, songket sash, headwear (tengkolok), one performer wears a red mask; holding sticks or props",
+  "cannot_infer": "fast footwork weight changes obscured by long costume garments and camera cuts",
+  "music_heard": {
+   "instruments": [
+    "frame drum",
+    "gong"
+   ],
+   "vocals": "solo",
+   "tempo_feel": "moderate",
+   "meter_feel": "duple"
+  },
+  "signature_moments": [
+   {
+    "start_s": 10,
+    "end_s": 20,
+    "what": "dancer enters with lively side-to-side stepping, arms extended and hands gesturing near the face with an expressive mask/headwear"
+   },
+   {
+    "start_s": 116,
+    "end_s": 125,
+    "what": "solo dancer performs brisk step-taps while holding a prop stick, looking left and right with theatrical expressions"
+   },
+   {
+    "start_s": 252,
+    "end_s": 262,
+    "what": "masked performer dances with fluid hand gestures and crouched stepping movements across the stage"
+   }
+  ]
+ },
+ "verification": "model_candidate",
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-26T17:18:42Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "Traditional Malay Jikey dance drama performance",
+    "why": "The video features traditional Malay attire, musical instruments like frame drums, and theatrical character-based movement consistent with the Jikey dance drama tradition.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
+}

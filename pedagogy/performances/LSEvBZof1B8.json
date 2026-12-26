@@ -1,10 +1,11 @@
 {
  "youtube_id": "LSEvBZof1B8",
- "slug": "bakisimba",
+ "slug": "bakisimba-uganda",
  "dance": "Bakisimba",
  "kind": "performance",
- "analysed_at": "2026-11-25T04:08:15Z",
+ "analysed_at": "2026-12-26T17:10:59Z",
  "url": "https://www.youtube.com/watch?v=LSEvBZof1B8",
+ "identity_card": false,
  "observation_window": {
   "start_s": 0,
   "end_s": 300,
@@ -14,17 +15,17 @@
  },
  "status": "ok",
  "observation": {
-  "setting": "indoor stage with a white screen and black curtains in the background, theatrical performance setting",
-  "dancers": "mixed group of about ten children and teenagers, male and female, dancing together as an ensemble",
-  "formation_and_space": "line formation across the front of the stage, shifting into pairs and facing each other, moving dynamically across the performance space",
-  "posture": "upright torso with a slight forward lean, knees bent and bouncy, weight shifting continuously",
-  "footwork": "fast, rhythmic stepping and shifting of weight on the beat, low to the ground with nimble foot lifts",
-  "arms_and_hands": "arms held out to the sides or bent at the elbows with hands gesturing, sometimes raised overhead or linked with partners",
-  "hips_and_torso": "rapid hip shimmies and vibrations coordinated with the fast rhythm of the music",
-  "partnering": "temporary holds and facing pairs without continuous close physical contact",
-  "levels_jumps_turns": "low to mid-level body posture with bouncing knees, small turns in place and traveling",
-  "costume_and_props": "colorful layered skirts with red, yellow, and white bands, white and colored tops, headbands, and dark shoes",
-  "cannot_infer": "exact foot placement and micro-weight shifts are partially obscured by long skirts and low video resolution",
+  "setting": "stage performance in a theater with dark curtains and a large screen background",
+  "dancers": "group of about 12 mixed male and female young dancers",
+  "formation_and_space": "line formation across the stage shifting into couples and groups moving in place and traveling",
+  "posture": "upright torso with slightly bent knees and bouncy weight distribution",
+  "footwork": "fast rhythmic stepping and shifting weight on the beat, exact foot placements occluded by skirts and camera angle",
+  "arms_and_hands": "arms held out to the sides or bent at elbows, hands relaxed or making gentle gestures",
+  "hips_and_torso": "rapid hip shimmies and swaying",
+  "partnering": "none or brief hand contact in couples",
+  "levels_jumps_turns": "low to medium level bounces, occasional turns in place",
+  "costume_and_props": "colorful layered skirts with red, yellow, and white bands, headbands, and white tops",
+  "cannot_infer": "exact footwork details are obscured by long layered skirts and low-resolution video",
   "music_heard": {
    "instruments": [
     "drums",
@@ -37,31 +38,41 @@
   "signature_moments": [
    {
     "start_s": 2,
-    "end_s": 6,
-    "what": "dancers line up with bent knees and rapid hip shaking while stepping side to side"
+    "end_s": 10,
+    "what": "rapid hip shimmies while bouncing lightly on bent knees with arms held out"
    },
    {
     "start_s": 28,
-    "end_s": 32,
-    "what": "dancers raise arms out and bounce rhythmically while the drummers play an intensified beat"
+    "end_s": 38,
+    "what": "dancers moving in a line while keeping knees soft and performing fast shoulder and hip shimmies"
    },
    {
     "start_s": 58,
-    "end_s": 62,
-    "what": "dancers pair up, facing each other and holding hands while stepping in a circle"
+    "end_s": 68,
+    "what": "couples pairing up and stepping around each other with continuous bouncing and hip movement"
+   },
+   {
+    "start_s": 110,
+    "end_s": 122,
+    "what": "quick side-to-side travel steps with rapid hip vibration and arms gesturing"
+   },
+   {
+    "start_s": 160,
+    "end_s": 172,
+    "what": "synchronized group turning and lowering posture with rapid footwork"
    }
   ]
  },
  "verification": "model_candidate",
- "attempts": 1,
+ "attempts": 2,
  "identity": {
   "version": 2,
-  "asked_at": "2026-12-05T20:21:28Z",
+  "asked_at": "2026-12-26T17:20:24Z",
   "readings": [
    {
     "verdict": "this_dance",
-    "shows": "A theatrical performance of traditional Baganda dances including Bakisimba and Nankasa.",
-    "why": "The movements, music, and title align with the traditional Baganda dance styles described, despite the theatrical stage setting.",
+    "shows": "Traditional Baganda dance suite including Bakisimba, Nankasa, and Muwogola.",
+    "why": "The performance features the characteristic hip shimmies, rhythmic footwork, and traditional instrumentation associated with the Bakisimba-Nankasa-Muwogola suite of the Baganda people.",
     "model": "gemini-3.1-flash-lite"
    }
   ],

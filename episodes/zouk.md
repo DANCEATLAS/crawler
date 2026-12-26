@@ -2,7 +2,7 @@
 
 *Status: draft · built 2026-12-26 · judge 9.85 · 6/6 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): licensed images (3 needed); two or more connections; what to avoid / common mistakes
+**Gaps** (handed to the research queue): two or more connections; what to avoid / common mistakes
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)
@@ -22,7 +22,7 @@ NARRATION: Zouk was born in the late 1970s in Guadeloupe and Martinique, led by 
 NARRATION: It synthesized gwo ka, kadans, konpa, and biguine with modern electronic instrumentation.
 NARRATION: The name was popularized internationally by the 1984 Kassav' hit 'Zouk-la se sel medikaman nou ni'.
 ON SCREEN: Map: Guadeloupe and Martinique · Caribbean
-ON SCREEN: Image — MISSING
+ON SCREEN: Image 1 with attribution
 MUSIC: underscore
 
 ### 3. When it is danced (60 s) · `occasion`
@@ -56,10 +56,9 @@ MUSIC: the music brief's underscore at its own tempo; drop narration under the h
 ### 6. The costume and the setting (60 s) · `costume`
 NARRATION: Historically associated with Carnival and popular dance parties (zouk).
 NARRATION: Modern settings include dance clubs and festivals.
-ON SCREEN: Images — MISSING
+ON SCREEN: Image gallery: 3 licensed images with attribution
 ON SCREEN: Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'
 MUSIC: underscore
-NEEDS: images
 
 ### 7. The people (60 s) · `people`
 NARRATION: Kassav' (Pierre-Édouard Décimus, Georges Décimus, Jacob Desvarieux, Jean-Philippe Marthély, Jocelyne Béroard, Patrick Saint-Éloi), Zouk Machine, Tanya Saint-Val.
@@ -305,7 +304,7 @@ Narrator's wardrobe: the narrator wears the dance's traditional apparel, reconst
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
 Hero video: {'youtube_id': 'Y2hSomidg54', 'checked_by_vision_model': True, 'title': 'La Medicina - Zouk La Se Sel Medikaman Nou Ni'}
-Images: 0 licensed
+Images: 3 licensed — "berg-chabot-0081" by berg_chabot is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. Source: https://www.flickr.com/photos/72933517@N00/15168600073 (CC BY 2.0); "berg-chabot-0004" by berg_chabot is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. Source: https://www.flickr.com/photos/72933517@N00/15764337866 (CC BY 2.0); "berg-chabot-0129" by berg_chabot is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. Source: https://www.flickr.com/photos/72933517@N00/15602526628 (CC BY 2.0)
 Footage: ZOUK - PARTNER DANCE — https://archive.org/details/zouk-erola; Zouk Trio — https://archive.org/details/zouk-trio_202407; Zouk Partner Dance — https://archive.org/details/zouk_20240714
 Motifs: Carnival scenes, Studio recording equipment, Close-up of partner connection
 Costume notes: Historically associated with Carnival and popular dance parties (zouk). Modern settings include dance clubs and festivals.

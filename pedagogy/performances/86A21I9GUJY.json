@@ -1,0 +1,87 @@
+{
+ "youtube_id": "86A21I9GUJY",
+ "slug": "entree-de-ballet",
+ "dance": "Entrée de ballet",
+ "kind": "performance",
+ "analysed_at": "2026-12-26T17:09:52Z",
+ "url": "https://www.youtube.com/watch?v=86A21I9GUJY",
+ "identity_card": false,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 300,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "observation": {
+  "setting": "A stage in a concert hall, with a live ensemble of musicians on the side.",
+  "dancers": "A solo female dancer.",
+  "formation_and_space": "The dancer moves across the stage, often returning to the center.",
+  "posture": "Upright torso, knees are slightly bent, weight is shifted between feet.",
+  "footwork": "Small, precise steps, including glissades, assemblés, and small jumps, that align with the music's rhythm.",
+  "arms_and_hands": "Arms are held in various positions, often extended or curved, with graceful hand movements.",
+  "hips_and_torso": "The torso remains relatively still, with subtle shifts in weight.",
+  "partnering": "None.",
+  "levels_jumps_turns": "Small jumps, turns, and steps that maintain a consistent level.",
+  "costume_and_props": "A period-style costume with a full skirt, and a headpiece.",
+  "cannot_infer": "The video quality is low, making it difficult to see the exact footwork and weight transfer.",
+  "music_heard": {
+   "instruments": [
+    "harpsichord",
+    "lute",
+    "cello"
+   ],
+   "vocals": "none",
+   "tempo_feel": "moderate",
+   "meter_feel": "duple"
+  },
+  "signature_moments": [
+   {
+    "start_s": 0,
+    "end_s": 10,
+    "what": "The dancer performs a series of small, precise steps and turns, maintaining an upright posture."
+   },
+   {
+    "start_s": 37,
+    "end_s": 39,
+    "what": "The dancer executes a small, graceful jump."
+   },
+   {
+    "start_s": 114,
+    "end_s": 116,
+    "what": "The dancer performs a small, controlled jump."
+   },
+   {
+    "start_s": 210,
+    "end_s": 212,
+    "what": "The dancer executes a small, precise jump."
+   },
+   {
+    "start_s": 241,
+    "end_s": 243,
+    "what": "The dancer performs a small, graceful jump."
+   },
+   {
+    "start_s": 252,
+    "end_s": 254,
+    "what": "The dancer executes a small, controlled jump."
+   }
+  ]
+ },
+ "verification": "model_candidate",
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-26T17:19:13Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "A solo Baroque-style dance performance to Lully's music.",
+    "why": "The video depicts a period-style solo performance consistent with the historical Baroque entrée de ballet as described.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
+}

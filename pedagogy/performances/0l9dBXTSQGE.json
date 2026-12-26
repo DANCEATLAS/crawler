@@ -1,0 +1,56 @@
+{
+ "youtube_id": "0l9dBXTSQGE",
+ "slug": "nacni",
+ "dance": "Nacnī",
+ "kind": "performance",
+ "analysed_at": "2026-12-26T17:07:19Z",
+ "url": "https://www.youtube.com/watch?v=0l9dBXTSQGE",
+ "identity_card": false,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 300,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "observation": {
+  "setting": "A small, raised outdoor stage at night, decorated with fabric backdrops; a group of musicians sits on the floor to the side.",
+  "dancers": "One female dancer, solo.",
+  "formation_and_space": "The dancer moves across the stage, often circling or moving back and forth in front of the musicians.",
+  "posture": "Upright torso, knees slightly bent, weight shifts between feet.",
+  "footwork": "Rhythmic stepping, often involving small, quick steps and pivots, keeping time with the music; precise footwork is difficult to see due to the camera angle and distance.",
+  "arms_and_hands": "Arms are held at various levels, often with hands in expressive gestures; one hand frequently holds a microphone.",
+  "hips_and_torso": "Subtle hip sways and torso movements that follow the rhythm of the music.",
+  "partnering": "None.",
+  "levels_jumps_turns": "The dancer performs turns and pivots, maintaining a relatively low to moderate level.",
+  "costume_and_props": "A traditional sari, jewelry, and a microphone.",
+  "cannot_infer": "The low resolution and camera angle make it difficult to see the precise footwork and weight transfer.",
+  "music_heard": {
+   "instruments": [
+    "Drums",
+    "Cymbals",
+    "Wind instrument"
+   ],
+   "vocals": "Solo",
+   "tempo_feel": "moderate",
+   "meter_feel": "duple"
+  },
+  "signature_moments": []
+ },
+ "verification": "model_candidate",
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-26T17:18:55Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "A solo female performer dancing to Jhumur music on a stage.",
+    "why": "The title explicitly identifies the performer as a 'Nachni' (Shanti Devi), and the performance context matches the rural professional dance tradition described.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
+}

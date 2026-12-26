@@ -6,8 +6,8 @@
  "what_this_is": "the music card of this dance; music_cards.json says what a card is, what would fill each missing point, and what is never done",
  "points": {
   "held": 0,
-  "one_witness": 10,
-  "missing": 19
+  "one_witness": 11,
+  "missing": 18
  },
  "a_first_piece_could_be_asked_for": false,
  "the_music": {
@@ -42,17 +42,7 @@
  },
  "time": {
   "tempo": {
-   "state": "one witness",
-   "value": "its music runs at 90",
-   "witnesses": [
-    "the dance's research"
-   ],
-   "beats_a_minute": [
-    90,
-    90
-   ],
-   "measured": [],
-   "say_otherwise": 0
+   "state": "missing"
   },
   "meter": {
    "state": "one witness",
@@ -145,13 +135,43 @@
  },
  "teaching": {
   "calls": {
-   "state": "missing"
+   "state": "one witness",
+   "value": [
+    {
+     "call": "Don't rush",
+     "teachers": 1
+    },
+    {
+     "call": "Protect your face",
+     "teachers": 1
+    },
+    {
+     "call": "Toes pointing up",
+     "teachers": 1
+    },
+    {
+     "call": "Work both sides",
+     "teachers": 1
+    }
+   ],
+   "witnesses": [
+    "teachers, in filmed lessons"
+   ]
   },
   "own_called_instruction": {
    "state": "missing"
   },
   "what_goes_wrong_with_the_music": {
-   "state": "missing"
+   "state": "one witness",
+   "value": [
+    {
+     "says": "Crossing legs behind while doing Ginga",
+     "teacher": "Official RAWTRICKS"
+    }
+   ],
+   "witnesses": [
+    "teachers, in filmed lessons"
+   ]
   }
  },
  "judgement": {
@@ -169,5 +189,5 @@
   "the_tradition_is_named": "Brazil, South America",
   "inscribed_by_unesco": null
  },
- "updated": "2026-12-23"
+ "updated": "2026-12-26"
 }

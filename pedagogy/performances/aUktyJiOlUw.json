@@ -1,0 +1,76 @@
+{
+ "youtube_id": "aUktyJiOlUw",
+ "slug": "kuduro-angola",
+ "dance": "Kuduro",
+ "kind": "performance",
+ "analysed_at": "2026-12-26T17:11:46Z",
+ "url": "https://www.youtube.com/watch?v=aUktyJiOlUw",
+ "identity_card": false,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 300,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "observation": {
+  "setting": "open paved plaza in an urban area with modern buildings and traffic visible in the background, daytime",
+  "dancers": "three young men, grouped together",
+  "formation_and_space": "group formation facing the camera, moving in place and shifting slightly across the paved floor",
+  "posture": "upright torso with knees bent dynamically, shifting weight frequently between legs",
+  "footwork": "fast stepping with knee raises, jumps, foot extensions, and low squatting positions on the beat",
+  "arms_and_hands": "arms move actively with the rhythm, sometimes pointing, swinging wide, or held near the body",
+  "hips_and_torso": "bouncing and undulating torso movements coordinated with footwork",
+  "partnering": "none, solo dancing in a group",
+  "levels_jumps_turns": "frequent hops, low squats, and rapid level changes with occasional turns",
+  "costume_and_props": "casual streetwear; t-shirts, shorts, sneakers, and a pink beanie",
+  "cannot_infer": "exact foot placement details and rapid weight shifts due to video compression and camera framing",
+  "music_heard": {
+   "instruments": [
+    "synthesizer",
+    "electronic drums"
+   ],
+   "vocals": "chorus",
+   "tempo_feel": "fast",
+   "meter_feel": "duple"
+  },
+  "signature_moments": [
+   {
+    "start_s": 12,
+    "end_s": 15,
+    "what": "quick hopping step with legs kicking out to the side"
+   },
+   {
+    "start_s": 23,
+    "end_s": 26,
+    "what": "dropping into a low squat with legs extended outward"
+   },
+   {
+    "start_s": 44,
+    "end_s": 47,
+    "what": "synchronized fast jumping and leg flicking in a tight rhythm"
+   },
+   {
+    "start_s": 56,
+    "end_s": 59,
+    "what": "alternate high knee raises with rhythmic arm swinging"
+   }
+  ]
+ },
+ "verification": "model_candidate",
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-26T17:12:51Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "Angolan Kuduro street dance featuring fast footwork and low squatting movements.",
+    "why": "The video displays the characteristic high-velocity footwork, low squats, and electronic rhythm associated with the Angolan Kuduro dance style.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
+}

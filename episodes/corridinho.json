@@ -2,7 +2,7 @@
  "slug": "corridinho",
  "name": "Corridinho",
  "pack_version": "e2",
- "built_at": "2026-12-26T07:57:19Z",
+ "built_at": "2026-12-26T17:37:13Z",
  "researched_at": "2026-12-25T17:17:15Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -81,7 +81,7 @@
     ],
     "on_screen": [
      "Map: Portugal · Europe",
-     "Image — MISSING"
+     "Image 1 with attribution"
     ],
     "music": "underscore"
    },
@@ -147,13 +147,10 @@
      "In modern Portugal, it is regularly performed by ranchos folclóricos (folk performance groups) wearing regional traditional dress during local municipality events and cultural displays."
     ],
     "on_screen": [
-     "Images — MISSING",
+     "Image gallery: 3 licensed images with attribution",
      "Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'"
     ],
-    "music": "underscore",
-    "needs": [
-     "images"
-    ]
+    "music": "underscore"
    },
    {
     "code": "people",
@@ -711,7 +708,11 @@
    "dress_the_narrator": true,
    "restricted_attire": false,
    "from_sources": "Historically performed outdoors in open-air settings, the corridinho is strongly linked to Algarvian community life. In modern Portugal, it is regularly performed by ranchos folclóricos (folk performance groups) wearing regional traditional dress during local municipality events and cultural displays.",
-   "reference_images": [],
+   "reference_images": [
+    "https://www.flickr.com/photos/95914901@N08/38943897461",
+    "https://www.flickr.com/photos/95914901@N08/38943901871",
+    "https://www.flickr.com/photos/95914901@N08/27166486549"
+   ],
    "care": [
     "every element traceable to the costume notes or a licensed image; nothing added for effect",
     "no caricature, no exaggeration, no mixing of regions or eras",
@@ -719,7 +720,32 @@
     "credits name the tradition and the sources of the reconstruction"
    ]
   },
-  "images": [],
+  "images": [
+   {
+    "url": "https://live.staticflickr.com/4550/38943897461_c6e2f806b8_b.jpg",
+    "thumb": "https://live.staticflickr.com/4550/38943897461_c6e2f806b8_b.jpg",
+    "attribution": "\"CORRIDINHO 'Ò MALHAO'\" by joegoauk73 is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. Source: https://www.flickr.com/photos/95914901@N08/38943897461",
+    "license": "CC BY-SA 2.0",
+    "source_page": "https://www.flickr.com/photos/95914901@N08/38943897461",
+    "description": ""
+   },
+   {
+    "url": "https://live.staticflickr.com/4686/38943901871_b7f602edd3_b.jpg",
+    "thumb": "https://live.staticflickr.com/4686/38943901871_b7f602edd3_b.jpg",
+    "attribution": "\"CORRIDINHO 'Ò MALHAO'\" by joegoauk73 is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. Source: https://www.flickr.com/photos/95914901@N08/38943901871",
+    "license": "CC BY-SA 2.0",
+    "source_page": "https://www.flickr.com/photos/95914901@N08/38943901871",
+    "description": ""
+   },
+   {
+    "url": "https://live.staticflickr.com/4639/27166486549_0a0f29f3b2_b.jpg",
+    "thumb": "https://live.staticflickr.com/4639/27166486549_0a0f29f3b2_b.jpg",
+    "attribution": "\"CORRIDINHO 'Ò MALHAO'\" by joegoauk73 is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. Source: https://www.flickr.com/photos/95914901@N08/27166486549",
+    "license": "CC BY-SA 2.0",
+    "source_page": "https://www.flickr.com/photos/95914901@N08/27166486549",
+    "description": ""
+   }
+  ],
   "footage": [],
   "motifs": [
    "Couples rotating in a large outdoor circle",
@@ -750,7 +776,6 @@
  "gaps": [
   "tempo (bpm)",
   "a verified recording to listen to",
-  "licensed images (3 needed)",
   "licensed reference footage",
   "notable figures",
   "lineage"
@@ -764,6 +789,6 @@
  "claims_verified": 7,
  "claims": 7,
  "polished": false,
- "input_fingerprint": "55123820c18d5a1100159ae28abe1798c96ad3ef509997c66b8d12767cbcbe33",
+ "input_fingerprint": "7cff8ae034924d5ff038d714a73884bb53b547a77de71e3f68e2ca57db79b1e0",
  "hero_checked": "pass"
 }

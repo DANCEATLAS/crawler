@@ -208,40 +208,12 @@
  },
  "readiness": {
   "standard": "AR-2",
-  "have": 3,
+  "have": 10,
   "of": 15,
   "missing": [
    {
-    "key": "story",
-    "label": "origins, meaning and occasions, dress and setting — written from sources"
-   },
-   {
     "key": "footwork_counts",
     "label": "the steps with their counts"
-   },
-   {
-    "key": "posture",
-    "label": "posture"
-   },
-   {
-    "key": "arms",
-    "label": "arms and hands"
-   },
-   {
-    "key": "formation",
-    "label": "formation and use of space"
-   },
-   {
-    "key": "signature_moves",
-    "label": "two or more signature moves"
-   },
-   {
-    "key": "rhythm",
-    "label": "tempo, meter or the teacher's count"
-   },
-   {
-    "key": "sound",
-    "label": "the instruments and what the music sounds like"
    },
    {
     "key": "lesson_plan",
@@ -259,8 +231,69 @@
     "key": "picture",
     "label": "a licensed picture or licensed footage"
    }
-  ]
+  ],
+  "via": {
+   "posture": "performance",
+   "arms": "performance",
+   "formation": "performance",
+   "signature_moves": "performance",
+   "rhythm": "performance",
+   "sound": "performance"
+  }
  },
+ "performances": [
+  {
+   "youtube_id": "nOEEhCkJ1bM",
+   "url": "https://www.youtube.com/watch?v=nOEEhCkJ1bM",
+   "analysed_on": "2026-12-26",
+   "observation": {
+    "setting": "A school stage during a graduation ceremony, decorated with flowers and banners.",
+    "dancers": "Eight dancers: four men and four women, arranged in four couples.",
+    "formation_and_space": "The dancers start in a line, then move into couples, and occasionally form a circle or change positions on the stage.",
+    "posture": "Upright torso, with knees slightly bent and flexible, maintaining a light and lively posture.",
+    "footwork": "The footwork is rhythmic and lively, involving steps that align with the beat. It includes side-to-side movements, small hops, and turns. The exact details of the footwork are difficult to see due to the camera angle and distance.",
+    "arms_and_hands": "The arms and hands are used expressively, often held in a graceful, slightly raised position. The dancers sometimes hold their skirts or use their hands to gesture in time with the music.",
+    "hips_and_torso": "The hips and torso are used with subtle, rhythmic movements that complement the footwork, adding to the overall grace and liveliness of the dance.",
+    "partnering": "The dancers perform in couples, with some contact and coordinated movements, suggesting a lead-and-follow dynamic, although they also dance independently within their pairs.",
+    "levels_jumps_turns": "The dance includes small jumps, turns, and occasional changes in level, such as bending the knees or crouching slightly.",
+    "costume_and_props": "The women wear long, flowing skirts and headscarves, while the men wear vests over shirts and trousers. The costumes are colorful and traditional in style.",
+    "cannot_infer": "The exact footwork and weight transfer are difficult to determine due to the camera distance and the resolution of the video.",
+    "music_heard": {
+     "instruments": [
+      "Violin",
+      "Accordion",
+      "Guitar",
+      "Percussion"
+     ],
+     "vocals": "chorus",
+     "tempo_feel": "moderate",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 20,
+      "end_s": 30,
+      "what": "The dancers perform a synchronized step-and-turn sequence while moving in their couple formations."
+     },
+     {
+      "start_s": 120,
+      "end_s": 130,
+      "what": "The couples perform a graceful, coordinated turn while holding hands."
+     },
+     {
+      "start_s": 215,
+      "end_s": 225,
+      "what": "The dancers perform a rhythmic, synchronized footwork pattern while moving in a circle."
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
@@ -270,6 +303,6 @@
   "polished": false,
   "file": "episodes/branyo.json"
  },
- "fingerprint": "27ed7a437a1e5c5a",
+ "fingerprint": "c0c799f1b853f901",
  "updated": "2026-12-26"
 }

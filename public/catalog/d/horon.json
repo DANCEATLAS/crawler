@@ -284,7 +284,7 @@
  },
  "readiness": {
   "standard": "AR-2",
-  "have": 11,
+  "have": 13,
   "of": 15,
   "missing": [
    {
@@ -294,20 +294,179 @@
    {
     "key": "lesson_plan",
     "label": "ordered basic steps or a lesson ladder"
-   },
-   {
-    "key": "mistakes",
-    "label": "what to avoid: common mistakes or safety"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson the machine studied, with timestamps"
    }
   ],
   "via": {
-   "rhythm": "performance"
+   "rhythm": "lesson",
+   "mistakes": "lesson",
+   "study_video": "lesson"
   }
  },
+ "lessons": [
+  {
+   "youtube_id": "-f_uw9jXw2k",
+   "url": "https://www.youtube.com/watch?v=-f_uw9jXw2k",
+   "title": "Düz #horon nasıl oynanır? Basit ve net kolay anlatım,uygulama.Kaliteli ses #dancetutorial #dance",
+   "channel": "Dance with Devrim ",
+   "analysed_on": "2026-12-26",
+   "level": "beginner",
+   "language": "Turkish",
+   "counting_scheme": "1-2-3-4-5-6-7-8-9-10",
+   "parts": [
+    {
+     "t": "0:00",
+     "seconds": 0,
+     "segment": "intro",
+     "note": "The teacher introduces the dance and the setting."
+    },
+    {
+     "t": "0:15",
+     "seconds": 15,
+     "segment": "full_demo",
+     "note": "The teacher performs the full sequence to music."
+    },
+    {
+     "t": "0:30",
+     "seconds": 30,
+     "segment": "breakdown",
+     "note": "The teacher breaks down the first four counts."
+    },
+    {
+     "t": "0:55",
+     "seconds": 55,
+     "segment": "breakdown",
+     "note": "The teacher explains the fifth and sixth counts."
+    },
+    {
+     "t": "1:08",
+     "seconds": 68,
+     "segment": "slow_practice",
+     "note": "The teacher combines the first seven counts."
+    },
+    {
+     "t": "1:15",
+     "seconds": 75,
+     "segment": "breakdown",
+     "note": "The teacher focuses on the sixth count being in the air."
+    },
+    {
+     "t": "1:33",
+     "seconds": 93,
+     "segment": "breakdown",
+     "note": "The teacher explains the final counts (8, 9, 10)."
+    },
+    {
+     "t": "1:45",
+     "seconds": 105,
+     "segment": "slow_practice",
+     "note": "The teacher combines all ten counts."
+    },
+    {
+     "t": "2:20",
+     "seconds": 140,
+     "segment": "other",
+     "note": "The teacher explains the backward movement."
+    },
+    {
+     "t": "2:30",
+     "seconds": 150,
+     "segment": "music_practice",
+     "note": "The teacher performs the sequence with music."
+    }
+   ],
+   "steps": [
+    {
+     "name": "Düz Horon",
+     "counts": "1-10",
+     "description": "A sequence of steps involving forward and backward movement with leg lifts."
+    }
+   ],
+   "cues": [
+    "Sağ bas, sol at, sol bas, sağ at",
+    "Sağ'ı vur, sol havada",
+    "Sekiz, dokuz, on"
+   ],
+   "images": [
+    "Sanki ayağının ucunda bir taş varmış gibi"
+   ],
+   "common_mistakes": [
+    "Kalçadan atmayın"
+   ],
+   "safety": [
+    "Diz kapağıyla rahatça gönderin"
+   ],
+   "teacher_style": "The teacher is direct and encouraging, focusing on breaking down complex movements into manageable counts. He uses a clear, step-by-step approach to ensure the student understands the rhythm and footwork.",
+   "distinctive_method": "The teacher uses a specific 'stone on the toe' metaphor to teach the lightness and control required for the leg movements.",
+   "what_works": [
+    "Clear, slow-motion demonstrations",
+    "Verbal counting synchronized with movement"
+   ],
+   "what_hinders": [
+    "Lack of close-up shots for footwork"
+   ],
+   "evidence": [
+    {
+     "start_s": 15,
+     "end_s": 20,
+     "topic": "movement",
+     "observation": "The teacher performs the full sequence of the dance, moving forward and backward with rhythmic steps.",
+     "viewpoint": "back, mirror",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 35,
+     "end_s": 40,
+     "topic": "teaching",
+     "observation": "The teacher demonstrates the first four counts, stepping right, left, left, right.",
+     "viewpoint": "back, mirror",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 58,
+     "end_s": 65,
+     "topic": "teaching",
+     "observation": "The teacher explains the fifth and sixth counts, emphasizing the leg lift on the sixth count.",
+     "viewpoint": "back, mirror",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 110,
+     "end_s": 115,
+     "topic": "teaching",
+     "observation": "The teacher combines the first seven counts, showing the flow of the movement.",
+     "viewpoint": "back, mirror",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 133,
+     "end_s": 145,
+     "topic": "teaching",
+     "observation": "The teacher breaks down the final counts, showing the placement of the feet.",
+     "viewpoint": "front, mirror",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 230,
+     "end_s": 240,
+     "topic": "movement",
+     "observation": "The teacher performs the full sequence with music, demonstrating the speed and rhythm.",
+     "viewpoint": "front, mirror",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "performances": [
   {
    "youtube_id": "Ld0Q3RlDqQs",
@@ -368,11 +527,11 @@
   "status": "draft",
   "chapters": 3,
   "scenes": 37,
-  "gaps": 8,
+  "gaps": 7,
   "runtime_min": 50,
   "polished": false,
   "file": "episodes/horon.json"
  },
- "fingerprint": "adacc054c2952b9c",
+ "fingerprint": "f1958a4e0d817992",
  "updated": "2026-12-26"
 }

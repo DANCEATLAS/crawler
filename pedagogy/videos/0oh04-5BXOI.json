@@ -73,9 +73,28 @@
   ],
   "steps_taught": [
    {
-    "name": "Step to the right and left",
+    "name": "Basic vima with symbolic steps",
     "counts": "1-2-3",
-    "description": "Stepping to the right and left with alternate footwork"
+    "description": "Step right foot forward, left foot forward, right foot forward with weight; Hands behind back",
+    "t": "02:34"
+   },
+   {
+    "name": "Vima with spin",
+    "counts": "1-2-3",
+    "description": "Step right foot forward, spin left, right, left; Hands behind back, turning",
+    "t": "03:22"
+   },
+   {
+    "name": "Left foot vima",
+    "counts": "1-2-3",
+    "description": "Step left foot forward, right, left; Hands behind back",
+    "t": "04:18"
+   },
+   {
+    "name": "Left foot vima with spin",
+    "counts": "1-2-3",
+    "description": "Step left foot forward, spin right, left, right; Hands behind back, turning",
+    "t": "05:04"
    }
   ],
   "absorbability": {
@@ -139,7 +158,175 @@
     "verification": "model_candidate"
    }
   ],
-  "distinctive_method": "Separation of theoretical lecture by the department head from physical demonstration by student instructors."
+  "distinctive_method": "Separation of theoretical lecture by the department head from physical demonstration by student instructors.",
+  "steps_first_study": [
+   {
+    "name": "Step to the right and left",
+    "counts": "1-2-3",
+    "description": "Stepping to the right and left with alternate footwork"
+   }
+  ]
  },
- "attempts": 1
+ "attempts": 1,
+ "steps_study": {
+  "version": 3,
+  "asked_at": "2026-12-26T16:49:57Z",
+  "window": {
+   "start_s": 96,
+   "end_s": 576,
+   "resolution": "low"
+  },
+  "human_verified": false,
+  "readings": [
+   {
+    "teaches_steps": true,
+    "counts_aloud": true,
+    "counting": "1-2-3",
+    "steps": [
+     {
+      "t": "02:34",
+      "name": "Basic vima with symbolic steps",
+      "counts": "1-2-3",
+      "feet": "Step right foot forward, left foot forward, right foot forward with weight",
+      "body": "Hands behind back"
+     },
+     {
+      "t": "03:22",
+      "name": "Vima with spin",
+      "counts": "1-2-3",
+      "feet": "Step right foot forward, spin left, right, left",
+      "body": "Hands behind back, turning"
+     },
+     {
+      "t": "04:18",
+      "name": "Left foot vima",
+      "counts": "1-2-3",
+      "feet": "Step left foot forward, right, left",
+      "body": "Hands behind back"
+     },
+     {
+      "t": "05:04",
+      "name": "Left foot vima with spin",
+      "counts": "1-2-3",
+      "feet": "Step left foot forward, spin right, left, right",
+      "body": "Hands behind back, turning"
+     },
+     {
+      "t": "06:54",
+      "name": "Diagonal step",
+      "counts": "1-2-3",
+      "feet": "Step diagonal right, left, right",
+      "body": "Hands behind back"
+     },
+     {
+      "t": "08:54",
+      "name": "Side vima",
+      "counts": "1-2-3",
+      "feet": "Step side left, right, left",
+      "body": "Hands on hips"
+     }
+    ],
+    "pattern": "The basic Syrtos pattern consists of alternating forward vima sequences and turning vima sequences, performed in a line or solo.",
+    "cannot_tell": "Speed of music, specific hand holds between dancers.",
+    "model": "gemini-3.5-flash-lite"
+   },
+   {
+    "teaches_steps": true,
+    "counts_aloud": true,
+    "counting": "1-2-3",
+    "steps": [
+     {
+      "t": "02:33",
+      "name": "Basic step",
+      "counts": "1-2-3",
+      "feet": "Step right, step left, step right",
+      "body": "Hands on hips"
+     },
+     {
+      "t": "02:49",
+      "name": "Basic step",
+      "counts": "1-2-3",
+      "feet": "Step right, step left, step right",
+      "body": "Hands on hips"
+     },
+     {
+      "t": "03:06",
+      "name": "Basic step",
+      "counts": "1-2-3",
+      "feet": "Step left, step right, step left",
+      "body": "Hands on hips"
+     },
+     {
+      "t": "03:21",
+      "name": "Basic step",
+      "counts": "1-2-3",
+      "feet": "Step right, step left, step right",
+      "body": "Hands on hips"
+     },
+     {
+      "t": "03:40",
+      "name": "Basic step",
+      "counts": "1-2-3",
+      "feet": "Step left, step right, step left",
+      "body": "Hands on hips"
+     },
+     {
+      "t": "03:51",
+      "name": "Basic step",
+      "counts": "1-2-3",
+      "feet": "Step right, step left, step right",
+      "body": "Hands on hips"
+     },
+     {
+      "t": "04:17",
+      "name": "Basic step",
+      "counts": "1-2-3",
+      "feet": "Step right, step left, step right",
+      "body": "Hands on hips"
+     },
+     {
+      "t": "04:41",
+      "name": "Basic step",
+      "counts": "1-2-3",
+      "feet": "Step left, step right, step left",
+      "body": "Hands on hips"
+     },
+     {
+      "t": "04:57",
+      "name": "Basic step",
+      "counts": "1-2-3",
+      "feet": "Step right, step left, step right",
+      "body": "Hands on hips"
+     },
+     {
+      "t": "05:04",
+      "name": "Basic step",
+      "counts": "1-2-3",
+      "feet": "Step left, step right, step left",
+      "body": "Hands on hips"
+     },
+     {
+      "t": "05:56",
+      "name": "Basic step",
+      "counts": "1-2-3",
+      "feet": "Step right, step left, step right",
+      "body": "Hands on hips"
+     },
+     {
+      "t": "06:08",
+      "name": "Basic step",
+      "counts": "1-2-3",
+      "feet": "Step left, step right, step left",
+      "body": "Hands on hips"
+     }
+    ],
+    "pattern": "The basic step is repeated, alternating the starting foot.",
+    "cannot_tell": "The video is in Greek, which I cannot follow.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "status": "ok",
+  "likeness": 0.67,
+  "agree": "same_moments"
+ }
 }

@@ -6,8 +6,8 @@
  "what_this_is": "the music card of this dance; music_cards.json says what a card is, what would fill each missing point, and what is never done",
  "points": {
   "held": 0,
-  "one_witness": 11,
-  "missing": 18
+  "one_witness": 10,
+  "missing": 19
  },
  "a_first_piece_could_be_asked_for": false,
  "the_music": {
@@ -31,7 +31,7 @@
   },
   "described": {
    "state": "one witness",
-   "value": "A high-energy percussive ensemble featuring three hollowed-log drums topped with cowhide—staccato caja, deep bass repujador, and high repicador—driving a solo female cantalante voice that calls out four-line coplas, answered by double handclaps and choral refrain.",
+   "value": "A high-energy blend of solo female vocals reciting coplas, backed by a chorus and crowd handclapping twice per measure over three distinct cowhide drums.",
    "witnesses": [
     "the dance's research"
    ]
@@ -42,11 +42,7 @@
    "state": "missing"
   },
   "meter": {
-   "state": "one witness",
-   "value": "2/4 (clapping twice to a measure)",
-   "witnesses": [
-    "the dance's research"
-   ]
+   "state": "missing"
   },
   "counted": {
    "state": "one witness",
@@ -59,7 +55,7 @@
   },
   "rhythm_cell": {
    "state": "one witness",
-   "value": "Audience handclaps twice per measure against staccato caja strokes and high-pitched repicador accents over a deep repujador bass pattern.",
+   "value": "Call-and-response vocal syncopation with staccato drum accents and double handclaps per measure",
    "witnesses": [
     "the dance's research"
    ]
@@ -115,7 +111,9 @@
    "value": [
     "caja",
     "repujador",
-    "repicador"
+    "repicador",
+    "handclaps",
+    "female lead voice (cantalante)"
    ],
    "witnesses": [
     "the dance's research"
@@ -124,7 +122,7 @@
   },
   "voice": {
    "state": "one witness",
-   "value": "Call-and-response between a solo female singer (cantalante) and a female chorus (estribillio).",
+   "value": "Solo female cantalante singing lead coplas with responsive female chorus and crowd echoes",
    "witnesses": [
     "the dance's research"
    ]
@@ -142,7 +140,7 @@
  "form": {
   "form": {
    "state": "one witness",
-   "value": "Solo cantalante verse (copla) followed by chorus response (estribillio).",
+   "value": "Call-and-response strophic verse form (coplas)",
    "witnesses": [
     "the dance's research"
    ]
@@ -208,5 +206,5 @@
   "the_tradition_is_named": "Panama, Central America",
   "inscribed_by_unesco": null
  },
- "updated": "2026-12-19"
+ "updated": "2026-12-26"
 }

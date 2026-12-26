@@ -1,10 +1,11 @@
 {
  "youtube_id": "EtKfru3fEWc",
- "slug": "balos",
- "dance": "Balos",
+ "slug": "syrtos",
+ "dance": "Syrtos",
  "kind": "performance",
- "analysed_at": "2026-11-20T20:01:05Z",
+ "analysed_at": "2026-12-26T17:04:27Z",
  "url": "https://www.youtube.com/watch?v=EtKfru3fEWc",
+ "identity_card": false,
  "observation_window": {
   "start_s": 0,
   "end_s": 300,
@@ -14,38 +15,50 @@
  },
  "status": "ok",
  "observation": {
-  "setting": "outdoor wooden deck in a backyard",
-  "dancers": "one male instructor demonstrating solo",
-  "formation_and_space": "solo dancer practicing steps on a wooden deck",
+  "setting": "outdoor wooden deck in front of a wooden fence and building",
+  "dancers": "one man demonstrating solo",
+  "formation_and_space": "solo dancer moving forward, backward, and side-to-side on the deck",
   "posture": "upright torso, relaxed knees, weight shifting between feet",
-  "footwork": "stepping forward, backward, and side-to-side in a 3-count pattern: step on left (1), shift weight to right (2), back to left (3), then reverse or cross",
-  "arms_and_hands": "arms relaxed by sides or out of view during footwork demonstrations",
-  "hips_and_torso": "minimal torso movement, maintaining upright posture",
+  "footwork": "stepping forward, backward, and across in a repeating three-step pattern followed by weight shifts (1-2-3 back 2-3)",
+  "arms_and_hands": "arms relaxed at sides, not holding anyone in this solo demonstration",
+  "hips_and_torso": "minimal torso movement, natural sway with weight transfers",
   "partnering": "none",
-  "levels_jumps_turns": "standing level, turning during side steps",
-  "costume_and_props": "tracksuit trousers and t-shirt, casual shoes, no props",
-  "cannot_infer": "upper body posture and arm positions during full dance sequence are largely occluded as the camera focuses on footwork from behind",
+  "levels_jumps_turns": "stepping at a constant level, turning to change direction between steps",
+  "costume_and_props": "t-shirt, dark sweatpants with side stripes, and trainers; no props",
+  "cannot_infer": "upper body and arms are not visible during the footwork close-up shots; exact hand holds cannot be seen as it is a solo instruction video",
   "music_heard": {
    "instruments": [
     "accordion",
-    "stringed instrument"
+    "percussion",
+    "string instrument"
    ],
    "vocals": "chorus",
    "tempo_feel": "moderate",
    "meter_feel": "duple"
   },
-  "signature_moments": []
+  "signature_moments": [
+   {
+    "start_s": 45,
+    "end_s": 51,
+    "what": "three-step forward sequence with alternating feet"
+   },
+   {
+    "start_s": 108,
+    "end_s": 113,
+    "what": "stepping back with weight transfers"
+   }
+  ]
  },
  "verification": "model_candidate",
- "attempts": 1,
+ "attempts": 2,
  "identity": {
   "version": 2,
-  "asked_at": "2026-12-01T00:53:16Z",
+  "asked_at": "2026-12-26T17:15:25Z",
   "readings": [
    {
     "verdict": "this_dance",
-    "shows": "a solo instructor demonstrating basic steps for Syrtos and Balos",
-    "why": "The video teaches the basic footwork for the Balos, which is a standard pedagogical approach for a complex paired dance.",
+    "shows": "A solo demonstration of Syrtos dance steps.",
+    "why": "The video demonstrates the basic footwork and movement patterns characteristic of the Syrtos, even though performed solo for instructional purposes.",
     "model": "gemini-3.1-flash-lite"
    }
   ],

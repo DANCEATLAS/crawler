@@ -258,28 +258,36 @@
     ]
    },
    "occasion": {
-    "grade": "not_compared",
+    "grade": "general",
     "kinds": [
      "words",
      "film"
     ],
+    "in_their_words": {
+     "first": "television shows",
+     "second": "television studio"
+    },
     "grades": [
      "care.where_it_belongs"
     ]
    },
    "dress": {
-    "grade": "not_compared",
+    "grade": "read",
     "kinds": [
      "words",
      "film"
     ]
    },
    "formation": {
-    "grade": "not_compared",
+    "grade": "held",
     "kinds": [
      "words",
      "film"
-    ]
+    ],
+    "in_their_words": {
+     "first": "Line formation",
+     "second": "in a line"
+    }
    },
    "partnering": {
     "grade": "not_compared",
@@ -353,11 +361,11 @@
    }
   },
   "counts": {
-   "held": 1,
-   "general": 0,
+   "held": 2,
+   "general": 1,
    "otherwise": 0,
-   "read": 0,
-   "not_compared": 6,
+   "read": 1,
+   "not_compared": 3,
    "one": 6
   }
  },

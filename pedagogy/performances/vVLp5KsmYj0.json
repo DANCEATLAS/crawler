@@ -1,0 +1,73 @@
+{
+ "youtube_id": "vVLp5KsmYj0",
+ "slug": "moreska",
+ "dance": "Moreška",
+ "kind": "performance",
+ "analysed_at": "2026-12-26T17:04:18Z",
+ "url": "https://www.youtube.com/watch?v=vVLp5KsmYj0",
+ "identity_card": false,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 300,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "observation": {
+  "setting": "an open-air courtyard with stone walls and a stone well, before a seated audience at night, and during daytime instruction in similar settings",
+  "dancers": "group of men in dual attires (one faction in red-and-gold tunics with white tunics underneath and white caps, another faction in black velvet and white tunics with plumed black-and-white caps), plus a solo woman in a white button-down shirt and pink trousers during learning segments, and later a female figure in a white veil and yellow skirt in the performance",
+  "formation_and_space": "two opposing lines or groups facing each other, moving across the courtyard floor, circling, and clashing with swords",
+  "posture": "upright, athletic posture with bent knees, weight shifting actively between feet for jumping and lunging",
+  "footwork": "energetic leaping, jumping, skips, rapid stepping, and lunges timed to the music and sword strikes",
+  "arms_and_hands": "arms held up or swinging while holding iron swords (maces/sabers) in both hands, clashing swords with partners",
+  "hips_and_torso": "torso remains upright and dynamic with upper body engagement for sword fighting and jumping; no isolated hip movements visible",
+  "partnering": "confrontational partnering with sword-to-sword contact, striking, parrying, and group formations representing combat narratives",
+  "levels_jumps_turns": "frequent high jumps, leaps, lunges, and dancers falling to the ground in simulated defeat",
+  "costume_and_props": "faction one wears red-and-gold tunics with white sleeves and decorated caps; faction two wears black and white velvet tunics with plumed caps; all male dancers carry metal swords; a female dancer wears a veil and long skirt",
+  "cannot_infer": "fast footwork detail and exact weight distribution are obscured by rapid motion, low-light night conditions, and camera cuts",
+  "music_heard": {
+   "instruments": [
+    "brass",
+    "wind instruments",
+    "percussion",
+    "live band"
+   ],
+   "vocals": "none",
+   "tempo_feel": "fast",
+   "meter_feel": "duple"
+  },
+  "signature_moments": [
+   {
+    "start_s": 35,
+    "end_s": 37,
+    "what": "Group of dancers leaping and clashing swords in unison across the courtyard"
+   },
+   {
+    "start_s": 42,
+    "end_s": 46,
+    "what": "Dancers paired up, parrying and striking swords while stepping dynamically"
+   },
+   {
+    "start_s": 120,
+    "end_s": 124,
+    "what": "Fast-paced sword clashing circle movement with jumps and lunges around the well"
+   }
+  ]
+ },
+ "verification": "model_candidate",
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-26T17:20:42Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "The traditional Moreška sword dance performed in Korčula, Croatia.",
+    "why": "The video depicts the specific sword-battle drama, costumes, and sword-clashing figures characteristic of the Korčula Moreška.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
+}

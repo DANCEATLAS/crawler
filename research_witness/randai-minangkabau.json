@@ -1,0 +1,169 @@
+{
+ "slug": "randai-minangkabau",
+ "version": 4,
+ "fingerprint": "5b19e1180dd796ce",
+ "asked_at": "2026-12-26T17:46:53Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Randai",
+   "kind": "encyclopedia",
+   "chars": 1170
+  },
+  {
+   "url": "https://fr.wikipedia.org/wiki/Randai",
+   "kind": "encyclopedia",
+   "chars": 965
+  },
+  {
+   "url": "https://doi.org/10.26499/jentera.v7i2.932",
+   "kind": "study",
+   "chars": 1388,
+   "index": "doaj",
+   "title": "KEARIFAN LOKAL BUDAYA MINANGKABAU DALAM SENI PERTUNJUKKAN TRADISIONAL RANDAI"
+  },
+  {
+   "url": "https://doi.org/10.25077/puitika.13.2.150--161.2017",
+   "kind": "study",
+   "chars": 1243,
+   "index": "doaj",
+   "title": "PENGEMBANGAN SPIRIT LOKAL “BAKUREH” KE DALAM SENI PERTUNJUKAN"
+  },
+  {
+   "url": "https://doi.org/10.24821/resital.v15i2.849",
+   "kind": "study",
+   "chars": 2119,
+   "index": "doaj",
+   "title": "Musik Internal dan Eksternal dalam Kesenian Randai"
+  },
+  {
+   "url": "https://doi.org/10.24821/resital.v20i3.3394",
+   "kind": "study",
+   "chars": 3000,
+   "index": "doaj",
+   "title": "Metode ‘TaTuPa’ Tabuh Tubuh Padusi sebagai Musik Internal Visualisasi Koreografi NeoRandai"
+  },
+  {
+   "url": "https://doi.org/10.15294/harmonia.v19i1.19185",
+   "kind": "study",
+   "chars": 1281,
+   "index": "doaj",
+   "title": "Acting, Movements, and the Three Important Components Configuration in Marginalizing Randai as an Entertainment Show"
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of this dance with its year changed",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "Randai is a folk theater tradition of the Minangkabau ethnic group in West Sumatra.",
+   "stands_on": "https://en.wikipedia.org/wiki/Randai",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The performance incorporates music, singing, dance, drama, and the martial art of silat.",
+   "stands_on": "https://en.wikipedia.org/wiki/Randai",
+   "said_too": [
+    {
+     "source": "https://fr.wikipedia.org/wiki/Randai",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "il mêle musique, danse, chant, théâtre et un art martial, le silat."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "It is performed as a theater-in-the-round to promote unity between audience and performers.",
+   "stands_on": "https://en.wikipedia.org/wiki/Randai",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Randai originated in the early 20th century from a fusion of local traditions.",
+   "stands_on": "https://en.wikipedia.org/wiki/Randai",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Women have participated in Randai since the 1960s.",
+   "stands_on": "https://en.wikipedia.org/wiki/Randai",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Performances are often held during traditional festivals like harvests or weddings.",
+   "stands_on": "https://fr.wikipedia.org/wiki/Randai",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Complex stories in Randai can take several nights to complete.",
+   "stands_on": "https://fr.wikipedia.org/wiki/Randai",
+   "said_too": [
+    {
+     "source": "https://en.wikipedia.org/wiki/Randai",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "complex stories may span a number of nights."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "Randai is specifically associated with Padang Panjang in West Sumatra.",
+   "stands_on": "https://www.wikidata.org/wiki/Q2737124",
+   "said_too": [],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 7,
+  "names_nothing": 0,
+  "from_its_own_source": 2,
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 6,
+  "same": 2,
+  "otherwise": 0,
+  "part": 3,
+  "no": 0,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [
+  {
+   "statement": 0,
+   "source": "https://fr.wikipedia.org/wiki/Randai",
+   "quote": "Le Randai est un théâtre dansé traditionnel pratiqué par les Minangkabau",
+   "why": "part"
+  },
+  {
+   "statement": 2,
+   "source": "https://fr.wikipedia.org/wiki/Randai",
+   "quote": "C'est une forme de théâtre en rond pour établir une forme d’unité et d'égalité entre les participants.",
+   "why": "part"
+  },
+  {
+   "statement": 5,
+   "source": "https://en.wikipedia.org/wiki/Randai",
+   "quote": "Randai is usually performed for traditional ceremonies and festivals",
+   "why": "part"
+  }
+ ],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 5,
+  "hal": 0,
+  "eric": 0
+ }
+}

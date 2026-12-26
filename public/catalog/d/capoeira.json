@@ -595,20 +595,227 @@
  },
  "readiness": {
   "standard": "AR-2",
-  "have": 13,
+  "have": 14,
   "of": 15,
   "missing": [
    {
     "key": "footwork_counts",
     "label": "the steps with their counts"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson the machine studied, with timestamps"
    }
   ],
+  "via": {
+   "study_video": "lesson"
+  },
   "ritual_context": true
  },
+ "lessons": [
+  {
+   "youtube_id": "SYCkpOTcONY",
+   "url": "https://www.youtube.com/watch?v=SYCkpOTcONY",
+   "title": "How to Start Capoeira 8 exercises",
+   "channel": "Official RAWTRICKS",
+   "analysed_on": "2026-12-26",
+   "level": "beginner",
+   "language": "English",
+   "parts": [
+    {
+     "t": "0:00",
+     "seconds": 0,
+     "segment": "intro",
+     "note": "The teacher introduces the topic and gives advice on how to get started with Capoeira."
+    },
+    {
+     "t": "1:08",
+     "seconds": 68,
+     "segment": "context",
+     "note": "The teacher explains the four fundamental elements of Capoeira: stance, offense, defense, and mobility."
+    },
+    {
+     "t": "1:38",
+     "seconds": 98,
+     "segment": "breakdown",
+     "note": "The teacher breaks down the 'Paralela' stance."
+    },
+    {
+     "t": "2:08",
+     "seconds": 128,
+     "segment": "breakdown",
+     "note": "The teacher breaks down the 'Ginga' movement."
+    },
+    {
+     "t": "2:39",
+     "seconds": 159,
+     "segment": "breakdown",
+     "note": "The teacher breaks down the 'Esquiva Lateral' defense."
+    },
+    {
+     "t": "3:05",
+     "seconds": 185,
+     "segment": "breakdown",
+     "note": "The teacher breaks down the 'Esquiva de Frente' defense."
+    },
+    {
+     "t": "3:24",
+     "seconds": 204,
+     "segment": "breakdown",
+     "note": "The teacher breaks down the 'Meia Lua de Frente' kick."
+    },
+    {
+     "t": "3:40",
+     "seconds": 220,
+     "segment": "breakdown",
+     "note": "The teacher breaks down the 'Bencao' kick."
+    },
+    {
+     "t": "4:10",
+     "seconds": 250,
+     "segment": "breakdown",
+     "note": "The teacher breaks down the 'Au' movement."
+    },
+    {
+     "t": "4:30",
+     "seconds": 270,
+     "segment": "breakdown",
+     "note": "The teacher breaks down the '1ro Role' combination."
+    },
+    {
+     "t": "5:09",
+     "seconds": 309,
+     "segment": "recap",
+     "note": "The teacher concludes the lesson and encourages students to practice."
+    }
+   ],
+   "steps": [
+    {
+     "name": "Paralela",
+     "description": "A standing position with feet slightly wider than shoulders."
+    },
+    {
+     "name": "Ginga",
+     "description": "A rhythmic sidestep that is the fundamental movement of Capoeira."
+    },
+    {
+     "name": "Esquiva Lateral",
+     "description": "A defensive move to avoid an attack by dodging low to the side."
+    },
+    {
+     "name": "Esquiva de Frente",
+     "description": "A reactive defensive move to dodge from the Ginga."
+    },
+    {
+     "name": "Meia Lua de Frente",
+     "description": "A kick where you draw an arch with your foot."
+    },
+    {
+     "name": "Bencao",
+     "description": "A push kick."
+    },
+    {
+     "name": "Au",
+     "description": "A cartwheel movement."
+    },
+    {
+     "name": "1ro Role",
+     "description": "A combination of three moves: Negativa, Esquiva Lateral, and Rolamento."
+    }
+   ],
+   "cues": [
+    "Stand with your feet slightly wider",
+    "Keep your back straight",
+    "Stay relax and lose",
+    "Arm up to protect",
+    "Do not cross your legs behind",
+    "Protect your face",
+    "Stand on the ball of the foot",
+    "Full hand on the ground",
+    "Work both sides",
+    "Toes pointing up",
+    "Push from the hips",
+    "Don't rush"
+   ],
+   "images": [
+    "Basically draw an arch with your foot"
+   ],
+   "common_mistakes": [
+    "Crossing legs behind while doing Ginga"
+   ],
+   "safety": [
+    "Arm up to protect",
+    "Protect your face"
+   ],
+   "teacher_style": "The teacher provides clear, direct instructions while demonstrating the movements himself. He emphasizes the importance of practice and patience, encouraging students to work on their technique.",
+   "distinctive_method": "The teacher uses on-screen text overlays to highlight key technical points and safety tips during the demonstrations.",
+   "what_works": [
+    "Clear on-screen text labels for each step",
+    "Slow-motion demonstrations",
+    "Repetitive verbal cues"
+   ],
+   "what_hinders": [
+    "Lack of specific counts for the movements"
+   ],
+   "evidence": [
+    {
+     "start_s": 138,
+     "end_s": 148,
+     "topic": "movement",
+     "observation": "The teacher demonstrates the Paralela stance, keeping his back straight and knees slightly bent.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 208,
+     "end_s": 218,
+     "topic": "movement",
+     "observation": "The teacher performs the Ginga, moving his legs in a rhythmic, fluid motion without crossing them.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 243,
+     "end_s": 253,
+     "topic": "movement",
+     "observation": "The teacher demonstrates the Esquiva Lateral, dodging low to the side while keeping his hand on the ground.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 325,
+     "end_s": 335,
+     "topic": "movement",
+     "observation": "The teacher performs the Meia Lua de Frente, drawing an arch with his foot while keeping his toes pointing up.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 341,
+     "end_s": 351,
+     "topic": "movement",
+     "observation": "The teacher demonstrates the Bencao, a push kick starting from the Ginga base.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 412,
+     "end_s": 422,
+     "topic": "movement",
+     "observation": "The teacher performs the Au, a cartwheel movement.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "performances": [
   {
    "youtube_id": "Bq-6gXrZ84s",
@@ -670,6 +877,6 @@
   "polished": false,
   "file": "episodes/capoeira.json"
  },
- "fingerprint": "61c74df9e777fef3",
+ "fingerprint": "503fe62629fe49e5",
  "updated": "2026-12-26"
 }

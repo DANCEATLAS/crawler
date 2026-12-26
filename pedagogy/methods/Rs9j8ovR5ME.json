@@ -6,9 +6,9 @@
  "teacher": "Rianna Bartuli",
  "teacher_key": "rianna-bartuli",
  "teacher_score": 78.4,
- "analysed_at": "2026-11-25T21:09:16Z",
+ "analysed_at": "2026-12-26T16:33:55Z",
  "url": "https://www.youtube.com/watch?v=Rs9j8ovR5ME",
- "comments_read": 60,
+ "comments_read": 0,
  "schema": 3,
  "window": {
   "start_s": 0,
@@ -17,8 +17,8 @@
   "human_verified": false
  },
  "method": {
-  "teacher_system": "The teacher breaks down five basic dance moves into small, manageable chunks. He demonstrates each move clearly, then encourages the learner to practice it repeatedly, often with music, to build confidence and rhythm. He emphasizes keeping movements simple and relaxed to ensure the learner feels comfortable and successful.",
-  "signature": "The teacher explicitly advises against 'over-dancing' with the arms, framing it as a way to avoid looking 'dangerous' or 'dervish-like' to others on the dance floor.",
+  "teacher_system": "The teacher introduces a basic step, demonstrates it, and then explains how to use the arms to avoid looking awkward. He then encourages the learner to practice the step with music, emphasizing that mistakes are normal and that the learner should focus on feeling the music rather than being precise.",
+  "signature": "The teacher uses a 'volleyball' imagery for the arms to help beginners avoid awkward, over-the-top movements.",
   "screen": {
    "views": [
     "front"
@@ -31,58 +31,64 @@
   "practices": [
    {
     "tag": "chunking",
-    "t": "0:45",
-    "what": "The teacher breaks down a basic step-and-touch move, demonstrating it slowly and then repeating it."
+    "t": "0:46",
+    "what": "The teacher breaks down the step-and-touch movement into two simple counts."
    },
    {
-    "tag": "layering",
-    "t": "1:12",
-    "what": "The teacher explains how to position the arms in a relaxed, 'volleyball' style, separate from the footwork."
+    "tag": "imagery",
+    "t": "1:46",
+    "what": "The teacher uses the image of playing volleyball to explain how to hold the arms."
    },
    {
-    "tag": "repetition",
-    "t": "2:23",
-    "what": "The teacher leads a follow-along practice of the first move, repeating it multiple times to music."
+    "tag": "music_early",
+    "t": "2:24",
+    "what": "The teacher practices the step-and-touch movement with music."
    },
    {
-    "tag": "chunking",
-    "t": "3:03",
-    "what": "The teacher introduces a variation: two steps in one direction, adding a second step to the basic move."
+    "tag": "progression",
+    "t": "3:04",
+    "what": "The teacher adds a second step in the same direction to make the movement more complex."
    },
    {
-    "tag": "layering",
-    "t": "3:54",
-    "what": "The teacher adds arm styling to the existing footwork, showing how to alternate between wide and narrow positions."
-   },
-   {
-    "tag": "chunking",
-    "t": "5:54",
-    "what": "The teacher breaks down a three-step turn, demonstrating the footwork and the final clap."
+    "tag": "progression",
+    "t": "3:58",
+    "what": "The teacher adds arm movements to the step-and-touch sequence."
    },
    {
     "tag": "chunking",
-    "t": "8:00",
-    "what": "The teacher introduces a forward-and-back movement, focusing on the weight transfer and the 'point' of the foot."
+    "t": "6:09",
+    "what": "The teacher breaks down a three-step turn movement."
+   },
+   {
+    "tag": "chunking",
+    "t": "8:01",
+    "what": "The teacher breaks down a forward-and-back step movement."
    }
   ],
   "adaptations": [
    {
     "t": "3:33",
-    "difficulty": "The learner might feel overwhelmed by the arm movements.",
-    "adjustment": "The teacher suggests keeping the arms simple, at shoulder level, or even just clapping.",
+    "difficulty": "The arm movements might feel awkward or too much.",
+    "adjustment": "The teacher suggests clapping or just keeping the arms at shoulder level.",
     "kind": "easier"
    },
    {
-    "t": "4:09",
-    "difficulty": "The learner might find it hard to coordinate complex arm movements.",
-    "adjustment": "The teacher suggests focusing on simple, contrasting movements like wide and narrow.",
+    "t": "3:40",
+    "difficulty": "The arm movements might feel awkward or too much.",
+    "adjustment": "The teacher suggests keeping the arms down or just walking.",
     "kind": "easier"
    },
    {
-    "t": "4:54",
-    "difficulty": "The learner might find the arm movements repetitive.",
-    "adjustment": "The teacher suggests moving the arms forward, backward, or in any direction that feels natural.",
+    "t": "4:55",
+    "difficulty": "The arm movements might feel awkward or too much.",
+    "adjustment": "The teacher suggests moving the arms forward and back instead of up.",
     "kind": "different_body"
+   },
+   {
+    "t": "8:32",
+    "difficulty": "The arm movements might feel awkward or too much.",
+    "adjustment": "The teacher suggests using the arms as if walking normally.",
+    "kind": "easier"
    }
   ],
   "entry_points": [
@@ -90,8 +96,8 @@
   ],
   "pace": {
    "talk_vs_move": "balanced",
-   "seconds_before_first_movement": 45,
-   "pieces_taught": 5
+   "seconds_before_first_movement": 46,
+   "pieces_taught": 4
   },
   "mentor": {
    "voice": [
@@ -113,16 +119,16 @@
      "about": "what_dancing_is_for"
     },
     {
-     "t": "5:46",
-     "belief": "Consistent practice and patience are the keys to overcoming initial difficulties in learning to dance.",
+     "t": "5:47",
+     "belief": "Don't worry if you don't get it right away; practice and persistence are key.",
      "about": "how_people_learn"
     }
    ],
    "feelings": [
     {
-     "t": "5:46",
+     "t": "5:47",
      "feeling": "frustrated",
-     "response": "The teacher reassures the learner that it is normal for things not to work perfectly at first."
+     "response": "The teacher tells the learner not to worry if they don't get it right away and emphasizes the importance of practice."
     }
    ],
    "moments": [
@@ -154,40 +160,16 @@
    "what_stays": "The teacher leaves the learner feeling capable, creative, and confident that anyone can dance at any party."
   },
   "learner_voice": {
-   "struggles": [
-    {
-     "theme": "Difficulty in achieving natural, fluid movement",
-     "tag": "other",
-     "count": 1
-    }
-   ],
-   "clicked": [
-    {
-     "theme": "Clear, accessible, and encouraging teaching style",
-     "tag": "other",
-     "count": 15
-    }
-   ],
-   "requests": [
-    {
-     "theme": "Requests for more dance tutorials",
-     "tag": "other",
-     "count": 2
-    }
-   ],
-   "meant": [
-    {
-     "theme": "Feeling of joy, confidence, and connection to youth",
-     "tag": "other",
-     "count": 10
-    }
-   ]
+   "struggles": [],
+   "clicked": [],
+   "requests": [],
+   "meant": []
   },
-  "limits": "The video only shows the teacher's front view, which may make it harder for some learners to mirror the movements accurately."
+  "limits": "The video is in Russian, so I could only understand the teacher's instructions through the visual cues and the tone of his voice."
  },
  "kind": "lesson",
  "status": "ok",
- "attempts": 2,
+ "attempts": 3,
  "mentor_look": {
   "at": "2026-11-17T06:44:59Z",
   "attempts": 1,

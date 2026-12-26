@@ -235,7 +235,7 @@
  },
  "readiness": {
   "standard": "AR-2",
-  "have": 3,
+  "have": 9,
   "of": 15,
   "missing": [
    {
@@ -245,30 +245,6 @@
    {
     "key": "footwork_counts",
     "label": "the steps with their counts"
-   },
-   {
-    "key": "posture",
-    "label": "posture"
-   },
-   {
-    "key": "arms",
-    "label": "arms and hands"
-   },
-   {
-    "key": "formation",
-    "label": "formation and use of space"
-   },
-   {
-    "key": "signature_moves",
-    "label": "two or more signature moves"
-   },
-   {
-    "key": "rhythm",
-    "label": "tempo, meter or the teacher's count"
-   },
-   {
-    "key": "sound",
-    "label": "the instruments and what the music sounds like"
    },
    {
     "key": "lesson_plan",
@@ -286,8 +262,67 @@
     "key": "picture",
     "label": "a licensed picture or licensed footage"
    }
-  ]
+  ],
+  "via": {
+   "posture": "performance",
+   "arms": "performance",
+   "formation": "performance",
+   "signature_moves": "performance",
+   "rhythm": "performance",
+   "sound": "performance"
+  }
  },
+ "performances": [
+  {
+   "youtube_id": "ouNR8PXczYQ",
+   "url": "https://www.youtube.com/watch?v=ouNR8PXczYQ",
+   "analysed_on": "2026-12-26",
+   "observation": {
+    "setting": "indoor stage performance with a large Turkish flag backdrop and candles arranged on the floor",
+    "dancers": "eight men in a group",
+    "formation_and_space": "a single horizontal line facing forward, linked at the waist/hands, remaining in place on the stage",
+    "posture": "upright torso with slight forward lean during deep knee bends and high kicks, knees flexing and lifting",
+    "footwork": "stepping side-to-side, tapping heels and toes, and powerful high knee lifts and stomps on the beat",
+    "arms_and_hands": "dancers hold each other around the waist or by hands; the leader on the far right holds and waves a white handkerchief",
+    "hips_and_torso": "minimal hip movement, torso bents forward slightly during synchronized knee lifts",
+    "partnering": "group line hold with arms around adjacent dancers' waists",
+    "levels_jumps_turns": "upright standing level with periodic deep knee dips and high leg lifts",
+    "costume_and_props": "traditional male attire including dark flat caps, white long-sleeved shirts, black waistcoats, wide colorful sashes (cummerbunds), black baggy trousers (shalwar), and black shoes; a white handkerchief held by the lead dancer",
+    "cannot_infer": "exact foot placement on the floor and fast weight transfers are partially obscured by long trousers and low-resolution framing",
+    "music_heard": {
+     "instruments": [
+      "davul",
+      "zurna"
+     ],
+     "vocals": "none",
+     "tempo_feel": "moderate",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 101,
+      "end_s": 113,
+      "what": "dancers bend forward slightly while rapidly stepping and lifting their knees high in unison"
+     },
+     {
+      "start_s": 140,
+      "end_s": 150,
+      "what": "powerful synchronized high knee kicks with a strong stamp on each beat"
+     },
+     {
+      "start_s": 204,
+      "end_s": 210,
+      "what": "dancers link hands and perform a deep squat while maintaining the line formation"
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
@@ -297,6 +332,6 @@
   "polished": false,
   "file": "episodes/elaz-g-dik-halay.json"
  },
- "fingerprint": "f90c1778a14010f7",
+ "fingerprint": "9271ce7baead5688",
  "updated": "2026-12-26"
 }

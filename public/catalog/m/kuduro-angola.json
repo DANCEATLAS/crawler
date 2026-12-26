@@ -5,9 +5,9 @@
  "on_the_starting_line": true,
  "what_this_is": "the music card of this dance; music_cards.json says what a card is, what would fill each missing point, and what is never done",
  "points": {
-  "held": 4,
+  "held": 7,
   "one_witness": 11,
-  "missing": 14
+  "missing": 11
  },
  "a_first_piece_could_be_asked_for": false,
  "the_music": {
@@ -16,7 +16,7 @@
    "value": "Kuduro",
    "witnesses": [
     "works that Wikidata files under this name",
-    "a work's own title"
+    "performers whom MusicBrainz users tag with it"
    ]
   },
   "tradition": {
@@ -190,10 +190,11 @@
     },
     {
      "title": "Sound of Kuduro",
-     "by": "M.I.A.",
+     "by": "Buraka Som Sistema",
      "year": "2008",
      "wikidata": "Q7564773",
      "witnesses": [
+      "its performer is tagged with the style in MusicBrainz",
       "its own title names the style"
      ]
     },
@@ -222,13 +223,142 @@
    ]
   },
   "performers": {
-   "state": "missing"
+   "state": "held",
+   "value": [
+    {
+     "name": "Buraka Som Sistema",
+     "musicbrainz": "2061f628-01cd-4343-a078-900f639d67fe",
+     "made_a_work_filed_under_the_style": true
+    },
+    {
+     "name": "Kaysha",
+     "musicbrainz": "2eecd1cd-31ae-42f3-9e30-300ffbd7f2ef",
+     "made_a_work_filed_under_the_style": false
+    },
+    {
+     "name": "Bateu Matou",
+     "musicbrainz": "73ec721b-aa51-4fe6-9cb6-affc5e1e6845",
+     "made_a_work_filed_under_the_style": false
+    },
+    {
+     "name": "Caboclo Mestiço",
+     "musicbrainz": "ea25c60b-1081-4746-9c8c-16aee335f096",
+     "made_a_work_filed_under_the_style": false
+    },
+    {
+     "name": "DJ Kadu",
+     "musicbrainz": "797c5aa1-ffc1-494b-99e1-57a5a43f7d2b",
+     "made_a_work_filed_under_the_style": false
+    },
+    {
+     "name": "DJ Laton Júnior",
+     "musicbrainz": "86a5ba9e-41c4-499a-aebf-7da7da1ae2a4",
+     "made_a_work_filed_under_the_style": false
+    },
+    {
+     "name": "Langley Foundation",
+     "musicbrainz": "6254400b-a05c-47d8-bc88-a50775fba26e",
+     "made_a_work_filed_under_the_style": false
+    },
+    {
+     "name": "Magnésio",
+     "musicbrainz": "9c6e34e9-57c2-45a2-8a09-53dc43f72115",
+     "made_a_work_filed_under_the_style": false
+    },
+    {
+     "name": "Munchi",
+     "musicbrainz": "804ab621-6327-4411-be19-b74dba69bfd3",
+     "made_a_work_filed_under_the_style": false
+    },
+    {
+     "name": "N1L",
+     "musicbrainz": "15c965f8-a94f-4070-b332-d919d60fcb7a",
+     "made_a_work_filed_under_the_style": false
+    },
+    {
+     "name": "Nuevos Rios",
+     "musicbrainz": "a1d41469-2f99-4bf9-957f-8918f9519f14",
+     "made_a_work_filed_under_the_style": false
+    },
+    {
+     "name": "Titica",
+     "musicbrainz": "d27e9cdf-9b74-4a6c-9ced-df3b1e659474",
+     "made_a_work_filed_under_the_style": false
+    },
+    {
+     "name": "bendeiz",
+     "musicbrainz": "45c0336b-c362-4e5f-8c9b-660d7970edb4",
+     "made_a_work_filed_under_the_style": false
+    }
+   ],
+   "witnesses": [
+    "MusicBrainz users' tag",
+    "works that Wikidata files under the style"
+   ]
   },
   "albums": {
-   "state": "missing"
+   "state": "held",
+   "value": [
+    {
+     "title": "Black Diamond",
+     "by": "Buraka Som Sistema",
+     "year": null,
+     "wikidata": "Q784842",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "FabricLive.49",
+     "by": "Buraka Som Sistema",
+     "year": "2009",
+     "wikidata": "Q5428028",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    }
+   ],
+   "witnesses": [
+    "Wikidata",
+    "a second witness named with each album"
+   ]
   },
   "recordings": {
-   "state": "missing"
+   "state": "held",
+   "value": [
+    {
+     "title": "Yah!",
+     "performer": "Buraka Som Sistema",
+     "musicbrainz": "6724f41a-15e0-42d5-b2ca-43b6582fbada",
+     "named_by": "the dance's research",
+     "the_name_stands_in_a_checked_source": false
+    },
+    {
+     "title": "Vem Dancar Kuduro",
+     "performer": "Lucenzo & Big Ali",
+     "musicbrainz": "6706406e-355c-440e-bb3d-fa35e95d43c2",
+     "named_by": "the open catalogues, two witnesses",
+     "the_name_stands_in_a_checked_source": null
+    },
+    {
+     "title": "Pop Pop Kuduro",
+     "performer": "G-Nose & Nelinho & Papi Sánchez",
+     "musicbrainz": "7df98e7a-2e6d-4989-92a1-5e15d219f7b8",
+     "named_by": "the open catalogues, two witnesses",
+     "the_name_stands_in_a_checked_source": null
+    },
+    {
+     "title": "Danza Kuduro",
+     "performer": "Lucenzo & Don Omar",
+     "musicbrainz": "250766fc-0960-4907-8b5e-b92fa7f85e88",
+     "named_by": "the open catalogues, two witnesses",
+     "the_name_stands_in_a_checked_source": null
+    }
+   ],
+   "witnesses": [
+    "MusicBrainz, where each was found",
+    "the catalogues or a checked source that name it"
+   ]
   },
   "free_recordings": {
    "state": "missing",
@@ -280,5 +410,5 @@
   "the_tradition_is_named": "Angola, Africa",
   "inscribed_by_unesco": null
  },
- "updated": "2026-12-25"
+ "updated": "2026-12-26"
 }

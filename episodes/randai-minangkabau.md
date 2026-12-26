@@ -322,7 +322,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Basis: this dance. 3 tutorial(s) of this dance studied · videos studied: 3
+Basis: this dance. 4 tutorial(s) of this dance studied · videos studied: 4
 Counting: 1-2-3
 Demonstration: views used by most teachers: front, side, back; tempo progression: slow → full
 Cues: ikuti saya; posisinya adalah; gerak gelek; 1-2-3; hop; jalan; belakang; tepuk; bawah

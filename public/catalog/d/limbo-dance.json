@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "limbo-dance",
  "name": "Limbo (dance)",
- "state": "story_ready_teaching_withheld",
+ "state": "building",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "same_as": "limbo",
  "countries": [
@@ -132,10 +132,6 @@
   ],
   "movie_ready": true,
   "tradition_status": "living",
-  "teaching_held": {
-   "why": "same_dance",
-   "with": "limbo"
-  },
   "hero_source": "crawler:qc_replaced",
   "hero_qc": {
    "verdict": "pass",
@@ -158,6 +154,12 @@
    "notable_figures": "Julia Edwards ('First Lady of Limbo') introduced fire bars and human-limb obstacles while touring globally in the 1950s and 1960s. Edric Connor revived the game in Trinidad in 1944. Record holders include Dennis Walston, who cleared a 6-inch bar in 1991, and Shemika Charles-Campbell, who achieved an 8.5-inch clearance in 2010 and a 12.67-foot vehicle limbo in 2020.",
    "regional_variants": "In Trinidad and Tobago, traditional competitive limbo emphasizes foot akimbo balance and strict form without floor contact. Across Caribbean tourist destinations like Barbados and Jamaica, mento and clave-based forms evolved, while commercial party adaptations permit casual icebreaker rules.",
    "lineage": "Originating from traditional West African movement roots such as the legba or legua game, limbo developed in 19th-century Tobago wakes, transitioned through 1940s Trinidadian revivals, and expanded into global popular culture and resort recreation."
+  },
+  "teaching": {
+   "basic_steps": [],
+   "rhythm": "Afro-Caribbean drum rhythms, calypso, soca, or mento clave beat in 2/4 or 4/4 meter.",
+   "formation": "Single-file line of contestants approaching a central horizontal bar.",
+   "level_notes": ""
   },
   "claims": [
    {
@@ -282,6 +284,24 @@
    ],
    "sound_description": "Bright steelpan melodies and driven Afro-Caribbean hand drum syncopation anchored by steady percussion, frequently accompanied by call-and-response chants."
   },
+  "movement_profile": {
+   "posture": "Torso arched deeply backward with chest facing upward toward the sky, knees bent sharply forward over feet akimbo.",
+   "footwork": "Small shuffling forward steps taken on the soles of feet akimbo with knees extended outward.",
+   "arms_and_hands": "Arms held extended outward or along the sides to maintain balance without touching the floor.",
+   "hips_and_torso": "Hips pushed forward and up while torso arches backward into maximum thoracic and lumbar extension.",
+   "formation_and_space": "Single-file approach along a linear path passing directly beneath a horizontal bar.",
+   "partnering": "Solo performance under the bar; optional secondary roles holding the horizontal bar.",
+   "tempo_feel": "Steady syncopated driving rhythm aligned with live drum beats.",
+   "signature_moves": [
+    {
+     "name": "Limbo Arch",
+     "description": "Bending knees forward and leaning the chest fully backward to clear a horizontal pole."
+    }
+   ],
+   "levels_and_jumps": "Low ground-level movements with extreme back bend; no jumps.",
+   "difficulty": "intermediate",
+   "what_to_avoid": "Avoid touching the floor with hands, back, or knees; avoid twisting the head or neck to the side."
+  },
   "episode_brief": {
    "title_hook": "How Low Can You Go? The Story of Limbo",
    "logline": "Explore how an 19th-century Tobago wake ritual transformed into Trinidad's world-record-breaking national game.",
@@ -336,22 +356,96 @@
  },
  "readiness": {
   "standard": "AR-2",
-  "have": 6,
-  "of": 6,
+  "have": 12,
+  "of": 15,
+  "missing": [
+   {
+    "key": "footwork_counts",
+    "label": "the steps with their counts"
+   },
+   {
+    "key": "lesson_plan",
+    "label": "ordered basic steps or a lesson ladder"
+   },
+   {
+    "key": "study_video",
+    "label": "a lesson the machine studied, with timestamps"
+   }
+  ],
   "via": {
    "signature_moves": "performance"
-  }
+  },
+  "ritual_context": true
  },
- "teaching_withheld": "Another entry of this dance in the atlas is withheld as sacred or restricted (Limbo): the story is told, the dance is not taught under any of its entries.",
+ "performances": [
+  {
+   "youtube_id": "UU0UDTAIFAA",
+   "url": "https://www.youtube.com/watch?v=UU0UDTAIFAA",
+   "analysed_on": "2026-12-22",
+   "observation": {
+    "setting": "outdoor stage at night, likely a festival or competition",
+    "dancers": "a large group of mixed-gender dancers",
+    "formation_and_space": "the dancers move in lines and formations, often moving across the stage",
+    "posture": "the dancers maintain a low, athletic posture, often bending their knees and leaning back",
+    "footwork": "the dancers perform rhythmic, shuffling steps, often moving in time with the music",
+    "arms_and_hands": "the dancers use their arms and hands to balance and to perform expressive movements, sometimes holding props",
+    "hips_and_torso": "the dancers use their hips and torso to create fluid, rhythmic movements",
+    "partnering": "the dancers perform in a group, with some partnering and some solo work",
+    "levels_jumps_turns": "the dancers perform jumps, turns, and floor work, often at a low level",
+    "costume_and_props": "the dancers wear colorful, traditional-style costumes and use props like limbo sticks",
+    "cannot_infer": "the video is a bit blurry, so it's hard to see the exact footwork and weight transfer",
+    "music_heard": {
+     "instruments": [
+      "drums"
+     ],
+     "vocals": "chorus",
+     "tempo_feel": "fast",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 4,
+      "end_s": 10,
+      "what": "a dancer performs a limbo under a flaming bar"
+     },
+     {
+      "start_s": 18,
+      "end_s": 25,
+      "what": "the group performs a synchronized dance sequence"
+     },
+     {
+      "start_s": 45,
+      "end_s": 55,
+      "what": "the dancers perform a series of jumps and turns"
+     },
+     {
+      "start_s": 147,
+      "end_s": 155,
+      "what": "the dancers form a human pyramid"
+     },
+     {
+      "start_s": 220,
+      "end_s": 230,
+      "what": "the dancers perform a series of low-level movements"
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
-  "status": "withheld-chapters",
-  "chapters": 0,
-  "scenes": 10,
-  "gaps": 1,
-  "runtime_min": 9,
+  "status": "draft",
+  "chapters": 3,
+  "scenes": 37,
+  "gaps": 2,
+  "runtime_min": 50,
   "polished": false,
   "file": "episodes/limbo-dance.json"
  },
- "fingerprint": "cfaa35b8260955c0",
+ "fingerprint": "f0a92eb0ed6cf5af",
  "updated": "2026-12-26"
 }

@@ -55,5 +55,18 @@
   ]
  },
  "verification": "model_candidate",
- "attempts": 1
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-26T17:20:38Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "Pontic Greek men's war dance Serra performed on stage",
+    "why": "The video features men performing the Serra dance in a line, matching the described Pontic Greek war dance, music, and characteristic movements.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
 }

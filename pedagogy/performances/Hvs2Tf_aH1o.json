@@ -1,0 +1,71 @@
+{
+ "youtube_id": "Hvs2Tf_aH1o",
+ "slug": "maculele-brazil",
+ "dance": "Maculelê",
+ "kind": "performance",
+ "analysed_at": "2026-12-26T17:11:52Z",
+ "url": "https://www.youtube.com/watch?v=Hvs2Tf_aH1o",
+ "identity_card": false,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 300,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "observation": {
+  "setting": "stage with wooden floor, dramatic lighting, and a large video screen in the background showing performers",
+  "dancers": "group of mixed gender dancers, approximately 16 performers",
+  "formation_and_space": "scattered formation across the stage, dancers moving individually and in small clusters while staying within the performance space",
+  "posture": "athletic, energetic posture with bent knees, low center of gravity, and forward torso lean",
+  "footwork": "frequent lunges, low stepping, leaping, and squatting movements coordinated with the rhythm",
+  "arms_and_hands": "holding wooden sticks in each hand, striking them together in rhythmic patterns, swinging arms overhead and across the body",
+  "hips_and_torso": "dynamic torso twists, bending forward and low to the ground, agile core engagement",
+  "partnering": "none; individual movements with synchronized stick-striking near other dancers",
+  "levels_jumps_turns": "frequent high leaps, deep crouches and squats close to the floor, rapid turns",
+  "costume_and_props": "dancers wear straw skirts and arm fringes, bare chests; holding two wooden sticks per dancer",
+  "cannot_infer": "exact footwork details are obscured by fast camera movements, low lighting, and distance",
+  "music_heard": {
+   "instruments": [
+    "percussion",
+    "strings"
+   ],
+   "vocals": "chorus",
+   "tempo_feel": "fast",
+   "meter_feel": "duple"
+  },
+  "signature_moments": [
+   {
+    "start_s": 15,
+    "end_s": 25,
+    "what": "dancers leap and strike wooden sticks together overhead while maintaining a low squatting posture"
+   },
+   {
+    "start_s": 40,
+    "end_s": 50,
+    "what": "dancers crouch low to the ground while rapidly striking sticks together in rhythm"
+   },
+   {
+    "start_s": 125,
+    "end_s": 135,
+    "what": "dancers spin and lunge while crossing sticks in front of their bodies"
+   }
+  ]
+ },
+ "verification": "model_candidate",
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-26T17:13:02Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "A choreographed stage performance of Maculelê using traditional sticks and movements.",
+    "why": "The video features the characteristic stick-striking, rhythmic percussion, and athletic movements associated with Maculelê, presented as a choreographed stage performance.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
+}

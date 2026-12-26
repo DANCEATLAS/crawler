@@ -1,10 +1,11 @@
 {
  "youtube_id": "bYmAalptKpI",
- "slug": "buyo",
- "dance": "Buyo (Nihon Buyo)",
+ "slug": "nihon-buyo-japan",
+ "dance": "Nihon Buyo",
  "kind": "performance",
- "analysed_at": "2026-11-25T21:38:15Z",
+ "analysed_at": "2026-12-26T17:04:41Z",
  "url": "https://www.youtube.com/watch?v=bYmAalptKpI",
+ "identity_card": false,
  "observation_window": {
   "start_s": 0,
   "end_s": 300,
@@ -14,54 +15,55 @@
  },
  "status": "ok",
  "observation": {
-  "setting": "outdoor garden in front of a blossoming cherry tree, standing on a red carpet laid on green grass",
-  "dancers": "one adult woman solo",
-  "formation_and_space": "stationary on a red carpet in front of a tree",
-  "posture": "upright torso, knees slightly bent, low center of gravity",
-  "footwork": "gliding, sliding steps keeping feet close to the ground, precise placement on the beat",
-  "arms_and_hands": "graceful arm movements with long kimono sleeves; holds a folding fan in one hand which opens and closes",
-  "hips_and_torso": "minimal hip movement, subtle torso shifts and turns",
-  "partnering": "none",
-  "levels_jumps_turns": "low level maintained, no jumps, controlled pivoting turns",
-  "costume_and_props": "traditional green and patterned kimono with wide obi, white socks (tabi), holding a decorative folding fan",
-  "cannot_infer": "exact footwork details are obscured by the long kimono hem; weight transfer specifics cannot be verified from the video resolution",
+  "setting": "Outdoor garden setting with green grass and blooming cherry blossom trees; a long red rug is laid on the grass where the dancer performs.",
+  "dancers": "Solo female dancer.",
+  "formation_and_space": "Solo performance, remaining on a red rug beneath a blossoming tree, turning and shifting position within a confined space.",
+  "posture": "Upright torso with slight forward lean, knees often softly bent with low center of gravity.",
+  "footwork": "Sliding, shuffling steps close to the ground, shifting weight smoothly between feet, cannot see exact heel-toe articulation due to long kimono hem.",
+  "arms_and_hands": "Graceful arm movements holding a folding fan in one hand and sleeve fabric in the other; fan opens and closes, sweeping in arcs.",
+  "hips_and_torso": "Controlled torso with subtle turns and bends, hips remain relatively level with soft knee flexion.",
+  "partnering": "None",
+  "levels_jumps_turns": "Low level changes through knee bending and occasional sinking; circular turns on the spot.",
+  "costume_and_props": "Traditional dark green and patterned kimono with wide obi sash and long sleeves; holding a folding paper fan with red and white sections.",
+  "cannot_infer": "Exact foot placement and weight transfer cannot be seen because the long kimono hem obscures the feet and ankles.",
   "music_heard": {
    "instruments": [
     "shamisen",
-    "flute"
+    "flute",
+    "percussion"
    ],
    "vocals": "solo",
-   "tempo_feel": "moderate",
+   "tempo_feel": "slow",
    "meter_feel": ""
   },
   "signature_moments": [
    {
-    "start_s": 0,
-    "end_s": 5,
-    "what": "dancer stands holding an open folding fan in front of her face before slowly revealing her head"
+    "start_s": 1,
+    "end_s": 12,
+    "what": "Dancer stands holding an open fan in front of her face, slowly opening and closing it while shifting weight softly."
    },
    {
     "start_s": 18,
     "end_s": 27,
-    "what": "extending both arms upward with the fan pointing toward the blossoming branches of the tree"
+    "what": "Dancer extends both arms upward with the fan held high, arching her torso slightly toward the flowering branches."
    },
    {
     "start_s": 37,
     "end_s": 44,
-    "what": "pivoting in a slow turn while opening and sweeping the fan overhead"
+    "what": "Dancer performs a low sweeping turn with the fan opening wide in an arc near the ground."
    }
   ]
  },
  "verification": "model_candidate",
- "attempts": 1,
+ "attempts": 2,
  "identity": {
   "version": 2,
-  "asked_at": "2026-12-08T01:36:32Z",
+  "asked_at": "2026-12-26T17:15:33Z",
   "readings": [
    {
     "verdict": "this_dance",
-    "shows": "a solo Nihon Buyo performance using a fan and traditional kimono",
-    "why": "The movements, music, attire, and use of a folding fan are characteristic of the classical Japanese dance form Nihon Buyo.",
+    "shows": "A solo Nihon Buyo performance using a fan and traditional kimono.",
+    "why": "The dancer wears a kimono, uses a fan, and performs to shamisen music, which are core elements of the classical Nihon Buyo tradition.",
     "model": "gemini-3.1-flash-lite"
    }
   ],

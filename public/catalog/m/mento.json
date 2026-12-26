@@ -5,9 +5,9 @@
  "on_the_starting_line": false,
  "what_this_is": "the music card of this dance; music_cards.json says what a card is, what would fill each missing point, and what is never done",
  "points": {
-  "held": 2,
-  "one_witness": 9,
-  "missing": 18
+  "held": 4,
+  "one_witness": 8,
+  "missing": 17
  },
  "a_first_piece_could_be_asked_for": false,
  "the_music": {
@@ -16,7 +16,7 @@
    "value": "Mento",
    "witnesses": [
     "works that Wikidata files under this name",
-    "a work's own title"
+    "performers whom MusicBrainz users tag with it"
    ]
   },
   "tradition": {
@@ -43,17 +43,7 @@
  },
  "time": {
   "tempo": {
-   "state": "one witness",
-   "value": "its music runs at 110",
-   "witnesses": [
-    "the dance's research"
-   ],
-   "beats_a_minute": [
-    110,
-    110
-   ],
-   "measured": [],
-   "say_otherwise": 0
+   "state": "missing"
   },
   "meter": {
    "state": "one witness",
@@ -129,20 +119,75 @@
  },
  "canon": {
   "songs": {
-   "state": "missing"
+   "state": "held",
+   "value": [
+    {
+     "title": "Day-O",
+     "by": "Harry Belafonte",
+     "year": "1956",
+     "wikidata": "Q806079",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Jamaica Farewell",
+     "by": "Harry Belafonte",
+     "year": "1957",
+     "wikidata": "Q6127294",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    }
+   ],
+   "witnesses": [
+    "Wikidata",
+    "a second witness named with each song"
+   ]
   },
   "performers": {
-   "state": "missing"
+   "state": "held",
+   "value": [
+    {
+     "name": "Harry Belafonte",
+     "musicbrainz": "49c48b7f-1ff1-4f02-a1aa-ca1254b46ef2",
+     "made_a_work_filed_under_the_style": true
+    },
+    {
+     "name": "The Jolly Boys",
+     "musicbrainz": "9e7065ee-71a4-4ee3-9b68-dc8d21779bfe",
+     "made_a_work_filed_under_the_style": true
+    },
+    {
+     "name": "NYC Ska Orchestra",
+     "musicbrainz": "b0b343bf-cebf-4612-883c-e01b8da92d89",
+     "made_a_work_filed_under_the_style": false
+    }
+   ],
+   "witnesses": [
+    "MusicBrainz users' tag",
+    "works that Wikidata files under the style"
+   ]
   },
   "albums": {
    "state": "held",
    "value": [
+    {
+     "title": "Calypso",
+     "by": "Harry Belafonte",
+     "year": "1956",
+     "wikidata": "Q1403177",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
     {
      "title": "Pop 'n' Mento",
      "by": "The Jolly Boys",
      "year": "1989",
      "wikidata": "Q116894158",
      "witnesses": [
+      "its performer is tagged with the style in MusicBrainz",
       "its own title names the style"
      ]
     }
@@ -186,5 +231,5 @@
   "the_tradition_is_named": "Jamaica, Caribbean",
   "inscribed_by_unesco": null
  },
- "updated": "2026-12-22"
+ "updated": "2026-12-26"
 }

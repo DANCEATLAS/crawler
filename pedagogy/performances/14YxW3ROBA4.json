@@ -1,0 +1,76 @@
+{
+ "youtube_id": "14YxW3ROBA4",
+ "slug": "pandanggo",
+ "dance": "Pandanggo",
+ "kind": "performance",
+ "analysed_at": "2026-12-26T17:12:03Z",
+ "url": "https://www.youtube.com/watch?v=14YxW3ROBA4",
+ "identity_card": false,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 300,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "observation": {
+  "setting": "indoor hall with white tiled floor and plain walls",
+  "dancers": "group of 12 dancers, mixed men and women",
+  "formation_and_space": "group formation in rows, changing to kneeling formation and scattered spatial patterns",
+  "posture": "upright torso, soft knees, weight shifting across feet",
+  "footwork": "step-point, waltz steps, and step-close patterns on the beat; exact foot placement occluded by skirts at times",
+  "arms_and_hands": "arms held at waist or raised overhead, holding small illuminated candle or light props in hands",
+  "hips_and_torso": "minimal torso movement, natural sway with steps",
+  "partnering": "none",
+  "levels_jumps_turns": "standing and kneeling levels, turning steps",
+  "costume_and_props": "black long-sleeved tops, patterned purple skirts with overlays, sashes; illuminated candles held in hands",
+  "cannot_infer": "exact footwork detail and weight transfer obscured by long skirts",
+  "music_heard": {
+   "instruments": [
+    "accordion",
+    "percussion"
+   ],
+   "vocals": "none",
+   "tempo_feel": "moderate",
+   "meter_feel": "duple"
+  },
+  "signature_moments": [
+   {
+    "start_s": 9,
+    "end_s": 22,
+    "what": "dancers step side to side while holding illuminated lights at waist level"
+   },
+   {
+    "start_s": 23,
+    "end_s": 45,
+    "what": "group drops to kneeling position while waving lit hands overhead in circular motions"
+   },
+   {
+    "start_s": 105,
+    "end_s": 122,
+    "what": "dancers perform waltz-style stepping patterns with arms extended and alternating upward reaches"
+   },
+   {
+    "start_s": 200,
+    "end_s": 215,
+    "what": "dancers pair up and travel in a circle holding lights outward"
+   }
+  ]
+ },
+ "verification": "model_candidate",
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-26T17:20:29Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "a school performance of the Philippine folk dance Pandanggo sa Ilaw",
+    "why": "The video features the characteristic balancing of lights and traditional folk steps associated with the Pandanggo sa Ilaw folk dance.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
+}

@@ -2,7 +2,7 @@
  "slug": "zouk",
  "name": "Zouk",
  "pack_version": "e2",
- "built_at": "2026-12-26T07:57:21Z",
+ "built_at": "2026-12-26T17:37:14Z",
  "researched_at": "2026-12-24T18:09:24Z",
  "qc_score": 9.85,
  "status": "draft",
@@ -83,7 +83,7 @@
     ],
     "on_screen": [
      "Map: Guadeloupe and Martinique · Caribbean",
-     "Image — MISSING"
+     "Image 1 with attribution"
     ],
     "music": "underscore"
    },
@@ -145,13 +145,10 @@
      "Modern settings include dance clubs and festivals."
     ],
     "on_screen": [
-     "Images — MISSING",
+     "Image gallery: 3 licensed images with attribution",
      "Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'"
     ],
-    "music": "underscore",
-    "needs": [
-     "images"
-    ]
+    "music": "underscore"
    },
    {
     "code": "people",
@@ -708,7 +705,11 @@
    "dress_the_narrator": true,
    "restricted_attire": false,
    "from_sources": "Historically associated with Carnival and popular dance parties (zouk). Modern settings include dance clubs and festivals.",
-   "reference_images": [],
+   "reference_images": [
+    "https://www.flickr.com/photos/72933517@N00/15168600073",
+    "https://www.flickr.com/photos/72933517@N00/15764337866",
+    "https://www.flickr.com/photos/72933517@N00/15602526628"
+   ],
    "care": [
     "every element traceable to the costume notes or a licensed image; nothing added for effect",
     "no caricature, no exaggeration, no mixing of regions or eras",
@@ -716,7 +717,32 @@
     "credits name the tradition and the sources of the reconstruction"
    ]
   },
-  "images": [],
+  "images": [
+   {
+    "url": "https://live.staticflickr.com/5607/15168600073_659ef5f057_b.jpg",
+    "thumb": "https://live.staticflickr.com/5607/15168600073_659ef5f057_b.jpg",
+    "attribution": "\"berg-chabot-0081\" by berg_chabot is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. Source: https://www.flickr.com/photos/72933517@N00/15168600073",
+    "license": "CC BY 2.0",
+    "source_page": "https://www.flickr.com/photos/72933517@N00/15168600073",
+    "description": ""
+   },
+   {
+    "url": "https://live.staticflickr.com/5607/15764337866_092d308618_b.jpg",
+    "thumb": "https://live.staticflickr.com/5607/15764337866_092d308618_b.jpg",
+    "attribution": "\"berg-chabot-0004\" by berg_chabot is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. Source: https://www.flickr.com/photos/72933517@N00/15764337866",
+    "license": "CC BY 2.0",
+    "source_page": "https://www.flickr.com/photos/72933517@N00/15764337866",
+    "description": ""
+   },
+   {
+    "url": "https://live.staticflickr.com/5607/15602526628_09188c7f61_b.jpg",
+    "thumb": "https://live.staticflickr.com/5607/15602526628_09188c7f61_b.jpg",
+    "attribution": "\"berg-chabot-0129\" by berg_chabot is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. Source: https://www.flickr.com/photos/72933517@N00/15602526628",
+    "license": "CC BY 2.0",
+    "source_page": "https://www.flickr.com/photos/72933517@N00/15602526628",
+    "description": ""
+   }
+  ],
   "footage": [
    {
     "title": "ZOUK - PARTNER DANCE",
@@ -767,7 +793,6 @@
   "steps_as_taught": []
  },
  "gaps": [
-  "licensed images (3 needed)",
   "two or more connections",
   "what to avoid / common mistakes"
  ],
@@ -782,6 +807,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "dd463f8a1c1afd893b03b11e351b36305f63ac62c46f0141ffd86c6d89cd8d80",
+ "input_fingerprint": "b7ec4269651d78af0a3358edc3a8667ec4f434c98aa574dc701fbff0b483630b",
  "hero_checked": "pass"
 }

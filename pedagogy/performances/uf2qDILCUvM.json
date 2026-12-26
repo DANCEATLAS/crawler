@@ -1,0 +1,65 @@
+{
+ "youtube_id": "uf2qDILCUvM",
+ "slug": "punta-rock",
+ "dance": "Punta Rock",
+ "kind": "performance",
+ "analysed_at": "2026-12-26T17:10:08Z",
+ "url": "https://www.youtube.com/watch?v=uf2qDILCUvM",
+ "identity_card": false,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 300,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "observation": {
+  "setting": "outdoor, likely a school or community event, with a crowd of children watching",
+  "dancers": "one young boy",
+  "formation_and_space": "solo dancer on a small wooden platform",
+  "posture": "torso bent forward, knees bent, weight low",
+  "footwork": "rapid, rhythmic stepping, shifting weight quickly between feet, often on the balls of the feet",
+  "arms_and_hands": "arms move rhythmically, sometimes held at the sides, sometimes gesturing",
+  "hips_and_torso": "intense, rapid hip movements and isolations, shaking and rotating",
+  "partnering": "none",
+  "levels_jumps_turns": "low level, small jumps, quick turns",
+  "costume_and_props": "traditional-style patterned shirt, shorts, barefoot",
+  "cannot_infer": "the exact footwork is difficult to see due to the camera angle and the speed of the movement",
+  "music_heard": {
+   "instruments": [
+    "percussion"
+   ],
+   "vocals": "solo",
+   "tempo_feel": "fast",
+   "meter_feel": "duple"
+  },
+  "signature_moments": [
+   {
+    "start_s": 0,
+    "end_s": 5,
+    "what": "rapid hip shaking while keeping the torso low and knees bent"
+   },
+   {
+    "start_s": 14,
+    "end_s": 16,
+    "what": "a quick, sharp jump while maintaining the rhythmic hip movement"
+   }
+  ]
+ },
+ "verification": "model_candidate",
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-26T17:19:26Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "a young boy performing traditional-style Garifuna punta dance steps",
+    "why": "The rapid hip shaking, low torso, and rhythmic footwork are characteristic of the traditional dance style that evolved into modern Punta Rock.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
+}

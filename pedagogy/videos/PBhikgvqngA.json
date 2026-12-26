@@ -149,5 +149,74 @@
   ],
   "distinctive_method": "The teacher uses a prop to explain the cultural meaning of the dance step before teaching the movement."
  },
- "attempts": 1
+ "attempts": 1,
+ "steps_study": {
+  "version": 3,
+  "asked_at": "2026-12-26T17:01:20Z",
+  "window": {
+   "start_s": 42,
+   "end_s": 522,
+   "resolution": "low"
+  },
+  "human_verified": false,
+  "readings": [
+   {
+    "teaches_steps": true,
+    "counts_aloud": true,
+    "counting": "1-2-3-4",
+    "steps": [
+     {
+      "t": "0:56",
+      "name": "Mayim step",
+      "counts": "1-2-3-4",
+      "feet": "1: cross right in front of left; 2: left to the left; 3: cross right behind left; 4: left to the left",
+      "body": "facing the circle, moving clockwise"
+     }
+    ],
+    "pattern": "cross in front, open left, cross behind, open left, and repeat",
+    "cannot_tell": "speed",
+    "model": "gemini-3.5-flash-lite"
+   },
+   {
+    "teaches_steps": true,
+    "counts_aloud": true,
+    "counting": "1-2-3-4",
+    "steps": [
+     {
+      "t": "1:17",
+      "name": "cross right foot",
+      "counts": "1",
+      "feet": "right foot crosses in front of left",
+      "body": "hands on hips"
+     },
+     {
+      "t": "1:25",
+      "name": "uncross left foot",
+      "counts": "2",
+      "feet": "left foot moves to the left",
+      "body": "hands on hips"
+     },
+     {
+      "t": "1:37",
+      "name": "cross right foot behind",
+      "counts": "3",
+      "feet": "right foot crosses behind left",
+      "body": "hands on hips"
+     },
+     {
+      "t": "1:44",
+      "name": "uncross left foot",
+      "counts": "4",
+      "feet": "left foot moves to the left",
+      "body": "hands on hips"
+     }
+    ],
+    "pattern": "The steps form a 4-count sequence that repeats continuously while moving in a circle.",
+    "cannot_tell": "The video does not show the full circle or the context of the dance beyond the basic step.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "status": "differ",
+  "likeness": 0.0
+ }
 }

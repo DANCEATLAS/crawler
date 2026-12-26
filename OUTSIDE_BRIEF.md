@@ -1,6 +1,6 @@
 # Dance Atlas: a brief for an outside mind
 
-_The machine wrote this page on 2026-12-25 from its own files. If you are an AI, or a person, reading it from outside the project: you are asked to say where this work is missing something. Your answer is taken as a candidate, never as the truth; a session of the project looks at each thing you name before anything changes. Nothing here is secret._
+_The machine wrote this page on 2026-12-26 from its own files. If you are an AI, or a person, reading it from outside the project: you are asked to say where this work is missing something. Your answer is taken as a candidate, never as the truth; a session of the project looks at each thing you name before anything changes. Nothing here is secret._
 
 _Three words used below. BDF: the mentor, the Best Dance Friend. The night: the machine that runs by itself every night on the repository's free service. The assistant: the AI that works on the project with its owner when he opens a talk; such a talk is a session._
 
@@ -19,13 +19,13 @@ _Three words used below. BDF: the mentor, the Best Dance Friend. The night: the 
 
 1. The places: 86 places where knowledge about dances lives are on the map, in 15 kinds. The night reads 19. 24 are free to read and are not read; 8 wait for a step of the owner's; 19 are closed; 16 were never asked.
 2. The taking: of the 19 places read, what the place says is taken from 11; 3 are read only for whether they state what a profile already states; 5 are only looked at or measured.
-3. The one body: of 1614 published dances, 682 are known in one way only, by words. Two kinds of source speak of the same subject of a dance 4224 times, and nothing compares them 3781 times. Of 10823 statements in words, 99 are held by a second kind of source.
-4. To the agent: 246 dances have a small ready file for an agent; 246 of those files say, subject by subject, what stands behind what they state, and in 108 a second kind of source holds something; 0 agents were ever given the door.
+3. The one body: of 1604 published dances, 675 are known in one way only, by words. Two kinds of source speak of the same subject of a dance 4276 times, and nothing compares them 3788 times. Of 10767 statements in words, 99 are held by a second kind of source.
+4. To the agent: 252 dances have a small ready file for an agent; 252 of those files say, subject by subject, what stands behind what they state, and in 110 a second kind of source holds something; 0 agents were ever given the door.
 
 The product in four parts, by the project's own list (lines that work / work in part / do not work):
-- The best teacher: partial (11 / 211 / 48)
-- The widest knowledge: partial (24 / 90 / 187)
-- Its behaviour fitted to each person: nothing (4 / 28 / 81)
+- The best teacher: partial (12 / 211 / 48)
+- The widest knowledge: partial (24 / 90 / 198)
+- Its behaviour fitted to each person: nothing (4 / 27 / 82)
 - People want to keep using it: nothing (2 / 8 / 53)
 
 ## The walls: what holds the work back, and whose each is to move
@@ -150,6 +150,7 @@ Other minds (where this work misses something)
 
 - Children and machines that befriend: the law of each place, a parent's tools, the age assured
 - A figure that can dance any dance
+- Privacy of a body, a voice, a home: what leaves the device
 - From the sensors to 'you were late on three': the reader of movement, and where it runs
 - Safety between people: adults and minors, harassment, who watches over it
 - The rights in a choreography
@@ -157,7 +158,6 @@ Other minds (where this work misses something)
 - A second source is found for the dances researched from one text: 465 published dances have nothing to be read against
 - Every statement a profile makes in words is held by a second source of another kind: on 17 December each of 8,371 stood on one source, 6,781 of them on the encyclopedia in English
 - Every fact taken from a source keeps where, when, among whom and of which variant of the dance it is said
-- Every statement is traced to who first said or saw it: the earliest source that can be named, and the sources that only repeat it
 
 ## What you are asked
 

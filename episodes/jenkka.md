@@ -2,7 +2,7 @@
 
 *Status: draft · built 2026-12-26 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): a verified recording to listen to; a hero video; licensed images (3 needed); licensed reference footage
+**Gaps** (handed to the research queue): a verified recording to listen to; licensed images (3 needed); licensed reference footage
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)
@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: The Finnish Flash: Speed and Spirit in the Jenkka
 NARRATION: This is Jenkka. Mid-19th century to present.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video, first 10 seconds (Vpyz61pwmhI)
 ON SCREEN: Title card: Jenkka · Finland · Mid-19th century to present
 MUSIC: theme (30 s)
 
@@ -38,7 +38,7 @@ NARRATION: Dancers begin side-by-side, facing the line of dance with inner arms 
 NARRATION: The sequence starts with a polka-like run: 'left-right-left-hop' followed by 'right-left-right-hop'.
 NARRATION: The couple then assumes a closed face-to-face position to perform a series of pivot turns using either 'left-right-left-right' steps or 'left-hop-right-hop' movements.
 NARRATION: Watch for Jenkka Run, Pivot Turn.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video full screen, 30–45 s (Vpyz61pwmhI)
 ON SCREEN: Captions name each signature move as it appears
 ON SCREEN: Formation: Couples move counter-clockwise around the room in the line of dance.
 MUSIC: diegetic (the video's own sound), underscore under narration
@@ -309,7 +309,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources — from the sources: While now performed in modern social settings or folk festivals, the Jenkka was historically danced in rural community halls and outdoor platforms. In folk performance contexts, dancers wear traditional Finnish regional costumes, though as a social dance, it requires no specific attire beyond comfortable shoes for the fast-paced hops and turns.
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: MISSING
+Hero video: {'youtube_id': 'Vpyz61pwmhI', 'checked_by_vision_model': True, 'title': 'Flamingo letkajenkka'}
 Images: 1 licensed — Erkki Laitila / Lehtikuva / Wikimedia Commons / Public domain (Public domain)
 Footage: MISSING
 Motifs: Bouncing heels, Accordion bellows expanding, Circular floor patterns, Smiling partners in rapid rotation

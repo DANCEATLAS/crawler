@@ -1,7 +1,33 @@
 {
   "candidate_material": {
-    "interaction_profile": {},
-    "movement_profile": {},
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "Positioned clear of the bar and floor without touching the ground.",
+      "difficulty": "intermediate",
+      "footwork": "Feet planted akimbo, stepping forward incrementally beneath the horizontal bar.",
+      "formation_and_space": "Single-file queue approaching a horizontal bar supported by two vertical uprights.",
+      "hips_and_torso": "Hips extended forward with torso bent back parallel or near-parallel to the ground.",
+      "levels_and_jumps": "Low level floor-proximity clearance with zero jumping.",
+      "partnering": "Solo movement under the bar; optional assistance where supporting bars are formed by limbs of other dancers.",
+      "posture": "Chest turned toward the sky, torso leaned backward, knees bent forward, balancing on feet akimbo.",
+      "signature_moves": [
+        {
+          "description": "Passing beneath a flaming horizontal bar introduced by Julia Edwards.",
+          "name": "Fire Limbo"
+        },
+        {
+          "description": "Navigating beneath a bar formed by the outstretched limbs of fellow performers.",
+          "name": "Human Bar Pass"
+        }
+      ],
+      "tempo_feel": "Steady percussive walk rhythm matching drum patterns.",
+      "what_to_avoid": "Do not touch the bar with any body part, do not touch the floor with hands, knees, or shoulders, and do not turn the head or neck to the side."
+    },
     "music_profile": {
       "instruments": [
         "drums",
@@ -38,10 +64,15 @@
       "tempo_bpm": "not described in sources",
       "vocal_style": "Calypsonian call-and-response chants and soca vocals."
     },
-    "teaching": {}
+    "teaching": {
+      "basic_steps": [],
+      "formation": "Single file line passing sequentially under a horizontal bar.",
+      "level_notes": "",
+      "rhythm": "Afro-Caribbean drum patterns, calypso, soca, or clave rhythm."
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "c24ace395333ca09f0c5ef288f5e056c02829ccc4615ef1c3950296ae49a8785",
+  "fingerprint": "170103ccd47c0deda8aea64d5555a0510b4d121d76c16d5d2fa9ff2c12f2a41e",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -107,6 +138,6 @@
     "https://de.wikipedia.org/wiki/Limbo_(Tanz)",
     "https://it.wikipedia.org/wiki/Limbo_(ballo)"
   ],
-  "state": "teaching_withheld",
+  "state": "researching",
   "video_evidence": []
 }

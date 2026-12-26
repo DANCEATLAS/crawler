@@ -381,36 +381,12 @@
  },
  "readiness": {
   "standard": "AR-2",
-  "have": 6,
+  "have": 12,
   "of": 15,
   "missing": [
    {
-    "key": "story",
-    "label": "origins, meaning and occasions, dress and setting — written from sources"
-   },
-   {
     "key": "footwork_counts",
     "label": "the steps with their counts"
-   },
-   {
-    "key": "posture",
-    "label": "posture"
-   },
-   {
-    "key": "arms",
-    "label": "arms and hands"
-   },
-   {
-    "key": "signature_moves",
-    "label": "two or more signature moves"
-   },
-   {
-    "key": "rhythm",
-    "label": "tempo, meter or the teacher's count"
-   },
-   {
-    "key": "sound",
-    "label": "the instruments and what the music sounds like"
    },
    {
     "key": "lesson_plan",
@@ -420,8 +396,65 @@
     "key": "study_video",
     "label": "a lesson the machine studied, with timestamps"
    }
-  ]
+  ],
+  "via": {
+   "posture": "performance",
+   "arms": "performance",
+   "signature_moves": "performance",
+   "rhythm": "performance",
+   "sound": "performance"
+  }
  },
+ "performances": [
+  {
+   "youtube_id": "z4436LbnHgY",
+   "url": "https://www.youtube.com/watch?v=z4436LbnHgY",
+   "analysed_on": "2026-12-26",
+   "observation": {
+    "setting": "Indoor room with yellow walls, a potted plant, and a wardrobe, appearing to be a home practice setting",
+    "dancers": "One solo male dancer",
+    "formation_and_space": "Solo dancer staying stationary in the center of the frame, facing forward and turning sideways",
+    "posture": "Upright torso, knees bent with bouncy spring-like action and active weight shifting",
+    "footwork": "Energetic stepping, stamping, heel-toe clicks, and leaps on beat with quick articulation",
+    "arms_and_hands": "Arms held up at shoulder/head height with elbows bent and hands loose, later dropping or gesturing to the side",
+    "hips_and_torso": "Torso remains upright with minimal lateral sway; hips move dynamically with knee lifts and jumps",
+    "partnering": "None",
+    "levels_jumps_turns": "Features vertical jumps, low knee-high leaps, and a drop to one knee",
+    "costume_and_props": "White short-sleeved t-shirt, dark trousers, dark belt, black hat, and dark shoes",
+    "cannot_infer": "Exact footwork nuances like double-taps or rapid heel-toe precision due to video frame rate and resolution",
+    "music_heard": {
+     "instruments": [
+      "accordion"
+     ],
+     "vocals": "solo",
+     "tempo_feel": "fast",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 9,
+      "end_s": 15,
+      "what": "Dancer leaps and kicks legs alternately while traveling in place with bouncy knee bends"
+     },
+     {
+      "start_s": 46,
+      "end_s": 54,
+      "what": "High leg extensions with clapping under the leg or hitting boots on beat"
+     },
+     {
+      "start_s": 98,
+      "end_s": 105,
+      "what": "Dancer drops down onto one knee while keeping upper body upright and arms moving"
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
@@ -431,6 +464,6 @@
   "polished": false,
   "file": "episodes/ugros.json"
  },
- "fingerprint": "b4748de002cab755",
+ "fingerprint": "cf1f4083aca739d4",
  "updated": "2026-12-26"
 }

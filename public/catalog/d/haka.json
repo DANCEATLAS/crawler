@@ -547,20 +547,162 @@
  },
  "readiness": {
   "standard": "AR-2",
-  "have": 13,
+  "have": 14,
   "of": 15,
   "missing": [
    {
     "key": "footwork_counts",
     "label": "the steps with their counts"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson the machine studied, with timestamps"
    }
   ],
+  "via": {
+   "study_video": "lesson"
+  },
   "ritual_context": true
  },
+ "lessons": [
+  {
+   "youtube_id": "H2deYzImsT0",
+   "url": "https://www.youtube.com/watch?v=H2deYzImsT0",
+   "title": "AIS | How to do the Haka",
+   "channel": "AISsingapore",
+   "analysed_on": "2026-12-26",
+   "level": "beginner",
+   "language": "English",
+   "counting_scheme": "the teacher counts by lines of the chant rather than numeric",
+   "parts": [
+    {
+     "t": "0:07",
+     "seconds": 7,
+     "segment": "intro",
+     "note": "Teacher introduces himself and the Haka tutorial."
+    },
+    {
+     "t": "0:14",
+     "seconds": 14,
+     "segment": "context",
+     "note": "Teacher explains the cultural significance of the Haka."
+    },
+    {
+     "t": "0:55",
+     "seconds": 55,
+     "segment": "context",
+     "note": "Teacher explains the story behind the Ka Mate Haka."
+    },
+    {
+     "t": "2:37",
+     "seconds": 157,
+     "segment": "full_demo",
+     "note": "Teacher and a partner perform the full Haka."
+    },
+    {
+     "t": "3:15",
+     "seconds": 195,
+     "segment": "breakdown",
+     "note": "Teacher breaks down the Haka line by line."
+    },
+    {
+     "t": "6:11",
+     "seconds": 371,
+     "segment": "follow_along",
+     "note": "Teacher and a group perform the Haka together."
+    }
+   ],
+   "steps": [
+    {
+     "name": "Ringa pakia",
+     "description": "Slapping hands against the thighs."
+    },
+    {
+     "name": "Ka mate ka mate",
+     "description": "Slapping hands against the chest."
+    },
+    {
+     "name": "Tenei te tangata",
+     "description": "Punching arms out."
+    },
+    {
+     "name": "Whaka whiti te ra",
+     "description": "Raising one arm up and the other underneath."
+    },
+    {
+     "name": "A upane ka upane",
+     "description": "Changing sides with arms."
+    }
+   ],
+   "cues": [
+    "Ringa pakia",
+    "Ka mate ka mate",
+    "Tenei te tangata",
+    "Whaka whiti te ra",
+    "A upane ka upane"
+   ],
+   "images": [
+    "Haka as a 'taonga' or 'treasured gift'",
+    "Haka as a challenge to someone",
+    "Whaka whiti te ra as 'make the sun shine'"
+   ],
+   "common_mistakes": [
+    "Bending over instead of standing straight"
+   ],
+   "safety": [
+    "Stand with your back straight to be nice and solid"
+   ],
+   "teacher_style": "The teacher provides historical and cultural context for the dance before breaking down the movements. He uses a whiteboard to display the lyrics and demonstrates the steps clearly, often repeating them for clarity.",
+   "distinctive_method": "The teacher emphasizes the cultural and historical context of the dance as a prerequisite to learning the movements.",
+   "what_works": [
+    "The use of a whiteboard to display lyrics",
+    "Line-by-line breakdown of movements",
+    "Clear verbal explanations of the meaning of the movements"
+   ],
+   "what_hinders": [
+    "Lack of slow-motion demonstrations"
+   ],
+   "evidence": [
+    {
+     "start_s": 237,
+     "end_s": 247,
+     "topic": "movement",
+     "observation": "Teacher and partner perform the Haka, showing the rhythmic stamping and hand movements.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 328,
+     "end_s": 337,
+     "topic": "teaching",
+     "observation": "Teacher demonstrates the 'Ringa pakia' step, slapping his thighs.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 404,
+     "end_s": 409,
+     "topic": "movement",
+     "observation": "Teacher demonstrates the 'Tenei te tangata' step, punching his arms out.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 431,
+     "end_s": 442,
+     "topic": "teaching",
+     "observation": "Teacher corrects the posture, showing the difference between bending over and standing straight.",
+     "viewpoint": "side",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "performances": [
   {
    "youtube_id": "lt6GRghrmaU",
@@ -618,6 +760,6 @@
   "polished": false,
   "file": "episodes/haka.json"
  },
- "fingerprint": "91702d8493597dc6",
+ "fingerprint": "d5ed4dd8c9a08933",
  "updated": "2026-12-26"
 }

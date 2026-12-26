@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "syrtos",
  "name": "Syrtos",
- "state": "building",
+ "state": "active_ready",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "GR"
@@ -306,15 +306,10 @@
  },
  "readiness": {
   "standard": "AR-2",
-  "have": 14,
+  "have": 15,
   "of": 15,
-  "missing": [
-   {
-    "key": "footwork_counts",
-    "label": "the steps with their counts"
-   }
-  ],
   "via": {
+   "footwork_counts": "lesson",
    "study_video": "lesson"
   },
   "ritual_context": true
@@ -363,9 +358,32 @@
    ],
    "steps": [
     {
-     "name": "Step to the right and left",
+     "name": "Basic vima with symbolic steps",
      "counts": "1-2-3",
-     "description": "Stepping to the right and left with alternate footwork"
+     "description": "Step right foot forward, left foot forward, right foot forward with weight; Hands behind back",
+     "t": "02:34",
+     "seconds": 154
+    },
+    {
+     "name": "Vima with spin",
+     "counts": "1-2-3",
+     "description": "Step right foot forward, spin left, right, left; Hands behind back, turning",
+     "t": "03:22",
+     "seconds": 202
+    },
+    {
+     "name": "Left foot vima",
+     "counts": "1-2-3",
+     "description": "Step left foot forward, right, left; Hands behind back",
+     "t": "04:18",
+     "seconds": 258
+    },
+    {
+     "name": "Left foot vima with spin",
+     "counts": "1-2-3",
+     "description": "Step left foot forward, spin right, left, right; Hands behind back, turning",
+     "t": "05:04",
+     "seconds": 304
     }
    ],
    "cues": [
@@ -424,9 +442,68 @@
      "verification": "model_candidate"
     }
    ],
+   "steps_read": {
+    "readings": 2,
+    "by": [
+     "gemini-3.5-flash-lite",
+     "gemini-3.1-flash-lite"
+    ],
+    "counts_alike": 0.67,
+    "from_s": 96,
+    "to_s": 576,
+    "asked_on": "2026-12-26",
+    "checked_by_a_person": false
+   },
    "seen": {
     "from_s": 0,
     "to_s": 480,
+    "checked_by_a_person": false
+   }
+  }
+ ],
+ "performances": [
+  {
+   "youtube_id": "EtKfru3fEWc",
+   "url": "https://www.youtube.com/watch?v=EtKfru3fEWc",
+   "analysed_on": "2026-12-26",
+   "observation": {
+    "setting": "outdoor wooden deck in front of a wooden fence and building",
+    "dancers": "one man demonstrating solo",
+    "formation_and_space": "solo dancer moving forward, backward, and side-to-side on the deck",
+    "posture": "upright torso, relaxed knees, weight shifting between feet",
+    "footwork": "stepping forward, backward, and across in a repeating three-step pattern followed by weight shifts (1-2-3 back 2-3)",
+    "arms_and_hands": "arms relaxed at sides, not holding anyone in this solo demonstration",
+    "hips_and_torso": "minimal torso movement, natural sway with weight transfers",
+    "partnering": "none",
+    "levels_jumps_turns": "stepping at a constant level, turning to change direction between steps",
+    "costume_and_props": "t-shirt, dark sweatpants with side stripes, and trainers; no props",
+    "cannot_infer": "upper body and arms are not visible during the footwork close-up shots; exact hand holds cannot be seen as it is a solo instruction video",
+    "music_heard": {
+     "instruments": [
+      "accordion",
+      "percussion",
+      "string instrument"
+     ],
+     "vocals": "chorus",
+     "tempo_feel": "moderate",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 45,
+      "end_s": 51,
+      "what": "three-step forward sequence with alternating feet"
+     },
+     {
+      "start_s": 108,
+      "end_s": 113,
+      "what": "stepping back with weight transfers"
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
     "checked_by_a_person": false
    }
   }
@@ -440,6 +517,6 @@
   "polished": false,
   "file": "episodes/syrtos.json"
  },
- "fingerprint": "05e6a7e50231a26b",
+ "fingerprint": "7fd58f1f6969a99b",
  "updated": "2026-12-26"
 }

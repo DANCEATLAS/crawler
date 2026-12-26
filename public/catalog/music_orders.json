@@ -9,21 +9,17 @@
   "original: it leans on no one song and no one voice"
  ],
  "meter": {
-  "dances": 1175,
-  "ready": 6,
+  "dances": 1168,
+  "ready": 4,
   "ready_on_the_starting_line": 4,
   "complete": 0,
   "ready_with_a_label_that_names_its_tradition": 0,
-  "pieces_wanted": 12,
+  "pieces_wanted": 10,
   "one_fact_away": {
    "danced_to": [
     {
      "dance": "carolina-shag",
      "has": "missing"
-    },
-    {
-     "dance": "coupe-decale",
-     "has": "one witness"
     }
    ],
    "tempo": [
@@ -33,6 +29,10 @@
     },
     {
      "dance": "bhangra",
+     "has": "recordings that agree with each other"
+    },
+    {
+     "dance": "bossa-nova",
      "has": "recordings that agree with each other"
     },
     {
@@ -110,10 +110,6 @@
      "has": "missing"
     },
     {
-     "dance": "lambada",
-     "has": "one witness"
-    },
-    {
      "dance": "merengue",
      "has": "one witness"
     },
@@ -124,23 +120,23 @@
    ]
   },
   "lacking": {
-   "danced_to": 1076,
-   "tempo": 1153,
-   "counted": 1042
+   "danced_to": 1069,
+   "tempo": 1156,
+   "counted": 1033
   },
   "lacking_together": {
-   "danced_to + tempo + counted": 958,
-   "danced_to + tempo": 109,
-   "tempo + counted": 70,
-   "tempo": 16,
-   "counted": 7,
-   "danced_to + counted": 7,
-   "danced_to": 2
+   "danced_to + tempo + counted": 954,
+   "danced_to + tempo": 113,
+   "tempo + counted": 72,
+   "tempo": 17,
+   "counted": 6,
+   "danced_to + counted": 1,
+   "danced_to": 1
   },
   "the_sound": {
    "instruments": {
     "authenticated": 0,
-    "one_witness": 937
+    "one_witness": 933
    },
    "rhythm_as_a_grid": {
     "authenticated": 0,
@@ -151,8 +147,8 @@
     "one_witness": 0
    },
    "key_and_mode": {
-    "authenticated": 24,
-    "one_witness": 58
+    "authenticated": 23,
+    "one_witness": 61
    },
    "harmony": {
     "authenticated": 0,
@@ -160,7 +156,7 @@
    },
    "form": {
     "authenticated": 0,
-    "one_witness": 842
+    "one_witness": 840
    }
   }
  },
@@ -584,212 +580,6 @@
    "asked_of_the_maker": "Teaching music for the dance Soca. The music: Soca. Teachers count it aloud to two, four or eight. No singing and no words: a voice is added over it in the lesson. Room is left for that voice. Original: it leans on no one song and no one voice.",
    "label": "Made music, for teaching.",
    "the_label_names_its_tradition": false
-  },
-  {
-   "slug": "bossa-nova",
-   "name": "Bossa Nova",
-   "on_the_starting_line": false,
-   "ready": true,
-   "complete": false,
-   "authenticated": {
-    "danced_to": {
-     "value": "Bossa Nova",
-     "witnesses": [
-      "works that Wikidata files under this name",
-      "performers whom MusicBrainz users tag with it"
-     ]
-    },
-    "tempo": {
-     "value": "its music runs at 60",
-     "witnesses": [
-      "the dance's research",
-      "a measure of Garôta de Ipanema (The Girl from Ipanema), Stan Getz & João Gilberto",
-      "a measure of Garota de Ipanema, João Gilberto"
-     ],
-     "beats_a_minute": [
-      60,
-      60
-     ],
-     "measured": [
-      120.1,
-      126.0,
-      153.6
-     ],
-     "say_otherwise": 1
-    },
-    "counted": {
-     "value": "teachers count it aloud to two, four or eight",
-     "witnesses": [
-      "the teacher Dancezing, in a filmed lesson",
-      "the teacher Linedancekelowna, in a filmed lesson"
-     ],
-     "count": 8,
-     "say_otherwise": 0
-    },
-    "key_and_mode": {
-     "value": {
-      "major": 2,
-      "minor": 1,
-      "keys": {
-       "C# major": 1,
-       "F# major": 1,
-       "C minor": 1
-      }
-     },
-     "witnesses": [
-      "a measure of the sound of 3 recordings (AcousticBrainz)"
-     ]
-    },
-    "length": {
-     "value": {
-      "shortest": 217,
-      "middle": 372,
-      "longest": 392
-     },
-     "witnesses": [
-      "the length of 3 real recordings"
-     ]
-    }
-   },
-   "waits_for": {
-    "instruments": {
-     "has": "one witness",
-     "lacks": "the instruments credited on the style's recordings in MusicBrainz"
-    },
-    "rhythm_as_a_grid": {
-     "has": "missing",
-     "lacks": "the rhythm written as a grid of beats, voice by voice (which drum on which count): nobody wrote it"
-    },
-    "feel": {
-     "has": "missing",
-     "lacks": "straight or swung, and by how much: it can only be measured on sound"
-    },
-    "harmony": {
-     "has": "missing",
-     "lacks": "the chords of real recordings: the measures exist in a frozen public source and are not kept yet"
-    },
-    "form": {
-     "has": "one witness",
-     "lacks": "a second witness that does not depend on the first"
-    },
-    "belongs_to": {
-     "has": "one witness",
-     "lacks": "whose music it is, by a second witness that does not depend on the first: a made piece is not offered before its label can name the tradition it learned from"
-    }
-   },
-   "levels": [
-    {
-     "level": "full",
-     "beats_a_minute": 60,
-     "a_measure_reads_about": 120
-    }
-   ],
-   "asked_of_the_maker": "Teaching music for the dance Bossa Nova. The music: Bossa Nova. Teachers count it aloud to two, four or eight. No singing and no words: a voice is added over it in the lesson. Room is left for that voice. Original: it leans on no one song and no one voice.",
-   "label": "Made music, for teaching.",
-   "the_label_names_its_tradition": false
-  },
-  {
-   "slug": "disco",
-   "name": "Disco",
-   "on_the_starting_line": false,
-   "ready": true,
-   "complete": false,
-   "authenticated": {
-    "danced_to": {
-     "value": "Disco",
-     "witnesses": [
-      "works that Wikidata files under this name",
-      "performers whom MusicBrainz users tag with it"
-     ]
-    },
-    "tempo": {
-     "value": "its music runs at 125",
-     "witnesses": [
-      "the dance's research",
-      "a measure of Off the Wall, Michael Jackson",
-      "a measure of Y.M.C.A., Village People",
-      "a measure of Gimme! Gimme! Gimme! (A Man After Midnight), Cher"
-     ],
-     "beats_a_minute": [
-      125,
-      125
-     ],
-     "measured": [
-      118.9,
-      119.1,
-      130.4
-     ],
-     "say_otherwise": 0
-    },
-    "counted": {
-     "value": "teachers count it aloud to two, four or eight",
-     "witnesses": [
-      "the teacher Beginner Dance Tutorials, in a filmed lesson",
-      "the teacher Move with Colour, in a filmed lesson"
-     ],
-     "count": 8,
-     "say_otherwise": 0
-    },
-    "key_and_mode": {
-     "value": {
-      "major": 1,
-      "minor": 2,
-      "keys": {
-       "F# major": 1,
-       "F# minor": 1,
-       "D minor": 1
-      }
-     },
-     "witnesses": [
-      "a measure of the sound of 3 recordings (AcousticBrainz)"
-     ]
-    },
-    "length": {
-     "value": {
-      "shortest": 94,
-      "middle": 245,
-      "longest": 251
-     },
-     "witnesses": [
-      "the length of 3 real recordings"
-     ]
-    }
-   },
-   "waits_for": {
-    "instruments": {
-     "has": "one witness",
-     "lacks": "the instruments credited on the style's recordings in MusicBrainz"
-    },
-    "rhythm_as_a_grid": {
-     "has": "missing",
-     "lacks": "the rhythm written as a grid of beats, voice by voice (which drum on which count): nobody wrote it"
-    },
-    "feel": {
-     "has": "missing",
-     "lacks": "straight or swung, and by how much: it can only be measured on sound"
-    },
-    "harmony": {
-     "has": "missing",
-     "lacks": "the chords of real recordings: the measures exist in a frozen public source and are not kept yet"
-    },
-    "form": {
-     "has": "one witness",
-     "lacks": "a second witness that does not depend on the first"
-    },
-    "belongs_to": {
-     "has": "one witness",
-     "lacks": "whose music it is, by a second witness that does not depend on the first: a made piece is not offered before its label can name the tradition it learned from"
-    }
-   },
-   "levels": [
-    {
-     "level": "full",
-     "beats_a_minute": 125
-    }
-   ],
-   "asked_of_the_maker": "Teaching music for the dance Disco. The music: Disco. Teachers count it aloud to two, four or eight. No singing and no words: a voice is added over it in the lesson. Room is left for that voice. Original: it leans on no one song and no one voice.",
-   "label": "Made music, for teaching.",
-   "the_label_names_its_tradition": false
   }
  ],
  "the_gate": {
@@ -833,5 +623,5 @@
   "pieces_refused": 0,
   "kept_and_not_heard_by_a_person": 0
  },
- "updated": "2026-12-25"
+ "updated": "2026-12-26"
 }

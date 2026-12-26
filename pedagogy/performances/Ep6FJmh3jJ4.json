@@ -1,10 +1,11 @@
 {
  "youtube_id": "Ep6FJmh3jJ4",
- "slug": "dragon-dance",
+ "slug": "dragon-dance-china",
  "dance": "Dragon Dance",
  "kind": "performance",
- "analysed_at": "2026-11-26T21:03:37Z",
+ "analysed_at": "2026-12-26T17:11:18Z",
  "url": "https://www.youtube.com/watch?v=Ep6FJmh3jJ4",
+ "identity_card": false,
  "observation_window": {
   "start_s": 0,
   "end_s": 300,
@@ -14,22 +15,22 @@
  },
  "status": "ok",
  "observation": {
-  "setting": "public outdoor and indoor spaces with spectators, red carpets, and festive red lanterns during an event",
-  "dancers": "a group of mixed male performers manipulating a long dragon puppet, plus one person leading with a pearl-on-a-pole",
-  "formation_and_space": "line formation manipulating a flexible dragon puppet, moving in circles, undulating waves, and spirals across the performance space",
-  "posture": "athletic upright posture with bent knees and active torso engagement",
-  "footwork": "quick stepping and shifting weight across the beat, with runners supporting the dragon sections and performers crouching or kneeling periodically",
-  "arms_and_hands": "arms extended upward holding long poles attached to the dragon segments and pearl prop",
-  "hips_and_torso": "torso bending, twisting, and crouching as performers maneuver the dragon structure",
-  "partnering": "group coordination with synchronized manipulation of the dragon segments rather than physical partner contact",
-  "levels_jumps_turns": "levels vary between standing upright, crouching, and lifting performers onto shoulders for elevated dragon poses",
-  "costume_and_props": "matching red and green/yellow outfits with trousers and headbands; long flexible pink and purple lit dragon puppet with poles, and a sphere prop on a pole",
-  "cannot_infer": "exact individual footwork details due to wide camera angles and rapid group movement",
+  "setting": "Indoor / outdoor covered public performance area with red carpets, festive red lanterns, and audience seated around",
+  "dancers": "A group of male dancers manipulating the dragon sections on poles, plus a solo dancer handling the pearl ball, and lion dancers visible in the background",
+  "formation_and_space": "Linear line of dancers moving in coordinated snake-like undulations, circles, and tiered formations",
+  "posture": "Upright torso, knees bent dynamically in wide stances, weight shifting with vigorous leaps and crouches",
+  "footwork": "Bouncy stepping, stepping side to side, lunges, and rapid foot shifts on the beat; specific intricate stepping cannot be fully seen due to long costumes and camera framing",
+  "arms_and_hands": "Both hands gripping vertical poles to lift, sweep, wave, and circle the dragon segments above head and shoulder height",
+  "hips_and_torso": "Dynamic torso turns and bends responding to pole movements",
+  "partnering": "Coordinated group timing and synchronization, no direct physical contact between dancers",
+  "levels_jumps_turns": "Frequent changes in levels from standing high lifts, crouches, kneeling, to dancers standing on other dancers' shoulders for elevated sections",
+  "costume_and_props": "Matching red and yellow/green uniforms with Chinese lettering, knee guards; long segmented pink/purple and green dragon prop on poles, plus a pearl ball on a pole",
+  "cannot_infer": "Exact foot placement and individual lower-body weight transfers are obscured by rapid movement, dark lighting in indoor segments, and costume trousers.",
   "music_heard": {
    "instruments": [
-    "drums",
-    "cymbals",
-    "gongs"
+    "drum",
+    "cymbal",
+    "gong"
    ],
    "vocals": "none",
    "tempo_feel": "fast",
@@ -37,32 +38,32 @@
   },
   "signature_moments": [
    {
-    "start_s": 1,
-    "end_s": 5,
-    "what": "dancers ripple the dragon puppet in waves across the floor while drums beat synchronously"
+    "start_s": 9,
+    "end_s": 15,
+    "what": "Dancers sweep the long dragon body in wide circular waves while some members crouch low and others lift poles high overhead"
    },
    {
-    "start_s": 55,
-    "end_s": 60,
-    "what": "dancers swirl the dragon in a circular looping pattern forming a ring shape"
+    "start_s": 56,
+    "end_s": 63,
+    "what": "The dragon body forms a vertical hoop/circle while performers weave underneath and around it"
    },
    {
-    "start_s": 135,
-    "end_s": 145,
-    "what": "performers lift two dancers holding dragon sections onto shoulders to elevate the dragon head high"
+    "start_s": 136,
+    "end_s": 153,
+    "what": "Dancers lift performers onto shoulders to create a multi-tiered elevation while the dragon coils above them"
    }
   ]
  },
  "verification": "model_candidate",
- "attempts": 1,
+ "attempts": 2,
  "identity": {
   "version": 2,
-  "asked_at": "2026-12-06T20:19:26Z",
+  "asked_at": "2026-12-26T17:20:28Z",
   "readings": [
    {
     "verdict": "this_dance",
-    "shows": "A traditional Chinese dragon dance performance with a long puppet.",
-    "why": "The video depicts a team manipulating a long dragon figure on poles with traditional music, matching the description of the Chinese Dragon Dance.",
+    "shows": "A traditional Chinese dragon dance performance with a team and pearl.",
+    "why": "The video depicts a team manipulating a long dragon puppet on poles with percussion, matching the traditional Chinese dragon dance description.",
     "model": "gemini-3.1-flash-lite"
    }
   ],

@@ -236,16 +236,12 @@
  },
  "readiness": {
   "standard": "AR-2",
-  "have": 11,
+  "have": 12,
   "of": 15,
   "missing": [
    {
     "key": "footwork_counts",
     "label": "the steps with their counts"
-   },
-   {
-    "key": "rhythm",
-    "label": "tempo, meter or the teacher's count"
    },
    {
     "key": "study_video",
@@ -255,8 +251,62 @@
     "key": "picture",
     "label": "a licensed picture or licensed footage"
    }
-  ]
+  ],
+  "via": {
+   "rhythm": "performance"
+  }
  },
+ "performances": [
+  {
+   "youtube_id": "YLrCywgsu0o",
+   "url": "https://www.youtube.com/watch?v=YLrCywgsu0o",
+   "analysed_on": "2026-12-26",
+   "observation": {
+    "setting": "on a stage in a theater under theatrical lighting with red curtains on the sides",
+    "dancers": "a group of about twenty dancers, mixed men and women",
+    "formation_and_space": "forming circles, lines, and groups that travel across the stage and build pyramids",
+    "posture": "upright torso with flexible knees and bouncing weight",
+    "footwork": "quick stepping and hopping on the beat, cannot see precise foot placement due to camera distance",
+    "arms_and_hands": "arms swinging, raising overhead, and gesturing to partner or audience",
+    "hips_and_torso": "hip movement and torso bounces matching the rhythm",
+    "partnering": "group formations and lifting/stacking without sustained couples partnering",
+    "levels_jumps_turns": "frequent jumps, floor drops, handstands, and turns",
+    "costume_and_props": "dancers wear colourful ruffled skirts, white shoes, and face makeup; one singer holds an acoustic guitar",
+    "cannot_infer": "fast footwork details and exact weight shifts are obscured by stage distance and lighting",
+    "music_heard": {
+     "instruments": [
+      "acoustic guitar",
+      "percussion"
+     ],
+     "vocals": "solo",
+     "tempo_feel": "moderate",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 27,
+      "end_s": 32,
+      "what": "dancers circle holding hands and stepping rhythmically in a wheel formation"
+     },
+     {
+      "start_s": 44,
+      "end_s": 47,
+      "what": "dancers form a human pyramid on the floor while center dancer poses"
+     },
+     {
+      "start_s": 57,
+      "end_s": 61,
+      "what": "dancers form a circle around a dancer performing a handstand"
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
@@ -266,6 +316,6 @@
   "polished": false,
   "file": "episodes/coco-brazil.json"
  },
- "fingerprint": "d6c82945ec21d1af",
+ "fingerprint": "dc2988ad4ec62bc7",
  "updated": "2026-12-26"
 }

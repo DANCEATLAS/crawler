@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: The Beat that Crossed the Atlantic
 NARRATION: This is Habanera. 19th century.
-ON SCREEN: Hero video, first 10 seconds (-Wo7tt3NEEI)
+ON SCREEN: Hero video, first 10 seconds (9vewOHmBR20)
 ON SCREEN: Title card: Habanera · Cuba · 19th century
 MUSIC: theme (30 s)
 
@@ -35,7 +35,7 @@ MUSIC: underscore
 
 ### 4. Watch it (75 s) · `watch`
 NARRATION: Watch for Sway.
-ON SCREEN: Hero video full screen, 30–45 s (-Wo7tt3NEEI)
+ON SCREEN: Hero video full screen, 30–45 s (9vewOHmBR20)
 ON SCREEN: Captions name each signature move as it appears
 ON SCREEN: Formation: Couple dance, moving through salons or dance halls.
 MUSIC: diegetic (the video's own sound), underscore under narration
@@ -305,7 +305,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources — from the sources: In the 19th century, the habanera was performed in both concert halls and dance halls. In its modern Spanish context, it is frequently performed at coastal festivals (cantadas) and in taverns. While specific historical costumes are not detailed, the dance was associated with both the high-society salons of Europe and the 'low life clubs' of Buenos Aires during its evolution into the milonga.
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: {'youtube_id': '-Wo7tt3NEEI', 'checked_by_vision_model': False, 'title': 'Habanera from Carmen Scarf Tracing Video'}
+Hero video: {'youtube_id': '9vewOHmBR20', 'checked_by_vision_model': False, 'title': 'HABANERA DANCE  #habanera #dance'}
 Images: 1 licensed — Étienne Carjat / Wikimedia Commons / Public domain (Public domain)
 Footage: 2. La Libertadora 1819. Silverio Añez. Arreglo: Blas Emilio Atehortua — https://archive.org/details/youtube-m-jd5Tyg_lA
 Motifs: 19th-century sheet music covers, Waves hitting the Cuban and Spanish coastlines, The contrast between a formal salon and a New Orleans street, A ticking metronome set to 60 BPM

@@ -1,0 +1,71 @@
+{
+ "youtube_id": "496Hft_fJRc",
+ "slug": "kizomba-angola",
+ "dance": "Kizomba",
+ "kind": "performance",
+ "analysed_at": "2026-12-26T17:11:35Z",
+ "url": "https://www.youtube.com/watch?v=496Hft_fJRc",
+ "identity_card": false,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 300,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "observation": {
+  "setting": "indoor hall with tiled floor, event banner in background, audience seated and standing recording with phones",
+  "dancers": "two women performing solo front of group",
+  "formation_and_space": "facing forward, side by side, stationary space with occasional turning",
+  "posture": "upright torso, soft knees, relaxed weight transfer",
+  "footwork": "stepping on the spot, shifting weight from side to side with heel lifts and taps",
+  "arms_and_hands": "arms bent at elbows, hands moving fluidly near hips or gesturing outward",
+  "hips_and_torso": "pronounced hip rolls, isolations, and circular motion of the hips",
+  "partnering": "none, solo dancing side by side",
+  "levels_jumps_turns": "standing level throughout, gradual turns and pivots",
+  "costume_and_props": "both women in fitted skirts and crop tops, high heels on one dancer and flat shoes on the other",
+  "cannot_infer": "exact microphone quality and foot percussion volume are muffled by ambient room sound",
+  "music_heard": {
+   "instruments": [
+    "synthesizer",
+    "percussion"
+   ],
+   "vocals": "chorus",
+   "tempo_feel": "moderate",
+   "meter_feel": "duple"
+  },
+  "signature_moments": [
+   {
+    "start_s": 28,
+    "end_s": 35,
+    "what": "synchronized hip circles while stepping in place on heels"
+   },
+   {
+    "start_s": 118,
+    "end_s": 128,
+    "what": "individual foot taps combined with continuous hip rolls"
+   },
+   {
+    "start_s": 145,
+    "end_s": 155,
+    "what": "coordinated turns passing each other with isolated hip movements"
+   }
+  ]
+ },
+ "verification": "model_candidate",
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-26T17:12:42Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "Kizomba lady styling solo performance",
+    "why": "Lady styling is a recognized solo component of Kizomba dance training, focusing on the Ginga hip movements described in the library entry.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
+}

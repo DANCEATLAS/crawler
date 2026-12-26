@@ -5,9 +5,9 @@
  "on_the_starting_line": false,
  "what_this_is": "the music card of this dance; music_cards.json says what a card is, what would fill each missing point, and what is never done",
  "points": {
-  "held": 1,
+  "held": 0,
   "one_witness": 17,
-  "missing": 11
+  "missing": 12
  },
  "a_first_piece_could_be_asked_for": false,
  "the_music": {
@@ -42,15 +42,14 @@
  },
  "time": {
   "tempo": {
-   "state": "held",
-   "value": "its music runs at 85-105",
+   "state": "one witness",
+   "value": "its music runs at about 90 beats a minute (or half, or double)",
    "witnesses": [
-    "the dance's research",
     "a measure of Não me toca, Anselmo Ralph"
    ],
    "beats_a_minute": [
-    85,
-    105
+    83,
+    97
    ],
    "measured": [
     89.9
@@ -235,13 +234,7 @@
  },
  "judgement": {
   "by_measure": {
-   "state": "one witness",
-   "value": [
-    "its tempo lies in the span the style holds"
-   ],
-   "witnesses": [
-    "what this card holds twice"
-   ]
+   "state": "missing"
   },
   "by_those_who_know": {
    "state": "missing"
@@ -254,5 +247,5 @@
   "the_tradition_is_named": "Angola, Central Africa",
   "inscribed_by_unesco": null
  },
- "updated": "2026-12-21"
+ "updated": "2026-12-26"
 }

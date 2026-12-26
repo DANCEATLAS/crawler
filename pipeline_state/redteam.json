@@ -1109,9 +1109,114 @@
      "on": "2026-12-25"
     }
    ]
+  },
+  {
+   "id": "R75",
+   "what": "Microphone saturation threshold during loud traditional drumming in enclosed rooms",
+   "why": "High decibel levels from authentic percussion clip voice agent input, preventing the mentor from hearing user interruptions.",
+   "fill": "Audio test suite measuring automated gain control clipping points against authentic ensemble decibel logs.",
+   "count": "120 dB input headroom verified across 50 acoustic profiles",
+   "named_by": [
+    {
+     "chair": "voice_agent_engineer",
+     "part": "worlds",
+     "model": "gemini-3.5-flash-lite",
+     "on": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "id": "R76",
+   "what": "The conversational backchannel timeout for rhythmic synchronization pauses",
+   "why": "If a user pauses mid-step to listen to a beat, the agent's silence-detection kicks in and interrupts with unprompted speech.",
+   "fill": "Rule defining minimum pause durations based on tempo signature and meter complexity.",
+   "count": "Variable timeout map from 1.2 to 4.5 seconds per meter type",
+   "named_by": [
+    {
+     "chair": "voice_agent_engineer",
+     "part": "worlds",
+     "model": "gemini-3.5-flash-lite",
+     "on": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "id": "R77",
+   "what": "Multi-speaker crosstalk filtering for shared living spaces",
+   "why": "When multiple people practice together in a room, background voices trigger false agent wake-words and commands.",
+   "fill": "Spatial beamforming evaluation metric distinguishing active student voice from bystanders.",
+   "count": "False-activation rate below 0.1 per hour in a 3-person room",
+   "named_by": [
+    {
+     "chair": "voice_agent_engineer",
+     "part": "worlds",
+     "model": "gemini-3.5-flash-lite",
+     "on": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "id": "R78",
+   "what": "The acoustic noise floor threshold for reliable voice-agent interruptibility in a dance studio",
+   "why": "A mentor cannot hear 'stop' if the dance music exceeds the voice-activation threshold, causing loss of agency and frustration.",
+   "fill": "Signal-to-noise ratio testing in simulated high-decibel acoustic environments.",
+   "count": "32 distinct room-acoustic profiles.",
+   "named_by": [
+    {
+     "chair": "voice_agent_engineer",
+     "part": "worlds",
+     "model": "gemini-3.1-flash-lite",
+     "on": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "id": "R79",
+   "what": "The buffer duration for user-initiated silences in multi-turn dance instruction",
+   "why": "Learners pause to adjust physical posture; a standard voice agent timeout will trigger an intrusive interruption mid-movement.",
+   "fill": "Dynamic silence-detection algorithms based on movement-sensor activity levels.",
+   "count": "15 variable silence-threshold models.",
+   "named_by": [
+    {
+     "chair": "voice_agent_engineer",
+     "part": "worlds",
+     "model": "gemini-3.1-flash-lite",
+     "on": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "id": "R80",
+   "what": "Contextual recovery state for interrupted instructional sequences",
+   "why": "If an agent is interrupted by ambient noise or user speech, it lacks a mechanism to resume the exact step-phase without repetition.",
+   "fill": "A state-machine protocol for granular session resumption.",
+   "count": "450 unique instruction-checkpoint states.",
+   "named_by": [
+    {
+     "chair": "voice_agent_engineer",
+     "part": "worlds",
+     "model": "gemini-3.1-flash-lite",
+     "on": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "id": "R81",
+   "what": "Voice-agent response latency during high-computation skeletal tracking periods",
+   "why": "If the glasses prioritize depth-sensor processing, voice responsiveness drops, creating a 'disconnected' feeling that breaks the mentor's presence.",
+   "fill": "Benchmark testing of audio-packet priority over visual-render threads.",
+   "count": "12 measured milliseconds of jitter.",
+   "named_by": [
+    {
+     "chair": "voice_agent_engineer",
+     "part": "worlds",
+     "model": "gemini-3.1-flash-lite",
+     "on": "2026-12-26"
+    }
+   ]
   }
  ],
- "last_id": 74,
+ "last_id": 81,
  "chairs_named_as_missing": [
   {
    "by": "parent_of_a_small_child",
@@ -1250,6 +1355,12 @@
    "model": "gemini-3.1-flash-lite",
    "on": "2026-12-25",
    "who": "A choreomusicologist who specializes in the intersection of indigenous rhythm notation and movement physics."
+  },
+  {
+   "by": "voice_agent_engineer",
+   "model": "gemini-3.1-flash-lite",
+   "on": "2026-12-26",
+   "who": "A UX engineer specializing in haptic/audio cross-modal sensory conflict and human-machine latency perception."
   }
  ],
  "said_to_be_wrong": [
@@ -1278,7 +1389,7 @@
    "says": "I6. The glasses cannot see the dancer. (Glasses with outward-facing depth sensors already see the user's lower body and feet through wide-angle stereo IR lenses.)"
   }
  ],
- "turn": 14,
+ "turn": 15,
  "sat": {
   "parent_of_a_small_child": 1,
   "kindergarten_teacher": 1,
@@ -1293,6 +1404,7 @@
   "competitive_dancer": 1,
   "teacher_of_thirty_years": 1,
   "glasses_engineer": 1,
-  "motion_engineer": 1
+  "motion_engineer": 1,
+  "voice_agent_engineer": 1
  }
 }

@@ -39,6 +39,16 @@
   "wikipedia_url": "https://en.wikipedia.org/wiki/Ngoma_music",
   "wikidata_qid": "Q109589714",
   "unesco": false,
+  "hero_video_youtube_id": "m_y5H4mwXyM",
+  "video_stack": [
+   {
+    "youtube_id": "m_y5H4mwXyM",
+    "role": "hero",
+    "title": "A ngoni lady dancing Ngoma dance for ngoni tribe in Zambia",
+    "channel": "Emmanuel Chirwa",
+    "hd": true
+   }
+  ],
   "tier": "content_ready",
   "publish_gate": "publish",
   "_is_sacred": false,
@@ -65,9 +75,10 @@
   ],
   "movie_ready": false,
   "tradition_status": "living",
+  "hero_source": "crawler:qc_replaced",
   "hero_qc": {
-   "verdict": "fail",
-   "checked_at": "2026-12-24T19:09:37Z",
+   "verdict": "pass",
+   "checked_at": "2026-12-26T16:29:17Z",
    "soft_fail": []
   },
   "related_slugs": [
@@ -256,24 +267,12 @@
  },
  "readiness": {
   "standard": "AR-2",
-  "have": 7,
+  "have": 11,
   "of": 15,
   "missing": [
    {
     "key": "footwork_counts",
     "label": "the steps with their counts"
-   },
-   {
-    "key": "posture",
-    "label": "posture"
-   },
-   {
-    "key": "arms",
-    "label": "arms and hands"
-   },
-   {
-    "key": "rhythm",
-    "label": "tempo, meter or the teacher's count"
    },
    {
     "key": "lesson_plan",
@@ -284,25 +283,66 @@
     "label": "what to avoid: common mistakes or safety"
    },
    {
-    "key": "hero_video",
-    "label": "a hero video that passed the vision check"
-   },
-   {
     "key": "study_video",
     "label": "a lesson the machine studied, with timestamps"
    }
   ],
+  "via": {
+   "posture": "performance",
+   "arms": "performance",
+   "rhythm": "performance"
+  },
   "ritual_context": true
  },
+ "performances": [
+  {
+   "youtube_id": "m_y5H4mwXyM",
+   "url": "https://www.youtube.com/watch?v=m_y5H4mwXyM",
+   "analysed_on": "2026-12-26",
+   "observation": {
+    "setting": "Paved outdoor street or parking area near a modern building and parked cars, with people walking in the background",
+    "dancers": "One solo female dancer",
+    "formation_and_space": "Solo performance staying in a localized area on the pavement",
+    "posture": "Torso upright with a slight forward lean, knees bent and bouncing with weight shifting",
+    "footwork": "Bouncing, stepping, and jumping on the beats with rapid foot adjustments, though exact contact cannot be fully verified due to video resolution",
+    "arms_and_hands": "Arms held out and moving dynamically, holding a long stick in one hand",
+    "hips_and_torso": "Active hip movement and bouncing synchronized with the knee bends and footwork",
+    "partnering": "none",
+    "levels_jumps_turns": "Low level with deep knee bends and occasional small vertical jumps",
+    "costume_and_props": "Black top, colorful beaded necklace, headband, dark shoes, and a large textured fibrous skirt or bustle; holding a long stick prop",
+    "cannot_infer": "Exact foot placement, subtle weight shifts, and the acoustic origins of the music cannot be verified from the video quality.",
+    "music_heard": {
+     "instruments": [
+      "drums"
+     ],
+     "vocals": "chorus",
+     "tempo_feel": "fast",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 0,
+      "end_s": 10,
+      "what": "The dancer bounces energetically with deep knee bends while holding a stick and spinning the fibrous skirt."
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
   "scenes": 37,
-  "gaps": 7,
+  "gaps": 6,
   "runtime_min": 50,
   "polished": false,
   "file": "episodes/ngoma-tanzania.json"
  },
- "fingerprint": "4a13d107183edbed",
+ "fingerprint": "635f66d361094839",
  "updated": "2026-12-26"
 }

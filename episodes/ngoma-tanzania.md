@@ -2,7 +2,7 @@
 
 *Status: draft · built 2026-12-26 · judge 9.7 · 8/8 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; a hero video; licensed images (3 needed); teaching steps written out; what to avoid / common mistakes
+**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed images (3 needed); teaching steps written out; what to avoid / common mistakes
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)
@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: The Beat That Built a Nation
 NARRATION: This is Ngoma. Pre-colonial to present.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video, first 10 seconds (m_y5H4mwXyM)
 ON SCREEN: Title card: Ngoma · Tanzania · Pre-colonial to present
 MUSIC: theme (30 s)
 
@@ -38,7 +38,7 @@ NARRATION: Ngoma dance technique divides broadly between instrumented traditions
 NARRATION: In instrumented styles, choreographies feature prominent, rapid movements of the hips and waist coordinated with complex drum rhythms.
 NARRATION: In non-instrumented forms, dancers perform without drums or stringed instruments, utilizing high vertical jumping, rhythmic foot stomping, and vocal polyphony.
 NARRATION: Watch for Hip articulation, Rhythmic stomping and jumping.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video full screen, 30–45 s (m_y5H4mwXyM)
 ON SCREEN: Captions name each signature move as it appears
 ON SCREEN: Formation: Group formations ranging from open ritual spaces to stage settings and competitive lines.
 MUSIC: diegetic (the video's own sound), underscore under narration
@@ -292,7 +292,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: MISSING
+Hero video: {'youtube_id': 'm_y5H4mwXyM', 'checked_by_vision_model': True, 'title': 'A ngoni lady dancing Ngoma dance for ngoni tribe in Zambia'}
 Images: 1 licensed — Frank / Wikimedia Commons / CC BY-SA 4.0 (CC BY-SA 4.0)
 Footage: Traditional Dance and Music from Tanzania — https://archive.org/details/dni.ncaa.ICCR-453-VHS
 Motifs: Carved wooden ngoma drums being struck in unison, Fast hip isolations in synchronized group formations, Dancers performing high vertical leaps during uninstrumented routines, Vibrant traditional and modern stage costumes on community performers

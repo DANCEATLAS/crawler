@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "jonkonnu",
  "name": "Jonkonnu",
- "state": "building",
+ "state": "active_ready",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "JM",
@@ -423,32 +423,178 @@
  },
  "readiness": {
   "standard": "AR-2",
-  "have": 11,
+  "have": 15,
   "of": 15,
-  "missing": [
-   {
-    "key": "footwork_counts",
-    "label": "the steps with their counts"
-   },
-   {
-    "key": "lesson_plan",
-    "label": "ordered basic steps or a lesson ladder"
-   },
-   {
-    "key": "mistakes",
-    "label": "what to avoid: common mistakes or safety"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson the machine studied, with timestamps"
-   }
-  ],
   "via": {
+   "footwork_counts": "lesson",
    "posture": "performance",
-   "rhythm": "performance"
+   "rhythm": "lesson",
+   "lesson_plan": "lesson",
+   "mistakes": "lesson",
+   "study_video": "lesson"
   },
   "ritual_context": true
  },
+ "lessons": [
+  {
+   "youtube_id": "Yxn9h7S8FXY",
+   "url": "https://www.youtube.com/watch?v=Yxn9h7S8FXY",
+   "title": "Junkanoo Dance classes with Henry Higgins",
+   "channel": "Ann Higgins",
+   "analysed_on": "2026-12-26",
+   "level": "beginner",
+   "language": "English",
+   "counting_scheme": "5-6-7-8 / 1-2-3-4 / 5-6-7-8",
+   "parts": [
+    {
+     "t": "0:00",
+     "seconds": 0,
+     "segment": "breakdown",
+     "note": "The teacher demonstrates the basic steps of the dance, counting aloud to guide the students."
+    },
+    {
+     "t": "0:32",
+     "seconds": 32,
+     "segment": "breakdown",
+     "note": "The teacher introduces a variation, instructing the students to move to their right and then to their left."
+    },
+    {
+     "t": "2:23",
+     "seconds": 143,
+     "segment": "breakdown",
+     "note": "The teacher focuses on the arm and head movements, explaining how they should coordinate with the steps."
+    },
+    {
+     "t": "3:05",
+     "seconds": 185,
+     "segment": "breakdown",
+     "note": "The teacher encourages the students to raise their hands as high as possible, acknowledging the limitations of their costumes."
+    },
+    {
+     "t": "5:12",
+     "seconds": 312,
+     "segment": "music_practice",
+     "note": "The teacher leads the students through the full sequence of steps, incorporating the music and the different variations they have learned."
+    }
+   ],
+   "steps": [
+    {
+     "name": "Dr. Ann",
+     "counts": "1-2-3-4 / 5-6-7-8",
+     "description": "Step in place, alternating feet, with a slight bounce; Arms raised above head, then brought down to chest level, then back up",
+     "t": "0:00",
+     "seconds": 0
+    },
+    {
+     "name": "Side-to-side",
+     "counts": "1-2-3-4 / 5-6-7-8",
+     "description": "Step to the right, then to the left; Arms extended to the sides, moving with the steps",
+     "t": "0:33",
+     "seconds": 33
+    },
+    {
+     "name": "Up-and-down",
+     "counts": "1-2-3-4 / 5-6-7-8",
+     "description": "Step in place, with a slight bounce; Arms raised above head, then brought down to chest level, then back up",
+     "t": "2:36",
+     "seconds": 156
+    },
+    {
+     "name": "Car wash",
+     "counts": "1-2-3-4 / 5-6-7-8",
+     "description": "Step in place, with a slight bounce; Arms moving in a circular motion, as if washing a car",
+     "t": "5:25",
+     "seconds": 325
+    },
+    {
+     "name": "360 turn",
+     "counts": "1-2-3-4 / 5-6-7-8",
+     "description": "Step in place, with a slight bounce; Arms extended to the sides, turning the body 360 degrees",
+     "t": "5:42",
+     "seconds": 342
+    }
+   ],
+   "cues": [
+    "5-6-7-8",
+    "1-2-3-4",
+    "5-6-7-8",
+    "Take it to your right",
+    "To your left",
+    "Get your hands as high as you could"
+   ],
+   "images": [
+    "The hands and the heads have to go together",
+    "We are portraying some of the worship"
+   ],
+   "safety": [
+    "In costumes, sometimes we are limited, but you get your hands as high as you could get them."
+   ],
+   "teacher_style": "The teacher is an energetic and encouraging leader who guides his students through the steps with clear, rhythmic counting. He emphasizes the importance of individual style and expression within the traditional framework of the dance.",
+   "distinctive_method": "The teacher emphasizes the importance of individual style and expression within the traditional framework of the dance, encouraging students to make the movements their own.",
+   "what_works": [
+    "The teacher's clear, rhythmic counting and his encouraging, energetic demeanor make the steps easy to follow.",
+    "The repetition of the steps and the clear, concise instructions help the students to learn and practice the movements effectively."
+   ],
+   "what_hinders": [
+    "The complex, elaborate costumes of the students might make it difficult for them to fully execute the movements as demonstrated by the teacher."
+   ],
+   "evidence": [
+    {
+     "start_s": 0,
+     "end_s": 10,
+     "topic": "movement",
+     "observation": "The teacher and students are performing a rhythmic, energetic dance with coordinated arm and head movements.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 32,
+     "end_s": 40,
+     "topic": "movement",
+     "observation": "The teacher instructs the students to move to their right and then to their left, demonstrating the variation.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 223,
+     "end_s": 230,
+     "topic": "teaching",
+     "observation": "The teacher explains the importance of coordinating arm and head movements with the steps.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 305,
+     "end_s": 315,
+     "topic": "teaching",
+     "observation": "The teacher encourages the students to raise their hands as high as possible, acknowledging the limitations of their costumes.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    }
+   ],
+   "steps_read": {
+    "readings": 2,
+    "by": [
+     "gemini-3.5-flash-lite",
+     "gemini-3.1-flash-lite"
+    ],
+    "counts_alike": 0.9,
+    "from_s": 0,
+    "to_s": 480,
+    "asked_on": "2026-12-26",
+    "checked_by_a_person": false
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "performances": [
   {
    "youtube_id": "3Oc9UXnIjTA",
@@ -509,6 +655,6 @@
   "polished": false,
   "file": "episodes/jonkonnu.json"
  },
- "fingerprint": "0b0f3d43ba5bece0",
+ "fingerprint": "6176573f8808ead3",
  "updated": "2026-12-26"
 }

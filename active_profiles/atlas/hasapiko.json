@@ -1,12 +1,66 @@
 {
   "candidate_material": {
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": [
+        {
+          "description": "Short line or open circle with hands on neighbors' shoulders.",
+          "source": "https://en.wikipedia.org/wiki/Hasapiko"
+        }
+      ]
+    },
+    "movement_profile": {
+      "arms_and_hands": "Hands placed on the shoulders of neighboring dancers",
+      "difficulty": "intermediate",
+      "footwork": "Synchronized steps that must match the 8-bar musical phrase; variations are improvised",
+      "formation_and_space": "Short line or open circle; can be performed stationary or moving along a circular path",
+      "hips_and_torso": "not described in sources",
+      "levels_and_jumps": "not described in sources",
+      "partnering": "Collective synchronization through shoulder contact and taps",
+      "posture": "Upright, disciplined, with deep concentration",
+      "signature_moves": [
+        {
+          "description": "A tactile signal used by dancers to communicate the order of improvised variations.",
+          "name": "Shoulder Tap"
+        }
+      ],
+      "tempo_feel": "Ranges from 'heavy' (varys) and slow to 'fast' (grigoro) and agile",
+      "what_to_avoid": "Breaking synchronization with the musical phrase or the rest of the line"
+    },
+    "music_profile": {
+      "instruments": [
+        "Bouzouki"
+      ],
+      "meter": "4/4 or 2/4",
+      "mood_keywords": [
+        "heavy",
+        "concentrated",
+        "energetic",
+        "disciplined"
+      ],
+      "musical_form": "8-bar phrases",
+      "reference_recordings": [
+        {
+          "artist": "Mikis Theodorakis",
+          "title": "Zorba's Dance"
+        }
+      ],
+      "rhythm_pattern": "8-measure phrases, occasionally 6-measure phrases",
+      "sound_description": "The music is characterized by the sharp, metallic pluck of the bouzouki. It begins with a slow, heavy 4/4 rhythm that emphasizes deliberate movement, often transitioning into a rapid, driving 2/4 Balkan-influenced beat.",
+      "tempo_bpm": "not described in sources",
+      "vocal_style": "Rebetiko style"
+    },
+    "teaching": {
+      "basic_steps": [],
+      "formation": "Short line or open circle with shoulder hold",
+      "level_notes": "Requires high synchronization and the ability to respond to non-verbal cues (shoulder taps) from other dancers.",
+      "rhythm": "4/4 for slow version; 2/4 for fast version"
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "57edecbf5d3d169595f5b4c5c4103220ed0acfbbb8a6c3da1914bf5dfdde227f",
+  "fingerprint": "0c4269eedc526061f5b983314efba4e8345d0d5956538448df287fc223e85b89",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -14,10 +68,8 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "interaction: learning_units, feedback_rules, prerequisites",
+      "Investigate: How do the 6-bar musical phrases mentioned in the German source affect the 8-bar step combinations? Evidence needed: https://de.wikipedia.org/wiki/Chasapiko"
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -33,7 +85,8 @@
     ],
     "video": [
       "Timestamped movement and teaching evidence with observation limits",
-      "Compare independent teachers/variants; preserve unique methods"
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: What are the specific 'standard figures' (Grundfiguren) mentioned in the German source? Evidence needed: https://de.wikipedia.org/wiki/Chasapiko"
     ]
   },
   "id": "atlas:hasapiko",
@@ -44,7 +97,26 @@
   ],
   "music_options": [],
   "name": "Hasapiko",
-  "open_questions": [],
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "43150c70063d217d",
+      "next_evidence": "https://de.wikipedia.org/wiki/Chasapiko",
+      "question": "What are the specific 'standard figures' (Grundfiguren) mentioned in the German source?",
+      "source": "https://de.wikipedia.org/wiki/Chasapiko",
+      "status": "candidate_unreviewed",
+      "why_needed": "The sources mention that standard figures exist but do not describe the footwork of these figures, making it impossible to teach the basic steps."
+    },
+    {
+      "domain": "research",
+      "id": "dbf1960d66302f0e",
+      "next_evidence": "https://de.wikipedia.org/wiki/Chasapiko",
+      "question": "How do the 6-bar musical phrases mentioned in the German source affect the 8-bar step combinations?",
+      "source": "https://de.wikipedia.org/wiki/Chasapiko",
+      "status": "candidate_unreviewed",
+      "why_needed": "To accurately teach the rhythm and synchronization, the specific adjustment for irregular phrases must be known."
+    }
+  ],
   "research_file": "research_results/hasapiko.json",
   "runtime_active": false,
   "scope": {
@@ -57,7 +129,9 @@
   "slug": "hasapiko",
   "sources": [
     "https://en.wikipedia.org/wiki/Hasapiko",
-    "http://dancemuseum.eu/Gallery/Hasapiko.html"
+    "https://www.wikidata.org/wiki/Q303377",
+    "https://es.wikipedia.org/wiki/Hasapiko",
+    "https://de.wikipedia.org/wiki/Chasapiko"
   ],
   "state": "researching",
   "video_evidence": [

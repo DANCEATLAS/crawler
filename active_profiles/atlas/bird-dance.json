@@ -6,23 +6,24 @@
       "instruments": [
         "Gourd rattle"
       ],
-      "meter": "5-8 time noted for some songs",
+      "meter": "5-8",
       "mood_keywords": [
-        "Lively",
-        "Nocturnal",
-        "Structured"
+        "nocturnal",
+        "rhythmic",
+        "evolving",
+        "traditional"
       ],
-      "musical_form": "Sequence of songs performed throughout the night.",
+      "musical_form": "Regular sequence of songs throughout the night; repeated portions sung four times.",
       "reference_recordings": [],
-      "rhythm_pattern": "Syncopation is frequent; rattle rhythm is approximately in eighth notes.",
-      "sound_description": "The music is characterized by the sound of gourd rattles accompanying vocalists. Songs vary from near-monotones to those using ascending and descending minor thirds.",
+      "rhythm_pattern": "Rattle approximately in eighth notes with frequent syncopation.",
+      "sound_description": "The sound is dominated by the sharp, rhythmic pulse of multiple gourd rattles accompanying a lead male vocalist and his helpers. The songs often start quietly in the early night, building in intensity and volume toward dawn, featuring melodies that may consist of ascending and descending minor thirds.",
       "tempo_bpm": "not described in sources",
-      "vocal_style": "Sung in the 'old language'; begins softly and increases in volume."
+      "vocal_style": "Begun softly and gradually increasing in volume; lyrics in 'old language'."
     },
     "teaching": {}
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "14e83729980ed9712265c1342583bfc9f55af3b2ac2144b920fc3e0a8c75a216",
+  "fingerprint": "9bc843468c993d131b666772d7efbe57731a641bd258b04a19d3207c64937e14",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -30,8 +31,8 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "movement: what_to_avoid",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "movement: posture, what_to_avoid",
+      "interaction: learning_units, feedback_rules, prerequisites"
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -47,7 +48,8 @@
     ],
     "video": [
       "Timestamped movement and teaching evidence with observation limits",
-      "Compare independent teachers/variants; preserve unique methods"
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: What is the specific step used during the 15-foot back-and-forth movement? Evidence needed: https://archive.org/details/yumanyaquimusic00dens"
     ]
   },
   "id": "atlas:bird-dance",
@@ -58,7 +60,17 @@
   ],
   "music_options": [],
   "name": "Bird Dance",
-  "open_questions": [],
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "3a29304048aca565",
+      "next_evidence": "https://archive.org/details/yumanyaquimusic00dens",
+      "question": "What is the specific step used during the 15-foot back-and-forth movement?",
+      "source": "https://archive.org/details/yumanyaquimusic00dens",
+      "status": "candidate_unreviewed",
+      "why_needed": "The current source only describes the direction and distance, not the mechanics of the feet."
+    }
+  ],
   "research_file": "research_results/bird-dance.json",
   "runtime_active": false,
   "scope": {
@@ -70,11 +82,12 @@
   },
   "slug": "bird-dance",
   "sources": [
-    "https://en.wikipedia.org/wiki/Chicken_Dance",
-    "https://www.wikidata.org/wiki/Q1344584",
-    "https://es.wikipedia.org/wiki/El_baile_de_los_pajaritos",
-    "https://fr.wikipedia.org/wiki/La_Danse_des_canards",
-    "https://pt.wikipedia.org/wiki/Baile_dos_Passarinhos",
+    "https://en.wikipedia.org/wiki/Modern_dance",
+    "https://www.wikidata.org/wiki/Q850130",
+    "https://de.wikipedia.org/wiki/Modern_Dance",
+    "https://es.wikipedia.org/wiki/Danza_moderna",
+    "https://fr.wikipedia.org/wiki/Danse_moderne",
+    "https://pt.wikipedia.org/wiki/Dança_moderna",
     "https://archive.org/details/yumanyaquimusic00dens"
   ],
   "state": "teaching_withheld",

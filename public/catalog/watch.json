@@ -176,10 +176,10 @@
    "found_at": [],
    "studies": {
     "index": "Europe PMC and arXiv (preprints)",
-    "last_read": "2026-12-18",
+    "last_read": "2026-12-26",
     "current": true,
-    "read": 5,
-    "kept": 1
+    "read": 10,
+    "kept": 4
    }
   },
   "machines_that_befriend": {
@@ -214,6 +214,54 @@
   }
  },
  "read_outside": [
+  {
+   "on": "2026-12-26",
+   "subject": "natural_behaviour_with_a_person",
+   "title": "Guided Speaker Embedding Based Multiparty VAP",
+   "published": "2026-12-02",
+   "journal": "arXiv (a preprint: not reviewed)",
+   "address": "https://arxiv.org/abs/2612.03513",
+   "says": "gMuVAP uses iterative speaker profiles and identifier dropout to accurately predict turn-taking in multiparty conversations when face embeddings are missing.",
+   "touches": "E4",
+   "how": "supports",
+   "why": "Aids hearing and turn-taking when visual sensors fail in multi-party settings.",
+   "by": {
+    "read": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   }
+  },
+  {
+   "on": "2026-12-26",
+   "subject": "natural_behaviour_with_a_person",
+   "title": "Schema-Mem: Structured and Evolving Memory for Long-term Conversational Knowledge",
+   "published": "2026-12-02",
+   "journal": "arXiv (a preprint: not reviewed)",
+   "address": "https://arxiv.org/abs/2612.03541",
+   "says": "Schema-Mem is a structured and evolving memory framework using fact-level schema units to maintain long-term conversational knowledge and produce reliable responses.",
+   "touches": "P8",
+   "how": "supports",
+   "why": "Improves long-term memory for conversational knowledge across visits.",
+   "by": {
+    "read": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   }
+  },
+  {
+   "on": "2026-12-26",
+   "subject": "natural_behaviour_with_a_person",
+   "title": "MiniSkydive: Exploring Open-Source Full-Duplex Agents for Real-Time Computer Use and Interaction",
+   "published": "2026-12-21",
+   "journal": "arXiv (a preprint: not reviewed)",
+   "address": "https://arxiv.org/abs/2612.35593",
+   "says": "MiniSkydive is a training-free full-duplex agent achieving real-time desktop interaction by decoupling perception from execution and unifying fast and slow reasoning.",
+   "touches": "L1.1",
+   "how": "supports",
+   "why": "Demonstrates real-time full-duplex conversational agent interaction matching talk speed.",
+   "by": {
+    "read": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   }
+  },
   {
    "on": "2026-12-25",
    "subject": "children_and_devices",
@@ -823,8 +871,8 @@
    }
   }
  ],
- "studies_read": 65,
- "readings_kept": 38,
+ "studies_read": 70,
+ "readings_kept": 41,
  "subjects_no_open_index_answers": [
   "glasses",
   "assistants",
@@ -853,5 +901,5 @@
  },
  "answered": 0,
  "current": 0,
- "updated": "2026-12-25"
+ "updated": "2026-12-26"
 }

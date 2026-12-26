@@ -184,32 +184,12 @@
  },
  "readiness": {
   "standard": "AR-2",
-  "have": 5,
+  "have": 10,
   "of": 15,
   "missing": [
    {
     "key": "footwork_counts",
     "label": "the steps with their counts"
-   },
-   {
-    "key": "posture",
-    "label": "posture"
-   },
-   {
-    "key": "arms",
-    "label": "arms and hands"
-   },
-   {
-    "key": "signature_moves",
-    "label": "two or more signature moves"
-   },
-   {
-    "key": "rhythm",
-    "label": "tempo, meter or the teacher's count"
-   },
-   {
-    "key": "sound",
-    "label": "the instruments and what the music sounds like"
    },
    {
     "key": "lesson_plan",
@@ -227,8 +207,70 @@
     "key": "picture",
     "label": "a licensed picture or licensed footage"
    }
-  ]
+  ],
+  "via": {
+   "posture": "performance",
+   "arms": "performance",
+   "signature_moves": "performance",
+   "rhythm": "performance",
+   "sound": "performance"
+  }
  },
+ "performances": [
+  {
+   "youtube_id": "XVNzEgmej3Y",
+   "url": "https://www.youtube.com/watch?v=XVNzEgmej3Y",
+   "analysed_on": "2026-12-26",
+   "observation": {
+    "setting": "outdoors at night, around a bonfire",
+    "dancers": "a group of men, women, and children; soloists take turns in the center",
+    "formation_and_space": "a circle of people around a fire; soloists enter the center to dance near the flames",
+    "posture": "upright but flexible torso, knees slightly bent, weight shifting with the rhythm",
+    "footwork": "rhythmic stepping and shuffling, often in sync with the drum beats; some jumping and hopping",
+    "arms_and_hands": "arms are often raised or held out for balance; some clapping by the surrounding group",
+    "hips_and_torso": "natural movement of the hips and torso in response to the footwork and rhythm",
+    "partnering": "none; soloists dance individually in the center",
+    "levels_jumps_turns": "some jumping and hopping; occasional turns and low-level movements near the fire",
+    "costume_and_props": "casual modern clothing; the bonfire serves as a central prop",
+    "cannot_infer": "low light and camera distance make it difficult to see exact footwork and hand movements",
+    "music_heard": {
+     "instruments": [
+      "drums"
+     ],
+     "vocals": "call and response",
+     "tempo_feel": "fast",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 12,
+      "end_s": 18,
+      "what": "a soloist enters the circle and performs rhythmic jumps and shuffles near the fire"
+     },
+     {
+      "start_s": 34,
+      "end_s": 42,
+      "what": "a dancer performs a series of quick, rhythmic steps while circling the fire"
+     },
+     {
+      "start_s": 49,
+      "end_s": 55,
+      "what": "a soloist performs a low-level movement, almost touching the ground near the fire"
+     },
+     {
+      "start_s": 111,
+      "end_s": 118,
+      "what": "a dancer performs a series of jumps and hops in sync with the drum beats"
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
@@ -238,6 +280,6 @@
   "polished": false,
   "file": "episodes/sambai.json"
  },
- "fingerprint": "629f78366f31e58a",
+ "fingerprint": "314f67af32a38810",
  "updated": "2026-12-26"
 }

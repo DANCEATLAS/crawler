@@ -1,10 +1,11 @@
 {
  "youtube_id": "YLrCywgsu0o",
- "slug": "coco",
+ "slug": "coco-brazil",
  "dance": "Coco",
  "kind": "performance",
- "analysed_at": "2026-11-26T20:57:37Z",
+ "analysed_at": "2026-12-26T17:05:25Z",
  "url": "https://www.youtube.com/watch?v=YLrCywgsu0o",
+ "identity_card": false,
  "observation_window": {
   "start_s": 0,
   "end_s": 300,
@@ -12,26 +13,25 @@
   "sampling": "provider default; not continuous motion capture",
   "human_verified": false
  },
- "status": "not_the_dance",
+ "status": "ok",
  "observation": {
-  "setting": "Indoor stage with dark backdrop and red curtains, theatrical lighting.",
-  "dancers": "A large group of dancers including children/teens, mixed gender, plus one solo dancer.",
-  "formation_and_space": "Group starts lying on the floor, transitions into circles, lines, and pyramid formations across the stage.",
-  "posture": "Upright torso during upbeat dance segments; bending knees in sync, occasional low crouches.",
-  "footwork": "Bouncy stepping, running steps, fast footwork on the beat, squats and jumps; precise details obscured by wide stage framing.",
-  "arms_and_hands": "Arms swing, reach up, wave, or hold skirts; solo dancer carries a white guitar.",
-  "hips_and_torso": "Energetic torso bounces, hip sways, and drops matching the tempo.",
-  "partnering": "Group choreography with occasional lifts and human pyramid formations.",
-  "levels_jumps_turns": "Jumps, floor drops, handstands, splits, and spins.",
-  "costume_and_props": "Dancers wear colorful flared skirts, black tops with skeleton-like white accents, face paint resembling skulls, and white sneakers. Solo dancer wears a red hoodie, black pants, face paint, and holds a white guitar.",
-  "cannot_infer": "Exact foot placement and intricate weight transfers cannot be verified due to wide stage camera angles.",
+  "setting": "on a stage in a theater under theatrical lighting with red curtains on the sides",
+  "dancers": "a group of about twenty dancers, mixed men and women",
+  "formation_and_space": "forming circles, lines, and groups that travel across the stage and build pyramids",
+  "posture": "upright torso with flexible knees and bouncing weight",
+  "footwork": "quick stepping and hopping on the beat, cannot see precise foot placement due to camera distance",
+  "arms_and_hands": "arms swinging, raising overhead, and gesturing to partner or audience",
+  "hips_and_torso": "hip movement and torso bounces matching the rhythm",
+  "partnering": "group formations and lifting/stacking without sustained couples partnering",
+  "levels_jumps_turns": "frequent jumps, floor drops, handstands, and turns",
+  "costume_and_props": "dancers wear colourful ruffled skirts, white shoes, and face makeup; one singer holds an acoustic guitar",
+  "cannot_infer": "fast footwork details and exact weight shifts are obscured by stage distance and lighting",
   "music_heard": {
    "instruments": [
     "acoustic guitar",
-    "synthesizer",
     "percussion"
    ],
-   "vocals": "solo and chorus",
+   "vocals": "solo",
    "tempo_feel": "moderate",
    "meter_feel": "duple"
   },
@@ -39,50 +39,33 @@
    {
     "start_s": 27,
     "end_s": 32,
-    "what": "Dancers form a circle holding hands while stepping sideways in unison."
+    "what": "dancers circle holding hands and stepping rhythmically in a wheel formation"
    },
    {
     "start_s": 44,
     "end_s": 47,
-    "what": "Dancers build a tiered group pose/pyramid on stage."
+    "what": "dancers form a human pyramid on the floor while center dancer poses"
    },
    {
     "start_s": 57,
-    "end_s": 60,
-    "what": "Solo dancer performs a handstand on stage while group poses around them."
-   },
-   {
-    "start_s": 120,
-    "end_s": 126,
-    "what": "Group drops low and performs synchronized knee bounces and arm movements."
-   },
-   {
-    "start_s": 202,
-    "end_s": 206,
-    "what": "Dancers drop to floor levels while solo dancer executes a dynamic jump."
+    "end_s": 61,
+    "what": "dancers form a circle around a dancer performing a handstand"
    }
   ]
  },
  "verification": "model_candidate",
- "attempts": 1,
+ "attempts": 2,
  "identity": {
   "version": 2,
-  "asked_at": "2026-12-08T01:41:27Z",
+  "asked_at": "2026-12-26T17:16:03Z",
   "readings": [
    {
-    "verdict": "another",
-    "shows": "a theatrical stage performance with skeleton costumes and modern choreography",
-    "why": "The video features theatrical stage choreography, skeleton costumes, and modern elements like pyramids and handstands, which are not characteristic of traditional Afro-Brazilian Coco.",
+    "verdict": "this_dance",
+    "shows": "A theatrical performance of the Brazilian folk dance Coco.",
+    "why": "The video features circle formations, rhythmic stepping, and percussion-based music, which are consistent with the Afro-Brazilian dance Coco, despite the theatrical staging.",
     "model": "gemini-3.1-flash-lite"
-   },
-   {
-    "verdict": "another",
-    "shows": "A stage dance or musical theater routine themed around Day of the Dead.",
-    "why": "The dancers wear skeleton face paint and skeleton-accents on their clothes, which does not reflect traditional Brazilian coco attire.",
-    "model": "gemini-3.5-flash-lite"
    }
   ],
-  "verdict": "another"
- },
- "status_before_identity": "ok"
+  "verdict": "this_dance"
+ }
 }
