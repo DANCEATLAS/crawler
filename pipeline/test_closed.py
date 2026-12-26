@@ -81,15 +81,15 @@ class WhatTheDoorMustNotHold(unittest.TestCase):
         doc = {"card": {"tutorials": [{"youtube_id": "a", "title": f"Lesson {PHONE}", "pos": 3}, {"youtube_id": "b", "title": "Plain", "evidence": ["a learner's sentence"]}],
                         "video_stack": [{"youtube_id": "h", "title": "Hero", "viral_score": 5}]},
                "lessons": [{"youtube_id": "a", "title": "Lesson", "evidence": [{"start_s": 3, "end_s": 9, "observation": "Shows the step."}]}]}
-        self.assertEqual(closed.found(doc), {"contact": 1, "learners": 2, "scores": 1})
+        self.assertEqual(closed.found(doc), {"contact": 1, "learners": 2, "scores": 1, "described": 0})
 
     def test_the_name_of_a_pictures_file_is_not_a_film_with_a_telephone_number(self):
         doc = {"profile": {"images": [{"title": "File:KOCIS Korea Morning Gukak 20140705 05 (14420489920).jpg", "url": "u"}], "footage": [{"title": "VID 20190817101112"}]}}
-        self.assertEqual(closed.found(doc), {"contact": 0, "learners": 0, "scores": 0})
+        self.assertEqual(closed.found(doc), {"contact": 0, "learners": 0, "scores": 0, "described": 0})
 
     def test_the_readers_own_moments_of_a_film_are_not_a_learners_sentence(self):
         doc = {"lessons": [{"youtube_id": "a", "title": "Lesson", "evidence": [{"start_s": 3, "end_s": 9}]}], "card": {"tutorials": [{"youtube_id": "a", "title": "Lesson", "level": "beginner"}]}}
-        self.assertEqual(closed.found(doc), {"contact": 0, "learners": 0, "scores": 0})
+        self.assertEqual(closed.found(doc), {"contact": 0, "learners": 0, "scores": 0, "described": 0})
 
 
 class NoCommentIsAskedFor(unittest.TestCase):
