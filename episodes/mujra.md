@@ -92,11 +92,11 @@ NARRATION: Sources: 2 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the opening gesture of respect · 13 min
+## Chapter 1 · First steps — the first steps of Mujra · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the opening gesture of respect.
-NARRATION: Level: The Salute. Difficulty of the dance overall: advanced.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Mujra.
+NARRATION: Level: beginner. Difficulty of the dance overall: advanced.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -119,7 +119,6 @@ NEEDS: tempo, meter
 NARRATION: Step 1: The Deferential Salute (Mujra): A formal opening gesture of respect to the audience.
 NARRATION: Step 2: Kathak-based footwork: Rhythmic stepping derived from classical Indian dance.
 NARRATION: Footwork from the sources: Consolidates elements of classical Kathak dance.
-NARRATION: Drill: The seated salute
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -127,7 +126,6 @@ MUSIC: lesson_slow
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Interpretive hand gestures: Expressing the meaning of the ghazal or thumri lyrics.
 NARRATION: Step 4: The feminine glide: Fluent, artistic movements across the performance space.
-NARRATION: Drill: The standing deferential bow
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 
@@ -135,7 +133,6 @@ MUSIC: lesson_slow
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Eye contact and focus during the greeting
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -143,9 +140,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Vulgarity or lack of artistic taste, as true mujra is defined by sophistication.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Focus on the expressive hand gestures (mudras) and facial expressions while seated in a chair. · For children: A 'Salute and Story' game where children use hand gestures to act out simple poems.
 MUSIC: silence
-OPTIONS: Seated or supported option: Focus on the expressive hand gestures (mudras) and facial expressions while seated in a chair. · For children: A 'Salute and Story' game where children use hand gestures to act out simple poems. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: .
@@ -155,18 +150,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the opening gesture of respect.
+NARRATION: You can now: the first steps of Mujra.
 NARRATION: Historically, tawaifs were invited to perform at significant events such as marriages or the birth of a male heir.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Coordinate hand gestures with lyrics · 13 min
+## Chapter 2 · Building the dance — the building the dance of Mujra · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Coordinate hand gestures with lyrics.
-NARRATION: Level: Poetic Expression. Difficulty of the dance overall: advanced.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Mujra.
+NARRATION: Level: intermediate. Difficulty of the dance overall: advanced.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -188,7 +183,6 @@ NEEDS: tempo, meter
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: The Deferential Salute (Mujra): A formal opening gesture of respect to the audience.
 NARRATION: Step 2: Kathak-based footwork: Rhythmic stepping derived from classical Indian dance.
-NARRATION: Drill: Basic Kathak hand mudras
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -197,7 +191,6 @@ MUSIC: lesson_slow
 NARRATION: Step 3: Interpretive hand gestures: Expressing the meaning of the ghazal or thumri lyrics.
 NARRATION: Step 4: The feminine glide: Fluent, artistic movements across the performance space.
 NARRATION: Mujra: A deferential salute or payment of respects to the audience.
-NARRATION: Drill: Translating a single line of poetry into movement
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -206,7 +199,6 @@ MUSIC: lesson_slow
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Facial expressions (Abhinaya) for ghazals
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -214,9 +206,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Vulgarity or lack of artistic taste, as true mujra is defined by sophistication.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Focus on the expressive hand gestures (mudras) and facial expressions while seated in a chair. · For children: A 'Salute and Story' game where children use hand gestures to act out simple poems.
 MUSIC: silence
-OPTIONS: Seated or supported option: Focus on the expressive hand gestures (mudras) and facial expressions while seated in a chair. · For children: A 'Salute and Story' game where children use hand gestures to act out simple poems. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: .
@@ -226,18 +216,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Coordinate hand gestures with lyrics.
+NARRATION: You can now: the building the dance of Mujra.
 NARRATION: The sources mention tawaifs as a class of performers who were authorities on culture.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Combine footwork and grace · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Mujra · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Combine footwork and grace.
-NARRATION: Level: The Mehfil Flow. Difficulty of the dance overall: advanced.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Mujra.
+NARRATION: Level: advanced. Difficulty of the dance overall: advanced.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -259,14 +249,12 @@ NEEDS: tempo, meter
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Interpretive hand gestures: Expressing the meaning of the ghazal or thumri lyrics.
 NARRATION: Step 2: The feminine glide: Fluent, artistic movements across the performance space.
-NARRATION: Drill: Basic Kathak rhythmic stepping
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Mujra: A deferential salute or payment of respects to the audience.
-NARRATION: Drill: Turning with elegance
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -275,7 +263,6 @@ MUSIC: lesson_slow
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Maintaining the 'fluent' feminine carriage
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -283,9 +270,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Vulgarity or lack of artistic taste, as true mujra is defined by sophistication.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Focus on the expressive hand gestures (mudras) and facial expressions while seated in a chair. · For children: A 'Salute and Story' game where children use hand gestures to act out simple poems.
 MUSIC: silence
-OPTIONS: Seated or supported option: Focus on the expressive hand gestures (mudras) and facial expressions while seated in a chair. · For children: A 'Salute and Story' game where children use hand gestures to act out simple poems. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: .
@@ -295,7 +280,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Combine footwork and grace.
+NARRATION: You can now: the dancing it fully of Mujra.
 NARRATION: Mujra is a subclass of Asian dance and a derivative of the classical Kathak tradition.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

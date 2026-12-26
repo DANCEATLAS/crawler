@@ -88,11 +88,11 @@ NARRATION: Sources: 6 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master counts 1 through 8 (extensions, flips, shoulder cross, head touch) · 13 min
+## Chapter 1 · First steps — the first steps of Macarena (dance) · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master counts 1 through 8 (extensions, flips, shoulder cross, head touch).
-NARRATION: Level: Level 1: Arm Sequence. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Macarena (dance).
+NARRATION: Level: beginner. Difficulty of the dance overall: beginner.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -115,7 +115,6 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NARRATION: Step 1: Extend right arm forward, palm down (count 1)
 NARRATION: Step 2: Extend left arm forward, palm down (count 2)
 NARRATION: Footwork from the sources: Stationary feet during upper body arm extensions (counts 1-12), gentle hip swaying (counts 13-14), ending with a small two-footed hop turning 90 degrees left (counts 15-16).
-NARRATION: Drill: Practice forward arm extensions and palm flips in 4 counts
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 8
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -124,7 +123,6 @@ COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Flip right palm up (count 3)
 NARRATION: Step 4: Flip left palm up (count 4)
-NARRATION: Drill: Practice shoulder crossing and head touching in 4 counts
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
@@ -140,9 +138,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid moving the feet out of sequence prior to the quarter-turn hop.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform counts 1-14 using upper body arm gestures and hip sways while seated in a chair; replace the quarter-turn hop (counts 15-16) with a simple seated torso turn. · For children: Play 'Macarena Freeze': children dance the full sequence and freeze in position whenever the music stops during a quarter turn.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform counts 1-14 using upper body arm gestures and hip sways while seated in a chair; replace the quarter-turn hop (counts 15-16) with a simple seated torso turn. · For children: Play 'Macarena Freeze': children dance the full sequence and freeze in position whenever the music stops during a quarter turn. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4-5-6-7-8.
@@ -152,18 +148,18 @@ ON SCREEN: Track: lesson_full at 103 bpm
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master counts 1 through 8 (extensions, flips, shoulder cross, head touch).
+NARRATION: You can now: the first steps of Macarena (dance).
 NARRATION: Functions as a social line dance and summer novelty routine.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Master counts 9 through 14 (hip touches and rotations) · 13 min
+## Chapter 2 · Building the dance — the building the dance of Macarena (dance) · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Master counts 9 through 14 (hip touches and rotations).
-NARRATION: Level: Level 2: Hip Placement & Sway. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Macarena (dance).
+NARRATION: Level: intermediate. Difficulty of the dance overall: beginner.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -185,7 +181,6 @@ MUSIC: lesson_slow (clicks only until the step lands)
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Cross right hand to left shoulder (count 5)
 NARRATION: Step 2: Cross left hand to right shoulder (count 6)
-NARRATION: Drill: Isolate touching opposite front hips and same back hips
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 8
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -196,7 +191,6 @@ NARRATION: Step 3: Place right hand behind head (count 7)
 NARRATION: Step 4: Place left hand behind head (count 8)
 NARRATION: Arm Extension and Flip: Extending arms forward palms-down on counts 1-2 and flipping them palms-up on counts 3-4.
 NARRATION: Quarter-Turn Hop: A small vertical jump on counts 15-16 rotating the body 90 degrees counterclockwise.
-NARRATION: Drill: Add rhythmic hip sways on counts 13 and 14
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -213,9 +207,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid moving the feet out of sequence prior to the quarter-turn hop.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform counts 1-14 using upper body arm gestures and hip sways while seated in a chair; replace the quarter-turn hop (counts 15-16) with a simple seated torso turn. · For children: Play 'Macarena Freeze': children dance the full sequence and freeze in position whenever the music stops during a quarter turn.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform counts 1-14 using upper body arm gestures and hip sways while seated in a chair; replace the quarter-turn hop (counts 15-16) with a simple seated torso turn. · For children: Play 'Macarena Freeze': children dance the full sequence and freeze in position whenever the music stops during a quarter turn. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4-5-6-7-8.
@@ -225,18 +217,18 @@ ON SCREEN: Track: lesson_full at 103 bpm
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master counts 9 through 14 (hip touches and rotations).
+NARRATION: You can now: the building the dance of Macarena (dance).
 NARRATION: Key creators include Antonio Romero Monge and Rafael Ruiz Perdigones of Los del Río, flamenco teacher Diana Patricia Cubillán Herrera (the song's original muse), remixers Mike Triay and Carlos de Yarza (The Bayside Boys), radio DJ Jammin Johnny Caride, and choreographer Mia Frye.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Combine the full 16-count routine with the quarter-turn hop · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Macarena (dance) · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Combine the full 16-count routine with the quarter-turn hop.
-NARRATION: Level: Level 3: Quarter Turn Integration. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Macarena (dance).
+NARRATION: Level: advanced. Difficulty of the dance overall: beginner.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -258,7 +250,6 @@ MUSIC: lesson_slow (clicks only until the step lands)
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Cross right hand to left front hip (count 9)
 NARRATION: Step 2: Cross left hand to right front hip (count 10)
-NARRATION: Drill: Practice the vertical quarter-turn jump isolated on counts 15-16
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 8
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -269,7 +260,6 @@ NARRATION: Step 3: Place right hand on right back hip (count 11)
 NARRATION: Step 4: Place left hand on left back hip (count 12)
 NARRATION: Arm Extension and Flip: Extending arms forward palms-down on counts 1-2 and flipping them palms-up on counts 3-4.
 NARRATION: Quarter-Turn Hop: A small vertical jump on counts 15-16 rotating the body 90 degrees counterclockwise.
-NARRATION: Drill: Execute full 16-count routine across all four walls continuously
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -286,9 +276,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid moving the feet out of sequence prior to the quarter-turn hop.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform counts 1-14 using upper body arm gestures and hip sways while seated in a chair; replace the quarter-turn hop (counts 15-16) with a simple seated torso turn. · For children: Play 'Macarena Freeze': children dance the full sequence and freeze in position whenever the music stops during a quarter turn.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform counts 1-14 using upper body arm gestures and hip sways while seated in a chair; replace the quarter-turn hop (counts 15-16) with a simple seated torso turn. · For children: Play 'Macarena Freeze': children dance the full sequence and freeze in position whenever the music stops during a quarter turn. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4-5-6-7-8.
@@ -298,7 +286,7 @@ ON SCREEN: Track: lesson_full at 103 bpm
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Combine the full 16-count routine with the quarter-turn hop.
+NARRATION: You can now: the dancing it fully of Macarena (dance).
 NARRATION: Evolved from Spanish flamenco rumba traditions and Latin American audience concert improvisations, which were subsequently synthesized with 1990s Eurodance club moves and commercial video choreography.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

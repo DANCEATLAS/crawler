@@ -94,11 +94,11 @@ NARRATION: Sources: 7 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the 6/8 pulse · 13 min
+## Chapter 1 · First steps — the first steps of Gigue · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the 6/8 pulse.
-NARRATION: Level: 1. Difficulty of the dance overall: advanced.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Gigue.
+NARRATION: Level: beginner. Difficulty of the dance overall: advanced.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -121,7 +121,6 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NARRATION: Step 1: Maintain an upright, 'noble' posture with an elegant carriage.
 NARRATION: Step 2: Execute a 'sautillant' (jumping) upbeat to initiate movement.
 NARRATION: Footwork from the sources: Rapid striking (frappant) and rubbing (frottant) of the feet; includes skipped steps and small jumps.
-NARRATION: Drill: Marching in place to a 6/8 beat with accents on 1 and 4.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -130,7 +129,6 @@ COUNTS: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only) · r
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Perform rapid percussive footwork, alternating between striking and rubbing the feet.
 NARRATION: Step 4: Incorporate small, controlled leaps (jumps) on the compound beats.
-NARRATION: Drill: The 'Sautillant' lift on the 'and' count.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only) · repetitions: 3
@@ -139,7 +137,6 @@ COUNTS: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only) · r
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Basic side-to-side step-hops.
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -147,9 +144,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid slouching or looking at the feet; avoid 'heavy' landings—the dance must appear light and effortless.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the percussive 'striking and rubbing' footwork while seated, focusing on ankle flexibility. · For children: A 'follow the leader' game where children must mimic the percussive sounds made by the instructor's feet.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the percussive 'striking and rubbing' footwork while seated, focusing on ankle flexibility. · For children: A 'follow the leader' game where children must mimic the percussive sounds made by the instructor's feet. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only).
@@ -159,18 +154,18 @@ ON SCREEN: Track: lesson_full at 100 bpm
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the 6/8 pulse.
+NARRATION: You can now: the first steps of Gigue.
 NARRATION: The Gigue served as a social display of skill and 'noble' bearing for the aristocracy.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Percussive Footwork · 13 min
+## Chapter 2 · Building the dance — the building the dance of Gigue · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Percussive Footwork.
-NARRATION: Level: 2. Difficulty of the dance overall: advanced.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Gigue.
+NARRATION: Level: intermediate. Difficulty of the dance overall: advanced.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -191,7 +186,6 @@ MUSIC: lesson_slow (clicks only until the step lands)
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: For theatrical variants, integrate pirouettes into the sequence of steps.
-NARRATION: Drill: The 'striking' step: hitting the floor with the ball of the foot.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -200,7 +194,6 @@ COUNTS: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only) · r
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Sautillant Upbeat: A small hop or lift taken just before the first beat of a phrase.
 NARRATION: Gigue Pirouette: A rapid turn performed on one foot, characteristic of the theatrical Gigue.
-NARRATION: Drill: The 'rubbing' step: a quick scuff forward and back.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -210,7 +203,6 @@ COUNTS: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only) · r
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Combining strikes and rubs into a 3-count pattern.
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -218,9 +210,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid slouching or looking at the feet; avoid 'heavy' landings—the dance must appear light and effortless.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the percussive 'striking and rubbing' footwork while seated, focusing on ankle flexibility. · For children: A 'follow the leader' game where children must mimic the percussive sounds made by the instructor's feet.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the percussive 'striking and rubbing' footwork while seated, focusing on ankle flexibility. · For children: A 'follow the leader' game where children must mimic the percussive sounds made by the instructor's feet. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only).
@@ -230,18 +220,18 @@ ON SCREEN: Track: lesson_full at 100 bpm
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Percussive Footwork.
+NARRATION: You can now: the building the dance of Gigue.
 NARRATION: Key figures include Jacques Gaultier, who brought the dance to France; Jean-Baptiste Lully, who popularized it in court ballets; and Raoul-Auger Feuillet and Guillaume-Louis Pécour, who recorded its choreography.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — The Noble Style · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Gigue · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: The Noble Style.
-NARRATION: Level: 3. Difficulty of the dance overall: advanced.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Gigue.
+NARRATION: Level: advanced. Difficulty of the dance overall: advanced.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -263,7 +253,6 @@ MUSIC: lesson_slow (clicks only until the step lands)
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Incorporate small, controlled leaps (jumps) on the compound beats.
 NARRATION: Step 2: For theatrical variants, integrate pirouettes into the sequence of steps.
-NARRATION: Drill: Performing the Level 2 steps while maintaining a perfectly still, upright torso.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -272,7 +261,6 @@ COUNTS: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only) · r
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Sautillant Upbeat: A small hop or lift taken just before the first beat of a phrase.
 NARRATION: Gigue Pirouette: A rapid turn performed on one foot, characteristic of the theatrical Gigue.
-NARRATION: Drill: Adding Baroque arm positions.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -282,7 +270,6 @@ COUNTS: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only) · r
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Executing a sequence of steps with a partner in mirror image.
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -290,9 +277,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid slouching or looking at the feet; avoid 'heavy' landings—the dance must appear light and effortless.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the percussive 'striking and rubbing' footwork while seated, focusing on ankle flexibility. · For children: A 'follow the leader' game where children must mimic the percussive sounds made by the instructor's feet.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the percussive 'striking and rubbing' footwork while seated, focusing on ankle flexibility. · For children: A 'follow the leader' game where children must mimic the percussive sounds made by the instructor's feet. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only).
@@ -302,7 +287,7 @@ ON SCREEN: Track: lesson_full at 100 bpm
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: The Noble Style.
+NARRATION: You can now: the dancing it fully of Gigue.
 NARRATION: The Gigue is a direct descendant of the British/Irish jig.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

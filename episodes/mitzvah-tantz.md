@@ -2,7 +2,7 @@
 
 *Status: withheld-chapters · built 2026-12-26 · judge 9.55 · 7/7 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): a verified recording to listen to; licensed images (3 needed); two or more connections
+**Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; licensed images (3 needed); two or more connections
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** none: the teaching of this dance is withheld
@@ -46,12 +46,13 @@ MUSIC: diegetic (the video's own sound), underscore under narration
 NARRATION: The ritual is accompanied by devotional vocal singing, traditional chanted poems praising the dancer's lineage, and rhythmic hand-clapping by attending relatives.
 NARRATION: Instrumental klezmer or Hasidic ensemble music plays continuously, adapting tempo and emotional intensity as leading rabbis and primary family members step forward.
 NARRATION: Listen for the Clarinet, Violin, Accordion, Brass.
-NARRATION: The pulse is 2/4 or 4/4 at about 100 beats a minute.
+NARRATION: The pulse is 2/4 or 4/4.
 NARRATION: Vocal praising chants transitioning into traditional klezmer wind and string melodies, punctuated by rhythmic clapping from male relatives.
 ON SCREEN: Instrument names on screen as each is mentioned
 ON SCREEN: Verified recording — MISSING
 ON SCREEN: Waveform or rhythm-pattern graphic: Hasidic devotional wedding rhythm with accelerating tempo during circle dances
 MUSIC: the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original
+NEEDS: tempo
 
 ### 6. The costume and the setting (60 s) · `costume`
 NARRATION: The bride wears a complete traditional white wedding dress with a full veil covering her face.
@@ -90,9 +91,9 @@ MUSIC: theme (20 s)
 
 ## Music brief (original, copyright-free)
 
-Original instrumental composition in the musical world of Mitzvah tantz (Poland, Ukraine, Israel, United States). Meter 2/4 or 4/4. Tempo about 100 bpm. Rhythm pattern: Hasidic devotional wedding rhythm with accelerating tempo during circle dances. Instruments: Clarinet, Violin, Accordion, Brass, Drums, Vocal soloist. Vocal style: Devotional chanting (badchanut) praising individual virtues followed by choral singing. Form: Chanted verse introduction followed by accelerating dance melodies. Mood: solemn, ecstatic, emotional, reverent, joyous. It should sound like this: Vocal praising chants transitioning into traditional klezmer wind and string melodies, punctuated by rhythmic clapping from male relatives. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
+Original instrumental composition in the musical world of Mitzvah tantz (Poland, Ukraine, Israel, United States). Meter 2/4 or 4/4. Rhythm pattern: Hasidic devotional wedding rhythm with accelerating tempo during circle dances. Instruments: Clarinet, Violin, Accordion, Brass, Drums, Vocal soloist. Vocal style: Devotional chanting (badchanut) praising individual virtues followed by choral singing. Form: Chanted verse introduction followed by accelerating dance melodies. Mood: solemn, ecstatic, emotional, reverent, joyous. It should sound like this: Vocal praising chants transitioning into traditional klezmer wind and string melodies, punctuated by rhythmic clapping from male relatives. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
 
-Tracks: theme (cold open and closing, 30 s); underscore (narration bed, low dynamics, 180 s); lesson_slow (chapters: step practice, 240 s, 70 bpm); lesson_full (chapters: dance it to the music, 240 s, 100 bpm)
+Tracks: theme (cold open and closing, 30 s); underscore (narration bed, low dynamics, 180 s); lesson_slow (chapters: step practice, 240 s); lesson_full (chapters: dance it to the music, 240 s)
 
 Rules: Original composition only — no sampling, no melody of any existing recording, no lyrics from any song. Traditional public-domain tunes may be used only when the profile names them and a public-domain source is on file; otherwise compose new material in the idiom. Keep the proportions true: the meter, the tempo range and the instrument roles the sources describe. Label every generated track with the tool, the date and this brief, so provenance is always clear.
 

@@ -94,11 +94,11 @@ NARRATION: Sources: 7 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the close embrace and basic weight shifts · 13 min
+## Chapter 1 · First steps — the first steps of Chamamé · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the close embrace and basic weight shifts.
-NARRATION: Level: Beginner. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Chamamé.
+NARRATION: Level: beginner. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -122,7 +122,6 @@ NEEDS: tempo
 NARRATION: Step 1: Establish a close chest-to-chest embrace (abrazo) with a partner
 NARRATION: Step 2: Step in sync with the alternating rhythm of the accordion and guitar
 NARRATION: Footwork from the sources: Improvisational steps and foot-tapping adapted to the music without a fixed sequence
-NARRATION: Drill: Establish comfortable chest-to-chest posture with a partner
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -131,7 +130,6 @@ COUNTS: 1-2-3 · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Execute improvisational foot taps and shifts without set choreography
 NARRATION: Step 4: Vocalize the expressive sapukay cry during emotional peaks in the music
-NARRATION: Drill: Practice simple side-to-side weight shifts to 2/4 or 6/8 timing
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-2-3 · repetitions: 3
@@ -140,16 +138,13 @@ COUNTS: 1-2-3 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Walk in sync with a partner maintaining upper body connection
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 ON SCREEN: Correction withheld until evidence is available
-ON SCREEN: Options card: Seated or supported option: Perform upper body sway and foot taps while seated, maintaining the rhythmic feel of the music. · For children: A partner rhythm-matching game where children mirror each other's stepping patterns to accordion music.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform upper body sway and foot taps while seated, maintaining the rhythmic feel of the music. · For children: A partner rhythm-matching game where children mirror each other's stepping patterns to accordion music. (options are derived teaching suggestions, not facts from the sources)
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
@@ -160,18 +155,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the close embrace and basic weight shifts.
+NARRATION: You can now: the first steps of Chamamé.
 NARRATION: Chamamé serves as a foundational pillar of regional identity in Argentine Mesopotamia and surrounding border zones.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Incorporate improvisational footwork and musical phrasing · 13 min
+## Chapter 2 · Building the dance — the building the dance of Chamamé · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Incorporate improvisational footwork and musical phrasing.
-NARRATION: Level: Intermediate. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Chamamé.
+NARRATION: Level: intermediate. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -194,7 +189,6 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Establish a close chest-to-chest embrace (abrazo) with a partner
 NARRATION: Step 2: Step in sync with the alternating rhythm of the accordion and guitar
-NARRATION: Drill: Sync foot taps with accordion phrasing
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -205,7 +199,6 @@ NARRATION: Step 3: Execute improvisational foot taps and shifts without set chor
 NARRATION: Step 4: Vocalize the expressive sapukay cry during emotional peaks in the music
 NARRATION: Abrazo Próximo: A chest-to-chest close embrace where partners dance face to face without set choreography.
 NARRATION: Sapukay: A piercing vocal cry accompanied by expressive gestures to convey deep emotion.
-NARRATION: Drill: Practice smooth turning motions within the close embrace
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -215,16 +208,13 @@ COUNTS: 1-2-3 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Explore spontaneous movement variations without fixed steps
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 ON SCREEN: Correction withheld until evidence is available
-ON SCREEN: Options card: Seated or supported option: Perform upper body sway and foot taps while seated, maintaining the rhythmic feel of the music. · For children: A partner rhythm-matching game where children mirror each other's stepping patterns to accordion music.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform upper body sway and foot taps while seated, maintaining the rhythmic feel of the music. · For children: A partner rhythm-matching game where children mirror each other's stepping patterns to accordion music. (options are derived teaching suggestions, not facts from the sources)
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
@@ -235,18 +225,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Incorporate improvisational footwork and musical phrasing.
+NARRATION: You can now: the building the dance of Chamamé.
 NARRATION: Prominent figures in the history and evolution of chamamé include accordionists and composers such as Tránsito Cocomarola, Isaco Abitbol, Raúl Barboza, Chango Spasiuk, Alejandro Brittes, Zé Corrêa, Nini Flores, and Rudi Flores.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Express emotional nuance and vocal accompaniment · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Chamamé · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Express emotional nuance and vocal accompaniment.
-NARRATION: Level: Advanced. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Chamamé.
+NARRATION: Level: advanced. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -269,7 +259,6 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Execute improvisational foot taps and shifts without set choreography
 NARRATION: Step 2: Vocalize the expressive sapukay cry during emotional peaks in the music
-NARRATION: Drill: Integrate upper body posture changes to reflect melancholic or joyful melodies
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -278,7 +267,6 @@ COUNTS: 1-2-3 · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Abrazo Próximo: A chest-to-chest close embrace where partners dance face to face without set choreography.
 NARRATION: Sapukay: A piercing vocal cry accompanied by expressive gestures to convey deep emotion.
-NARRATION: Drill: Practice timing the sapukay cry with musical peaks
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -288,16 +276,13 @@ COUNTS: 1-2-3 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Sustain fluid partner connection through complex tempo shifts
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 ON SCREEN: Correction withheld until evidence is available
-ON SCREEN: Options card: Seated or supported option: Perform upper body sway and foot taps while seated, maintaining the rhythmic feel of the music. · For children: A partner rhythm-matching game where children mirror each other's stepping patterns to accordion music.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform upper body sway and foot taps while seated, maintaining the rhythmic feel of the music. · For children: A partner rhythm-matching game where children mirror each other's stepping patterns to accordion music. (options are derived teaching suggestions, not facts from the sources)
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
@@ -308,7 +293,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Express emotional nuance and vocal accompaniment.
+NARRATION: You can now: the dancing it fully of Chamamé.
 NARRATION: Chamamé traces its lineage to Guaraní indigenous ceremonial prayer dances, European court and folk dances introduced by Jesuit missionaries (such as the pavane, gallarda, and early polka precursors), and 19th-century European immigrant styles like the schottische and polka brought by German, Polish, and Italian settlers.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

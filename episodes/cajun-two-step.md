@@ -84,11 +84,11 @@ NARRATION: Sources: 2 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master partner hand positions and weight transfer. · 13 min
+## Chapter 1 · First steps — the first steps of Cajun Two Step · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master partner hand positions and weight transfer..
-NARRATION: Level: Basic. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Cajun Two Step.
+NARRATION: Level: beginner. Difficulty of the dance overall: beginner.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -110,7 +110,6 @@ NEEDS: tempo, meter
 NARRATION: Step 1: Assume open-handed position with hands joined slightly below waist level or cross-handed position with right hands joined on top.
 NARRATION: Step 2: Weight down the primary leg (lead's right, follower's left).
 NARRATION: Footwork from the sources: Alternating foot stepping or walking in time to music, supported by subtle weighting down of one leg (right for lead, left for follower).
-NARRATION: Drill: Practice joining hands in open-handed position below waist level.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -118,7 +117,6 @@ MUSIC: lesson_slow
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Step or walk alternating feet in time to the music.
 NARRATION: Step 4: Execute subtle turns and swings while maintaining hand connection.
-NARRATION: Drill: Practice cross-handed position with right hands on top.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 
@@ -126,7 +124,6 @@ MUSIC: lesson_slow
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Drill alternating weight shifts on the spot.
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -134,9 +131,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Excessive fancy turns and spins associated with country-western style when seeking traditional execution.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform alternating foot taps on the floor while holding hands with a partner across a seated gap. · For children: Partner curb-stepping game where children alternate weighting their legs to rhythm.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform alternating foot taps on the floor while holding hands with a partner across a seated gap. · For children: Partner curb-stepping game where children alternate weighting their legs to rhythm. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: .
@@ -146,17 +141,17 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master partner hand positions and weight transfer..
+NARRATION: You can now: the first steps of Cajun Two Step.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Integrate walking steps in time with partner. · 13 min
+## Chapter 2 · Building the dance — the building the dance of Cajun Two Step · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Integrate walking steps in time with partner..
-NARRATION: Level: Intermediate. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Cajun Two Step.
+NARRATION: Level: intermediate. Difficulty of the dance overall: beginner.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -177,7 +172,6 @@ NEEDS: tempo, meter
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Assume open-handed position with hands joined slightly below waist level or cross-handed position with right hands joined on top.
 NARRATION: Step 2: Weight down the primary leg (lead's right, follower's left).
-NARRATION: Drill: Walk forward and backward in time while keeping hand connection.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -186,7 +180,6 @@ MUSIC: lesson_slow
 NARRATION: Step 3: Step or walk alternating feet in time to the music.
 NARRATION: Step 4: Execute subtle turns and swings while maintaining hand connection.
 NARRATION: Hobble Step: An exaggerated alternating foot step resembling stepping on and off a curb, caused by weighting down one leg.
-NARRATION: Drill: Execute subtle weighting down of lead's right leg and follower's left leg.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -202,9 +195,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Excessive fancy turns and spins associated with country-western style when seeking traditional execution.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform alternating foot taps on the floor while holding hands with a partner across a seated gap. · For children: Partner curb-stepping game where children alternate weighting their legs to rhythm.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform alternating foot taps on the floor while holding hands with a partner across a seated gap. · For children: Partner curb-stepping game where children alternate weighting their legs to rhythm. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: .
@@ -214,17 +205,17 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Integrate walking steps in time with partner..
+NARRATION: You can now: the building the dance of Cajun Two Step.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Execute gentle turns without breaking hold. · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Cajun Two Step · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Execute gentle turns without breaking hold..
-NARRATION: Level: Advanced. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Cajun Two Step.
+NARRATION: Level: advanced. Difficulty of the dance overall: beginner.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -245,14 +236,12 @@ NEEDS: tempo, meter
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Step or walk alternating feet in time to the music.
 NARRATION: Step 2: Execute subtle turns and swings while maintaining hand connection.
-NARRATION: Drill: Incorporate smooth, simple turns while maintaining six-count timing.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Hobble Step: An exaggerated alternating foot step resembling stepping on and off a curb, caused by weighting down one leg.
-NARRATION: Drill: Transition fluidly between open-handed and cross-handed holds.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -268,9 +257,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Excessive fancy turns and spins associated with country-western style when seeking traditional execution.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform alternating foot taps on the floor while holding hands with a partner across a seated gap. · For children: Partner curb-stepping game where children alternate weighting their legs to rhythm.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform alternating foot taps on the floor while holding hands with a partner across a seated gap. · For children: Partner curb-stepping game where children alternate weighting their legs to rhythm. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: .
@@ -280,7 +267,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Execute gentle turns without breaking hold..
+NARRATION: You can now: the dancing it fully of Cajun Two Step.
 NARRATION: Cajun Two Step is closely related to East Coast Swing six-count patterns and Country Western two-step traditions, serving as a traditional foundational style within the broader family of Louisiana Cajun social dances.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

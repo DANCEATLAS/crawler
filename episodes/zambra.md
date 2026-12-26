@@ -89,11 +89,11 @@ NARRATION: Sources: 6 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Understand the rhythm · 13 min
+## Chapter 1 · First steps — the first steps of Zambra · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Understand the rhythm.
-NARRATION: Level: Beginner. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Zambra.
+NARRATION: Level: beginner. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -117,7 +117,6 @@ NEEDS: tempo
 NARRATION: Step 1: Barefoot stance with weight centered
 NARRATION: Step 2: Hip-focused movement with fluid arm gestures
 NARRATION: Footwork from the sources: Barefoot, grounded steps
-NARRATION: Drill: Clapping the 2/4 rhythm
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -125,7 +124,6 @@ COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Rhythmic use of finger cymbals
-NARRATION: Drill: Basic hip swaying
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
@@ -140,9 +138,7 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 ON SCREEN: Correction withheld until evidence is available
-ON SCREEN: Options card: Seated or supported option: Perform arm and hip movements while seated · For children: Rhythmic clapping game using finger cymbals
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform arm and hip movements while seated · For children: Rhythmic clapping game using finger cymbals (options are derived teaching suggestions, not facts from the sources)
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
@@ -153,7 +149,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Understand the rhythm.
+NARRATION: You can now: the first steps of Zambra.
 NARRATION: Historically, the Zambra was a staple of Romani wedding ceremonies.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
@@ -210,9 +206,7 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 ON SCREEN: Correction withheld until evidence is available
-ON SCREEN: Options card: Seated or supported option: Perform arm and hip movements while seated · For children: Rhythmic clapping game using finger cymbals
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform arm and hip movements while seated · For children: Rhythmic clapping game using finger cymbals (options are derived teaching suggestions, not facts from the sources)
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
@@ -279,9 +273,7 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 ON SCREEN: Correction withheld until evidence is available
-ON SCREEN: Options card: Seated or supported option: Perform arm and hip movements while seated · For children: Rhythmic clapping game using finger cymbals
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform arm and hip movements while seated · For children: Rhythmic clapping game using finger cymbals (options are derived teaching suggestions, not facts from the sources)
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`

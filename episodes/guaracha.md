@@ -2,7 +2,7 @@
 
 *Status: draft · built 2026-12-26 · judge 9.7 · 7/7 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): licensed images (3 needed); licensed reference footage; posture, arms and hands; the how-it-is-danced section; teaching steps written out
+**Gaps** (handed to the research queue): tempo (bpm); licensed images (3 needed); licensed reference footage; posture, arms and hands; the how-it-is-danced section; teaching steps written out
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)
@@ -44,12 +44,13 @@ NEEDS: how_it_is_danced
 NARRATION: Traditional accompaniment featured the guitar and tres, later adding percussion like the güiro and maracas.
 NARRATION: The music is characterized by a rapid tempo and a soloist-coro (call-and-response) structure.
 NARRATION: Listen for the Guitar, Tres, Güiro, Maracas.
-NARRATION: The pulse is 6/8 and 2/4 at about 180 beats a minute.
+NARRATION: The pulse is 6/8 and 2/4.
 NARRATION: A fast-paced, driving sound characterized by the bright plucking of the tres and guitar, punctuated by the scratch of the güiro. The vocals are energetic and conversational, shifting between a lead improviser and a rhythmic, repetitive chorus.
 ON SCREEN: Instrument names on screen as each is mentioned
 ON SCREEN: Listen later: Cuidaíto compay gallo — Ñico Saquito; Burundanga — Celia Cruz; Píntate los Labios María — Roberto Faz
 ON SCREEN: Waveform or rhythm-pattern graphic: Alternating triple and duple meters with a rhythm akin to old tango.
 MUSIC: the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original
+NEEDS: tempo
 
 ### 6. The costume and the setting (60 s) · `costume`
 NARRATION: In theatrical settings, male guaracheros wore colored shirts, white trousers, boots, and handkerchiefs on their heads; women wore white coats.
@@ -104,8 +105,9 @@ NARRATION: Count: 1-2-3-4-5-6-7-8. The meter is 6/8 and 2/4.
 NARRATION: Rhythm pattern: Alternating triple and duple meters with a rhythm akin to old tango..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 125 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
@@ -137,7 +139,7 @@ MUSIC: silence
 NARRATION: Count-in: 1-2-3-4-5-6-7-8.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 180 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
@@ -166,8 +168,9 @@ NARRATION: Count: 1-2-3-4-5-6-7-8. The meter is 6/8 and 2/4.
 NARRATION: Rhythm pattern: Alternating triple and duple meters with a rhythm akin to old tango..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 125 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
@@ -200,7 +203,7 @@ MUSIC: silence
 NARRATION: Count-in: 1-2-3-4-5-6-7-8.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Independent couples; not a sequence dance.
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 180 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
@@ -229,8 +232,9 @@ NARRATION: Count: 1-2-3-4-5-6-7-8. The meter is 6/8 and 2/4.
 NARRATION: Rhythm pattern: Alternating triple and duple meters with a rhythm akin to old tango..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 125 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
@@ -263,7 +267,7 @@ MUSIC: silence
 NARRATION: Count-in: 1-2-3-4-5-6-7-8.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Independent couples; not a sequence dance.
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 180 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
@@ -276,9 +280,9 @@ MUSIC: theme (10 s)
 
 ## Music brief (original, copyright-free)
 
-Original instrumental composition in the musical world of Guaracha (Cuba). Meter 6/8 and 2/4. Tempo about 180 bpm. Rhythm pattern: Alternating triple and duple meters with a rhythm akin to old tango.. Instruments: Guitar, Tres, Güiro, Maracas, Accordion. Vocal style: Soloist-coro (call-and-response) with improvised, slang-filled lyrics.. Form: Initial lyrical development followed by a traditional formula of an inspirational chorus.. Mood: satirical, picaresque, rapid, humorous, audacious. It should sound like this: A fast-paced, driving sound characterized by the bright plucking of the tres and guitar, punctuated by the scratch of the güiro. The vocals are energetic and conversational, shifting between a lead improviser and a rhythmic, repetitive chorus. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
+Original instrumental composition in the musical world of Guaracha (Cuba). Meter 6/8 and 2/4. Rhythm pattern: Alternating triple and duple meters with a rhythm akin to old tango.. Instruments: Guitar, Tres, Güiro, Maracas, Accordion. Vocal style: Soloist-coro (call-and-response) with improvised, slang-filled lyrics.. Form: Initial lyrical development followed by a traditional formula of an inspirational chorus.. Mood: satirical, picaresque, rapid, humorous, audacious. It should sound like this: A fast-paced, driving sound characterized by the bright plucking of the tres and guitar, punctuated by the scratch of the güiro. The vocals are energetic and conversational, shifting between a lead improviser and a rhythmic, repetitive chorus. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
 
-Tracks: theme (cold open and closing, 30 s); underscore (narration bed, low dynamics, 180 s); lesson_slow (chapters: step practice, 240 s, 125 bpm); lesson_full (chapters: dance it to the music, 240 s, 180 bpm)
+Tracks: theme (cold open and closing, 30 s); underscore (narration bed, low dynamics, 180 s); lesson_slow (chapters: step practice, 240 s); lesson_full (chapters: dance it to the music, 240 s)
 
 Listen before composing (never copy): Cuidaíto compay gallo — Ñico Saquito; Burundanga — Celia Cruz; Píntate los Labios María — Roberto Faz; Burundanga — Celia Cruz (2015)
 

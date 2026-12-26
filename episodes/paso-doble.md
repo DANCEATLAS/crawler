@@ -93,11 +93,11 @@ NARRATION: Sources: 6 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the March and the Appell · 13 min
+## Chapter 1 · First steps — the first steps of Paso Doble · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the March and the Appell.
-NARRATION: Level: Bronze. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Paso Doble.
+NARRATION: Level: beginner. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -120,7 +120,6 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NARRATION: Step 1: Appell (a sharp stamp of the foot to initiate movement)
 NARRATION: Step 2: Sur Place (marking time on the spot)
 NARRATION: Footwork from the sources: Heel leads for forward marches; steps are sharp and precise. Stamping (appell) is used to signal changes.
-NARRATION: Drill: Marching in place at 120 BPM with high chest posture.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -129,7 +128,6 @@ COUNTS: 1-2-3-4 · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Chassés (side steps with feet closing together)
 NARRATION: Step 4: Promenade (moving forward in an open position)
-NARRATION: Drill: Practicing the Appell stamp on beat 1.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4 · repetitions: 3
@@ -138,7 +136,6 @@ COUNTS: 1-2-3-4 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Basic chassé to the right and left.
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -147,9 +144,7 @@ MUSIC: lesson_slow then lesson_full
 NARRATION: Avoid soft or bouncy knees; avoid Cuban hip motion; do not lose the 'arched' back posture.
 NARRATION: Teachers of this dance warn against: picking up the foot and stopping it down during the 'appel' instead of a full, grounded step
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the march steps with the feet while seated; use the arms to mimic the 'cape' movements and the 'matador' posture. · For children: The 'Matador and the Bull' game: one child is the matador (dancing), one is the cape, and they must freeze when the 'highlight' music plays.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the march steps with the feet while seated; use the arms to mimic the 'cape' movements and the 'matador' posture. · For children: The 'Matador and the Bull' game: one child is the matador (dancing), one is the cape, and they must freeze when the 'highlight' music plays. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4.
@@ -159,18 +154,18 @@ ON SCREEN: Track: lesson_full at 120 bpm
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the March and the Appell.
+NARRATION: You can now: the first steps of Paso Doble.
 NARRATION: The pasodoble serves multiple roles: a military march, a ceremonial accompaniment to bullfights, and a social dance for weddings and festivals.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — The Art of the Cape · 13 min
+## Chapter 2 · Building the dance — the building the dance of Paso Doble · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: The Art of the Cape.
-NARRATION: Level: Silver. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Paso Doble.
+NARRATION: Level: intermediate. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -192,7 +187,6 @@ MUSIC: lesson_slow (clicks only until the step lands)
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: The Cape (the follower circles the leader like a muleta)
 NARRATION: Step 2: Huit (an eight-count figure involving a series of turns and steps)
-NARRATION: Drill: The 'Sur Place' marking time with sharp foot changes.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -201,7 +195,6 @@ COUNTS: 1-2-3-4 · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Appell: A sharp stamp of the foot on the floor to initiate a figure or change direction.
 NARRATION: The Cape: The leader remains relatively stationary while the follower circles them, mimicking the movement of a bullfighter's cloth.
-NARRATION: Drill: Leading the 'Cape' figure while maintaining a rigid frame.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -211,7 +204,6 @@ COUNTS: 1-2-3-4 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Executing the 'Huit' with precise counts.
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -220,9 +212,7 @@ MUSIC: lesson_slow then lesson_full
 NARRATION: Avoid soft or bouncy knees; avoid Cuban hip motion; do not lose the 'arched' back posture.
 NARRATION: Teachers of this dance warn against: picking up the foot and stopping it down during the 'appel' instead of a full, grounded step
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the march steps with the feet while seated; use the arms to mimic the 'cape' movements and the 'matador' posture. · For children: The 'Matador and the Bull' game: one child is the matador (dancing), one is the cape, and they must freeze when the 'highlight' music plays.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the march steps with the feet while seated; use the arms to mimic the 'cape' movements and the 'matador' posture. · For children: The 'Matador and the Bull' game: one child is the matador (dancing), one is the cape, and they must freeze when the 'highlight' music plays. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4.
@@ -232,18 +222,18 @@ ON SCREEN: Track: lesson_full at 120 bpm
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: The Art of the Cape.
+NARRATION: You can now: the building the dance of Paso Doble.
 NARRATION: Pascual Marquina Narro is the most significant composer, having written 'España cañí' in 1923.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Musical Phrasing and Highlights · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Paso Doble · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Musical Phrasing and Highlights.
-NARRATION: Level: Gold. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Paso Doble.
+NARRATION: Level: advanced. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -265,7 +255,6 @@ MUSIC: lesson_slow (clicks only until the step lands)
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: The Cape (the follower circles the leader like a muleta)
 NARRATION: Step 2: Huit (an eight-count figure involving a series of turns and steps)
-NARRATION: Drill: Identifying the three highlights in 'España cañí'.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -273,7 +262,6 @@ COUNTS: 1-2-3-4 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Highlights: Static, dramatic poses held during specific musical crescendos.
-NARRATION: Drill: Striking and holding a 'Matador' pose for 4 beats.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -283,7 +271,6 @@ COUNTS: 1-2-3-4 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Integrating flamenco-style footwork into the routine.
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -292,9 +279,7 @@ MUSIC: lesson_slow then lesson_full
 NARRATION: Avoid soft or bouncy knees; avoid Cuban hip motion; do not lose the 'arched' back posture.
 NARRATION: Teachers of this dance warn against: picking up the foot and stopping it down during the 'appel' instead of a full, grounded step
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the march steps with the feet while seated; use the arms to mimic the 'cape' movements and the 'matador' posture. · For children: The 'Matador and the Bull' game: one child is the matador (dancing), one is the cape, and they must freeze when the 'highlight' music plays.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the march steps with the feet while seated; use the arms to mimic the 'cape' movements and the 'matador' posture. · For children: The 'Matador and the Bull' game: one child is the matador (dancing), one is the cape, and they must freeze when the 'highlight' music plays. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4.
@@ -304,7 +289,7 @@ ON SCREEN: Track: lesson_full at 120 bpm
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Musical Phrasing and Highlights.
+NARRATION: You can now: the dancing it fully of Paso Doble.
 NARRATION: The dance is a descendant of Spanish military marches and 16th-century folk dances like the seguidilla.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

@@ -84,10 +84,10 @@ NARRATION: Sources: 3 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — learn simple steps and upper body posture · 13 min
+## Chapter 1 · First steps — the first steps of Eskista · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: learn simple steps and upper body posture.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Eskista.
 NARRATION: Level: beginner. Difficulty of the dance overall: advanced.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
@@ -110,7 +110,6 @@ NEEDS: tempo, meter
 NARRATION: Step 1: Simple foot steps
 NARRATION: Step 2: Vertical wave movements of the upper body
 NARRATION: Footwork from the sources: foot movements are relatively small and often reduced to simple steps
-NARRATION: Drill: simple foot steps
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -119,7 +118,6 @@ COUNTS: on the beat · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Rapid shoulder rolling and bouncing
 NARRATION: Step 4: Chest, head, and neck isolations
-NARRATION: Drill: basic upper body vertical waves
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: on the beat · repetitions: 3
@@ -147,7 +145,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: learn simple steps and upper body posture.
+NARRATION: You can now: the first steps of Eskista.
 NARRATION: Serves as a vibrant expression of joy, communal bonding, and social connection during weddings and celebrations.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts

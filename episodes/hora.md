@@ -92,11 +92,11 @@ NARRATION: Sources: 6 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Join a circle and maintain the basic step pattern. · 13 min
+## Chapter 1 · First steps — the first steps of Hora · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Join a circle and maintain the basic step pattern..
-NARRATION: Level: Beginner. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Hora.
+NARRATION: Level: beginner. Difficulty of the dance overall: beginner.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -120,7 +120,6 @@ NEEDS: tempo
 NARRATION: Step 1: Step forward and to the left with the right foot
 NARRATION: Step 2: Follow with the left foot
 NARRATION: Footwork from the sources: Sequence of three steps forward and one step back, or diagonal steps advancing and retreating while circling
-NARRATION: Drill: Hand-in-hand circle formation
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -129,7 +128,6 @@ COUNTS: step-cross-step-cross-step-kick-step-kick · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Bring the right foot back
 NARRATION: Step 4: Bring the left foot back to complete the sequence
-NARRATION: Drill: Stepping forward left and right
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: step-cross-step-cross-step-kick-step-kick · repetitions: 3
@@ -138,16 +136,13 @@ COUNTS: step-cross-step-cross-step-kick-step-kick · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Stepping backward to close the loop
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 ON SCREEN: Correction withheld until evidence is available
-ON SCREEN: Options card: Seated or supported option: Seated circle hand-holding or lap-tap version maintaining upper body rotation and rhythm. · For children: A playful playground circle game focusing on holding hands and matching rhythm.
 MUSIC: silence
-OPTIONS: Seated or supported option: Seated circle hand-holding or lap-tap version maintaining upper body rotation and rhythm. · For children: A playful playground circle game focusing on holding hands and matching rhythm. (options are derived teaching suggestions, not facts from the sources)
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
@@ -158,18 +153,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Join a circle and maintain the basic step pattern..
+NARRATION: You can now: the first steps of Hora.
 NARRATION: The hora is a cornerstone of social entertainment, weddings, christenings, and religious holidays across the Balkans and within the Jewish diaspora.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Navigate spiral and line variations with increased tempo. · 13 min
+## Chapter 2 · Building the dance — the building the dance of Hora · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Navigate spiral and line variations with increased tempo..
-NARRATION: Level: Intermediate. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Hora.
+NARRATION: Level: intermediate. Difficulty of the dance overall: beginner.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -192,7 +187,6 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Step forward and to the left with the right foot
 NARRATION: Step 2: Follow with the left foot
-NARRATION: Drill: Shoulder-hold connection drill
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -203,7 +197,6 @@ NARRATION: Step 3: Bring the right foot back
 NARRATION: Step 4: Bring the left foot back to complete the sequence
 NARRATION: Circle Spin: Dancers join hands and rotate collectively counterclockwise or clockwise while executing step patterns.
 NARRATION: Chair Raising: Bride, groom, or honorees are elevated on chairs while holding a handkerchief during wedding celebrations.
-NARRATION: Drill: Diagonal traveling steps
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -213,16 +206,13 @@ COUNTS: step-cross-step-cross-step-kick-step-kick · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Leader-follower line navigation
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 ON SCREEN: Correction withheld until evidence is available
-ON SCREEN: Options card: Seated or supported option: Seated circle hand-holding or lap-tap version maintaining upper body rotation and rhythm. · For children: A playful playground circle game focusing on holding hands and matching rhythm.
 MUSIC: silence
-OPTIONS: Seated or supported option: Seated circle hand-holding or lap-tap version maintaining upper body rotation and rhythm. · For children: A playful playground circle game focusing on holding hands and matching rhythm. (options are derived teaching suggestions, not facts from the sources)
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
@@ -233,18 +223,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Navigate spiral and line variations with increased tempo..
+NARRATION: You can now: the building the dance of Hora.
 NARRATION: Baruch Agadati, the dancer and choreographer who in 1924 choreographed the 'Hora Agadati' based on the Romanian hora, helping establish its prominent role in early Zionist and Israeli culture.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Execute complex regional variations and sustained endurance. · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Hora · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Execute complex regional variations and sustained endurance..
-NARRATION: Level: Advanced. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Hora.
+NARRATION: Level: advanced. Difficulty of the dance overall: beginner.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -267,7 +257,6 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Bring the right foot back
 NARRATION: Step 2: Bring the left foot back to complete the sequence
-NARRATION: Drill: Klezmer triple-meter timing drill
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -276,7 +265,6 @@ COUNTS: step-cross-step-cross-step-kick-step-kick · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Circle Spin: Dancers join hands and rotate collectively counterclockwise or clockwise while executing step patterns.
 NARRATION: Chair Raising: Bride, groom, or honorees are elevated on chairs while holding a handkerchief during wedding celebrations.
-NARRATION: Drill: Multiple concentric circle coordination
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -292,9 +280,7 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 ON SCREEN: Correction withheld until evidence is available
-ON SCREEN: Options card: Seated or supported option: Seated circle hand-holding or lap-tap version maintaining upper body rotation and rhythm. · For children: A playful playground circle game focusing on holding hands and matching rhythm.
 MUSIC: silence
-OPTIONS: Seated or supported option: Seated circle hand-holding or lap-tap version maintaining upper body rotation and rhythm. · For children: A playful playground circle game focusing on holding hands and matching rhythm. (options are derived teaching suggestions, not facts from the sources)
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
@@ -305,7 +291,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Execute complex regional variations and sustained endurance..
+NARRATION: You can now: the dancing it fully of Hora.
 NARRATION: The dance descends from ancient Balkan and Southeast European circle dance traditions, sharing roots with the Greek khoros and connecting to broader European round dance families such as the South Slavic kolo and East European khorovod.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

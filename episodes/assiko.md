@@ -94,11 +94,11 @@ NARRATION: Sources: 3 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the basic hip rotation · 13 min
+## Chapter 1 · First steps — the first steps of Assiko · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the basic hip rotation.
-NARRATION: Level: The Pulse. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Assiko.
+NARRATION: Level: beginner. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -122,7 +122,6 @@ NEEDS: tempo
 NARRATION: Step 1: Small close walks (shuffling steps)
 NARRATION: Step 2: Lop-sided gliding walks
 NARRATION: Footwork from the sources: Successive small close walks; lop-sided walks that create a floating effect
-NARRATION: Drill: Isolate the lower back and hips in a circular motion
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -131,7 +130,6 @@ COUNTS: the teacher does not use a standard counting scheme, but emp · repetiti
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Supple hip rotation (déhanché)
 NARRATION: Step 4: Level change to crouch while moving
-NARRATION: Drill: Match the hip sway to the 'clink' of the bottle rhythm
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: the teacher does not use a standard counting scheme, but emp · repetitions: 3
@@ -140,7 +138,6 @@ COUNTS: the teacher does not use a standard counting scheme, but emp · repetiti
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Maintain a relaxed upper body while the hips rotate
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -148,9 +145,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid stiffness in the hips; the movement must be fluid and 'sensual'
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the hip rotations and arm balancing movements while seated; tap feet to the bottle rhythm. · For children: A 'follow the leader' game where children try to 'float' across the room and then 'freeze' in a crouch.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the hip rotations and arm balancing movements while seated; tap feet to the bottle rhythm. · For children: A 'follow the leader' game where children try to 'float' across the room and then 'freeze' in a crouch. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: the teacher does not use a standard counting scheme, but emp.
@@ -160,18 +155,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the basic hip rotation.
+NARRATION: You can now: the first steps of Assiko.
 NARRATION: Originally a healing ritual, it is now performed for festive occasions and celebrations.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Execute the small shuffling steps · 13 min
+## Chapter 2 · Building the dance — the building the dance of Assiko · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Execute the small shuffling steps.
-NARRATION: Level: The Glide. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Assiko.
+NARRATION: Level: intermediate. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -193,7 +188,6 @@ NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Bottle balancing (advanced)
-NARRATION: Drill: Practice small, rapid steps keeping feet close to the ground
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -202,7 +196,6 @@ COUNTS: the teacher does not use a standard counting scheme, but emp · repetiti
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Floating Walk: Small, rapid steps that make the dancer appear to glide
 NARRATION: Bottle Balance: Performing the dance while balancing a bottle on the head
-NARRATION: Drill: Combine the steps with the hip rotation
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -212,7 +205,6 @@ COUNTS: the teacher does not use a standard counting scheme, but emp · repetiti
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Move forward and backward while maintaining the 'floating' look
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -220,9 +212,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid stiffness in the hips; the movement must be fluid and 'sensual'
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the hip rotations and arm balancing movements while seated; tap feet to the bottle rhythm. · For children: A 'follow the leader' game where children try to 'float' across the room and then 'freeze' in a crouch.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the hip rotations and arm balancing movements while seated; tap feet to the bottle rhythm. · For children: A 'follow the leader' game where children try to 'float' across the room and then 'freeze' in a crouch. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: the teacher does not use a standard counting scheme, but emp.
@@ -232,18 +222,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Execute the small shuffling steps.
+NARRATION: You can now: the building the dance of Assiko.
 NARRATION: Jean Bikoko, nicknamed 'Aladin', is the most prominent figure and is considered the creator of the modern Assiko rhythm.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Dance while changing heights · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Assiko · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Dance while changing heights.
-NARRATION: Level: The Level Shift. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Assiko.
+NARRATION: Level: advanced. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -266,7 +256,6 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Level change to crouch while moving
 NARRATION: Step 2: Bottle balancing (advanced)
-NARRATION: Drill: Slowly descend into a crouch while keeping the feet moving
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -275,7 +264,6 @@ COUNTS: the teacher does not use a standard counting scheme, but emp · repetiti
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Floating Walk: Small, rapid steps that make the dancer appear to glide
 NARRATION: Bottle Balance: Performing the dance while balancing a bottle on the head
-NARRATION: Drill: Rise back to standing without breaking the rhythm
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -285,7 +273,6 @@ COUNTS: the teacher does not use a standard counting scheme, but emp · repetiti
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Practice balance by keeping the head steady during level changes
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -293,9 +280,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid stiffness in the hips; the movement must be fluid and 'sensual'
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the hip rotations and arm balancing movements while seated; tap feet to the bottle rhythm. · For children: A 'follow the leader' game where children try to 'float' across the room and then 'freeze' in a crouch.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the hip rotations and arm balancing movements while seated; tap feet to the bottle rhythm. · For children: A 'follow the leader' game where children try to 'float' across the room and then 'freeze' in a crouch. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: the teacher does not use a standard counting scheme, but emp.
@@ -305,7 +290,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Dance while changing heights.
+NARRATION: You can now: the dancing it fully of Assiko.
 NARRATION: Assiko is a subclass of Central African folk dance and music.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

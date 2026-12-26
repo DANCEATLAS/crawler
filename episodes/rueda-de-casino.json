@@ -2,7 +2,7 @@
  "slug": "rueda-de-casino",
  "name": "Rueda de Casino",
  "pack_version": "e2",
- "built_at": "2026-12-26T03:48:19Z",
+ "built_at": "2026-12-26T07:57:21Z",
  "researched_at": "2026-11-18T20:23:47Z",
  "qc_score": 9.1,
  "status": "draft",
@@ -216,16 +216,16 @@
   {
    "chapter": 1,
    "title": "First steps",
-   "goal": "Form a circle and execute the guapea base step.",
-   "level": "Basic",
+   "goal": "the first steps of Rueda de Casino",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 1 — First steps. Today: Form a circle and execute the guapea base step..",
-      "Level: Basic. Difficulty of the dance overall: intermediate."
+      "Chapter 1 — First steps. Today: the first steps of Rueda de Casino.",
+      "Level: beginner. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -269,8 +269,7 @@
      "narration": [
       "Step 1: Guapea (stepping forward on the inside foot and backward on the outside foot)",
       "Step 2: Al Medio (stepping in and out of the circle in closed hold)",
-      "Footwork from the sources: Guapea: stepping forward on the inside foot and backward on the outside foot, tangent to the circle.",
-      "Drill: Circle formation spacing"
+      "Footwork from the sources: Guapea: stepping forward on the inside foot and backward on the outside foot, tangent to the circle."
      ],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); three repetitions",
@@ -286,8 +285,7 @@
      "duration_s": 150,
      "narration": [
       "Step 3: Dame (partner exchange)",
-      "Step 4: Enchufe (turning partner inside and swapping places)",
-      "Drill: Guapea weight shifts"
+      "Step 4: Enchufe (turning partner inside and swapping places)"
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo"
@@ -303,8 +301,7 @@
      "narration": [
       "Step A, then Step B, without stopping. Slow first.",
       "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: Al Medio stepping in and out"
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
      ],
      "on_screen": [
       "Split screen: front view / back view",
@@ -345,7 +342,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Form a circle and execute the guapea base step..",
+      "You can now: the first steps of Rueda de Casino.",
       "Rueda de Casino functions as a social gathering dance emphasizing community, humor, and shared rhythm.",
       "Next: Chapter 2."
      ],
@@ -360,16 +357,16 @@
   {
    "chapter": 2,
    "title": "Building the dance",
-   "goal": "Execute fundamental calls like Enchufe and Dame.",
-   "level": "Intermediate",
+   "goal": "the building the dance of Rueda de Casino",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 2 — Building the dance. Today: Execute fundamental calls like Enchufe and Dame..",
-      "Level: Intermediate. Difficulty of the dance overall: intermediate."
+      "Chapter 2 — Building the dance. Today: the building the dance of Rueda de Casino.",
+      "Level: intermediate. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -412,8 +409,7 @@
      "duration_s": 150,
      "narration": [
       "Step 1: Guapea (stepping forward on the inside foot and backward on the outside foot)",
-      "Step 2: Al Medio (stepping in and out of the circle in closed hold)",
-      "Drill: Enchufe turn mechanics"
+      "Step 2: Al Medio (stepping in and out of the circle in closed hold)"
      ],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); three repetitions",
@@ -431,151 +427,7 @@
       "Step 3: Dame (partner exchange)",
       "Step 4: Enchufe (turning partner inside and swapping places)",
       "Dame: The lead moves to take the first partner to their right.",
-      "Enchufe: Leader guides the partner through a turn inside the circle and takes their place.",
-      "Drill: Dame partner exchange"
-     ],
-     "on_screen": [
-      "Instructor front and back view; slow, then half tempo",
-      "Name of the signature move on screen"
-     ],
-     "music": "lesson_slow",
-     "counts": "1-2-3 / 5-6-7-8",
-     "repetitions": 3
-    },
-    {
-     "code": "combine",
-     "title": "Put it together",
-     "duration_s": 120,
-     "narration": [
-      "Step A, then Step B, without stopping. Slow first.",
-      "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: Responding to spoken calls"
-     ],
-     "on_screen": [
-      "Split screen: front view / back view",
-      "Tempo label changes: slow → half → full"
-     ],
-     "music": "lesson_slow then lesson_full"
-    },
-    {
-     "code": "mistakes",
-     "title": "Common mistakes and what to avoid",
-     "duration_s": 60,
-     "narration": [
-      "Teachers of this dance warn against: panicking and going forward instead of starting with the right leg back for girls"
-     ],
-     "on_screen": [
-      "Side-by-side: source-supported correction"
-     ],
-     "music": "silence",
-     "options": [],
-     "derived_note": "options are derived teaching suggestions, not facts from the sources"
-    },
-    {
-     "code": "music_run",
-     "title": "Dance it to the music",
-     "duration_s": 120,
-     "narration": [
-      "Count-in: 1-2-3 / 5-6-7-8.",
-      "Full tempo, the whole sequence, twice. Formation: Circular formation (rueda) with pairs facing inward, revolving around a central axis."
-     ],
-     "on_screen": [
-      "Wide shot, instructor and two students",
-      "Track: lesson_full (tempo MISSING)"
-     ],
-     "music": "lesson_full"
-    },
-    {
-     "code": "close",
-     "title": "Recap",
-     "duration_s": 40,
-     "narration": [
-      "You can now: Execute fundamental calls like Enchufe and Dame..",
-      "Rene Gueits founded 'Salsa Lovers' in 1994 and structured the Miami style.",
-      "Next: Chapter 3."
-     ],
-     "on_screen": [
-      "Recap card with the counts",
-      "Next chapter card"
-     ],
-     "music": "theme (10 s)"
-    }
-   ]
-  },
-  {
-   "chapter": 3,
-   "title": "Dancing it fully",
-   "goal": "Maintain rhythm through rapid caller sequence changes.",
-   "level": "Advanced",
-   "scenes": [
-    {
-     "code": "welcome",
-     "title": "Welcome",
-     "duration_s": 45,
-     "narration": [
-      "Chapter 3 — Dancing it fully. Today: Maintain rhythm through rapid caller sequence changes..",
-      "Level: Advanced. Difficulty of the dance overall: intermediate."
-     ],
-     "on_screen": [
-      "Instructor front view, name of the chapter, the three things you will learn"
-     ],
-     "music": "theme (10 s) then silence"
-    },
-    {
-     "code": "body",
-     "title": "Body and posture",
-     "duration_s": 60,
-     "narration": [
-      "Closed hold or open hand connections; caller uses hand taps on the head for specific figures like Sombrero."
-     ],
-     "on_screen": [
-      "Instructor front then side view; freeze-frame on validated posture"
-     ],
-     "music": "silence"
-    },
-    {
-     "code": "count",
-     "title": "Count and rhythm",
-     "duration_s": 60,
-     "narration": [
-      "Count: 1-2-3 / 5-6-7-8.",
-      "Clap it first, then step it in place."
-     ],
-     "on_screen": [
-      "Counts on screen, flashing on the beat",
-      "Metronome — tempo MISSING, use a slow comfortable pulse"
-     ],
-     "music": "lesson_slow (clicks only until the step lands)",
-     "needs": [
-      "tempo",
-      "meter"
-     ]
-    },
-    {
-     "code": "step_a",
-     "title": "Step A — slowly",
-     "duration_s": 150,
-     "narration": [
-      "Step 1: Dame (partner exchange)",
-      "Step 2: Enchufe (turning partner inside and swapping places)",
-      "Drill: Hand signal recognition in noisy settings"
-     ],
-     "on_screen": [
-      "Instructor front view, then back view (student's perspective); three repetitions",
-      "Counts on screen"
-     ],
-     "music": "lesson_slow",
-     "counts": "1-2-3 / 5-6-7-8",
-     "repetitions": 3
-    },
-    {
-     "code": "step_b",
-     "title": "Step B — the next layer",
-     "duration_s": 150,
-     "narration": [
-      "Sombrero: A hat move indicated by the caller tapping the top of their head.",
-      "Drill: Complex multi-swap sequences"
+      "Enchufe: Leader guides the partner through a turn inside the circle and takes their place."
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo",
@@ -633,7 +485,147 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Maintain rhythm through rapid caller sequence changes..",
+      "You can now: the building the dance of Rueda de Casino.",
+      "Rene Gueits founded 'Salsa Lovers' in 1994 and structured the Miami style.",
+      "Next: Chapter 3."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "title": "Dancing it fully",
+   "goal": "the dancing it fully of Rueda de Casino",
+   "level": null,
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 3 — Dancing it fully. Today: the dancing it fully of Rueda de Casino.",
+      "Level: advanced. Difficulty of the dance overall: intermediate."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Closed hold or open hand connections; caller uses hand taps on the head for specific figures like Sombrero."
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2-3 / 5-6-7-8.",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo",
+      "meter"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Dame (partner exchange)",
+      "Step 2: Enchufe (turning partner inside and swapping places)"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); three repetitions",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3 / 5-6-7-8",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Sombrero: A hat move indicated by the caller tapping the top of their head."
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3 / 5-6-7-8",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Teachers of this dance warn against: panicking and going forward instead of starting with the right leg back for girls"
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction"
+     ],
+     "music": "silence",
+     "options": [],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2-3 / 5-6-7-8.",
+      "Full tempo, the whole sequence, twice. Formation: Circular formation (rueda) with pairs facing inward, revolving around a central axis."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: the dancing it fully of Rueda de Casino.",
       "Derived from Casino, Cuban Son, Cha Cha Cha, Mambo, and Rumba Guaguancó.",
       "You know the dance. Go and dance it with people."
      ],
@@ -876,6 +868,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "83f370da187b3ab3a2da6189cef33be31e1de41ff975d60baf24b0374ccdc66d",
+ "input_fingerprint": "ef0bf0892a33302292b65d3dc762e216b5f321213be61a1c0e5de30e90b02f20",
  "hero_checked": "pass"
 }

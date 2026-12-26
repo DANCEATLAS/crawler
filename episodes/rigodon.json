@@ -2,7 +2,7 @@
  "slug": "rigodon",
  "name": "Rigodon",
  "pack_version": "e2",
- "built_at": "2026-12-26T03:48:19Z",
+ "built_at": "2026-12-26T07:57:21Z",
  "researched_at": "2026-12-25T17:22:12Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -127,7 +127,7 @@
      "Musically, the Rigodon is similar to the bourrée but rhythmically simpler, often featuring regular eight-measure phrases and starting with an upbeat (anacrusis).",
      "In Provence, it was traditionally accompanied by the galoubet (pipe) and tambourin (drum).",
      "Listen for the Fiddle, Galoubet, Tambourin, Harpsichord.",
-     "The pulse is 2/2 at about 110 beats a minute.",
+     "The pulse is 2/2.",
      "A brisk, driving duple rhythm characterized by clear, regular phrasing. It often features two or three sustained half-notes at the beginning of a phrase followed by rapid eighth-note movement."
     ],
     "on_screen": [
@@ -135,7 +135,10 @@
      "Listen later: Le Tombeau de Couperin: Rigaudon — Maurice Ravel; Water Music: Rigaudon — George Frideric Handel; L'Europe galante — André Campra, Les Nouveaux Caractères, Sébastien d’Hérin (2018)",
      "Waveform or rhythm-pattern graphic: Regular 8-bar phrases starting with a quarter-note anacrusis."
     ],
-    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original"
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "tempo"
+    ]
    },
    {
     "code": "costume",
@@ -221,16 +224,16 @@
   {
    "chapter": 1,
    "title": "First steps",
-   "goal": "Master the basic duple pulse",
-   "level": "Beginner",
+   "goal": "the first steps of Rigodon",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 1 — First steps. Today: Master the basic duple pulse.",
-      "Level: Beginner. Difficulty of the dance overall: intermediate."
+      "Chapter 1 — First steps. Today: the first steps of Rigodon.",
+      "Level: beginner. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -262,9 +265,12 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 77 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
@@ -273,8 +279,7 @@
      "narration": [
       "Step 1: Pas de rigaudon (hopping on the spot)",
       "Step 2: Counter-clockwise promenade in a circle",
-      "Footwork from the sources: The 'pas de rigaudon' is a hopping step performed on the spot without lateral or forward travel.",
-      "Drill: Walking to a 2/2 beat with a quarter-note upbeat"
+      "Footwork from the sources: The 'pas de rigaudon' is a hopping step performed on the spot without lateral or forward travel."
      ],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); three repetitions",
@@ -290,8 +295,7 @@
      "duration_s": 150,
      "narration": [
       "Step 3: Hand clapping toward the center of the circle",
-      "Step 4: Turning to face the partner behind",
-      "Drill: Clapping on the internal beat of the circle"
+      "Step 4: Turning to face the partner behind"
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo"
@@ -323,14 +327,10 @@
       "Avoid traveling during the pas de rigaudon; the step must remain centered."
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Perform the hand-clapping patterns and rhythmic foot-tapping while seated. · For children: A 'follow the leader' circle where children must freeze during the 'pas de rigaudon' beats."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Perform the hand-clapping patterns and rhythmic foot-tapping while seated.",
-      "For children: A 'follow the leader' circle where children must freeze during the 'pas de rigaudon' beats."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -343,7 +343,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 110 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -352,7 +352,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Master the basic duple pulse.",
+      "You can now: the first steps of Rigodon.",
       "The dance was a versatile social tool used for Sunday balls, New Year's celebrations, weddings, and 'vogues' (patronal feasts).",
       "Next: Chapter 2."
      ],
@@ -367,16 +367,16 @@
   {
    "chapter": 2,
    "title": "Building the dance",
-   "goal": "Execute the pas de rigaudon",
-   "level": "Intermediate",
+   "goal": "the building the dance of Rigodon",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 2 — Building the dance. Today: Execute the pas de rigaudon.",
-      "Level: Intermediate. Difficulty of the dance overall: intermediate."
+      "Chapter 2 — Building the dance. Today: the building the dance of Rigodon.",
+      "Level: intermediate. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -408,17 +408,19 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 77 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
      "narration": [
-      "Step 1: Turning to face the partner in front",
-      "Drill: Hopping on the spot without moving the feet from the center point"
+      "Step 1: Turning to face the partner in front"
      ],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); three repetitions",
@@ -433,8 +435,7 @@
      "title": "Step B — the next layer",
      "duration_s": 150,
      "narration": [
-      "Pas de rigaudon: A jumping step executed on the spot with leg movements but no change in floor position.",
-      "Drill: Coordinating the hop with the 8-bar musical phrase"
+      "Pas de rigaudon: A jumping step executed on the spot with leg movements but no change in floor position."
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo",
@@ -467,14 +468,10 @@
       "Avoid traveling during the pas de rigaudon; the step must remain centered."
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Perform the hand-clapping patterns and rhythmic foot-tapping while seated. · For children: A 'follow the leader' circle where children must freeze during the 'pas de rigaudon' beats."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Perform the hand-clapping patterns and rhythmic foot-tapping while seated.",
-      "For children: A 'follow the leader' circle where children must freeze during the 'pas de rigaudon' beats."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -487,7 +484,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 110 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -496,7 +493,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Execute the pas de rigaudon.",
+      "You can now: the building the dance of Rigodon.",
       "Jean-Jacques Rousseau documented the dance in his 1787 Dictionary of Music.",
       "Next: Chapter 3."
      ],
@@ -511,16 +508,16 @@
   {
    "chapter": 3,
    "title": "Dancing it fully",
-   "goal": "Perform the circular figure",
-   "level": "Advanced",
+   "goal": "the dancing it fully of Rigodon",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 3 — Dancing it fully. Today: Perform the circular figure.",
-      "Level: Advanced. Difficulty of the dance overall: intermediate."
+      "Chapter 3 — Dancing it fully. Today: the dancing it fully of Rigodon.",
+      "Level: advanced. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -552,9 +549,12 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 77 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
@@ -562,8 +562,7 @@
      "duration_s": 150,
      "narration": [
       "Step 1: Turning to face the partner behind",
-      "Step 2: Turning to face the partner in front",
-      "Drill: Transitioning from the promenade to the partner 'ballet'"
+      "Step 2: Turning to face the partner in front"
      ],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); three repetitions",
@@ -578,8 +577,7 @@
      "title": "Step B — the next layer",
      "duration_s": 150,
      "narration": [
-      "Pas de rigaudon: A jumping step executed on the spot with leg movements but no change in floor position.",
-      "Drill: Maintaining high-energy jumps throughout a full set"
+      "Pas de rigaudon: A jumping step executed on the spot with leg movements but no change in floor position."
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo",
@@ -612,14 +610,10 @@
       "Avoid traveling during the pas de rigaudon; the step must remain centered."
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Perform the hand-clapping patterns and rhythmic foot-tapping while seated. · For children: A 'follow the leader' circle where children must freeze during the 'pas de rigaudon' beats."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Perform the hand-clapping patterns and rhythmic foot-tapping while seated.",
-      "For children: A 'follow the leader' circle where children must freeze during the 'pas de rigaudon' beats."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -632,7 +626,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 110 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -641,7 +635,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Perform the circular figure.",
+      "You can now: the dancing it fully of Rigodon.",
       "The Rigodon is closely related to the bourrée and the gavotte.",
       "You know the dance. Go and dance it with people."
      ],
@@ -658,7 +652,7 @@
   "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
   "rights_status": "not_assessed",
   "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
-  "tempo_bpm": 110,
+  "tempo_bpm": null,
   "meter": "2/2",
   "rhythm_pattern": "Regular 8-bar phrases starting with a quarter-note anacrusis.",
   "instruments": [
@@ -683,7 +677,7 @@
    "L'Europe galante — André Campra, Les Nouveaux Caractères, Sébastien d’Hérin (2018)",
    "Water Music — George Frideric Handel (year unknown)"
   ],
-  "prompt": "Original instrumental composition in the musical world of Rigodon (France). Meter 2/2. Tempo about 110 bpm. Rhythm pattern: Regular 8-bar phrases starting with a quarter-note anacrusis.. Instruments: Fiddle, Galoubet, Tambourin, Harpsichord, Voice. Vocal style: Rhythmic singing used to accompany dancing in the absence of instruments.. Form: Binary (A-B) or ternary (A-B-A), often paired as Rigodon I and II.. Mood: lively, cheerful, festive, sprightly. It should sound like this: A brisk, driving duple rhythm characterized by clear, regular phrasing. It often features two or three sustained half-notes at the beginning of a phrase followed by rapid eighth-note movement. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "prompt": "Original instrumental composition in the musical world of Rigodon (France). Meter 2/2. Rhythm pattern: Regular 8-bar phrases starting with a quarter-note anacrusis.. Instruments: Fiddle, Galoubet, Tambourin, Harpsichord, Voice. Vocal style: Rhythmic singing used to accompany dancing in the absence of instruments.. Form: Binary (A-B) or ternary (A-B-A), often paired as Rigodon I and II.. Mood: lively, cheerful, festive, sprightly. It should sound like this: A brisk, driving duple rhythm characterized by clear, regular phrasing. It often features two or three sustained half-notes at the beginning of a phrase followed by rapid eighth-note movement. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
   "tracks": [
    {
     "id": "theme",
@@ -699,13 +693,13 @@
     "id": "lesson_slow",
     "use": "chapters: step practice",
     "length_s": 240,
-    "tempo_bpm": 77
+    "tempo_bpm": null
    },
    {
     "id": "lesson_full",
     "use": "chapters: dance it to the music",
     "length_s": 240,
-    "tempo_bpm": 110
+    "tempo_bpm": null
    }
   ],
   "rules": [
@@ -799,6 +793,7 @@
   ]
  },
  "gaps": [
+  "tempo (bpm)",
   "licensed images (3 needed)",
   "licensed reference footage"
  ],
@@ -814,6 +809,6 @@
  "claims_verified": 7,
  "claims": 7,
  "polished": false,
- "input_fingerprint": "3d67a8fc20c73287900aea3abbc87ce73bf7a253f905b2e3f1c3323871ba0532",
+ "input_fingerprint": "bdfc7caf01c45f3789f8c6ca2a4ec6fdcd2a7c8b0f504087b3a1bd51d41cb812",
  "hero_checked": "pass"
 }

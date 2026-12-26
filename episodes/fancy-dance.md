@@ -92,10 +92,10 @@ NARRATION: Sources: 3 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the basic double step · 13 min
+## Chapter 1 · First steps — the first steps of Fancy dance · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the basic double step.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Fancy dance.
 NARRATION: Level: beginner. Difficulty of the dance overall: advanced.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
@@ -120,7 +120,6 @@ NEEDS: tempo, meter
 NARRATION: Step 1: Double step: Two steps on each foot in a rhythmic pattern
 NARRATION: Step 2: High kicks: Lifting the knees and feet rapidly to the beat
 NARRATION: Footwork from the sources: Based on the standard double step of grass dances, involving the ball of the foot on beat 1 and the whole foot on beat 2
-NARRATION: Drill: Ball-flat footwork on a slow drum beat
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -128,7 +127,6 @@ MUSIC: lesson_slow
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Spins: Rapid 360-degree rotations while maintaining the footwork
 NARRATION: Step 4: The Stop: Striking a frozen pose exactly on the final drum beat
-NARRATION: Drill: Maintaining posture while wearing bells
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 
@@ -136,7 +134,6 @@ MUSIC: lesson_slow
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Basic knee lifts in time with the drum
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -144,9 +141,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Missing the final beat (overstepping the stop) is a primary deduction in competition.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Focus on rhythmic arm movements and hand-held fan gestures while seated. · For children: Musical Statues: Dancers must freeze in a 'fancy' pose whenever the drum stops.
 MUSIC: silence
-OPTIONS: Seated or supported option: Focus on rhythmic arm movements and hand-held fan gestures while seated. · For children: Musical Statues: Dancers must freeze in a 'fancy' pose whenever the drum stops. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: .
@@ -156,17 +151,17 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the basic double step.
+NARRATION: You can now: the first steps of Fancy dance.
 NARRATION: Fancy dance is a primary competition category at contemporary powwows.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Incorporate speed and spins · 13 min
+## Chapter 2 · Building the dance — the building the dance of Fancy dance · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Incorporate speed and spins.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Fancy dance.
 NARRATION: Level: intermediate. Difficulty of the dance overall: advanced.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
@@ -190,7 +185,6 @@ NEEDS: tempo, meter
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Double step: Two steps on each foot in a rhythmic pattern
 NARRATION: Step 2: High kicks: Lifting the knees and feet rapidly to the beat
-NARRATION: Drill: Increasing the double step to a fast war beat
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -200,7 +194,6 @@ NARRATION: Step 3: Spins: Rapid 360-degree rotations while maintaining the footw
 NARRATION: Step 4: The Stop: Striking a frozen pose exactly on the final drum beat
 NARRATION: The Stop: Striking a pose with both feet on the ground or in a split exactly when the drum stops
 NARRATION: Crow Hop: A specific rhythmic hopping step matching the crow hop drum beat
-NARRATION: Drill: Executing a clean 360-degree spin without losing the beat
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -209,7 +202,6 @@ MUSIC: lesson_slow
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Practicing the 'stop' on a predictable 4-count
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -217,9 +209,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Missing the final beat (overstepping the stop) is a primary deduction in competition.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Focus on rhythmic arm movements and hand-held fan gestures while seated. · For children: Musical Statues: Dancers must freeze in a 'fancy' pose whenever the drum stops.
 MUSIC: silence
-OPTIONS: Seated or supported option: Focus on rhythmic arm movements and hand-held fan gestures while seated. · For children: Musical Statues: Dancers must freeze in a 'fancy' pose whenever the drum stops. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: .
@@ -229,17 +219,17 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Incorporate speed and spins.
+NARRATION: You can now: the building the dance of Fancy dance.
 NARRATION: Gus McDonald (Ponca) was the first World Champion; Elmer Sugar Brown added back flips in the 1940s; other pioneers include Chester Lefthand (Arapaho), Stephen Mopope (Kiowa), and Dennis Rough Face (Ponca).
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Competition-ready freestyle · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Fancy dance · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Competition-ready freestyle.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Fancy dance.
 NARRATION: Level: advanced. Difficulty of the dance overall: advanced.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
@@ -263,7 +253,6 @@ NEEDS: tempo, meter
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Spins: Rapid 360-degree rotations while maintaining the footwork
 NARRATION: Step 2: The Stop: Striking a frozen pose exactly on the final drum beat
-NARRATION: Drill: Reacting to 'confusion songs' with varying rhythms
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -271,7 +260,6 @@ MUSIC: lesson_slow
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: The Stop: Striking a pose with both feet on the ground or in a split exactly when the drum stops
 NARRATION: Crow Hop: A specific rhythmic hopping step matching the crow hop drum beat
-NARRATION: Drill: Integrating a split or mid-air pose into the final stop
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -280,7 +268,6 @@ MUSIC: lesson_slow
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Sustaining high-intensity movement for a full 3-minute song
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -288,9 +275,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Missing the final beat (overstepping the stop) is a primary deduction in competition.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Focus on rhythmic arm movements and hand-held fan gestures while seated. · For children: Musical Statues: Dancers must freeze in a 'fancy' pose whenever the drum stops.
 MUSIC: silence
-OPTIONS: Seated or supported option: Focus on rhythmic arm movements and hand-held fan gestures while seated. · For children: Musical Statues: Dancers must freeze in a 'fancy' pose whenever the drum stops. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: .
@@ -300,7 +285,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Competition-ready freestyle.
+NARRATION: You can now: the dancing it fully of Fancy dance.
 NARRATION: The dance is loosely based on the traditional war dance and the double-step of the grass dance.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

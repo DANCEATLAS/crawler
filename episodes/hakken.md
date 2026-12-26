@@ -92,11 +92,11 @@ NARRATION: Sources: 5 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master basic heel steps to bass drum · 13 min
+## Chapter 1 · First steps — the first steps of Hakken · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master basic heel steps to bass drum.
-NARRATION: Level: Beginner. Difficulty of the dance overall: Beginner to intermediate.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Hakken.
+NARRATION: Level: beginner. Difficulty of the dance overall: Beginner to intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -119,7 +119,6 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NARRATION: Step 1: Step quickly onto right heel
 NARRATION: Step 2: Step quickly onto left heel
 NARRATION: Footwork from the sources: Rapid heel steps landing on heels in quick succession, moving forward, backward, and laterally
-NARRATION: Drill: Step onto right heel on each bass drum beat
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -128,7 +127,6 @@ COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Repeat steps in succession matching bass drum
 NARRATION: Step 4: Add slight forward, backward, or lateral movement
-NARRATION: Drill: Step onto left heel on each bass drum beat
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
@@ -137,7 +135,6 @@ COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Alternate heels steadily at slow tempo
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -156,18 +153,18 @@ ON SCREEN: Track: lesson_full at 170 bpm
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master basic heel steps to bass drum.
+NARRATION: You can now: the first steps of Hakken.
 NARRATION: Hakken is a social dance within rave and hard dance communities, expressing energy and connection to the music.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Incorporate backstep and lateral movement · 13 min
+## Chapter 2 · Building the dance — the building the dance of Hakken · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Incorporate backstep and lateral movement.
-NARRATION: Level: Intermediate. Difficulty of the dance overall: Beginner to intermediate.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Hakken.
+NARRATION: Level: intermediate. Difficulty of the dance overall: Beginner to intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -188,7 +185,6 @@ MUSIC: lesson_slow (clicks only until the step lands)
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Incorporate optional backstep (advanced)
-NARRATION: Drill: Practice backstep on count 4
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -196,7 +192,6 @@ COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Backstep: A step backward incorporated into the rapid heel-driven sequence
-NARRATION: Drill: Add lateral heel steps
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -206,7 +201,6 @@ COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Combine forward, backward, and lateral steps fluidly
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -225,18 +219,18 @@ ON SCREEN: Track: lesson_full at 170 bpm
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Incorporate backstep and lateral movement.
+NARRATION: You can now: the building the dance of Hakken.
 NARRATION: Hoeppi Hakken is noted for influencing hakken by incorporating a backstep into the dance.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Freestyle with personalized style and rhythm variations · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Hakken · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Freestyle with personalized style and rhythm variations.
-NARRATION: Level: Advanced. Difficulty of the dance overall: Beginner to intermediate.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Hakken.
+NARRATION: Level: advanced. Difficulty of the dance overall: Beginner to intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -258,7 +252,6 @@ MUSIC: lesson_slow (clicks only until the step lands)
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Add slight forward, backward, or lateral movement
 NARRATION: Step 2: Incorporate optional backstep (advanced)
-NARRATION: Drill: Improvise footwork within hakken rhythm
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -266,7 +259,6 @@ COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Backstep: A step backward incorporated into the rapid heel-driven sequence
-NARRATION: Drill: Integrate freestyle elements from Italian variant
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -276,7 +268,6 @@ COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Experiment with arm and torso coordination
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -295,7 +286,7 @@ ON SCREEN: Track: lesson_full at 170 bpm
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Freestyle with personalized style and rhythm variations.
+NARRATION: You can now: the dancing it fully of Hakken.
 NARRATION: Hakken descends from European folk dance traditions involving foot stomping and tapping, adapted into the Dutch hardcore rave context.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

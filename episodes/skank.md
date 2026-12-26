@@ -94,11 +94,11 @@ NARRATION: Sources: 4 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the offbeat forward stance and alternating fist punch · 13 min
+## Chapter 1 · First steps — the first steps of Skank · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the offbeat forward stance and alternating fist punch.
-NARRATION: Level: Beginner. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Skank.
+NARRATION: Level: beginner. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -122,7 +122,6 @@ NEEDS: tempo
 NARRATION: Step 1: Lean forward at the hip
 NARRATION: Step 2: Lift left knee while extending right arm with bent elbow fist-punch
 NARRATION: Footwork from the sources: Running man motion of the legs alternating knee lifts to the beat; fast technical footwork in dnb x-stepping
-NARRATION: Drill: Practice forward hip lean while keeping weight centered
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -131,7 +130,6 @@ COUNTS: 1-2-3-4-5 · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Lift right knee while extending left arm with bent elbow fist-punch
 NARRATION: Step 4: Alternate knees and arm punches in a running-man rhythm on the offbeat
-NARRATION: Drill: Isolate bent-elbow fist punches left and right on offbeats
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4-5 · repetitions: 3
@@ -148,9 +146,7 @@ MUSIC: lesson_slow then lesson_full
 NARRATION: Avoid overt intentional aggression during arm strikes in mosh pits
 NARRATION: Teachers of this dance warn against: wearing casual clothes instead of appropriate attire
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Seated in a chair, lean slightly forward at the hip and perform alternating bent-elbow fist punches left and right while rhythmically lifting heels to the offbeat. · For children: 'Offbeat Freeze': Children perform running-man leg lifts and alternating punches to ska music, freezing instantly when the music pauses on an offbeat.
 MUSIC: silence
-OPTIONS: Seated or supported option: Seated in a chair, lean slightly forward at the hip and perform alternating bent-elbow fist punches left and right while rhythmically lifting heels to the offbeat. · For children: 'Offbeat Freeze': Children perform running-man leg lifts and alternating punches to ska music, freezing instantly when the music pauses on an offbeat. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4-5.
@@ -160,18 +156,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the offbeat forward stance and alternating fist punch.
+NARRATION: You can now: the first steps of Skank.
 NARRATION: The skank functions as a participatory release of collective emotion.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Combine running-man leg motion with alternating punches · 13 min
+## Chapter 2 · Building the dance — the building the dance of Skank · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Combine running-man leg motion with alternating punches.
-NARRATION: Level: Intermediate. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Skank.
+NARRATION: Level: intermediate. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -194,7 +190,6 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Lean forward at the hip
 NARRATION: Step 2: Lift left knee while extending right arm with bent elbow fist-punch
-NARRATION: Drill: Perform running-man knee lifts matching ska tempos
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -205,7 +200,6 @@ NARRATION: Step 3: Lift right knee while extending left arm with bent elbow fist
 NARRATION: Step 4: Alternate knees and arm punches in a running-man rhythm on the offbeat
 NARRATION: Ska-Step: Early Jamaican ska routine step executed in succession to fast horns and offbeats.
 NARRATION: Riding the Horse: Early Jamaican ska move performed in sequence in 1960s dancehalls.
-NARRATION: Drill: Coordinate left punch with right knee lift on offbeats
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -223,9 +217,7 @@ MUSIC: lesson_slow then lesson_full
 NARRATION: Avoid overt intentional aggression during arm strikes in mosh pits
 NARRATION: Teachers of this dance warn against: wearing casual clothes instead of appropriate attire
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Seated in a chair, lean slightly forward at the hip and perform alternating bent-elbow fist punches left and right while rhythmically lifting heels to the offbeat. · For children: 'Offbeat Freeze': Children perform running-man leg lifts and alternating punches to ska music, freezing instantly when the music pauses on an offbeat.
 MUSIC: silence
-OPTIONS: Seated or supported option: Seated in a chair, lean slightly forward at the hip and perform alternating bent-elbow fist punches left and right while rhythmically lifting heels to the offbeat. · For children: 'Offbeat Freeze': Children perform running-man leg lifts and alternating punches to ska music, freezing instantly when the music pauses on an offbeat. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4-5.
@@ -235,17 +227,17 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Combine running-man leg motion with alternating punches.
+NARRATION: You can now: the building the dance of Skank.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Execute genre variants (Stroll swaying and DnB X-stepping) · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Skank · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Execute genre variants (Stroll swaying and DnB X-stepping).
-NARRATION: Level: Advanced. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Skank.
+NARRATION: Level: advanced. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -268,7 +260,6 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Lift right knee while extending left arm with bent elbow fist-punch
 NARRATION: Step 2: Alternate knees and arm punches in a running-man rhythm on the offbeat
-NARRATION: Drill: Circular marching and side-to-side torso swaying for the Stroll
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -278,7 +269,6 @@ COUNTS: 1-2-3-4-5 · repetitions: 3
 NARRATION: Pulling the Rope: Early Jamaican ska routine step involving rhythmic arm-pulling actions.
 NARRATION: Stroll: Ska-punk style where dancers march in a circle around a pit while swaying side to side with arms bent.
 NARRATION: X-stepping / X-outing: Fast, technical drum-and-bass skanking performed after beat drops.
-NARRATION: Drill: Rapid technical footwork transitions following drum-and-bass beat drops
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -296,9 +286,7 @@ MUSIC: lesson_slow then lesson_full
 NARRATION: Avoid overt intentional aggression during arm strikes in mosh pits
 NARRATION: Teachers of this dance warn against: wearing casual clothes instead of appropriate attire
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Seated in a chair, lean slightly forward at the hip and perform alternating bent-elbow fist punches left and right while rhythmically lifting heels to the offbeat. · For children: 'Offbeat Freeze': Children perform running-man leg lifts and alternating punches to ska music, freezing instantly when the music pauses on an offbeat.
 MUSIC: silence
-OPTIONS: Seated or supported option: Seated in a chair, lean slightly forward at the hip and perform alternating bent-elbow fist punches left and right while rhythmically lifting heels to the offbeat. · For children: 'Offbeat Freeze': Children perform running-man leg lifts and alternating punches to ska music, freezing instantly when the music pauses on an offbeat. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4-5.
@@ -308,7 +296,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Execute genre variants (Stroll swaying and DnB X-stepping).
+NARRATION: You can now: the dancing it fully of Skank.
 NARRATION: Derived from Jamaican dancehall traditions, 1950s R&B backbeats, and early ska moves ('Ska-Step', 'Riding the Horse', 'Pulling the Rope').
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

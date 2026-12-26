@@ -87,11 +87,11 @@ NARRATION: Sources: 4 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the 4-step bachata timing and basic closed embrace posture · 13 min
+## Chapter 1 · First steps — the first steps of Bachatango · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the 4-step bachata timing and basic closed embrace posture.
-NARRATION: Level: Beginner. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Bachatango.
+NARRATION: Level: beginner. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -115,14 +115,12 @@ NEEDS: tempo
 NARRATION: Step 1: {'movement': 'Three steps in bachata rhythm followed by a tap with a pelvic movement (MCB)'}
 NARRATION: Step 2: {'movement': 'Execution of tango-influenced elements like ganchos, jetés, or leg wraps to conclude or modify figures'}
 NARRATION: Footwork from the sources: Three steps and a tap (step without weight with sole point of foot touching), interspersed with tango leg crosses, ganchos, and jetés
-NARRATION: Drill: Count 1-3, tap, 5-7, tap with weight transfers
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 5-6-7-8 and 1-2-3-4-5-6-7-8 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Drill: Practice closed hold with inner-thigh alignment
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 5-6-7-8 and 1-2-3-4-5-6-7-8 · repetitions: 3
@@ -140,9 +138,7 @@ MUSIC: lesson_slow then lesson_full
 NARRATION: avoid executing tango figures rigidly on top of bachata timing without dynamic adaptation
 NARRATION: Teachers of this dance warn against: sitting too far down into the dish
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform upper-body shoulder rolls and arm styling from a seated chair position while maintaining the 4/4 rhythm count. · For children: A rhythm-copying game where children match three steps and a freeze pose on the tap count.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform upper-body shoulder rolls and arm styling from a seated chair position while maintaining the 4/4 rhythm count. · For children: A rhythm-copying game where children match three steps and a freeze pose on the tap count. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 5-6-7-8 and 1-2-3-4-5-6-7-8.
@@ -152,18 +148,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the 4-step bachata timing and basic closed embrace posture.
+NARRATION: You can now: the first steps of Bachatango.
 NARRATION: Les deux genres partagent des thèmes de Tardo-Romanticismo évoquant la passion, la nostalgie, l'amour abandonné ou irréalisable, issus du Bolero latino-américain des Caraïbes.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Incorporate upper body waves and basic turns · 13 min
+## Chapter 2 · Building the dance — the building the dance of Bachatango · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Incorporate upper body waves and basic turns.
-NARRATION: Level: Intermediate. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Bachatango.
+NARRATION: Level: intermediate. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -186,7 +182,6 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: {'movement': 'Three steps in bachata rhythm followed by a tap with a pelvic movement (MCB)'}
 NARRATION: Step 2: {'movement': 'Execution of tango-influenced elements like ganchos, jetés, or leg wraps to conclude or modify figures'}
-NARRATION: Drill: Shoulder rolls and hip movements on the tap
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -195,7 +190,6 @@ COUNTS: 5-6-7-8 and 1-2-3-4-5-6-7-8 · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Gancho: Leg hook wrap incorporating tango technique into the bachata framework
 NARRATION: Cabral: Basic bachata figure executed within the fusion style
-NARRATION: Drill: Execute cabral and catalina figures smoothly
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -213,9 +207,7 @@ MUSIC: lesson_slow then lesson_full
 NARRATION: avoid executing tango figures rigidly on top of bachata timing without dynamic adaptation
 NARRATION: Teachers of this dance warn against: sitting too far down into the dish
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform upper-body shoulder rolls and arm styling from a seated chair position while maintaining the 4/4 rhythm count. · For children: A rhythm-copying game where children match three steps and a freeze pose on the tap count.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform upper-body shoulder rolls and arm styling from a seated chair position while maintaining the 4/4 rhythm count. · For children: A rhythm-copying game where children match three steps and a freeze pose on the tap count. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 5-6-7-8 and 1-2-3-4-5-6-7-8.
@@ -225,18 +217,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Incorporate upper body waves and basic turns.
+NARRATION: You can now: the building the dance of Bachatango.
 NARRATION: Fabio Tagliapietra and Matilde Patti, Maestri di Ballo from the Associazione Nazionale Maestri di Ballo, authored analytical articles regarding the future of BachaTango.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Integrate tango ornaments without breaking the flow · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Bachatango · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Integrate tango ornaments without breaking the flow.
-NARRATION: Level: Advanced. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Bachatango.
+NARRATION: Level: advanced. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -259,7 +251,6 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: {'movement': 'Three steps in bachata rhythm followed by a tap with a pelvic movement (MCB)'}
 NARRATION: Step 2: {'movement': 'Execution of tango-influenced elements like ganchos, jetés, or leg wraps to conclude or modify figures'}
-NARRATION: Drill: Transition cleanly into a gancho during the pause counts
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -269,7 +260,6 @@ COUNTS: 5-6-7-8 and 1-2-3-4-5-6-7-8 · repetitions: 3
 NARRATION: Catalina: Basic turning and partnering figure adapted from bachata
 NARRATION: Sentada: Tango-derived sitting or lowered posture movement
 NARRATION: Voleo: A sweeping or flinging action of the leg derived from tango
-NARRATION: Drill: Perform dynamic speed changes and long pauses
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -287,9 +277,7 @@ MUSIC: lesson_slow then lesson_full
 NARRATION: avoid executing tango figures rigidly on top of bachata timing without dynamic adaptation
 NARRATION: Teachers of this dance warn against: sitting too far down into the dish
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform upper-body shoulder rolls and arm styling from a seated chair position while maintaining the 4/4 rhythm count. · For children: A rhythm-copying game where children match three steps and a freeze pose on the tap count.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform upper-body shoulder rolls and arm styling from a seated chair position while maintaining the 4/4 rhythm count. · For children: A rhythm-copying game where children match three steps and a freeze pose on the tap count. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 5-6-7-8 and 1-2-3-4-5-6-7-8.
@@ -299,7 +287,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Integrate tango ornaments without breaking the flow.
+NARRATION: You can now: the dancing it fully of Bachatango.
 NARRATION: Derived from the fusion of Dominican bachata and Argentine tango, sharing historical roots in the Latin American bolero.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

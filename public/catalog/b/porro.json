@@ -26,7 +26,7 @@
   ],
   "rhythm": "2/2 (compás partido)",
   "meter": "2/2",
-  "tempo": "90-120",
+  "tempo": "not described in sources",
   "counted_steps_from_lessons": [
    {
     "name": "Balanceo",
@@ -130,10 +130,9 @@
  },
  "next": {
   "entry": {
-   "score": 70,
+   "score": 65,
    "because": [
     "its profile says of its difficulty: beginner",
-    "its music can be as slow as 90 beats a minute",
     "a lesson was found",
     "its steps are on record with counts",
     "its page holds everything on the starting line"
@@ -170,21 +169,21 @@
     ]
    },
    {
+    "slug": "mexican-cumbia",
+    "name": "Mexican cumbia",
+    "ready": true,
+    "why": [
+     "listed as related on its page"
+    ]
+   },
+   {
     "slug": "cumbia-colombia",
     "name": "Cumbia (Colombia)",
     "ready": true,
     "why": [
      "same country",
      "same family of dances",
-     "tempos that overlap"
-    ]
-   },
-   {
-    "slug": "mexican-cumbia",
-    "name": "Mexican cumbia",
-    "ready": true,
-    "why": [
-     "listed as related on its page"
+     "both danced in a pair"
     ]
    }
   ]
@@ -192,8 +191,8 @@
  "care": {
   "taught": true,
   "where_it_belongs": "Porro is a 'fiestero' (festive) rhythm used for celebrations, political events, and public holidays. It serves as a marker of regional identity for the departments of Córdoba, Sucre, and Bolívar. The music often features a responsorial dialogue between instrum",
-  "seated_version": "Perform the 2/2 pulse using heel taps and knee bounces; use arms to mimic the 'dialogue' of the clarinets.",
-  "seated_version_is": "proposed by the writer of the profile from the dance's description; no teacher's lesson and no published source stands behind it; not to be offered as advice"
+  "seated_version": null,
+  "seated_version_is": "none is held: no lesson made for seated dancers was looked for yet, and what the writer of a profile proposed by itself is carried for no dance"
  },
  "held": {
   "film": {
@@ -281,15 +280,6 @@
      "core.counted_steps_from_lessons"
     ]
    },
-   "tempo": {
-    "grade": "one",
-    "kinds": [
-     "words"
-    ],
-    "grades": [
-     "core.tempo"
-    ]
-   },
    "instruments": {
     "grade": "one",
     "kinds": [
@@ -320,9 +310,9 @@
    "otherwise": 0,
    "read": 0,
    "not_compared": 2,
-   "one": 10
+   "one": 9
   }
  },
  "more": "d/porro.json",
- "updated": "2026-12-21"
+ "updated": "2026-12-26"
 }

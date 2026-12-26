@@ -2,7 +2,7 @@
  "slug": "sarabande-spain",
  "name": "Sarabande",
  "pack_version": "e2",
- "built_at": "2026-12-26T03:48:19Z",
+ "built_at": "2026-12-26T07:57:21Z",
  "researched_at": "2026-12-16T20:27:10Z",
  "qc_score": 9.85,
  "status": "draft",
@@ -126,7 +126,7 @@
      "Early zarabandas were sung compositions accompanied by baroque guitar, castanets, and percussion instruments such as drums.",
      "The lyrics focused on picaresque, satirical, or erotic themes.",
      "Listen for the Baroque guitar, Castanets, Harpsichord, Lute.",
-     "The pulse is 3/4 or 3/2 at about 65 beats a minute.",
+     "The pulse is 3/4 or 3/2.",
      "A grave, stately triple-metre piece marked by a sustained second beat, rich binary phrasing, harmonic depth, and serious, elegant melodic contour."
     ],
     "on_screen": [
@@ -134,7 +134,10 @@
      "Listen later: Keyboard Suite in D minor HWV 437: Sarabande — George Frideric Handel; Suite for Solo Cello No. 5 in C minor BWV 1011: Sarabande — Johann Sebastian Bach; Peer Gynt Suites no. 1 and no. 2 – Holberg Suite op. 40 – Hochzeitstag auf Troldhaugen — Edvard Grieg (1990)",
      "Waveform or rhythm-pattern graphic: Crotchet - Dotted Crotchet - Quaver (emphasis/prolongation on beat 2)"
     ],
-    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original"
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "tempo"
+    ]
    },
    {
     "code": "costume",
@@ -220,16 +223,16 @@
   {
    "chapter": 1,
    "title": "First steps",
-   "goal": "Master the 3/4 pulse with sustained second-beat weight transfer.",
-   "level": "Beginner",
+   "goal": "the first steps of Sarabande",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 1 — First steps. Today: Master the 3/4 pulse with sustained second-beat weight transfer..",
-      "Level: Beginner. Difficulty of the dance overall: intermediate."
+      "Chapter 1 — First steps. Today: the first steps of Sarabande.",
+      "Level: beginner. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -261,9 +264,12 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 45 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
@@ -272,8 +278,7 @@
      "narration": [
       "Step 1: Step forward on beat 1 with a smooth, controlled knee bend (plié).",
       "Step 2: Glide the trailing foot forward onto beat 2, holding and lengthening posture over the sustained second beat.",
-      "Footwork from the sources: Gliding steps (pas glissés) without heavy stamping, weight extended across the second beat.",
-      "Drill: Count 1-2-3 with step on 1, pause/glide on 2, step on 3."
+      "Footwork from the sources: Gliding steps (pas glissés) without heavy stamping, weight extended across the second beat."
      ],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); three repetitions",
@@ -289,8 +294,7 @@
      "duration_s": 150,
      "narration": [
       "Step 3: Transfer weight smoothly onto beat 3 without an exaggerated push.",
-      "Step 4: Execute gentle body turn or directional change at the cadence.",
-      "Drill: Practice simple forward line walks in triple metre."
+      "Step 4: Execute gentle body turn or directional change at the cadence."
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo"
@@ -322,14 +326,10 @@
       "Avoid quick jerky movements, unmanaged foot impacts, or rushing the second beat."
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Perform arm flourishes and triple-count leg taps while seated in a supportive chair. · For children: Play 'Statue Beat' where children glide on counts 1-2 and freeze on count 3."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Perform arm flourishes and triple-count leg taps while seated in a supportive chair.",
-      "For children: Play 'Statue Beat' where children glide on counts 1-2 and freeze on count 3."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -342,7 +342,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 65 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -351,7 +351,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Master the 3/4 pulse with sustained second-beat weight transfer..",
+      "You can now: the first steps of Sarabande.",
       "Originally a festive popular dance associated with social gatherings, street celebrations, and public theater entertainments, the zarabanda carried strong associations of humor, bodily expression, and passion.",
       "Next: Chapter 2."
      ],
@@ -366,16 +366,16 @@
   {
    "chapter": 2,
    "title": "Building the dance",
-   "goal": "Execute historical pas glissé with upright baroque carriage.",
-   "level": "Intermediate",
+   "goal": "the building the dance of Sarabande",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 2 — Building the dance. Today: Execute historical pas glissé with upright baroque carriage..",
-      "Level: Intermediate. Difficulty of the dance overall: intermediate."
+      "Chapter 2 — Building the dance. Today: the building the dance of Sarabande.",
+      "Level: intermediate. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -407,9 +407,12 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 45 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
@@ -417,8 +420,7 @@
      "duration_s": 150,
      "narration": [
       "Step 1: Step forward on beat 1 with a smooth, controlled knee bend (plié).",
-      "Step 2: Glide the trailing foot forward onto beat 2, holding and lengthening posture over the sustained second beat.",
-      "Drill: Combine knee plié on 1 with smooth glide on 2."
+      "Step 2: Glide the trailing foot forward onto beat 2, holding and lengthening posture over the sustained second beat."
      ],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); three repetitions",
@@ -435,8 +437,7 @@
      "narration": [
       "Step 3: Transfer weight smoothly onto beat 3 without an exaggerated push.",
       "Step 4: Execute gentle body turn or directional change at the cadence.",
-      "Pas glissé: A smooth gliding step moving weight across beats 1 and 2.",
-      "Drill: Add rounded arm carriage during linear partner walks."
+      "Pas glissé: A smooth gliding step moving weight across beats 1 and 2."
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo",
@@ -469,14 +470,10 @@
       "Avoid quick jerky movements, unmanaged foot impacts, or rushing the second beat."
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Perform arm flourishes and triple-count leg taps while seated in a supportive chair. · For children: Play 'Statue Beat' where children glide on counts 1-2 and freeze on count 3."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Perform arm flourishes and triple-count leg taps while seated in a supportive chair.",
-      "For children: Play 'Statue Beat' where children glide on counts 1-2 and freeze on count 3."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -489,7 +486,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 65 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -498,7 +495,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Execute historical pas glissé with upright baroque carriage..",
+      "You can now: the building the dance of Sarabande.",
       "Historical figures associated with the sarabande include the Spanish Jesuit priest Juan de Mariana, who criticized it in 1609, and Cardinal Richelieu, who famously danced a sarabande before Anne of Austria.",
       "Next: Chapter 3."
      ],
@@ -554,9 +551,12 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 45 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
@@ -612,14 +612,10 @@
       "Avoid quick jerky movements, unmanaged foot impacts, or rushing the second beat."
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Perform arm flourishes and triple-count leg taps while seated in a supportive chair. · For children: Play 'Statue Beat' where children glide on counts 1-2 and freeze on count 3."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Perform arm flourishes and triple-count leg taps while seated in a supportive chair.",
-      "For children: Play 'Statue Beat' where children glide on counts 1-2 and freeze on count 3."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -632,7 +628,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 65 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -658,7 +654,7 @@
   "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
   "rights_status": "not_assessed",
   "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
-  "tempo_bpm": 65,
+  "tempo_bpm": null,
   "meter": "3/4 or 3/2",
   "rhythm_pattern": "Crotchet - Dotted Crotchet - Quaver (emphasis/prolongation on beat 2)",
   "instruments": [
@@ -684,7 +680,7 @@
    "Suite for Solo Cello No. 5 in C minor BWV 1011: Sarabande — Johann Sebastian Bach",
    "Peer Gynt Suites no. 1 and no. 2 – Holberg Suite op. 40 – Hochzeitstag auf Troldhaugen — Edvard Grieg (1990)"
   ],
-  "prompt": "Original instrumental composition in the musical world of Sarabande (Spain). Meter 3/4 or 3/2. Tempo about 65 bpm. Rhythm pattern: Crotchet - Dotted Crotchet - Quaver (emphasis/prolongation on beat 2). Instruments: Baroque guitar, Castanets, Harpsichord, Lute, Violin, Violoncello. Vocal style: Picaresque or satirical singing in early Spanish form; purely instrumental in mature baroque suite. Form: Binary form (A-B) with repeats. Mood: Solemn, Grave, Noble, Melancholy, Majestic. It should sound like this: A grave, stately triple-metre piece marked by a sustained second beat, rich binary phrasing, harmonic depth, and serious, elegant melodic contour. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "prompt": "Original instrumental composition in the musical world of Sarabande (Spain). Meter 3/4 or 3/2. Rhythm pattern: Crotchet - Dotted Crotchet - Quaver (emphasis/prolongation on beat 2). Instruments: Baroque guitar, Castanets, Harpsichord, Lute, Violin, Violoncello. Vocal style: Picaresque or satirical singing in early Spanish form; purely instrumental in mature baroque suite. Form: Binary form (A-B) with repeats. Mood: Solemn, Grave, Noble, Melancholy, Majestic. It should sound like this: A grave, stately triple-metre piece marked by a sustained second beat, rich binary phrasing, harmonic depth, and serious, elegant melodic contour. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
   "tracks": [
    {
     "id": "theme",
@@ -700,13 +696,13 @@
     "id": "lesson_slow",
     "use": "chapters: step practice",
     "length_s": 240,
-    "tempo_bpm": 45
+    "tempo_bpm": null
    },
    {
     "id": "lesson_full",
     "use": "chapters: dance it to the music",
     "length_s": 240,
-    "tempo_bpm": 65
+    "tempo_bpm": null
    }
   ],
   "rules": [
@@ -783,6 +779,7 @@
   "steps_as_taught": []
  },
  "gaps": [
+  "tempo (bpm)",
   "the hero video's vision check",
   "licensed images (3 needed)"
  ],
@@ -800,6 +797,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "92bb1bae6466d8e5c0bce6f7777cbcaff47aa0af6fb40943f50f4ad06ecdf34f",
+ "input_fingerprint": "670e2a03d006a353f3aaa7eeb556606568a60a480cc1f0fccb426d5c306004bf",
  "hero_checked": "fail"
 }

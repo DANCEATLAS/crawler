@@ -88,11 +88,11 @@ NARRATION: Sources: 8 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the 6-count rhythm · 13 min
+## Chapter 1 · First steps — the first steps of redowa · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the 6-count rhythm.
-NARRATION: Level: Beginner. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 1 — First steps. Today: the first steps of redowa.
+NARRATION: Level: beginner. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -114,7 +114,6 @@ NEEDS: tempo
 NARRATION: Step 1: Small leap step on count 1
 NARRATION: Step 2: Long gliding step on count 2
 NARRATION: Footwork from the sources: Six-count pattern consisting of long glides and small leaps.
-NARRATION: Drill: Count 1-6 in 3/4 time
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -123,7 +122,6 @@ COUNTS: 1-2-1-2-3-1 · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Small leap step on count 3
 NARRATION: Step 4: Small leap step on count 4
-NARRATION: Drill: Practice small leaps in place
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-2-1-2-3-1 · repetitions: 3
@@ -132,7 +130,6 @@ COUNTS: 1-2-1-2-3-1 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Practice long glides
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -140,9 +137,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid scrambling or losing the 6-count rhythm.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the 6-count rhythm with feet and arms while seated. · For children: A follow-the-leader game using the 6-count rhythm.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the 6-count rhythm with feet and arms while seated. · For children: A follow-the-leader game using the 6-count rhythm. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-1-2-3-1.
@@ -152,7 +147,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the 6-count rhythm.
+NARRATION: You can now: the first steps of redowa.
 NARRATION: Originally a social ballroom dance for the 19th-century elite, it transitioned into a folk dance in Mexico, where it is now performed at festivals and by traditional dance groups.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
@@ -207,9 +202,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid scrambling or losing the 6-count rhythm.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the 6-count rhythm with feet and arms while seated. · For children: A follow-the-leader game using the 6-count rhythm.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the 6-count rhythm with feet and arms while seated. · For children: A follow-the-leader game using the 6-count rhythm. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-1-2-3-1.
@@ -274,9 +267,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid scrambling or losing the 6-count rhythm.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the 6-count rhythm with feet and arms while seated. · For children: A follow-the-leader game using the 6-count rhythm.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the 6-count rhythm with feet and arms while seated. · For children: A follow-the-leader game using the 6-count rhythm. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-1-2-3-1.

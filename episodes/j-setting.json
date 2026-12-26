@@ -2,7 +2,7 @@
  "slug": "j-setting",
  "name": "J-Setting",
  "pack_version": "e2",
- "built_at": "2026-12-26T03:48:17Z",
+ "built_at": "2026-12-26T07:57:20Z",
  "researched_at": "2026-11-20T18:45:17Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -122,7 +122,7 @@
     "narration": [
      "The primary musical accompaniment is the Jackson State University marching band, known as the 'Sonic Boom of the South.' Early performances featured funk tracks like James Brown's 'Make it Funky' and 'Hot Pants.' The music is characterized by heavy brass and percussion typical of HBCU marching bands.",
      "Listen for the Trumpet, Trombone, Tuba, Snare Drum.",
-     "The pulse is 4/4 at about 100 beats a minute.",
+     "The pulse is 4/4.",
      "The sound is dominated by the 'Sonic Boom'—a massive, brass-heavy marching band sound with a thunderous percussion section that provides a constant, driving pulse for the dancers."
     ],
     "on_screen": [
@@ -130,7 +130,10 @@
      "Listen later: Make it Funky — James Brown; Hot Pants — James Brown",
      "Waveform or rhythm-pattern graphic: Heavy emphasis on the downbeat with syncopated brass stabs."
     ],
-    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original"
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "tempo"
+    ]
    },
    {
     "code": "costume",
@@ -213,16 +216,16 @@
   {
    "chapter": 1,
    "title": "First steps",
-   "goal": "Master the J-Sette Walk and posture.",
-   "level": "The Foundation",
+   "goal": "the first steps of J-Setting",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 1 — First steps. Today: Master the J-Sette Walk and posture..",
-      "Level: The Foundation. Difficulty of the dance overall: advanced."
+      "Chapter 1 — First steps. Today: the first steps of J-Setting.",
+      "Level: beginner. Difficulty of the dance overall: advanced."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -254,9 +257,12 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 70 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
@@ -265,8 +271,7 @@
      "narration": [
       "Step 1: J-Sette Walk: A stylized marching step used for transitions.",
       "Step 2: Salt and Pepper: High-knee lift bringing the foot to the height of the opposite knee.",
-      "Footwork from the sources: High-stepping marching; the 'Salt and Pepper' requires lifting the bent knee until the foot is level with the standing knee.",
-      "Drill: High-posture marching in place."
+      "Footwork from the sources: High-stepping marching; the 'Salt and Pepper' requires lifting the bent knee until the foot is level with the standing knee."
      ],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); three repetitions",
@@ -282,8 +287,7 @@
      "duration_s": 150,
      "narration": [
       "Step 3: Bucking: Explosive pelvic and torso thrusts synchronized with arm movements.",
-      "Step 4: The Strut: A confident, rhythmic walk with emphasized hip movement.",
-      "Drill: The 'Salt and Pepper' knee lift (8 counts)."
+      "Step 4: The Strut: A confident, rhythmic walk with emphasized hip movement."
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo"
@@ -299,8 +303,7 @@
      "narration": [
       "Step A, then Step B, without stopping. Slow first.",
       "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: Maintaining the 'Tall & Tough' alignment."
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
      ],
      "on_screen": [
       "Split screen: front view / back view",
@@ -316,14 +319,10 @@
       "Avoid soft or fluid movements; J-Setting requires extreme sharpness and 'snap' in every transition."
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Perform arm thrusts and 'Salt and Pepper' knee lifts while seated in a sturdy chair. · For children: A 'Follow the Leader' game where the 'Captain' creates a 4-count move for the line."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Perform arm thrusts and 'Salt and Pepper' knee lifts while seated in a sturdy chair.",
-      "For children: A 'Follow the Leader' game where the 'Captain' creates a 4-count move for the line."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -336,7 +335,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 100 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -345,7 +344,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Master the J-Sette Walk and posture..",
+      "You can now: the first steps of J-Setting.",
       "J-Setting is performed during university football games, homecomings, and parades.",
       "Next: Chapter 2."
      ],
@@ -360,16 +359,16 @@
   {
    "chapter": 2,
    "title": "Building the dance",
-   "goal": "Execute a basic buck.",
-   "level": "The Power",
+   "goal": "the building the dance of J-Setting",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 2 — Building the dance. Today: Execute a basic buck..",
-      "Level: The Power. Difficulty of the dance overall: advanced."
+      "Chapter 2 — Building the dance. Today: the building the dance of J-Setting.",
+      "Level: intermediate. Difficulty of the dance overall: advanced."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -401,17 +400,19 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 70 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
      "narration": [
-      "Step 1: Tip Toe: A specialized marching technique performed on the balls of the feet.",
-      "Drill: Core engagement exercises."
+      "Step 1: Tip Toe: A specialized marching technique performed on the balls of the feet."
      ],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); three repetitions",
@@ -427,8 +428,7 @@
      "duration_s": 150,
      "narration": [
       "Bucking: Powerful body and arm thrusts derived from traditional African dance.",
-      "Salt and Pepper: A prance step featuring high-knee lifts where the foot reaches the opposite knee.",
-      "Drill: Isolated pelvic thrusts to a 4/4 beat."
+      "Salt and Pepper: A prance step featuring high-knee lifts where the foot reaches the opposite knee."
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo",
@@ -445,8 +445,7 @@
      "narration": [
       "Step A, then Step B, without stopping. Slow first.",
       "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: Combining arm snaps with the torso buck."
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
      ],
      "on_screen": [
       "Split screen: front view / back view",
@@ -462,14 +461,10 @@
       "Avoid soft or fluid movements; J-Setting requires extreme sharpness and 'snap' in every transition."
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Perform arm thrusts and 'Salt and Pepper' knee lifts while seated in a sturdy chair. · For children: A 'Follow the Leader' game where the 'Captain' creates a 4-count move for the line."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Perform arm thrusts and 'Salt and Pepper' knee lifts while seated in a sturdy chair.",
-      "For children: A 'Follow the Leader' game where the 'Captain' creates a 4-count move for the line."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -482,7 +477,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 100 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -491,7 +486,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Execute a basic buck..",
+      "You can now: the building the dance of J-Setting.",
       "Key figures include Shirley Middleton (founder), Hollis Pippins (choreographer and drum major), Narah Oatis (long-time sponsor), and Frank Gatson (choreographer who introduced the style to Beyoncé).",
       "Next: Chapter 3."
      ],
@@ -506,16 +501,16 @@
   {
    "chapter": 3,
    "title": "Dancing it fully",
-   "goal": "Lead-and-follow synchronization.",
-   "level": "The Line",
+   "goal": "the dancing it fully of J-Setting",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 3 — Dancing it fully. Today: Lead-and-follow synchronization..",
-      "Level: The Line. Difficulty of the dance overall: advanced."
+      "Chapter 3 — Dancing it fully. Today: the dancing it fully of J-Setting.",
+      "Level: advanced. Difficulty of the dance overall: advanced."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -547,9 +542,12 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 70 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
@@ -557,8 +555,7 @@
      "duration_s": 150,
      "narration": [
       "Step 1: The Strut: A confident, rhythmic walk with emphasized hip movement.",
-      "Step 2: Tip Toe: A specialized marching technique performed on the balls of the feet.",
-      "Drill: Mirroring a captain's 4-count sequence."
+      "Step 2: Tip Toe: A specialized marching technique performed on the balls of the feet."
      ],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); three repetitions",
@@ -574,8 +571,7 @@
      "duration_s": 150,
      "narration": [
       "Bucking: Powerful body and arm thrusts derived from traditional African dance.",
-      "Salt and Pepper: A prance step featuring high-knee lifts where the foot reaches the opposite knee.",
-      "Drill: Rapid formation changes (marching to rows)."
+      "Salt and Pepper: A prance step featuring high-knee lifts where the foot reaches the opposite knee."
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo",
@@ -592,8 +588,7 @@
      "narration": [
       "Step A, then Step B, without stopping. Slow first.",
       "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: Full routine execution at 100 BPM."
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
      ],
      "on_screen": [
       "Split screen: front view / back view",
@@ -609,14 +604,10 @@
       "Avoid soft or fluid movements; J-Setting requires extreme sharpness and 'snap' in every transition."
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Perform arm thrusts and 'Salt and Pepper' knee lifts while seated in a sturdy chair. · For children: A 'Follow the Leader' game where the 'Captain' creates a 4-count move for the line."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Perform arm thrusts and 'Salt and Pepper' knee lifts while seated in a sturdy chair.",
-      "For children: A 'Follow the Leader' game where the 'Captain' creates a 4-count move for the line."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -629,7 +620,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 100 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -638,7 +629,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Lead-and-follow synchronization..",
+      "You can now: the dancing it fully of J-Setting.",
       "J-Setting is a descendant of African American majorette traditions and traditional African dance movements.",
       "You know the dance. Go and dance it with people."
      ],
@@ -655,7 +646,7 @@
   "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
   "rights_status": "not_assessed",
   "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
-  "tempo_bpm": 100,
+  "tempo_bpm": null,
   "meter": "4/4",
   "rhythm_pattern": "Heavy emphasis on the downbeat with syncopated brass stabs.",
   "instruments": [
@@ -679,7 +670,7 @@
    "Make it Funky — James Brown",
    "Hot Pants — James Brown"
   ],
-  "prompt": "Original instrumental composition in the musical world of J-Setting (United States). Meter 4/4. Tempo about 100 bpm. Rhythm pattern: Heavy emphasis on the downbeat with syncopated brass stabs.. Instruments: Trumpet, Trombone, Tuba, Snare Drum, Bass Drum, Cymbals. Vocal style: Often accompanied by rhythmic chants or shouts from the dancers.. Form: AABB or verse-chorus arrangements of popular funk, R&B, or hip-hop songs.. Mood: Powerful, Aggressive, Celebratory, Rhythmic. It should sound like this: The sound is dominated by the 'Sonic Boom'—a massive, brass-heavy marching band sound with a thunderous percussion section that provides a constant, driving pulse for the dancers. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "prompt": "Original instrumental composition in the musical world of J-Setting (United States). Meter 4/4. Rhythm pattern: Heavy emphasis on the downbeat with syncopated brass stabs.. Instruments: Trumpet, Trombone, Tuba, Snare Drum, Bass Drum, Cymbals. Vocal style: Often accompanied by rhythmic chants or shouts from the dancers.. Form: AABB or verse-chorus arrangements of popular funk, R&B, or hip-hop songs.. Mood: Powerful, Aggressive, Celebratory, Rhythmic. It should sound like this: The sound is dominated by the 'Sonic Boom'—a massive, brass-heavy marching band sound with a thunderous percussion section that provides a constant, driving pulse for the dancers. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
   "tracks": [
    {
     "id": "theme",
@@ -695,13 +686,13 @@
     "id": "lesson_slow",
     "use": "chapters: step practice",
     "length_s": 240,
-    "tempo_bpm": 70
+    "tempo_bpm": null
    },
    {
     "id": "lesson_full",
     "use": "chapters: dance it to the music",
     "length_s": 240,
-    "tempo_bpm": 100
+    "tempo_bpm": null
    }
   ],
   "rules": [
@@ -780,6 +771,7 @@
   "steps_as_taught": []
  },
  "gaps": [
+  "tempo (bpm)",
   "a verified recording to listen to",
   "licensed images (3 needed)",
   "licensed reference footage"
@@ -791,6 +783,6 @@
  "claims_verified": 7,
  "claims": 7,
  "polished": false,
- "input_fingerprint": "0287ba78911b2a0b64beea91e953634c0081591f8b00b35862ed07e07cb36498",
+ "input_fingerprint": "6218f3269d3d1239142ac39cebdaef109d52f068bab4b5d1b19df053238d13b9",
  "hero_checked": "pass"
 }

@@ -183,7 +183,7 @@
    "level_notes": "Beginners must first learn to identify the '1' in the music to intentionally avoid stepping on it."
   },
   "music_profile": {
-   "tempo_bpm": "80",
+   "tempo_bpm": "not described in sources",
    "meter": "4/4",
    "rhythm_pattern": "Clave (3-2 or 2-3) with syncopated bass (tumbao)",
    "instruments": [
@@ -303,42 +303,14 @@
     "The Contratiempo Secret: A dance master demonstrates why the 'pause on 1' is the soul of the dance.",
     "Global Echoes: How Son became Salsa in New York and Rumba in the Congo."
    ],
-   "lesson_ladder": [
-    {
-     "level": "1",
-     "goal": "Finding the Clave",
-     "drills": [
-      "Clapping the 3-2 clave rhythm",
-      "Walking to the beat while identifying the '1'",
-      "The 'Freeze on 1' drill"
-     ]
-    },
-    {
-     "level": "2",
-     "goal": "The Basic Step",
-     "drills": [
-      "Stepping on 2-3-4 in place",
-      "Side-to-side basic on 2-3-4",
-      "Maintaining the frame with a partner"
-     ]
-    },
-    {
-     "level": "3",
-     "goal": "Cuban Motion",
-     "drills": [
-      "Isolating hip movement during the 2-3-4 steps",
-      "Subtle torso leads in closed position",
-      "Transitioning from the 'Largo' to the 'Montuno' energy"
-     ]
-    }
-   ],
+   "lesson_ladder": [],
    "visual_motifs": [
     "The double-strings of the tres guitar",
     "Hands striking a bongo",
     "Cigar smoke in a dimly lit Havana dance hall",
     "The rhythmic clicking of wooden claves"
    ],
-   "instructor_persona": "An elder 'sonero' from Santiago de Cuba, dressed in a crisp guayabera, emphasizing soul over speed.",
+   "instructor_persona": "",
    "music_cue": "A slow build-up of 'Son de la Loma' by Trío Matamoros."
   },
   "connections": [
@@ -360,27 +332,7 @@
   ],
   "tradition_status": "living",
   "adaptations": {
-   "seniors": {
-    "seated_version": "Perform the 2-3-4 foot taps while seated, focusing on the rhythmic 'pause' on 1.",
-    "standing_version": "Small, grounded steps with a hand on a chair for balance; focus on the 2-3-4 rhythm without hip rotation.",
-    "tempo_and_range": "Use slower 'Bolero-son' tracks; keep steps within a 12-inch radius.",
-    "counts": "2, 3, 4 (Pause 1)",
-    "avoid": [
-     "Intertwining legs",
-     "Fast turns",
-     "Deep knee bends"
-    ]
-   },
-   "children": {
-    "game_version": "The 'Clave Clap' game: children must freeze like statues whenever the '1' beat occurs.",
-    "duration_minutes": "15",
-    "counts": "Wait, Step, Step, Step",
-    "avoid": [
-     "Close partner contact (use open hand holds)",
-     "Complex syncopation",
-     "Long historical lectures"
-    ]
-   },
+   "withheld": "not written: nothing in the sources teaches it",
    "derived": true
   },
   "confidence": 1.0,
@@ -495,5 +447,10 @@
  "unesco_ref": null,
  "unesco_related": null,
  "coords": null,
- "llm_calls": 71
+ "llm_calls": 71,
+ "tempo_check": {
+  "on": "2026-12-26",
+  "stands_in_the_sources": false,
+  "was": "80"
+ }
 }

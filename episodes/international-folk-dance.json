@@ -2,7 +2,7 @@
  "slug": "international-folk-dance",
  "name": "international folk dance",
  "pack_version": "e2",
- "built_at": "2026-12-26T03:48:17Z",
+ "built_at": "2026-12-26T07:57:20Z",
  "researched_at": "2026-11-24T20:56:02Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -125,7 +125,7 @@
      "Music is as diverse as the dance repertoire, featuring Balkan brass, Middle Eastern percussion, Scandinavian fiddles, and Israeli accordion music.",
      "Historically, live music was common, such as the accordion players at Detroit JCC groups, but modern clubs often use recorded playlists.",
      "Listen for the Accordion, Fiddle, Clarinet, Gaida.",
-     "The pulse is Variable at about 110 beats a minute.",
+     "The pulse is Variable.",
      "A shifting soundscape that moves between the bright, accordion-heavy sounds of Israeli dance, the complex odd-metered brass and woodwinds of the Balkans, and the driving fiddle tunes of Northern Europe."
     ],
     "on_screen": [
@@ -133,7 +133,10 @@
      "Listen later: Live performances — Orkestar Bez Ime",
      "Waveform or rhythm-pattern graphic: Varies from steady polkas to additive Balkan rhythms."
     ],
-    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original"
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "tempo"
+    ]
    },
    {
     "code": "costume",
@@ -219,16 +222,16 @@
   {
    "chapter": 1,
    "title": "First steps",
-   "goal": "Master the basic 'V' hold and counter-clockwise walk.",
-   "level": "The Circle",
+   "goal": "the first steps of international folk dance",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 1 — First steps. Today: Master the basic 'V' hold and counter-clockwise walk..",
-      "Level: The Circle. Difficulty of the dance overall: beginner."
+      "Chapter 1 — First steps. Today: the first steps of international folk dance.",
+      "Level: beginner. Difficulty of the dance overall: beginner."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -260,9 +263,12 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 77 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
@@ -271,8 +277,7 @@
      "narration": [
       "Step 1: Join hands in a circle or line depending on the specific dance genre",
       "Step 2: Observe the master teacher for the specific footwork pattern (e.g., grapevine, schottische, or Yemenite step)",
-      "Footwork from the sources: Includes grapevines, skips, hops, and stamps specific to the source culture.",
-      "Drill: Walking to a steady 2/4 beat"
+      "Footwork from the sources: Includes grapevines, skips, hops, and stamps specific to the source culture."
      ],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); three repetitions",
@@ -288,8 +293,7 @@
      "duration_s": 150,
      "narration": [
       "Step 3: Practice the step in place to the rhythm of the music",
-      "Step 4: Incorporate the step into the communal floor pattern",
-      "Drill: Maintaining equal spacing in the circle"
+      "Step 4: Incorporate the step into the communal floor pattern"
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo"
@@ -305,8 +309,7 @@
      "narration": [
       "Step A, then Step B, without stopping. Slow first.",
       "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: Simple side-close steps"
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
      ],
      "on_screen": [
       "Split screen: front view / back view",
@@ -322,14 +325,10 @@
       "Avoid breaking the circle flow; respect the specific hand-hold height of each tradition."
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Perform hand-hold patterns and rhythmic foot tapping while seated in a circle. · For children: A 'follow the leader' circle where the leader changes the ethnic style every minute."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Perform hand-hold patterns and rhythmic foot tapping while seated in a circle.",
-      "For children: A 'follow the leader' circle where the leader changes the ethnic style every minute."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -342,7 +341,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 110 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -351,7 +350,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Master the basic 'V' hold and counter-clockwise walk..",
+      "You can now: the first steps of international folk dance.",
       "The primary occasion is recreational enjoyment and the preservation of folk arts.",
       "Next: Chapter 2."
      ],
@@ -366,16 +365,16 @@
   {
    "chapter": 2,
    "title": "Building the dance",
-   "goal": "Learn the fundamental cross-step used in many cultures.",
-   "level": "The Grapevine",
+   "goal": "the building the dance of international folk dance",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 2 — Building the dance. Today: Learn the fundamental cross-step used in many cultures..",
-      "Level: The Grapevine. Difficulty of the dance overall: beginner."
+      "Chapter 2 — Building the dance. Today: the building the dance of international folk dance.",
+      "Level: intermediate. Difficulty of the dance overall: beginner."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -407,17 +406,19 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 77 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
      "narration": [
-      "Step 1: Participate in the 'party' session to reinforce learned dances through repetition",
-      "Drill: Slow cross-front, side, cross-back"
+      "Step 1: Participate in the 'party' session to reinforce learned dances through repetition"
      ],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); three repetitions",
@@ -433,8 +434,7 @@
      "duration_s": 150,
      "narration": [
       "Grapevine: A side-stepping move where one foot crosses in front and then behind the other.",
-      "Yemenite Step: A three-step sequence (side, back, cross) common in Israeli and Middle Eastern dance.",
-      "Drill: Increasing speed to match a Balkan rhythm"
+      "Yemenite Step: A three-step sequence (side, back, cross) common in Israeli and Middle Eastern dance."
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo",
@@ -451,8 +451,7 @@
      "narration": [
       "Step A, then Step B, without stopping. Slow first.",
       "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: Adding the 'W' hand hold"
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
      ],
      "on_screen": [
       "Split screen: front view / back view",
@@ -468,14 +467,10 @@
       "Avoid breaking the circle flow; respect the specific hand-hold height of each tradition."
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Perform hand-hold patterns and rhythmic foot tapping while seated in a circle. · For children: A 'follow the leader' circle where the leader changes the ethnic style every minute."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Perform hand-hold patterns and rhythmic foot tapping while seated in a circle.",
-      "For children: A 'follow the leader' circle where the leader changes the ethnic style every minute."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -488,7 +483,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 110 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -497,7 +492,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Learn the fundamental cross-step used in many cultures..",
+      "You can now: the building the dance of international folk dance.",
       "Key pioneers include Vytautas Beliajus, Song Chang, Michael and Mary Ann Herman, Jane Farwell, and Dick Crum.",
       "Next: Chapter 3."
      ],
@@ -512,16 +507,16 @@
   {
    "chapter": 3,
    "title": "Dancing it fully",
-   "goal": "Transition between different ethnic styles.",
-   "level": "The Rhythm Shift",
+   "goal": "the dancing it fully of international folk dance",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 3 — Dancing it fully. Today: Transition between different ethnic styles..",
-      "Level: The Rhythm Shift. Difficulty of the dance overall: beginner."
+      "Chapter 3 — Dancing it fully. Today: the dancing it fully of international folk dance.",
+      "Level: advanced. Difficulty of the dance overall: beginner."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -553,9 +548,12 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 77 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
@@ -563,8 +561,7 @@
      "duration_s": 150,
      "narration": [
       "Step 1: Incorporate the step into the communal floor pattern",
-      "Step 2: Participate in the 'party' session to reinforce learned dances through repetition",
-      "Drill: Switching from a 2/4 polka to a 7/8 Balkan step"
+      "Step 2: Participate in the 'party' session to reinforce learned dances through repetition"
      ],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); three repetitions",
@@ -580,8 +577,7 @@
      "duration_s": 150,
      "narration": [
       "Grapevine: A side-stepping move where one foot crosses in front and then behind the other.",
-      "Yemenite Step: A three-step sequence (side, back, cross) common in Israeli and Middle Eastern dance.",
-      "Drill: Changing posture from upright to grounded"
+      "Yemenite Step: A three-step sequence (side, back, cross) common in Israeli and Middle Eastern dance."
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo",
@@ -598,8 +594,7 @@
      "narration": [
       "Step A, then Step B, without stopping. Slow first.",
       "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: Learning a short Israeli choreographed sequence"
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
      ],
      "on_screen": [
       "Split screen: front view / back view",
@@ -615,14 +610,10 @@
       "Avoid breaking the circle flow; respect the specific hand-hold height of each tradition."
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Perform hand-hold patterns and rhythmic foot tapping while seated in a circle. · For children: A 'follow the leader' circle where the leader changes the ethnic style every minute."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Perform hand-hold patterns and rhythmic foot tapping while seated in a circle.",
-      "For children: A 'follow the leader' circle where the leader changes the ethnic style every minute."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -635,7 +626,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 110 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -644,7 +635,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Transition between different ethnic styles..",
+      "You can now: the dancing it fully of international folk dance.",
       "It is a subclass of folk dance.",
       "You know the dance. Go and dance it with people."
      ],
@@ -661,7 +652,7 @@
   "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
   "rights_status": "not_assessed",
   "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
-  "tempo_bpm": 110,
+  "tempo_bpm": null,
   "meter": "Variable",
   "rhythm_pattern": "Varies from steady polkas to additive Balkan rhythms.",
   "instruments": [
@@ -684,7 +675,7 @@
   "listen_before_composing": [
    "Live performances — Orkestar Bez Ime"
   ],
-  "prompt": "Original instrumental composition in the musical world of international folk dance (United States). Meter Variable. Tempo about 110 bpm. Rhythm pattern: Varies from steady polkas to additive Balkan rhythms.. Instruments: Accordion, Fiddle, Clarinet, Gaida, Tamburica, Drum. Vocal style: Varies from polyphonic Balkan singing to Israeli choral styles.. Form: Usually strophic or sectional based on the specific folk tradition.. Mood: energetic, communal, diverse, rhythmic. It should sound like this: A shifting soundscape that moves between the bright, accordion-heavy sounds of Israeli dance, the complex odd-metered brass and woodwinds of the Balkans, and the driving fiddle tunes of Northern Europe. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "prompt": "Original instrumental composition in the musical world of international folk dance (United States). Meter Variable. Rhythm pattern: Varies from steady polkas to additive Balkan rhythms.. Instruments: Accordion, Fiddle, Clarinet, Gaida, Tamburica, Drum. Vocal style: Varies from polyphonic Balkan singing to Israeli choral styles.. Form: Usually strophic or sectional based on the specific folk tradition.. Mood: energetic, communal, diverse, rhythmic. It should sound like this: A shifting soundscape that moves between the bright, accordion-heavy sounds of Israeli dance, the complex odd-metered brass and woodwinds of the Balkans, and the driving fiddle tunes of Northern Europe. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
   "tracks": [
    {
     "id": "theme",
@@ -700,13 +691,13 @@
     "id": "lesson_slow",
     "use": "chapters: step practice",
     "length_s": 240,
-    "tempo_bpm": 77
+    "tempo_bpm": null
    },
    {
     "id": "lesson_full",
     "use": "chapters: dance it to the music",
     "length_s": 240,
-    "tempo_bpm": 110
+    "tempo_bpm": null
    }
   ],
   "rules": [
@@ -815,6 +806,7 @@
   "steps_as_taught": []
  },
  "gaps": [
+  "tempo (bpm)",
   "a verified recording to listen to",
   "a hero video",
   "licensed images (3 needed)"
@@ -827,6 +819,6 @@
  "claims_verified": 8,
  "claims": 8,
  "polished": false,
- "input_fingerprint": "da1a9213bd6b709c82ae0b5fb6e189a3318b9b808617e291e3cbb1d149cb11c3",
+ "input_fingerprint": "a4bc558ecd812b86771b44a47b0c05745cce6ae3e295540f2e188f9a936e7b1c",
  "hero_checked": null
 }

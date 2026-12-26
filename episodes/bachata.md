@@ -90,11 +90,11 @@ NARRATION: Sources: 6 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the side-to-side 8-count sequence and basic tap. · 13 min
+## Chapter 1 · First steps — the first steps of Bachata · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the side-to-side 8-count sequence and basic tap..
-NARRATION: Level: Beginner. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Bachata.
+NARRATION: Level: beginner. Difficulty of the dance overall: beginner.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -117,7 +117,6 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NARRATION: Step 1: Step left foot to the side on count 1
 NARRATION: Step 2: Step right foot next to left foot on count 2
 NARRATION: Footwork from the sources: Eight-count side-to-side or box pattern; three steps followed by a toe tap or syncopated double-step on beat 4 and 8.
-NARRATION: Drill: Practice stepping side-together-side on beats 1-2-3.
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 1
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -126,7 +125,6 @@ COUNTS: 1-2-3-tap-5-6-7-tap · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Step left foot to the side on count 3
 NARRATION: Step 4: Tap right toe beside left foot with a hip check on count 4
-NARRATION: Drill: Add the beat 4 tap without taking weight.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-2-3-tap-5-6-7-tap · repetitions: 3
@@ -135,7 +133,6 @@ COUNTS: 1-2-3-tap-5-6-7-tap · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Isolate the right and left hip lift on beats 4 and 8.
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -144,9 +141,7 @@ MUSIC: lesson_slow then lesson_full
 NARRATION: Avoid rigid knees or over-extending lower back during hip movements.
 NARRATION: Teachers of this dance warn against: doing the hammerlock wrong in the beginning by signaling from the wrong hand
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform 8-count foot taps side-to-side while seated, raising hips slightly in chair on counts 4 and 8. · For children: Rhythm Freeze Game: Dance the 8-count steps and freeze with a hip accent when beat 4 arrives.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform 8-count foot taps side-to-side while seated, raising hips slightly in chair on counts 4 and 8. · For children: Rhythm Freeze Game: Dance the 8-count steps and freeze with a hip accent when beat 4 arrives. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-tap-5-6-7-tap.
@@ -156,7 +151,7 @@ ON SCREEN: Track: lesson_full at 130 bpm
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the side-to-side 8-count sequence and basic tap..
+NARRATION: You can now: the first steps of Bachata.
 NARRATION: Bachata plays an essential role in Dominican community celebrations, family gatherings, and nightlife.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
@@ -216,9 +211,7 @@ MUSIC: lesson_slow then lesson_full
 NARRATION: Avoid rigid knees or over-extending lower back during hip movements.
 NARRATION: Teachers of this dance warn against: doing the hammerlock wrong in the beginning by signaling from the wrong hand
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform 8-count foot taps side-to-side while seated, raising hips slightly in chair on counts 4 and 8. · For children: Rhythm Freeze Game: Dance the 8-count steps and freeze with a hip accent when beat 4 arrives.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform 8-count foot taps side-to-side while seated, raising hips slightly in chair on counts 4 and 8. · For children: Rhythm Freeze Game: Dance the 8-count steps and freeze with a hip accent when beat 4 arrives. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-tap-5-6-7-tap.
@@ -286,9 +279,7 @@ MUSIC: lesson_slow then lesson_full
 NARRATION: Avoid rigid knees or over-extending lower back during hip movements.
 NARRATION: Teachers of this dance warn against: doing the hammerlock wrong in the beginning by signaling from the wrong hand
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform 8-count foot taps side-to-side while seated, raising hips slightly in chair on counts 4 and 8. · For children: Rhythm Freeze Game: Dance the 8-count steps and freeze with a hip accent when beat 4 arrives.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform 8-count foot taps side-to-side while seated, raising hips slightly in chair on counts 4 and 8. · For children: Rhythm Freeze Game: Dance the 8-count steps and freeze with a hip accent when beat 4 arrives. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-tap-5-6-7-tap.

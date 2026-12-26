@@ -2,7 +2,7 @@
  "slug": "strip-the-willow",
  "name": "Strip the willow",
  "pack_version": "e2",
- "built_at": "2026-12-26T03:48:19Z",
+ "built_at": "2026-12-26T07:57:21Z",
  "researched_at": "2026-11-25T19:40:05Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -118,7 +118,7 @@
     "narration": [
      "Accompanied by traditional tunes such as 'Drops of Brandy', played on accordion, fiddle, and ceilidh band instruments in energetic compound metre.",
      "Listen for the Fiddle, Accordion, Tin whistle, Piano.",
-     "The pulse is 9/8 or 6/8 at about 120 beats a minute.",
+     "The pulse is 9/8 or 6/8.",
      "Energetic, driving accordion and fiddle jigs playing continuous compound-meter melodies like 'Drops of Brandy'."
     ],
     "on_screen": [
@@ -126,7 +126,10 @@
      "Verified recording — MISSING",
      "Waveform or rhythm-pattern graphic: Continuous driving compound jig pulse"
     ],
-    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original"
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "tempo"
+    ]
    },
    {
     "code": "costume",
@@ -208,16 +211,16 @@
   {
    "chapter": 1,
    "title": "First steps",
-   "goal": "Master partner elbow spin for 16 counts",
-   "level": "Basic",
+   "goal": "the first steps of Strip the willow",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 1 — First steps. Today: Master partner elbow spin for 16 counts.",
-      "Level: Basic. Difficulty of the dance overall: beginner."
+      "Chapter 1 — First steps. Today: the first steps of Strip the willow.",
+      "Level: beginner. Difficulty of the dance overall: beginner."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -249,9 +252,12 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 84 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
@@ -260,8 +266,7 @@
      "narration": [
       "Step 1: Top couple link right arms and spin in the center for 16 beats.",
       "Step 2: Lady turns line dancer anti-clockwise with left arm, then partner clockwise with right arm.",
-      "Footwork from the sources: Skip-change step or relaxed rhythmic walking turn step",
-      "Drill: Practice linking right elbows and spinning in place for 16 beats"
+      "Footwork from the sources: Skip-change step or relaxed rhythmic walking turn step"
      ],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); three repetitions",
@@ -309,14 +314,10 @@
       "Pulling forcefully on partner arms or losing count of arm alternations"
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Perform alternating right and left arm links with seated side partners at reduced tempo. · For children: Run the weaving line game where children high-five alternating side partners down the track."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Perform alternating right and left arm links with seated side partners at reduced tempo.",
-      "For children: Run the weaving line game where children high-five alternating side partners down the track."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -329,7 +330,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 120 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -338,7 +339,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Master partner elbow spin for 16 counts.",
+      "You can now: the first steps of Strip the willow.",
       "Performed at ceilidhs, weddings, and social gatherings as an inclusive, high-energy group celebration.",
       "Next: Chapter 2."
      ],
@@ -353,16 +354,16 @@
   {
    "chapter": 2,
    "title": "Building the dance",
-   "goal": "Execute single-person stripping down a 4-couple set",
-   "level": "Intermediate",
+   "goal": "the building the dance of Strip the willow",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 2 — Building the dance. Today: Execute single-person stripping down a 4-couple set.",
-      "Level: Intermediate. Difficulty of the dance overall: beginner."
+      "Chapter 2 — Building the dance. Today: the building the dance of Strip the willow.",
+      "Level: intermediate. Difficulty of the dance overall: beginner."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -394,9 +395,12 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 84 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
@@ -404,8 +408,7 @@
      "duration_s": 150,
      "narration": [
       "Step 1: Top couple link right arms and spin in the center for 16 beats.",
-      "Step 2: Lady turns line dancer anti-clockwise with left arm, then partner clockwise with right arm.",
-      "Drill: Practice alternating left elbow turn with line dancer and right elbow turn with partner"
+      "Step 2: Lady turns line dancer anti-clockwise with left arm, then partner clockwise with right arm."
      ],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); three repetitions",
@@ -455,14 +458,10 @@
       "Pulling forcefully on partner arms or losing count of arm alternations"
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Perform alternating right and left arm links with seated side partners at reduced tempo. · For children: Run the weaving line game where children high-five alternating side partners down the track."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Perform alternating right and left arm links with seated side partners at reduced tempo.",
-      "For children: Run the weaving line game where children high-five alternating side partners down the track."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -475,7 +474,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 120 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -484,7 +483,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Execute single-person stripping down a 4-couple set.",
+      "You can now: the building the dance of Strip the willow.",
       "David Young (1734 manuscript transcriber) and Francis O'Neill (1907 music collector).",
       "Next: Chapter 3."
      ],
@@ -499,16 +498,16 @@
   {
    "chapter": 3,
    "title": "Dancing it fully",
-   "goal": "Execute full joint stripping down the set simultaneously",
-   "level": "Advanced",
+   "goal": "the dancing it fully of Strip the willow",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 3 — Dancing it fully. Today: Execute full joint stripping down the set simultaneously.",
-      "Level: Advanced. Difficulty of the dance overall: beginner."
+      "Chapter 3 — Dancing it fully. Today: the dancing it fully of Strip the willow.",
+      "Level: advanced. Difficulty of the dance overall: beginner."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -540,9 +539,12 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 84 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
@@ -550,8 +552,7 @@
      "duration_s": 150,
      "narration": [
       "Step 1: Gentleman turns line dancer anti-clockwise with left arm, then partner clockwise with right arm.",
-      "Step 2: Both partners simultaneously turn line dancers anti-clockwise and each other clockwise down the set.",
-      "Drill: Both partners strip down opposing lines simultaneously without colliding in the aisle"
+      "Step 2: Both partners simultaneously turn line dancers anti-clockwise and each other clockwise down the set."
      ],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); three repetitions",
@@ -599,14 +600,10 @@
       "Pulling forcefully on partner arms or losing count of arm alternations"
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Perform alternating right and left arm links with seated side partners at reduced tempo. · For children: Run the weaving line game where children high-five alternating side partners down the track."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Perform alternating right and left arm links with seated side partners at reduced tempo.",
-      "For children: Run the weaving line game where children high-five alternating side partners down the track."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -619,7 +616,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 120 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -628,7 +625,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Execute full joint stripping down the set simultaneously.",
+      "You can now: the dancing it fully of Strip the willow.",
       "Part of the Scottish country dance and longways folk set lineage.",
       "You know the dance. Go and dance it with people."
      ],
@@ -645,7 +642,7 @@
   "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
   "rights_status": "not_assessed",
   "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
-  "tempo_bpm": 120,
+  "tempo_bpm": null,
   "meter": "9/8 or 6/8",
   "rhythm_pattern": "Continuous driving compound jig pulse",
   "instruments": [
@@ -664,7 +661,7 @@
   ],
   "sound_description": "Energetic, driving accordion and fiddle jigs playing continuous compound-meter melodies like 'Drops of Brandy'.",
   "listen_before_composing": [],
-  "prompt": "Original instrumental composition in the musical world of Strip the willow (Scotland). Meter 9/8 or 6/8. Tempo about 120 bpm. Rhythm pattern: Continuous driving compound jig pulse. Instruments: Fiddle, Accordion, Tin whistle, Piano. Vocal style: Instrumental dance music, occasionally accompanied by caller prompts or vocal shouts. Form: AABB repeating structure adjusted to set length. Mood: Exhilarating, Joyful, Rhythmic, Social. It should sound like this: Energetic, driving accordion and fiddle jigs playing continuous compound-meter melodies like 'Drops of Brandy'. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "prompt": "Original instrumental composition in the musical world of Strip the willow (Scotland). Meter 9/8 or 6/8. Rhythm pattern: Continuous driving compound jig pulse. Instruments: Fiddle, Accordion, Tin whistle, Piano. Vocal style: Instrumental dance music, occasionally accompanied by caller prompts or vocal shouts. Form: AABB repeating structure adjusted to set length. Mood: Exhilarating, Joyful, Rhythmic, Social. It should sound like this: Energetic, driving accordion and fiddle jigs playing continuous compound-meter melodies like 'Drops of Brandy'. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
   "tracks": [
    {
     "id": "theme",
@@ -680,13 +677,13 @@
     "id": "lesson_slow",
     "use": "chapters: step practice",
     "length_s": 240,
-    "tempo_bpm": 84
+    "tempo_bpm": null
    },
    {
     "id": "lesson_full",
     "use": "chapters: dance it to the music",
     "length_s": 240,
-    "tempo_bpm": 120
+    "tempo_bpm": null
    }
   ],
   "rules": [
@@ -755,6 +752,7 @@
   "steps_as_taught": []
  },
  "gaps": [
+  "tempo (bpm)",
   "a verified recording to listen to",
   "licensed images (3 needed)",
   "licensed reference footage",
@@ -767,6 +765,6 @@
  "claims_verified": 7,
  "claims": 7,
  "polished": false,
- "input_fingerprint": "506f2dc48c2c372d58a3e363979d5a2c9cd1a591301db302ddb90fe895258fac",
+ "input_fingerprint": "e2c6771124c27b426779a71c33cd5d49e09a3be8ea311aec561c79c23ccb8ceb",
  "hero_checked": "pass"
 }

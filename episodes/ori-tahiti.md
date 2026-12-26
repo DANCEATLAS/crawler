@@ -90,11 +90,11 @@ NARRATION: Sources: 3 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Maintain flat feet and basic knee flexion · 13 min
+## Chapter 1 · First steps — the first steps of Ori Tahiti · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Maintain flat feet and basic knee flexion.
-NARRATION: Level: Beginner. Difficulty of the dance overall: advanced.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Ori Tahiti.
+NARRATION: Level: beginner. Difficulty of the dance overall: advanced.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -117,7 +117,6 @@ NEEDS: tempo, meter
 NARRATION: Step 1: Flat foot stance with alternating knee flexions
 NARRATION: Step 2: Round-and-round hip rotation (fa'arapu) for women
 NARRATION: Footwork from the sources: Feet stay flat on the ground with flexible leg play reinforced by alternating knee flexions.
-NARRATION: Drill: Practice flat foot stance
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -126,7 +125,6 @@ COUNTS: 5-6-7-8 · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Knee-shaking scissors movement (pāʻoti) for men
 NARRATION: Step 4: Fluid arm and hand undulations
-NARRATION: Drill: Alternate knee flexions
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 5-6-7-8 · repetitions: 3
@@ -143,9 +141,7 @@ MUSIC: lesson_slow then lesson_full
 NARRATION: Teachers of this dance warn against: knees too low
 NARRATION: Teachers of this dance warn against: upper body not engaged
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Seated rhythmic knee and arm movement maintaining upper body posture. · For children: Playful group circle game following basic knee shakes and arm waves.
 MUSIC: silence
-OPTIONS: Seated or supported option: Seated rhythmic knee and arm movement maintaining upper body posture. · For children: Playful group circle game following basic knee shakes and arm waves. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 5-6-7-8.
@@ -155,18 +151,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Maintain flat feet and basic knee flexion.
+NARRATION: You can now: the first steps of Ori Tahiti.
 NARRATION: Ori Tahiti serves as a collective expression for community events, historical commemorations, and cultural transmission.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Coordinate hip movements and fluid arms · 13 min
+## Chapter 2 · Building the dance — the building the dance of Ori Tahiti · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Coordinate hip movements and fluid arms.
-NARRATION: Level: Intermediate. Difficulty of the dance overall: advanced.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Ori Tahiti.
+NARRATION: Level: intermediate. Difficulty of the dance overall: advanced.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -188,7 +184,6 @@ NEEDS: tempo, meter
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Flat foot stance with alternating knee flexions
 NARRATION: Step 2: Round-and-round hip rotation (fa'arapu) for women
-NARRATION: Drill: Isolate hip rotation (fa'arapu)
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -199,7 +194,6 @@ NARRATION: Step 3: Knee-shaking scissors movement (pāʻoti) for men
 NARRATION: Step 4: Fluid arm and hand undulations
 NARRATION: fa'arapu: Round and round hip rotation performed by women.
 NARRATION: pāʻoti: Scissors-like knee shaking performed by men.
-NARRATION: Drill: Isolate thumb-to-index hand undulations
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -217,9 +211,7 @@ MUSIC: lesson_slow then lesson_full
 NARRATION: Teachers of this dance warn against: knees too low
 NARRATION: Teachers of this dance warn against: upper body not engaged
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Seated rhythmic knee and arm movement maintaining upper body posture. · For children: Playful group circle game following basic knee shakes and arm waves.
 MUSIC: silence
-OPTIONS: Seated or supported option: Seated rhythmic knee and arm movement maintaining upper body posture. · For children: Playful group circle game following basic knee shakes and arm waves. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 5-6-7-8.
@@ -229,18 +221,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Coordinate hip movements and fluid arms.
+NARRATION: You can now: the building the dance of Ori Tahiti.
 NARRATION: Louis Martin (Tāmūrē Martin), James Cook, John Webber, William Ellis, Patrick O'Reilly, Jane Freeman Moulin.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Keep pace with the accelerating tempo · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Ori Tahiti · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Keep pace with the accelerating tempo.
-NARRATION: Level: Advanced. Difficulty of the dance overall: advanced.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Ori Tahiti.
+NARRATION: Level: advanced. Difficulty of the dance overall: advanced.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -262,7 +254,6 @@ NEEDS: tempo, meter
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Knee-shaking scissors movement (pāʻoti) for men
 NARRATION: Step 2: Fluid arm and hand undulations
-NARRATION: Drill: High-speed knee shaking (pāʻoti)
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -271,7 +262,6 @@ COUNTS: 5-6-7-8 · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: fa'arapu: Round and round hip rotation performed by women.
 NARRATION: pāʻoti: Scissors-like knee shaking performed by men.
-NARRATION: Drill: Endurance stamina drills
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -289,9 +279,7 @@ MUSIC: lesson_slow then lesson_full
 NARRATION: Teachers of this dance warn against: knees too low
 NARRATION: Teachers of this dance warn against: upper body not engaged
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Seated rhythmic knee and arm movement maintaining upper body posture. · For children: Playful group circle game following basic knee shakes and arm waves.
 MUSIC: silence
-OPTIONS: Seated or supported option: Seated rhythmic knee and arm movement maintaining upper body posture. · For children: Playful group circle game following basic knee shakes and arm waves. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 5-6-7-8.
@@ -301,7 +289,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Keep pace with the accelerating tempo.
+NARRATION: You can now: the dancing it fully of Ori Tahiti.
 NARRATION: Directly descended from ancient Polynesian traditions rooted in the proto-Polynesian root koli, with contemporary practices categorized into five traditional genres: ōte'a, 'aparima, hivināu, pā'ō'ā, and pāta'uta'u.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

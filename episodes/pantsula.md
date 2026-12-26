@@ -84,11 +84,11 @@ NARRATION: Sources: 2 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master basic flat-footed shuffling. · 13 min
+## Chapter 1 · First steps — the first steps of Pantsula · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master basic flat-footed shuffling..
-NARRATION: Level: Beginner. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Pantsula.
+NARRATION: Level: beginner. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -111,7 +111,6 @@ NEEDS: tempo, meter
 NARRATION: Step 1: Fast shuffling footwork
 NARRATION: Step 2: Jumping movements
 NARRATION: Footwork from the sources: Quick-stepping, flat-footed, shuffling, and jumping.
-NARRATION: Drill: Rhythmic weight shifting
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -119,7 +118,6 @@ COUNTS: 5-6-7-8 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Popping and locking motions
-NARRATION: Drill: Basic foot slides
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 5-6-7-8 · repetitions: 3
@@ -135,9 +133,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Teachers of this dance warn against: not hearing the sound of the step harder on the floor
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Focus on arm and torso movements while seated. · For children: Simplified footwork game focusing on rhythm.
 MUSIC: silence
-OPTIONS: Seated or supported option: Focus on arm and torso movements while seated. · For children: Simplified footwork game focusing on rhythm. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 5-6-7-8.
@@ -147,18 +143,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master basic flat-footed shuffling..
+NARRATION: You can now: the first steps of Pantsula.
 NARRATION: Originally a form of street competition, it became a medium for social commentary, political resistance, and expressing cultural roots.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Integrate arm positioning with footwork. · 13 min
+## Chapter 2 · Building the dance — the building the dance of Pantsula · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Integrate arm positioning with footwork..
-NARRATION: Level: Intermediate. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Pantsula.
+NARRATION: Level: intermediate. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -180,7 +176,6 @@ NEEDS: tempo, meter
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Fast shuffling footwork
 NARRATION: Step 2: Jumping movements
-NARRATION: Drill: Western style torso hold
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -190,7 +185,6 @@ COUNTS: 5-6-7-8 · repetitions: 3
 NARRATION: Step 3: Popping and locking motions
 NARRATION: Charleston: A knock-kneed manoeuvre from American jazz.
 NARRATION: Popping and locking: Disjointed, sometimes fluid, robotic motion.
-NARRATION: Drill: Syncopated step patterns
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -207,9 +201,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Teachers of this dance warn against: not hearing the sound of the step harder on the floor
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Focus on arm and torso movements while seated. · For children: Simplified footwork game focusing on rhythm.
 MUSIC: silence
-OPTIONS: Seated or supported option: Focus on arm and torso movements while seated. · For children: Simplified footwork game focusing on rhythm. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 5-6-7-8.
@@ -219,18 +211,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Integrate arm positioning with footwork..
+NARRATION: You can now: the building the dance of Pantsula.
 NARRATION: Bra Sello, 'Big Voice Jack' Lerole, Vincent Moloi, Warren Masemola, Rapulana Seiphemo.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Execute Futhuza popping and locking. · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Pantsula · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Execute Futhuza popping and locking..
-NARRATION: Level: Advanced. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Pantsula.
+NARRATION: Level: advanced. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -252,7 +244,6 @@ NEEDS: tempo, meter
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Jumping movements
 NARRATION: Step 2: Popping and locking motions
-NARRATION: Drill: Isolation of joints
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -261,7 +252,6 @@ COUNTS: 5-6-7-8 · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Charleston: A knock-kneed manoeuvre from American jazz.
 NARRATION: Popping and locking: Disjointed, sometimes fluid, robotic motion.
-NARRATION: Drill: Fluid-to-robotic transitions
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -278,9 +268,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Teachers of this dance warn against: not hearing the sound of the step harder on the floor
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Focus on arm and torso movements while seated. · For children: Simplified footwork game focusing on rhythm.
 MUSIC: silence
-OPTIONS: Seated or supported option: Focus on arm and torso movements while seated. · For children: Simplified footwork game focusing on rhythm. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 5-6-7-8.
@@ -290,7 +278,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Execute Futhuza popping and locking..
+NARRATION: You can now: the dancing it fully of Pantsula.
 NARRATION: Developed from Sotho dances of mqaquanga and marabi, with influences from 1930s American jazz, and later 1980s American hip-hop and breakdance.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

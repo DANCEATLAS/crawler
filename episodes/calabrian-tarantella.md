@@ -93,11 +93,11 @@ NARRATION: Sources: 4 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Understand the rota formation and basic terzine timing. · 13 min
+## Chapter 1 · First steps — the first steps of Calabrian tarantella · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Understand the rota formation and basic terzine timing..
-NARRATION: Level: Beginner. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Calabrian tarantella.
+NARRATION: Level: beginner. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -120,7 +120,6 @@ NEEDS: tempo
 NARRATION: Step 1: Forming the circular rota space and walking counter-clockwise
 NARRATION: Step 2: Executing the basic swaying and double steps on terzine timing
 NARRATION: Footwork from the sources: Double and swaying steps, soprappasso (intricciata) alternating foot crossings, and tagghjapassu step-cutters.
-NARRATION: Drill: Forming the circular rota space
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -129,7 +128,6 @@ COUNTS: count the 12/8 and 6/8 time bar out loud, then in pairs of bars · repet
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Performing the soprappasso (intricciata) foot-crossing pattern
 NARRATION: Step 4: Executing the illi adornu spiral approach toward the center
-NARRATION: Drill: Clapping to 12/8 terzine rhythms
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: count the 12/8 and 6/8 time bar out loud, then in pairs of bars · repetitions: 3
@@ -138,16 +136,13 @@ COUNTS: count the 12/8 and 6/8 time bar out loud, then in pairs of bars · repet
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Basic stationary swaying steps
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 ON SCREEN: Correction withheld until evidence is available
-ON SCREEN: Options card: Seated or supported option: Seated tapping of the terzine rhythm with feet and hands, maintaining upper body posture. · For children: A friendly circle game where children move counter-clockwise in a rota and take turns stepping to the center.
 MUSIC: silence
-OPTIONS: Seated or supported option: Seated tapping of the terzine rhythm with feet and hands, maintaining upper body posture. · For children: A friendly circle game where children move counter-clockwise in a rota and take turns stepping to the center. (options are derived teaching suggestions, not facts from the sources)
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
@@ -158,18 +153,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Understand the rota formation and basic terzine timing..
+NARRATION: You can now: the first steps of Calabrian tarantella.
 NARRATION: The rota symbolizes the community's territory, with the dance representing the conquest and sharing of that space.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Execute footwork patterns and upper/lower body independence. · 13 min
+## Chapter 2 · Building the dance — the building the dance of Calabrian tarantella · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Execute footwork patterns and upper/lower body independence..
-NARRATION: Level: Intermediate. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Calabrian tarantella.
+NARRATION: Level: intermediate. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -190,7 +185,6 @@ NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Practicing the tagghjapassu step-cutter to interrupt movement paths
-NARRATION: Drill: Practicing the soprappasso (intricciata) foot cross
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -199,7 +193,6 @@ COUNTS: count the 12/8 and 6/8 time bar out loud, then in pairs of bars · repet
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Soprappasso (Intricciata): Steps are interlaced by beating one foot to the outside of the other in an alternating manner.
 NARRATION: Tagghjapassu: A step-cutter used to interrupt the spiral movement path, often deployed by women to escape courtship.
-NARRATION: Drill: Maintaining a static trunk while moving legs
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -209,16 +202,13 @@ COUNTS: count the 12/8 and 6/8 time bar out loud, then in pairs of bars · repet
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Executing the illi adornu spiral approach
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 ON SCREEN: Correction withheld until evidence is available
-ON SCREEN: Options card: Seated or supported option: Seated tapping of the terzine rhythm with feet and hands, maintaining upper body posture. · For children: A friendly circle game where children move counter-clockwise in a rota and take turns stepping to the center.
 MUSIC: silence
-OPTIONS: Seated or supported option: Seated tapping of the terzine rhythm with feet and hands, maintaining upper body posture. · For children: A friendly circle game where children move counter-clockwise in a rota and take turns stepping to the center. (options are derived teaching suggestions, not facts from the sources)
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
@@ -229,18 +219,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Execute footwork patterns and upper/lower body independence..
+NARRATION: You can now: the building the dance of Calabrian tarantella.
 NARRATION: The tradition is anchored by community elders, traditional musicians playing 'ad usu anticu', and the u mastru i ballu (master of dance) who arbitrates social dynamics and manages turn-taking within the rota.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Master stylistic interactions and master-led transitions. · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Calabrian tarantella · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Master stylistic interactions and master-led transitions..
-NARRATION: Level: Advanced. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Calabrian tarantella.
+NARRATION: Level: advanced. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -262,7 +252,6 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Executing the illi adornu spiral approach toward the center
 NARRATION: Step 2: Practicing the tagghjapassu step-cutter to interrupt movement paths
-NARRATION: Drill: Executing the tagghjapassu step-cutter
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -270,7 +259,6 @@ COUNTS: count the 12/8 and 6/8 time bar out loud, then in pairs of bars · repet
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Illi adornu: A spiral movement mimicking a bird of prey circling a target to draw the partner toward the center of the rota.
-NARRATION: Drill: Navigating master-managed turn sequences
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -280,16 +268,13 @@ COUNTS: count the 12/8 and 6/8 time bar out loud, then in pairs of bars · repet
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Expressive arm placement (amphora pose or challenge gestures)
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 ON SCREEN: Correction withheld until evidence is available
-ON SCREEN: Options card: Seated or supported option: Seated tapping of the terzine rhythm with feet and hands, maintaining upper body posture. · For children: A friendly circle game where children move counter-clockwise in a rota and take turns stepping to the center.
 MUSIC: silence
-OPTIONS: Seated or supported option: Seated tapping of the terzine rhythm with feet and hands, maintaining upper body posture. · For children: A friendly circle game where children move counter-clockwise in a rota and take turns stepping to the center. (options are derived teaching suggestions, not facts from the sources)
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
@@ -300,7 +285,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master stylistic interactions and master-led transitions..
+NARRATION: You can now: the dancing it fully of Calabrian tarantella.
 NARRATION: A distinct branch of southern Italian tarantella descending from ancient Greek choreographic forms, entirely separate from Neapolitan tarantella and tarantism rituals.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

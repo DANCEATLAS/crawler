@@ -90,11 +90,11 @@ NARRATION: Sources: 6 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master basic side-to-side steps and simple hand cues · 13 min
+## Chapter 1 · First steps — the first steps of Para Para · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master basic side-to-side steps and simple hand cues.
-NARRATION: Level: Beginner. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Para Para.
+NARRATION: Level: beginner. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -118,7 +118,6 @@ NEEDS: tempo
 NARRATION: Step 1: Stepping to the right
 NARRATION: Step 2: Stepping to the left
 NARRATION: Footwork from the sources: stepping to the right and left, stepping in place, jumping or hopping, and occasional hip movements
-NARRATION: Drill: Step right, step left on the beat
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -127,7 +126,6 @@ COUNTS: 5-6-7-8 · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Stepping in place
 NARRATION: Step 4: Jumping or hopping
-NARRATION: Drill: Basic hand wave patterns in time with the four-on-the-floor rhythm
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 5-6-7-8 · repetitions: 3
@@ -136,16 +134,13 @@ COUNTS: 5-6-7-8 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Following instructor lead in a line formation
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 ON SCREEN: Correction withheld until evidence is available
-ON SCREEN: Options card: Seated or supported option: Perform arm and hand choreography while seated, focusing on upper-body rhythm. · For children: A fun matching game where children mimic simple hand and arm gestures in a row.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform arm and hand choreography while seated, focusing on upper-body rhythm. · For children: A fun matching game where children mimic simple hand and arm gestures in a row. (options are derived teaching suggestions, not facts from the sources)
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
@@ -156,18 +151,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master basic side-to-side steps and simple hand cues.
+NARRATION: You can now: the first steps of Para Para.
 NARRATION: Club events serve as the central hub for Para Para, featuring dedicated instructional sessions where new routines are taught step-by-step without music before being performed collectively at high speed.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Execute song-specific arm choreography sections (intro, melos, sabi) · 13 min
+## Chapter 2 · Building the dance — the building the dance of Para Para · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Execute song-specific arm choreography sections (intro, melos, sabi).
-NARRATION: Level: Intermediate. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Para Para.
+NARRATION: Level: intermediate. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -189,7 +184,6 @@ NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Moving hips
-NARRATION: Drill: Isolate arm movements while keeping footwork minimal
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -197,7 +191,6 @@ COUNTS: 5-6-7-8 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Arm and hand choreography sequences: Song-specific synchronized hand and arm patterns matching the onomatopoeic beat.
-NARRATION: Drill: Transition smoothly between verse and chorus routines
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -207,16 +200,13 @@ COUNTS: 5-6-7-8 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Practice at club tempo
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 ON SCREEN: Correction withheld until evidence is available
-ON SCREEN: Options card: Seated or supported option: Perform arm and hand choreography while seated, focusing on upper-body rhythm. · For children: A fun matching game where children mimic simple hand and arm gestures in a row.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform arm and hand choreography while seated, focusing on upper-body rhythm. · For children: A fun matching game where children mimic simple hand and arm gestures in a row. (options are derived teaching suggestions, not facts from the sources)
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
@@ -227,18 +217,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Execute song-specific arm choreography sections (intro, melos, sabi).
+NARRATION: You can now: the building the dance of Para Para.
 NARRATION: Key figures include television star Takuya Kimura, whose 1999 televised performance sparked the third boom; professional choreographer groups such as Shishō Gundan (featuring members like Gori-shishō, Arai-shishō, Morita-shishō, and Banchō), T-RREX, and Team SEF; and the idol group ParaPara Allstars.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Perform complex official or maniac routines at full Eurobeat speed · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Para Para · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Perform complex official or maniac routines at full Eurobeat speed.
-NARRATION: Level: Advanced. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Para Para.
+NARRATION: Level: advanced. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -261,7 +251,6 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Jumping or hopping
 NARRATION: Step 2: Moving hips
-NARRATION: Drill: Full routine execution without pausing
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -269,7 +258,6 @@ COUNTS: 5-6-7-8 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Arm and hand choreography sequences: Song-specific synchronized hand and arm patterns matching the onomatopoeic beat.
-NARRATION: Drill: Syncing with group formations
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -279,16 +267,13 @@ COUNTS: 5-6-7-8 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Adapting to hyper techno or trance variants
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 ON SCREEN: Correction withheld until evidence is available
-ON SCREEN: Options card: Seated or supported option: Perform arm and hand choreography while seated, focusing on upper-body rhythm. · For children: A fun matching game where children mimic simple hand and arm gestures in a row.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform arm and hand choreography while seated, focusing on upper-body rhythm. · For children: A fun matching game where children mimic simple hand and arm gestures in a row. (options are derived teaching suggestions, not facts from the sources)
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
@@ -299,7 +284,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Perform complex official or maniac routines at full Eurobeat speed.
+NARRATION: You can now: the dancing it fully of Para Para.
 NARRATION: Para Para evolved out of 1980s Japanese disco culture and street dancing, drawing stylistic parallels to traditional festival dances like Bon Odori and the routines of cheering squads known as Ōendan, though direct historical descent remains associative.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

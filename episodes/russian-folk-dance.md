@@ -91,10 +91,10 @@ NARRATION: Sources: 4 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the basic stomp and clap · 13 min
+## Chapter 1 · First steps — the first steps of Russian folk dance · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the basic stomp and clap.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Russian folk dance.
 NARRATION: Level: beginner. Difficulty of the dance overall: advanced.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
@@ -118,7 +118,6 @@ NEEDS: tempo, meter
 NARRATION: Step 1: Prisiadka (squatting and extending one leg)
 NARRATION: Step 2: Stomping in rhythm with the music
 NARRATION: Footwork from the sources: Stomping, striking the sole and front of the foot, and knee-bending squats
-NARRATION: Drill: Rhythmic stomping in place
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -127,7 +126,6 @@ COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Body striking (palms hitting thighs and chest)
 NARRATION: Step 4: Split jumps (leaping with legs extended horizontally)
-NARRATION: Drill: Flat-palm clapping on the beat
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
@@ -136,7 +134,6 @@ COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Walking in a steady Horovod circle
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -146,9 +143,7 @@ NARRATION: Avoid slow, static movements during the 'furious' musical sections; e
 NARRATION: Teachers of this dance warn against: bending the toe inwards
 NARRATION: Teachers of this dance warn against: jumping too high
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the body striking (chest and thighs) and rhythmic clapping while seated; use arm gestures to mimic the Horovod's circular flow. · For children: A 'follow the leader' Horovod where the leader introduces a new clap or stomp that everyone must copy.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the body striking (chest and thighs) and rhythmic clapping while seated; use arm gestures to mimic the Horovod's circular flow. · For children: A 'follow the leader' Horovod where the leader introduces a new clap or stomp that everyone must copy. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4-5-6-7-8.
@@ -158,17 +153,17 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the basic stomp and clap.
+NARRATION: You can now: the first steps of Russian folk dance.
 NARRATION: Dances are often based on specific events such as holidays.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Introduction to squat work and body strikes · 13 min
+## Chapter 2 · Building the dance — the building the dance of Russian folk dance · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Introduction to squat work and body strikes.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Russian folk dance.
 NARRATION: Level: intermediate. Difficulty of the dance overall: advanced.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
@@ -190,7 +185,6 @@ NEEDS: tempo, meter
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Horovod (walking in a circular formation)
-NARRATION: Drill: Half-squat pulses to build leg strength
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -199,7 +193,6 @@ COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Prisiadka: Russian squat work involving deep knee bending and leg extensions
 NARRATION: Russian Split Jump: A jump where the dancer performs a horizontal split in mid-air
-NARRATION: Drill: Sequential striking of thighs then chest
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -209,7 +202,6 @@ COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Coordinating a stomp with a thigh strike
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -219,9 +211,7 @@ NARRATION: Avoid slow, static movements during the 'furious' musical sections; e
 NARRATION: Teachers of this dance warn against: bending the toe inwards
 NARRATION: Teachers of this dance warn against: jumping too high
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the body striking (chest and thighs) and rhythmic clapping while seated; use arm gestures to mimic the Horovod's circular flow. · For children: A 'follow the leader' Horovod where the leader introduces a new clap or stomp that everyone must copy.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the body striking (chest and thighs) and rhythmic clapping while seated; use arm gestures to mimic the Horovod's circular flow. · For children: A 'follow the leader' Horovod where the leader introduces a new clap or stomp that everyone must copy. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4-5-6-7-8.
@@ -231,17 +221,17 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Introduction to squat work and body strikes.
+NARRATION: You can now: the building the dance of Russian folk dance.
 NARRATION: The sources mention the Ballets Russes as a significant entity that invoked Russian folk dances and music in their artistic pieces, though individual folk dancers are not named.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Acrobatic jumps and full prisiadka · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Russian folk dance · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Acrobatic jumps and full prisiadka.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Russian folk dance.
 NARRATION: Level: advanced. Difficulty of the dance overall: advanced.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
@@ -264,7 +254,6 @@ NEEDS: tempo, meter
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Split jumps (leaping with legs extended horizontally)
 NARRATION: Step 2: Horovod (walking in a circular formation)
-NARRATION: Drill: Full deep-knee bend extensions
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -272,7 +261,6 @@ COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Body Striking: Rhythmic hitting of the chest, thighs, and boots with flat palms
-NARRATION: Drill: Practice for the Russian split jump landing
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -282,7 +270,6 @@ COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: High-speed combination of all percussive elements
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -292,9 +279,7 @@ NARRATION: Avoid slow, static movements during the 'furious' musical sections; e
 NARRATION: Teachers of this dance warn against: bending the toe inwards
 NARRATION: Teachers of this dance warn against: jumping too high
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the body striking (chest and thighs) and rhythmic clapping while seated; use arm gestures to mimic the Horovod's circular flow. · For children: A 'follow the leader' Horovod where the leader introduces a new clap or stomp that everyone must copy.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the body striking (chest and thighs) and rhythmic clapping while seated; use arm gestures to mimic the Horovod's circular flow. · For children: A 'follow the leader' Horovod where the leader introduces a new clap or stomp that everyone must copy. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4-5-6-7-8.
@@ -304,7 +289,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Acrobatic jumps and full prisiadka.
+NARRATION: You can now: the dancing it fully of Russian folk dance.
 NARRATION: Russian folk dance is a subclass of East-Slavic folk dance.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

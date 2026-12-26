@@ -85,11 +85,11 @@ NARRATION: Sources: 4 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Learn the basic shoulder roll and drum rhythm synchronization · 13 min
+## Chapter 1 · First steps — the first steps of Reggada · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Learn the basic shoulder roll and drum rhythm synchronization.
-NARRATION: Level: Beginner. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Reggada.
+NARRATION: Level: beginner. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -112,7 +112,6 @@ NEEDS: tempo, meter
 NARRATION: Step 1: Shoulder rolling to the drum rhythm
 NARRATION: Step 2: Rifle or wooden stick handling
 NARRATION: Footwork from the sources: Foot strikes in the rhythm of music, striking the groin against the floor
-NARRATION: Drill: Isolate shoulder movements to a steady beat
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -120,7 +119,6 @@ MUSIC: lesson_slow
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Rhythmic foot strikes against the floor
 NARRATION: Step 4: Groin strike against the floor
-NARRATION: Drill: Practice basic foot strikes on the floor
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 
@@ -134,9 +132,7 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 ON SCREEN: Correction withheld until evidence is available
-ON SCREEN: Options card: Seated or supported option: Seated shoulder rolling and gentle foot tapping to drum rhythms, omitting floor strikes. · For children: A rhythm-matching game using foam sticks to follow a steady drum beat with upper body shoulder rolls.
 MUSIC: silence
-OPTIONS: Seated or supported option: Seated shoulder rolling and gentle foot tapping to drum rhythms, omitting floor strikes. · For children: A rhythm-matching game using foam sticks to follow a steady drum beat with upper body shoulder rolls. (options are derived teaching suggestions, not facts from the sources)
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
@@ -147,18 +143,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Learn the basic shoulder roll and drum rhythm synchronization.
+NARRATION: You can now: the first steps of Reggada.
 NARRATION: Derived from historical Amazigh war dances celebrating victory over enemies, the music and dance convey emotional storytelling regarding love, sadness, and happiness during community gatherings.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Incorporate prop handling and floor-level strikes · 13 min
+## Chapter 2 · Building the dance — the building the dance of Reggada · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Incorporate prop handling and floor-level strikes.
-NARRATION: Level: Intermediate. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Reggada.
+NARRATION: Level: intermediate. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -180,7 +176,6 @@ NEEDS: tempo, meter
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Shoulder rolling to the drum rhythm
 NARRATION: Step 2: Rifle or wooden stick handling
-NARRATION: Drill: Practice safe stick or prop handling
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -190,7 +185,6 @@ NARRATION: Step 3: Rhythmic foot strikes against the floor
 NARRATION: Step 4: Groin strike against the floor
 NARRATION: Shoulder roll: Rolling the shoulders continuously to the rhythm of the drum
 NARRATION: Groin floor strike: Striking the groin against the floor in time with the percussion
-NARRATION: Drill: Execute controlled groin-to-floor strikes in rhythm
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -205,9 +199,7 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 ON SCREEN: Correction withheld until evidence is available
-ON SCREEN: Options card: Seated or supported option: Seated shoulder rolling and gentle foot tapping to drum rhythms, omitting floor strikes. · For children: A rhythm-matching game using foam sticks to follow a steady drum beat with upper body shoulder rolls.
 MUSIC: silence
-OPTIONS: Seated or supported option: Seated shoulder rolling and gentle foot tapping to drum rhythms, omitting floor strikes. · For children: A rhythm-matching game using foam sticks to follow a steady drum beat with upper body shoulder rolls. (options are derived teaching suggestions, not facts from the sources)
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
@@ -218,7 +210,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Incorporate prop handling and floor-level strikes.
+NARRATION: You can now: the building the dance of Reggada.
 NARRATION: Local masters, known as jeques, who simultaneously play instruments and lead the dance.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
@@ -272,9 +264,7 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 ON SCREEN: Correction withheld until evidence is available
-ON SCREEN: Options card: Seated or supported option: Seated shoulder rolling and gentle foot tapping to drum rhythms, omitting floor strikes. · For children: A rhythm-matching game using foam sticks to follow a steady drum beat with upper body shoulder rolls.
 MUSIC: silence
-OPTIONS: Seated or supported option: Seated shoulder rolling and gentle foot tapping to drum rhythms, omitting floor strikes. · For children: A rhythm-matching game using foam sticks to follow a steady drum beat with upper body shoulder rolls. (options are derived teaching suggestions, not facts from the sources)
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`

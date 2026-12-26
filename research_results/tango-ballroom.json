@@ -243,22 +243,13 @@
     "Practice sharp head turn accents and direction changes",
     "Perform a basic sequence to 120 BPM drum-accented tango music"
    ],
-   "lesson_ladder": [
-    {
-     "level": "Beginner",
-     "goal": "Master foot alignment and knee flex",
-     "drills": [
-      "Practice forward heel walks maintaining constant height",
-      "Establish offset partner frame hold"
-     ]
-    }
-   ],
+   "lesson_ladder": [],
    "visual_motifs": [
     "Staccato head snaps",
     "Gliding footwork close to the floor",
     "Rigid torso alignment in closed frame"
    ],
-   "instructor_persona": "Strict, disciplined ballroom coach focused on posture and timing",
+   "instructor_persona": "",
    "music_cue": "Staccato 120 BPM ballroom tango track featuring drum accents"
   },
   "connections": [
@@ -275,25 +266,7 @@
   ],
   "tradition_status": "living",
   "adaptations": {
-   "seniors": {
-    "seated_version": "Perform head snaps and arm frame holds seated in a chair to rhythmic counts.",
-    "standing_version": "Execute slow walks with wall or bar support without rapid head snaps.",
-    "tempo_and_range": "Reduce tempo below 120 BPM and limit step length.",
-    "counts": "Count slow steps across two beats.",
-    "avoid": [
-     "Sudden head turns",
-     "Deep knee bending"
-    ]
-   },
-   "children": {
-    "game_version": "Statue game: walk smoothly and freeze into sharp pose when music pauses.",
-    "duration_minutes": "15",
-    "counts": "Simple 1-2-3-4 walking counts",
-    "avoid": [
-     "Extreme spinal twisting",
-     "Overly tight partner compression"
-    ]
-   },
+   "withheld": "not written: nothing in the sources teaches it",
    "derived": true
   },
   "confidence": 0.95,
@@ -389,5 +362,13 @@
  "unesco_ref": null,
  "unesco_related": null,
  "coords": null,
- "llm_calls": 42
+ "llm_calls": 42,
+ "tempo_check": {
+  "on": "2026-12-26",
+  "stands_in_the_sources": true,
+  "where": {
+   "in": "https://fr.wikipedia.org/wiki/Tango_de_salon",
+   "words": "se danse sur des airs modernes à un rythme de 30 mesures (= 120 temps) par minute. Il a reçu l'adjectif international, car"
+  }
+ }
 }

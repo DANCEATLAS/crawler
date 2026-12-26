@@ -87,11 +87,11 @@ NARRATION: Sources: 4 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Maintain spatial symmetry and line discipline in a four-dancer ensemble. · 13 min
+## Chapter 1 · First steps — the first steps of pas de quatre · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Maintain spatial symmetry and line discipline in a four-dancer ensemble..
-NARRATION: Level: Level 1: Classical Quartet Spacing. Difficulty of the dance overall: advanced.
+NARRATION: Chapter 1 — First steps. Today: the first steps of pas de quatre.
+NARRATION: Level: beginner. Difficulty of the dance overall: advanced.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -111,14 +111,12 @@ NEEDS: tempo, meter
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Footwork from the sources: Precise and dazzling footwork, as exemplified by the petit allegro in Danse des petits cygnes.
-NARRATION: Drill: Establish linear and diamond four-dancer staging.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Drill: Coordinate unified head turns and ports de bras.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 NEEDS: teaching steps
@@ -127,7 +125,6 @@ NEEDS: teaching steps
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Practice simultaneous starting and ending cues.
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -136,9 +133,7 @@ MUSIC: lesson_slow then lesson_full
 NARRATION: Lack of musical synchronization among the four performers; breaking hand holds during linked formations.
 NARRATION: Teachers of this dance warn against: ending position and stopping control
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform port de bras, linked hand gestures, and synchronized seated foot tapping in a row of four chairs. · For children: A mirror game where four children link hands and copy simple step-touches and head tilts together without breaking the chain.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform port de bras, linked hand gestures, and synchronized seated foot tapping in a row of four chairs. · For children: A mirror game where four children link hands and copy simple step-touches and head tilts together without breaking the chain. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: .
@@ -148,18 +143,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Maintain spatial symmetry and line discipline in a four-dancer ensemble..
+NARRATION: You can now: the first steps of pas de quatre.
 NARRATION: Pas de quatre are usually plotless dances performed as divertissements to display technique and artistry within larger ballets.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Recreate the cross-linked hands hold used in Danse des petits cygnes. · 13 min
+## Chapter 2 · Building the dance — the building the dance of pas de quatre · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Recreate the cross-linked hands hold used in Danse des petits cygnes..
-NARRATION: Level: Level 2: The Linked Hands Hold. Difficulty of the dance overall: advanced.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of pas de quatre.
+NARRATION: Level: intermediate. Difficulty of the dance overall: advanced.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -178,7 +173,6 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo, meter
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Drill: Form a four-person line and practice alternating forearm crosses.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -187,7 +181,6 @@ NEEDS: teaching steps
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Danse des petits cygnes linked line: Four dancers with cross-linked hands performing synchronized, rapid footwork.
 NARRATION: Entrée, variations, and coda: A structural suite of group entrance, individual solo exhibitions, and unified finale.
-NARRATION: Drill: Step in unison across the floor without pulling on neighboring hands.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -196,7 +189,6 @@ MUSIC: lesson_slow
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Match musical counts across all four performers.
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -205,9 +197,7 @@ MUSIC: lesson_slow then lesson_full
 NARRATION: Lack of musical synchronization among the four performers; breaking hand holds during linked formations.
 NARRATION: Teachers of this dance warn against: ending position and stopping control
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform port de bras, linked hand gestures, and synchronized seated foot tapping in a row of four chairs. · For children: A mirror game where four children link hands and copy simple step-touches and head tilts together without breaking the chain.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform port de bras, linked hand gestures, and synchronized seated foot tapping in a row of four chairs. · For children: A mirror game where four children link hands and copy simple step-touches and head tilts together without breaking the chain. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: .
@@ -217,18 +207,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Recreate the cross-linked hands hold used in Danse des petits cygnes..
+NARRATION: You can now: the building the dance of pas de quatre.
 NARRATION: Key choreographers include Jules Perrot, Lev Ivanov, Marius Petipa, Antony Tudor, José Limón, George Balanchine, and Kenneth MacMillan.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Structure the flow between group entrance, solo sections, and final coda. · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of pas de quatre · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Structure the flow between group entrance, solo sections, and final coda..
-NARRATION: Level: Level 3: Entrée and Coda Transitions. Difficulty of the dance overall: advanced.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of pas de quatre.
+NARRATION: Level: advanced. Difficulty of the dance overall: advanced.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -247,7 +237,6 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo, meter
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Drill: Execute the ensemble entrée sequence.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -256,7 +245,6 @@ NEEDS: teaching steps
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Danse des petits cygnes linked line: Four dancers with cross-linked hands performing synchronized, rapid footwork.
 NARRATION: Entrée, variations, and coda: A structural suite of group entrance, individual solo exhibitions, and unified finale.
-NARRATION: Drill: Practice clearing the stage for individual variation solos.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -265,7 +253,6 @@ MUSIC: lesson_slow
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Re-enter in unison for the rapid coda finish.
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -274,9 +261,7 @@ MUSIC: lesson_slow then lesson_full
 NARRATION: Lack of musical synchronization among the four performers; breaking hand holds during linked formations.
 NARRATION: Teachers of this dance warn against: ending position and stopping control
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform port de bras, linked hand gestures, and synchronized seated foot tapping in a row of four chairs. · For children: A mirror game where four children link hands and copy simple step-touches and head tilts together without breaking the chain.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform port de bras, linked hand gestures, and synchronized seated foot tapping in a row of four chairs. · For children: A mirror game where four children link hands and copy simple step-touches and head tilts together without breaking the chain. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: .
@@ -286,7 +271,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Structure the flow between group entrance, solo sections, and final coda..
+NARRATION: You can now: the dancing it fully of pas de quatre.
 NARRATION: The pas de quatre developed directly from the structure of the classical pas de deux, expanding the architecture of entrée, variations, and coda to accommodate four dancers.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

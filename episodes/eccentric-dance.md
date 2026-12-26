@@ -90,11 +90,11 @@ NARRATION: Sources: 2 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Isolate the legs to produce the signature rubbery wobble. · 13 min
+## Chapter 1 · First steps — the first steps of Eccentric dance · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Isolate the legs to produce the signature rubbery wobble..
-NARRATION: Level: Level 1: Unlocking the Joints. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Eccentric dance.
+NARRATION: Level: beginner. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -117,7 +117,6 @@ NEEDS: tempo, meter
 NARRATION: Step 1: Rubber legging: loosen knees and ankles to snake and wobble the legs from side to side
 NARRATION: Step 2: Oppositional lean: tilt the torso in the opposite direction of traveling feet
 NARRATION: Footwork from the sources: Loose-jointed footwork, rubbery leg shaking, sliding, and syncopated taps combined with snaking foot placements
-NARRATION: Drill: Side-to-side knee softening and snaking
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -125,7 +124,6 @@ MUSIC: lesson_slow
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Legmania kick: whip one leg into an elevated comic kick while collapsing the supporting knee
 NARRATION: Step 4: Acrobatic recovery: drop low into a loose contortion and pop back up to standing
-NARRATION: Drill: Ankle rolling with loose hips
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 
@@ -133,7 +131,6 @@ MUSIC: lesson_slow
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Torso opposition drill: step right while leaning left
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -141,9 +138,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Holding the spine rigid like an academic jig or maintaining strict balletic symmetry
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform leg-snaking and knee-wobbling motions while seated firmly on a sturdy chair, gently leaning the torso in the opposite direction. · For children: 'The Boneless Scarecrow': Children dance like floppy ragdolls or scarecrows, trying to make their legs wiggle while keeping balance when the music stops.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform leg-snaking and knee-wobbling motions while seated firmly on a sturdy chair, gently leaning the torso in the opposite direction. · For children: 'The Boneless Scarecrow': Children dance like floppy ragdolls or scarecrows, trying to make their legs wiggle while keeping balance when the music stops. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: .
@@ -153,18 +148,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Isolate the legs to produce the signature rubbery wobble..
+NARRATION: You can now: the first steps of Eccentric dance.
 NARRATION: Conceived for public entertainment and variety performance, eccentric dance provided comic relief, character illustration, and technical novelty.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Travel across the floor while maintaining disassociated upper and lower body movements. · 13 min
+## Chapter 2 · Building the dance — the building the dance of Eccentric dance · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Travel across the floor while maintaining disassociated upper and lower body movements..
-NARRATION: Level: Level 2: The Rubber Walk. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Eccentric dance.
+NARRATION: Level: intermediate. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -186,7 +181,6 @@ NEEDS: tempo, meter
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Rubber legging: loosen knees and ankles to snake and wobble the legs from side to side
 NARRATION: Step 2: Oppositional lean: tilt the torso in the opposite direction of traveling feet
-NARRATION: Drill: Loose-leg crossing strides
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -196,7 +190,6 @@ NARRATION: Step 3: Legmania kick: whip one leg into an elevated comic kick while
 NARRATION: Step 4: Acrobatic recovery: drop low into a loose contortion and pop back up to standing
 NARRATION: Rubber legs: Leg shaking or snaking that creates the illusion of boneless joints.
 NARRATION: Legmania: Exaggerated high air kicks and leaps combined with rubbery body isolations.
-NARRATION: Drill: Faux slip and comic balance recovery
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -205,7 +198,6 @@ MUSIC: lesson_slow
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Syncopated knee wobbles in four-count intervals
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -213,9 +205,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Holding the spine rigid like an academic jig or maintaining strict balletic symmetry
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform leg-snaking and knee-wobbling motions while seated firmly on a sturdy chair, gently leaning the torso in the opposite direction. · For children: 'The Boneless Scarecrow': Children dance like floppy ragdolls or scarecrows, trying to make their legs wiggle while keeping balance when the music stops.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform leg-snaking and knee-wobbling motions while seated firmly on a sturdy chair, gently leaning the torso in the opposite direction. · For children: 'The Boneless Scarecrow': Children dance like floppy ragdolls or scarecrows, trying to make their legs wiggle while keeping balance when the music stops. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: .
@@ -225,18 +215,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Travel across the floor while maintaining disassociated upper and lower body movements..
+NARRATION: You can now: the building the dance of Eccentric dance.
 NARRATION: Prominent performers historically categorized as eccentric dancers include Ray Bolger, Buddy Ebsen, James Barton, George M. Cohan, Leon Errol, Joe Frisco, George White, Harland Dixon, Jack Donahue, Tom Patricola, and Hal Leroy.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Integrate sudden comic kicks and hops without losing character fluidity. · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Eccentric dance · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Integrate sudden comic kicks and hops without losing character fluidity..
-NARRATION: Level: Level 3: Legmania Explosions. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Eccentric dance.
+NARRATION: Level: advanced. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -258,14 +248,12 @@ NEEDS: tempo, meter
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Legmania kick: whip one leg into an elevated comic kick while collapsing the supporting knee
 NARRATION: Step 2: Acrobatic recovery: drop low into a loose contortion and pop back up to standing
-NARRATION: Drill: Air kick into soft-knee landing
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Torso disassociation: Dancing where the legs and the upper torso move in conflicting physical directions.
-NARRATION: Drill: Torso drop into rubber-leg recovery
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -274,7 +262,6 @@ MUSIC: lesson_slow
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Full comedic 8-count routine combining wobbles and leaps
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -282,9 +269,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Holding the spine rigid like an academic jig or maintaining strict balletic symmetry
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform leg-snaking and knee-wobbling motions while seated firmly on a sturdy chair, gently leaning the torso in the opposite direction. · For children: 'The Boneless Scarecrow': Children dance like floppy ragdolls or scarecrows, trying to make their legs wiggle while keeping balance when the music stops.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform leg-snaking and knee-wobbling motions while seated firmly on a sturdy chair, gently leaning the torso in the opposite direction. · For children: 'The Boneless Scarecrow': Children dance like floppy ragdolls or scarecrows, trying to make their legs wiggle while keeping balance when the music stops. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: .
@@ -294,7 +279,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Integrate sudden comic kicks and hops without losing character fluidity..
+NARRATION: You can now: the dancing it fully of Eccentric dance.
 NARRATION: Eccentric dance emerged out of clog and tap traditions under African and exotic dance influences.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

@@ -91,11 +91,11 @@ NARRATION: Sources: 5 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Learn the basic circle handhold and formation. · 13 min
+## Chapter 1 · First steps — the first steps of Hora (Israeli folk dance) · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Learn the basic circle handhold and formation..
-NARRATION: Level: Level 1. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Hora (Israeli folk dance).
+NARRATION: Level: beginner. Difficulty of the dance overall: beginner.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -116,7 +116,6 @@ NEEDS: tempo
 NARRATION: Step 1: Form a circle holding hands or interlocking arms behind backs or on shoulders.
 NARRATION: Step 2: Step forward toward the left with the right foot.
 NARRATION: Footwork from the sources: Step forward toward the left with the right foot, follow with the left foot, bring the right foot back, followed by the left foot.
-NARRATION: Drill: Join hands in a circle with peers.
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -125,7 +124,6 @@ COUNTS: 1-2-3-4 · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Follow with the left foot.
 NARRATION: Step 4: Bring the right foot back.
-NARRATION: Drill: Practice posture and spacing in a stationary ring.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4 · repetitions: 3
@@ -140,9 +138,7 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 ON SCREEN: Correction withheld until evidence is available
-ON SCREEN: Options card: Seated or supported option: Perform the foot weight-shifts and upper body sways while seated in a stable chair, holding hands with neighbors if seated in a circle. · For children: A playful music-following circle game where children hold hands, walk four steps one way, and clap on the spot.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the foot weight-shifts and upper body sways while seated in a stable chair, holding hands with neighbors if seated in a circle. · For children: A playful music-following circle game where children hold hands, walk four steps one way, and clap on the spot. (options are derived teaching suggestions, not facts from the sources)
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
@@ -153,18 +149,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Learn the basic circle handhold and formation..
+NARRATION: You can now: the first steps of Hora (Israeli folk dance).
 NARRATION: The horah became the symbol of the reconstruction of the country by the socialistic-agricultural Zionist movement.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Master the four-step footwork pattern to the left. · 13 min
+## Chapter 2 · Building the dance — the building the dance of Hora (Israeli folk dance) · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Master the four-step footwork pattern to the left..
-NARRATION: Level: Level 2. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Hora (Israeli folk dance).
+NARRATION: Level: intermediate. Difficulty of the dance overall: beginner.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -183,7 +179,6 @@ NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Bring the left foot back to complete the sequence.
-NARRATION: Drill: Step left with the right foot, follow with the left foot.
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -192,7 +187,6 @@ COUNTS: 1-2-3-4 · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Hora Circle Step: Stepping left with the right foot, following with the left, stepping back with the right, and following with the left while circling.
 NARRATION: Chair Raising: Raising the bride and groom or honorees on individual chairs holding a handkerchief between them.
-NARRATION: Drill: Step back with the right foot, follow with the left foot.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -202,16 +196,13 @@ COUNTS: 1-2-3-4 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Combine the four steps into a continuous loop.
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 ON SCREEN: Correction withheld until evidence is available
-ON SCREEN: Options card: Seated or supported option: Perform the foot weight-shifts and upper body sways while seated in a stable chair, holding hands with neighbors if seated in a circle. · For children: A playful music-following circle game where children hold hands, walk four steps one way, and clap on the spot.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the foot weight-shifts and upper body sways while seated in a stable chair, holding hands with neighbors if seated in a circle. · For children: A playful music-following circle game where children hold hands, walk four steps one way, and clap on the spot. (options are derived teaching suggestions, not facts from the sources)
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
@@ -222,18 +213,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the four-step footwork pattern to the left..
+NARRATION: You can now: the building the dance of Hora (Israeli folk dance).
 NARRATION: Baruch Agadati choreographed the first standardized Israeli version known as 'Hora Agadati' in 1924.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Integrate rotation and musical accompaniment. · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Hora (Israeli folk dance) · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Integrate rotation and musical accompaniment..
-NARRATION: Level: Level 3. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Hora (Israeli folk dance).
+NARRATION: Level: advanced. Difficulty of the dance overall: beginner.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -253,7 +244,6 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Bring the right foot back.
 NARRATION: Step 2: Bring the left foot back to complete the sequence.
-NARRATION: Drill: Rotate the circle to the left while maintaining the step sequence.
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -262,7 +252,6 @@ COUNTS: 1-2-3-4 · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Hora Circle Step: Stepping left with the right foot, following with the left, stepping back with the right, and following with the left while circling.
 NARRATION: Chair Raising: Raising the bride and groom or honorees on individual chairs holding a handkerchief between them.
-NARRATION: Drill: Practice transitioning into spiral and concentric formations.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -278,9 +267,7 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 ON SCREEN: Correction withheld until evidence is available
-ON SCREEN: Options card: Seated or supported option: Perform the foot weight-shifts and upper body sways while seated in a stable chair, holding hands with neighbors if seated in a circle. · For children: A playful music-following circle game where children hold hands, walk four steps one way, and clap on the spot.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the foot weight-shifts and upper body sways while seated in a stable chair, holding hands with neighbors if seated in a circle. · For children: A playful music-following circle game where children hold hands, walk four steps one way, and clap on the spot. (options are derived teaching suggestions, not facts from the sources)
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
@@ -291,7 +278,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Integrate rotation and musical accompaniment..
+NARRATION: You can now: the dancing it fully of Hora (Israeli folk dance).
 NARRATION: Derived from Southeast European circle dances, specifically the Romanian and Balkan hora tradition, and adapted into the Jewish diaspora and modern Israeli folk dance tradition through figures like Baruch Agadati.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

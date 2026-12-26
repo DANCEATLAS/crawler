@@ -86,10 +86,10 @@ NARRATION: Sources: 3 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Learn the basic 6/4 step sequence · 13 min
+## Chapter 1 · First steps — the first steps of Lipsi · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Learn the basic 6/4 step sequence.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Lipsi.
 NARRATION: Level: beginner. Difficulty of the dance overall: beginner.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
@@ -112,7 +112,6 @@ NEEDS: tempo
 NARRATION: Step 1: Schritt mit dem linken Fuß nach links
 NARRATION: Step 2: Tap mit dem rechten Fuß nach links
 NARRATION: Footwork from the sources: Schritt mit dem linken Fuß nach links, Tap mit dem rechten Fuß nach links, Schritt mit dem rechten Fuß nach rechts, Tap mit dem linken Fuß nach rechts, Schritt mit dem linken Fuß nach links, Schritt mit dem rechten Fuß nach rechts (Füße schließen)
-NARRATION: Drill: Left foot side step and right tap
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -121,7 +120,6 @@ COUNTS: count the 6/4 bar out loud, then in pairs of bars · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Schritt mit dem rechten Fuß nach rechts
 NARRATION: Step 4: Tap mit dem linken Fuß nach rechts
-NARRATION: Drill: Right foot side step and left tap
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: count the 6/4 bar out loud, then in pairs of bars · repetitions: 3
@@ -130,7 +128,6 @@ COUNTS: count the 6/4 bar out loud, then in pairs of bars · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Closing the feet together
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -138,9 +135,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Fremdmaterial und syncopierte Rock-und-Roll-Rhythmen
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the side steps and taps while seated in a chair, keeping feet light on the floor. · For children: A mirrored mirror-dance game where children step and tap to a 6/4 drumbeat.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the side steps and taps while seated in a chair, keeping feet light on the floor. · For children: A mirrored mirror-dance game where children step and tap to a 6/4 drumbeat. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: count the 6/4 bar out loud, then in pairs of bars.
@@ -150,7 +145,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Learn the basic 6/4 step sequence.
+NARRATION: You can now: the first steps of Lipsi.
 NARRATION: Promoted by the regime as a wholesome socialist social dance intended to immunize youth against decadent Western cultural influences, it served as a tool of state ideology and cultural control until public resistance dismantled its intended function.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
@@ -205,9 +200,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Fremdmaterial und syncopierte Rock-und-Roll-Rhythmen
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the side steps and taps while seated in a chair, keeping feet light on the floor. · For children: A mirrored mirror-dance game where children step and tap to a 6/4 drumbeat.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the side steps and taps while seated in a chair, keeping feet light on the floor. · For children: A mirrored mirror-dance game where children step and tap to a 6/4 drumbeat. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: count the 6/4 bar out loud, then in pairs of bars.
@@ -272,9 +265,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Fremdmaterial und syncopierte Rock-und-Roll-Rhythmen
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the side steps and taps while seated in a chair, keeping feet light on the floor. · For children: A mirrored mirror-dance game where children step and tap to a 6/4 drumbeat.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the side steps and taps while seated in a chair, keeping feet light on the floor. · For children: A mirrored mirror-dance game where children step and tap to a 6/4 drumbeat. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: count the 6/4 bar out loud, then in pairs of bars.

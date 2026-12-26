@@ -87,11 +87,11 @@ NARRATION: Sources: 2 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Fasten kerchiefs and maintain basic unison stepping to a drumbeat. · 13 min
+## Chapter 1 · First steps — the first steps of Oyilattam · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Fasten kerchiefs and maintain basic unison stepping to a drumbeat..
-NARRATION: Level: Level 1: Pulse and Kerchief Hold. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Oyilattam.
+NARRATION: Level: beginner. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -112,7 +112,6 @@ NEEDS: tempo, meter
 NARRATION: Step 1: Stand in a straight horizontal row holding or tying colored kerchiefs to the fingers.
 NARRATION: Step 2: Execute rhythmic steps in synchrony with the thavil beat.
 NARRATION: Footwork from the sources: Rhythmic stepping synchronized with percussion and punctuated by ankle bells.
-NARRATION: Drill: Tie two handkerchiefs securely to the fingers and practice soft wrist flourishes.
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -121,7 +120,6 @@ COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Wave the kerchiefs while sounding the ankle bells with each foot strike.
 NARRATION: Step 4: Incorporate incoming dancers into the row as the ensemble expands.
-NARRATION: Drill: Step in place on alternating feet in time with a drum pulse.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
@@ -130,7 +128,6 @@ COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Coordinate a downward wrist snap on each primary footfall.
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -138,9 +135,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Teachers of this dance warn against: the teacher notes that hand and foot movements may not be synchronized initially
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the arm and wrist kerchief-waving movements while seated in a chair, rhythmically tapping the feet to sound ankle bells without bearing full body weight. · For children: A bird-chasing circle game where children wave bright handkerchiefs and stamp their feet to keep imaginary birds away from the center of the room.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the arm and wrist kerchief-waving movements while seated in a chair, rhythmically tapping the feet to sound ankle bells without bearing full body weight. · For children: A bird-chasing circle game where children wave bright handkerchiefs and stamp their feet to keep imaginary birds away from the center of the room. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4-5-6-7-8.
@@ -150,18 +145,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Fasten kerchiefs and maintain basic unison stepping to a drumbeat..
+NARRATION: You can now: the first steps of Oyilattam.
 NARRATION: Mainly performed during village festivals, Oyilattam also carries a practical agricultural purpose: it was danced following harvest times to deter birds from eating harvested grains laid out on the ground.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Execute coordinated line stepping while maintaining row spacing. · 13 min
+## Chapter 2 · Building the dance — the building the dance of Oyilattam · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Execute coordinated line stepping while maintaining row spacing..
-NARRATION: Level: Level 2: The Row Progression. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Oyilattam.
+NARRATION: Level: intermediate. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -181,7 +176,6 @@ NEEDS: tempo, meter
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Stand in a straight horizontal row holding or tying colored kerchiefs to the fingers.
 NARRATION: Step 2: Execute rhythmic steps in synchrony with the thavil beat.
-NARRATION: Drill: Walk forward in a synchronized line of three dancers, matching foot timing.
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -192,7 +186,6 @@ NARRATION: Step 3: Wave the kerchiefs while sounding the ankle bells with each f
 NARRATION: Step 4: Incorporate incoming dancers into the row as the ensemble expands.
 NARRATION: Kerchief waving: Flourishing colored kerchiefs tied to the fingers in coordination with foot steps.
 NARRATION: Expanding row progression: Stepping in a line that incorporates increasing numbers of dancers as the music continues.
-NARRATION: Drill: Practice expanding the line by integrating two new dancers without breaking cadence.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -202,7 +195,6 @@ COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Sound ankle bells cleanly on each downbeat while keeping the row uniform.
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -210,9 +202,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Teachers of this dance warn against: the teacher notes that hand and foot movements may not be synchronized initially
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the arm and wrist kerchief-waving movements while seated in a chair, rhythmically tapping the feet to sound ankle bells without bearing full body weight. · For children: A bird-chasing circle game where children wave bright handkerchiefs and stamp their feet to keep imaginary birds away from the center of the room.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the arm and wrist kerchief-waving movements while seated in a chair, rhythmically tapping the feet to sound ankle bells without bearing full body weight. · For children: A bird-chasing circle game where children wave bright handkerchiefs and stamp their feet to keep imaginary birds away from the center of the room. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4-5-6-7-8.
@@ -222,17 +212,17 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Execute coordinated line stepping while maintaining row spacing..
+NARRATION: You can now: the building the dance of Oyilattam.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Perform the complete expanding-row sequence to authentic thavil tempos. · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Oyilattam · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Perform the complete expanding-row sequence to authentic thavil tempos..
-NARRATION: Level: Level 3: Festival Rhythm. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Oyilattam.
+NARRATION: Level: advanced. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -252,7 +242,6 @@ NEEDS: tempo, meter
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Wave the kerchiefs while sounding the ankle bells with each foot strike.
 NARRATION: Step 2: Incorporate incoming dancers into the row as the ensemble expands.
-NARRATION: Drill: Drill continuous rhythmic stepping while executing continuous hand flourishes.
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -261,7 +250,6 @@ COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Kerchief waving: Flourishing colored kerchiefs tied to the fingers in coordination with foot steps.
 NARRATION: Expanding row progression: Stepping in a line that incorporates increasing numbers of dancers as the music continues.
-NARRATION: Drill: Transition through an increasing ensemble size as tempo accelerates.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -271,7 +259,6 @@ COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Finish the set in full alignment with the concluding thavil cadence.
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -279,9 +266,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Teachers of this dance warn against: the teacher notes that hand and foot movements may not be synchronized initially
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the arm and wrist kerchief-waving movements while seated in a chair, rhythmically tapping the feet to sound ankle bells without bearing full body weight. · For children: A bird-chasing circle game where children wave bright handkerchiefs and stamp their feet to keep imaginary birds away from the center of the room.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the arm and wrist kerchief-waving movements while seated in a chair, rhythmically tapping the feet to sound ankle bells without bearing full body weight. · For children: A bird-chasing circle game where children wave bright handkerchiefs and stamp their feet to keep imaginary birds away from the center of the room. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4-5-6-7-8.
@@ -291,7 +276,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Perform the complete expanding-row sequence to authentic thavil tempos..
+NARRATION: You can now: the dancing it fully of Oyilattam.
 NARRATION: Historically passed down as a male folk dance tradition in rural villages, the form has evolved over the past decade as women have begun performing it alongside men.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

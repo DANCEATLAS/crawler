@@ -96,7 +96,7 @@
    "level_notes": "Requires high stamina due to the rapid tempo and coordination with handheld props."
   },
   "music_profile": {
-   "tempo_bpm": "140",
+   "tempo_bpm": "not described in sources",
    "meter": "4/4 or 2/4",
    "rhythm_pattern": "Teen maar taal",
    "instruments": [
@@ -164,24 +164,14 @@
     "Dancers wielding janbiya daggers in a synchronized rhythmic display",
     "The transition of Marfa from military camps to the Red Fort national stage"
    ],
-   "lesson_ladder": [
-    {
-     "level": "beginner",
-     "goal": "Master the basic three-beat rhythm",
-     "drills": [
-      "Clapping the teen maar rhythm",
-      "Basic rhythmic jiggling of the knees",
-      "Walking to the high-tempo beat"
-     ]
-    }
-   ],
+   "lesson_ladder": [],
    "visual_motifs": [
     "Steel pots",
     "Janbiya daggers",
     "Wooden thapi strips",
     "Siddi percussionists"
    ],
-   "instructor_persona": "A rhythmic historian with deep ties to the Hyderabadi Siddi community",
+   "instructor_persona": "",
    "music_cue": "A sudden burst of high-tempo marfa drumming with metallic thapi accents"
   },
   "connections": [
@@ -193,25 +183,7 @@
   ],
   "tradition_status": "living",
   "adaptations": {
-   "seniors": {
-    "seated_version": "Perform the rhythmic jiggling and arm movements with canes while seated",
-    "standing_version": "Reduced tempo stepping while holding a stationary support",
-    "tempo_and_range": "Slow the 'teen maar' beat significantly",
-    "counts": "1-2-3-pause",
-    "avoid": [
-     "Rapid torso shaking",
-     "Heavy swords"
-    ]
-   },
-   "children": {
-    "game_version": "Rhythm imitation game using plastic pots and sticks",
-    "duration_minutes": "5",
-    "counts": "1-2-3",
-    "avoid": [
-     "Sharp daggers",
-     "High-intensity jumping"
-    ]
-   },
+   "withheld": "not written: nothing in the sources teaches it",
    "derived": true
   },
   "confidence": 0.95,
@@ -360,5 +332,10 @@
  "unesco_ref": null,
  "unesco_related": null,
  "coords": null,
- "llm_calls": 59
+ "llm_calls": 59,
+ "tempo_check": {
+  "on": "2026-12-26",
+  "stands_in_the_sources": false,
+  "was": "140"
+ }
 }

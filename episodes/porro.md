@@ -2,7 +2,7 @@
 
 *Status: draft · built 2026-12-26 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): licensed images (3 needed); licensed reference footage
+**Gaps** (handed to the research queue): tempo (bpm); licensed images (3 needed); licensed reference footage
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)
@@ -47,12 +47,13 @@ MUSIC: diegetic (the video's own sound), underscore under narration
 NARRATION: The music is played in 2/2 time (compás partido).
 NARRATION: Traditional 'papayera' bands use trumpets, clarinets, trombones, bombardinos (euphoniums), tubas, and percussion including the bombo (bass drum), redoblante (snare), and cymbals.
 NARRATION: Listen for the Trumpet, Clarinet, Trombone, Bombardino.
-NARRATION: The pulse is 2/2 at about 105 beats a minute.
+NARRATION: The pulse is 2/2.
 NARRATION: A bright, brass-heavy sound characterized by the 'dialogue' between the bombardino and clarinets, underpinned by a driving bass drum and syncopated snare.
 ON SCREEN: Instrument names on screen as each is mentioned
 ON SCREEN: Listen later: María Varilla — Traditional / Alejandro Ramírez Ayazo; Pachito E'ché — Wolfano Alejandro Tovar García / Benny Moré; Lucho Bermúdez y Su Orquesta — Lucho Bermúdez (2011)
 ON SCREEN: Waveform or rhythm-pattern graphic: Syncopated with strong emphasis on the off-beat in the percussion
 MUSIC: the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original
+NEEDS: tempo
 
 ### 6. The costume and the setting (60 s) · `costume`
 NARRATION: Folkloric Porro is traditionally performed in town squares and during patron saint festivals.
@@ -94,11 +95,11 @@ NARRATION: Sources: 4 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the 2/2 compás partido · 13 min
+## Chapter 1 · First steps — the first steps of Porro · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the 2/2 compás partido.
-NARRATION: Level: The Pulse. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Porro.
+NARRATION: Level: beginner. Difficulty of the dance overall: beginner.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -114,14 +115,14 @@ NARRATION: Count: 1-2. The meter is 2/2.
 NARRATION: Rhythm pattern: Syncopated with strong emphasis on the off-beat in the percussion.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 73 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Establish a cadent, rhythmic bounce in 2/2 time
 NARRATION: Step 2: Maintain a close or semi-open couple hold
 NARRATION: Footwork from the sources: Circular walking steps that repeat; movements are described as 'cadencioso' (rhythmic/cadent)
-NARRATION: Drill: Marching in place to the 2/2 beat
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -130,7 +131,6 @@ COUNTS: 1-2 · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Execute repetitive circular walking steps following the beat
 NARRATION: Step 4: Incorporate complex turns (in urban/ballroom styles)
-NARRATION: Drill: Clapping the syncopated off-beat of the redoblante
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-2 · repetitions: 3
@@ -139,7 +139,6 @@ COUNTS: 1-2 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: The 'cadent' bounce: softening the knees on every beat
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -147,30 +146,28 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid rigid upper body posture; the dance requires a 'cadencioso' (rhythmic) flow
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the 2/2 pulse using heel taps and knee bounces; use arms to mimic the 'dialogue' of the clarinets. · For children: Musical Statues: Dancers must move in a circle when the brass plays and freeze when the 'palitiao' rim-strike stops.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the 2/2 pulse using heel taps and knee bounces; use arms to mimic the 'dialogue' of the clarinets. · For children: Musical Statues: Dancers must move in a circle when the brass plays and freeze when the 'palitiao' rim-strike stops. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 105 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the 2/2 compás partido.
+NARRATION: You can now: the first steps of Porro.
 NARRATION: Porro is a 'fiestero' (festive) rhythm used for celebrations, political events, and public holidays.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Basic couple travel · 13 min
+## Chapter 2 · Building the dance — the building the dance of Porro · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Basic couple travel.
-NARRATION: Level: The Circle. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Porro.
+NARRATION: Level: intermediate. Difficulty of the dance overall: beginner.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -186,12 +183,12 @@ NARRATION: Count: 1-2. The meter is 2/2.
 NARRATION: Rhythm pattern: Syncopated with strong emphasis on the off-beat in the percussion.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 73 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Respond to the 'palitiao' rim-strikes with increased energy
-NARRATION: Drill: Walking in a counter-clockwise circle with a partner
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -200,7 +197,6 @@ COUNTS: 1-2 · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Circular repetition: Continuous movement in a circle without a fixed choreography
 NARRATION: Complex turns: Intricate patterns of rotation between partners found in urban ballroom variants
-NARRATION: Drill: Maintaining the couple frame while rotating
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -210,7 +206,6 @@ COUNTS: 1-2 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Step-together-step patterns in time with the clarinet melody
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -218,30 +213,28 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid rigid upper body posture; the dance requires a 'cadencioso' (rhythmic) flow
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the 2/2 pulse using heel taps and knee bounces; use arms to mimic the 'dialogue' of the clarinets. · For children: Musical Statues: Dancers must move in a circle when the brass plays and freeze when the 'palitiao' rim-strike stops.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the 2/2 pulse using heel taps and knee bounces; use arms to mimic the 'dialogue' of the clarinets. · For children: Musical Statues: Dancers must move in a circle when the brass plays and freeze when the 'palitiao' rim-strike stops. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Couples moving in a circular path, often around a central band or space
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 105 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Basic couple travel.
+NARRATION: You can now: the building the dance of Porro.
 NARRATION: Key figures include Lucho Bermúdez and Pacho Galán, who orchestrated the genre for international audiences.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Introduction to turns · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Porro · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Introduction to turns.
-NARRATION: Level: The Flair. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Porro.
+NARRATION: Level: advanced. Difficulty of the dance overall: beginner.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -257,13 +250,13 @@ NARRATION: Count: 1-2. The meter is 2/2.
 NARRATION: Rhythm pattern: Syncopated with strong emphasis on the off-beat in the percussion.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 73 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Incorporate complex turns (in urban/ballroom styles)
 NARRATION: Step 2: Respond to the 'palitiao' rim-strikes with increased energy
-NARRATION: Drill: Simple under-arm turn for the follower
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -272,7 +265,6 @@ COUNTS: 1-2 · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Circular repetition: Continuous movement in a circle without a fixed choreography
 NARRATION: Complex turns: Intricate patterns of rotation between partners found in urban ballroom variants
-NARRATION: Drill: The 'Sabanero' sway: adding hip fluidity to the walk
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -282,7 +274,6 @@ COUNTS: 1-2 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Coordinating turns with the responsorial 'dialogue' in the music
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -290,19 +281,17 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid rigid upper body posture; the dance requires a 'cadencioso' (rhythmic) flow
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the 2/2 pulse using heel taps and knee bounces; use arms to mimic the 'dialogue' of the clarinets. · For children: Musical Statues: Dancers must move in a circle when the brass plays and freeze when the 'palitiao' rim-strike stops.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the 2/2 pulse using heel taps and knee bounces; use arms to mimic the 'dialogue' of the clarinets. · For children: Musical Statues: Dancers must move in a circle when the brass plays and freeze when the 'palitiao' rim-strike stops. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Couples moving in a circular path, often around a central band or space
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 105 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Introduction to turns.
+NARRATION: You can now: the dancing it fully of Porro.
 NARRATION: Porro is a subgenre of the Colombian Cumbia family. it shares roots with the Gaita and Fandango traditions and has influenced modern Latin American genres through its mid-century orchestral adaptations.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts
@@ -311,9 +300,9 @@ MUSIC: theme (10 s)
 
 ## Music brief (original, copyright-free)
 
-Original instrumental composition in the musical world of Porro (Colombia). Meter 2/2. Tempo about 105 bpm. Rhythm pattern: Syncopated with strong emphasis on the off-beat in the percussion. Instruments: Trumpet, Clarinet, Trombone, Bombardino, Tuba, Bombo, Redoblante, Cymbals. Vocal style: Often instrumental; when vocal, it follows a 'baile cantado' or responsorial pattern. Form: 8-bar introduction followed by regular rhythmic sections with responsorial dialogues. Mood: festive, joyful, cadent, energetic. It should sound like this: A bright, brass-heavy sound characterized by the 'dialogue' between the bombardino and clarinets, underpinned by a driving bass drum and syncopated snare. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
+Original instrumental composition in the musical world of Porro (Colombia). Meter 2/2. Rhythm pattern: Syncopated with strong emphasis on the off-beat in the percussion. Instruments: Trumpet, Clarinet, Trombone, Bombardino, Tuba, Bombo, Redoblante, Cymbals. Vocal style: Often instrumental; when vocal, it follows a 'baile cantado' or responsorial pattern. Form: 8-bar introduction followed by regular rhythmic sections with responsorial dialogues. Mood: festive, joyful, cadent, energetic. It should sound like this: A bright, brass-heavy sound characterized by the 'dialogue' between the bombardino and clarinets, underpinned by a driving bass drum and syncopated snare. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
 
-Tracks: theme (cold open and closing, 30 s); underscore (narration bed, low dynamics, 180 s); lesson_slow (chapters: step practice, 240 s, 73 bpm); lesson_full (chapters: dance it to the music, 240 s, 105 bpm)
+Tracks: theme (cold open and closing, 30 s); underscore (narration bed, low dynamics, 180 s); lesson_slow (chapters: step practice, 240 s); lesson_full (chapters: dance it to the music, 240 s)
 
 Listen before composing (never copy): María Varilla — Traditional / Alejandro Ramírez Ayazo; Pachito E'ché — Wolfano Alejandro Tovar García / Benny Moré; Lucho Bermúdez y Su Orquesta — Lucho Bermúdez (2011)
 

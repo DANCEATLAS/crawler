@@ -92,11 +92,11 @@ NARRATION: Sources: 4 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the lateral circular traveling step with a partner. · 13 min
+## Chapter 1 · First steps — the first steps of Corridinho · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the lateral circular traveling step with a partner..
-NARRATION: Level: Beginner. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Corridinho.
+NARRATION: Level: beginner. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -120,7 +120,6 @@ NEEDS: tempo
 NARRATION: Step 1: O corrido: Travel side-by-side in a large circle while holding your partner close.
 NARRATION: Step 2: O bailho é rebatido: Pause the circular travel when the beat intensifies and stamp your feet forcefully into the ground.
 NARRATION: Footwork from the sources: Lateral running steps along a circular path, vigorous foot-stamping into the ground during music accents, and tight pivoting spins.
-NARRATION: Drill: Practice side-by-side lateral step-runs along a line.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -128,7 +127,6 @@ COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: O rodado / Escovinha: Spin rapidly in place with your partner in a fast-paced waltz-like rotation.
-NARRATION: Drill: Form a circle with a partner maintaining a close embrace while stepping.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
@@ -144,9 +142,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid breaking partner embrace during fast turns or missing the music accent for the rebatido stamp.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform seated side-to-side torso sways to duple time, adding double foot-taps on the floor during music accent calls. · For children: Play 'Stop and Stamp': Children form a big circle holding hands, run sideways while music plays, and must freeze and stamp three times when the accordion strikes an accent.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform seated side-to-side torso sways to duple time, adding double foot-taps on the floor during music accent calls. · For children: Play 'Stop and Stamp': Children form a big circle holding hands, run sideways while music plays, and must freeze and stamp three times when the accordion strikes an accent. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).
@@ -156,18 +152,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the lateral circular traveling step with a partner..
+NARRATION: You can now: the first steps of Corridinho.
 NARRATION: The corridinho served as a social group dance where community members engaged in physical fitness and group entertainment.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Execute the stamped pause on musical accents. · 13 min
+## Chapter 2 · Building the dance — the building the dance of Corridinho · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Execute the stamped pause on musical accents..
-NARRATION: Level: Intermediate. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Corridinho.
+NARRATION: Level: intermediate. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -190,7 +186,6 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: O corrido: Travel side-by-side in a large circle while holding your partner close.
 NARRATION: Step 2: O bailho é rebatido: Pause the circular travel when the beat intensifies and stamp your feet forcefully into the ground.
-NARRATION: Drill: Listen for the music intensification ('repica').
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -200,7 +195,6 @@ COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
 NARRATION: Step 3: O rodado / Escovinha: Spin rapidly in place with your partner in a fast-paced waltz-like rotation.
 NARRATION: O corrido: The continuous lateral running step executed by embraced couples in a large circle.
 NARRATION: O bailho é rebatido: A sudden pause in circular travel marked by forceful foot-stamping into the ground when the music intensifies.
-NARRATION: Drill: Practice halting circular travel to execute vigorous foot-stamping on count.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -217,9 +211,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid breaking partner embrace during fast turns or missing the music accent for the rebatido stamp.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform seated side-to-side torso sways to duple time, adding double foot-taps on the floor during music accent calls. · For children: Play 'Stop and Stamp': Children form a big circle holding hands, run sideways while music plays, and must freeze and stamp three times when the accordion strikes an accent.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform seated side-to-side torso sways to duple time, adding double foot-taps on the floor during music accent calls. · For children: Play 'Stop and Stamp': Children form a big circle holding hands, run sideways while music plays, and must freeze and stamp three times when the accordion strikes an accent. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).
@@ -229,17 +221,17 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Execute the stamped pause on musical accents..
+NARRATION: You can now: the building the dance of Corridinho.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Perform seamless transitions into rapid spins ('a escovinha'). · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Corridinho · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Perform seamless transitions into rapid spins ('a escovinha')..
-NARRATION: Level: Advanced. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Corridinho.
+NARRATION: Level: advanced. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -262,7 +254,6 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: O bailho é rebatido: Pause the circular travel when the beat intensifies and stamp your feet forcefully into the ground.
 NARRATION: Step 2: O rodado / Escovinha: Spin rapidly in place with your partner in a fast-paced waltz-like rotation.
-NARRATION: Drill: Practice fast partner pivots on the spot without losing balance.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -270,7 +261,6 @@ COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: A escovinha: A fast-paced, tight rotation performed by partners spinning in place.
-NARRATION: Drill: Combine running, stamping, and spinning into a fluid sequence.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -287,9 +277,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid breaking partner embrace during fast turns or missing the music accent for the rebatido stamp.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform seated side-to-side torso sways to duple time, adding double foot-taps on the floor during music accent calls. · For children: Play 'Stop and Stamp': Children form a big circle holding hands, run sideways while music plays, and must freeze and stamp three times when the accordion strikes an accent.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform seated side-to-side torso sways to duple time, adding double foot-taps on the floor during music accent calls. · For children: Play 'Stop and Stamp': Children form a big circle holding hands, run sideways while music plays, and must freeze and stamp three times when the accordion strikes an accent. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).
@@ -299,7 +287,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Perform seamless transitions into rapid spins ('a escovinha')..
+NARRATION: You can now: the dancing it fully of Corridinho.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card

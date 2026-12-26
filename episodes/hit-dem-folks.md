@@ -89,11 +89,11 @@ NARRATION: Sources: 2 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the basic arm cross and U-shape sequence · 13 min
+## Chapter 1 · First steps — the first steps of Hit Dem Folks · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the basic arm cross and U-shape sequence.
-NARRATION: Level: Beginner. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Hit Dem Folks.
+NARRATION: Level: beginner. Difficulty of the dance overall: beginner.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -114,7 +114,6 @@ NEEDS: tempo, meter
 NARRATION: Step 1: Cross arms twice in front of the body
 NARRATION: Step 2: Raise arms in a 'U' shape
 NARRATION: Footwork from the sources: lifts one leg during the signature hit
-NARRATION: Drill: Cross arms twice smoothly in front of the chest
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -123,7 +122,6 @@ COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Bend arms inward toward the center of the body into a flexing pose
 NARRATION: Step 4: Lift one leg simultaneously with the inward arm bend on the specific beat
-NARRATION: Drill: Raise arms into a 'U' shape
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
@@ -132,7 +130,6 @@ COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Practice the transition from cross to U
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -142,9 +139,7 @@ NARRATION: Teachers of this dance warn against: doing the hit in the wrong part 
 NARRATION: Teachers of this dance warn against: being too lazy to try the move
 NARRATION: Teachers of this dance warn against: bringing the leg up too far to the side resembling an a shape
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the arm crosses and U-shape movements while seated in a chair with upright posture. · For children: A rhythm game where children freeze in the 'flexing hit' pose whenever the music pauses.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the arm crosses and U-shape movements while seated in a chair with upright posture. · For children: A rhythm game where children freeze in the 'flexing hit' pose whenever the music pauses. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4-5-6-7-8.
@@ -154,18 +149,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the basic arm cross and U-shape sequence.
+NARRATION: You can now: the first steps of Hit Dem Folks.
 NARRATION: The dance gained prominence through social media challenges, group dance videos, and circle-style formats where performers take turns executing improvised routines.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Add the signature hit and leg lift on the beat · 13 min
+## Chapter 2 · Building the dance — the building the dance of Hit Dem Folks · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Add the signature hit and leg lift on the beat.
-NARRATION: Level: Intermediate. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Hit Dem Folks.
+NARRATION: Level: intermediate. Difficulty of the dance overall: beginner.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -185,7 +180,6 @@ NEEDS: tempo, meter
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Cross arms twice in front of the body
 NARRATION: Step 2: Raise arms in a 'U' shape
-NARRATION: Drill: Bend arms inward toward the chest
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -195,7 +189,6 @@ COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 NARRATION: Step 3: Bend arms inward toward the center of the body into a flexing pose
 NARRATION: Step 4: Lift one leg simultaneously with the inward arm bend on the specific beat
 NARRATION: The Hit: Performer raises their arms, bends them inward toward the center of the body, and lifts one leg in a flexing pose synchronized to the beat.
-NARRATION: Drill: Simultaneously lift one leg off the floor
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -205,7 +198,6 @@ COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Sync the arm bend and leg lift to a heavy hip-hop beat
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -215,9 +207,7 @@ NARRATION: Teachers of this dance warn against: doing the hit in the wrong part 
 NARRATION: Teachers of this dance warn against: being too lazy to try the move
 NARRATION: Teachers of this dance warn against: bringing the leg up too far to the side resembling an a shape
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the arm crosses and U-shape movements while seated in a chair with upright posture. · For children: A rhythm game where children freeze in the 'flexing hit' pose whenever the music pauses.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the arm crosses and U-shape movements while seated in a chair with upright posture. · For children: A rhythm game where children freeze in the 'flexing hit' pose whenever the music pauses. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4-5-6-7-8.
@@ -227,18 +217,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Add the signature hit and leg lift on the beat.
+NARRATION: You can now: the building the dance of Hit Dem Folks.
 NARRATION: Key figures include JacRabbit, who performed an early version in 2011; the dance duo Ayo and Teo, who played a major role in popularization; and Atlanta-based dance duo Meechie and Toosi, who were early adopters and pioneers of the group dance circle format.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Improvise within a group dance circle format · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Hit Dem Folks · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Improvise within a group dance circle format.
-NARRATION: Level: Advanced. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Hit Dem Folks.
+NARRATION: Level: advanced. Difficulty of the dance overall: beginner.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -258,7 +248,6 @@ NEEDS: tempo, meter
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Bend arms inward toward the center of the body into a flexing pose
 NARRATION: Step 2: Lift one leg simultaneously with the inward arm bend on the specific beat
-NARRATION: Drill: Execute Hit Dem Folks consecutively with varied phrasing
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -266,7 +255,6 @@ COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: The Hit: Performer raises their arms, bends them inward toward the center of the body, and lifts one leg in a flexing pose synchronized to the beat.
-NARRATION: Drill: Incorporate pantomime or Memphis Jookin elements
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -276,7 +264,6 @@ COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Transition smoothly into a collaborative group routine
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -286,9 +273,7 @@ NARRATION: Teachers of this dance warn against: doing the hit in the wrong part 
 NARRATION: Teachers of this dance warn against: being too lazy to try the move
 NARRATION: Teachers of this dance warn against: bringing the leg up too far to the side resembling an a shape
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the arm crosses and U-shape movements while seated in a chair with upright posture. · For children: A rhythm game where children freeze in the 'flexing hit' pose whenever the music pauses.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the arm crosses and U-shape movements while seated in a chair with upright posture. · For children: A rhythm game where children freeze in the 'flexing hit' pose whenever the music pauses. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4-5-6-7-8.
@@ -298,7 +283,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Improvise within a group dance circle format.
+NARRATION: You can now: the dancing it fully of Hit Dem Folks.
 NARRATION: Hit Dem Folks belongs to the lineage of Southern rap culture and Black dance trends.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

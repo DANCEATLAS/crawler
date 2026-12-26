@@ -2,7 +2,7 @@
 
 *Status: draft · built 2026-12-26 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): a verified recording to listen to; a hero video; licensed images (3 needed); licensed reference footage
+**Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; a hero video; licensed images (3 needed); licensed reference footage
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)
@@ -47,12 +47,13 @@ MUSIC: diegetic (the video's own sound), underscore under narration
 NARRATION: Stave dances are set to traditional English country dance tunes.
 NARRATION: Historic reports mention accordion music, such as performance by Mr. J. Andrews of Godney at Henton club days.
 NARRATION: Listen for the Accordion.
-NARRATION: The pulse is 2/4, 6/8, or 4/4 country dance meter at about 117 beats a minute.
+NARRATION: The pulse is 2/4, 6/8, or 4/4 country dance meter.
 NARRATION: Lively traditional English country dance melodies driven by accordion accompaniment, characterized by clear rhythmic cadence suitable for stepping and processional figures.
 ON SCREEN: Instrument names on screen as each is mentioned
 ON SCREEN: Verified recording — MISSING
 ON SCREEN: Waveform or rhythm-pattern graphic: Lively duple or triple country dance pulse supporting polka and skip-change traveling steps
 MUSIC: the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original
+NEEDS: tempo
 
 ### 6. The costume and the setting (60 s) · `costume`
 NARRATION: Historical costume reflected friendly society rules requiring members to wear 'Sunday best'.
@@ -93,11 +94,11 @@ NARRATION: Sources: 2 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master stave carriage and basic traveling step. · 13 min
+## Chapter 1 · First steps — the first steps of Stave dancing · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master stave carriage and basic traveling step..
-NARRATION: Level: Beginner. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Stave dancing.
+NARRATION: Level: beginner. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -113,14 +114,14 @@ NARRATION: Count: 1-2, 1-2 (two beats a bar; practice pulse only). The meter is 
 NARRATION: Rhythm pattern: Lively duple or triple country dance pulse supporting polka and skip-change traveling steps.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 81 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Stave rest: Hold four-to-six foot pole securely resting over the right shoulder.
 NARRATION: Step 2: Dorset skip-change step: Step forward with rhythmic lift and skip action to travel within figures.
 NARRATION: Footwork from the sources: Double-stepping, ranting/polka traveling step, Dorset skip-change step, and board step dancing.
-NARRATION: Drill: Practice posture while balancing pole over right shoulder.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -129,7 +130,6 @@ COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Ranting step: Execute a crisp traveling polka step maintaining set rhythm.
 NARRATION: Step 4: Double-stepping: Perform double-step footwork while navigating set formations.
-NARRATION: Drill: Perform Dorset skip-change step along a straight line.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
@@ -145,30 +145,28 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Dropping or swinging staves unsafely in tight set formations.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform stave carriage and arm movements seated, raising a light wooden stick overhead to form arches without footwork. · For children: Create a ribbon-braiding or archway maze game using light foam or wooden poles in groups of four.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform stave carriage and arm movements seated, raising a light wooden stick overhead to form arches without footwork. · For children: Create a ribbon-braiding or archway maze game using light foam or wooden poles in groups of four. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 117 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master stave carriage and basic traveling step..
+NARRATION: You can now: the first steps of Stave dancing.
 NARRATION: Stave dancing took place during annual friendly society 'club walks' on Whit-Monday and Midsummer's Day, as well as community weddings.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Execute set figures with staves. · 13 min
+## Chapter 2 · Building the dance — the building the dance of Stave dancing · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Execute set figures with staves..
-NARRATION: Level: Intermediate. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Stave dancing.
+NARRATION: Level: intermediate. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -184,12 +182,12 @@ NARRATION: Count: 1-2, 1-2 (two beats a bar; practice pulse only). The meter is 
 NARRATION: Rhythm pattern: Lively duple or triple country dance pulse supporting polka and skip-change traveling steps.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 81 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Rose figure: Raise staves aloft together with four dancers to form a central square.
-NARRATION: Drill: Perform ranting polka step in sets of four.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -198,7 +196,6 @@ COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Rose figure: Four dancers raise their staves aloft together to form a square canopy.
 NARRATION: Stave arch: Dancers raise staves overhead to create archways for partners to pass under.
-NARRATION: Drill: Form arches using staves while maintaining step rhythm.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -215,30 +212,28 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Dropping or swinging staves unsafely in tight set formations.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform stave carriage and arm movements seated, raising a light wooden stick overhead to form arches without footwork. · For children: Create a ribbon-braiding or archway maze game using light foam or wooden poles in groups of four.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform stave carriage and arm movements seated, raising a light wooden stick overhead to form arches without footwork. · For children: Create a ribbon-braiding or archway maze game using light foam or wooden poles in groups of four. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).
 NARRATION: Full tempo, the whole sequence, twice. Formation: Processional paths or sets of four, six, eight, or more dancers executing country dance figures.
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 117 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Execute set figures with staves..
+NARRATION: You can now: the building the dance of Stave dancing.
 NARRATION: Roy Dommett, a scientist and folk dance researcher, recovered historical references and manuscripts (including notes collected by Maud Karpeles) in the 1970s and re-choreographed stave dances.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Master complex figures and twirls. · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Stave dancing · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Master complex figures and twirls..
-NARRATION: Level: Advanced. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Stave dancing.
+NARRATION: Level: advanced. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -254,13 +249,13 @@ NARRATION: Count: 1-2, 1-2 (two beats a bar; practice pulse only). The meter is 
 NARRATION: Rhythm pattern: Lively duple or triple country dance pulse supporting polka and skip-change traveling steps.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 81 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Double-stepping: Perform double-step footwork while navigating set formations.
 NARRATION: Step 2: Rose figure: Raise staves aloft together with four dancers to form a central square.
-NARRATION: Drill: Execute four-dancer overhead rose figure.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -268,7 +263,6 @@ COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Overhead twirl: Individual dancer twirls the stave overhead as part of a solo step segment.
-NARRATION: Drill: Perform individual overhead stave twirl combined with step dancing.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -285,19 +279,17 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Dropping or swinging staves unsafely in tight set formations.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform stave carriage and arm movements seated, raising a light wooden stick overhead to form arches without footwork. · For children: Create a ribbon-braiding or archway maze game using light foam or wooden poles in groups of four.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform stave carriage and arm movements seated, raising a light wooden stick overhead to form arches without footwork. · For children: Create a ribbon-braiding or archway maze game using light foam or wooden poles in groups of four. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).
 NARRATION: Full tempo, the whole sequence, twice. Formation: Processional paths or sets of four, six, eight, or more dancers executing country dance figures.
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 117 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master complex figures and twirls..
+NARRATION: You can now: the dancing it fully of Stave dancing.
 NARRATION: Stave dancing bridges Victorian friendly society civic ritual and English social country dance.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts
@@ -306,9 +298,9 @@ MUSIC: theme (10 s)
 
 ## Music brief (original, copyright-free)
 
-Original instrumental composition in the musical world of Stave dancing (United Kingdom). Meter 2/4, 6/8, or 4/4 country dance meter. Tempo about 117 bpm. Rhythm pattern: Lively duple or triple country dance pulse supporting polka and skip-change traveling steps. Instruments: Accordion. Vocal style: Instrumental accompaniment. Form: AABB binary country dance tune structure. Mood: festive, brisk, fraternal, traditional. It should sound like this: Lively traditional English country dance melodies driven by accordion accompaniment, characterized by clear rhythmic cadence suitable for stepping and processional figures. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
+Original instrumental composition in the musical world of Stave dancing (United Kingdom). Meter 2/4, 6/8, or 4/4 country dance meter. Rhythm pattern: Lively duple or triple country dance pulse supporting polka and skip-change traveling steps. Instruments: Accordion. Vocal style: Instrumental accompaniment. Form: AABB binary country dance tune structure. Mood: festive, brisk, fraternal, traditional. It should sound like this: Lively traditional English country dance melodies driven by accordion accompaniment, characterized by clear rhythmic cadence suitable for stepping and processional figures. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
 
-Tracks: theme (cold open and closing, 30 s); underscore (narration bed, low dynamics, 180 s); lesson_slow (chapters: step practice, 240 s, 81 bpm); lesson_full (chapters: dance it to the music, 240 s, 117 bpm)
+Tracks: theme (cold open and closing, 30 s); underscore (narration bed, low dynamics, 180 s); lesson_slow (chapters: step practice, 240 s); lesson_full (chapters: dance it to the music, 240 s)
 
 Rules: Original composition only — no sampling, no melody of any existing recording, no lyrics from any song. Traditional public-domain tunes may be used only when the profile names them and a public-domain source is on file; otherwise compose new material in the idiom. Keep the proportions true: the meter, the tempo range and the instrument roles the sources describe. Label every generated track with the tool, the date and this brief, so provenance is always clear.
 

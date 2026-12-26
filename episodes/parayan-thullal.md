@@ -92,11 +92,11 @@ NARRATION: Sources: 2 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the erect posture · 13 min
+## Chapter 1 · First steps — the first steps of Parayan Thullal · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the erect posture.
-NARRATION: Level: 1. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Parayan Thullal.
+NARRATION: Level: beginner. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -120,7 +120,6 @@ NEEDS: tempo
 NARRATION: Step 1: Assume an erect standing posture
 NARRATION: Step 2: Observe the Mallika metre rhythm
 NARRATION: Footwork from the sources: Very little dance element; primarily standing
-NARRATION: Drill: Standing still for 3 minutes with focused breathing
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -129,7 +128,6 @@ COUNTS: count the Mallika metre bar out loud, then in pairs of bars · repetitio
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Begin hand gestures (mudras) to mirror the sung verse
 NARRATION: Step 4: Maintain minimal lower body movement while pivoting to face the audience
-NARRATION: Drill: Slowly pivoting the torso while keeping the feet planted
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: count the Mallika metre bar out loud, then in pairs of bars · repetitions: 3
@@ -145,9 +143,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid fast or jerky movements which contradict the slow tempo and spiritual nature of the form.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: The dance is highly suitable for a seated version as it emphasizes hand gestures and an erect upper body. · For children: The 'Snake King' game: children wear paper snake crowns and must tell a story using only their hands while moving as slowly as possible.
 MUSIC: silence
-OPTIONS: Seated or supported option: The dance is highly suitable for a seated version as it emphasizes hand gestures and an erect upper body. · For children: The 'Snake King' game: children wear paper snake crowns and must tell a story using only their hands while moving as slowly as possible. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: count the Mallika metre bar out loud, then in pairs of bars.
@@ -157,18 +153,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the erect posture.
+NARRATION: You can now: the first steps of Parayan Thullal.
 NARRATION: Parayan Thullal is typically performed in the morning.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Introduction to Mallika Metre · 13 min
+## Chapter 2 · Building the dance — the building the dance of Parayan Thullal · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Introduction to Mallika Metre.
-NARRATION: Level: 2. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Parayan Thullal.
+NARRATION: Level: intermediate. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -191,7 +187,6 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Assume an erect standing posture
 NARRATION: Step 2: Observe the Mallika metre rhythm
-NARRATION: Drill: Clapping the slow rhythm of the Mallika metre
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -201,7 +196,6 @@ COUNTS: count the Mallika metre bar out loud, then in pairs of bars · repetitio
 NARRATION: Step 3: Begin hand gestures (mudras) to mirror the sung verse
 NARRATION: Step 4: Maintain minimal lower body movement while pivoting to face the audience
 NARRATION: Erect Narrative Stance: The performer stands straight, focusing all energy into the hand gestures and facial expressions.
-NARRATION: Drill: Walking in place to the slow beat without lifting feet high
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -218,9 +212,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid fast or jerky movements which contradict the slow tempo and spiritual nature of the form.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: The dance is highly suitable for a seated version as it emphasizes hand gestures and an erect upper body. · For children: The 'Snake King' game: children wear paper snake crowns and must tell a story using only their hands while moving as slowly as possible.
 MUSIC: silence
-OPTIONS: Seated or supported option: The dance is highly suitable for a seated version as it emphasizes hand gestures and an erect upper body. · For children: The 'Snake King' game: children wear paper snake crowns and must tell a story using only their hands while moving as slowly as possible. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: count the Mallika metre bar out loud, then in pairs of bars.
@@ -230,18 +222,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Introduction to Mallika Metre.
+NARRATION: You can now: the building the dance of Parayan Thullal.
 NARRATION: The tradition is associated with the broader history of Kerala's performing arts, which includes masters like Mani Madhava Chakyar and the pedagogical influence of the Kerala Kalamandalam institution.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Basic Gestural Storytelling · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Parayan Thullal · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Basic Gestural Storytelling.
-NARRATION: Level: 3. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Parayan Thullal.
+NARRATION: Level: advanced. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -264,7 +256,6 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Begin hand gestures (mudras) to mirror the sung verse
 NARRATION: Step 2: Maintain minimal lower body movement while pivoting to face the audience
-NARRATION: Drill: Learning three basic mudras used in Parayan Thullal
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -272,7 +263,6 @@ COUNTS: count the Mallika metre bar out loud, then in pairs of bars · repetitio
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Erect Narrative Stance: The performer stands straight, focusing all energy into the hand gestures and facial expressions.
-NARRATION: Drill: Synchronizing a single gesture with a slow vocal cue
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -289,9 +279,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid fast or jerky movements which contradict the slow tempo and spiritual nature of the form.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: The dance is highly suitable for a seated version as it emphasizes hand gestures and an erect upper body. · For children: The 'Snake King' game: children wear paper snake crowns and must tell a story using only their hands while moving as slowly as possible.
 MUSIC: silence
-OPTIONS: Seated or supported option: The dance is highly suitable for a seated version as it emphasizes hand gestures and an erect upper body. · For children: The 'Snake King' game: children wear paper snake crowns and must tell a story using only their hands while moving as slowly as possible. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: count the Mallika metre bar out loud, then in pairs of bars.
@@ -301,7 +289,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Basic Gestural Storytelling.
+NARRATION: You can now: the dancing it fully of Parayan Thullal.
 NARRATION: The dance is a subclass of Kerala dance and is categorized as a type of dance-drama and poetic performance form native to India.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

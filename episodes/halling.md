@@ -91,11 +91,11 @@ NARRATION: Sources: 4 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the sharp 2/4 and 6/8 rhythmic step sequences · 13 min
+## Chapter 1 · First steps — the first steps of Halling · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the sharp 2/4 and 6/8 rhythmic step sequences.
-NARRATION: Level: Beginner. Difficulty of the dance overall: advanced.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Halling.
+NARRATION: Level: beginner. Difficulty of the dance overall: advanced.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -117,7 +117,6 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NARRATION: Step 1: Step rhythmically in 2/4 or 6/8 meter to establish impetus.
 NARRATION: Step 2: Execute kruking (hooked dancing) close to the floor.
 NARRATION: Footwork from the sources: Rhythmic step sequences individually ordered by the dancer, incorporating low hooked movements (kruking) and high leaping kicks.
-NARRATION: Drill: Practice rhythmic walking steps in time with fiddle accentuation.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -126,7 +125,6 @@ COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Perform acrobatic maneuvers such as nakkespretten or hodestift.
 NARRATION: Step 4: Leap into the air to attempt the hallingkast, kicking a target held 230-280 cm high.
-NARRATION: Drill: Execute basic foot placements maintaining continuous tempo at 100 bpm.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
@@ -153,18 +151,18 @@ ON SCREEN: Track: lesson_full at 105 bpm
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the sharp 2/4 and 6/8 rhythmic step sequences.
+NARRATION: You can now: the first steps of Halling.
 NARRATION: Halling serves as an athletic display and friendly competition highlighting agility and power.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Develop ground control and low crouched movement (kruking) · 13 min
+## Chapter 2 · Building the dance — the building the dance of Halling · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Develop ground control and low crouched movement (kruking).
-NARRATION: Level: Intermediate. Difficulty of the dance overall: advanced.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Halling.
+NARRATION: Level: intermediate. Difficulty of the dance overall: advanced.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -185,7 +183,6 @@ MUSIC: lesson_slow (clicks only until the step lands)
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Step rhythmically in 2/4 or 6/8 meter to establish impetus.
 NARRATION: Step 2: Execute kruking (hooked dancing) close to the floor.
-NARRATION: Drill: Practice low hooked steps close to the floor.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -196,7 +193,6 @@ NARRATION: Step 3: Perform acrobatic maneuvers such as nakkespretten or hodestif
 NARRATION: Step 4: Leap into the air to attempt the hallingkast, kicking a target held 230-280 cm high.
 NARRATION: hallingkast: A high leaping kick targeting a hat held on a stick 230 to 280 cm above the floor.
 NARRATION: kruking: Hooked dancing performed close to the ground.
-NARRATION: Drill: Build core stability for sudden level transitions.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -224,18 +220,18 @@ ON SCREEN: Track: lesson_full at 105 bpm
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Develop ground control and low crouched movement (kruking).
+NARRATION: You can now: the building the dance of Halling.
 NARRATION: Olav Thorshaug performed halling shows in the United States around 1910–1920, incorporating headspins into his routines.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Execute the high vertical leap for the hallingkast · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Halling · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Execute the high vertical leap for the hallingkast.
-NARRATION: Level: Advanced. Difficulty of the dance overall: advanced.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Halling.
+NARRATION: Level: advanced. Difficulty of the dance overall: advanced.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -256,7 +252,6 @@ MUSIC: lesson_slow (clicks only until the step lands)
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Perform acrobatic maneuvers such as nakkespretten or hodestift.
 NARRATION: Step 2: Leap into the air to attempt the hallingkast, kicking a target held 230-280 cm high.
-NARRATION: Drill: Practice targeted jump kicks aiming at elevated marks.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -265,7 +260,6 @@ COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: nakkespretten: A neck jump maneuver.
 NARRATION: hodestift: An acrobatic move going over the head.
-NARRATION: Drill: Combine kruking, neck jumps, and full hallingkast attempts into a fluid solo routine.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -293,7 +287,7 @@ ON SCREEN: Track: lesson_full at 105 bpm
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Execute the high vertical leap for the hallingkast.
+NARRATION: You can now: the dancing it fully of Halling.
 NARRATION: Categorized as a Norwegian bygdedans (folk dance), halling developed alongside regional solo men's traditions and Renaissance-style suite pairings with the springar, evolving into both a competitive folk tradition and a contemporary stage dance.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

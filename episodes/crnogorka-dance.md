@@ -84,11 +84,11 @@ NARRATION: Sources: 2 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the handhold and elevated stance · 13 min
+## Chapter 1 · First steps — the first steps of Crnogorka (dance) · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the handhold and elevated stance.
-NARRATION: Level: Level 1: Formation and Stance. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Crnogorka (dance).
+NARRATION: Level: beginner. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -110,7 +110,6 @@ NEEDS: tempo
 NARRATION: Step 1: Begin in a half-circle formation holding hands with adjacent dancers
 NARRATION: Step 2: Step lightly on the balls of the feet with quick, small steps
 NARRATION: Footwork from the sources: Quick and small steps on half feet combined with jumps
-NARRATION: Drill: Establish the half-circle spacing with handholds
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -118,7 +117,6 @@ COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Execute vertical jumps while maintaining the handhold and half-circle shape
-NARRATION: Drill: Rise onto half-feet and hold posture
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
@@ -127,7 +125,6 @@ COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Step in place on half-feet to 2/4 meter
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -135,9 +132,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Dropping flat onto the heels or losing line tension during the jumps
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform small rhythmic toe-taps and heel-lifts while seated in a semi-circle, clasping hands or holding a shared rope to maintain the chain feel. · For children: A follow-the-leader game in a half circle where dancers match the leader's quick half-toe running steps and freeze into small hops on cue.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform small rhythmic toe-taps and heel-lifts while seated in a semi-circle, clasping hands or holding a shared rope to maintain the chain feel. · For children: A follow-the-leader game in a half circle where dancers match the leader's quick half-toe running steps and freeze into small hops on cue. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).
@@ -147,18 +142,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the handhold and elevated stance.
+NARRATION: You can now: the first steps of Crnogorka (dance).
 NARRATION: The dance functions as a communal mixed-gender oro for social gatherings and regional celebrations in the Skopje area.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Coordinate rapid footwork across the chain · 13 min
+## Chapter 2 · Building the dance — the building the dance of Crnogorka (dance) · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Coordinate rapid footwork across the chain.
-NARRATION: Level: Level 2: Quick Traveling Steps. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Crnogorka (dance).
+NARRATION: Level: intermediate. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -179,7 +174,6 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Begin in a half-circle formation holding hands with adjacent dancers
 NARRATION: Step 2: Step lightly on the balls of the feet with quick, small steps
-NARRATION: Drill: Small directional traveling steps on balls of feet
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -189,7 +183,6 @@ COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
 NARRATION: Step 3: Execute vertical jumps while maintaining the handhold and half-circle shape
 NARRATION: Half-foot travel: Rapid, compact steps staying elevated on the balls of the feet
 NARRATION: Oro jump: Repeated jumps executed while holding hands in the half-circle
-NARRATION: Drill: Pacing steps evenly without dragging
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -199,7 +192,6 @@ COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Following the leader curve along the half circle
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -207,9 +199,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Dropping flat onto the heels or losing line tension during the jumps
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform small rhythmic toe-taps and heel-lifts while seated in a semi-circle, clasping hands or holding a shared rope to maintain the chain feel. · For children: A follow-the-leader game in a half circle where dancers match the leader's quick half-toe running steps and freeze into small hops on cue.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform small rhythmic toe-taps and heel-lifts while seated in a semi-circle, clasping hands or holding a shared rope to maintain the chain feel. · For children: A follow-the-leader game in a half circle where dancers match the leader's quick half-toe running steps and freeze into small hops on cue. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).
@@ -219,18 +209,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Coordinate rapid footwork across the chain.
+NARRATION: You can now: the building the dance of Crnogorka (dance).
 NARRATION: Mihailo Dimovski documented the choreography and musical structure of Crnogorka in his 1977 publication Macedonian Folk Dances.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Incorporate jumps cleanly into the quick steps · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Crnogorka (dance) · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Incorporate jumps cleanly into the quick steps.
-NARRATION: Level: Level 3: Jumps and Integration. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Crnogorka (dance).
+NARRATION: Level: advanced. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -251,7 +241,6 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Step lightly on the balls of the feet with quick, small steps
 NARRATION: Step 2: Execute vertical jumps while maintaining the handhold and half-circle shape
-NARRATION: Drill: Two-foot vertical spring in rhythm
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -260,7 +249,6 @@ COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Half-foot travel: Rapid, compact steps staying elevated on the balls of the feet
 NARRATION: Oro jump: Repeated jumps executed while holding hands in the half-circle
-NARRATION: Drill: Alternating rapid steps with sudden jumps
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -270,7 +258,6 @@ COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Full sequence performed to gajda music
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -278,9 +265,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Dropping flat onto the heels or losing line tension during the jumps
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform small rhythmic toe-taps and heel-lifts while seated in a semi-circle, clasping hands or holding a shared rope to maintain the chain feel. · For children: A follow-the-leader game in a half circle where dancers match the leader's quick half-toe running steps and freeze into small hops on cue.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform small rhythmic toe-taps and heel-lifts while seated in a semi-circle, clasping hands or holding a shared rope to maintain the chain feel. · For children: A follow-the-leader game in a half circle where dancers match the leader's quick half-toe running steps and freeze into small hops on cue. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).
@@ -290,7 +275,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Incorporate jumps cleanly into the quick steps.
+NARRATION: You can now: the dancing it fully of Crnogorka (dance).
 NARRATION: Crnogorka is classified taxonomically as a type of Macedonian oro, maintaining chain dance practices documented by the Institut za folklor.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

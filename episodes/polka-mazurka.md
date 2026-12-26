@@ -89,11 +89,11 @@ NARRATION: Sources: 6 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the 3/4 timing · 13 min
+## Chapter 1 · First steps — the first steps of polka-mazurka · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the 3/4 timing.
-NARRATION: Level: Beginner. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 1 — First steps. Today: the first steps of polka-mazurka.
+NARRATION: Level: beginner. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -115,7 +115,6 @@ NEEDS: tempo
 NARRATION: Step 1: Glide left foot sidewise to 2nd position (count one)
 NARRATION: Step 2: Draw right foot to 1st position (count two)
 NARRATION: Footwork from the sources: One Mazurka step and one Polka step, totaling six counts over two measures.
-NARRATION: Drill: Clapping the 1-2-3 beat
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -124,7 +123,6 @@ COUNTS: 1-2-3, 2-2-3 (three counts a bar) · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Place left foot in 2nd position with no weight (count three)
 NARRATION: Step 4: Hop on right foot (count four)
-NARRATION: Drill: Walking in 3/4 time
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-2-3, 2-2-3 (three counts a bar) · repetitions: 3
@@ -150,18 +148,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the 3/4 timing.
+NARRATION: You can now: the first steps of polka-mazurka.
 NARRATION: It was a social ballroom dance, valued for its elegance and ability to express romantic sentiment.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Execute the six-count step · 13 min
+## Chapter 2 · Building the dance — the building the dance of polka-mazurka · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Execute the six-count step.
-NARRATION: Level: Intermediate. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of polka-mazurka.
+NARRATION: Level: intermediate. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -181,7 +179,6 @@ NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Repeat sequence with opposite foot for counts five and six
-NARRATION: Drill: Glide-draw-hop sequence
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -189,7 +186,6 @@ COUNTS: 1-2-3, 2-2-3 (three counts a bar) · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Polka-Mazurka Step: A combination of a glide, draw, and hop spanning two measures.
-NARRATION: Drill: Partner mirroring
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -216,7 +212,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Execute the six-count step.
+NARRATION: You can now: the building the dance of polka-mazurka.
 NARRATION: Johann Strauss II, Josef Strauss, and Eduard Strauss are the most prominent composers associated with the genre.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts

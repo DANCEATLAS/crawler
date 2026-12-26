@@ -2,7 +2,7 @@
  "slug": "odissi",
  "name": "Odissi",
  "pack_version": "e2",
- "built_at": "2026-12-26T03:48:18Z",
+ "built_at": "2026-12-26T07:57:20Z",
  "researched_at": "2026-12-24T17:46:15Z",
  "qc_score": 10.0,
  "status": "withheld-chapters",
@@ -123,7 +123,7 @@
      "The dance is strictly performed to Odissi music, an independent classical music tradition governed by distinct ragas and talas.",
      "Key rhythmic cycles (talas) include Ekatali, Khemata, Rupaka, Tripata, Jhampa, Jati Tala, Adatali, Matha, Aditala, Sarimana, and Kuduka.",
      "Listen for the Mardala (pakhawaj), Flute, Violin, Sitar.",
-     "The pulse is Varies by tala (e.g., Ekatali, Rupaka, Tripata, Aditala) at about 110 beats a minute.",
+     "The pulse is Varies by tala (e.g., Ekatali, Rupaka, Tripata, Aditala).",
      "Melodic Odissi ragas sung in Sanskrit or Odia accompanied by flute and string instruments, driven by rhythmic percussion patterns on the mardala and crisp foot-bell resonance."
     ],
     "on_screen": [
@@ -131,7 +131,10 @@
      "Verified recording — MISSING",
      "Waveform or rhythm-pattern graphic: Strict classical Odissi tala structures featuring progressive accelerations (crescendo) in Pallavi sections."
     ],
-    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original"
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "tempo"
+    ]
    },
    {
     "code": "costume",
@@ -209,7 +212,7 @@
   "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
   "rights_status": "not_assessed",
   "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
-  "tempo_bpm": 110,
+  "tempo_bpm": null,
   "meter": "Varies by tala (e.g., Ekatali, Rupaka, Tripata, Aditala)",
   "rhythm_pattern": "Strict classical Odissi tala structures featuring progressive accelerations (crescendo) in Pallavi sections.",
   "instruments": [
@@ -230,7 +233,7 @@
   ],
   "sound_description": "Melodic Odissi ragas sung in Sanskrit or Odia accompanied by flute and string instruments, driven by rhythmic percussion patterns on the mardala and crisp foot-bell resonance.",
   "listen_before_composing": [],
-  "prompt": "Original instrumental composition in the musical world of Odissi (India). Meter Varies by tala (e.g., Ekatali, Rupaka, Tripata, Aditala). Tempo about 110 bpm. Rhythm pattern: Strict classical Odissi tala structures featuring progressive accelerations (crescendo) in Pallavi sections.. Instruments: Mardala (pakhawaj), Flute, Violin, Sitar, Manjira (cymbals). Vocal style: Classical Odissi vocal singing in Odia and Sanskrit, emphasizing classical ragas.. Form: Sequential structure progressing from devotional hymns to rhythmic non-melodic percussion and lyrical poetic verses.. Mood: devotional, lyrical, sensuous, rhythmic, serene. It should sound like this: Melodic Odissi ragas sung in Sanskrit or Odia accompanied by flute and string instruments, driven by rhythmic percussion patterns on the mardala and crisp foot-bell resonance. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "prompt": "Original instrumental composition in the musical world of Odissi (India). Meter Varies by tala (e.g., Ekatali, Rupaka, Tripata, Aditala). Rhythm pattern: Strict classical Odissi tala structures featuring progressive accelerations (crescendo) in Pallavi sections.. Instruments: Mardala (pakhawaj), Flute, Violin, Sitar, Manjira (cymbals). Vocal style: Classical Odissi vocal singing in Odia and Sanskrit, emphasizing classical ragas.. Form: Sequential structure progressing from devotional hymns to rhythmic non-melodic percussion and lyrical poetic verses.. Mood: devotional, lyrical, sensuous, rhythmic, serene. It should sound like this: Melodic Odissi ragas sung in Sanskrit or Odia accompanied by flute and string instruments, driven by rhythmic percussion patterns on the mardala and crisp foot-bell resonance. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
   "tracks": [
    {
     "id": "theme",
@@ -246,13 +249,13 @@
     "id": "lesson_slow",
     "use": "chapters: step practice",
     "length_s": 240,
-    "tempo_bpm": 77
+    "tempo_bpm": null
    },
    {
     "id": "lesson_full",
     "use": "chapters: dance it to the music",
     "length_s": 240,
-    "tempo_bpm": 110
+    "tempo_bpm": null
    }
   ],
   "rules": [
@@ -394,6 +397,7 @@
  },
  "teaching_formula": null,
  "gaps": [
+  "tempo (bpm)",
   "a verified recording to listen to",
   "the hero video's vision check"
  ],
@@ -409,6 +413,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "3a6a29dc287362933f3237eb64b368379686375161d576d8c21d12ab3791ca07",
+ "input_fingerprint": "ca6000915ebbf88ac1dbc0b4d3bd16b63a22f66b2815b4033b552ded07ad0cc3",
  "hero_checked": null
 }

@@ -2,7 +2,7 @@
 
 *Status: draft · built 2026-12-26 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): a verified recording to listen to
+**Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)
@@ -47,12 +47,13 @@ MUSIC: diegetic (the video's own sound), underscore under narration
 NARRATION: The dance is set to gamelan gong kebyar music characterized by explosive bursts, dynamic volume shifts, and fast tempos.
 NARRATION: A key element of the musical arrangement is the interaction between the lead drummer and the soloist.
 NARRATION: Listen for the Gamelan gong kebyar, Kendang (drum), Gongs.
-NARRATION: The pulse is 4/4 at about 240 beats a minute.
+NARRATION: The pulse is 4/4.
 NARRATION: A dense, metallic orchestral shimmer punctuated by sharp syncopated drum beats and thunderous gong strikes, alternating between sudden silent pauses and fast four-beat-per-second percussive passages.
 ON SCREEN: Instrument names on screen as each is mentioned
 ON SCREEN: Verified recording — MISSING
 ON SCREEN: Waveform or rhythm-pattern graphic: Rapid percussive interlocking patterns punctuated by sudden explosive breaks (kebyar) and sudden shifts in volume
 MUSIC: the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original
+NEEDS: tempo
 
 ### 6. The costume and the setting (60 s) · `costume`
 NARRATION: The dancer wears a 5-metre (16 ft) long cloth called a kamben decorated with gold-painted prada patterns.
@@ -93,11 +94,11 @@ NARRATION: Sources: 3 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the seated grounding posture and fan grip · 13 min
+## Chapter 1 · First steps — the first steps of Kebyar duduk · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the seated grounding posture and fan grip.
-NARRATION: Level: Beginner. Difficulty of the dance overall: advanced.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Kebyar duduk.
+NARRATION: Level: beginner. Difficulty of the dance overall: advanced.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -113,14 +114,14 @@ NARRATION: Count: 1-2-3-4-5-6-7-8. The meter is 4/4.
 NARRATION: Rhythm pattern: Rapid percussive interlocking patterns punctuated by sudden explosive breaks (kebyar) and sudden shifts in volume.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 168 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Assume a low cross-legged or half-seated squat position on the ground
 NARRATION: Step 2: Hold the fan in the right hand and execute sharp wrist flicks
 NARRATION: Footwork from the sources: Flexed feet positioned under the thighs or crossed in a low squat, supporting seated turns and weight shifts without standing
-NARRATION: Drill: Practice holding a steady cross-legged squat with upright spinal alignment
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -129,7 +130,6 @@ COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Isolate active eye movements to shift expressions across distinct emotional registers
 NARRATION: Step 4: Execute seated turns on folded legs without elevating the torso to a standing position
-NARRATION: Drill: Perform wrist-flick snaps with the fan in the right hand
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
@@ -146,30 +146,28 @@ MUSIC: lesson_slow then lesson_full
 NARRATION: Avoid standing up fully during the core routine, losing spinal alignment in the squat, or disconnecting eye gestures from percussive accents.
 NARRATION: Teachers of this dance warn against: asal banting tumit
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the torso isolations, fan flicks, and active eye movements while sitting upright in a standard chair rather than squatting on the floor. · For children: A interactive game where children freeze in low squatting postures and flash dramatic eyes or fan snaps whenever the drum stops.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the torso isolations, fan flicks, and active eye movements while sitting upright in a standard chair rather than squatting on the floor. · For children: A interactive game where children freeze in low squatting postures and flash dramatic eyes or fan snaps whenever the drum stops. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4-5-6-7-8.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 240 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the seated grounding posture and fan grip.
+NARRATION: You can now: the first steps of Kebyar duduk.
 NARRATION: Kebyar duduk is an interpretative dance rather than a narrative story performance.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Coordinate facial isolations and seated pivot turns · 13 min
+## Chapter 2 · Building the dance — the building the dance of Kebyar duduk · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Coordinate facial isolations and seated pivot turns.
-NARRATION: Level: Intermediate. Difficulty of the dance overall: advanced.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Kebyar duduk.
+NARRATION: Level: intermediate. Difficulty of the dance overall: advanced.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -185,12 +183,12 @@ NARRATION: Count: 1-2-3-4-5-6-7-8. The meter is 4/4.
 NARRATION: Rhythm pattern: Rapid percussive interlocking patterns punctuated by sudden explosive breaks (kebyar) and sudden shifts in volume.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 168 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Signal musical shifts (angsel) through sharp posture accentuations coordinated with the lead drummer
-NARRATION: Drill: Execute rapid lateral eye darting drills to accent percussive beats
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -199,7 +197,6 @@ COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Angsel: Sudden sharp movement accent or flourish that cues the lead drummer to shift the orchestra's rhythm or volume.
 NARRATION: Seated spin: A full circular turn executed entirely from a cross-legged or squatting floor position.
-NARRATION: Drill: Practice 180-degree floor turns while maintaining a low squat
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -217,30 +214,28 @@ MUSIC: lesson_slow then lesson_full
 NARRATION: Avoid standing up fully during the core routine, losing spinal alignment in the squat, or disconnecting eye gestures from percussive accents.
 NARRATION: Teachers of this dance warn against: asal banting tumit
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the torso isolations, fan flicks, and active eye movements while sitting upright in a standard chair rather than squatting on the floor. · For children: A interactive game where children freeze in low squatting postures and flash dramatic eyes or fan snaps whenever the drum stops.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the torso isolations, fan flicks, and active eye movements while sitting upright in a standard chair rather than squatting on the floor. · For children: A interactive game where children freeze in low squatting postures and flash dramatic eyes or fan snaps whenever the drum stops. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4-5-6-7-8.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Solo dancer remaining within a localized central floor footprint, performing 360-degree seated spins
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 240 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Coordinate facial isolations and seated pivot turns.
+NARRATION: You can now: the building the dance of Kebyar duduk.
 NARRATION: The creator of the dance is I Ketut Marya (I Mario), a master artist from Tabanan.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Perform the drummer-dancer interaction (angsel) · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Kebyar duduk · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Perform the drummer-dancer interaction (angsel).
-NARRATION: Level: Advanced. Difficulty of the dance overall: advanced.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Kebyar duduk.
+NARRATION: Level: advanced. Difficulty of the dance overall: advanced.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -256,13 +251,13 @@ NARRATION: Count: 1-2-3-4-5-6-7-8. The meter is 4/4.
 NARRATION: Rhythm pattern: Rapid percussive interlocking patterns punctuated by sudden explosive breaks (kebyar) and sudden shifts in volume.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 168 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Execute seated turns on folded legs without elevating the torso to a standing position
 NARRATION: Step 2: Signal musical shifts (angsel) through sharp posture accentuations coordinated with the lead drummer
-NARRATION: Drill: Initiate sharp accent flourishes (angsel) precisely on four-beat per second counts
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -271,7 +266,6 @@ COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Angsel: Sudden sharp movement accent or flourish that cues the lead drummer to shift the orchestra's rhythm or volume.
 NARRATION: Seated spin: A full circular turn executed entirely from a cross-legged or squatting floor position.
-NARRATION: Drill: Execute full 360-degree seated turns in continuous sequence while handling the trailing kamben fabric
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -289,19 +283,17 @@ MUSIC: lesson_slow then lesson_full
 NARRATION: Avoid standing up fully during the core routine, losing spinal alignment in the squat, or disconnecting eye gestures from percussive accents.
 NARRATION: Teachers of this dance warn against: asal banting tumit
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the torso isolations, fan flicks, and active eye movements while sitting upright in a standard chair rather than squatting on the floor. · For children: A interactive game where children freeze in low squatting postures and flash dramatic eyes or fan snaps whenever the drum stops.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the torso isolations, fan flicks, and active eye movements while sitting upright in a standard chair rather than squatting on the floor. · For children: A interactive game where children freeze in low squatting postures and flash dramatic eyes or fan snaps whenever the drum stops. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4-5-6-7-8.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Solo dancer remaining within a localized central floor footprint, performing 360-degree seated spins
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 240 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Perform the drummer-dancer interaction (angsel).
+NARRATION: You can now: the dancing it fully of Kebyar duduk.
 NARRATION: Kebyar duduk evolved from early innovations in gamelan gong kebyar and kebyar legong.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts
@@ -310,9 +302,9 @@ MUSIC: theme (10 s)
 
 ## Music brief (original, copyright-free)
 
-Original instrumental composition in the musical world of Kebyar duduk (Indonesia). Meter 4/4. Tempo about 240 bpm. Rhythm pattern: Rapid percussive interlocking patterns punctuated by sudden explosive breaks (kebyar) and sudden shifts in volume. Instruments: Gamelan gong kebyar, Kendang (drum), Gongs. Vocal style: Instrumental orchestral accompaniment without prominent vocal narration. Form: Sectional form with rapid dynamic contrasts, sudden pauses, and responsive tempo shifts guided by dancer cues. Mood: Explosive, Dynamic, Intense, Playful, Dramatic. It should sound like this: A dense, metallic orchestral shimmer punctuated by sharp syncopated drum beats and thunderous gong strikes, alternating between sudden silent pauses and fast four-beat-per-second percussive passages. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
+Original instrumental composition in the musical world of Kebyar duduk (Indonesia). Meter 4/4. Rhythm pattern: Rapid percussive interlocking patterns punctuated by sudden explosive breaks (kebyar) and sudden shifts in volume. Instruments: Gamelan gong kebyar, Kendang (drum), Gongs. Vocal style: Instrumental orchestral accompaniment without prominent vocal narration. Form: Sectional form with rapid dynamic contrasts, sudden pauses, and responsive tempo shifts guided by dancer cues. Mood: Explosive, Dynamic, Intense, Playful, Dramatic. It should sound like this: A dense, metallic orchestral shimmer punctuated by sharp syncopated drum beats and thunderous gong strikes, alternating between sudden silent pauses and fast four-beat-per-second percussive passages. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
 
-Tracks: theme (cold open and closing, 30 s); underscore (narration bed, low dynamics, 180 s); lesson_slow (chapters: step practice, 240 s, 168 bpm); lesson_full (chapters: dance it to the music, 240 s, 240 bpm)
+Tracks: theme (cold open and closing, 30 s); underscore (narration bed, low dynamics, 180 s); lesson_slow (chapters: step practice, 240 s); lesson_full (chapters: dance it to the music, 240 s)
 
 Rules: Original composition only — no sampling, no melody of any existing recording, no lyrics from any song. Traditional public-domain tunes may be used only when the profile names them and a public-domain source is on file; otherwise compose new material in the idiom. Keep the proportions true: the meter, the tempo range and the instrument roles the sources describe. Label every generated track with the tool, the date and this brief, so provenance is always clear.
 

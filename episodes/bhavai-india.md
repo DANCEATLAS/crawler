@@ -91,11 +91,11 @@ NARRATION: Sources: 3 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Static Balance · 13 min
+## Chapter 1 · First steps — the first steps of Bhavai · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Static Balance.
-NARRATION: Level: Foundation. Difficulty of the dance overall: advanced.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Bhavai.
+NARRATION: Level: beginner. Difficulty of the dance overall: advanced.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -117,7 +117,6 @@ NEEDS: tempo, meter
 NARRATION: Step 1: Balance a single earthen pot on the crown of the head while standing still
 NARRATION: Step 2: Execute a slow pirouette while maintaining the pot's center of gravity
 NARRATION: Footwork from the sources: Nimble steps, pirouetting, and balancing on narrow or sharp edges.
-NARRATION: Drill: Walking in a straight line with a single weighted object on the head
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -125,7 +124,6 @@ MUSIC: lesson_slow
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Add additional pots one by one to build a vertical stack
 NARRATION: Step 4: Sway the torso laterally while keeping the neck and head rigid
-NARRATION: Drill: Slowly turning 360 degrees without tilting the head
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 
@@ -140,9 +138,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid sudden head movements or asymmetrical weight distribution which would topple the stack.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the torso swaying and arm movements while seated, using a single lightweight plastic pot to practice head alignment. · For children: A 'statue' game where children must freeze in a balanced pose while carrying a plastic cup on their head.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the torso swaying and arm movements while seated, using a single lightweight plastic pot to practice head alignment. · For children: A 'statue' game where children must freeze in a balanced pose while carrying a plastic cup on their head. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: .
@@ -152,18 +148,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Static Balance.
+NARRATION: You can now: the first steps of Bhavai.
 NARRATION: Originally a community-based folk tradition, Bhavai is now performed at festivals and cultural events.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Dynamic Sway · 13 min
+## Chapter 2 · Building the dance — the building the dance of Bhavai · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Dynamic Sway.
-NARRATION: Level: Intermediate. Difficulty of the dance overall: advanced.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Bhavai.
+NARRATION: Level: intermediate. Difficulty of the dance overall: advanced.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -183,7 +179,6 @@ NEEDS: tempo, meter
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Practice foot placement on a raised brass plate (thali) rim
-NARRATION: Drill: Swaying the hips and torso while keeping the head isolated
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -191,7 +186,6 @@ MUSIC: lesson_slow
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Sword Edge Balance: Dancing with the soles of the feet perched on the sharp edge of a sword.
 NARRATION: Glass Bottle Perch: Balancing the entire body weight on the tops of glass bottles while carrying pots.
-NARRATION: Drill: Practicing foot placement on the rim of a sturdy metal plate
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -207,9 +201,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid sudden head movements or asymmetrical weight distribution which would topple the stack.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the torso swaying and arm movements while seated, using a single lightweight plastic pot to practice head alignment. · For children: A 'statue' game where children must freeze in a balanced pose while carrying a plastic cup on their head.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the torso swaying and arm movements while seated, using a single lightweight plastic pot to practice head alignment. · For children: A 'statue' game where children must freeze in a balanced pose while carrying a plastic cup on their head. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: .
@@ -219,18 +211,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Dynamic Sway.
+NARRATION: You can now: the building the dance of Bhavai.
 NARRATION: Mrs. Krishna Vyas Chhangani, born in Jodhpur, Rajasthan, is cited as the first Bhavai dancer of India.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — The Stack · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Bhavai · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: The Stack.
-NARRATION: Level: Advanced. Difficulty of the dance overall: advanced.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Bhavai.
+NARRATION: Level: advanced. Difficulty of the dance overall: advanced.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -251,14 +243,12 @@ NEEDS: tempo, meter
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Sway the torso laterally while keeping the neck and head rigid
 NARRATION: Step 2: Practice foot placement on a raised brass plate (thali) rim
-NARRATION: Drill: Balancing three or more pots while performing basic footwork
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Thali Rim Sway: Swaying the body while standing on the narrow rim of a brass plate.
-NARRATION: Drill: Transitioning weight onto narrow surfaces like bottle caps
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -274,9 +264,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid sudden head movements or asymmetrical weight distribution which would topple the stack.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the torso swaying and arm movements while seated, using a single lightweight plastic pot to practice head alignment. · For children: A 'statue' game where children must freeze in a balanced pose while carrying a plastic cup on their head.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the torso swaying and arm movements while seated, using a single lightweight plastic pot to practice head alignment. · For children: A 'statue' game where children must freeze in a balanced pose while carrying a plastic cup on their head. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: .
@@ -286,7 +274,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: The Stack.
+NARRATION: You can now: the dancing it fully of Bhavai.
 NARRATION: The dance is traditionally passed down through the Jat, Bhil, Raigar, Meena, Kumhar, and Kalbelia communities of Rajasthan.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

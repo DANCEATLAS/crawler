@@ -2,7 +2,7 @@
  "slug": "bugg",
  "name": "Bugg",
  "pack_version": "e2",
- "built_at": "2026-12-26T04:19:43Z",
+ "built_at": "2026-12-26T07:57:19Z",
  "researched_at": "2026-11-21T19:02:15Z",
  "qc_score": 9.25,
  "status": "draft",
@@ -215,16 +215,16 @@
   {
    "chapter": 1,
    "title": "First steps",
-   "goal": "Learn basic step patterns",
-   "level": "Beginner",
+   "goal": "the first steps of Bugg",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 1 — First steps. Today: Learn basic step patterns.",
-      "Level: Beginner. Difficulty of the dance overall: beginner."
+      "Chapter 1 — First steps. Today: the first steps of Bugg.",
+      "Level: beginner. Difficulty of the dance overall: beginner."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -264,8 +264,7 @@
      "narration": [
       "Step 1: Leader: Step left on beat 1 or 3, step right on beat 2 or 4.",
       "Step 2: Follower: Step on every beat, left foot on 2 and 4, right foot on 1 and 3.",
-      "Footwork from the sources: Leader: left on 1/3, right on 2/4. Follower: steps on every beat.",
-      "Drill: Practice leader footwork on 1-2-3-4"
+      "Footwork from the sources: Leader: left on 1/3, right on 2/4. Follower: steps on every beat."
      ],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); three repetitions",
@@ -279,9 +278,7 @@
      "code": "step_b",
      "title": "Step B — the next layer",
      "duration_s": 150,
-     "narration": [
-      "Drill: Practice follower footwork on every beat"
-     ],
+     "narration": [],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo"
      ],
@@ -315,14 +312,10 @@
       "Acrobatic moves, lifts, and full spins (spins are restricted)."
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Upper body lead-and-follow exercises while seated. · For children: Follow-the-leader movement game."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Upper body lead-and-follow exercises while seated.",
-      "For children: Follow-the-leader movement game."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -344,7 +337,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Learn basic step patterns.",
+      "You can now: the first steps of Bugg.",
       "Bugg is both a social dance and a competitive sport.",
       "Next: Chapter 2."
      ],
@@ -456,14 +449,10 @@
       "Acrobatic moves, lifts, and full spins (spins are restricted)."
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Upper body lead-and-follow exercises while seated. · For children: Follow-the-leader movement game."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Upper body lead-and-follow exercises while seated.",
-      "For children: Follow-the-leader movement game."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -597,14 +586,10 @@
       "Acrobatic moves, lifts, and full spins (spins are restricted)."
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Upper body lead-and-follow exercises while seated. · For children: Follow-the-leader movement game."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Upper body lead-and-follow exercises while seated.",
-      "For children: Follow-the-leader movement game."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -761,6 +746,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "c8d7d6363170aeed398fe18ed59ff277e4d985180e35814ba74424bf18ba9729",
+ "input_fingerprint": "46a758629e4c654bc5d70b87afa5856218f20ff168f30a0665b59d74e9f77708",
  "hero_checked": "pass"
 }

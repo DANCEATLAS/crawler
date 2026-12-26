@@ -93,11 +93,11 @@ NARRATION: Sources: 2 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the Caminada with a vertical torso. · 13 min
+## Chapter 1 · First steps — the first steps of Tango Liso · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the Caminada with a vertical torso..
-NARRATION: Level: The Walk. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Tango Liso.
+NARRATION: Level: beginner. Difficulty of the dance overall: beginner.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -121,7 +121,6 @@ NEEDS: tempo
 NARRATION: Step 1: Caminada (walking steps forward)
 NARRATION: Step 2: Ochos (figure-eight patterns)
 NARRATION: Footwork from the sources: Feet must remain flush to the ground; elimination of taconeo (heel-stamping).
-NARRATION: Drill: Walking in a straight line with feet flush to the floor.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -130,7 +129,6 @@ COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Molinetes (grapevine-like circular steps)
 NARRATION: Step 4: Rotary-type couple rotation in place
-NARRATION: Drill: Maintaining the offset-right position with a partner.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
@@ -139,7 +137,6 @@ COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Practicing the 'fatigued' or relaxed walking quality.
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -147,9 +144,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid aggressive cuts (cortes), breaks (quebradas), hooks (ganchos), or any acrobatic moves like sentadas.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Focus on the upper body verticality and arm frame while performing rhythmic foot taps flush to the floor. · For children: A 'traffic jam' game where children must navigate a crowded room using only smooth walks and small turns.
 MUSIC: silence
-OPTIONS: Seated or supported option: Focus on the upper body verticality and arm frame while performing rhythmic foot taps flush to the floor. · For children: A 'traffic jam' game where children must navigate a crowded room using only smooth walks and small turns. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).
@@ -159,18 +154,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the Caminada with a vertical torso..
+NARRATION: You can now: the first steps of Tango Liso.
 NARRATION: Tango Liso served as a democratic form of social expression, accessible to those who could not master the demanding 'cortes y quebradas.' It represented a shift toward a more 'cultured' and Europeanized social dance.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Navigate crowded spaces using rotary movement. · 13 min
+## Chapter 2 · Building the dance — the building the dance of Tango Liso · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Navigate crowded spaces using rotary movement..
-NARRATION: Level: The Turn. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Tango Liso.
+NARRATION: Level: intermediate. Difficulty of the dance overall: beginner.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -193,7 +188,6 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Caminada (walking steps forward)
 NARRATION: Step 2: Ochos (figure-eight patterns)
-NARRATION: Drill: Executing small steps forward followed by a rotary turn.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -204,7 +198,6 @@ NARRATION: Step 3: Molinetes (grapevine-like circular steps)
 NARRATION: Step 4: Rotary-type couple rotation in place
 NARRATION: Caminada: The fundamental walking step of the dance.
 NARRATION: Ochos: Figure-eight patterns traced on the floor with the feet.
-NARRATION: Drill: Transitioning between close and open embrace.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -214,7 +207,6 @@ COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Waiting for space to open in a simulated crowd.
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -222,9 +214,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid aggressive cuts (cortes), breaks (quebradas), hooks (ganchos), or any acrobatic moves like sentadas.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Focus on the upper body verticality and arm frame while performing rhythmic foot taps flush to the floor. · For children: A 'traffic jam' game where children must navigate a crowded room using only smooth walks and small turns.
 MUSIC: silence
-OPTIONS: Seated or supported option: Focus on the upper body verticality and arm frame while performing rhythmic foot taps flush to the floor. · For children: A 'traffic jam' game where children must navigate a crowded room using only smooth walks and small turns. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).
@@ -234,18 +224,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Navigate crowded spaces using rotary movement..
+NARRATION: You can now: the building the dance of Tango Liso.
 NARRATION: The sources mention that professional dancers working in Italian dance halls and academies were responsible for refining the style, though individual names are not specified.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Incorporate basic Ochos and Molinetes. · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Tango Liso · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Incorporate basic Ochos and Molinetes..
-NARRATION: Level: The Figures. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Tango Liso.
+NARRATION: Level: advanced. Difficulty of the dance overall: beginner.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -268,7 +258,6 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Molinetes (grapevine-like circular steps)
 NARRATION: Step 2: Rotary-type couple rotation in place
-NARRATION: Drill: Tracing figure-eights while keeping knees slightly softened.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -277,7 +266,6 @@ COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Caminada: The fundamental walking step of the dance.
 NARRATION: Ochos: Figure-eight patterns traced on the floor with the feet.
-NARRATION: Drill: Coordinating Molinetes within the rotary flow.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -287,7 +275,6 @@ COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Maintaining the vertical posture during directional changes.
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -295,9 +282,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid aggressive cuts (cortes), breaks (quebradas), hooks (ganchos), or any acrobatic moves like sentadas.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Focus on the upper body verticality and arm frame while performing rhythmic foot taps flush to the floor. · For children: A 'traffic jam' game where children must navigate a crowded room using only smooth walks and small turns.
 MUSIC: silence
-OPTIONS: Seated or supported option: Focus on the upper body verticality and arm frame while performing rhythmic foot taps flush to the floor. · For children: A 'traffic jam' game where children must navigate a crowded room using only smooth walks and small turns. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).
@@ -307,7 +292,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Incorporate basic Ochos and Molinetes..
+NARRATION: You can now: the dancing it fully of Tango Liso.
 NARRATION: Tango Liso is a subclass of Tango.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

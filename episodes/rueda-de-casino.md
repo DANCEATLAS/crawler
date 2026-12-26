@@ -89,11 +89,11 @@ NARRATION: Sources: 6 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Form a circle and execute the guapea base step. · 13 min
+## Chapter 1 · First steps — the first steps of Rueda de Casino · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Form a circle and execute the guapea base step..
-NARRATION: Level: Basic. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Rueda de Casino.
+NARRATION: Level: beginner. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -114,7 +114,6 @@ NEEDS: tempo, meter
 NARRATION: Step 1: Guapea (stepping forward on the inside foot and backward on the outside foot)
 NARRATION: Step 2: Al Medio (stepping in and out of the circle in closed hold)
 NARRATION: Footwork from the sources: Guapea: stepping forward on the inside foot and backward on the outside foot, tangent to the circle.
-NARRATION: Drill: Circle formation spacing
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -123,7 +122,6 @@ COUNTS: 1-2-3 / 5-6-7-8 · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Dame (partner exchange)
 NARRATION: Step 4: Enchufe (turning partner inside and swapping places)
-NARRATION: Drill: Guapea weight shifts
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-2-3 / 5-6-7-8 · repetitions: 3
@@ -132,7 +130,6 @@ COUNTS: 1-2-3 / 5-6-7-8 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Al Medio stepping in and out
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -150,18 +147,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Form a circle and execute the guapea base step..
+NARRATION: You can now: the first steps of Rueda de Casino.
 NARRATION: Rueda de Casino functions as a social gathering dance emphasizing community, humor, and shared rhythm.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Execute fundamental calls like Enchufe and Dame. · 13 min
+## Chapter 2 · Building the dance — the building the dance of Rueda de Casino · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Execute fundamental calls like Enchufe and Dame..
-NARRATION: Level: Intermediate. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Rueda de Casino.
+NARRATION: Level: intermediate. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -181,7 +178,6 @@ NEEDS: tempo, meter
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Guapea (stepping forward on the inside foot and backward on the outside foot)
 NARRATION: Step 2: Al Medio (stepping in and out of the circle in closed hold)
-NARRATION: Drill: Enchufe turn mechanics
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -192,7 +188,6 @@ NARRATION: Step 3: Dame (partner exchange)
 NARRATION: Step 4: Enchufe (turning partner inside and swapping places)
 NARRATION: Dame: The lead moves to take the first partner to their right.
 NARRATION: Enchufe: Leader guides the partner through a turn inside the circle and takes their place.
-NARRATION: Drill: Dame partner exchange
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -202,7 +197,6 @@ COUNTS: 1-2-3 / 5-6-7-8 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Responding to spoken calls
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -220,18 +214,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Execute fundamental calls like Enchufe and Dame..
+NARRATION: You can now: the building the dance of Rueda de Casino.
 NARRATION: Rene Gueits founded 'Salsa Lovers' in 1994 and structured the Miami style.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Maintain rhythm through rapid caller sequence changes. · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Rueda de Casino · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Maintain rhythm through rapid caller sequence changes..
-NARRATION: Level: Advanced. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Rueda de Casino.
+NARRATION: Level: advanced. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -251,7 +245,6 @@ NEEDS: tempo, meter
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Dame (partner exchange)
 NARRATION: Step 2: Enchufe (turning partner inside and swapping places)
-NARRATION: Drill: Hand signal recognition in noisy settings
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -259,7 +252,6 @@ COUNTS: 1-2-3 / 5-6-7-8 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Sombrero: A hat move indicated by the caller tapping the top of their head.
-NARRATION: Drill: Complex multi-swap sequences
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -286,7 +278,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Maintain rhythm through rapid caller sequence changes..
+NARRATION: You can now: the dancing it fully of Rueda de Casino.
 NARRATION: Derived from Casino, Cuban Son, Cha Cha Cha, Mambo, and Rumba Guaguancó.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

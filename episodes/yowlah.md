@@ -89,11 +89,11 @@ NARRATION: Sources: 3 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the basic hop and row synchronization. · 13 min
+## Chapter 1 · First steps — the first steps of Yowlah · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the basic hop and row synchronization..
-NARRATION: Level: Beginner. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Yowlah.
+NARRATION: Level: beginner. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -115,7 +115,6 @@ NEEDS: tempo, meter
 NARRATION: Step 1: Stand in a row facing another row of performers.
 NARRATION: Step 2: Hop from one foot to the other in time with the drum rhythm.
 NARRATION: Footwork from the sources: Hopping from one foot to the other.
-NARRATION: Drill: Rhythmic hopping in place.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -123,7 +122,6 @@ MUSIC: lesson_slow
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Move head and stick/weapon in synchronization with the row.
 NARRATION: Step 4: Spin or throw the weapon (for advanced performers).
-NARRATION: Drill: Synchronizing head movement with a partner.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 
@@ -137,9 +135,7 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 ON SCREEN: Correction withheld until evidence is available
-ON SCREEN: Options card: Seated or supported option: Seated rhythmic hopping and arm movements with sticks. · For children: Simplified stick-passing game in a circle.
 MUSIC: silence
-OPTIONS: Seated or supported option: Seated rhythmic hopping and arm movements with sticks. · For children: Simplified stick-passing game in a circle. (options are derived teaching suggestions, not facts from the sources)
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
@@ -150,18 +146,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the basic hop and row synchronization..
+NARRATION: You can now: the first steps of Yowlah.
 NARRATION: Performed for weddings, national celebrations, state visits, and football matches.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Incorporate stick handling. · 13 min
+## Chapter 2 · Building the dance — the building the dance of Yowlah · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Incorporate stick handling..
-NARRATION: Level: Intermediate. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Yowlah.
+NARRATION: Level: intermediate. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -182,7 +178,6 @@ NEEDS: tempo, meter
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Stand in a row facing another row of performers.
 NARRATION: Step 2: Hop from one foot to the other in time with the drum rhythm.
-NARRATION: Drill: Basic stick manipulation.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -191,7 +186,6 @@ MUSIC: lesson_slow
 NARRATION: Step 3: Move head and stick/weapon in synchronization with the row.
 NARRATION: Step 4: Spin or throw the weapon (for advanced performers).
 NARRATION: Naash: Women tossing their long hair from side to side.
-NARRATION: Drill: Maintaining rhythm while moving in a row.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -206,9 +200,7 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 ON SCREEN: Correction withheld until evidence is available
-ON SCREEN: Options card: Seated or supported option: Seated rhythmic hopping and arm movements with sticks. · For children: Simplified stick-passing game in a circle.
 MUSIC: silence
-OPTIONS: Seated or supported option: Seated rhythmic hopping and arm movements with sticks. · For children: Simplified stick-passing game in a circle. (options are derived teaching suggestions, not facts from the sources)
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
@@ -219,7 +211,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Incorporate stick handling..
+NARRATION: You can now: the building the dance of Yowlah.
 NARRATION: The lead performer is usually an inherited role responsible for training others.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
@@ -271,9 +263,7 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 ON SCREEN: Correction withheld until evidence is available
-ON SCREEN: Options card: Seated or supported option: Seated rhythmic hopping and arm movements with sticks. · For children: Simplified stick-passing game in a circle.
 MUSIC: silence
-OPTIONS: Seated or supported option: Seated rhythmic hopping and arm movements with sticks. · For children: Simplified stick-passing game in a circle. (options are derived teaching suggestions, not facts from the sources)
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`

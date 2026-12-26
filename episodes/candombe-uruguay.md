@@ -92,11 +92,11 @@ NARRATION: Sources: 7 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the processional walking step aligned with the chico drum cadence. · 13 min
+## Chapter 1 · First steps — the first steps of Candombe · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the processional walking step aligned with the chico drum cadence..
-NARRATION: Level: Foundations. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Candombe.
+NARRATION: Level: beginner. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -120,7 +120,6 @@ NEEDS: tempo
 NARRATION: Step 1: Marching stride: step forward in continuous progression on downbeats, keeping knees bent and center of gravity low.
 NARRATION: Step 2: Candombe hip sway: shift weight between feet while generating rhythmic lateral and circular undulations through the pelvis.
 NARRATION: Footwork from the sources: Traveling rhythmic strides coordinated with drum beats, incorporating light forward steps, pivots, and knee flexions on counts 1 and 2.
-NARRATION: Drill: Practice a low-center-of-gravity march to a steady 2/2 pulse.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -129,7 +128,6 @@ COUNTS: count the 2/2 or 4/4 bar out loud, then in pairs of bars · repetitions:
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Gramillero tremble: hunch the upper torso over an imaginary or held cane, taking short, shaking steps with trembling knees.
 NARRATION: Step 4: Mama Vieja parade step: take dignified, rhythmic rocking strides while holding out full skirts and fanning the face.
-NARRATION: Drill: Coordinate the 3-2 wood clave clapping while walking forward.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: count the 2/2 or 4/4 bar out loud, then in pairs of bars · repetitions: 3
@@ -138,7 +136,6 @@ COUNTS: count the 2/2 or 4/4 bar out loud, then in pairs of bars · repetitions:
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Integrate natural hip release on alternating foot strikes.
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -146,9 +143,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Do not treat the stock character pantomimes as generic farce; their representations encode specific historic memory and community roles.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the rhythmic upper-body sway, wood-clave tapping on the knees, and Mama Vieja fanning gestures while securely seated in a sturdy chair. · For children: Play 'Llamadas Parade': children take turns leading as the Escobero balancing a light foam wand while others march in lines keeping the chico drum step.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the rhythmic upper-body sway, wood-clave tapping on the knees, and Mama Vieja fanning gestures while securely seated in a sturdy chair. · For children: Play 'Llamadas Parade': children take turns leading as the Escobero balancing a light foam wand while others march in lines keeping the chico drum step. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: count the 2/2 or 4/4 bar out loud, then in pairs of bars.
@@ -158,18 +153,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the processional walking step aligned with the chico drum cadence..
+NARRATION: You can now: the first steps of Candombe.
 NARRATION: While informal llamadas occur every weekend throughout the year across Barrio Sur and Palermo, the primary occasion is Montevideo's annual carnival in February, marked by the official Desfile de Llamadas competition.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Embody the specific physicalities of the traditional comparsa figures. · 13 min
+## Chapter 2 · Building the dance — the building the dance of Candombe · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Embody the specific physicalities of the traditional comparsa figures..
-NARRATION: Level: Character Movement. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Candombe.
+NARRATION: Level: intermediate. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -191,7 +186,6 @@ NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Escobero broom sweep: balance on one foot while twirling or sweeping a small broom around the torso and legs in sync with the repique drum.
-NARRATION: Drill: Execute the Mama Vieja skirt-holding posture and fan coordinate drill.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -200,7 +194,6 @@ COUNTS: count the 2/2 or 4/4 bar out loud, then in pairs of bars · repetitions:
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Broom juggling (Malabarismo de Escoba): Acrobatic tossing, spinning, and balancing of a small decorative broom performed by the Escobero while stepping in rhythm.
 NARRATION: Gramillero trembling step: A rhythmic pantomime of extreme age featuring shaking legs, hunched shoulders, and cane-assisted hopping.
-NARRATION: Drill: Perform the Gramillero trembling knee and cane progression across 16 counts.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -210,7 +203,6 @@ COUNTS: count the 2/2 or 4/4 bar out loud, then in pairs of bars · repetitions:
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Practice rhythmic weight transfers while mimicking the Escobero broom shift.
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -218,9 +210,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Do not treat the stock character pantomimes as generic farce; their representations encode specific historic memory and community roles.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the rhythmic upper-body sway, wood-clave tapping on the knees, and Mama Vieja fanning gestures while securely seated in a sturdy chair. · For children: Play 'Llamadas Parade': children take turns leading as the Escobero balancing a light foam wand while others march in lines keeping the chico drum step.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the rhythmic upper-body sway, wood-clave tapping on the knees, and Mama Vieja fanning gestures while securely seated in a sturdy chair. · For children: Play 'Llamadas Parade': children take turns leading as the Escobero balancing a light foam wand while others march in lines keeping the chico drum step. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: count the 2/2 or 4/4 bar out loud, then in pairs of bars.
@@ -230,18 +220,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Embody the specific physicalities of the traditional comparsa figures..
+NARRATION: You can now: the building the dance of Candombe.
 NARRATION: Master candombe drummers of the Ansina school include Pedro 'Perico' Gularte, Wáshington Ocampo, Héctor Suárez, Eduardo 'Cacho' Giménez, Julio Giménez, and Raúl 'Pocho' Magariños.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Navigate continuous traveling movement within a dense marching comparsa. · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Candombe · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Navigate continuous traveling movement within a dense marching comparsa..
-NARRATION: Level: Ensemble Flow. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Candombe.
+NARRATION: Level: advanced. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -264,7 +254,6 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Mama Vieja parade step: take dignified, rhythmic rocking strides while holding out full skirts and fanning the face.
 NARRATION: Step 2: Escobero broom sweep: balance on one foot while twirling or sweeping a small broom around the torso and legs in sync with the repique drum.
-NARRATION: Drill: March in rank and file maintaining spacing during sudden tempo shifts.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -272,7 +261,6 @@ COUNTS: count the 2/2 or 4/4 bar out loud, then in pairs of bars · repetitions:
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Mama Vieja fan sway: Continuous rhythmic billowing of the skirts accompanied by wide, circular fanning gestures around the upper body.
-NARRATION: Drill: Execute rapid turns and responsive gestures to repique improvisational signals.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -282,7 +270,6 @@ COUNTS: count the 2/2 or 4/4 bar out loud, then in pairs of bars · repetitions:
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Maintain rhythmic stepping continuously for an extended multi-minute corridor drill.
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -290,9 +277,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Do not treat the stock character pantomimes as generic farce; their representations encode specific historic memory and community roles.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the rhythmic upper-body sway, wood-clave tapping on the knees, and Mama Vieja fanning gestures while securely seated in a sturdy chair. · For children: Play 'Llamadas Parade': children take turns leading as the Escobero balancing a light foam wand while others march in lines keeping the chico drum step.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the rhythmic upper-body sway, wood-clave tapping on the knees, and Mama Vieja fanning gestures while securely seated in a sturdy chair. · For children: Play 'Llamadas Parade': children take turns leading as the Escobero balancing a light foam wand while others march in lines keeping the chico drum step. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: count the 2/2 or 4/4 bar out loud, then in pairs of bars.
@@ -302,7 +287,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Navigate continuous traveling movement within a dense marching comparsa..
+NARRATION: You can now: the dancing it fully of Candombe.
 NARRATION: Candombe is an Afro-diasporic tradition rooted in Bantu musical and sacred forms from West-Central Africa.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

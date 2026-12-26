@@ -2,7 +2,7 @@
 
 *Status: draft · built 2026-12-26 · judge 10.0 · 8/8 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): a verified recording to listen to; licensed images (3 needed)
+**Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; licensed images (3 needed)
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)
@@ -47,12 +47,13 @@ MUSIC: diegetic (the video's own sound), underscore under narration
 NARRATION: Jazz dance is closely tied to jazz music, characterized by syncopation, improvisation, and rhythmic complexity.
 NARRATION: Early jazz dance was performed to ragtime and swing music.
 NARRATION: Listen for the piano, brass (trumpet, trombone), drums, double bass.
-NARRATION: The pulse is 4/4 with syncopation at about 130 beats a minute.
+NARRATION: The pulse is 4/4 with syncopation.
 NARRATION: Jazz dance music features syncopated rhythms with swung eighth notes, driven by piano, brass, and drums, creating an energetic and improvisational sound that supports expressive, rhythmic movement.
 ON SCREEN: Instrument names on screen as each is mentioned
 ON SCREEN: Listen later: Shim-Me-Sha-Wabble — Spencer Williams
 ON SCREEN: Waveform or rhythm-pattern graphic: syncopated rhythms with swung eighth notes and offbeat accents
 MUSIC: the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original
+NEEDS: tempo
 
 ### 6. The costume and the setting (60 s) · `costume`
 NARRATION: Costumes vary by style and era, from casual social dance attire in early vernacular jazz to theatrical costumes in Broadway jazz and film.
@@ -94,11 +95,11 @@ NARRATION: Sources: 5 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Learn basic jazz footwork and shoulder isolations · 13 min
+## Chapter 1 · First steps — the first steps of Jazz dance · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Learn basic jazz footwork and shoulder isolations.
-NARRATION: Level: Beginner. Difficulty of the dance overall: beginner to advanced depending on style and choreography.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Jazz dance.
+NARRATION: Level: beginner. Difficulty of the dance overall: beginner to advanced depending on style and choreography.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -114,14 +115,14 @@ NARRATION: Count: 5-6-7-8. The meter is 4/4 with syncopation.
 NARRATION: Rhythm pattern: syncopated rhythms with swung eighth notes and offbeat accents.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 91 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Shimmy: alternate shoulders quickly while keeping body still
 NARRATION: Step 2: Charleston step: toes-in, heels-out twisting footwork
 NARRATION: Footwork from the sources: parallel foot positions, twisting and stepping with syncopated timing
-NARRATION: Drill: Shimmy shoulder alternations
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -130,7 +131,6 @@ COUNTS: 5-6-7-8 · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Lindy hop basic: partner step with rhythmic syncopation
 NARRATION: Step 4: Torso isolations: move upper body independently from legs
-NARRATION: Drill: Charleston basic step
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 5-6-7-8 · repetitions: 3
@@ -139,7 +139,6 @@ COUNTS: 5-6-7-8 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Simple torso isolations
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -150,30 +149,28 @@ NARRATION: Teachers of this dance warn against: pitching forward during a sumo s
 NARRATION: Teachers of this dance warn against: leaning back during a sumo squat
 NARRATION: Teachers of this dance warn against: crunched up back during a pyramid stretch
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform shoulder shimmy and torso isolations while seated to reduce impact. · For children: Play 'Follow the Leader' with simple Charleston steps and shoulder shimmies.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform shoulder shimmy and torso isolations while seated to reduce impact. · For children: Play 'Follow the Leader' with simple Charleston steps and shoulder shimmies. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 5-6-7-8.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 130 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Learn basic jazz footwork and shoulder isolations.
+NARRATION: You can now: the first steps of Jazz dance.
 NARRATION: Jazz dance originated as social entertainment within African American communities and became a form of cultural expression and resistance.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Develop torso mobility and rhythmic syncopation · 13 min
+## Chapter 2 · Building the dance — the building the dance of Jazz dance · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Develop torso mobility and rhythmic syncopation.
-NARRATION: Level: Intermediate. Difficulty of the dance overall: beginner to advanced depending on style and choreography.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Jazz dance.
+NARRATION: Level: intermediate. Difficulty of the dance overall: beginner to advanced depending on style and choreography.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -189,12 +186,12 @@ NARRATION: Count: 5-6-7-8. The meter is 4/4 with syncopation.
 NARRATION: Rhythm pattern: syncopated rhythms with swung eighth notes and offbeat accents.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 91 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Contractions: engage abdominal muscles to shape torso
-NARRATION: Drill: Contractions and releases
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -203,7 +200,6 @@ COUNTS: 5-6-7-8 · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Shimmy: rapid alternating shoulder movements while keeping the rest of the body still
 NARRATION: Charleston Step: toes-in, heels-out twisting footwork often done solo or in groups
-NARRATION: Drill: Syncopated footwork combinations
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -213,7 +209,6 @@ COUNTS: 5-6-7-8 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Partnering basics from Lindy hop
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -224,30 +219,28 @@ NARRATION: Teachers of this dance warn against: pitching forward during a sumo s
 NARRATION: Teachers of this dance warn against: leaning back during a sumo squat
 NARRATION: Teachers of this dance warn against: crunched up back during a pyramid stretch
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform shoulder shimmy and torso isolations while seated to reduce impact. · For children: Play 'Follow the Leader' with simple Charleston steps and shoulder shimmies.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform shoulder shimmy and torso isolations while seated to reduce impact. · For children: Play 'Follow the Leader' with simple Charleston steps and shoulder shimmies. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 5-6-7-8.
 NARRATION: Full tempo, the whole sequence, twice. Formation: flexible formations: solo, partner, or group; spatial use varies by style
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 130 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Develop torso mobility and rhythmic syncopation.
+NARRATION: You can now: the building the dance of Jazz dance.
 NARRATION: Key figures include Jack Cole, who popularized theatrical jazz; Bob Fosse, known for his distinctive, suggestive choreography; Katherine Dunham, who introduced isolations and anthropological insights; Eugene Louis Faccuito (Luigi), creator of the first codified jazz technique; Gus Giordano, noted for clean, precise movement; and Patsy Swayze, who combined jazz and ballet.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Express theatrical style and complex choreography · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Jazz dance · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Express theatrical style and complex choreography.
-NARRATION: Level: Advanced. Difficulty of the dance overall: beginner to advanced depending on style and choreography.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Jazz dance.
+NARRATION: Level: advanced. Difficulty of the dance overall: beginner to advanced depending on style and choreography.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -263,13 +256,13 @@ NARRATION: Count: 5-6-7-8. The meter is 4/4 with syncopation.
 NARRATION: Rhythm pattern: syncopated rhythms with swung eighth notes and offbeat accents.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 91 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Torso isolations: move upper body independently from legs
 NARRATION: Step 2: Contractions: engage abdominal muscles to shape torso
-NARRATION: Drill: Dynamic floor work
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -278,7 +271,6 @@ COUNTS: 5-6-7-8 · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Torso Isolation: moving upper body independently from the lower body
 NARRATION: Contraction: engaging abdominal muscles to create a curved torso shape
-NARRATION: Drill: Expressive arm and hand gestures
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -288,7 +280,6 @@ COUNTS: 5-6-7-8 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Improvisation within jazz rhythms
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -299,19 +290,17 @@ NARRATION: Teachers of this dance warn against: pitching forward during a sumo s
 NARRATION: Teachers of this dance warn against: leaning back during a sumo squat
 NARRATION: Teachers of this dance warn against: crunched up back during a pyramid stretch
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform shoulder shimmy and torso isolations while seated to reduce impact. · For children: Play 'Follow the Leader' with simple Charleston steps and shoulder shimmies.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform shoulder shimmy and torso isolations while seated to reduce impact. · For children: Play 'Follow the Leader' with simple Charleston steps and shoulder shimmies. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 5-6-7-8.
 NARRATION: Full tempo, the whole sequence, twice. Formation: flexible formations: solo, partner, or group; spatial use varies by style
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 130 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Express theatrical style and complex choreography.
+NARRATION: You can now: the dancing it fully of Jazz dance.
 NARRATION: Jazz dance descends from African American vernacular dances of the late 19th and early 20th centuries, incorporating elements of African, European, and Caribbean dance traditions.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts
@@ -320,9 +309,9 @@ MUSIC: theme (10 s)
 
 ## Music brief (original, copyright-free)
 
-Original instrumental composition in the musical world of Jazz dance (United States). Meter 4/4 with syncopation. Tempo about 130 bpm. Rhythm pattern: syncopated rhythms with swung eighth notes and offbeat accents. Instruments: piano, brass (trumpet, trombone), drums, double bass, vocals. Vocal style: blues, gospel, scat singing, instrumental improvisation. Form: often 12-bar blues or AABA jazz standards. Mood: energetic, expressive, syncopated, improvisational. It should sound like this: Jazz dance music features syncopated rhythms with swung eighth notes, driven by piano, brass, and drums, creating an energetic and improvisational sound that supports expressive, rhythmic movement. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
+Original instrumental composition in the musical world of Jazz dance (United States). Meter 4/4 with syncopation. Rhythm pattern: syncopated rhythms with swung eighth notes and offbeat accents. Instruments: piano, brass (trumpet, trombone), drums, double bass, vocals. Vocal style: blues, gospel, scat singing, instrumental improvisation. Form: often 12-bar blues or AABA jazz standards. Mood: energetic, expressive, syncopated, improvisational. It should sound like this: Jazz dance music features syncopated rhythms with swung eighth notes, driven by piano, brass, and drums, creating an energetic and improvisational sound that supports expressive, rhythmic movement. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
 
-Tracks: theme (cold open and closing, 30 s); underscore (narration bed, low dynamics, 180 s); lesson_slow (chapters: step practice, 240 s, 91 bpm); lesson_full (chapters: dance it to the music, 240 s, 130 bpm)
+Tracks: theme (cold open and closing, 30 s); underscore (narration bed, low dynamics, 180 s); lesson_slow (chapters: step practice, 240 s); lesson_full (chapters: dance it to the music, 240 s)
 
 Listen before composing (never copy): Shim-Me-Sha-Wabble — Spencer Williams
 

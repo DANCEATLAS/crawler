@@ -94,11 +94,11 @@ NARRATION: Sources: 6 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the basic 2-3-4-and-1 timing and compact lateral chassé · 13 min
+## Chapter 1 · First steps — the first steps of Cha-cha-cha (dance) · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the basic 2-3-4-and-1 timing and compact lateral chassé.
-NARRATION: Level: Bronze. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Cha-cha-cha (dance).
+NARRATION: Level: beginner. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -121,7 +121,6 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NARRATION: Step 1: Leader steps forward with left foot on count two, keeping right knee bent close behind left knee
 NARRATION: Step 2: Full weight returns back onto the right foot on count three
 NARRATION: Footwork from the sources: Steps taken on the ball of the foot with heels lowering upon full weight transfer; toes retain contact when releasing weight; lateral chassé on counts 4-and-1.
-NARRATION: Drill: Clapping the split 4-and-1 rhythm against a steady 4/4 pulse
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -130,7 +129,6 @@ COUNTS: 2-3-4-and-1 · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Step left foot sideways to the left on count four
 NARRATION: Step 4: Half-close right foot toward left foot on count and
-NARRATION: Drill: Solo lateral chassés stepping side, half-close, side
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 2-3-4-and-1 · repetitions: 3
@@ -139,7 +137,6 @@ COUNTS: 2-3-4-and-1 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Partnered basic step forward and back across two measures
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -150,9 +147,7 @@ NARRATION: Teachers of this dance warn against: rocking on 1 in cha cha
 NARRATION: Teachers of this dance warn against: stepping too far back and forward instead of keeping the movement small and underneath the body
 NARRATION: Teachers of this dance warn against: premature ejac-a-footation
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the 2, 3, 4-and-1 count from a firm chair, tapping feet forward on count 2, returning on count 3, and shuffling side-together-side for the chassé. · For children: The 'Floor Wiper' game: children imagine wiping a leaf or paper across the floor with their feet on 'cha-cha-cha' without jumping.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the 2, 3, 4-and-1 count from a firm chair, tapping feet forward on count 2, returning on count 3, and shuffling side-together-side for the chassé. · For children: The 'Floor Wiper' game: children imagine wiping a leaf or paper across the floor with their feet on 'cha-cha-cha' without jumping. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 2-3-4-and-1.
@@ -162,18 +157,18 @@ ON SCREEN: Track: lesson_full at 124 bpm
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the basic 2-3-4-and-1 timing and compact lateral chassé.
+NARRATION: You can now: the first steps of Cha-cha-cha (dance).
 NARRATION: The cha-cha-cha carries a playful, flirtatious, and lighthearted character.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Integrate Cuban hip settlement and clean foot articulation · 13 min
+## Chapter 2 · Building the dance — the building the dance of Cha-cha-cha (dance) · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Integrate Cuban hip settlement and clean foot articulation.
-NARRATION: Level: Silver. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Cha-cha-cha (dance).
+NARRATION: Level: intermediate. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -195,7 +190,6 @@ MUSIC: lesson_slow (clicks only until the step lands)
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Step left foot sideways to the left on count one to complete the chassé
 NARRATION: Step 2: Step back on right foot on count two while follower moves forward
-NARRATION: Drill: Ball-flat foot pressure drills along a straight floorboard
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -206,7 +200,6 @@ NARRATION: Step 3: Return weight to left foot on count three
 NARRATION: Step 4: Execute lateral chassé to the right (right-left-right) across counts four-and-one
 NARRATION: Cha-cha Chassé: A three-step lateral triple step danced across counts four-and-one (step, half-close, step).
 NARRATION: Checked Forward Step: Forward step onto the ball of the left foot retaining partial weight on the rear bent leg.
-NARRATION: Drill: Knee straightening and hip settling on slow counts two and three
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -216,7 +209,6 @@ COUNTS: 2-3-4-and-1 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Connecting forward checks directly into the lateral chassé
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -227,9 +219,7 @@ NARRATION: Teachers of this dance warn against: rocking on 1 in cha cha
 NARRATION: Teachers of this dance warn against: stepping too far back and forward instead of keeping the movement small and underneath the body
 NARRATION: Teachers of this dance warn against: premature ejac-a-footation
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the 2, 3, 4-and-1 count from a firm chair, tapping feet forward on count 2, returning on count 3, and shuffling side-together-side for the chassé. · For children: The 'Floor Wiper' game: children imagine wiping a leaf or paper across the floor with their feet on 'cha-cha-cha' without jumping.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the 2, 3, 4-and-1 count from a firm chair, tapping feet forward on count 2, returning on count 3, and shuffling side-together-side for the chassé. · For children: The 'Floor Wiper' game: children imagine wiping a leaf or paper across the floor with their feet on 'cha-cha-cha' without jumping. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 2-3-4-and-1.
@@ -239,18 +229,18 @@ ON SCREEN: Track: lesson_full at 124 bpm
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Integrate Cuban hip settlement and clean foot articulation.
+NARRATION: You can now: the building the dance of Cha-cha-cha (dance).
 NARRATION: Enrique Jorrín is the seminal figure who created the musical structure and named the dance after hearing dancers' shuffling steps.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Execute open figures and dynamic partner leads · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Cha-cha-cha (dance) · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Execute open figures and dynamic partner leads.
-NARRATION: Level: Gold. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Cha-cha-cha (dance).
+NARRATION: Level: advanced. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -272,7 +262,6 @@ MUSIC: lesson_slow (clicks only until the step lands)
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Return weight to left foot on count three
 NARRATION: Step 2: Execute lateral chassé to the right (right-left-right) across counts four-and-one
-NARRATION: Drill: Cross Body Lead transitions with Cuban-style grounded contact
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -280,7 +269,6 @@ COUNTS: 2-3-4-and-1 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Cross Body Lead: A Cuban-style rotational figure allowing partners to exchange places along a line.
-NARRATION: Drill: Speed checks maintaining crisp upper body stillness
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -290,7 +278,6 @@ COUNTS: 2-3-4-and-1 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Fluency across both traditional charanga and contemporary Latin pop tempos
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -301,9 +288,7 @@ NARRATION: Teachers of this dance warn against: rocking on 1 in cha cha
 NARRATION: Teachers of this dance warn against: stepping too far back and forward instead of keeping the movement small and underneath the body
 NARRATION: Teachers of this dance warn against: premature ejac-a-footation
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the 2, 3, 4-and-1 count from a firm chair, tapping feet forward on count 2, returning on count 3, and shuffling side-together-side for the chassé. · For children: The 'Floor Wiper' game: children imagine wiping a leaf or paper across the floor with their feet on 'cha-cha-cha' without jumping.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the 2, 3, 4-and-1 count from a firm chair, tapping feet forward on count 2, returning on count 3, and shuffling side-together-side for the chassé. · For children: The 'Floor Wiper' game: children imagine wiping a leaf or paper across the floor with their feet on 'cha-cha-cha' without jumping. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 2-3-4-and-1.
@@ -313,7 +298,7 @@ ON SCREEN: Track: lesson_full at 124 bpm
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Execute open figures and dynamic partner leads.
+NARRATION: You can now: the dancing it fully of Cha-cha-cha (dance).
 NARRATION: Cha-cha-cha descended from the Cuban danzón and danzón-mambo, influenced by elements of Cuban son and rhythmic patterns found in Afro-Cuban religious traditions such as Santería (specifically dances for Ogun).
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

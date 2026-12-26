@@ -2,7 +2,7 @@
 
 *Status: withheld-chapters · built 2026-12-26 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): meter; a verified recording to listen to; licensed images (3 needed); licensed reference footage; two or more connections
+**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed images (3 needed); licensed reference footage; two or more connections
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** none: the teaching of this dance is withheld
@@ -47,13 +47,12 @@ MUSIC: diegetic (the video's own sound), underscore under narration
 NARRATION: The primary instrument is the 'Veeranam,' a traditional war-drum that provides a loud, driving rhythmic foundation.
 NARRATION: Other percussion instruments accompany the Veeranam to create a high-tempo environment.
 NARRATION: Listen for the Veeranam (war-drum), Percussion instruments, Bells (attached to the pole).
-NARRATION: The tempo sits around 140 beats a minute.
 NARRATION: The sound is dominated by the thunderous, resonant boom of the Veeranam war-drum. It is a dense percussive landscape punctuated by the rhythmic clanging of bells from the sacred pole and the vocal intensity of the Khadgalu sword recitals.
 ON SCREEN: Instrument names on screen as each is mentioned
 ON SCREEN: Verified recording — MISSING
 ON SCREEN: Waveform or rhythm-pattern graphic: Relentless, driving war-drum patterns
 MUSIC: the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original
-NEEDS: meter
+NEEDS: tempo, meter
 
 ### 6. The costume and the setting (60 s) · `costume`
 NARRATION: Dancers wear colorful knee-length dhotis that are secured with waist-sashes.
@@ -93,9 +92,9 @@ MUSIC: theme (20 s)
 
 ## Music brief (original, copyright-free)
 
-Original instrumental composition in the musical world of Veeranatyam (India). Tempo about 140 bpm. Rhythm pattern: Relentless, driving war-drum patterns. Instruments: Veeranam (war-drum), Percussion instruments, Bells (attached to the pole). Vocal style: Khadgalu recital (spoken or chanted invocations). Form: Escalating intensity following the three stages of the ritual. Mood: fierce, devotional, martial, intense. It should sound like this: The sound is dominated by the thunderous, resonant boom of the Veeranam war-drum. It is a dense percussive landscape punctuated by the rhythmic clanging of bells from the sacred pole and the vocal intensity of the Khadgalu sword recitals. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
+Original instrumental composition in the musical world of Veeranatyam (India). Rhythm pattern: Relentless, driving war-drum patterns. Instruments: Veeranam (war-drum), Percussion instruments, Bells (attached to the pole). Vocal style: Khadgalu recital (spoken or chanted invocations). Form: Escalating intensity following the three stages of the ritual. Mood: fierce, devotional, martial, intense. It should sound like this: The sound is dominated by the thunderous, resonant boom of the Veeranam war-drum. It is a dense percussive landscape punctuated by the rhythmic clanging of bells from the sacred pole and the vocal intensity of the Khadgalu sword recitals. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
 
-Tracks: theme (cold open and closing, 30 s); underscore (narration bed, low dynamics, 180 s); lesson_slow (chapters: step practice, 240 s, 98 bpm); lesson_full (chapters: dance it to the music, 240 s, 140 bpm)
+Tracks: theme (cold open and closing, 30 s); underscore (narration bed, low dynamics, 180 s); lesson_slow (chapters: step practice, 240 s); lesson_full (chapters: dance it to the music, 240 s)
 
 Rules: Original composition only — no sampling, no melody of any existing recording, no lyrics from any song. Traditional public-domain tunes may be used only when the profile names them and a public-domain source is on file; otherwise compose new material in the idiom. Keep the proportions true: the meter, the tempo range and the instrument roles the sources describe. Label every generated track with the tool, the date and this brief, so provenance is always clear.
 

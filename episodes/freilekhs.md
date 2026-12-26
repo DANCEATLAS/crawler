@@ -83,10 +83,10 @@ NARRATION: Sources: 5 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the basic circle step in 8/8 time · 13 min
+## Chapter 1 · First steps — the first steps of Freilekhs · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the basic circle step in 8/8 time.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Freilekhs.
 NARRATION: Level: beginner. Difficulty of the dance overall: beginner.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
@@ -110,7 +110,6 @@ NEEDS: tempo
 NARRATION: Step 1: Circle formation holding hands or shoulders
 NARRATION: Step 2: Stepping in 8/8 time (3+3+2 rhythm)
 NARRATION: Footwork from the sources: Stepping patterns adapted to 8/8 meter (3+3+2)
-NARRATION: Drill: Clapping the 3+3+2 rhythm
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -119,7 +118,6 @@ COUNTS: count the 8/8 bar out loud, then in pairs of bars · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Chassé or grapevine steps traveling in a circle
 NARRATION: Step 4: Upbeat footwork matching the oom-pah bass
-NARRATION: Drill: Walking in a circle to oom-pah accompaniment
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: count the 8/8 bar out loud, then in pairs of bars · repetitions: 3
@@ -128,16 +126,13 @@ COUNTS: count the 8/8 bar out loud, then in pairs of bars · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Basic side-step movement
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 ON SCREEN: Correction withheld until evidence is available
-ON SCREEN: Options card: Seated or supported option: Seated hand-clapping and upper body sway following the 3+3+2 rhythm. · For children: Simplified circle game stepping to the beat.
 MUSIC: silence
-OPTIONS: Seated or supported option: Seated hand-clapping and upper body sway following the 3+3+2 rhythm. · For children: Simplified circle game stepping to the beat. (options are derived teaching suggestions, not facts from the sources)
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
@@ -148,7 +143,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the basic circle step in 8/8 time.
+NARRATION: You can now: the first steps of Freilekhs.
 NARRATION: Serves as the ultimate expression of joy and celebration, frequently danced immediately after ritual solemnities like breaking the glass at weddings.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
@@ -205,9 +200,7 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 ON SCREEN: Correction withheld until evidence is available
-ON SCREEN: Options card: Seated or supported option: Seated hand-clapping and upper body sway following the 3+3+2 rhythm. · For children: Simplified circle game stepping to the beat.
 MUSIC: silence
-OPTIONS: Seated or supported option: Seated hand-clapping and upper body sway following the 3+3+2 rhythm. · For children: Simplified circle game stepping to the beat. (options are derived teaching suggestions, not facts from the sources)
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
@@ -273,9 +266,7 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 ON SCREEN: Correction withheld until evidence is available
-ON SCREEN: Options card: Seated or supported option: Seated hand-clapping and upper body sway following the 3+3+2 rhythm. · For children: Simplified circle game stepping to the beat.
 MUSIC: silence
-OPTIONS: Seated or supported option: Seated hand-clapping and upper body sway following the 3+3+2 rhythm. · For children: Simplified circle game stepping to the beat. (options are derived teaching suggestions, not facts from the sources)
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`

@@ -2,7 +2,7 @@
 
 *Status: draft · built 2026-12-26 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): the hero video's vision check; licensed reference footage
+**Gaps** (handed to the research queue): tempo (bpm); the hero video's vision check; licensed reference footage
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)
@@ -46,12 +46,13 @@ MUSIC: diegetic (the video's own sound), underscore under narration
 NARRATION: The 'dembow' riddim is the essential building block, consisting of a kick drum, snare, palito, and timbal.
 NARRATION: It features a 4/4 bass drum pulse overlaid with a tresillo (3+3+2) snare pattern.
 NARRATION: Listen for the Drum machine, Synthesizer, Sampler, Electronic keyboard.
-NARRATION: The pulse is 4/4 at about 90 beats a minute.
+NARRATION: The pulse is 4/4.
 NARRATION: A heavy, driving electronic bass drum on every beat, punctuated by a syncopated snare that creates a 'galloping' feel. Vocals are often aggressive or highly rhythmic, delivered in Spanish slang.
 ON SCREEN: Instrument names on screen as each is mentioned
 ON SCREEN: Listen later: Gasolina — Daddy Yankee; Dem Bow — Shabba Ranks; Despacito — Luis Fonsi ft. Daddy Yankee
 ON SCREEN: Waveform or rhythm-pattern graphic: Tresillo (3+3+2) snare over a steady kick
 MUSIC: the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original
+NEEDS: tempo
 
 ### 6. The costume and the setting (60 s) · `costume`
 NARRATION: Originally associated with 'underground' youth culture, early practitioners wore baggy hip hop-style clothing, which was banned in Puerto Rican schools in the 1990s.
@@ -91,11 +92,11 @@ NARRATION: Sources: 6 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the dembow rhythm · 13 min
+## Chapter 1 · First steps — the first steps of Reggaeton · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the dembow rhythm.
-NARRATION: Level: The Pulse. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Reggaeton.
+NARRATION: Level: beginner. Difficulty of the dance overall: beginner.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -111,14 +112,14 @@ NARRATION: Count: 1-2-3-and-4-and-5-6-7-and-8. The meter is 4/4.
 NARRATION: Rhythm pattern: Tresillo (3+3+2) snare over a steady kick.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 62 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Find the dembow pulse: a steady 4/4 kick with a syncopated 'boom-ch-boom-chik' snare.
 NARRATION: Step 2: Adopt a low, grounded stance with knees slightly bent.
 NARRATION: Footwork from the sources: Small, rhythmic steps or weight shifts that support hip movement; not footwork-intensive.
-NARRATION: Drill: Clapping the 4/4 kick
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -127,7 +128,6 @@ COUNTS: 1-2-3-and-4-and-5-6-7-and-8 · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Isolate the hips for a rhythmic grinding or 'perreo' motion.
 NARRATION: Step 4: In partner work, the 'follower' leans forward with hands on knees.
-NARRATION: Drill: Clapping the 3+3+2 snare
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-2-3-and-4-and-5-6-7-and-8 · repetitions: 3
@@ -136,7 +136,6 @@ COUNTS: 1-2-3-and-4-and-5-6-7-and-8 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Walking to the syncopated beat
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -146,30 +145,28 @@ NARRATION: Avoid stiff upright posture; the dance requires fluid hip and lower b
 NARRATION: Teachers of this dance warn against: being right in front of each other making movement impossible
 NARRATION: Teachers of this dance warn against: not staying close enough for body connection
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform hip circles and rhythmic torso sways while seated; use hands on thighs for stability. · For children: Musical Statues: Dance to the dembow beat and freeze when the 'kick' stops.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform hip circles and rhythmic torso sways while seated; use hands on thighs for stability. · For children: Musical Statues: Dance to the dembow beat and freeze when the 'kick' stops. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-and-4-and-5-6-7-and-8.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 90 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the dembow rhythm.
+NARRATION: You can now: the first steps of Reggaeton.
 NARRATION: Reggaeton serves as a mode of expression for urban youth, often discussing street life, drugs, and sex, but also themes of black pride and social discrimination.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Develop hip fluidity · 13 min
+## Chapter 2 · Building the dance — the building the dance of Reggaeton · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Develop hip fluidity.
-NARRATION: Level: The Isolation. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Reggaeton.
+NARRATION: Level: intermediate. Difficulty of the dance overall: beginner.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -185,12 +182,12 @@ NARRATION: Count: 1-2-3-and-4-and-5-6-7-and-8. The meter is 4/4.
 NARRATION: Rhythm pattern: Tresillo (3+3+2) snare over a steady kick.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 62 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: The 'leader' stays behind, matching the follower's hip rhythm.
-NARRATION: Drill: Pelvic tilts to the beat
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -198,7 +195,6 @@ COUNTS: 1-2-3-and-4-and-5-6-7-and-8 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Perreo: A grinding dance where the woman leans forward and the man dances closely behind her.
-NARRATION: Drill: Circular hip grinds
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -208,7 +204,6 @@ COUNTS: 1-2-3-and-4-and-5-6-7-and-8 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Low-stance weight shifts
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -218,30 +213,28 @@ NARRATION: Avoid stiff upright posture; the dance requires fluid hip and lower b
 NARRATION: Teachers of this dance warn against: being right in front of each other making movement impossible
 NARRATION: Teachers of this dance warn against: not staying close enough for body connection
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform hip circles and rhythmic torso sways while seated; use hands on thighs for stability. · For children: Musical Statues: Dance to the dembow beat and freeze when the 'kick' stops.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform hip circles and rhythmic torso sways while seated; use hands on thighs for stability. · For children: Musical Statues: Dance to the dembow beat and freeze when the 'kick' stops. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-and-4-and-5-6-7-and-8.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Close-contact partner dancing or informal solo dancing in crowded club settings.
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 90 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Develop hip fluidity.
+NARRATION: You can now: the building the dance of Reggaeton.
 NARRATION: Key pioneers include DJ Playero, DJ Negro, Vico C, and El General.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Execute the signature move · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Reggaeton · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Execute the signature move.
-NARRATION: Level: The Perreo. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Reggaeton.
+NARRATION: Level: advanced. Difficulty of the dance overall: beginner.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -257,13 +250,13 @@ NARRATION: Count: 1-2-3-and-4-and-5-6-7-and-8. The meter is 4/4.
 NARRATION: Rhythm pattern: Tresillo (3+3+2) snare over a steady kick.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 62 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: In partner work, the 'follower' leans forward with hands on knees.
 NARRATION: Step 2: The 'leader' stays behind, matching the follower's hip rhythm.
-NARRATION: Drill: The 'hands-on-knees' lean
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -271,7 +264,6 @@ COUNTS: 1-2-3-and-4-and-5-6-7-and-8 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Perreo: A grinding dance where the woman leans forward and the man dances closely behind her.
-NARRATION: Drill: Rhythmic grinding solo
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -281,7 +273,6 @@ COUNTS: 1-2-3-and-4-and-5-6-7-and-8 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Partner coordination (optional)
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -291,19 +282,17 @@ NARRATION: Avoid stiff upright posture; the dance requires fluid hip and lower b
 NARRATION: Teachers of this dance warn against: being right in front of each other making movement impossible
 NARRATION: Teachers of this dance warn against: not staying close enough for body connection
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform hip circles and rhythmic torso sways while seated; use hands on thighs for stability. · For children: Musical Statues: Dance to the dembow beat and freeze when the 'kick' stops.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform hip circles and rhythmic torso sways while seated; use hands on thighs for stability. · For children: Musical Statues: Dance to the dembow beat and freeze when the 'kick' stops. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-and-4-and-5-6-7-and-8.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Close-contact partner dancing or informal solo dancing in crowded club settings.
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 90 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Execute the signature move.
+NARRATION: You can now: the dancing it fully of Reggaeton.
 NARRATION: Reggaeton is a descendant of Jamaican dancehall and Panamanian reggae en español.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts
@@ -312,9 +301,9 @@ MUSIC: theme (10 s)
 
 ## Music brief (original, copyright-free)
 
-Original instrumental composition in the musical world of Reggaeton (Puerto Rico). Meter 4/4. Tempo about 90 bpm. Rhythm pattern: Tresillo (3+3+2) snare over a steady kick. Instruments: Drum machine, Synthesizer, Sampler, Electronic keyboard, Timbales. Vocal style: Toasting, rapping, and melodic singing in Spanish. Form: Verse-chorus structure with repetitive hooks. Mood: Energetic, Provocative, Urban, Rhythmic. It should sound like this: A heavy, driving electronic bass drum on every beat, punctuated by a syncopated snare that creates a 'galloping' feel. Vocals are often aggressive or highly rhythmic, delivered in Spanish slang. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
+Original instrumental composition in the musical world of Reggaeton (Puerto Rico). Meter 4/4. Rhythm pattern: Tresillo (3+3+2) snare over a steady kick. Instruments: Drum machine, Synthesizer, Sampler, Electronic keyboard, Timbales. Vocal style: Toasting, rapping, and melodic singing in Spanish. Form: Verse-chorus structure with repetitive hooks. Mood: Energetic, Provocative, Urban, Rhythmic. It should sound like this: A heavy, driving electronic bass drum on every beat, punctuated by a syncopated snare that creates a 'galloping' feel. Vocals are often aggressive or highly rhythmic, delivered in Spanish slang. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
 
-Tracks: theme (cold open and closing, 30 s); underscore (narration bed, low dynamics, 180 s); lesson_slow (chapters: step practice, 240 s, 62 bpm); lesson_full (chapters: dance it to the music, 240 s, 90 bpm)
+Tracks: theme (cold open and closing, 30 s); underscore (narration bed, low dynamics, 180 s); lesson_slow (chapters: step practice, 240 s); lesson_full (chapters: dance it to the music, 240 s)
 
 Listen before composing (never copy): Gasolina — Daddy Yankee; Dem Bow — Shabba Ranks; Despacito — Luis Fonsi ft. Daddy Yankee; Playero 37: Underground — DJ Playero (1994); Barrio fino — Daddy Yankee (2004)
 

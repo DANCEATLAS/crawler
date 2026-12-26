@@ -87,11 +87,11 @@ NARRATION: Sources: 5 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the walking step in escort position. · 13 min
+## Chapter 1 · First steps — the first steps of Polska · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the walking step in escort position..
-NARRATION: Level: Beginner. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Polska.
+NARRATION: Level: beginner. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -113,7 +113,6 @@ NEEDS: tempo
 NARRATION: Step 1: Walking promenade in escort position
 NARRATION: Step 2: Clockwise couple turn (one rotation per measure)
 NARRATION: Footwork from the sources: Walking steps on beats one and three; clockwise rotation.
-NARRATION: Drill: Walking in time to 3/4 music
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -121,7 +120,6 @@ COUNTS: 1-2-3, 2-2-3 (three counts a bar) · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Bakmes (counter-clockwise turn)
-NARRATION: Drill: Stepping on beats one and three
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-2-3, 2-2-3 (three counts a bar) · repetitions: 3
@@ -147,7 +145,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the walking step in escort position..
+NARRATION: You can now: the first steps of Polska.
 NARRATION: The polska is a social dance performed in community settings, with specific regional traditions still practiced in parts of Norway and Sweden.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts

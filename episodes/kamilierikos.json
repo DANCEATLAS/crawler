@@ -2,7 +2,7 @@
  "slug": "kamilierikos",
  "name": "Kamilierikos",
  "pack_version": "e2",
- "built_at": "2026-12-26T03:48:17Z",
+ "built_at": "2026-12-26T07:57:20Z",
  "researched_at": "2026-11-20T18:28:13Z",
  "qc_score": 9.85,
  "status": "draft",
@@ -121,7 +121,7 @@
     "narration": [
      "Music provides the direct rhythmic control for the dancers' movement.",
      "The defining sonic foundation is the 9/8 meter, a hallmark of Greek, Turkish, Balkan, and Anatolian traditional repertoire.",
-     "The pulse is 9/8 at about 125 beats a minute.",
+     "The pulse is 9/8.",
      "Driven by an asymmetrical 9/8 meter, the music combines Balkan and Anatolian melodic modes that guide two dancers through four distinct rhythmic steps."
     ],
     "on_screen": [
@@ -129,7 +129,10 @@
      "Verified recording — MISSING",
      "Waveform or rhythm-pattern graphic: 2+2+2+3 or 2+2+3+2 asymmetrical four-step accent pattern"
     ],
-    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original"
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "tempo"
+    ]
    },
    {
     "code": "costume",
@@ -214,16 +217,16 @@
   {
    "chapter": 1,
    "title": "First steps",
-   "goal": "Master the 9/8 rhythmic count and four-step timing",
-   "level": "Beginner",
+   "goal": "the first steps of Kamilierikos",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 1 — First steps. Today: Master the 9/8 rhythmic count and four-step timing.",
-      "Level: Beginner. Difficulty of the dance overall: intermediate."
+      "Chapter 1 — First steps. Today: the first steps of Kamilierikos.",
+      "Level: beginner. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -253,9 +256,12 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 87 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
@@ -264,8 +270,7 @@
      "narration": [
       "Step 1: Position face-to-face with partner",
       "Step 2: Step forward or laterally on beat count 1-2",
-      "Footwork from the sources: Four small steps per 9/8 measure with durations 2+2+2+3",
-      "Drill: Clap the 2+2+2+3 meter pattern in place"
+      "Footwork from the sources: Four small steps per 9/8 measure with durations 2+2+2+3"
      ],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); three repetitions",
@@ -281,8 +286,7 @@
      "duration_s": 150,
      "narration": [
       "Step 3: Step on beat count 3-4",
-      "Step 4: Step on beat count 5-6",
-      "Drill: Practice four stepping points in isolation without a partner"
+      "Step 4: Step on beat count 5-6"
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo"
@@ -314,14 +318,10 @@
       "Failing to maintain the asymmetrical 9/8 count timing across the four steps."
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Sit upright facing a partner and tap feet or pat thighs to the 2+2+2+3 count of the 9/8 meter. · For children: Partner mirror game: two children face each other and must copy foot taps on the 4 counts of the 9/8 measure."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Sit upright facing a partner and tap feet or pat thighs to the 2+2+2+3 count of the 9/8 meter.",
-      "For children: Partner mirror game: two children face each other and must copy foot taps on the 4 counts of the 9/8 measure."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -334,7 +334,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 125 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -343,7 +343,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Master the 9/8 rhythmic count and four-step timing.",
+      "You can now: the first steps of Kamilierikos.",
       "The name Karsilamas itself translates to encounter, welcoming, or greeting, while the Greek counterpart Antikrystos means face-to-face.",
       "Next: Chapter 2."
      ],
@@ -358,16 +358,16 @@
   {
    "chapter": 2,
    "title": "Building the dance",
-   "goal": "Dance face-to-face with a partner",
-   "level": "Intermediate",
+   "goal": "the building the dance of Kamilierikos",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 2 — Building the dance. Today: Dance face-to-face with a partner.",
-      "Level: Intermediate. Difficulty of the dance overall: intermediate."
+      "Chapter 2 — Building the dance. Today: the building the dance of Kamilierikos.",
+      "Level: intermediate. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -397,160 +397,19 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 87 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
      "narration": [
-      "Step 1: Step and hold/settle on beat count 7-8-9",
-      "Drill: Execute the four-step basic while maintaining face-to-face alignment"
-     ],
-     "on_screen": [
-      "Instructor front view, then back view (student's perspective); three repetitions",
-      "Counts on screen"
-     ],
-     "music": "lesson_slow",
-     "counts": "count the 9/8 bar out loud, then in pairs of bars",
-     "repetitions": 3
-    },
-    {
-     "code": "step_b",
-     "title": "Step B — the next layer",
-     "duration_s": 150,
-     "narration": [
-      "Face-to-face basic four-step: Four small steps executed across a 9/8 measure while directly facing a partner.",
-      "Drill: Adapt tempo feel between bouncy and smooth styles"
-     ],
-     "on_screen": [
-      "Instructor front and back view; slow, then half tempo",
-      "Name of the signature move on screen"
-     ],
-     "music": "lesson_slow",
-     "counts": "count the 9/8 bar out loud, then in pairs of bars",
-     "repetitions": 3
-    },
-    {
-     "code": "combine",
-     "title": "Put it together",
-     "duration_s": 120,
-     "narration": [
-      "Step A, then Step B, without stopping. Slow first.",
-      "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right."
-     ],
-     "on_screen": [
-      "Split screen: front view / back view",
-      "Tempo label changes: slow → half → full"
-     ],
-     "music": "lesson_slow then lesson_full"
-    },
-    {
-     "code": "mistakes",
-     "title": "Common mistakes and what to avoid",
-     "duration_s": 60,
-     "narration": [
-      "Failing to maintain the asymmetrical 9/8 count timing across the four steps."
-     ],
-     "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Sit upright facing a partner and tap feet or pat thighs to the 2+2+2+3 count of the 9/8 meter. · For children: Partner mirror game: two children face each other and must copy foot taps on the 4 counts of the 9/8 measure."
-     ],
-     "music": "silence",
-     "options": [
-      "Seated or supported option: Sit upright facing a partner and tap feet or pat thighs to the 2+2+2+3 count of the 9/8 meter.",
-      "For children: Partner mirror game: two children face each other and must copy foot taps on the 4 counts of the 9/8 measure."
-     ],
-     "derived_note": "options are derived teaching suggestions, not facts from the sources"
-    },
-    {
-     "code": "music_run",
-     "title": "Dance it to the music",
-     "duration_s": 120,
-     "narration": [
-      "Count-in: count the 9/8 bar out loud, then in pairs of bars.",
-      "Full tempo, the whole sequence, twice. Formation: Two people facing each other"
-     ],
-     "on_screen": [
-      "Wide shot, instructor and two students",
-      "Track: lesson_full at 125 bpm"
-     ],
-     "music": "lesson_full"
-    },
-    {
-     "code": "close",
-     "title": "Recap",
-     "duration_s": 40,
-     "narration": [
-      "You can now: Dance face-to-face with a partner.",
-      "Specific historical choreographers or individual founders are not recorded for Kamilierikos, as it developed as a traditional folk form.",
-      "Next: Chapter 3."
-     ],
-     "on_screen": [
-      "Recap card with the counts",
-      "Next chapter card"
-     ],
-     "music": "theme (10 s)"
-    }
-   ]
-  },
-  {
-   "chapter": 3,
-   "title": "Dancing it fully",
-   "goal": "Improvise responsive movements following musical cues",
-   "level": "Advanced",
-   "scenes": [
-    {
-     "code": "welcome",
-     "title": "Welcome",
-     "duration_s": 45,
-     "narration": [
-      "Chapter 3 — Dancing it fully. Today: Improvise responsive movements following musical cues.",
-      "Level: Advanced. Difficulty of the dance overall: intermediate."
-     ],
-     "on_screen": [
-      "Instructor front view, name of the chapter, the three things you will learn"
-     ],
-     "music": "theme (10 s) then silence"
-    },
-    {
-     "code": "body",
-     "title": "Body and posture",
-     "duration_s": 60,
-     "narration": [
-      "Upright face-to-face orientation towards partner"
-     ],
-     "on_screen": [
-      "Instructor front then side view; freeze-frame on validated posture"
-     ],
-     "music": "silence"
-    },
-    {
-     "code": "count",
-     "title": "Count and rhythm",
-     "duration_s": 60,
-     "narration": [
-      "Count: count the 9/8 bar out loud, then in pairs of bars. The meter is 9/8.",
-      "Rhythm pattern: 2+2+2+3 or 2+2+3+2 asymmetrical four-step accent pattern.",
-      "Clap it first, then step it in place."
-     ],
-     "on_screen": [
-      "Counts on screen, flashing on the beat",
-      "Metronome at 87 bpm"
-     ],
-     "music": "lesson_slow (clicks only until the step lands)"
-    },
-    {
-     "code": "step_a",
-     "title": "Step A — slowly",
-     "duration_s": 150,
-     "narration": [
-      "Step 1: Step on beat count 5-6",
-      "Step 2: Step and hold/settle on beat count 7-8-9",
-      "Drill: Spontaneous directional changes while maintaining 9/8 phrasing with partner"
+      "Step 1: Step and hold/settle on beat count 7-8-9"
      ],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); three repetitions",
@@ -598,14 +457,10 @@
       "Failing to maintain the asymmetrical 9/8 count timing across the four steps."
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Sit upright facing a partner and tap feet or pat thighs to the 2+2+2+3 count of the 9/8 meter. · For children: Partner mirror game: two children face each other and must copy foot taps on the 4 counts of the 9/8 measure."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Sit upright facing a partner and tap feet or pat thighs to the 2+2+2+3 count of the 9/8 meter.",
-      "For children: Partner mirror game: two children face each other and must copy foot taps on the 4 counts of the 9/8 measure."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -618,7 +473,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 125 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -627,7 +482,147 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Improvise responsive movements following musical cues.",
+      "You can now: the building the dance of Kamilierikos.",
+      "Specific historical choreographers or individual founders are not recorded for Kamilierikos, as it developed as a traditional folk form.",
+      "Next: Chapter 3."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "title": "Dancing it fully",
+   "goal": "the dancing it fully of Kamilierikos",
+   "level": null,
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 3 — Dancing it fully. Today: the dancing it fully of Kamilierikos.",
+      "Level: advanced. Difficulty of the dance overall: intermediate."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Upright face-to-face orientation towards partner"
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: count the 9/8 bar out loud, then in pairs of bars. The meter is 9/8.",
+      "Rhythm pattern: 2+2+2+3 or 2+2+3+2 asymmetrical four-step accent pattern.",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Step on beat count 5-6",
+      "Step 2: Step and hold/settle on beat count 7-8-9"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); three repetitions",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "count the 9/8 bar out loud, then in pairs of bars",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Face-to-face basic four-step: Four small steps executed across a 9/8 measure while directly facing a partner."
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "count the 9/8 bar out loud, then in pairs of bars",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Failing to maintain the asymmetrical 9/8 count timing across the four steps."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction"
+     ],
+     "music": "silence",
+     "options": [],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: count the 9/8 bar out loud, then in pairs of bars.",
+      "Full tempo, the whole sequence, twice. Formation: Two people facing each other"
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: the dancing it fully of Kamilierikos.",
       "Kamilierikos belongs to the broad family of Anatolian and Balkan folk dances.",
       "You know the dance. Go and dance it with people."
      ],
@@ -644,7 +639,7 @@
   "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
   "rights_status": "not_assessed",
   "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
-  "tempo_bpm": 125,
+  "tempo_bpm": null,
   "meter": "9/8",
   "rhythm_pattern": "2+2+2+3 or 2+2+3+2 asymmetrical four-step accent pattern",
   "instruments": [],
@@ -658,7 +653,7 @@
   ],
   "sound_description": "Driven by an asymmetrical 9/8 meter, the music combines Balkan and Anatolian melodic modes that guide two dancers through four distinct rhythmic steps.",
   "listen_before_composing": [],
-  "prompt": "Original instrumental composition in the musical world of Kamilierikos (Turkey). Meter 9/8. Tempo about 125 bpm. Rhythm pattern: 2+2+2+3 or 2+2+3+2 asymmetrical four-step accent pattern. Form: Balkan and Byzantine/Anatolian modal melodies. Mood: bouncy, smooth, lively, welcoming. It should sound like this: Driven by an asymmetrical 9/8 meter, the music combines Balkan and Anatolian melodic modes that guide two dancers through four distinct rhythmic steps. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "prompt": "Original instrumental composition in the musical world of Kamilierikos (Turkey). Meter 9/8. Rhythm pattern: 2+2+2+3 or 2+2+3+2 asymmetrical four-step accent pattern. Form: Balkan and Byzantine/Anatolian modal melodies. Mood: bouncy, smooth, lively, welcoming. It should sound like this: Driven by an asymmetrical 9/8 meter, the music combines Balkan and Anatolian melodic modes that guide two dancers through four distinct rhythmic steps. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
   "tracks": [
    {
     "id": "theme",
@@ -674,13 +669,13 @@
     "id": "lesson_slow",
     "use": "chapters: step practice",
     "length_s": 240,
-    "tempo_bpm": 87
+    "tempo_bpm": null
    },
    {
     "id": "lesson_full",
     "use": "chapters: dance it to the music",
     "length_s": 240,
-    "tempo_bpm": 125
+    "tempo_bpm": null
    }
   ],
   "rules": [
@@ -745,6 +740,7 @@
   "steps_as_taught": []
  },
  "gaps": [
+  "tempo (bpm)",
   "instruments",
   "a verified recording to listen to",
   "a hero video",
@@ -758,6 +754,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "75ff7302c2332ef64573c5b830816ea46920d0478486ad38c8bb532f215fc37b",
+ "input_fingerprint": "94a345ad2dc3d08c12fcf999e2a84e83773f9c34cbc8b288c4cad78922624bff",
  "hero_checked": null
 }

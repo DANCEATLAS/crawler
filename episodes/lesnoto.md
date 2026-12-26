@@ -90,11 +90,11 @@ NARRATION: Sources: 3 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master 7/8 footwork pattern solo · 13 min
+## Chapter 1 · First steps — the first steps of Lesnoto · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master 7/8 footwork pattern solo.
-NARRATION: Level: Level 1. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Lesnoto.
+NARRATION: Level: beginner. Difficulty of the dance overall: beginner.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -118,7 +118,6 @@ NEEDS: tempo
 NARRATION: Step 1: Measure 1 (Beat 1-3): Step right foot to the right.
 NARRATION: Step 2: Measure 1 (Beat 4-7): Step left foot across in front of right foot.
 NARRATION: Footwork from the sources: Side step right, cross step left in front, side step right, left leg lift or touch, side step left, right leg lift or touch.
-NARRATION: Drill: Count 3+2+2 rhythm with foot taps.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -127,7 +126,6 @@ COUNTS: count the 7/8 (3+2+2), accelerating to 7/16 bar out loud, then in pairs 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Measure 2 (Beat 1-3): Step right foot to the right.
 NARRATION: Step 4: Measure 2 (Beat 4-7): Raise left knee in front or touch left foot in front of right.
-NARRATION: Drill: Practice Measure 1 side step right and cross left.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: count the 7/8 (3+2+2), accelerating to 7/16 bar out loud, then in pairs of bars · repetitions: 3
@@ -136,7 +134,6 @@ COUNTS: count the 7/8 (3+2+2), accelerating to 7/16 bar out loud, then in pairs 
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Execute Measure 2 and 3 step-and-lift sequence.
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -144,9 +141,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Colliding with other lines due to poor direction control by the end leader.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform step-touch foot patterns seated, stepping foot outward on slow beat (1-3) and tapping opposite foot on quick beats (4-7). · For children: Follow-the-leader circle game holding hands while maintaining the 3-steps-right, 1-step-left rhythm.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform step-touch foot patterns seated, stepping foot outward on slow beat (1-3) and tapping opposite foot on quick beats (4-7). · For children: Follow-the-leader circle game holding hands while maintaining the 3-steps-right, 1-step-left rhythm. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: count the 7/8 (3+2+2), accelerating to 7/16 bar out loud, then in pairs of bars.
@@ -156,18 +151,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master 7/8 footwork pattern solo.
+NARRATION: You can now: the first steps of Lesnoto.
 NARRATION: As a central social dance of North Macedonia, Lesnoto functions as a participatory celebration of community identity.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Integrate line connection and holds · 13 min
+## Chapter 2 · Building the dance — the building the dance of Lesnoto · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Integrate line connection and holds.
-NARRATION: Level: Level 2. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Lesnoto.
+NARRATION: Level: intermediate. Difficulty of the dance overall: beginner.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -190,7 +185,6 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Measure 3 (Beat 1-3): Step left foot to the left.
 NARRATION: Step 2: Measure 3 (Beat 4-7): Raise right knee in front or touch right foot in front of left.
-NARRATION: Drill: Maintain W-handhold with neighbors while stepping.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -198,7 +192,6 @@ COUNTS: count the 7/8 (3+2+2), accelerating to 7/16 bar out loud, then in pairs 
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Leader handkerchief tricks: Leader performs turns, squats, or acrobatic improvisations while supported by the second dancer.
-NARRATION: Drill: Transition to horizontal shoulder hold.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -215,9 +208,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Colliding with other lines due to poor direction control by the end leader.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform step-touch foot patterns seated, stepping foot outward on slow beat (1-3) and tapping opposite foot on quick beats (4-7). · For children: Follow-the-leader circle game holding hands while maintaining the 3-steps-right, 1-step-left rhythm.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform step-touch foot patterns seated, stepping foot outward on slow beat (1-3) and tapping opposite foot on quick beats (4-7). · For children: Follow-the-leader circle game holding hands while maintaining the 3-steps-right, 1-step-left rhythm. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: count the 7/8 (3+2+2), accelerating to 7/16 bar out loud, then in pairs of bars.
@@ -227,17 +218,17 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Integrate line connection and holds.
+NARRATION: You can now: the building the dance of Lesnoto.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Lead line and adjust to accelerating tempo · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Lesnoto · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Lead line and adjust to accelerating tempo.
-NARRATION: Level: Level 3. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Lesnoto.
+NARRATION: Level: advanced. Difficulty of the dance overall: beginner.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -260,7 +251,6 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Measure 3 (Beat 1-3): Step left foot to the left.
 NARRATION: Step 2: Measure 3 (Beat 4-7): Raise right knee in front or touch right foot in front of left.
-NARRATION: Drill: Lead circular travel without breaking line continuity.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -268,7 +258,6 @@ COUNTS: count the 7/8 (3+2+2), accelerating to 7/16 bar out loud, then in pairs 
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Leader handkerchief tricks: Leader performs turns, squats, or acrobatic improvisations while supported by the second dancer.
-NARRATION: Drill: Perform handkerchief turns on measures 2 and 3.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -285,9 +274,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Colliding with other lines due to poor direction control by the end leader.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform step-touch foot patterns seated, stepping foot outward on slow beat (1-3) and tapping opposite foot on quick beats (4-7). · For children: Follow-the-leader circle game holding hands while maintaining the 3-steps-right, 1-step-left rhythm.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform step-touch foot patterns seated, stepping foot outward on slow beat (1-3) and tapping opposite foot on quick beats (4-7). · For children: Follow-the-leader circle game holding hands while maintaining the 3-steps-right, 1-step-left rhythm. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: count the 7/8 (3+2+2), accelerating to 7/16 bar out loud, then in pairs of bars.
@@ -297,7 +284,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Lead line and adjust to accelerating tempo.
+NARRATION: You can now: the dancing it fully of Lesnoto.
 NARRATION: subclass of Macedonian oro; encompasses traditional variations such as Pravoto, Ramnoto, Za ramo, and Tesko.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

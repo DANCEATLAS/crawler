@@ -84,11 +84,11 @@ NARRATION: Sources: 2 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the slide and bend. · 13 min
+## Chapter 1 · First steps — the first steps of Valse à deux temps · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the slide and bend..
-NARRATION: Level: Beginner. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Valse à deux temps.
+NARRATION: Level: beginner. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -110,7 +110,6 @@ NEEDS: tempo
 NARRATION: Step 1: Slide the left foot to the left on the first beat.
 NARRATION: Step 2: Bend the knees slightly on the second beat.
 NARRATION: Footwork from the sources: Slide left, bend, step right behind.
-NARRATION: Drill: Practice the slide-bend sequence without the follow-up step.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -133,9 +132,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid ignoring the diagonal path or failing to coordinate the knee bend with the first two beats.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the slide and bend using a seated sway motion. · For children: Slide-step game following a diagonal path.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the slide and bend using a seated sway motion. · For children: Slide-step game following a diagonal path. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3, 2-2-3 (three counts a bar).
@@ -145,18 +142,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the slide and bend..
+NARRATION: You can now: the first steps of Valse à deux temps.
 NARRATION: It served as a social ballroom dance, favored by the Russian delegation and later adopted by Parisian society for its energetic and novel rhythmic interpretation.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Integrate the third-beat step. · 13 min
+## Chapter 2 · Building the dance — the building the dance of Valse à deux temps · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Integrate the third-beat step..
-NARRATION: Level: Intermediate. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Valse à deux temps.
+NARRATION: Level: intermediate. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -177,7 +174,6 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Slide the left foot to the left on the first beat.
 NARRATION: Step 2: Bend the knees slightly on the second beat.
-NARRATION: Drill: Combine the slide-bend with the rear-foot cross.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -202,9 +198,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid ignoring the diagonal path or failing to coordinate the knee bend with the first two beats.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the slide and bend using a seated sway motion. · For children: Slide-step game following a diagonal path.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the slide and bend using a seated sway motion. · For children: Slide-step game following a diagonal path. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3, 2-2-3 (three counts a bar).
@@ -214,7 +208,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Integrate the third-beat step..
+NARRATION: You can now: the building the dance of Valse à deux temps.
 NARRATION: The Baron de Nieuken, the Prince of Galitzine, the Count of Damas, and the Marquis de La Baume were among the first practitioners in Paris.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
@@ -269,9 +263,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid ignoring the diagonal path or failing to coordinate the knee bend with the first two beats.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the slide and bend using a seated sway motion. · For children: Slide-step game following a diagonal path.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the slide and bend using a seated sway motion. · For children: Slide-step game following a diagonal path. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3, 2-2-3 (three counts a bar).

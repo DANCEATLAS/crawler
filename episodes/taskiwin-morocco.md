@@ -90,11 +90,11 @@ NARRATION: Sources: 2 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the grounded foot stomp rhythm · 13 min
+## Chapter 1 · First steps — the first steps of Taskiwin · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the grounded foot stomp rhythm.
-NARRATION: Level: Beginner. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Taskiwin.
+NARRATION: Level: beginner. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -118,13 +118,11 @@ NEEDS: tempo, meter
 NARRATION: Step 1: Stomping the feet to the drum rhythm
 NARRATION: Step 2: Rhythmic shaking of the shoulders
 NARRATION: Footwork from the sources: Stomping the feet in coordination with rhythmic percussive beats
-NARRATION: Drill: Practice alternating foot stomps in time with the frame drum beat
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 
 ### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Drill: Maintain upright posture while carrying weight evenly
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 NEEDS: teaching steps
@@ -140,9 +138,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Excessive spinal tension during rapid shoulder shaking
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform shoulder shaking and light foot tapping while seated in a supportive chair. · For children: A call-and-response echo game where children mimic shoulder shakes and bell sounds.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform shoulder shaking and light foot tapping while seated in a supportive chair. · For children: A call-and-response echo game where children mimic shoulder shakes and bell sounds. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: .
@@ -152,18 +148,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the grounded foot stomp rhythm.
+NARRATION: You can now: the first steps of Taskiwin.
 NARRATION: Traditionally performed to celebrate victory in battle and train warriors, Taskiwin serves as a key means of socialization and identity for Amazigh communities.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Isolate upper torso for shoulder shaking · 13 min
+## Chapter 2 · Building the dance — the building the dance of Taskiwin · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Isolate upper torso for shoulder shaking.
-NARRATION: Level: Intermediate. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Taskiwin.
+NARRATION: Level: intermediate. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -186,7 +182,6 @@ NEEDS: tempo, meter
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Stomping the feet to the drum rhythm
 NARRATION: Step 2: Rhythmic shaking of the shoulders
-NARRATION: Drill: Isolate shoulder movement independently from the lower body
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -194,7 +189,6 @@ MUSIC: lesson_slow
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Shoulder shaking: Art of rapidly shaking the shoulders in sync with percussion and flute rhythms.
 NARRATION: Foot stomping: Rhythmic stomping of the feet against the ground to reinforce the percussive meter.
-NARRATION: Drill: Accelerate shoulder shakes to match tal'wwatt flute tempos
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -210,9 +204,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Excessive spinal tension during rapid shoulder shaking
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform shoulder shaking and light foot tapping while seated in a supportive chair. · For children: A call-and-response echo game where children mimic shoulder shakes and bell sounds.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform shoulder shaking and light foot tapping while seated in a supportive chair. · For children: A call-and-response echo game where children mimic shoulder shakes and bell sounds. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: .
@@ -222,17 +214,17 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Isolate upper torso for shoulder shaking.
+NARRATION: You can now: the building the dance of Taskiwin.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Combine foot stomping and shoulder shaking into group unison · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Taskiwin · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Combine foot stomping and shoulder shaking into group unison.
-NARRATION: Level: Advanced. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Taskiwin.
+NARRATION: Level: advanced. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -255,7 +247,6 @@ NEEDS: tempo, meter
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Stomping the feet to the drum rhythm
 NARRATION: Step 2: Rhythmic shaking of the shoulders
-NARRATION: Drill: Synchronize shoulder shaking and foot stomps simultaneously in group formation
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -263,7 +254,6 @@ MUSIC: lesson_slow
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Shoulder shaking: Art of rapidly shaking the shoulders in sync with percussion and flute rhythms.
 NARRATION: Foot stomping: Rhythmic stomping of the feet against the ground to reinforce the percussive meter.
-NARRATION: Drill: Integrate tiskt horn positioning into full martial presentation
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -279,9 +269,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Excessive spinal tension during rapid shoulder shaking
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform shoulder shaking and light foot tapping while seated in a supportive chair. · For children: A call-and-response echo game where children mimic shoulder shakes and bell sounds.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform shoulder shaking and light foot tapping while seated in a supportive chair. · For children: A call-and-response echo game where children mimic shoulder shakes and bell sounds. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: .
@@ -291,7 +279,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Combine foot stomping and shoulder shaking into group unison.
+NARRATION: You can now: the dancing it fully of Taskiwin.
 NARRATION: Taskiwin is an Amazigh martial dance tradition and a recognized subgenre of Ahwash.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

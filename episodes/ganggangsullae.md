@@ -93,11 +93,11 @@ NARRATION: Sources: 6 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the circular wonmu handclasp and heel-first walking step · 13 min
+## Chapter 1 · First steps — the first steps of Ganggangsullae · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the circular wonmu handclasp and heel-first walking step.
-NARRATION: Level: Novice. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Ganggangsullae.
+NARRATION: Level: beginner. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -121,7 +121,6 @@ NEEDS: tempo
 NARRATION: Step 1: Wonmu handhold: Place back of right hand upward and left palm upward to clasp neighbors' hands in a continuous circle
 NARRATION: Step 2: Heel-lead walking: Step forward along the perimeter of the circle touching the heel to the ground first at jinyangjo tempo
 NARRATION: Footwork from the sources: Heel contacts the floor first during walking steps; knees lift high while legs remain gathered close together during running steps
-NARRATION: Drill: Practice linking right hand over and left palm up in a continuous circle
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -130,7 +129,6 @@ COUNTS: 1-2-3-4 / 5-6-7-8 · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Accelerated running: Transition into a running stride, raising knees high while keeping legs close together as tempo shifts to jajinmori
 NARRATION: Step 4: Gatekeeper formation: First two dancers form an overhead arch while following dancers pass under in a single file
-NARRATION: Drill: Slow walking pacing forward ensuring the heel touches down cleanly first
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4 / 5-6-7-8 · repetitions: 3
@@ -139,7 +137,6 @@ COUNTS: 1-2-3-4 / 5-6-7-8 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Call-and-response vocalization chanting the refrain 'ganggangsullae'
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -150,9 +147,7 @@ NARRATION: Teachers of this dance warn against: getting the beat for clapping an
 NARRATION: Teachers of this dance warn against: hips or chest sticking out
 NARRATION: Teachers of this dance warn against: spreading out chest or shoulders too much
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the circular handclasps from seated chairs in a ring, executing the upper-body torso swaying and heel-tap steps to the slow jinyangjo tempo without standing. · For children: Focus primarily on the Gatekeeper Play archway game and gentle wonmu circle singing games.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the circular handclasps from seated chairs in a ring, executing the upper-body torso swaying and heel-tap steps to the slow jinyangjo tempo without standing. · For children: Focus primarily on the Gatekeeper Play archway game and gentle wonmu circle singing games. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4 / 5-6-7-8.
@@ -162,18 +157,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the circular wonmu handclasp and heel-first walking step.
+NARRATION: You can now: the first steps of Ganggangsullae.
 NARRATION: The core occasion for Ganggangsullae is Chuseok, the eighth lunar month Korean thanksgiving harvest, though it is also danced on New Year's Day, Daeboreum, and Dano.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Execute the tempo shift from walking to high-knee running in formation · 13 min
+## Chapter 2 · Building the dance — the building the dance of Ganggangsullae · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Execute the tempo shift from walking to high-knee running in formation.
-NARRATION: Level: Intermediate. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Ganggangsullae.
+NARRATION: Level: intermediate. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -195,7 +190,6 @@ NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Tile walking: Base dancers bend forward with lowered heads in a line while one dancer walks along their lower backs flanked by two hand-holders
-NARRATION: Drill: Rhythm matching exercise tracking the acceleration from jinyangjo to jungmori
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -204,7 +198,6 @@ COUNTS: 1-2-3-4 / 5-6-7-8 · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Wonmu: Counterclockwise rotating circular walking and running
 NARRATION: Giwa-bapgi: Stomping Roof Tile where dancers stoop in a line while one person walks across their lower backs
-NARRATION: Drill: Running drill lifting knees high while maintaining narrow leg spacing
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -214,7 +207,6 @@ COUNTS: 1-2-3-4 / 5-6-7-8 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Coordinated spiral winding and reforming into a perimeter circle
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -225,9 +217,7 @@ NARRATION: Teachers of this dance warn against: getting the beat for clapping an
 NARRATION: Teachers of this dance warn against: hips or chest sticking out
 NARRATION: Teachers of this dance warn against: spreading out chest or shoulders too much
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the circular handclasps from seated chairs in a ring, executing the upper-body torso swaying and heel-tap steps to the slow jinyangjo tempo without standing. · For children: Focus primarily on the Gatekeeper Play archway game and gentle wonmu circle singing games.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the circular handclasps from seated chairs in a ring, executing the upper-body torso swaying and heel-tap steps to the slow jinyangjo tempo without standing. · For children: Focus primarily on the Gatekeeper Play archway game and gentle wonmu circle singing games. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4 / 5-6-7-8.
@@ -237,18 +227,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Execute the tempo shift from walking to high-knee running in formation.
+NARRATION: You can now: the building the dance of Ganggangsullae.
 NARRATION: Admiral Yi Sun-sin is prominently associated with the tradition through the 16th-century defense strategy employing circling women on coastal promontories to repel foreign invaders.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Perform the cooperative mimetic games of Gatekeeper and Giwa-bapgi · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Ganggangsullae · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Perform the cooperative mimetic games of Gatekeeper and Giwa-bapgi.
-NARRATION: Level: Advanced. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Ganggangsullae.
+NARRATION: Level: advanced. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -271,7 +261,6 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Gatekeeper formation: First two dancers form an overhead arch while following dancers pass under in a single file
 NARRATION: Step 2: Tile walking: Base dancers bend forward with lowered heads in a line while one dancer walks along their lower backs flanked by two hand-holders
-NARRATION: Drill: Archway formation and pass-through sequencing in Gatekeeper Play
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -279,7 +268,6 @@ COUNTS: 1-2-3-4 / 5-6-7-8 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Gatekeeper Play: Paired dancers form hand arches for the remaining line to pass beneath sequentially
-NARRATION: Drill: Weight-bearing stoop alignment for the roof tile base dancers
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -289,7 +277,6 @@ COUNTS: 1-2-3-4 / 5-6-7-8 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Balanced stepping across lowered backs supported by two flankers
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -300,9 +287,7 @@ NARRATION: Teachers of this dance warn against: getting the beat for clapping an
 NARRATION: Teachers of this dance warn against: hips or chest sticking out
 NARRATION: Teachers of this dance warn against: spreading out chest or shoulders too much
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the circular handclasps from seated chairs in a ring, executing the upper-body torso swaying and heel-tap steps to the slow jinyangjo tempo without standing. · For children: Focus primarily on the Gatekeeper Play archway game and gentle wonmu circle singing games.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the circular handclasps from seated chairs in a ring, executing the upper-body torso swaying and heel-tap steps to the slow jinyangjo tempo without standing. · For children: Focus primarily on the Gatekeeper Play archway game and gentle wonmu circle singing games. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4 / 5-6-7-8.
@@ -312,7 +297,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Perform the cooperative mimetic games of Gatekeeper and Giwa-bapgi.
+NARRATION: You can now: the dancing it fully of Ganggangsullae.
 NARRATION: Rooted in Mahan seasonal rituals and documented across two millennia of Korean folklore, Ganggangsullae was designated National Intangible Cultural Heritage No. 8 in 1966.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

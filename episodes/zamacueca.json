@@ -2,7 +2,7 @@
  "slug": "zamacueca",
  "name": "Zamacueca",
  "pack_version": "e2",
- "built_at": "2026-12-26T03:48:19Z",
+ "built_at": "2026-12-26T07:57:21Z",
  "researched_at": "2026-12-23T17:28:29Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -126,7 +126,7 @@
      "Music for the zamacueca combines European stringed instruments with Afro-Peruvian percussion.",
      "Accompaniment originally featured the harp and lute before transitioning primarily to the acoustic guitar.",
      "Listen for the Guitar, Harp, Cajón peruano, Lute.",
-     "The pulse is 6/8 at about 100 beats a minute.",
+     "The pulse is 6/8.",
      "A vibrant blend of rhythmic acoustic guitar, percussive harp tapping, and resonant wood-box drumming on the cajón, supporting counterpoint vocals in minor modes."
     ],
     "on_screen": [
@@ -134,7 +134,10 @@
      "Listen later: Zamacueca — Federico Guzmán",
      "Waveform or rhythm-pattern graphic: Syncopated triple/compound meter driven by cajón beat, guitar strumming, and percussive accents."
     ],
-    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original"
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "tempo"
+    ]
    },
    {
     "code": "costume",
@@ -220,16 +223,16 @@
   {
    "chapter": 1,
    "title": "First steps",
-   "goal": "Master handkerchief positioning and basic circular spatial path.",
-   "level": "Beginner",
+   "goal": "the first steps of Zamacueca",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 1 — First steps. Today: Master handkerchief positioning and basic circular spatial path..",
-      "Level: Beginner. Difficulty of the dance overall: intermediate."
+      "Chapter 1 — First steps. Today: the first steps of Zamacueca.",
+      "Level: beginner. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -261,9 +264,12 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 70 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
@@ -272,8 +278,7 @@
      "narration": [
       "Step 1: Hold a white handkerchief in the right hand and wave it in open figures above head level.",
       "Step 2: Execute single or double turns while maintaining body orientation toward your partner.",
-      "Footwork from the sources: Percussive heel-and-toe rhythmic tapping (zapateo) with quick bouncing steps.",
-      "Drill: Practice waving the handkerchief overhead in figure-eight motions."
+      "Footwork from the sources: Percussive heel-and-toe rhythmic tapping (zapateo) with quick bouncing steps."
      ],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); three repetitions",
@@ -289,8 +294,7 @@
      "duration_s": 150,
      "narration": [
       "Step 3: Perform percussive ground tapping (zapateo) inspired by Spanish jota footwork.",
-      "Step 4: Incorporate subtle pélvic rhythmic movements while maintaining partner distance.",
-      "Drill: Walk in circular paths facing a partner without physical contact."
+      "Step 4: Incorporate subtle pélvic rhythmic movements while maintaining partner distance."
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo"
@@ -325,14 +329,10 @@
       "Teachers of this dance warn against: treating handkerchief movement as an arm movement instead of wrist movement"
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Perform overhead handkerchief flourishes and shoulder/torso rotations while seated comfortably. · For children: 'Rooster and Hen Pursuit': Dancers take turns mimicking evasive courtship pathways using handkerchiefs without touching."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Perform overhead handkerchief flourishes and shoulder/torso rotations while seated comfortably.",
-      "For children: 'Rooster and Hen Pursuit': Dancers take turns mimicking evasive courtship pathways using handkerchiefs without touching."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -345,7 +345,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 100 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -354,7 +354,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Master handkerchief positioning and basic circular spatial path..",
+      "You can now: the first steps of Zamacueca.",
       "Originally performed by enslaved workers and peasants as social recreation during periods of rest, the zamacueca evolved into a celebratory symbol of South American independence during the 1820s.",
       "Next: Chapter 2."
      ],
@@ -369,16 +369,16 @@
   {
    "chapter": 2,
    "title": "Building the dance",
-   "goal": "Integrate percussive zapateo footwork with handkerchief movement.",
-   "level": "Intermediate",
+   "goal": "the building the dance of Zamacueca",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 2 — Building the dance. Today: Integrate percussive zapateo footwork with handkerchief movement..",
-      "Level: Intermediate. Difficulty of the dance overall: intermediate."
+      "Chapter 2 — Building the dance. Today: the building the dance of Zamacueca.",
+      "Level: intermediate. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -410,9 +410,12 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 70 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
@@ -420,8 +423,7 @@
      "duration_s": 150,
      "narration": [
       "Step 1: Hold a white handkerchief in the right hand and wave it in open figures above head level.",
-      "Step 2: Execute single or double turns while maintaining body orientation toward your partner.",
-      "Drill: Perform rhythmic ground tapping in syncopated 6/8 counts."
+      "Step 2: Execute single or double turns while maintaining body orientation toward your partner."
      ],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); three repetitions",
@@ -439,8 +441,7 @@
       "Step 3: Perform percussive ground tapping (zapateo) inspired by Spanish jota footwork.",
       "Step 4: Incorporate subtle pélvic rhythmic movements while maintaining partner distance.",
       "Pañuelo al aire: Continuous waving of a white handkerchief in the right hand above head height.",
-      "Zapateo: Rhythmic percussive footwork tapping against the floor.",
-      "Drill: Combine single turns with continuous handkerchief waving."
+      "Zapateo: Rhythmic percussive footwork tapping against the floor."
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo",
@@ -476,14 +477,10 @@
       "Teachers of this dance warn against: treating handkerchief movement as an arm movement instead of wrist movement"
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Perform overhead handkerchief flourishes and shoulder/torso rotations while seated comfortably. · For children: 'Rooster and Hen Pursuit': Dancers take turns mimicking evasive courtship pathways using handkerchiefs without touching."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Perform overhead handkerchief flourishes and shoulder/torso rotations while seated comfortably.",
-      "For children: 'Rooster and Hen Pursuit': Dancers take turns mimicking evasive courtship pathways using handkerchiefs without touching."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -496,7 +493,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 100 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -505,7 +502,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Integrate percussive zapateo footwork with handkerchief movement..",
+      "You can now: the building the dance of Zamacueca.",
       "Key historical figures and researchers associated with documenting and preserving the zamacueca include historian Rómulo Cúneo Vidal, ethnomusicologist Fernando Romero Pintado, researcher José Durand, musicologist Carlos Vega, and cultural practitioner Victoria Santa Cruz.",
       "Next: Chapter 3."
      ],
@@ -520,16 +517,16 @@
   {
    "chapter": 3,
    "title": "Dancing it fully",
-   "goal": "Execute complex counterpoint turns, pelvic dynamics, and accelerated tempo endings.",
-   "level": "Advanced",
+   "goal": "the dancing it fully of Zamacueca",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 3 — Dancing it fully. Today: Execute complex counterpoint turns, pelvic dynamics, and accelerated tempo endings..",
-      "Level: Advanced. Difficulty of the dance overall: intermediate."
+      "Chapter 3 — Dancing it fully. Today: the dancing it fully of Zamacueca.",
+      "Level: advanced. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -561,9 +558,12 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 70 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
@@ -571,8 +571,7 @@
      "duration_s": 150,
      "narration": [
       "Step 1: Perform percussive ground tapping (zapateo) inspired by Spanish jota footwork.",
-      "Step 2: Incorporate subtle pélvic rhythmic movements while maintaining partner distance.",
-      "Drill: Perform fast turns while maintaining partner eye contact and footwork accents."
+      "Step 2: Incorporate subtle pélvic rhythmic movements while maintaining partner distance."
      ],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); three repetitions",
@@ -587,8 +586,7 @@
      "title": "Step B — the next layer",
      "duration_s": 150,
      "narration": [
-      "Vuelta simple: A complete single turn executed while facing the partner.",
-      "Drill: Transition into the accelerated resbalosa closing section."
+      "Vuelta simple: A complete single turn executed while facing the partner."
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo",
@@ -624,14 +622,10 @@
       "Teachers of this dance warn against: treating handkerchief movement as an arm movement instead of wrist movement"
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Perform overhead handkerchief flourishes and shoulder/torso rotations while seated comfortably. · For children: 'Rooster and Hen Pursuit': Dancers take turns mimicking evasive courtship pathways using handkerchiefs without touching."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Perform overhead handkerchief flourishes and shoulder/torso rotations while seated comfortably.",
-      "For children: 'Rooster and Hen Pursuit': Dancers take turns mimicking evasive courtship pathways using handkerchiefs without touching."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -644,7 +638,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 100 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -653,7 +647,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Execute complex counterpoint turns, pelvic dynamics, and accelerated tempo endings..",
+      "You can now: the dancing it fully of Zamacueca.",
       "The zamacueca traces its lineage from early Spanish colonial dances (such as the *Zamba Antigua*, *jota*, and *fandango*) and Afro-Peruvian traditions like the *lundù*.",
       "You know the dance. Go and dance it with people."
      ],
@@ -670,7 +664,7 @@
   "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
   "rights_status": "not_assessed",
   "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
-  "tempo_bpm": 100,
+  "tempo_bpm": null,
   "meter": "6/8",
   "rhythm_pattern": "Syncopated triple/compound meter driven by cajón beat, guitar strumming, and percussive accents.",
   "instruments": [
@@ -692,7 +686,7 @@
   "listen_before_composing": [
    "Zamacueca — Federico Guzmán"
   ],
-  "prompt": "Original instrumental composition in the musical world of Zamacueca (Peru). Meter 6/8. Tempo about 100 bpm. Rhythm pattern: Syncopated triple/compound meter driven by cajón beat, guitar strumming, and percussive accents.. Instruments: Guitar, Harp, Cajón peruano, Lute. Vocal style: Counterpoint vocal style (canto de jarana) using minor keys with expressive modulations.. Form: Sectional verse-refrain structure often concluding with an accelerated climax (resbalosa or fuga).. Mood: festive, seductive, syncopated, expressive, spirited. It should sound like this: A vibrant blend of rhythmic acoustic guitar, percussive harp tapping, and resonant wood-box drumming on the cajón, supporting counterpoint vocals in minor modes. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "prompt": "Original instrumental composition in the musical world of Zamacueca (Peru). Meter 6/8. Rhythm pattern: Syncopated triple/compound meter driven by cajón beat, guitar strumming, and percussive accents.. Instruments: Guitar, Harp, Cajón peruano, Lute. Vocal style: Counterpoint vocal style (canto de jarana) using minor keys with expressive modulations.. Form: Sectional verse-refrain structure often concluding with an accelerated climax (resbalosa or fuga).. Mood: festive, seductive, syncopated, expressive, spirited. It should sound like this: A vibrant blend of rhythmic acoustic guitar, percussive harp tapping, and resonant wood-box drumming on the cajón, supporting counterpoint vocals in minor modes. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
   "tracks": [
    {
     "id": "theme",
@@ -708,13 +702,13 @@
     "id": "lesson_slow",
     "use": "chapters: step practice",
     "length_s": 240,
-    "tempo_bpm": 70
+    "tempo_bpm": null
    },
    {
     "id": "lesson_full",
     "use": "chapters: dance it to the music",
     "length_s": 240,
-    "tempo_bpm": 100
+    "tempo_bpm": null
    }
   ],
   "rules": [
@@ -829,6 +823,7 @@
   ]
  },
  "gaps": [
+  "tempo (bpm)",
   "a verified recording to listen to",
   "licensed images (3 needed)",
   "licensed reference footage"
@@ -843,6 +838,6 @@
  "claims_verified": 7,
  "claims": 7,
  "polished": false,
- "input_fingerprint": "23ee8256dae2cb6ccb315cbbfa99597b1158eb6e8330a5d43198ae6efc1b4c2e",
+ "input_fingerprint": "0f0f7a17560515a15c055e37f6ecabdf35df5bb762530b1856e7fb90a1f05969",
  "hero_checked": "pass"
 }

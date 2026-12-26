@@ -86,10 +86,10 @@ NARRATION: Sources: 6 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the basic right two-step forward · 13 min
+## Chapter 1 · First steps — the first steps of Two-step · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the basic right two-step forward.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Two-step.
 NARRATION: Level: beginner. Difficulty of the dance overall: beginner.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
@@ -111,7 +111,6 @@ NEEDS: tempo, meter
 NARRATION: Step 1: Forward step onto the right foot
 NARRATION: Step 2: Closing step with the left foot directly beside, obliquely beside, or crossed without passing the right foot
 NARRATION: Footwork from the sources: A forward step onto the right foot, a closing step with the left foot, and a forward step onto the right foot.
-NARRATION: Drill: Step forward on the right foot
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -119,7 +118,6 @@ COUNTS: quick-quick-slow-slow · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Forward step onto the right foot
-NARRATION: Drill: Close with the left foot
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: quick-quick-slow-slow · repetitions: 3
@@ -147,7 +145,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the basic right two-step forward.
+NARRATION: You can now: the first steps of Two-step.
 NARRATION: The two-step is a step found in various dances, including many folk dances.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts

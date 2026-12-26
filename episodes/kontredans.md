@@ -126,9 +126,7 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 ON SCREEN: Correction withheld until evidence is available
-ON SCREEN: Options card: Seated or supported option: Shift weight side to side between feet while seated. · For children: A light weight-shifting game matching the five-note quintolet rhythm.
 MUSIC: silence
-OPTIONS: Seated or supported option: Shift weight side to side between feet while seated. · For children: A light weight-shifting game matching the five-note quintolet rhythm. (options are derived teaching suggestions, not facts from the sources)
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
@@ -188,9 +186,7 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 ON SCREEN: Correction withheld until evidence is available
-ON SCREEN: Options card: Seated or supported option: Shift weight side to side between feet while seated. · For children: A light weight-shifting game matching the five-note quintolet rhythm.
 MUSIC: silence
-OPTIONS: Seated or supported option: Shift weight side to side between feet while seated. · For children: A light weight-shifting game matching the five-note quintolet rhythm. (options are derived teaching suggestions, not facts from the sources)
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
@@ -250,9 +246,7 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 ON SCREEN: Correction withheld until evidence is available
-ON SCREEN: Options card: Seated or supported option: Shift weight side to side between feet while seated. · For children: A light weight-shifting game matching the five-note quintolet rhythm.
 MUSIC: silence
-OPTIONS: Seated or supported option: Shift weight side to side between feet while seated. · For children: A light weight-shifting game matching the five-note quintolet rhythm. (options are derived teaching suggestions, not facts from the sources)
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`

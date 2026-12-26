@@ -91,11 +91,11 @@ NARRATION: Sources: 2 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Produce basic percussive sounds with clog toes and heels · 13 min
+## Chapter 1 · First steps — the first steps of Welsh stepdance (Clocsio) · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Produce basic percussive sounds with clog toes and heels.
-NARRATION: Level: Beginner. Difficulty of the dance overall: advanced.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Welsh stepdance (Clocsio).
+NARRATION: Level: beginner. Difficulty of the dance overall: advanced.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -116,7 +116,6 @@ NEEDS: tempo, meter
 NARRATION: Step 1: Producing stronger or lighter sounds using the toe, heel, and sides of the clog against each other or objects
 NARRATION: Step 2: Toby stepping by propelling the feet forward alternatively in a squat position
 NARRATION: Footwork from the sources: producing a variety of stronger or lighter sounds and a mixture of rhythms using both feet, utilizing different regions of the clog which include the toe, heel and sides of the clog against each other or other objects
-NARRATION: Drill: Tap toe against wood or slate
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -125,7 +124,6 @@ COUNTS: 1-2-3-4 · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Straddle jumping and high leaps into the air
 NARRATION: Step 4: Stepping and jumping over brooms
-NARRATION: Drill: Tap heel against wood or slate
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4 · repetitions: 3
@@ -134,7 +132,6 @@ COUNTS: 1-2-3-4 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Alternate toe and heel sounds
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -152,18 +149,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Produce basic percussive sounds with clog toes and heels.
+NARRATION: You can now: the first steps of Welsh stepdance (Clocsio).
 NARRATION: Clog dancing is an integral part of both local and national eisteddfod traditions in Wales.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Execute rhythmic stepping combinations · 13 min
+## Chapter 2 · Building the dance — the building the dance of Welsh stepdance (Clocsio) · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Execute rhythmic stepping combinations.
-NARRATION: Level: Intermediate. Difficulty of the dance overall: advanced.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Welsh stepdance (Clocsio).
+NARRATION: Level: intermediate. Difficulty of the dance overall: advanced.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -182,7 +179,6 @@ NEEDS: tempo, meter
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Extinguishing a candle flame using the wooden soles of the shoes
-NARRATION: Drill: Mix stronger and lighter sounds
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -191,7 +187,6 @@ COUNTS: 1-2-3-4 · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Snuffing out a candle: Extinguishing a candle flame using the wooden soles of the shoes
 NARRATION: Toby stepping: Kicking legs out or propelling feet forward alternatively in a squat position similarly to Cossack dancing
-NARRATION: Drill: Practice individual named steps passed down by observation
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -218,18 +213,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Execute rhythmic stepping combinations.
+NARRATION: You can now: the building the dance of Welsh stepdance (Clocsio).
 NARRATION: Notable figures include Gwenyth Thomas, who revived the tradition in Porthmadog; Hywel Wood, a traveller from Parc near Bala; Caradog Pugh hailing from Llanuwchlyn; and Huw Williams, a recent clog-dancing figure.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Perform signature theatrical tricks · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Welsh stepdance (Clocsio) · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Perform signature theatrical tricks.
-NARRATION: Level: Advanced. Difficulty of the dance overall: advanced.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Welsh stepdance (Clocsio).
+NARRATION: Level: advanced. Difficulty of the dance overall: advanced.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -249,7 +244,6 @@ NEEDS: tempo, meter
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Stepping and jumping over brooms
 NARRATION: Step 2: Extinguishing a candle flame using the wooden soles of the shoes
-NARRATION: Drill: Toby stepping in a squat position
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -258,7 +252,6 @@ COUNTS: 1-2-3-4 · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Straddle jumping: High leaps into the air with a straddle jump
 NARRATION: Broom jumping: Stepping and leaping over brooms
-NARRATION: Drill: Straddle jumps and leaping over brooms
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -268,7 +261,6 @@ COUNTS: 1-2-3-4 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Extinguishing a candle flame with the shoe sole
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -286,7 +278,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Perform signature theatrical tricks.
+NARRATION: You can now: the dancing it fully of Welsh stepdance (Clocsio).
 NARRATION: Subclass of Welsh dance and clog dance.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

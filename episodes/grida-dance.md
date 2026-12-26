@@ -81,11 +81,11 @@ NARRATION: Sources: 2 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the slow Sela footwork · 13 min
+## Chapter 1 · First steps — the first steps of Grida Dance · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the slow Sela footwork.
-NARRATION: Level: The Steady Pulse. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Grida Dance.
+NARRATION: Level: beginner. Difficulty of the dance overall: beginner.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -107,14 +107,12 @@ NEEDS: tempo, meter
 NARRATION: Step 1: Sela: Perform slow, steady rhythmic steps to establish the beat.
 NARRATION: Step 2: Selalarki: Increase the speed of the footwork, making the steps energetic and rapid.
 NARRATION: Footwork from the sources: Starts slow and steady (Sela), becomes fast and energetic (Selalarki), and stops during the final phase (Selabhadoni).
-NARRATION: Drill: Walking to a slow 4/4 beat with emphasis on the heel
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Selabhadoni: Cease all footwork and transition into a rhythmic swaying of the torso.
-NARRATION: Drill: Maintaining a steady pace while moving in a circle
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 
@@ -122,7 +120,6 @@ MUSIC: lesson_slow
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Coordinating breath with slow steps
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -130,9 +127,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Do not continue footwork during the Selabhadoni phase; the transition to swaying is mandatory.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the Sela steps as seated toe-taps; for Selalarki, use faster hand-claps; for Selabhadoni, perform the torso swaying while seated. · For children: A 'Red Light, Green Light' style game where 'Sela' is slow motion, 'Selalarki' is fast running in place, and 'Selabhadoni' is swaying like trees.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the Sela steps as seated toe-taps; for Selalarki, use faster hand-claps; for Selabhadoni, perform the torso swaying while seated. · For children: A 'Red Light, Green Light' style game where 'Sela' is slow motion, 'Selalarki' is fast running in place, and 'Selabhadoni' is swaying like trees. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: .
@@ -142,18 +137,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the slow Sela footwork.
+NARRATION: You can now: the first steps of Grida Dance.
 NARRATION: Grida is performed to celebrate the Rabi crop harvest.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Transition to fast Selalarki footwork · 13 min
+## Chapter 2 · Building the dance — the building the dance of Grida Dance · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Transition to fast Selalarki footwork.
-NARRATION: Level: The Harvest Energy. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Grida Dance.
+NARRATION: Level: intermediate. Difficulty of the dance overall: beginner.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -174,7 +169,6 @@ NEEDS: tempo, meter
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Sela: Perform slow, steady rhythmic steps to establish the beat.
 NARRATION: Step 2: Selalarki: Increase the speed of the footwork, making the steps energetic and rapid.
-NARRATION: Drill: Doubling the tempo of the Sela steps
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -183,7 +177,6 @@ MUSIC: lesson_slow
 NARRATION: Step 3: Selabhadoni: Cease all footwork and transition into a rhythmic swaying of the torso.
 NARRATION: Sela: Steady and slow footwork performed at the start of the dance.
 NARRATION: Selalarki: Fast and energetic footwork that forms the second part of the dance.
-NARRATION: Drill: Adding energetic weight shifts to the fast footwork
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -192,7 +185,6 @@ MUSIC: lesson_slow
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Practicing the sudden increase in speed on a musical cue
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -200,9 +192,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Do not continue footwork during the Selabhadoni phase; the transition to swaying is mandatory.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the Sela steps as seated toe-taps; for Selalarki, use faster hand-claps; for Selabhadoni, perform the torso swaying while seated. · For children: A 'Red Light, Green Light' style game where 'Sela' is slow motion, 'Selalarki' is fast running in place, and 'Selabhadoni' is swaying like trees.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the Sela steps as seated toe-taps; for Selalarki, use faster hand-claps; for Selabhadoni, perform the torso swaying while seated. · For children: A 'Red Light, Green Light' style game where 'Sela' is slow motion, 'Selalarki' is fast running in place, and 'Selabhadoni' is swaying like trees. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: .
@@ -212,17 +202,17 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Transition to fast Selalarki footwork.
+NARRATION: You can now: the building the dance of Grida Dance.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Execute the Selabhadoni body sway · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Grida Dance · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Execute the Selabhadoni body sway.
-NARRATION: Level: The Final Sway. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Grida Dance.
+NARRATION: Level: advanced. Difficulty of the dance overall: beginner.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -243,14 +233,12 @@ NEEDS: tempo, meter
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Selalarki: Increase the speed of the footwork, making the steps energetic and rapid.
 NARRATION: Step 2: Selabhadoni: Cease all footwork and transition into a rhythmic swaying of the torso.
-NARRATION: Drill: Abruptly stopping footwork on a specific count
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Selabhadoni: The final phase where footwork stops and the body sways.
-NARRATION: Drill: Initiating a side-to-side sway from the hips and torso
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -259,7 +247,6 @@ MUSIC: lesson_slow
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Synchronizing the sway with the rest of the group
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -267,9 +254,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Do not continue footwork during the Selabhadoni phase; the transition to swaying is mandatory.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the Sela steps as seated toe-taps; for Selalarki, use faster hand-claps; for Selabhadoni, perform the torso swaying while seated. · For children: A 'Red Light, Green Light' style game where 'Sela' is slow motion, 'Selalarki' is fast running in place, and 'Selabhadoni' is swaying like trees.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the Sela steps as seated toe-taps; for Selalarki, use faster hand-claps; for Selabhadoni, perform the torso swaying while seated. · For children: A 'Red Light, Green Light' style game where 'Sela' is slow motion, 'Selalarki' is fast running in place, and 'Selabhadoni' is swaying like trees. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: .
@@ -279,7 +264,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Execute the Selabhadoni body sway.
+NARRATION: You can now: the dancing it fully of Grida Dance.
 NARRATION: The dance is a folk tradition of Madhya Pradesh.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

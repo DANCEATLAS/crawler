@@ -2,7 +2,7 @@
  "slug": "guaracha",
  "name": "Guaracha",
  "pack_version": "e2",
- "built_at": "2026-12-26T03:48:17Z",
+ "built_at": "2026-12-26T07:57:20Z",
  "researched_at": "2026-12-08T22:21:52Z",
  "qc_score": 9.7,
  "status": "draft",
@@ -125,7 +125,7 @@
      "Traditional accompaniment featured the guitar and tres, later adding percussion like the güiro and maracas.",
      "The music is characterized by a rapid tempo and a soloist-coro (call-and-response) structure.",
      "Listen for the Guitar, Tres, Güiro, Maracas.",
-     "The pulse is 6/8 and 2/4 at about 180 beats a minute.",
+     "The pulse is 6/8 and 2/4.",
      "A fast-paced, driving sound characterized by the bright plucking of the tres and guitar, punctuated by the scratch of the güiro. The vocals are energetic and conversational, shifting between a lead improviser and a rhythmic, repetitive chorus."
     ],
     "on_screen": [
@@ -133,7 +133,10 @@
      "Listen later: Cuidaíto compay gallo — Ñico Saquito; Burundanga — Celia Cruz; Píntate los Labios María — Roberto Faz",
      "Waveform or rhythm-pattern graphic: Alternating triple and duple meters with a rhythm akin to old tango."
     ],
-    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original"
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "tempo"
+    ]
    },
    {
     "code": "costume",
@@ -255,9 +258,12 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 125 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
@@ -329,7 +335,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 180 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -393,9 +399,12 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 125 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
@@ -467,7 +476,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 180 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -531,9 +540,12 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 125 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
@@ -605,7 +617,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 180 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -631,7 +643,7 @@
   "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
   "rights_status": "not_assessed",
   "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
-  "tempo_bpm": 180,
+  "tempo_bpm": null,
   "meter": "6/8 and 2/4",
   "rhythm_pattern": "Alternating triple and duple meters with a rhythm akin to old tango.",
   "instruments": [
@@ -657,7 +669,7 @@
    "Píntate los Labios María — Roberto Faz",
    "Burundanga — Celia Cruz (2015)"
   ],
-  "prompt": "Original instrumental composition in the musical world of Guaracha (Cuba). Meter 6/8 and 2/4. Tempo about 180 bpm. Rhythm pattern: Alternating triple and duple meters with a rhythm akin to old tango.. Instruments: Guitar, Tres, Güiro, Maracas, Accordion. Vocal style: Soloist-coro (call-and-response) with improvised, slang-filled lyrics.. Form: Initial lyrical development followed by a traditional formula of an inspirational chorus.. Mood: satirical, picaresque, rapid, humorous, audacious. It should sound like this: A fast-paced, driving sound characterized by the bright plucking of the tres and guitar, punctuated by the scratch of the güiro. The vocals are energetic and conversational, shifting between a lead improviser and a rhythmic, repetitive chorus. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "prompt": "Original instrumental composition in the musical world of Guaracha (Cuba). Meter 6/8 and 2/4. Rhythm pattern: Alternating triple and duple meters with a rhythm akin to old tango.. Instruments: Guitar, Tres, Güiro, Maracas, Accordion. Vocal style: Soloist-coro (call-and-response) with improvised, slang-filled lyrics.. Form: Initial lyrical development followed by a traditional formula of an inspirational chorus.. Mood: satirical, picaresque, rapid, humorous, audacious. It should sound like this: A fast-paced, driving sound characterized by the bright plucking of the tres and guitar, punctuated by the scratch of the güiro. The vocals are energetic and conversational, shifting between a lead improviser and a rhythmic, repetitive chorus. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
   "tracks": [
    {
     "id": "theme",
@@ -673,13 +685,13 @@
     "id": "lesson_slow",
     "use": "chapters: step practice",
     "length_s": 240,
-    "tempo_bpm": 125
+    "tempo_bpm": null
    },
    {
     "id": "lesson_full",
     "use": "chapters: dance it to the music",
     "length_s": 240,
-    "tempo_bpm": 180
+    "tempo_bpm": null
    }
   ],
   "rules": [
@@ -786,6 +798,7 @@
   ]
  },
  "gaps": [
+  "tempo (bpm)",
   "licensed images (3 needed)",
   "licensed reference footage",
   "posture, arms and hands",
@@ -803,6 +816,6 @@
  "claims_verified": 7,
  "claims": 7,
  "polished": false,
- "input_fingerprint": "7a2f492617ca382ce763cf4e7874ebdfaa68e35142fd447a6de9457dec5e73d2",
+ "input_fingerprint": "291ee8f350de3cadb982b1a4cad6fa5cfa5df5d5265bcc9e194d0f98bb92f993",
  "hero_checked": "pass"
 }

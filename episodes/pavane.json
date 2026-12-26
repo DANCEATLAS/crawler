@@ -2,7 +2,7 @@
  "slug": "pavane",
  "name": "Pavane",
  "pack_version": "e2",
- "built_at": "2026-12-26T03:48:18Z",
+ "built_at": "2026-12-26T07:57:20Z",
  "researched_at": "2026-12-14T01:45:23Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -126,7 +126,7 @@
      "Music is generally in slow duple metre (2/2 or 4/4), though early versions were faster.",
      "It typically follows an A–A'–B–B'–C–C' form.",
      "Listen for the Hautbois, Sackbut, Lute, Tabor.",
-     "The pulse is 2/2 or 4/4 at about 70 beats a minute.",
+     "The pulse is 2/2 or 4/4.",
      "A slow, steady duple pulse often marked by a dry drum beat. The melody is typically noble and lacks florid passages, supported by homophonic or simple contrapuntal textures."
     ],
     "on_screen": [
@@ -134,7 +134,10 @@
      "Listen later: Belle qui tiens ma vie — Anonymous (from Arbeau's Orchésographie); Pavane pour une infante défunte — Maurice Ravel; Orchesographie, 1589 (Florilegio Ensemble feat. director: Marcello Serafini) — Thoinot Arbeau (2004)",
      "Waveform or rhythm-pattern graphic: 1/2 - 1/4 - 1/4 (minim-crotchet-crotchet)"
     ],
-    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original"
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "tempo"
+    ]
    },
    {
     "code": "costume",
@@ -219,16 +222,16 @@
   {
    "chapter": 1,
    "title": "First steps",
-   "goal": "Master the gliding step and heel rise.",
-   "level": "The Noble Walk",
+   "goal": "the first steps of Pavane",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 1 — First steps. Today: Master the gliding step and heel rise..",
-      "Level: The Noble Walk. Difficulty of the dance overall: beginner."
+      "Chapter 1 — First steps. Today: the first steps of Pavane.",
+      "Level: beginner. Difficulty of the dance overall: beginner."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -260,9 +263,12 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 49 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
@@ -271,8 +277,7 @@
      "narration": [
       "Step 1: Reverence: A formal bow or curtsy to the partner and the authorities.",
       "Step 2: Simple Left: Step forward with the left foot, bring the right foot beside it, and rise slightly on the heels.",
-      "Footwork from the sources: Gliding steps (pas glissés) performed 'terre à terre' (close to the ground). Each step is followed by a gentle rise and fall of the heels on the final beat of the measure.",
-      "Drill: Practice walking forward, bringing feet together on count 2."
+      "Footwork from the sources: Gliding steps (pas glissés) performed 'terre à terre' (close to the ground). Each step is followed by a gentle rise and fall of the heels on the final beat of the measure."
      ],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); three repetitions",
@@ -288,8 +293,7 @@
      "duration_s": 150,
      "narration": [
       "Step 3: Simple Right: Step forward with the right foot, bring the left foot beside it, and rise slightly on the heels.",
-      "Step 4: Double Left: Three steps forward (Left, Right, Left) followed by a rise and fall on the heels.",
-      "Drill: Add the heel rise and fall on the final beat of the bar."
+      "Step 4: Double Left: Three steps forward (Left, Right, Left) followed by a rise and fall on the heels."
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo"
@@ -305,8 +309,7 @@
      "narration": [
       "Step A, then Step B, without stopping. Slow first.",
       "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: Maintain a steady head height while rising on the toes."
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
      ],
      "on_screen": [
       "Split screen: front view / back view",
@@ -323,14 +326,10 @@
       "Teachers of this dance warn against: putting your weight on the right foot too early"
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Perform the 'simple' and 'double' steps with the feet while seated, focusing on the rhythmic heel rise and the elegant arm gestures. · For children: The 'Peacock Game': Children wear 'tails' (scarves) and must dance with enough gravity to keep the tail flat on the floor."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Perform the 'simple' and 'double' steps with the feet while seated, focusing on the rhythmic heel rise and the elegant arm gestures.",
-      "For children: The 'Peacock Game': Children wear 'tails' (scarves) and must dance with enough gravity to keep the tail flat on the floor."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -343,7 +342,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 70 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -352,7 +351,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Master the gliding step and heel rise..",
+      "You can now: the first steps of Pavane.",
       "The Pavane was used to open grand feasts and weddings, serving as a formal entrance for kings, princes, and brides.",
       "Next: Chapter 2."
      ],
@@ -367,16 +366,16 @@
   {
    "chapter": 2,
    "title": "Building the dance",
-   "goal": "Execute the standard Pavane sequence.",
-   "level": "The Simple and Double",
+   "goal": "the building the dance of Pavane",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 2 — Building the dance. Today: Execute the standard Pavane sequence..",
-      "Level: The Simple and Double. Difficulty of the dance overall: beginner."
+      "Chapter 2 — Building the dance. Today: the building the dance of Pavane.",
+      "Level: intermediate. Difficulty of the dance overall: beginner."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -408,17 +407,19 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 49 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
      "narration": [
-      "Step 1: Conversion: The gentleman leads the lady in a 180-degree turn to change direction.",
-      "Drill: Two simples (Left, then Right) followed by a double."
+      "Step 1: Conversion: The gentleman leads the lady in a 180-degree turn to change direction."
      ],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); three repetitions",
@@ -434,8 +435,7 @@
      "duration_s": 150,
      "narration": [
       "Se pavaner: Strutting like a peacock with affected gravity and slow, deliberate steps.",
-      "Conversion: A 180-degree turn where the gentleman dances backward in a circle while leading the lady forward.",
-      "Drill: Practice the sequence moving backward (démarche)."
+      "Conversion: A 180-degree turn where the gentleman dances backward in a circle while leading the lady forward."
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo",
@@ -452,8 +452,7 @@
      "narration": [
       "Step A, then Step B, without stopping. Slow first.",
       "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: Coordinate the steps with a partner holding hands."
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
      ],
      "on_screen": [
       "Split screen: front view / back view",
@@ -470,14 +469,10 @@
       "Teachers of this dance warn against: putting your weight on the right foot too early"
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Perform the 'simple' and 'double' steps with the feet while seated, focusing on the rhythmic heel rise and the elegant arm gestures. · For children: The 'Peacock Game': Children wear 'tails' (scarves) and must dance with enough gravity to keep the tail flat on the floor."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Perform the 'simple' and 'double' steps with the feet while seated, focusing on the rhythmic heel rise and the elegant arm gestures.",
-      "For children: The 'Peacock Game': Children wear 'tails' (scarves) and must dance with enough gravity to keep the tail flat on the floor."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -490,7 +485,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 70 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -499,7 +494,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Execute the standard Pavane sequence..",
+      "You can now: the building the dance of Pavane.",
       "Joan Ambrosio Dalza published the first known pavanes in 1508.",
       "Next: Chapter 3."
      ],
@@ -514,16 +509,16 @@
   {
    "chapter": 3,
    "title": "Dancing it fully",
-   "goal": "Perform a full circuit with courtly etiquette.",
-   "level": "The Grand Procession",
+   "goal": "the dancing it fully of Pavane",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 3 — Dancing it fully. Today: Perform a full circuit with courtly etiquette..",
-      "Level: The Grand Procession. Difficulty of the dance overall: beginner."
+      "Chapter 3 — Dancing it fully. Today: the dancing it fully of Pavane.",
+      "Level: advanced. Difficulty of the dance overall: beginner."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -555,9 +550,12 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 49 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
@@ -565,8 +563,7 @@
      "duration_s": 150,
      "narration": [
       "Step 1: Double Left: Three steps forward (Left, Right, Left) followed by a rise and fall on the heels.",
-      "Step 2: Conversion: The gentleman leads the lady in a 180-degree turn to change direction.",
-      "Drill: Perform the opening Reverence."
+      "Step 2: Conversion: The gentleman leads the lady in a 180-degree turn to change direction."
      ],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); three repetitions",
@@ -582,8 +579,7 @@
      "duration_s": 150,
      "narration": [
       "Se pavaner: Strutting like a peacock with affected gravity and slow, deliberate steps.",
-      "Conversion: A 180-degree turn where the gentleman dances backward in a circle while leading the lady forward.",
-      "Drill: Execute a 'Conversion' turn to change direction."
+      "Conversion: A 180-degree turn where the gentleman dances backward in a circle while leading the lady forward."
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo",
@@ -600,8 +596,7 @@
      "narration": [
       "Step A, then Step B, without stopping. Slow first.",
       "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: Walk with 'gravity,' keeping eyes at a modest level."
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
      ],
      "on_screen": [
       "Split screen: front view / back view",
@@ -618,14 +613,10 @@
       "Teachers of this dance warn against: putting your weight on the right foot too early"
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Perform the 'simple' and 'double' steps with the feet while seated, focusing on the rhythmic heel rise and the elegant arm gestures. · For children: The 'Peacock Game': Children wear 'tails' (scarves) and must dance with enough gravity to keep the tail flat on the floor."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Perform the 'simple' and 'double' steps with the feet while seated, focusing on the rhythmic heel rise and the elegant arm gestures.",
-      "For children: The 'Peacock Game': Children wear 'tails' (scarves) and must dance with enough gravity to keep the tail flat on the floor."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -638,7 +629,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 70 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -647,7 +638,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Perform a full circuit with courtly etiquette..",
+      "You can now: the dancing it fully of Pavane.",
       "The Pavane evolved from the 15th-century basse danse.",
       "You know the dance. Go and dance it with people."
      ],
@@ -664,7 +655,7 @@
   "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
   "rights_status": "not_assessed",
   "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
-  "tempo_bpm": 70,
+  "tempo_bpm": null,
   "meter": "2/2 or 4/4",
   "rhythm_pattern": "1/2 - 1/4 - 1/4 (minim-crotchet-crotchet)",
   "instruments": [
@@ -690,7 +681,7 @@
    "Pavane pour une infante défunte — Maurice Ravel",
    "Orchesographie, 1589 (Florilegio Ensemble feat. director: Marcello Serafini) — Thoinot Arbeau (2004)"
   ],
-  "prompt": "Original instrumental composition in the musical world of Pavane (Italy). Meter 2/2 or 4/4. Tempo about 70 bpm. Rhythm pattern: 1/2 - 1/4 - 1/4 (minim-crotchet-crotchet). Instruments: Hautbois, Sackbut, Lute, Tabor, Violin, Spinet. Vocal style: Homophonic or four-part choral (e.g., 'Belle qui tiens ma vie'). Mood: stately, grave, ceremonial, dignified, archaic. It should sound like this: A slow, steady duple pulse often marked by a dry drum beat. The melody is typically noble and lacks florid passages, supported by homophonic or simple contrapuntal textures. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "prompt": "Original instrumental composition in the musical world of Pavane (Italy). Meter 2/2 or 4/4. Rhythm pattern: 1/2 - 1/4 - 1/4 (minim-crotchet-crotchet). Instruments: Hautbois, Sackbut, Lute, Tabor, Violin, Spinet. Vocal style: Homophonic or four-part choral (e.g., 'Belle qui tiens ma vie'). Mood: stately, grave, ceremonial, dignified, archaic. It should sound like this: A slow, steady duple pulse often marked by a dry drum beat. The melody is typically noble and lacks florid passages, supported by homophonic or simple contrapuntal textures. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
   "tracks": [
    {
     "id": "theme",
@@ -706,13 +697,13 @@
     "id": "lesson_slow",
     "use": "chapters: step practice",
     "length_s": 240,
-    "tempo_bpm": 49
+    "tempo_bpm": null
    },
    {
     "id": "lesson_full",
     "use": "chapters: dance it to the music",
     "length_s": 240,
-    "tempo_bpm": 70
+    "tempo_bpm": null
    }
   ],
   "rules": [
@@ -852,6 +843,7 @@
   ]
  },
  "gaps": [
+  "tempo (bpm)",
   "licensed images (3 needed)",
   "licensed reference footage"
  ],
@@ -869,6 +861,6 @@
  "claims_verified": 8,
  "claims": 8,
  "polished": false,
- "input_fingerprint": "1b15997e5262369eceab9422dfcef9bc8b2fc86d0b93707fc7a9cb6c3c8157a9",
+ "input_fingerprint": "510e175f1a0ca85ae2dd9d809eacb467ddc307563b227f999a226d90e3613e27",
  "hero_checked": "pass"
 }

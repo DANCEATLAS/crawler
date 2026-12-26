@@ -91,11 +91,11 @@ NARRATION: Sources: 5 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the 6/8 walking promenade (paseo) in a circle · 13 min
+## Chapter 1 · First steps — the first steps of Muiñeira · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the 6/8 walking promenade (paseo) in a circle.
-NARRATION: Level: Novice. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Muiñeira.
+NARRATION: Level: beginner. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -117,7 +117,6 @@ NEEDS: tempo
 NARRATION: Step 1: Punto: execute in-place rhythmic stepping patterns accented to the 6/8 meter
 NARRATION: Step 2: Salto: perform synchronized vertical jumps timed to the percussion strikes of the bombo and tamboril
 NARRATION: Footwork from the sources: Rhythmic stepping sequences called puntos executed in place with accents on the beat, interspersed with synchronized jumps and smooth travelling steps during paseos
-NARRATION: Drill: Step to the 6/8 compound pulse on counts 1 and 4
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -125,7 +124,6 @@ COUNTS: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only) · r
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Paseo: transition into continuous travelling walking steps along circular or linear floor pathways
-NARRATION: Drill: Walk in circle formation keeping spacing within parallel threes
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only) · repetitions: 3
@@ -134,16 +132,13 @@ COUNTS: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only) · r
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Respond to the beat transitions between verse and chorus
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 ON SCREEN: Correction withheld until evidence is available
-ON SCREEN: Options card: Seated or supported option: Perform the rhythmic punto taps with alternating feet from a sturdy chair, marking the 6/8 accents while clapping or playing rhythm sticks. · For children: Mill-stone Freeze: Children circle during the paseo promenade, and when the piper plays a flourish or an aturuxo sounds, everyone must leap and freeze in a balanced punto pose.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the rhythmic punto taps with alternating feet from a sturdy chair, marking the 6/8 accents while clapping or playing rhythm sticks. · For children: Mill-stone Freeze: Children circle during the paseo promenade, and when the piper plays a flourish or an aturuxo sounds, everyone must leap and freeze in a balanced punto pose. (options are derived teaching suggestions, not facts from the sources)
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
@@ -154,18 +149,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the 6/8 walking promenade (paseo) in a circle.
+NARRATION: You can now: the first steps of Muiñeira.
 NARRATION: Traditionally danced at hydraulic mills during milling operations, the muiñeira serves as a celebratory social dance of courtship, gallantry, and play.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Execute the basic punto step sequence in place · 13 min
+## Chapter 2 · Building the dance — the building the dance of Muiñeira · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Execute the basic punto step sequence in place.
-NARRATION: Level: Intermediate. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Muiñeira.
+NARRATION: Level: intermediate. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -186,7 +181,6 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Punto: execute in-place rhythmic stepping patterns accented to the 6/8 meter
 NARRATION: Step 2: Salto: perform synchronized vertical jumps timed to the percussion strikes of the bombo and tamboril
-NARRATION: Drill: Isolate foot taps and weight transfers to match the tamboril rhythm
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -196,7 +190,6 @@ COUNTS: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only) · r
 NARRATION: Step 3: Paseo: transition into continuous travelling walking steps along circular or linear floor pathways
 NARRATION: Punto: Stationary rhythmic footwork combination displaying timing and foot agility
 NARRATION: Paseo: Travelling promenading step linking complex footwork phrases
-NARRATION: Drill: Alternate four bars of stationary punto with four bars of travelling paseo
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -206,16 +199,13 @@ COUNTS: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only) · r
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Add small balance shifts without breaking meter
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 ON SCREEN: Correction withheld until evidence is available
-ON SCREEN: Options card: Seated or supported option: Perform the rhythmic punto taps with alternating feet from a sturdy chair, marking the 6/8 accents while clapping or playing rhythm sticks. · For children: Mill-stone Freeze: Children circle during the paseo promenade, and when the piper plays a flourish or an aturuxo sounds, everyone must leap and freeze in a balanced punto pose.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the rhythmic punto taps with alternating feet from a sturdy chair, marking the 6/8 accents while clapping or playing rhythm sticks. · For children: Mill-stone Freeze: Children circle during the paseo promenade, and when the piper plays a flourish or an aturuxo sounds, everyone must leap and freeze in a balanced punto pose. (options are derived teaching suggestions, not facts from the sources)
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
@@ -226,18 +216,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Execute the basic punto step sequence in place.
+NARRATION: You can now: the building the dance of Muiñeira.
 NARRATION: Martín Sarmiento wrote the earliest known account of the dance in the eighteenth century.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Integrate synchronized jumps (saltos) and personal improvisation · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Muiñeira · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Integrate synchronized jumps (saltos) and personal improvisation.
-NARRATION: Level: Advanced. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Muiñeira.
+NARRATION: Level: advanced. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -258,7 +248,6 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Salto: perform synchronized vertical jumps timed to the percussion strikes of the bombo and tamboril
 NARRATION: Step 2: Paseo: transition into continuous travelling walking steps along circular or linear floor pathways
-NARRATION: Drill: Time vertical jumps to sharp strikes of the bombo bass drum
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -266,7 +255,6 @@ COUNTS: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only) · r
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Salto: Synchronized jump executed in coordination with percussive drum accents
-NARRATION: Drill: Improvise intricate punto variations within an exhibition circle
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -276,16 +264,13 @@ COUNTS: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only) · r
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Coordinate step flourishes while releasing an aturuxo shout
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 ON SCREEN: Correction withheld until evidence is available
-ON SCREEN: Options card: Seated or supported option: Perform the rhythmic punto taps with alternating feet from a sturdy chair, marking the 6/8 accents while clapping or playing rhythm sticks. · For children: Mill-stone Freeze: Children circle during the paseo promenade, and when the piper plays a flourish or an aturuxo sounds, everyone must leap and freeze in a balanced punto pose.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the rhythmic punto taps with alternating feet from a sturdy chair, marking the 6/8 accents while clapping or playing rhythm sticks. · For children: Mill-stone Freeze: Children circle during the paseo promenade, and when the piper plays a flourish or an aturuxo sounds, everyone must leap and freeze in a balanced punto pose. (options are derived teaching suggestions, not facts from the sources)
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
@@ -296,7 +281,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Integrate synchronized jumps (saltos) and personal improvisation.
+NARRATION: You can now: the dancing it fully of Muiñeira.
 NARRATION: The dance developed in north-western Iberia within Galician and Asturian folk traditions.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

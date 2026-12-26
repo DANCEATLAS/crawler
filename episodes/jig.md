@@ -90,11 +90,11 @@ NARRATION: Sources: 5 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the basic rising step rhythm · 13 min
+## Chapter 1 · First steps — the first steps of Jig · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the basic rising step rhythm.
-NARRATION: Level: Beginner. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Jig.
+NARRATION: Level: beginner. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -117,7 +117,6 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NARRATION: Step 1: Hop on the left foot while lifting the right foot forward
 NARRATION: Step 2: Hop on the left foot again while bringing the right foot back behind
 NARRATION: Footwork from the sources: rapid toe and heel placements, light hops, and precise clicks
-NARRATION: Drill: Single foot hops
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -125,7 +124,6 @@ COUNTS: 6-2-3 and 7-2-3 and 8-2-3 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Shift weight onto the right foot, leaving the left foot in the air
-NARRATION: Drill: Hop-back weight shifts
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 6-2-3 and 7-2-3 and 8-2-3 · repetitions: 3
@@ -134,7 +132,6 @@ COUNTS: 6-2-3 and 7-2-3 and 8-2-3 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: 6/8 timing counts
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -145,9 +142,7 @@ NARRATION: Teachers of this dance warn against: knee out to the side instead of 
 NARRATION: Teachers of this dance warn against: letting the knee go out or over instead of in line with the belly button
 NARRATION: Teachers of this dance warn against: sickling the foot
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Seated foot tapping and heel/toe articulation matching 6/8 meter · For children: Follow-the-leader bouncing hops in a circle to fast fiddle music
 MUSIC: silence
-OPTIONS: Seated or supported option: Seated foot tapping and heel/toe articulation matching 6/8 meter · For children: Follow-the-leader bouncing hops in a circle to fast fiddle music (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 6-2-3 and 7-2-3 and 8-2-3.
@@ -157,7 +152,7 @@ ON SCREEN: Track: lesson_full at 116 bpm
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the basic rising step rhythm.
+NARRATION: You can now: the first steps of Jig.
 NARRATION: Jigs are performed during festive community gatherings, competitive feiseanna, theatrical performances, and seasonal rituals.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
@@ -217,9 +212,7 @@ NARRATION: Teachers of this dance warn against: knee out to the side instead of 
 NARRATION: Teachers of this dance warn against: letting the knee go out or over instead of in line with the belly button
 NARRATION: Teachers of this dance warn against: sickling the foot
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Seated foot tapping and heel/toe articulation matching 6/8 meter · For children: Follow-the-leader bouncing hops in a circle to fast fiddle music
 MUSIC: silence
-OPTIONS: Seated or supported option: Seated foot tapping and heel/toe articulation matching 6/8 meter · For children: Follow-the-leader bouncing hops in a circle to fast fiddle music (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 6-2-3 and 7-2-3 and 8-2-3.
@@ -288,9 +281,7 @@ NARRATION: Teachers of this dance warn against: knee out to the side instead of 
 NARRATION: Teachers of this dance warn against: letting the knee go out or over instead of in line with the belly button
 NARRATION: Teachers of this dance warn against: sickling the foot
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Seated foot tapping and heel/toe articulation matching 6/8 meter · For children: Follow-the-leader bouncing hops in a circle to fast fiddle music
 MUSIC: silence
-OPTIONS: Seated or supported option: Seated foot tapping and heel/toe articulation matching 6/8 meter · For children: Follow-the-leader bouncing hops in a circle to fast fiddle music (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 6-2-3 and 7-2-3 and 8-2-3.

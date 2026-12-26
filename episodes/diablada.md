@@ -2,7 +2,7 @@
 
 *Status: withheld-chapters · built 2026-12-26 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): a verified recording to listen to; licensed images (3 needed); licensed reference footage
+**Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; licensed images (3 needed); licensed reference footage
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** none: the teaching of this dance is withheld
@@ -47,12 +47,13 @@ MUSIC: diegetic (the video's own sound), underscore under narration
 NARRATION: Originally accompanied by Sikuris (panpipe players), modern Diablada is driven by brass bands (orchestras) featuring trumpets, trombones, tubas, and heavy percussion including bass drums (bombos), snares, and cymbals.
 NARRATION: The music is divided into two main parts: the March and the Devil's Mecapaqueña.
 NARRATION: Listen for the Trumpets, Trombones, Tubas, Bombo (Bass Drum).
-NARRATION: The pulse is 2/4 at about 110 beats a minute.
+NARRATION: The pulse is 2/4.
 NARRATION: A wall of brass sound characterized by bright, piercing trumpet melodies over a thunderous, repetitive bass drum beat.
 ON SCREEN: Instrument names on screen as each is mentioned
 ON SCREEN: Listen later: Diablada Ferroviaria — Banda Intercontinental Poopó
 ON SCREEN: Waveform or rhythm-pattern graphic: Heavy downbeat followed by syncopated brass accents.
 MUSIC: the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original
+NEEDS: tempo
 
 ### 6. The costume and the setting (60 s) · `costume`
 NARRATION: Costumes are extremely ornate, often weighing over 30kg.
@@ -93,9 +94,9 @@ MUSIC: theme (20 s)
 
 ## Music brief (original, copyright-free)
 
-Original instrumental composition in the musical world of Diablada (Bolivia). Meter 2/4. Tempo about 110 bpm. Rhythm pattern: Heavy downbeat followed by syncopated brass accents.. Instruments: Trumpets, Trombones, Tubas, Bombo (Bass Drum), Snare Drum, Cymbals. Vocal style: Instrumental; occasionally includes group shouts or chants.. Form: Sectional: March followed by the Mecapaqueña.. Mood: triumphant, driving, theatrical, heavy. It should sound like this: A wall of brass sound characterized by bright, piercing trumpet melodies over a thunderous, repetitive bass drum beat. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
+Original instrumental composition in the musical world of Diablada (Bolivia). Meter 2/4. Rhythm pattern: Heavy downbeat followed by syncopated brass accents.. Instruments: Trumpets, Trombones, Tubas, Bombo (Bass Drum), Snare Drum, Cymbals. Vocal style: Instrumental; occasionally includes group shouts or chants.. Form: Sectional: March followed by the Mecapaqueña.. Mood: triumphant, driving, theatrical, heavy. It should sound like this: A wall of brass sound characterized by bright, piercing trumpet melodies over a thunderous, repetitive bass drum beat. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
 
-Tracks: theme (cold open and closing, 30 s); underscore (narration bed, low dynamics, 180 s); lesson_slow (chapters: step practice, 240 s, 77 bpm); lesson_full (chapters: dance it to the music, 240 s, 110 bpm)
+Tracks: theme (cold open and closing, 30 s); underscore (narration bed, low dynamics, 180 s); lesson_slow (chapters: step practice, 240 s); lesson_full (chapters: dance it to the music, 240 s)
 
 Listen before composing (never copy): Diablada Ferroviaria — Banda Intercontinental Poopó
 

@@ -86,11 +86,11 @@ NARRATION: Sources: 6 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Learn basic upright footing and musicality. · 13 min
+## Chapter 1 · First steps — the first steps of Hip Hop Dance · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Learn basic upright footing and musicality..
-NARRATION: Level: Beginner. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Hip Hop Dance.
+NARRATION: Level: beginner. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -113,7 +113,6 @@ NEEDS: tempo, meter
 NARRATION: Step 1: {'movement': 'Toprock', 'description': 'Footwork-oriented steps performed while standing up.'}
 NARRATION: Step 2: {'movement': 'Downrock', 'description': 'Footwork performed with both hands and feet on the floor.'}
 NARRATION: Footwork from the sources: Toprock (standing up) and downrock (hands and feet on the floor).
-NARRATION: Drill: Practice basic toprock steps while standing.
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 8
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -121,7 +120,6 @@ COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: {'movement': 'Freezes', 'description': 'Stylish poses done on your hands.'}
-NARRATION: Drill: Synchronize movements to the record's break beat.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
@@ -149,18 +147,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Learn basic upright footing and musicality..
+NARRATION: You can now: the first steps of Hip Hop Dance.
 NARRATION: Hip-hop dance can be a form of entertainment or a hobby, a way to stay active in competitive dance, and a way to make a living by dancing professionally through competitions and battles.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Transition from standing to floor work. · 13 min
+## Chapter 2 · Building the dance — the building the dance of Hip Hop Dance · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Transition from standing to floor work..
-NARRATION: Level: Intermediate. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Hip Hop Dance.
+NARRATION: Level: intermediate. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -182,7 +180,6 @@ NEEDS: tempo, meter
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: {'movement': 'Toprock', 'description': 'Footwork-oriented steps performed while standing up.'}
 NARRATION: Step 2: {'movement': 'Downrock', 'description': 'Footwork performed with both hands and feet on the floor.'}
-NARRATION: Drill: Execute drops from toprock to downrock.
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 8
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -192,7 +189,6 @@ COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 NARRATION: Step 3: {'movement': 'Freezes', 'description': 'Stylish poses done on your hands.'}
 NARRATION: Toprock: Footwork-oriented steps performed while standing up.
 NARRATION: Downrock: Footwork performed with both hands and feet on the floor.
-NARRATION: Drill: Practice basic downrock footwork with hands and feet on the floor.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -221,18 +217,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Transition from standing to floor work..
+NARRATION: You can now: the building the dance of Hip Hop Dance.
 NARRATION: Key figures include DJ Kool Herc, Don Campbell, Samuel 'Boogaloo Solomon', Richard 'Crazy Legs' Colón, and Toni Basil.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Master stationary poses and dynamic movement. · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Hip Hop Dance · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Master stationary poses and dynamic movement..
-NARRATION: Level: Advanced. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Hip Hop Dance.
+NARRATION: Level: advanced. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -254,7 +250,6 @@ NEEDS: tempo, meter
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: {'movement': 'Downrock', 'description': 'Footwork performed with both hands and feet on the floor.'}
 NARRATION: Step 2: {'movement': 'Freezes', 'description': 'Stylish poses done on your hands.'}
-NARRATION: Drill: Hold a freeze on hands.
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 8
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -263,7 +258,6 @@ COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Freezes: Stylish poses done on your hands.
 NARRATION: Power moves: Complex and impressive acrobatic moves.
-NARRATION: Drill: Improvise inside a cypher circle.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -292,7 +286,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master stationary poses and dynamic movement..
+NARRATION: You can now: the dancing it fully of Hip Hop Dance.
 NARRATION: Influenced by older street dance styles created in the 1970s, including uprock, breaking, and the funk styles.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

@@ -2,7 +2,7 @@
 
 *Status: draft · built 2026-12-26 · judge 9.0 · 6/6 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): a verified recording to listen to; licensed images (3 needed); posture, arms and hands; the how-it-is-danced section; signature moves; two or more connections; teaching steps written out
+**Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; licensed images (3 needed); posture, arms and hands; the how-it-is-danced section; signature moves; two or more connections; teaching steps written out
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)
@@ -44,12 +44,13 @@ NEEDS: how_it_is_danced, signature_moves
 NARRATION: The musical structure centers on a bass ostinato—typically four, six, or eight bars long—repeating without change while upper lines are varied freely.
 NARRATION: Instruments include the Baroque guitar, organ, lute, harpsichord, brass instruments, accordions, and percussion such as bass drums and snare drums.
 NARRATION: Listen for the guitar, organ, lute, harpsichord.
-NARRATION: The pulse is triple metre (3/4) or binaric march (2/4) at about 106 beats a minute.
+NARRATION: The pulse is triple metre (3/4) or binaric march (2/4).
 NARRATION: A continuous variation form anchored by a repeated four-, six-, or eight-bar bass ostinato, shifting from solemn Baroque triple-meter gravity to lively South American brass-band marches.
 ON SCREEN: Instrument names on screen as each is mentioned
 ON SCREEN: Listen later: Passacaglia and Fugue in C minor, BWV 582 — Johann Sebastian Bach
 ON SCREEN: Waveform or rhythm-pattern graphic: 
 MUSIC: the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original
+NEEDS: tempo
 
 ### 6. The costume and the setting (60 s) · `costume`
 NARRATION: Historical settings range from 17th-century Spanish public streets and European Baroque courts and cathedrals to modern Andean civic parades, festivals, and Basque village pathways.
@@ -101,8 +102,9 @@ NEEDS: posture
 NARRATION: Count: 1-2-3-4. The meter is triple metre (3/4) or binaric march (2/4).
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 74 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
@@ -134,7 +136,7 @@ MUSIC: silence
 NARRATION: Count-in: 1-2-3-4.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 106 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
@@ -162,8 +164,9 @@ NEEDS: posture
 NARRATION: Count: 1-2-3-4. The meter is triple metre (3/4) or binaric march (2/4).
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 74 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
@@ -195,7 +198,7 @@ MUSIC: silence
 NARRATION: Count-in: 1-2-3-4.
 NARRATION: Full tempo, the whole sequence, twice. Formation: human chains moving from street to street
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 106 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
@@ -223,8 +226,9 @@ NEEDS: posture
 NARRATION: Count: 1-2-3-4. The meter is triple metre (3/4) or binaric march (2/4).
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 74 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
@@ -256,7 +260,7 @@ MUSIC: silence
 NARRATION: Count-in: 1-2-3-4.
 NARRATION: Full tempo, the whole sequence, twice. Formation: human chains moving from street to street
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 106 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
@@ -269,9 +273,9 @@ MUSIC: theme (10 s)
 
 ## Music brief (original, copyright-free)
 
-Original instrumental composition in the musical world of passacaglia (Spain, Italy, France, Germany, Ecuador, Chile, Peru, Colombia, Basque Country). Meter triple metre (3/4) or binaric march (2/4). Tempo about 106 bpm. Instruments: guitar, organ, lute, harpsichord, brass, percussion, accordion. Form: variation over a bass ostinato / rondeau. Mood: serious, tender, melancholic, vibrant. It should sound like this: A continuous variation form anchored by a repeated four-, six-, or eight-bar bass ostinato, shifting from solemn Baroque triple-meter gravity to lively South American brass-band marches. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
+Original instrumental composition in the musical world of passacaglia (Spain, Italy, France, Germany, Ecuador, Chile, Peru, Colombia, Basque Country). Meter triple metre (3/4) or binaric march (2/4). Instruments: guitar, organ, lute, harpsichord, brass, percussion, accordion. Form: variation over a bass ostinato / rondeau. Mood: serious, tender, melancholic, vibrant. It should sound like this: A continuous variation form anchored by a repeated four-, six-, or eight-bar bass ostinato, shifting from solemn Baroque triple-meter gravity to lively South American brass-band marches. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
 
-Tracks: theme (cold open and closing, 30 s); underscore (narration bed, low dynamics, 180 s); lesson_slow (chapters: step practice, 240 s, 74 bpm); lesson_full (chapters: dance it to the music, 240 s, 106 bpm)
+Tracks: theme (cold open and closing, 30 s); underscore (narration bed, low dynamics, 180 s); lesson_slow (chapters: step practice, 240 s); lesson_full (chapters: dance it to the music, 240 s)
 
 Listen before composing (never copy): Passacaglia and Fugue in C minor, BWV 582 — Johann Sebastian Bach
 

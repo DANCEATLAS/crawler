@@ -2,7 +2,7 @@
 
 *Status: draft · built 2026-12-26 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): a verified recording to listen to; licensed reference footage
+**Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; licensed reference footage
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)
@@ -47,12 +47,13 @@ MUSIC: diegetic (the video's own sound), underscore under narration
 NARRATION: The musical accompaniment is a gamelan ensemble where the drums (kendang) and fiddle (rebab) are the most prominent instruments.
 NARRATION: The music changes tempo and mood to match the specific mask being performed, such as the transition from the delicate sounds of Panji to the aggressive rhythms of Klana.
 NARRATION: Listen for the Kendang (drums), Rebab (fiddle), Gong, Saron.
-NARRATION: The pulse is 4/4 at about 80 beats a minute.
+NARRATION: The pulse is 4/4.
 NARRATION: The sound is defined by the sharp, driving rhythm of the kendang drums and the mournful, melodic wail of the rebab fiddle. The music transitions from sparse, quiet sections for the Panji mask to loud, chaotic, and fast-paced sections for the Klana mask.
 ON SCREEN: Instrument names on screen as each is mentioned
 ON SCREEN: Listen later: Cirebon Mask Dance Music — Local Cirebon Gamelan Ensembles
 ON SCREEN: Waveform or rhythm-pattern graphic: Interlocking gamelan cycles with dynamic drum accents.
 MUSIC: the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original
+NEEDS: tempo
 
 ### 6. The costume and the setting (60 s) · `costume`
 NARRATION: The central element is the mask, which comes in five primary types: Panji (white/delicate), Samba (child-like), Rumyang, Tumenggung (wise), and Klana (red/angry).
@@ -90,11 +91,11 @@ NARRATION: Sources: 2 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the slow-motion control of Panji. · 13 min
+## Chapter 1 · First steps — the first steps of Cirebonese Mask Dance · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the slow-motion control of Panji..
-NARRATION: Level: The Delicate Soul. Difficulty of the dance overall: advanced.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Cirebonese Mask Dance.
+NARRATION: Level: beginner. Difficulty of the dance overall: advanced.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -110,14 +111,14 @@ NARRATION: Count: 1-2-3-4-5-6-7-8. The meter is 4/4.
 NARRATION: Rhythm pattern: Interlocking gamelan cycles with dynamic drum accents..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 56 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Panji: Execute slow, soft gliding steps with minimal torso verticality.
 NARRATION: Step 2: Samba: Transition to swift, light-footed movements with frequent changes in direction.
 NARRATION: Footwork from the sources: Gliding and soft for Panji; swift and agile for Samba; heavy and stomping for Klana.
-NARRATION: Drill: Slow-motion arm extensions (16 counts)
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -126,7 +127,6 @@ COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Tumenggung: Adopt a wide, stable stance representing maturity and wisdom.
 NARRATION: Step 4: Klana: Use heavy, stomping steps and abrupt, impatient head turns.
-NARRATION: Drill: Gliding steps without vertical bobbing
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
@@ -135,7 +135,6 @@ COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Soft finger positioning
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -145,30 +144,28 @@ NARRATION: Avoid generic movements; each mask must have a distinct physical 'per
 NARRATION: Teachers of this dance warn against: putting the kain backward
 NARRATION: Teachers of this dance warn against: putting the kroong backward
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Focus on the graceful hand and arm gestures of Panji and Rumyang while seated. · For children: A 'statue' game where children switch characters (Panji to Samba to Klana) when the drum changes.
 MUSIC: silence
-OPTIONS: Seated or supported option: Focus on the graceful hand and arm gestures of Panji and Rumyang while seated. · For children: A 'statue' game where children switch characters (Panji to Samba to Klana) when the drum changes. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4-5-6-7-8.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 80 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the slow-motion control of Panji..
+NARRATION: You can now: the first steps of Cirebonese Mask Dance.
 NARRATION: Performed for traditional celebrations, harvest rites, and for local officials.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Develop the swiftness of Samba. · 13 min
+## Chapter 2 · Building the dance — the building the dance of Cirebonese Mask Dance · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Develop the swiftness of Samba..
-NARRATION: Level: The Child's Mind. Difficulty of the dance overall: advanced.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Cirebonese Mask Dance.
+NARRATION: Level: intermediate. Difficulty of the dance overall: advanced.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -184,12 +181,12 @@ NARRATION: Count: 1-2-3-4-5-6-7-8. The meter is 4/4.
 NARRATION: Rhythm pattern: Interlocking gamelan cycles with dynamic drum accents..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 56 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Rumyang: Return to graceful, fluid motions as the mask is donned at dawn.
-NARRATION: Drill: Quick directional pivots
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -198,7 +195,6 @@ COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Panji Softness: Extremely slow, almost static movements representing a delicate soul.
 NARRATION: Klana Outburst: Sudden, aggressive gestures and heavy steps depicting hotheadedness.
-NARRATION: Drill: Light-footed hopping steps
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -208,7 +204,6 @@ COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Rapid head tilts
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -218,30 +213,28 @@ NARRATION: Avoid generic movements; each mask must have a distinct physical 'per
 NARRATION: Teachers of this dance warn against: putting the kain backward
 NARRATION: Teachers of this dance warn against: putting the kroong backward
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Focus on the graceful hand and arm gestures of Panji and Rumyang while seated. · For children: A 'statue' game where children switch characters (Panji to Samba to Klana) when the drum changes.
 MUSIC: silence
-OPTIONS: Seated or supported option: Focus on the graceful hand and arm gestures of Panji and Rumyang while seated. · For children: A 'statue' game where children switch characters (Panji to Samba to Klana) when the drum changes. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4-5-6-7-8.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Solo dancer typically occupies the center of the performance area.
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 80 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Develop the swiftness of Samba..
+NARRATION: You can now: the building the dance of Cirebonese Mask Dance.
 NARRATION: Key figures include the late Mimi Rasinah, Ki Pandi Surono (maestro of Beber style), Ki Waryo (mask maker and puppeteer), and historical figures like Setian, Mimi Sonten, and Surawarcita who established the village lineages.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Channel the aggression of Klana. · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Cirebonese Mask Dance · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Channel the aggression of Klana..
-NARRATION: Level: The Ego's Fire. Difficulty of the dance overall: advanced.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Cirebonese Mask Dance.
+NARRATION: Level: advanced. Difficulty of the dance overall: advanced.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -257,13 +250,13 @@ NARRATION: Count: 1-2-3-4-5-6-7-8. The meter is 4/4.
 NARRATION: Rhythm pattern: Interlocking gamelan cycles with dynamic drum accents..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 56 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Klana: Use heavy, stomping steps and abrupt, impatient head turns.
 NARRATION: Step 2: Rumyang: Return to graceful, fluid motions as the mask is donned at dawn.
-NARRATION: Drill: Heavy heel strikes
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -272,7 +265,6 @@ COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Panji Softness: Extremely slow, almost static movements representing a delicate soul.
 NARRATION: Klana Outburst: Sudden, aggressive gestures and heavy steps depicting hotheadedness.
-NARRATION: Drill: Wide-arm 'impatient' gestures
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -282,7 +274,6 @@ COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Low-crouched power walks
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -292,19 +283,17 @@ NARRATION: Avoid generic movements; each mask must have a distinct physical 'per
 NARRATION: Teachers of this dance warn against: putting the kain backward
 NARRATION: Teachers of this dance warn against: putting the kroong backward
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Focus on the graceful hand and arm gestures of Panji and Rumyang while seated. · For children: A 'statue' game where children switch characters (Panji to Samba to Klana) when the drum changes.
 MUSIC: silence
-OPTIONS: Seated or supported option: Focus on the graceful hand and arm gestures of Panji and Rumyang while seated. · For children: A 'statue' game where children switch characters (Panji to Samba to Klana) when the drum changes. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4-5-6-7-8.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Solo dancer typically occupies the center of the performance area.
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 80 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Channel the aggression of Klana..
+NARRATION: You can now: the dancing it fully of Cirebonese Mask Dance.
 NARRATION: The dance is passed down through 'Dalang' (master) lineages.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts
@@ -313,9 +302,9 @@ MUSIC: theme (10 s)
 
 ## Music brief (original, copyright-free)
 
-Original instrumental composition in the musical world of Cirebonese Mask Dance (Indonesia). Meter 4/4. Tempo about 80 bpm. Rhythm pattern: Interlocking gamelan cycles with dynamic drum accents.. Instruments: Kendang (drums), Rebab (fiddle), Gong, Saron, Bonang. Vocal style: Occasional dramatic narration or chanting by the dalang.. Form: Cyclical acts corresponding to the five masks.. Mood: spiritual, dynamic, archetypal, rhythmic. It should sound like this: The sound is defined by the sharp, driving rhythm of the kendang drums and the mournful, melodic wail of the rebab fiddle. The music transitions from sparse, quiet sections for the Panji mask to loud, chaotic, and fast-paced sections for the Klana mask. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
+Original instrumental composition in the musical world of Cirebonese Mask Dance (Indonesia). Meter 4/4. Rhythm pattern: Interlocking gamelan cycles with dynamic drum accents.. Instruments: Kendang (drums), Rebab (fiddle), Gong, Saron, Bonang. Vocal style: Occasional dramatic narration or chanting by the dalang.. Form: Cyclical acts corresponding to the five masks.. Mood: spiritual, dynamic, archetypal, rhythmic. It should sound like this: The sound is defined by the sharp, driving rhythm of the kendang drums and the mournful, melodic wail of the rebab fiddle. The music transitions from sparse, quiet sections for the Panji mask to loud, chaotic, and fast-paced sections for the Klana mask. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
 
-Tracks: theme (cold open and closing, 30 s); underscore (narration bed, low dynamics, 180 s); lesson_slow (chapters: step practice, 240 s, 56 bpm); lesson_full (chapters: dance it to the music, 240 s, 80 bpm)
+Tracks: theme (cold open and closing, 30 s); underscore (narration bed, low dynamics, 180 s); lesson_slow (chapters: step practice, 240 s); lesson_full (chapters: dance it to the music, 240 s)
 
 Listen before composing (never copy): Cirebon Mask Dance Music — Local Cirebon Gamelan Ensembles
 

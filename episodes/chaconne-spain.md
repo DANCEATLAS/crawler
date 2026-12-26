@@ -91,11 +91,11 @@ NARRATION: Sources: 8 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the ground bass rhythm · 13 min
+## Chapter 1 · First steps — the first steps of Chaconne · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the ground bass rhythm.
-NARRATION: Level: 1. Difficulty of the dance overall: advanced.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Chaconne.
+NARRATION: Level: beginner. Difficulty of the dance overall: advanced.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -118,7 +118,6 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NARRATION: Step 1: Contretemps de Chaconne: A sideways hop-step-step sequence
 NARRATION: Step 2: Pas de Passacaille: A 360-degree turning jump over three beats
 NARRATION: Footwork from the sources: Includes the Contretemps de Chaconne (hop-step-step) and the Pas de Passacaille (turning jump).
-NARRATION: Drill: Step on beat 1, hold for beat 2, step on beat 3
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -127,7 +126,6 @@ COUNTS: 1-2-3, 2-2-3 (three counts a bar) · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Anacrusis start: Begin movement on the second beat of the measure
 NARRATION: Step 4: Variation: Repeating the basic floor pattern with increasing ornamental complexity
-NARRATION: Drill: Clapping the 3/4 meter with emphasis on the second beat
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-2-3, 2-2-3 (three counts a bar) · repetitions: 3
@@ -136,7 +134,6 @@ COUNTS: 1-2-3, 2-2-3 (three counts a bar) · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Basic walking pattern following a 4-bar ground bass
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -144,9 +141,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid inward-turned feet ('false positions') unless performing a comic Harlequin character.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Focus on the triple-meter pulse using hand claps and lap taps to mark the ground bass. · For children: A 'variation game' where one child sets a 4-bar walk and others must add a 'decoration' (a wiggle, a clap) on the next repeat.
 MUSIC: silence
-OPTIONS: Seated or supported option: Focus on the triple-meter pulse using hand claps and lap taps to mark the ground bass. · For children: A 'variation game' where one child sets a 4-bar walk and others must add a 'decoration' (a wiggle, a clap) on the next repeat. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3, 2-2-3 (three counts a bar).
@@ -156,18 +151,18 @@ ON SCREEN: Track: lesson_full at 140 bpm
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the ground bass rhythm.
+NARRATION: You can now: the first steps of Chaconne.
 NARRATION: Originally a festive and 'lascivious' social dance celebrating 'la vida bona' (the good life), it transitioned into a formal theatrical finale in French opera.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — The Contretemps de Chaconne · 13 min
+## Chapter 2 · Building the dance — the building the dance of Chaconne · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: The Contretemps de Chaconne.
-NARRATION: Level: 2. Difficulty of the dance overall: advanced.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Chaconne.
+NARRATION: Level: intermediate. Difficulty of the dance overall: advanced.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -189,7 +184,6 @@ MUSIC: lesson_slow (clicks only until the step lands)
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Contretemps de Chaconne: A sideways hop-step-step sequence
 NARRATION: Step 2: Pas de Passacaille: A 360-degree turning jump over three beats
-NARRATION: Drill: Practice the hop-step-step sideways movement
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -200,7 +194,6 @@ NARRATION: Step 3: Anacrusis start: Begin movement on the second beat of the mea
 NARRATION: Step 4: Variation: Repeating the basic floor pattern with increasing ornamental complexity
 NARRATION: Contretemps de Chaconne: A sideways hop followed by two steps, used frequently in Baroque triple-meter dances.
 NARRATION: Pas de Passacaille: A complex turning jump: half-turn jump (beat 1), half-turn hop (beat 2), forward jump (beat 3).
-NARRATION: Drill: Coordinate the leg pointing in the direction of travel
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -210,7 +203,6 @@ COUNTS: 1-2-3, 2-2-3 (three counts a bar) · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Execute the sequence in time with a Lully chaconne recording
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -218,9 +210,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid inward-turned feet ('false positions') unless performing a comic Harlequin character.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Focus on the triple-meter pulse using hand claps and lap taps to mark the ground bass. · For children: A 'variation game' where one child sets a 4-bar walk and others must add a 'decoration' (a wiggle, a clap) on the next repeat.
 MUSIC: silence
-OPTIONS: Seated or supported option: Focus on the triple-meter pulse using hand claps and lap taps to mark the ground bass. · For children: A 'variation game' where one child sets a 4-bar walk and others must add a 'decoration' (a wiggle, a clap) on the next repeat. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3, 2-2-3 (three counts a bar).
@@ -230,18 +220,18 @@ ON SCREEN: Track: lesson_full at 140 bpm
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: The Contretemps de Chaconne.
+NARRATION: You can now: the building the dance of Chaconne.
 NARRATION: Juan Arañés wrote the early 'El sarao de la chacona' (1624).
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — The Virtuoso Turn · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Chaconne · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: The Virtuoso Turn.
-NARRATION: Level: 3. Difficulty of the dance overall: advanced.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Chaconne.
+NARRATION: Level: advanced. Difficulty of the dance overall: advanced.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -263,7 +253,6 @@ MUSIC: lesson_slow (clicks only until the step lands)
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Anacrusis start: Begin movement on the second beat of the measure
 NARRATION: Step 2: Variation: Repeating the basic floor pattern with increasing ornamental complexity
-NARRATION: Drill: Practice the half-turn jump on beat 1
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -272,7 +261,6 @@ COUNTS: 1-2-3, 2-2-3 (three counts a bar) · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Contretemps de Chaconne: A sideways hop followed by two steps, used frequently in Baroque triple-meter dances.
 NARRATION: Pas de Passacaille: A complex turning jump: half-turn jump (beat 1), half-turn hop (beat 2), forward jump (beat 3).
-NARRATION: Drill: Add the second half-turn hop on beat 2
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -282,7 +270,6 @@ COUNTS: 1-2-3, 2-2-3 (three counts a bar) · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Complete the sequence with the forward jump on beat 3
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -290,9 +277,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid inward-turned feet ('false positions') unless performing a comic Harlequin character.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Focus on the triple-meter pulse using hand claps and lap taps to mark the ground bass. · For children: A 'variation game' where one child sets a 4-bar walk and others must add a 'decoration' (a wiggle, a clap) on the next repeat.
 MUSIC: silence
-OPTIONS: Seated or supported option: Focus on the triple-meter pulse using hand claps and lap taps to mark the ground bass. · For children: A 'variation game' where one child sets a 4-bar walk and others must add a 'decoration' (a wiggle, a clap) on the next repeat. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3, 2-2-3 (three counts a bar).
@@ -302,7 +287,7 @@ ON SCREEN: Track: lesson_full at 140 bpm
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: The Virtuoso Turn.
+NARRATION: You can now: the dancing it fully of Chaconne.
 NARRATION: The chaconne is a sibling to the Sarabande (both were originally 'scandalous' New World dances) and is nearly indistinguishable from the Passacaglia.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

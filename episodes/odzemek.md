@@ -87,11 +87,11 @@ NARRATION: Sources: 2 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Execute subtle ground-level foot movements · 13 min
+## Chapter 1 · First steps — the first steps of Odzemek · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Execute subtle ground-level foot movements.
-NARRATION: Level: Beginner. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Odzemek.
+NARRATION: Level: beginner. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -114,7 +114,6 @@ NEEDS: tempo, meter
 NARRATION: Step 1: Subtle foot movements close to the ground
 NARRATION: Step 2: Accelerating dramatic and fast-paced steps
 NARRATION: Footwork from the sources: begins with subtle foot movements that become more dramatic and fast paced
-NARRATION: Drill: Practice slow baseline steps
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -122,7 +121,6 @@ MUSIC: lesson_slow
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Eastern-style squat dance elements
 NARRATION: Step 4: Mock duel jumping and ducking
-NARRATION: Drill: Focus on grounded posture
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 
@@ -136,9 +134,7 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 ON SCREEN: Correction withheld until evidence is available
-ON SCREEN: Options card: Seated or supported option: Seated foot-tapping maintaining the accelerating tempo concept · For children: A safe tag-style game mimicking the separation and meeting of dancers without weapons
 MUSIC: silence
-OPTIONS: Seated or supported option: Seated foot-tapping maintaining the accelerating tempo concept · For children: A safe tag-style game mimicking the separation and meeting of dancers without weapons (options are derived teaching suggestions, not facts from the sources)
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
@@ -149,18 +145,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Execute subtle ground-level foot movements.
+NARRATION: You can now: the first steps of Odzemek.
 NARRATION: The dance serves as a vibrant expression of traditional male bravado and physical agility, historically anchored in the cultural practices of Slovakia and Moravian Wallachia through both solo improvisation and structured group mock duels.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Build tempo and integrate squat elements · 13 min
+## Chapter 2 · Building the dance — the building the dance of Odzemek · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Build tempo and integrate squat elements.
-NARRATION: Level: Intermediate. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Odzemek.
+NARRATION: Level: intermediate. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -182,7 +178,6 @@ NEEDS: tempo, meter
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Subtle foot movements close to the ground
 NARRATION: Step 2: Accelerating dramatic and fast-paced steps
-NARRATION: Drill: Gradually increase footwork speed
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -191,7 +186,6 @@ MUSIC: lesson_slow
 NARRATION: Step 3: Eastern-style squat dance elements
 NARRATION: Step 4: Mock duel jumping and ducking
 NARRATION: Valaška mock duel: Two dancers separate and come together to perform a mock duel featuring jumping and ducking with one aiming for the head and the other for the lower legs.
-NARRATION: Drill: Practice eastern-style squat transitions
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -206,9 +200,7 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 ON SCREEN: Correction withheld until evidence is available
-ON SCREEN: Options card: Seated or supported option: Seated foot-tapping maintaining the accelerating tempo concept · For children: A safe tag-style game mimicking the separation and meeting of dancers without weapons
 MUSIC: silence
-OPTIONS: Seated or supported option: Seated foot-tapping maintaining the accelerating tempo concept · For children: A safe tag-style game mimicking the separation and meeting of dancers without weapons (options are derived teaching suggestions, not facts from the sources)
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
@@ -219,18 +211,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Build tempo and integrate squat elements.
+NARRATION: You can now: the building the dance of Odzemek.
 NARRATION: Composer Antonín Dvořák stands out as a notable figure who engaged with the tradition, utilizing the odzemek form to shape the first piece of his renowned Slavonic Dances Op. 72.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Perform the valaška mock duel · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Odzemek · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Perform the valaška mock duel.
-NARRATION: Level: Advanced. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Odzemek.
+NARRATION: Level: advanced. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -252,14 +244,12 @@ NEEDS: tempo, meter
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Eastern-style squat dance elements
 NARRATION: Step 2: Mock duel jumping and ducking
-NARRATION: Drill: Safe jumping and ducking mechanics
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Valaška mock duel: Two dancers separate and come together to perform a mock duel featuring jumping and ducking with one aiming for the head and the other for the lower legs.
-NARRATION: Drill: Paired spatial coordination for head and lower leg targeting
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -274,9 +264,7 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 ON SCREEN: Correction withheld until evidence is available
-ON SCREEN: Options card: Seated or supported option: Seated foot-tapping maintaining the accelerating tempo concept · For children: A safe tag-style game mimicking the separation and meeting of dancers without weapons
 MUSIC: silence
-OPTIONS: Seated or supported option: Seated foot-tapping maintaining the accelerating tempo concept · For children: A safe tag-style game mimicking the separation and meeting of dancers without weapons (options are derived teaching suggestions, not facts from the sources)
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
@@ -287,7 +275,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Perform the valaška mock duel.
+NARRATION: You can now: the dancing it fully of Odzemek.
 NARRATION: The dance shares stylistic kinships and comparative elements with eastern squat dances and the Ukrainian hopak, while its musical lineage extends into 19th-century classical compositions.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

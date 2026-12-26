@@ -2,7 +2,7 @@
 
 *Status: withheld-chapters · built 2026-12-26 · judge 9.65 · 5/6 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): a verified recording to listen to; licensed images (3 needed)
+**Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; licensed images (3 needed)
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** none: the teaching of this dance is withheld
@@ -47,12 +47,13 @@ MUSIC: diegetic (the video's own sound), underscore under narration
 NARRATION: The dance is performed to percussion only, with no singing or melodic instruments.
 NARRATION: The ensemble is led by the to'ere (slit-log drum), which provides the fast, intricate patterns.
 NARRATION: Listen for the To'ere (slit-log drum), Pahu (sharkskin drum), Fa'atete (small drum).
-NARRATION: The pulse is 4/4 at about 140 beats a minute.
+NARRATION: The pulse is 4/4.
 NARRATION: A dense, high-speed percussive texture dominated by the sharp, wooden 'clack' of the to'ere, grounded by the deep, resonant thud of the pahu.
 ON SCREEN: Instrument names on screen as each is mentioned
 ON SCREEN: Listen later: Iaora Tahiti — Gilles Holande
 ON SCREEN: Waveform or rhythm-pattern graphic: Rapid, syncopated sixteenth-note patterns on the to'ere against a steady pahu beat.
 MUSIC: the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original
+NEEDS: tempo
 
 ### 6. The costume and the setting (60 s) · `costume`
 NARRATION: The signature costume is the 'more', a skirt made of long plant fibers.
@@ -92,9 +93,9 @@ MUSIC: theme (20 s)
 
 ## Music brief (original, copyright-free)
 
-Original instrumental composition in the musical world of Otea (French Polynesia). Meter 4/4. Tempo about 140 bpm. Rhythm pattern: Rapid, syncopated sixteenth-note patterns on the to'ere against a steady pahu beat.. Instruments: To'ere (slit-log drum), Pahu (sharkskin drum), Fa'atete (small drum). Vocal style: None (percussion only). Form: Sectional, following the choreographic figures and thematic shifts.. Mood: energetic, powerful, rhythmic, intense. It should sound like this: A dense, high-speed percussive texture dominated by the sharp, wooden 'clack' of the to'ere, grounded by the deep, resonant thud of the pahu. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
+Original instrumental composition in the musical world of Otea (French Polynesia). Meter 4/4. Rhythm pattern: Rapid, syncopated sixteenth-note patterns on the to'ere against a steady pahu beat.. Instruments: To'ere (slit-log drum), Pahu (sharkskin drum), Fa'atete (small drum). Vocal style: None (percussion only). Form: Sectional, following the choreographic figures and thematic shifts.. Mood: energetic, powerful, rhythmic, intense. It should sound like this: A dense, high-speed percussive texture dominated by the sharp, wooden 'clack' of the to'ere, grounded by the deep, resonant thud of the pahu. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
 
-Tracks: theme (cold open and closing, 30 s); underscore (narration bed, low dynamics, 180 s); lesson_slow (chapters: step practice, 240 s, 98 bpm); lesson_full (chapters: dance it to the music, 240 s, 140 bpm)
+Tracks: theme (cold open and closing, 30 s); underscore (narration bed, low dynamics, 180 s); lesson_slow (chapters: step practice, 240 s); lesson_full (chapters: dance it to the music, 240 s)
 
 Listen before composing (never copy): Iaora Tahiti — Gilles Holande
 

@@ -2,7 +2,7 @@
  "slug": "maya-dance",
  "name": "Maya dance",
  "pack_version": "e2",
- "built_at": "2026-12-26T03:48:18Z",
+ "built_at": "2026-12-26T07:57:20Z",
  "researched_at": "2026-11-30T22:56:47Z",
  "qc_score": 9.1,
  "status": "withheld-chapters",
@@ -122,7 +122,7 @@
      "Music provided the structural and spiritual backbone for Maya dance ceremonies.",
      "Depictions on ceramics and architectural murals show musicians playing alongside dancers and ball players to maintain precise unified timing.",
      "Listen for the Rain stick, Drums, Rattles.",
-     "The pulse is 4/4 at about 90 beats a minute.",
+     "The pulse is 4/4.",
      "Hypnotic, steady drum beats underpinned by the continuous rustling cascade of rain sticks and rhythmic percussion, creating an atmosphere tailored for long ceremonial dances and visionary states."
     ],
     "on_screen": [
@@ -130,7 +130,10 @@
      "Verified recording — MISSING",
      "Waveform or rhythm-pattern graphic: Repetitive steady pulse punctuated by shaking rain stick textures"
     ],
-    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original"
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "tempo"
+    ]
    },
    {
     "code": "costume",
@@ -209,7 +212,7 @@
   "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
   "rights_status": "not_assessed",
   "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
-  "tempo_bpm": 90,
+  "tempo_bpm": null,
   "meter": "4/4",
   "rhythm_pattern": "Repetitive steady pulse punctuated by shaking rain stick textures",
   "instruments": [
@@ -227,7 +230,7 @@
   ],
   "sound_description": "Hypnotic, steady drum beats underpinned by the continuous rustling cascade of rain sticks and rhythmic percussion, creating an atmosphere tailored for long ceremonial dances and visionary states.",
   "listen_before_composing": [],
-  "prompt": "Original instrumental composition in the musical world of Maya dance (Guatemala, Mexico, Belize, Honduras). Meter 4/4. Tempo about 90 bpm. Rhythm pattern: Repetitive steady pulse punctuated by shaking rain stick textures. Instruments: Rain stick, Drums, Rattles. Vocal style: Chanted ceremonial incantations. Form: Continuous repetitive strophic structure for long-duration rituals. Mood: Sacred, Hypnotic, Ceremonial, Trance-like. It should sound like this: Hypnotic, steady drum beats underpinned by the continuous rustling cascade of rain sticks and rhythmic percussion, creating an atmosphere tailored for long ceremonial dances and visionary states. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "prompt": "Original instrumental composition in the musical world of Maya dance (Guatemala, Mexico, Belize, Honduras). Meter 4/4. Rhythm pattern: Repetitive steady pulse punctuated by shaking rain stick textures. Instruments: Rain stick, Drums, Rattles. Vocal style: Chanted ceremonial incantations. Form: Continuous repetitive strophic structure for long-duration rituals. Mood: Sacred, Hypnotic, Ceremonial, Trance-like. It should sound like this: Hypnotic, steady drum beats underpinned by the continuous rustling cascade of rain sticks and rhythmic percussion, creating an atmosphere tailored for long ceremonial dances and visionary states. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
   "tracks": [
    {
     "id": "theme",
@@ -243,13 +246,13 @@
     "id": "lesson_slow",
     "use": "chapters: step practice",
     "length_s": 240,
-    "tempo_bpm": 62
+    "tempo_bpm": null
    },
    {
     "id": "lesson_full",
     "use": "chapters: dance it to the music",
     "length_s": 240,
-    "tempo_bpm": 90
+    "tempo_bpm": null
    }
   ],
   "rules": [
@@ -325,6 +328,7 @@
  },
  "teaching_formula": null,
  "gaps": [
+  "tempo (bpm)",
   "a verified recording to listen to",
   "a hero video",
   "licensed reference footage"
@@ -336,6 +340,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "ac5af8f4a8378382cb24e583a1a7004a7b01d39e8fe73f102511ebac9ac9a72b",
+ "input_fingerprint": "4207dabdcd2b49bdf0b5fc2cdf6c3d38aa145bb1eace7a3c7b43bdbebbeb1ba6",
  "hero_checked": null
 }

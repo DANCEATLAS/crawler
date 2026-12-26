@@ -2,7 +2,7 @@
  "slug": "tamure",
  "name": "Tamure (Tahitian dance)",
  "pack_version": "e2",
- "built_at": "2026-12-26T03:48:19Z",
+ "built_at": "2026-12-26T07:57:21Z",
  "researched_at": "2026-12-16T20:05:43Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -126,7 +126,7 @@
      "The music relies on percussion driven by to'ere, hollowed wooden cylinders carved from hardwood and struck with wooden sticks to create fast, sharp rhythmic patterns.",
      "These slit drums are accompanied by the pahu, a large traditional bass drum that provides a heavy underlying pulse.",
      "Listen for the To'ere, Pahu.",
-     "The pulse is 4/4 at about 130 beats a minute.",
+     "The pulse is 4/4.",
      "Sharp, high-pitched wooden slit-drum tones (to'ere) striking rapid rhythmic patterns over the deep booming resonance of a pahu bass drum, steadily accelerating to extreme tempos."
     ],
     "on_screen": [
@@ -134,7 +134,10 @@
      "Verified recording — MISSING",
      "Waveform or rhythm-pattern graphic: Rapid, accelerating woodblock percussive strikes over a steady bass pulse."
     ],
-    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original"
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "tempo"
+    ]
    },
    {
     "code": "costume",
@@ -220,16 +223,16 @@
   {
    "chapter": 1,
    "title": "First steps",
-   "goal": "Master shoulder isolation and basic knee flexion.",
-   "level": "Beginner",
+   "goal": "the first steps of Tamure (Tahitian dance)",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 1 — First steps. Today: Master shoulder isolation and basic knee flexion..",
-      "Level: Beginner. Difficulty of the dance overall: advanced."
+      "Chapter 1 — First steps. Today: the first steps of Tamure (Tahitian dance).",
+      "Level: beginner. Difficulty of the dance overall: advanced."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -261,9 +264,12 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 91 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
@@ -272,8 +278,7 @@
      "narration": [
       "Step 1: Plant feet flat on the floor with knees softly flexed.",
       "Step 2: For women: Drive hips in a continuous tight circular loop (fa'arapu) using knee flexion while keeping shoulders strictly immobile.",
-      "Footwork from the sources: Feet remain flat on the ground; heels stay close together during male knee-scissor movements.",
-      "Drill: Stand flat-footed with hands on hips and isolate upper torso from side-to-side knee bends."
+      "Footwork from the sources: Feet remain flat on the ground; heels stay close together during male knee-scissor movements."
      ],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); three repetitions",
@@ -289,8 +294,7 @@
      "duration_s": 150,
      "narration": [
       "Step 3: For men: Execute pāʻoti by rapidly opening and closing bent knees like scissor blades while keeping heels together.",
-      "Step 4: Perform hand and arm gestures extending from shoulders to narrate story elements.",
-      "Drill: Slow circular hip tracing keeping shoulders level."
+      "Step 4: Perform hand and arm gestures extending from shoulders to narrate story elements."
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo"
@@ -322,14 +326,10 @@
       "Do not bounce or tilt shoulders; avoid lifting heels off the floor; do not confuse with Hawaiian hula hand-dominant style."
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Perform hand gestures while seated upright, executing gentle side-to-side knee presses or small hip rolls. · For children: Statue game: execute rapid hip or knee shakes while drums play, freezing instantly when the woodblock stops."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Perform hand gestures while seated upright, executing gentle side-to-side knee presses or small hip rolls.",
-      "For children: Statue game: execute rapid hip or knee shakes while drums play, freezing instantly when the woodblock stops."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -342,7 +342,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 130 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -351,7 +351,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Master shoulder isolation and basic knee flexion..",
+      "You can now: the first steps of Tamure (Tahitian dance).",
       "Originally integrated into private community life, tamure became a focal point of public celebrations during the annual Tiurai, which evolved into the Heiva i Tahiti festival.",
       "Next: Chapter 2."
      ],
@@ -366,16 +366,16 @@
   {
    "chapter": 2,
    "title": "Building the dance",
-   "goal": "Execute gender technique at medium tempo.",
-   "level": "Intermediate",
+   "goal": "the building the dance of Tamure (Tahitian dance)",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 2 — Building the dance. Today: Execute gender technique at medium tempo..",
-      "Level: Intermediate. Difficulty of the dance overall: advanced."
+      "Chapter 2 — Building the dance. Today: the building the dance of Tamure (Tahitian dance).",
+      "Level: intermediate. Difficulty of the dance overall: advanced."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -407,17 +407,19 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 91 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
      "narration": [
-      "Step 1: Maintain hip or knee engine while lowering into a deep squat or circling around a partner.",
-      "Drill: Pāʻoti drill: rhythmically open and close knees with heels touching."
+      "Step 1: Maintain hip or knee engine while lowering into a deep squat or circling around a partner."
      ],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); three repetitions",
@@ -433,8 +435,7 @@
      "duration_s": 150,
      "narration": [
       "Fa'arapu: Rapid circular rolling of the female hips driven by subtle knee shifts while shoulders remain motionless.",
-      "Pāʻoti: Male scissor-like movement rapidly opening and closing bent knees while heels touch.",
-      "Drill: Fa'arapu drill: speed up circular hip roll to steady drum beat."
+      "Pāʻoti: Male scissor-like movement rapidly opening and closing bent knees while heels touch."
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo",
@@ -467,14 +468,10 @@
       "Do not bounce or tilt shoulders; avoid lifting heels off the floor; do not confuse with Hawaiian hula hand-dominant style."
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Perform hand gestures while seated upright, executing gentle side-to-side knee presses or small hip rolls. · For children: Statue game: execute rapid hip or knee shakes while drums play, freezing instantly when the woodblock stops."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Perform hand gestures while seated upright, executing gentle side-to-side knee presses or small hip rolls.",
-      "For children: Statue game: execute rapid hip or knee shakes while drums play, freezing instantly when the woodblock stops."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -487,7 +484,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 130 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -496,7 +493,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Execute gender technique at medium tempo..",
+      "You can now: the building the dance of Tamure (Tahitian dance).",
       "Louis 'Tāmūrē' Martin was the Pacific battalion veteran whose post-WWII song popularized the name tāmūrē.",
       "Next: Chapter 3."
      ],
@@ -511,16 +508,16 @@
   {
    "chapter": 3,
    "title": "Dancing it fully",
-   "goal": "Sustain high-speed movements while changing vertical levels.",
-   "level": "Advanced",
+   "goal": "the dancing it fully of Tamure (Tahitian dance)",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 3 — Dancing it fully. Today: Sustain high-speed movements while changing vertical levels..",
-      "Level: Advanced. Difficulty of the dance overall: advanced."
+      "Chapter 3 — Dancing it fully. Today: the dancing it fully of Tamure (Tahitian dance).",
+      "Level: advanced. Difficulty of the dance overall: advanced."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -552,9 +549,12 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 91 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
@@ -562,8 +562,7 @@
      "duration_s": 150,
      "narration": [
       "Step 1: Perform hand and arm gestures extending from shoulders to narrate story elements.",
-      "Step 2: Maintain hip or knee engine while lowering into a deep squat or circling around a partner.",
-      "Drill: Accelerating drum track endurance challenge."
+      "Step 2: Maintain hip or knee engine while lowering into a deep squat or circling around a partner."
      ],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); three repetitions",
@@ -579,8 +578,7 @@
      "duration_s": 150,
      "narration": [
       "Fa'arapu: Rapid circular rolling of the female hips driven by subtle knee shifts while shoulders remain motionless.",
-      "Pāʻoti: Male scissor-like movement rapidly opening and closing bent knees while heels touch.",
-      "Drill: Deep squat level changes while maintaining fa'arapu or pāʻoti."
+      "Pāʻoti: Male scissor-like movement rapidly opening and closing bent knees while heels touch."
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo",
@@ -613,14 +611,10 @@
       "Do not bounce or tilt shoulders; avoid lifting heels off the floor; do not confuse with Hawaiian hula hand-dominant style."
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Perform hand gestures while seated upright, executing gentle side-to-side knee presses or small hip rolls. · For children: Statue game: execute rapid hip or knee shakes while drums play, freezing instantly when the woodblock stops."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Perform hand gestures while seated upright, executing gentle side-to-side knee presses or small hip rolls.",
-      "For children: Statue game: execute rapid hip or knee shakes while drums play, freezing instantly when the woodblock stops."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -633,7 +627,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 130 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -642,7 +636,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Sustain high-speed movements while changing vertical levels..",
+      "You can now: the dancing it fully of Tamure (Tahitian dance).",
       "Tamure descends directly from historical Tahitian 'ori Tahiti and its banned ancestor, the 'upa'upa.",
       "You know the dance. Go and dance it with people."
      ],
@@ -659,7 +653,7 @@
   "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
   "rights_status": "not_assessed",
   "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
-  "tempo_bpm": 130,
+  "tempo_bpm": null,
   "meter": "4/4",
   "rhythm_pattern": "Rapid, accelerating woodblock percussive strikes over a steady bass pulse.",
   "instruments": [
@@ -676,7 +670,7 @@
   ],
   "sound_description": "Sharp, high-pitched wooden slit-drum tones (to'ere) striking rapid rhythmic patterns over the deep booming resonance of a pahu bass drum, steadily accelerating to extreme tempos.",
   "listen_before_composing": [],
-  "prompt": "Original instrumental composition in the musical world of Tamure (Tahitian dance) (French Polynesia). Meter 4/4. Tempo about 130 bpm. Rhythm pattern: Rapid, accelerating woodblock percussive strikes over a steady bass pulse.. Instruments: To'ere, Pahu. Vocal style: Shouted rhythmic calls or refrain chants; often pure instrumental percussion in 'ōte'a sections.. Form: Sectional percussion arrangements featuring alternating slow setups and extreme speed accelerations.. Mood: energetic, percussive, driving, relentless. It should sound like this: Sharp, high-pitched wooden slit-drum tones (to'ere) striking rapid rhythmic patterns over the deep booming resonance of a pahu bass drum, steadily accelerating to extreme tempos. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "prompt": "Original instrumental composition in the musical world of Tamure (Tahitian dance) (French Polynesia). Meter 4/4. Rhythm pattern: Rapid, accelerating woodblock percussive strikes over a steady bass pulse.. Instruments: To'ere, Pahu. Vocal style: Shouted rhythmic calls or refrain chants; often pure instrumental percussion in 'ōte'a sections.. Form: Sectional percussion arrangements featuring alternating slow setups and extreme speed accelerations.. Mood: energetic, percussive, driving, relentless. It should sound like this: Sharp, high-pitched wooden slit-drum tones (to'ere) striking rapid rhythmic patterns over the deep booming resonance of a pahu bass drum, steadily accelerating to extreme tempos. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
   "tracks": [
    {
     "id": "theme",
@@ -692,13 +686,13 @@
     "id": "lesson_slow",
     "use": "chapters: step practice",
     "length_s": 240,
-    "tempo_bpm": 91
+    "tempo_bpm": null
    },
    {
     "id": "lesson_full",
     "use": "chapters: dance it to the music",
     "length_s": 240,
-    "tempo_bpm": 130
+    "tempo_bpm": null
    }
   ],
   "rules": [
@@ -783,6 +777,7 @@
   "steps_as_taught": []
  },
  "gaps": [
+  "tempo (bpm)",
   "a verified recording to listen to",
   "licensed images (3 needed)"
  ],
@@ -795,6 +790,6 @@
  "claims_verified": 10,
  "claims": 10,
  "polished": false,
- "input_fingerprint": "a0287826266e39d8666f570c665bb395efc56e9261b4fe3f168a4f7744db1fa2",
+ "input_fingerprint": "65bac53c98abf62847d45f26f79a52f825b88f3d9ecb2de6ad7b8fb99a723919",
  "hero_checked": "pass"
 }

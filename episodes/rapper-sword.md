@@ -87,11 +87,11 @@ NARRATION: Sources: 5 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Understand the chain connection · 13 min
+## Chapter 1 · First steps — the first steps of Rapper Sword · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Understand the chain connection.
-NARRATION: Level: Beginner. Difficulty of the dance overall: advanced.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Rapper Sword.
+NARRATION: Level: beginner. Difficulty of the dance overall: advanced.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -112,7 +112,6 @@ NEEDS: meter
 NARRATION: Step 1: Percussive shuffle stepping
 NARRATION: Step 2: Chain weaving
 NARRATION: Footwork from the sources: Percussive shuffle derived from local clogging.
-NARRATION: Drill: Holding the sword handles
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -120,7 +119,6 @@ COUNTS: 5-6-7-8 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Formation of the star
-NARRATION: Drill: Maintaining the chain distance
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 5-6-7-8 · repetitions: 3
@@ -129,7 +127,6 @@ COUNTS: 5-6-7-8 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Basic shuffle step
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -149,7 +146,7 @@ ON SCREEN: Track: lesson_full at 140 bpm
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Understand the chain connection.
+NARRATION: You can now: the first steps of Rapper Sword.
 NARRATION: Historically used to earn money during strikes or winter lay-offs, the dance now serves as a competitive and community-building tradition.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts

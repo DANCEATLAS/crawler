@@ -94,11 +94,11 @@ NARRATION: Sources: 7 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the smooth walking step and line orientation · 13 min
+## Chapter 1 · First steps — the first steps of Contra Dance · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the smooth walking step and line orientation.
-NARRATION: Level: Orientation. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Contra Dance.
+NARRATION: Level: beginner. Difficulty of the dance overall: beginner.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -122,7 +122,6 @@ NEEDS: tempo
 NARRATION: Step 1: Smooth walking step placing ball of foot before heel in time with the music
 NARRATION: Step 2: Oral walk-through of the 64-beat sequence led by the caller without music
 NARRATION: Footwork from the sources: Smooth walking step where the ball of the foot touches down before the heel.
-NARRATION: Drill: Walk forward four counts placing the ball of the foot down before the heel
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -131,7 +130,6 @@ COUNTS: 1-2-3 · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Execute figures with partner and neighbor couple over eight 8-beat phrases
 NARRATION: Step 4: Progress one position up or down the set at the end of the 64-beat cycle to meet a new couple
-NARRATION: Drill: Walk forward four counts and back four counts in line to caller cadence
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-2-3 · repetitions: 3
@@ -140,7 +138,6 @@ COUNTS: 1-2-3 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Practice joining inside hands with a partner while moving smoothly
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -150,9 +147,7 @@ NARRATION: Avoid heavy heel-striking; avoid gripping partners or neighbors with 
 NARRATION: Teachers of this dance warn against: clashing with your partner during a do-si-do
 NARRATION: Teachers of this dance warn against: uncomfortable about going backwards while facing away from your partner
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform walking figures by tapping feet on the floor in 8-beat counts while performing hand-joins, stars, and arm turns with seated neighbors across a narrow aisle. · For children: A moving puzzle game called 'Meet Your Neighbor,' where pairs follow caller commands along marked floor tracks to greet a new pair every 64 counts.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform walking figures by tapping feet on the floor in 8-beat counts while performing hand-joins, stars, and arm turns with seated neighbors across a narrow aisle. · For children: A moving puzzle game called 'Meet Your Neighbor,' where pairs follow caller commands along marked floor tracks to greet a new pair every 64 counts. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3.
@@ -162,18 +157,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the smooth walking step and line orientation.
+NARRATION: You can now: the first steps of Contra Dance.
 NARRATION: Contra dances are community-wide social gatherings, typically lasting about three hours including an intermission.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Execute four-person figures in minor sets · 13 min
+## Chapter 2 · Building the dance — the building the dance of Contra Dance · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Execute four-person figures in minor sets.
-NARRATION: Level: Set Navigation. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Contra Dance.
+NARRATION: Level: intermediate. Difficulty of the dance overall: beginner.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -196,7 +191,6 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Smooth walking step placing ball of foot before heel in time with the music
 NARRATION: Step 2: Oral walk-through of the 64-beat sequence led by the caller without music
-NARRATION: Drill: Circle left four hands around for eight beats, then circle back
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -207,7 +201,6 @@ NARRATION: Step 3: Execute figures with partner and neighbor couple over eight 8
 NARRATION: Step 4: Progress one position up or down the set at the end of the 64-beat cycle to meet a new couple
 NARRATION: Walk-through: Caller-guided instructional rehearsal of figures without music before each dance.
 NARRATION: Progression: Couples shift one place up or down the set at the end of 64 beats to encounter a new pair.
-NARRATION: Drill: Right-hand star four dancers across for eight beats and reverse
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -217,7 +210,6 @@ COUNTS: 1-2-3 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Execute a walk-around swing with partner maintaining balanced connection
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -227,9 +219,7 @@ NARRATION: Avoid heavy heel-striking; avoid gripping partners or neighbors with 
 NARRATION: Teachers of this dance warn against: clashing with your partner during a do-si-do
 NARRATION: Teachers of this dance warn against: uncomfortable about going backwards while facing away from your partner
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform walking figures by tapping feet on the floor in 8-beat counts while performing hand-joins, stars, and arm turns with seated neighbors across a narrow aisle. · For children: A moving puzzle game called 'Meet Your Neighbor,' where pairs follow caller commands along marked floor tracks to greet a new pair every 64 counts.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform walking figures by tapping feet on the floor in 8-beat counts while performing hand-joins, stars, and arm turns with seated neighbors across a narrow aisle. · For children: A moving puzzle game called 'Meet Your Neighbor,' where pairs follow caller commands along marked floor tracks to greet a new pair every 64 counts. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3.
@@ -239,18 +229,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Execute four-person figures in minor sets.
+NARRATION: You can now: the building the dance of Contra Dance.
 NARRATION: Key historic and revival figures shaped American contra dancing.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Complete the full 64-beat cycle and transition to new neighbors · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Contra Dance · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Complete the full 64-beat cycle and transition to new neighbors.
-NARRATION: Level: Progression Flow. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Contra Dance.
+NARRATION: Level: advanced. Difficulty of the dance overall: beginner.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -273,7 +263,6 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Execute figures with partner and neighbor couple over eight 8-beat phrases
 NARRATION: Step 2: Progress one position up or down the set at the end of the 64-beat cycle to meet a new couple
-NARRATION: Drill: Combine four 8-beat figures in sequence without music
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -281,7 +270,6 @@ COUNTS: 1-2-3 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Becket formation: Couples stand side-by-side in line facing another couple directly across the set.
-NARRATION: Drill: Execute progression step shifting past neighboring couple on count 61-64
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -291,7 +279,6 @@ COUNTS: 1-2-3 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Dance full cycle to live fiddle music, resetting seamlessly with new neighbors
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -301,9 +288,7 @@ NARRATION: Avoid heavy heel-striking; avoid gripping partners or neighbors with 
 NARRATION: Teachers of this dance warn against: clashing with your partner during a do-si-do
 NARRATION: Teachers of this dance warn against: uncomfortable about going backwards while facing away from your partner
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform walking figures by tapping feet on the floor in 8-beat counts while performing hand-joins, stars, and arm turns with seated neighbors across a narrow aisle. · For children: A moving puzzle game called 'Meet Your Neighbor,' where pairs follow caller commands along marked floor tracks to greet a new pair every 64 counts.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform walking figures by tapping feet on the floor in 8-beat counts while performing hand-joins, stars, and arm turns with seated neighbors across a narrow aisle. · For children: A moving puzzle game called 'Meet Your Neighbor,' where pairs follow caller commands along marked floor tracks to greet a new pair every 64 counts. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3.
@@ -313,7 +298,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Complete the full 64-beat cycle and transition to new neighbors.
+NARRATION: You can now: the dancing it fully of Contra Dance.
 NARRATION: Contra dance descends from sixteenth-century English country dance and seventeenth-century French contredanses.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

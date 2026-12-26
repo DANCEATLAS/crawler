@@ -2,6 +2,8 @@
 
 *Status: withheld-chapters · built 2026-12-26 · judge 8.75 · 6/7 claims verified · narration assembled from the profile*
 
+**Gaps** (handed to the research queue): tempo (bpm)
+
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** none: the teaching of this dance is withheld
 **Say it:** Haitian dance, Dance of Haiti, Dans Ayisyen, Danse haïtienne
@@ -45,12 +47,13 @@ MUSIC: diegetic (the video's own sound), underscore under narration
 NARRATION: Haitian dance music features a mix of African-derived rhythms and European instrumentation.
 NARRATION: Méringue uses string instruments like guitar and banjo, saxophone, trap drums, and Congo drums.
 NARRATION: Listen for the drums (Rada, Petro, Congo), guitar, banjo, saxophone.
-NARRATION: The pulse is Mostly duple (2/4 or 4/4), with polyrhythmic layering in Vodou music at about 90 beats a minute.
+NARRATION: The pulse is Mostly duple (2/4 or 4/4), with polyrhythmic layering in Vodou music.
 NARRATION: A layered soundscape combining steady, syncopated drum rhythms with melodic string and horn instruments; vocals alternate between chant-like spiritual calls and lyrical melodies; mood shifts from calm and fluid in ritual dances to energetic and celebratory in social dances.
 ON SCREEN: Instrument names on screen as each is mentioned
 ON SCREEN: Listen later: Rara Festival Music — Various; Kompa Classics — Nemours Jean-Baptiste; Vodou Ritual Drumming — Traditional Haitian
 ON SCREEN: Waveform or rhythm-pattern graphic: Syncopated drum patterns with call-and-response vocals; Rada uses calm, steady beats; Petro uses aggressive, sharp rhythms
 MUSIC: the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original
+NEEDS: tempo
 
 ### 6. The costume and the setting (60 s) · `costume`
 NARRATION: Costumes vary by dance style and occasion.
@@ -92,9 +95,9 @@ MUSIC: theme (20 s)
 
 ## Music brief (original, copyright-free)
 
-Original instrumental composition in the musical world of Haitian dance (Haiti). Meter Mostly duple (2/4 or 4/4), with polyrhythmic layering in Vodou music. Tempo about 90 bpm. Rhythm pattern: Syncopated drum patterns with call-and-response vocals; Rada uses calm, steady beats; Petro uses aggressive, sharp rhythms. Instruments: drums (Rada, Petro, Congo), guitar, banjo, saxophone, trap drums, maracas, bamboo trumpets (vaksen), bells. Vocal style: Call-and-response singing, chants, and spiritual invocations in Vodou dances; melodic vocals in Méringue and Kompa. Form: Orchestral arrangements for Méringue; ensemble drumming and chanting for Vodou; band and electric instruments for Kompa. Mood: expressive, nostalgic, fiery, spiritual, celebratory, resistant. It should sound like this: A layered soundscape combining steady, syncopated drum rhythms with melodic string and horn instruments; vocals alternate between chant-like spiritual calls and lyrical melodies; mood shifts from calm and fluid in ritual dances to energetic and celebratory in social dances. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
+Original instrumental composition in the musical world of Haitian dance (Haiti). Meter Mostly duple (2/4 or 4/4), with polyrhythmic layering in Vodou music. Rhythm pattern: Syncopated drum patterns with call-and-response vocals; Rada uses calm, steady beats; Petro uses aggressive, sharp rhythms. Instruments: drums (Rada, Petro, Congo), guitar, banjo, saxophone, trap drums, maracas, bamboo trumpets (vaksen), bells. Vocal style: Call-and-response singing, chants, and spiritual invocations in Vodou dances; melodic vocals in Méringue and Kompa. Form: Orchestral arrangements for Méringue; ensemble drumming and chanting for Vodou; band and electric instruments for Kompa. Mood: expressive, nostalgic, fiery, spiritual, celebratory, resistant. It should sound like this: A layered soundscape combining steady, syncopated drum rhythms with melodic string and horn instruments; vocals alternate between chant-like spiritual calls and lyrical melodies; mood shifts from calm and fluid in ritual dances to energetic and celebratory in social dances. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
 
-Tracks: theme (cold open and closing, 30 s); underscore (narration bed, low dynamics, 180 s); lesson_slow (chapters: step practice, 240 s, 62 bpm); lesson_full (chapters: dance it to the music, 240 s, 90 bpm)
+Tracks: theme (cold open and closing, 30 s); underscore (narration bed, low dynamics, 180 s); lesson_slow (chapters: step practice, 240 s); lesson_full (chapters: dance it to the music, 240 s)
 
 Listen before composing (never copy): Rara Festival Music — Various; Kompa Classics — Nemours Jean-Baptiste; Vodou Ritual Drumming — Traditional Haitian; Boukman Eksperyans — Boukman Eksperyans; RAM — RAM; Ram. — Ram (2016)
 

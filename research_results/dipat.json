@@ -75,7 +75,7 @@
    "level_notes": "Focus on the 'heavy' feeling of the 9/8 rhythm rather than the speed of the steps."
   },
   "music_profile": {
-   "tempo_bpm": "70-90",
+   "tempo_bpm": "not described in sources",
    "meter": "9/8",
    "rhythm_pattern": "Short-Short-Short-Long",
    "instruments": [
@@ -148,39 +148,14 @@
     "The circle grows as younger generations join, showing the dance's living status.",
     "The music swells with the addition of the daouli drum."
    ],
-   "lesson_ladder": [
-    {
-     "level": "The Pulse",
-     "goal": "Internalize the 9/8 meter",
-     "drills": [
-      "Clap the 2-2-2-3 rhythm",
-      "Shift weight from side to side on the 'long' beat"
-     ]
-    },
-    {
-     "level": "The Step",
-     "goal": "Master the basic Dipat footwork",
-     "drills": [
-      "Practice the right-left-right sequence in isolation",
-      "Add the 'touch' step on the final beat"
-     ]
-    },
-    {
-     "level": "The Circle",
-     "goal": "Maintain formation and connection",
-     "drills": [
-      "Perform the steps while holding shoulders",
-      "Synchronize the group's breath with the lyra's phrases"
-     ]
-    }
-   ],
+   "lesson_ladder": [],
    "visual_motifs": [
     "The three strings of the Pontic lyra",
     "Interlocked hands at shoulder height",
     "Dust rising slowly from grounded steps",
     "The circular motion of the group against a mountain backdrop"
    ],
-   "instructor_persona": "A respectful cultural bearer who emphasizes the emotional weight and history of the steps over technical perfection.",
+   "instructor_persona": "",
    "music_cue": "A solo Pontic lyra introduction that transitions into a steady 9/8 beat with a daouli."
   },
   "connections": [
@@ -197,25 +172,7 @@
   ],
   "tradition_status": "living",
   "adaptations": {
-   "seniors": {
-    "seated_version": "Perform the 9/8 weight shifts using the upper body and arms while seated, mimicking the shoulder hold.",
-    "standing_version": "Reduce the step size and use a chair for balance if the shoulder hold is too strenuous.",
-    "tempo_and_range": "Slightly slower tempo; focus on the rhythmic pulse rather than travel.",
-    "counts": "1-2, 3-4, 5-6, 7-8-9",
-    "avoid": [
-     "Rapid weight changes",
-     "Long periods of standing without support"
-    ]
-   },
-   "children": {
-    "game_version": "The 'Follow the Lyra' game where children must stop exactly when the music stops.",
-    "duration_minutes": "3",
-    "counts": "Step-together-step-wait",
-    "avoid": [
-     "Complex historical explanations",
-     "Overly rigid posture"
-    ]
-   },
+   "withheld": "not written: nothing in the sources teaches it",
    "derived": true
   },
   "confidence": 0.8,
@@ -287,5 +244,10 @@
  "unesco_ref": null,
  "unesco_related": null,
  "coords": null,
- "llm_calls": 71
+ "llm_calls": 71,
+ "tempo_check": {
+  "on": "2026-12-26",
+  "stands_in_the_sources": false,
+  "was": "70-90"
+ }
 }

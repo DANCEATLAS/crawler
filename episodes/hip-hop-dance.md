@@ -91,10 +91,10 @@ NARRATION: Sources: 7 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Learn basic toprock and party dances · 13 min
+## Chapter 1 · First steps — the first steps of Hip-Hop Dance · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Learn basic toprock and party dances.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Hip-Hop Dance.
 NARRATION: Level: beginner. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
@@ -119,7 +119,6 @@ NEEDS: tempo, meter
 NARRATION: Step 1: Toprock standing footwork
 NARRATION: Step 2: Drop from standing to floor
 NARRATION: Footwork from the sources: Toprock standing steps, floor-oriented downrock footwork, gliding, and tiptoe balancing.
-NARRATION: Drill: Step-touch rhythms
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 2
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -128,7 +127,6 @@ COUNTS: 5-6-7-8 · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Basic floor downrock
 NARRATION: Step 4: Upper-body popping hit
-NARRATION: Drill: Basic toprock standing footwork
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 5-6-7-8 · repetitions: 3
@@ -137,7 +135,6 @@ COUNTS: 5-6-7-8 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Running Man social dance
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -146,9 +143,7 @@ MUSIC: lesson_slow then lesson_full
 NARRATION: Teachers of this dance warn against: moving too fast
 NARRATION: Teachers of this dance warn against: not isolating the rib cage
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Seated upper-body waving, tutting, and arm-locking patterns performed to a reduced tempo. · For children: A call-and-response cypher game where children take turns executing short character freezes or social party steps.
 MUSIC: silence
-OPTIONS: Seated or supported option: Seated upper-body waving, tutting, and arm-locking patterns performed to a reduced tempo. · For children: A call-and-response cypher game where children take turns executing short character freezes or social party steps. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 5-6-7-8.
@@ -158,17 +153,17 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Learn basic toprock and party dances.
+NARRATION: You can now: the first steps of Hip-Hop Dance.
 NARRATION: Hip-hop dance functions as entertainment, physical fitness, professional performance, and a lifestyle.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Execute basic downrock and freezes · 13 min
+## Chapter 2 · Building the dance — the building the dance of Hip-Hop Dance · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Execute basic downrock and freezes.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Hip-Hop Dance.
 NARRATION: Level: intermediate. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
@@ -191,7 +186,6 @@ NEEDS: tempo, meter
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Locking pause and point
-NARRATION: Drill: Drop from standing to floor
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 2
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -200,7 +194,6 @@ COUNTS: 5-6-7-8 · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Toprock: Footwork-oriented steps performed while standing up.
 NARRATION: Downrock: Footwork performed with both hands and feet on the floor.
-NARRATION: Drill: Basic 6-step footwork
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -210,7 +203,6 @@ COUNTS: 5-6-7-8 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Baby freeze pose
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -219,9 +211,7 @@ MUSIC: lesson_slow then lesson_full
 NARRATION: Teachers of this dance warn against: moving too fast
 NARRATION: Teachers of this dance warn against: not isolating the rib cage
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Seated upper-body waving, tutting, and arm-locking patterns performed to a reduced tempo. · For children: A call-and-response cypher game where children take turns executing short character freezes or social party steps.
 MUSIC: silence
-OPTIONS: Seated or supported option: Seated upper-body waving, tutting, and arm-locking patterns performed to a reduced tempo. · For children: A call-and-response cypher game where children take turns executing short character freezes or social party steps. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 5-6-7-8.
@@ -231,17 +221,17 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Execute basic downrock and freezes.
+NARRATION: You can now: the building the dance of Hip-Hop Dance.
 NARRATION: Key pioneers and figures include DJ Kool Herc, Afrika Bambaataa, Don 'Campbellock' Campbell, Samuel 'Boogaloo Sam' Solomon, Richard 'Crazy Legs' Colón, Toni Basil, Moncell Durden, Jeriel Bey, Ceasare 'Tight Eyez' Willis, and Jo'Artis 'Big Mijo' Ratti.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Master funk style hits and power moves · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Hip-Hop Dance · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Master funk style hits and power moves.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Hip-Hop Dance.
 NARRATION: Level: advanced. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
@@ -265,7 +255,6 @@ NEEDS: tempo, meter
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Upper-body popping hit
 NARRATION: Step 2: Locking pause and point
-NARRATION: Drill: Muscle contraction popping hits
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 2
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -275,7 +264,6 @@ COUNTS: 5-6-7-8 · repetitions: 3
 NARRATION: Freezes: Stylish poses done on your hands.
 NARRATION: Power moves: Complex and impressive acrobatic moves.
 NARRATION: The Lock: A sudden pause or freeze characteristic of locking.
-NARRATION: Drill: Locking points and pauses
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -285,7 +273,6 @@ COUNTS: 5-6-7-8 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Power move entry
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -294,9 +281,7 @@ MUSIC: lesson_slow then lesson_full
 NARRATION: Teachers of this dance warn against: moving too fast
 NARRATION: Teachers of this dance warn against: not isolating the rib cage
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Seated upper-body waving, tutting, and arm-locking patterns performed to a reduced tempo. · For children: A call-and-response cypher game where children take turns executing short character freezes or social party steps.
 MUSIC: silence
-OPTIONS: Seated or supported option: Seated upper-body waving, tutting, and arm-locking patterns performed to a reduced tempo. · For children: A call-and-response cypher game where children take turns executing short character freezes or social party steps. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 5-6-7-8.
@@ -306,7 +291,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master funk style hits and power moves.
+NARRATION: You can now: the dancing it fully of Hip-Hop Dance.
 NARRATION: Hip-hop dance descends from 1960s soul and funk dances, James Brown's performances, and street styles developed in New York and California, subsequently branching into global social dances, competitive breaking, and commercial studio choreography.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

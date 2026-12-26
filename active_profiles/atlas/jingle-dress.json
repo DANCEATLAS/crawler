@@ -1,33 +1,7 @@
 {
   "candidate_material": {
-    "adaptations": {
-      "derived": true,
-      "withheld": "sacred or restricted dance: no teaching adaptations"
-    },
-    "interaction_profile": {
-      "feedback_rules": [],
-      "learning_units": [],
-      "prerequisites": [],
-      "social_formats": []
-    },
-    "movement_profile": {
-      "arms_and_hands": "not described in sources",
-      "difficulty": "beginner",
-      "footwork": "Light, close to the ground. Traditional: no crossing, no backward, no full circles. Contemporary: allows crossing, turning, and backward movement.",
-      "formation_and_space": "Dancers move around the circle.",
-      "hips_and_torso": "not described in sources",
-      "levels_and_jumps": "not described in sources",
-      "partnering": "not described in sources",
-      "posture": "not described in sources",
-      "signature_moves": [
-        {
-          "description": "Light, grounded footwork without crossing feet or turning.",
-          "name": "Traditional Step"
-        }
-      ],
-      "tempo_feel": "Must keep time with the music.",
-      "what_to_avoid": "Traditional style: avoid crossing feet, turning full circles, and dancing backward."
-    },
+    "interaction_profile": {},
+    "movement_profile": {},
     "music_profile": {
       "instruments": [
         "Drum"
@@ -44,15 +18,10 @@
       "tempo_bpm": "not described in sources",
       "vocal_style": "not described in sources"
     },
-    "teaching": {
-      "basic_steps": [],
-      "formation": "Dancers move around the dance circle.",
-      "level_notes": "Traditional style is more grounded; contemporary style is more intricate.",
-      "rhythm": "Must keep time with the drum."
-    }
+    "teaching": {}
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "a8c62fd0cf52169cf9ec7c0a478fdc6003a032719cc5bf038caea6747dfb1016",
+  "fingerprint": "f64e43fc20a992bae8e94042222a3937f1211667e6513da4c8f698f497c80742",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -77,7 +46,10 @@
     "rights": [
       "Two musically reviewed choices with composition AND recording rights for intended uses"
     ],
-    "video": []
+    "video": [
+      "Timestamped movement and teaching evidence with observation limits",
+      "Compare independent teachers/variants; preserve unique methods"
+    ]
   },
   "id": "atlas:jingle-dress",
   "kind": "atlas",
@@ -114,16 +86,5 @@
     "https://archive.org/details/ERIC_ED451021"
   ],
   "state": "teaching_withheld",
-  "video_evidence": [
-    {
-      "file": "pedagogy/videos/HCU1W8uBLWQ.json",
-      "status": "candidate_unreviewed",
-      "url": "https://www.youtube.com/watch?v=HCU1W8uBLWQ"
-    },
-    {
-      "file": "pedagogy/videos/Tvb3S2RrqBo.json",
-      "status": "candidate_unreviewed",
-      "url": "https://www.youtube.com/watch?v=Tvb3S2RrqBo"
-    }
-  ]
+  "video_evidence": []
 }

@@ -2,7 +2,7 @@
 
 *Status: draft · built 2026-12-26 · judge 9.45 · 6/6 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): a verified recording to listen to; a hero video; licensed images (3 needed); licensed reference footage
+**Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; a hero video; licensed images (3 needed); licensed reference footage
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)
@@ -43,12 +43,13 @@ MUSIC: diegetic (the video's own sound), underscore under narration
 NARRATION: The dance is typically performed to the song 'Stin Apano Geitonia'.
 NARRATION: It follows the 7/8 rhythm characteristic of the Kalamatiano.
 NARRATION: Listen for the Clarinet, Violin, Lute, Santouri.
-NARRATION: The pulse is 7/8 at about 130 beats a minute.
+NARRATION: The pulse is 7/8.
 NARRATION: A bright, driving 7/8 rhythm led by a melodic clarinet, featuring the specific 'Stin Apano Geitonia' melody which dictates the step changes.
 ON SCREEN: Instrument names on screen as each is mentioned
 ON SCREEN: Listen later: Stin Apano Geitonia — Traditional
 ON SCREEN: Waveform or rhythm-pattern graphic: Long-short-short (3+2+2)
 MUSIC: the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original
+NEEDS: tempo
 
 ### 6. The costume and the setting (60 s) · `costume`
 NARRATION: Traditionally performed in the village squares of Messenia during local festivals, with dancers wearing regional Peloponnesian folk costumes.
@@ -86,11 +87,11 @@ NARRATION: Sources: 2 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the basic 7/8 Kalamatiano step · 13 min
+## Chapter 1 · First steps — the first steps of Monodiplos · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the basic 7/8 Kalamatiano step.
-NARRATION: Level: 1. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Monodiplos.
+NARRATION: Level: beginner. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -106,14 +107,14 @@ NARRATION: Count: count the 7/8 bar out loud, then in pairs of bars. The meter i
 NARRATION: Rhythm pattern: Long-short-short (3+2+2).
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 91 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Step forward with the right foot on the long beat (count 1-2-3)
 NARRATION: Step 2: Step forward with the left foot (count 4-5)
 NARRATION: Footwork from the sources: Alternating single steps and double steps backward within the 7/8 meter
-NARRATION: Drill: Walking to the 3+2+2 beat
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -122,7 +123,6 @@ COUNTS: count the 7/8 bar out loud, then in pairs of bars · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Step forward with the right foot (count 6-7)
 NARRATION: Step 4: Execute a single step variation as described in sources
-NARRATION: Drill: Basic 12-step Kalamatiano sequence
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: count the 7/8 bar out loud, then in pairs of bars · repetitions: 3
@@ -138,30 +138,28 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Losing the 7/8 count during the backward step transition
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the 7/8 rhythm with foot taps; tap right-left-right for the 'double' variation. · For children: The 'Echo' game: the leader does a single step, the children must 'echo' with a double step.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the 7/8 rhythm with foot taps; tap right-left-right for the 'double' variation. · For children: The 'Echo' game: the leader does a single step, the children must 'echo' with a double step. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: count the 7/8 bar out loud, then in pairs of bars.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 130 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the basic 7/8 Kalamatiano step.
+NARRATION: You can now: the first steps of Monodiplos.
 NARRATION: A social dance used for celebrations and community gatherings, emphasizing the rhythmic transition between single and double steps.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Introduce the single step variation · 13 min
+## Chapter 2 · Building the dance — the building the dance of Monodiplos · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Introduce the single step variation.
-NARRATION: Level: 2. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Monodiplos.
+NARRATION: Level: intermediate. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -177,12 +175,12 @@ NARRATION: Count: count the 7/8 bar out loud, then in pairs of bars. The meter i
 NARRATION: Rhythm pattern: Long-short-short (3+2+2).
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 91 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Execute a double step back variation as described in sources
-NARRATION: Drill: Isolating the single step on the spot
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -190,7 +188,6 @@ COUNTS: count the 7/8 bar out loud, then in pairs of bars · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Double step back: A variation where the dancer takes two steps backward instead of continuing the forward progression
-NARRATION: Drill: Integrating the single step into the circle movement
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -207,30 +204,28 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Losing the 7/8 count during the backward step transition
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the 7/8 rhythm with foot taps; tap right-left-right for the 'double' variation. · For children: The 'Echo' game: the leader does a single step, the children must 'echo' with a double step.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the 7/8 rhythm with foot taps; tap right-left-right for the 'double' variation. · For children: The 'Echo' game: the leader does a single step, the children must 'echo' with a double step. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: count the 7/8 bar out loud, then in pairs of bars.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Circular progression moving to the right
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 130 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Introduce the single step variation.
+NARRATION: You can now: the building the dance of Monodiplos.
 NARRATION: Evangelos Lambpropoulos is the primary researcher who documented the dance in 2009.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Execute the double step back · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Monodiplos · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Execute the double step back.
-NARRATION: Level: 3. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Monodiplos.
+NARRATION: Level: advanced. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -246,13 +241,13 @@ NARRATION: Count: count the 7/8 bar out loud, then in pairs of bars. The meter i
 NARRATION: Rhythm pattern: Long-short-short (3+2+2).
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 91 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Execute a single step variation as described in sources
 NARRATION: Step 2: Execute a double step back variation as described in sources
-NARRATION: Drill: Weight shifting for backward movement
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -260,7 +255,6 @@ COUNTS: count the 7/8 bar out loud, then in pairs of bars · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Double step back: A variation where the dancer takes two steps backward instead of continuing the forward progression
-NARRATION: Drill: Full Monodiplos sequence: single then double back
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -277,19 +271,17 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Losing the 7/8 count during the backward step transition
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the 7/8 rhythm with foot taps; tap right-left-right for the 'double' variation. · For children: The 'Echo' game: the leader does a single step, the children must 'echo' with a double step.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the 7/8 rhythm with foot taps; tap right-left-right for the 'double' variation. · For children: The 'Echo' game: the leader does a single step, the children must 'echo' with a double step. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: count the 7/8 bar out loud, then in pairs of bars.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Circular progression moving to the right
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 130 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Execute the double step back.
+NARRATION: You can now: the dancing it fully of Monodiplos.
 NARRATION: It is a subclass of Greek folk dance and a direct variant of the Kalamatiano/Syrtos family.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts
@@ -298,9 +290,9 @@ MUSIC: theme (10 s)
 
 ## Music brief (original, copyright-free)
 
-Original instrumental composition in the musical world of Monodiplos (Greece). Meter 7/8. Tempo about 130 bpm. Rhythm pattern: Long-short-short (3+2+2). Instruments: Clarinet, Violin, Lute, Santouri. Vocal style: Greek folk (Dimotiko). Form: Strophic with instrumental interludes. Mood: festive, rhythmic, communal. It should sound like this: A bright, driving 7/8 rhythm led by a melodic clarinet, featuring the specific 'Stin Apano Geitonia' melody which dictates the step changes. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
+Original instrumental composition in the musical world of Monodiplos (Greece). Meter 7/8. Rhythm pattern: Long-short-short (3+2+2). Instruments: Clarinet, Violin, Lute, Santouri. Vocal style: Greek folk (Dimotiko). Form: Strophic with instrumental interludes. Mood: festive, rhythmic, communal. It should sound like this: A bright, driving 7/8 rhythm led by a melodic clarinet, featuring the specific 'Stin Apano Geitonia' melody which dictates the step changes. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
 
-Tracks: theme (cold open and closing, 30 s); underscore (narration bed, low dynamics, 180 s); lesson_slow (chapters: step practice, 240 s, 91 bpm); lesson_full (chapters: dance it to the music, 240 s, 130 bpm)
+Tracks: theme (cold open and closing, 30 s); underscore (narration bed, low dynamics, 180 s); lesson_slow (chapters: step practice, 240 s); lesson_full (chapters: dance it to the music, 240 s)
 
 Listen before composing (never copy): Stin Apano Geitonia — Traditional
 

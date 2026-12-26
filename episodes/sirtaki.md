@@ -92,10 +92,10 @@ NARRATION: Sources: 6 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Learn the slow dragging-sliding steps in a line · 13 min
+## Chapter 1 · First steps — the first steps of Sirtaki · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Learn the slow dragging-sliding steps in a line.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Sirtaki.
 NARRATION: Level: beginner. Difficulty of the dance overall: beginner.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
@@ -119,7 +119,6 @@ NEEDS: tempo
 NARRATION: Step 1: Drag-sliding step to the side close to the ground
 NARRATION: Step 2: Slow syncopated weight shifts in 4/4 meter
 NARRATION: Footwork from the sources: dragging-sliding steps close to the ground, transitioning to hops and leaps in the fast part
-NARRATION: Drill: Shoulder hold formation
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -127,7 +126,6 @@ COUNTS: 1-2-3-4-5-6 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Transitioning into faster steps with hops and leaps
-NARRATION: Drill: Slow 4/4 weight shifts
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4-5-6 · repetitions: 3
@@ -136,7 +134,6 @@ COUNTS: 1-2-3-4-5-6 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Dragging footwork close to the ground
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -145,9 +142,7 @@ MUSIC: lesson_slow then lesson_full
 NARRATION: Teachers of this dance warn against: hunching over or slouching
 NARRATION: Teachers of this dance warn against: not keeping arms stretched and high
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Seated line-style upper body swaying and shoulder-touch simulation · For children: Group line-dance game following a leader's increasing speed
 MUSIC: silence
-OPTIONS: Seated or supported option: Seated line-style upper body swaying and shoulder-touch simulation · For children: Group line-dance game following a leader's increasing speed (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4-5-6.
@@ -157,17 +152,17 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Learn the slow dragging-sliding steps in a line.
+NARRATION: You can now: the first steps of Sirtaki.
 NARRATION: While initially a cinematic creation, Sirtaki has become a major cultural symbol of Greece, widely performed at celebrations, tourist venues, and large public gatherings.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Manage the tempo acceleration · 13 min
+## Chapter 2 · Building the dance — the building the dance of Sirtaki · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Manage the tempo acceleration.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Sirtaki.
 NARRATION: Level: intermediate. Difficulty of the dance overall: beginner.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
@@ -190,7 +185,6 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Drag-sliding step to the side close to the ground
 NARRATION: Step 2: Slow syncopated weight shifts in 4/4 meter
-NARRATION: Drill: Transitioning from slow to fast pacing
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -199,7 +193,6 @@ COUNTS: 1-2-3-4-5-6 · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Transitioning into faster steps with hops and leaps
 NARRATION: Dragging-sliding step: Foot dragged along the ground due to injury constraint during filming
-NARRATION: Drill: Adapting posture for solo or group
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -217,9 +210,7 @@ MUSIC: lesson_slow then lesson_full
 NARRATION: Teachers of this dance warn against: hunching over or slouching
 NARRATION: Teachers of this dance warn against: not keeping arms stretched and high
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Seated line-style upper body swaying and shoulder-touch simulation · For children: Group line-dance game following a leader's increasing speed
 MUSIC: silence
-OPTIONS: Seated or supported option: Seated line-style upper body swaying and shoulder-touch simulation · For children: Group line-dance game following a leader's increasing speed (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4-5-6.
@@ -229,17 +220,17 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Manage the tempo acceleration.
+NARRATION: You can now: the building the dance of Sirtaki.
 NARRATION: Key figures include actor Anthony Quinn, who improvised the signature dragging steps due to injury; composer Mikis Theodorakis, who created the iconic music; and choreographer Giorgos Provias, who staged the dance for the film Zorba the Greek.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Execute the fast 2/4 finale hops and leaps · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Sirtaki · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Execute the fast 2/4 finale hops and leaps.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Sirtaki.
 NARRATION: Level: advanced. Difficulty of the dance overall: beginner.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
@@ -262,7 +253,6 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Slow syncopated weight shifts in 4/4 meter
 NARRATION: Step 2: Transitioning into faster steps with hops and leaps
-NARRATION: Drill: Controlled jumping
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -270,7 +260,6 @@ COUNTS: 1-2-3-4-5-6 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Dragging-sliding step: Foot dragged along the ground due to injury constraint during filming
-NARRATION: Drill: Maintaining line cohesion during fast tempo
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -288,9 +277,7 @@ MUSIC: lesson_slow then lesson_full
 NARRATION: Teachers of this dance warn against: hunching over or slouching
 NARRATION: Teachers of this dance warn against: not keeping arms stretched and high
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Seated line-style upper body swaying and shoulder-touch simulation · For children: Group line-dance game following a leader's increasing speed
 MUSIC: silence
-OPTIONS: Seated or supported option: Seated line-style upper body swaying and shoulder-touch simulation · For children: Group line-dance game following a leader's increasing speed (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4-5-6.
@@ -300,7 +287,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Execute the fast 2/4 finale hops and leaps.
+NARRATION: You can now: the dancing it fully of Sirtaki.
 NARRATION: Derived from traditional Greek forms including hasapiko, syrtos, and pidikhtos, Sirtaki represents a 20th-century synthesis designed for the silver screen.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

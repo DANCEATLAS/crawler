@@ -93,11 +93,11 @@ NARRATION: Sources: 4 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Finding the Weight · 13 min
+## Chapter 1 · First steps — the first steps of Baladi · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Finding the Weight.
-NARRATION: Level: 1. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Baladi.
+NARRATION: Level: beginner. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -121,7 +121,6 @@ NEEDS: tempo
 NARRATION: Step 1: Establish a grounded stance with knees slightly soft and weight distributed through the whole foot
 NARRATION: Step 2: Execute internal hip drops and lifts while keeping the upper body relatively still
 NARRATION: Footwork from the sources: Minimal travel; steps are small and keep the dancer in place
-NARRATION: Drill: Standing with soft knees and feeling the weight in the heels
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -130,7 +129,6 @@ COUNTS: 1-2-3-4 with doom-doom tech doom tech · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Perform small, rhythmic steps that stay close to the center of gravity
 NARRATION: Step 4: Incorporate 'shimmies' (vibrations) of the hips while maintaining the heavy, relaxed feeling
-NARRATION: Drill: Slow hip sways while keeping the upper body completely still
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4 with doom-doom tech doom tech · repetitions: 3
@@ -139,7 +137,6 @@ COUNTS: 1-2-3-4 with doom-doom tech doom tech · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Basic 'Dum' accents with a downward hip drop
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -147,9 +144,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid excessive arm movements or 'light' balletic steps that break the grounded, earthy aesthetic
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform hip lifts and torso isolations while seated in a firm chair, focusing on the rhythmic 'Dum' and 'Tek' accents. · For children: A 'Statue' game where children must dance with 'heavy feet' to the music and freeze during the silent gaps in the taqsim.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform hip lifts and torso isolations while seated in a firm chair, focusing on the rhythmic 'Dum' and 'Tek' accents. · For children: A 'Statue' game where children must dance with 'heavy feet' to the music and freeze during the silent gaps in the taqsim. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4 with doom-doom tech doom tech.
@@ -159,18 +154,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Finding the Weight.
+NARRATION: You can now: the first steps of Baladi.
 NARRATION: Baladi is both a social folk dance and a performance art.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Rhythmic Response · 13 min
+## Chapter 2 · Building the dance — the building the dance of Baladi · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Rhythmic Response.
-NARRATION: Level: 2. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Baladi.
+NARRATION: Level: intermediate. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -192,7 +187,6 @@ NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Respond to the 'Dum' and 'Tek' beats of the Masmoudi Sogheir rhythm with sharp or fluid hip accents
-NARRATION: Drill: Walking the Masmoudi Sogheir rhythm in place
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -201,7 +195,6 @@ COUNTS: 1-2-3-4 with doom-doom tech doom tech · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Baladi Hip Drop: A heavy, downward accent of the hip that emphasizes the connection to the floor
 NARRATION: Tet: Quick, staccato movements performed to the fast off-beat accents of the final musical section
-NARRATION: Drill: Adding hip shimmies to the 'Tek' beats
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -211,7 +204,6 @@ COUNTS: 1-2-3-4 with doom-doom tech doom tech · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Simple call-and-response drills with a drummer
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -219,9 +211,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid excessive arm movements or 'light' balletic steps that break the grounded, earthy aesthetic
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform hip lifts and torso isolations while seated in a firm chair, focusing on the rhythmic 'Dum' and 'Tek' accents. · For children: A 'Statue' game where children must dance with 'heavy feet' to the music and freeze during the silent gaps in the taqsim.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform hip lifts and torso isolations while seated in a firm chair, focusing on the rhythmic 'Dum' and 'Tek' accents. · For children: A 'Statue' game where children must dance with 'heavy feet' to the music and freeze during the silent gaps in the taqsim. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4 with doom-doom tech doom tech.
@@ -231,18 +221,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Rhythmic Response.
+NARRATION: You can now: the building the dance of Baladi.
 NARRATION: Fifi Abdou is cited as a legendary 20th-century Egyptian belly dancer who epitomizes the Baladi style.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — The Taqsim Flow · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Baladi · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: The Taqsim Flow.
-NARRATION: Level: 3. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Baladi.
+NARRATION: Level: advanced. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -265,7 +255,6 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Incorporate 'shimmies' (vibrations) of the hips while maintaining the heavy, relaxed feeling
 NARRATION: Step 2: Respond to the 'Dum' and 'Tek' beats of the Masmoudi Sogheir rhythm with sharp or fluid hip accents
-NARRATION: Drill: Improvising fluid movements to a slow melodic solo
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -274,7 +263,6 @@ COUNTS: 1-2-3-4 with doom-doom tech doom tech · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Baladi Hip Drop: A heavy, downward accent of the hip that emphasizes the connection to the floor
 NARRATION: Tet: Quick, staccato movements performed to the fast off-beat accents of the final musical section
-NARRATION: Drill: Transitioning from fluid to staccato as the tempo increases
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -284,7 +272,6 @@ COUNTS: 1-2-3-4 with doom-doom tech doom tech · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Executing the fast 'tet' accents on the off-beat
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -292,9 +279,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid excessive arm movements or 'light' balletic steps that break the grounded, earthy aesthetic
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform hip lifts and torso isolations while seated in a firm chair, focusing on the rhythmic 'Dum' and 'Tek' accents. · For children: A 'Statue' game where children must dance with 'heavy feet' to the music and freeze during the silent gaps in the taqsim.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform hip lifts and torso isolations while seated in a firm chair, focusing on the rhythmic 'Dum' and 'Tek' accents. · For children: A 'Statue' game where children must dance with 'heavy feet' to the music and freeze during the silent gaps in the taqsim. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4 with doom-doom tech doom tech.
@@ -304,7 +289,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: The Taqsim Flow.
+NARRATION: You can now: the dancing it fully of Baladi.
 NARRATION: Baladi is a subclass of Egyptian music and a folk form of belly dance (Raqs Sharqi).
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

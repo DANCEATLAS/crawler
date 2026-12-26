@@ -80,11 +80,11 @@ NARRATION: Sources: 2 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Establish continuous hand connection · 13 min
+## Chapter 1 · First steps — the first steps of Hand dancing · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Establish continuous hand connection.
-NARRATION: Level: Beginner. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Hand dancing.
+NARRATION: Level: beginner. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -105,14 +105,12 @@ NEEDS: tempo, meter
 NARRATION: Step 1: Gliding footwork pattern across the floor
 NARRATION: Step 2: Continuous hand-to-hand connection with partner
 NARRATION: Footwork from the sources: Gliding footwork across the floor
-NARRATION: Drill: Maintain light, steady hand-to-hand contact while stationary
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 5-6-7-8 / and-1-and-2 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Drill: Practice smooth weight transfers without dropping hand contact
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 5-6-7-8 / and-1-and-2 · repetitions: 3
@@ -130,9 +128,7 @@ MUSIC: lesson_slow then lesson_full
 NARRATION: Breaking continuous hand connection with the partner.
 NARRATION: Teachers of this dance warn against: using only numbers makes you appear as if you are marching
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform hand-to-hand communication exercises and rhythmic arm connection with a partner while seated. · For children: Partner mirror game focusing on continuous hand contact and smooth sliding foot movements.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform hand-to-hand communication exercises and rhythmic arm connection with a partner while seated. · For children: Partner mirror game focusing on continuous hand contact and smooth sliding foot movements. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 5-6-7-8 / and-1-and-2.
@@ -142,18 +138,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Establish continuous hand connection.
+NARRATION: You can now: the first steps of Hand dancing.
 NARRATION: Practised as both a social and competitive dance, hand dancing represents local cultural heritage in Washington, D.C. It is featured in civic events, annual regional competitions such as the TRI-State Connection's September contest, and community social dances.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Integrate gliding footwork · 13 min
+## Chapter 2 · Building the dance — the building the dance of Hand dancing · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Integrate gliding footwork.
-NARRATION: Level: Intermediate. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Hand dancing.
+NARRATION: Level: intermediate. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -173,7 +169,6 @@ NEEDS: tempo, meter
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Gliding footwork pattern across the floor
 NARRATION: Step 2: Continuous hand-to-hand connection with partner
-NARRATION: Drill: Execute smooth glides across the floor in partner alignment
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -181,7 +176,6 @@ COUNTS: 5-6-7-8 / and-1-and-2 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Gliding footwork: Smooth movement across the floor characteristic of D.C. hand dancing.
-NARRATION: Drill: Maintain hand communication while traversing space
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -199,9 +193,7 @@ MUSIC: lesson_slow then lesson_full
 NARRATION: Breaking continuous hand connection with the partner.
 NARRATION: Teachers of this dance warn against: using only numbers makes you appear as if you are marching
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform hand-to-hand communication exercises and rhythmic arm connection with a partner while seated. · For children: Partner mirror game focusing on continuous hand contact and smooth sliding foot movements.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform hand-to-hand communication exercises and rhythmic arm connection with a partner while seated. · For children: Partner mirror game focusing on continuous hand contact and smooth sliding foot movements. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 5-6-7-8 / and-1-and-2.
@@ -211,7 +203,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Integrate gliding footwork.
+NARRATION: You can now: the building the dance of Hand dancing.
 NARRATION: Key figures documented in relation to hand dancing include author Kim L. Frazier, who wrote D.C. Hand Dance: Capitol City Swing (2000); dancers Markus Smith and Deonna Ball, who showcased the style on television in 2008; and District of Columbia Mayor Vincent Gray, featured for his participation in 2011.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
@@ -266,9 +258,7 @@ MUSIC: lesson_slow then lesson_full
 NARRATION: Breaking continuous hand connection with the partner.
 NARRATION: Teachers of this dance warn against: using only numbers makes you appear as if you are marching
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform hand-to-hand communication exercises and rhythmic arm connection with a partner while seated. · For children: Partner mirror game focusing on continuous hand contact and smooth sliding foot movements.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform hand-to-hand communication exercises and rhythmic arm connection with a partner while seated. · For children: Partner mirror game focusing on continuous hand contact and smooth sliding foot movements. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 5-6-7-8 / and-1-and-2.

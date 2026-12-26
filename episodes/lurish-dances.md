@@ -2,7 +2,7 @@
 
 *Status: draft · built 2026-12-26 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): a verified recording to listen to; a hero video; licensed images (3 needed); licensed reference footage; notable figures
+**Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; a hero video; licensed images (3 needed); licensed reference footage; notable figures
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)
@@ -46,12 +46,13 @@ MUSIC: diegetic (the video's own sound), underscore under narration
 NARRATION: Lurish dance relies heavily on traditional wind and percussion instruments, such as the karnâ horn, drums, strike instruments, and fiddles (often referred to as tochmal music).
 NARRATION: The drum and horn accompaniment regulates the progressive speed of Čupi dances, accelerating from the slow tempo of Sangin-Samâ into the rapid beat of Dopâ.
 NARRATION: Listen for the karnâ, sorna, drum, fiddle.
-NARRATION: The pulse is 4/4 or 2/4 at about 105 beats a minute.
+NARRATION: The pulse is 4/4 or 2/4.
 NARRATION: A driving combination of resonant outdoor horn calls (karnâ), melodic fiddle lines, and heavy drum strikes that steadily build in speed to propel circle dancers.
 ON SCREEN: Instrument names on screen as each is mentioned
 ON SCREEN: Verified recording — MISSING
 ON SCREEN: Waveform or rhythm-pattern graphic: Slow steady pulse accelerating into rapid driving drum strikes.
 MUSIC: the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original
+NEEDS: tempo
 
 ### 6. The costume and the setting (60 s) · `costume`
 NARRATION: Performers wear brightly colored folk garments.
@@ -91,11 +92,11 @@ NARRATION: Sources: 6 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the Sangin-Samâ footwork pattern. · 13 min
+## Chapter 1 · First steps — the first steps of Lurish dances · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the Sangin-Samâ footwork pattern..
-NARRATION: Level: Beginner. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Lurish dances.
+NARRATION: Level: beginner. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -111,14 +112,14 @@ NARRATION: Count: 1-2-3-4 then 5-6-7-8 (eight counts, two bars). The meter is 4/
 NARRATION: Rhythm pattern: Slow steady pulse accelerating into rapid driving drum strikes..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 73 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Cross the right foot over the left foot.
 NARRATION: Step 2: Take two steps forward.
 NARRATION: Footwork from the sources: Right foot crosses left, two steps forward, left toe touch to side, stepping forward right-left-right with knee flexion.
-NARRATION: Drill: Practice right-across-left cross steps in place.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -127,7 +128,6 @@ COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Touch the tip of the left toe to the ground.
 NARRATION: Step 4: Bring the left foot beside the right foot.
-NARRATION: Drill: Add two steps forward and the left toe touch.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
@@ -136,7 +136,6 @@ COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Hold arms bent at elbow with pinky finger engagement.
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -144,30 +143,28 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid breaking the locked hand-holding line in Čupi; in Čubâzi, strikes must never target above the knee.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the arm bends and hand/scarf waving movements while seated in a chair, executing simplified forward toe taps. · For children: Play a leader-follower game led by a designated 'Sarčupi' who changes scarf movement patterns on drum cues.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the arm bends and hand/scarf waving movements while seated in a chair, executing simplified forward toe taps. · For children: Play a leader-follower game led by a designated 'Sarčupi' who changes scarf movement patterns on drum cues. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 105 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the Sangin-Samâ footwork pattern..
+NARRATION: You can now: the first steps of Lurish dances.
 NARRATION: Dances are performed for life-cycle events, seasonal work, and ritual commemorations.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Execute tempo transitions from Sepâ to Dopâ. · 13 min
+## Chapter 2 · Building the dance — the building the dance of Lurish dances · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Execute tempo transitions from Sepâ to Dopâ..
-NARRATION: Level: Intermediate. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Lurish dances.
+NARRATION: Level: intermediate. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -183,12 +180,12 @@ NARRATION: Count: 1-2-3-4 then 5-6-7-8 (eight counts, two bars). The meter is 4/
 NARRATION: Rhythm pattern: Slow steady pulse accelerating into rapid driving drum strikes..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 73 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Transition into three forward steps starting with the right foot (Sepâ phase).
-NARRATION: Drill: Three-step acceleration forward starting right foot.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -197,7 +194,6 @@ COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Sangin-Samâ step: Cross right foot over left, step forward twice, touch left toe to ground, and align feet.
 NARRATION: Sepâ step: Three forward steps starting on the right foot followed by knee flexion.
-NARRATION: Drill: Knee flex synchronization with a partner.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -207,7 +203,6 @@ COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Waving scarves rhythmically in both hands.
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -215,29 +210,27 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid breaking the locked hand-holding line in Čupi; in Čubâzi, strikes must never target above the knee.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the arm bends and hand/scarf waving movements while seated in a chair, executing simplified forward toe taps. · For children: Play a leader-follower game led by a designated 'Sarčupi' who changes scarf movement patterns on drum cues.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the arm bends and hand/scarf waving movements while seated in a chair, executing simplified forward toe taps. · For children: Play a leader-follower game led by a designated 'Sarčupi' who changes scarf movement patterns on drum cues. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).
 NARRATION: Full tempo, the whole sequence, twice. Formation: Circular chain lead by a Sarčupi, moving counter-clockwise or in place; or paired central dueling space.
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 105 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Execute tempo transitions from Sepâ to Dopâ..
+NARRATION: You can now: the building the dance of Lurish dances.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Perform the Čubâzi defense leap. · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Lurish dances · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Perform the Čubâzi defense leap..
-NARRATION: Level: Advanced. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Lurish dances.
+NARRATION: Level: advanced. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -253,13 +246,13 @@ NARRATION: Count: 1-2-3-4 then 5-6-7-8 (eight counts, two bars). The meter is 4/
 NARRATION: Rhythm pattern: Slow steady pulse accelerating into rapid driving drum strikes..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 73 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Bring the left foot beside the right foot.
 NARRATION: Step 2: Transition into three forward steps starting with the right foot (Sepâ phase).
-NARRATION: Drill: Timed vertical leaps to dodge low horizontal stick sweeps.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -267,7 +260,6 @@ COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Čubâzi leap: High vertical jump performed by a defender to dodge a stick strike aimed below the knees.
-NARRATION: Drill: Maintaining stance and balance upon landing.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -284,19 +276,17 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid breaking the locked hand-holding line in Čupi; in Čubâzi, strikes must never target above the knee.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the arm bends and hand/scarf waving movements while seated in a chair, executing simplified forward toe taps. · For children: Play a leader-follower game led by a designated 'Sarčupi' who changes scarf movement patterns on drum cues.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the arm bends and hand/scarf waving movements while seated in a chair, executing simplified forward toe taps. · For children: Play a leader-follower game led by a designated 'Sarčupi' who changes scarf movement patterns on drum cues. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).
 NARRATION: Full tempo, the whole sequence, twice. Formation: Circular chain lead by a Sarčupi, moving counter-clockwise or in place; or paired central dueling space.
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 105 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Perform the Čubâzi defense leap..
+NARRATION: You can now: the dancing it fully of Lurish dances.
 NARRATION: Lurish dances represent an unbroken tradition passed down through generations across Lur-inhabited regions, with iconographic roots traceable to first-millennium BC Luristan bronzes and prehistoric Iranian plateau petroglyphs.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts
@@ -305,9 +295,9 @@ MUSIC: theme (10 s)
 
 ## Music brief (original, copyright-free)
 
-Original instrumental composition in the musical world of Lurish dances (Iran). Meter 4/4 or 2/4. Tempo about 105 bpm. Rhythm pattern: Slow steady pulse accelerating into rapid driving drum strikes.. Instruments: karnâ, sorna, drum, fiddle. Vocal style: Audience cheering, screaming, and whistling accompanying instrumental music.. Form: Sectional acceleration continuum transitioning from Sangin-Samâ to Sepâ, Dopâ, and returning to Sangin-Samâ.. Mood: festive, vibrant, energetic, heroic. It should sound like this: A driving combination of resonant outdoor horn calls (karnâ), melodic fiddle lines, and heavy drum strikes that steadily build in speed to propel circle dancers. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
+Original instrumental composition in the musical world of Lurish dances (Iran). Meter 4/4 or 2/4. Rhythm pattern: Slow steady pulse accelerating into rapid driving drum strikes.. Instruments: karnâ, sorna, drum, fiddle. Vocal style: Audience cheering, screaming, and whistling accompanying instrumental music.. Form: Sectional acceleration continuum transitioning from Sangin-Samâ to Sepâ, Dopâ, and returning to Sangin-Samâ.. Mood: festive, vibrant, energetic, heroic. It should sound like this: A driving combination of resonant outdoor horn calls (karnâ), melodic fiddle lines, and heavy drum strikes that steadily build in speed to propel circle dancers. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
 
-Tracks: theme (cold open and closing, 30 s); underscore (narration bed, low dynamics, 180 s); lesson_slow (chapters: step practice, 240 s, 73 bpm); lesson_full (chapters: dance it to the music, 240 s, 105 bpm)
+Tracks: theme (cold open and closing, 30 s); underscore (narration bed, low dynamics, 180 s); lesson_slow (chapters: step practice, 240 s); lesson_full (chapters: dance it to the music, 240 s)
 
 Rules: Original composition only — no sampling, no melody of any existing recording, no lyrics from any song. Traditional public-domain tunes may be used only when the profile names them and a public-domain source is on file; otherwise compose new material in the idiom. Keep the proportions true: the meter, the tempo range and the instrument roles the sources describe. Label every generated track with the tool, the date and this brief, so provenance is always clear.
 

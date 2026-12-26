@@ -260,19 +260,13 @@
   "sacred_note": "While it has deep religious roots in Hindu temples and the Bhakti movement, it is currently performed as a classical stage art accessible to all.",
   "unesco": false,
   "teaching": {
-   "basic_steps": [
-    "Uttaptti: Standing straight with feet in a 'V' shape, heels together, arms horizontal and bent at the elbow.",
-    "Tatkar: Basic rhythmic footwork striking the floor with the flat of the foot.",
-    "Thàth: Slow, graceful movements of the wrists, neck, and eyebrows to begin the pure dance.",
-    "Chakkar: Rapid spins performed on the heel of the foot.",
-    "Sam: The final beat of a composition where the dancer arrives at a static, statuesque pose."
-   ],
+   "basic_steps": [],
    "rhythm": "Based on the 'tala' (rhythmic cycle), typically starting in Vilambit (slow) and progressing to Drut (fast).",
    "formation": "Primarily a solo dance, though modern choreographies include group formations.",
-   "level_notes": "Beginners focus on 'tatkar' (footwork) for several minutes to build leg strength and clarity of sound from the bells."
+   "level_notes": ""
   },
   "music_profile": {
-   "tempo_bpm": "60–240",
+   "tempo_bpm": "not described in sources",
    "meter": "Various talas (e.g., Teental of 16 beats)",
    "rhythm_pattern": "Complex subdivisions including triplets and quintuplets against a steady cycle.",
    "instruments": [
@@ -358,42 +352,14 @@
     "A sequence of 27 rapid chakkars ending in a perfect 'sam' pose.",
     "The dancer recites 'bols' (padhant) before translating the sounds into movement."
    ],
-   "lesson_ladder": [
-    {
-     "level": "Beginner",
-     "goal": "Mastering the basic Tatkar",
-     "drills": [
-      "Standing in Uttaptti posture",
-      "Striking the flat foot to the 4-beat cycle (Ta-Thei-Thei-Tat)",
-      "Coordinating neck movements with foot strikes"
-     ]
-    },
-    {
-     "level": "Intermediate",
-     "goal": "Introduction to Chakkars",
-     "drills": [
-      "Heel-based pivot drills",
-      "Single spin ending on the 'sam'",
-      "Hand-eye coordination during the turn"
-     ]
-    },
-    {
-     "level": "Advanced",
-     "goal": "Complex Abhinaya and Speed",
-     "drills": [
-      "Expressing a Thumri through facial gestures only",
-      "Executing a 'chakkarwala tukra' (multiple spins)",
-      "Jugalbandi (rhythmic dialogue) with the tabla"
-     ]
-    }
-   ],
+   "lesson_ladder": [],
    "visual_motifs": [
     "The blur of a flared skirt during a spin",
     "Close-up of eyes and eyebrows moving in sync with music",
     "Dust rising from the floor during intense footwork",
     "The intricate knotting of the ghungroo strings"
    ],
-   "instructor_persona": "A disciplined Guru who emphasizes both the mathematical precision of the feet and the soulful storytelling of the eyes.",
+   "instructor_persona": "",
    "music_cue": "A solo sarangi melody that suddenly breaks into a high-speed tabla 'teental' cycle."
   },
   "connections": [
@@ -410,27 +376,7 @@
   ],
   "tradition_status": "living",
   "adaptations": {
-   "seniors": {
-    "seated_version": "Focus on 'Abhinaya' (facial expressions) and 'Mudras' (hand gestures) while seated, performing the storytelling aspect of the dance.",
-    "standing_version": "Slow-tempo 'Thàth' movements focusing on wrist and neck grace without rapid spins.",
-    "tempo_and_range": "Maintain Vilambit lay (slow tempo); limit foot strikes to gentle taps.",
-    "counts": "Simple 4-beat or 8-beat cycles.",
-    "avoid": [
-     "Chakkars (spins)",
-     "Rapid tatkar",
-     "Strenuous jumps"
-    ]
-   },
-   "children": {
-    "game_version": "A 'Statue' game where children perform spins and must freeze perfectly on the 'Sam' beat.",
-    "duration_minutes": "15",
-    "counts": "Onomatopoeic bols (e.g., 'Dig-dig-thei') to make rhythm fun.",
-    "avoid": [
-     "Heavy ghungroo (use fewer bells)",
-     "Complex Persian poetry",
-     "Long periods of static posture"
-    ]
-   },
+   "withheld": "not written: nothing in the sources teaches it",
    "derived": true
   },
   "confidence": 1.0,
@@ -613,5 +559,10 @@
  "unesco_ref": null,
  "unesco_related": null,
  "coords": null,
- "llm_calls": 70
+ "llm_calls": 70,
+ "tempo_check": {
+  "on": "2026-12-26",
+  "stands_in_the_sources": false,
+  "was": "60–240"
+ }
 }

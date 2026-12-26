@@ -88,11 +88,11 @@ NARRATION: Sources: 6 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the basic paseíllo and partner positioning · 13 min
+## Chapter 1 · First steps — the first steps of Sevillanas · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the basic paseíllo and partner positioning.
-NARRATION: Level: Level 1: Beginner. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Sevillanas.
+NARRATION: Level: beginner. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -115,14 +115,12 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: paseíllo
 NARRATION: Footwork from the sources: zapateado and paseíllo steps synchronized to a six-count cycle
-NARRATION: Drill: Facing mirror footwork
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 5
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4-5 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Drill: Three-beat hand clapping
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4-5 · repetitions: 3
@@ -132,16 +130,13 @@ NEEDS: teaching steps
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Basic arm positioning (braceo)
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 ON SCREEN: Correction withheld until evidence is available
-ON SCREEN: Options card: Seated or supported option: Seated arm and castanet drills maintaining the three-beat pulse without footwork. · For children: A mirroring game where children mimic partner movements and freeze dramatically on the bien parado.
 MUSIC: silence
-OPTIONS: Seated or supported option: Seated arm and castanet drills maintaining the three-beat pulse without footwork. · For children: A mirroring game where children mimic partner movements and freeze dramatically on the bien parado. (options are derived teaching suggestions, not facts from the sources)
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
@@ -152,7 +147,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the basic paseíllo and partner positioning.
+NARRATION: You can now: the first steps of Sevillanas.
 NARRATION: Sevillanas are performed primarily during celebratory festivals and religious pilgrimages, most notably the Feria de Abril in Seville and the Romería del Rocío in Huelva.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
@@ -207,9 +202,7 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 ON SCREEN: Correction withheld until evidence is available
-ON SCREEN: Options card: Seated or supported option: Seated arm and castanet drills maintaining the three-beat pulse without footwork. · For children: A mirroring game where children mimic partner movements and freeze dramatically on the bien parado.
 MUSIC: silence
-OPTIONS: Seated or supported option: Seated arm and castanet drills maintaining the three-beat pulse without footwork. · For children: A mirroring game where children mimic partner movements and freeze dramatically on the bien parado. (options are derived teaching suggestions, not facts from the sources)
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
@@ -275,9 +268,7 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 ON SCREEN: Correction withheld until evidence is available
-ON SCREEN: Options card: Seated or supported option: Seated arm and castanet drills maintaining the three-beat pulse without footwork. · For children: A mirroring game where children mimic partner movements and freeze dramatically on the bien parado.
 MUSIC: silence
-OPTIONS: Seated or supported option: Seated arm and castanet drills maintaining the three-beat pulse without footwork. · For children: A mirroring game where children mimic partner movements and freeze dramatically on the bien parado. (options are derived teaching suggestions, not facts from the sources)
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`

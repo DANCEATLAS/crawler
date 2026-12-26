@@ -2,7 +2,7 @@
  "slug": "gloving",
  "name": "Gloving",
  "pack_version": "e2",
- "built_at": "2026-12-26T03:48:17Z",
+ "built_at": "2026-12-26T07:57:20Z",
  "researched_at": "2026-11-23T22:29:20Z",
  "qc_score": 9.25,
  "status": "draft",
@@ -123,7 +123,7 @@
      "Gloving is performed to electronic dance music.",
      "The primary 'instruments' are specialized gloves equipped with LED microlights.",
      "Listen for the Synthesizers, Drum machines, Digital samplers.",
-     "The pulse is 4/4 at about 135 beats a minute.",
+     "The pulse is 4/4.",
      "The sound is characterized by the synthesized textures and heavy basslines of EDM. The dance responds to the 'drop'—a moment of high intensity—and the intricate percussive elements of the track."
     ],
     "on_screen": [
@@ -131,7 +131,10 @@
      "Verified recording — MISSING",
      "Waveform or rhythm-pattern graphic: Steady four-on-the-floor beats with syncopated electronic textures."
     ],
-    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original"
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "tempo"
+    ]
    },
    {
     "code": "costume",
@@ -217,16 +220,16 @@
   {
    "chapter": 1,
    "title": "First steps",
-   "goal": "Master the basic finger roll.",
-   "level": "The Wave",
+   "goal": "the first steps of Gloving",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 1 — First steps. Today: Master the basic finger roll..",
-      "Level: The Wave. Difficulty of the dance overall: intermediate."
+      "Chapter 1 — First steps. Today: the first steps of Gloving.",
+      "Level: beginner. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -258,9 +261,12 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 94 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
@@ -269,8 +275,7 @@
      "narration": [
       "Step 1: Finger rolls: Sequentially curling and uncurling fingers to create a wave effect.",
       "Step 2: Liquid paths: Moving the hands in fluid, interconnected lines.",
-      "Footwork from the sources: Minimal; the dancer typically remains stationary.",
-      "Drill: Sequential finger curling (pinky to thumb)."
+      "Footwork from the sources: Minimal; the dancer typically remains stationary."
      ],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); three repetitions",
@@ -286,8 +291,7 @@
      "duration_s": 150,
      "narration": [
       "Step 3: Tutting boxes: Creating 90-degree angles with fingers and wrists.",
-      "Step 4: Strobe hits: Timing a sharp movement or 'pop' with a musical beat or light flash.",
-      "Drill: Reverse finger curling (thumb to pinky)."
+      "Step 4: Strobe hits: Timing a sharp movement or 'pop' with a musical beat or light flash."
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo"
@@ -303,8 +307,7 @@
      "narration": [
       "Step A, then Step B, without stopping. Slow first.",
       "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: Connecting rolls between both hands."
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
      ],
      "on_screen": [
       "Split screen: front view / back view",
@@ -323,14 +326,10 @@
       "Teachers of this dance warn against: rushing the finger rolls before building muscle memory"
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: The dance is naturally performed seated, making it highly accessible. · For children: Follow-the-leader light patterns using colorful finger lights."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: The dance is naturally performed seated, making it highly accessible.",
-      "For children: Follow-the-leader light patterns using colorful finger lights."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -343,7 +342,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 135 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -352,7 +351,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Master the basic finger roll..",
+      "You can now: the first steps of Gloving.",
       "Originally a form of rave entertainment, gloving has evolved into a competitive hobby and a digital subculture.",
       "Next: Chapter 2."
      ],
@@ -367,16 +366,16 @@
   {
    "chapter": 2,
    "title": "Building the dance",
-   "goal": "Introduction to finger-tutting.",
-   "level": "The Grid",
+   "goal": "the building the dance of Gloving",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 2 — Building the dance. Today: Introduction to finger-tutting..",
-      "Level: The Grid. Difficulty of the dance overall: intermediate."
+      "Chapter 2 — Building the dance. Today: the building the dance of Gloving.",
+      "Level: intermediate. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -408,9 +407,12 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 94 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
@@ -418,8 +420,7 @@
      "duration_s": 150,
      "narration": [
       "Step 1: Finger rolls: Sequentially curling and uncurling fingers to create a wave effect.",
-      "Step 2: Liquid paths: Moving the hands in fluid, interconnected lines.",
-      "Drill: Creating a four-finger square."
+      "Step 2: Liquid paths: Moving the hands in fluid, interconnected lines."
      ],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); three repetitions",
@@ -437,8 +438,7 @@
       "Step 3: Tutting boxes: Creating 90-degree angles with fingers and wrists.",
       "Step 4: Strobe hits: Timing a sharp movement or 'pop' with a musical beat or light flash.",
       "Finger-tutting: Creating geometric shapes and right angles using the fingers.",
-      "Liquiding: Fluid, wave-like movements of the hands and arms.",
-      "Drill: Shifting the square across the horizontal axis."
+      "Liquiding: Fluid, wave-like movements of the hands and arms."
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo",
@@ -455,8 +455,7 @@
      "narration": [
       "Step A, then Step B, without stopping. Slow first.",
       "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: 90-degree wrist pivots."
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
      ],
      "on_screen": [
       "Split screen: front view / back view",
@@ -475,14 +474,10 @@
       "Teachers of this dance warn against: rushing the finger rolls before building muscle memory"
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: The dance is naturally performed seated, making it highly accessible. · For children: Follow-the-leader light patterns using colorful finger lights."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: The dance is naturally performed seated, making it highly accessible.",
-      "For children: Follow-the-leader light patterns using colorful finger lights."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -495,7 +490,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 135 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -504,7 +499,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Introduction to finger-tutting..",
+      "You can now: the building the dance of Gloving.",
       "The California-based company EmazingLights is a central entity in the gloving world, having appeared on Shark Tank and becoming a major manufacturer of the equipment.",
       "Next: Chapter 3."
      ],
@@ -519,16 +514,16 @@
   {
    "chapter": 3,
    "title": "Dancing it fully",
-   "goal": "Combining liquid and tutting.",
-   "level": "The Flow",
+   "goal": "the dancing it fully of Gloving",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 3 — Dancing it fully. Today: Combining liquid and tutting..",
-      "Level: The Flow. Difficulty of the dance overall: intermediate."
+      "Chapter 3 — Dancing it fully. Today: the dancing it fully of Gloving.",
+      "Level: advanced. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -560,9 +555,12 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 94 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
@@ -570,8 +568,7 @@
      "duration_s": 150,
      "narration": [
       "Step 1: Tutting boxes: Creating 90-degree angles with fingers and wrists.",
-      "Step 2: Strobe hits: Timing a sharp movement or 'pop' with a musical beat or light flash.",
-      "Drill: Transitioning from a fluid wave into a static tut."
+      "Step 2: Strobe hits: Timing a sharp movement or 'pop' with a musical beat or light flash."
      ],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); three repetitions",
@@ -587,8 +584,7 @@
      "duration_s": 150,
      "narration": [
       "Finger-tutting: Creating geometric shapes and right angles using the fingers.",
-      "Liquiding: Fluid, wave-like movements of the hands and arms.",
-      "Drill: Syncing movements to a 128 BPM metronome."
+      "Liquiding: Fluid, wave-like movements of the hands and arms."
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo",
@@ -605,8 +601,7 @@
      "narration": [
       "Step A, then Step B, without stopping. Slow first.",
       "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: Layering light patterns (strobing vs. solid)."
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
      ],
      "on_screen": [
       "Split screen: front view / back view",
@@ -625,14 +620,10 @@
       "Teachers of this dance warn against: rushing the finger rolls before building muscle memory"
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: The dance is naturally performed seated, making it highly accessible. · For children: Follow-the-leader light patterns using colorful finger lights."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: The dance is naturally performed seated, making it highly accessible.",
-      "For children: Follow-the-leader light patterns using colorful finger lights."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -645,7 +636,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 135 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -654,7 +645,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Combining liquid and tutting..",
+      "You can now: the dancing it fully of Gloving.",
       "Gloving is a subclass of modern dance and is influenced by hip-hop styles including liquiding, finger-tutting, and popping.",
       "You know the dance. Go and dance it with people."
      ],
@@ -671,7 +662,7 @@
   "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
   "rights_status": "not_assessed",
   "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
-  "tempo_bpm": 135,
+  "tempo_bpm": null,
   "meter": "4/4",
   "rhythm_pattern": "Steady four-on-the-floor beats with syncopated electronic textures.",
   "instruments": [
@@ -689,7 +680,7 @@
   ],
   "sound_description": "The sound is characterized by the synthesized textures and heavy basslines of EDM. The dance responds to the 'drop'—a moment of high intensity—and the intricate percussive elements of the track.",
   "listen_before_composing": [],
-  "prompt": "Original instrumental composition in the musical world of Gloving (United States). Meter 4/4. Tempo about 135 bpm. Rhythm pattern: Steady four-on-the-floor beats with syncopated electronic textures.. Instruments: Synthesizers, Drum machines, Digital samplers. Vocal style: Often instrumental or featuring processed vocal loops.. Form: Electronic dance music structures (intro, build-up, drop, breakdown).. Mood: Energetic, Atmospheric, Rhythmic, Electronic. It should sound like this: The sound is characterized by the synthesized textures and heavy basslines of EDM. The dance responds to the 'drop'—a moment of high intensity—and the intricate percussive elements of the track. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "prompt": "Original instrumental composition in the musical world of Gloving (United States). Meter 4/4. Rhythm pattern: Steady four-on-the-floor beats with syncopated electronic textures.. Instruments: Synthesizers, Drum machines, Digital samplers. Vocal style: Often instrumental or featuring processed vocal loops.. Form: Electronic dance music structures (intro, build-up, drop, breakdown).. Mood: Energetic, Atmospheric, Rhythmic, Electronic. It should sound like this: The sound is characterized by the synthesized textures and heavy basslines of EDM. The dance responds to the 'drop'—a moment of high intensity—and the intricate percussive elements of the track. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
   "tracks": [
    {
     "id": "theme",
@@ -705,13 +696,13 @@
     "id": "lesson_slow",
     "use": "chapters: step practice",
     "length_s": 240,
-    "tempo_bpm": 94
+    "tempo_bpm": null
    },
    {
     "id": "lesson_full",
     "use": "chapters: dance it to the music",
     "length_s": 240,
-    "tempo_bpm": 135
+    "tempo_bpm": null
    }
   ],
   "rules": [
@@ -892,6 +883,7 @@
   ]
  },
  "gaps": [
+  "tempo (bpm)",
   "a verified recording to listen to",
   "licensed images (3 needed)"
  ],
@@ -902,6 +894,6 @@
  "claims_verified": 7,
  "claims": 7,
  "polished": false,
- "input_fingerprint": "c97323cbb19bfffe9fc54082815fd863e9d8c5987c0575d2252876cba5eeea9b",
+ "input_fingerprint": "dfc5a7a27d8aa0ddef00a25f6819871c787ff7e1c73c3cd0422781b3a9c44bd7",
  "hero_checked": "pass"
 }

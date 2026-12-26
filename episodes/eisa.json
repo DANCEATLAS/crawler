@@ -2,7 +2,7 @@
  "slug": "eisa",
  "name": "Eisa",
  "pack_version": "e2",
- "built_at": "2026-12-26T03:48:17Z",
+ "built_at": "2026-12-26T07:57:19Z",
  "researched_at": "2026-12-10T01:12:42Z",
  "qc_score": 9.5,
  "status": "withheld-chapters",
@@ -125,7 +125,7 @@
      "The primary accompaniment is the sanshin (a three-stringed lute) and three types of drums: the large ōdaiko barrel drum, the medium shimedaiko, and the small hand-held paarankuu.",
      "Performers also use yotsutake (bamboo castanets) and small hand gongs.",
      "Listen for the Sanshin, Ōdaiko, Shimedaiko, Paarankuu.",
-     "The pulse is 4/4 at about 110 beats a minute.",
+     "The pulse is 4/4.",
      "A driving percussive core of multiple drum sizes layered with the bright, percussive pluck of the sanshin and collective vocal chanting."
     ],
     "on_screen": [
@@ -133,7 +133,10 @@
      "Listen later: Mirukumunari — Hidekatsu",
      "Waveform or rhythm-pattern graphic: Strong downbeats punctuated by rapid drum rolls and syncopated sanshin melodies"
     ],
-    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original"
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "tempo"
+    ]
    },
    {
     "code": "costume",
@@ -212,7 +215,7 @@
   "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
   "rights_status": "not_assessed",
   "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
-  "tempo_bpm": 110,
+  "tempo_bpm": null,
   "meter": "4/4",
   "rhythm_pattern": "Strong downbeats punctuated by rapid drum rolls and syncopated sanshin melodies",
   "instruments": [
@@ -235,7 +238,7 @@
   "listen_before_composing": [
    "Mirukumunari — Hidekatsu"
   ],
-  "prompt": "Original instrumental composition in the musical world of Eisa (Japan). Meter 4/4. Tempo about 110 bpm. Rhythm pattern: Strong downbeats punctuated by rapid drum rolls and syncopated sanshin melodies. Instruments: Sanshin, Ōdaiko, Shimedaiko, Paarankuu, Yotsutake, Hand gongs. Vocal style: Chanted nembutsu or folk singing with rhythmic exclamations (kakegoe). Form: Strophic songs often beginning with traditional chants and transitioning into faster folk or pop melodies. Mood: percussive, energetic, ancestral, celebratory. It should sound like this: A driving percussive core of multiple drum sizes layered with the bright, percussive pluck of the sanshin and collective vocal chanting. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "prompt": "Original instrumental composition in the musical world of Eisa (Japan). Meter 4/4. Rhythm pattern: Strong downbeats punctuated by rapid drum rolls and syncopated sanshin melodies. Instruments: Sanshin, Ōdaiko, Shimedaiko, Paarankuu, Yotsutake, Hand gongs. Vocal style: Chanted nembutsu or folk singing with rhythmic exclamations (kakegoe). Form: Strophic songs often beginning with traditional chants and transitioning into faster folk or pop melodies. Mood: percussive, energetic, ancestral, celebratory. It should sound like this: A driving percussive core of multiple drum sizes layered with the bright, percussive pluck of the sanshin and collective vocal chanting. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
   "tracks": [
    {
     "id": "theme",
@@ -251,13 +254,13 @@
     "id": "lesson_slow",
     "use": "chapters: step practice",
     "length_s": 240,
-    "tempo_bpm": 77
+    "tempo_bpm": null
    },
    {
     "id": "lesson_full",
     "use": "chapters: dance it to the music",
     "length_s": 240,
-    "tempo_bpm": 110
+    "tempo_bpm": null
    }
   ],
   "rules": [
@@ -374,6 +377,7 @@
  },
  "teaching_formula": null,
  "gaps": [
+  "tempo (bpm)",
   "a verified recording to listen to",
   "the hero video's vision check"
  ],
@@ -385,6 +389,6 @@
  "claims_verified": 6,
  "claims": 7,
  "polished": false,
- "input_fingerprint": "2f7cfca1a2c01728eabc59bd4c105122fa5b114216a4646ff6da9ab6d0655c4a",
+ "input_fingerprint": "057acb0c3d64266e9c5de324e2182477315dac5930e289ebb4c0b486968951bd",
  "hero_checked": null
 }

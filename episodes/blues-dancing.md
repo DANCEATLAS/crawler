@@ -89,10 +89,10 @@ NARRATION: Sources: 3 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the grounded posture and basic one-two step · 13 min
+## Chapter 1 · First steps — the first steps of Blues dancing · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the grounded posture and basic one-two step.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Blues dancing.
 NARRATION: Level: beginner. Difficulty of the dance overall: beginner.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
@@ -116,7 +116,6 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NARRATION: Step 1: Simple one-step or two-step
 NARRATION: Step 2: Slow dragging
 NARRATION: Footwork from the sources: Simple one-step or two-step, varying levels of proficiency and styles of footwork, dancing on a dime (not moving far from the spot).
-NARRATION: Drill: Hold weight on balls of feet with bent knees
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 8
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -125,7 +124,6 @@ COUNTS: 1-and-2-and-3-and-4 · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Snake Hips
 NARRATION: Step 4: Fish Tail
-NARRATION: Drill: Practice simple one-step or two-step
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-and-2-and-3-and-4 · repetitions: 3
@@ -134,7 +132,6 @@ COUNTS: 1-and-2-and-3-and-4 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Connect with partner in a relaxed embrace
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -143,9 +140,7 @@ MUSIC: lesson_slow then lesson_full
 NARRATION: A loss of coolness and control places one squarely outside the tradition; in the Savoy Ballroom, laszive movements and enge Haltung (close posture) were not tolerated.
 NARRATION: Teachers of this dance warn against: doing the drum hit too hard and hurting your knees
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform upper body weight shifts and torso isolations while seated in a stable chair. · For children: A rhythm-matching game where children step to a slow 4/4 beat while maintaining personal space.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform upper body weight shifts and torso isolations while seated in a stable chair. · For children: A rhythm-matching game where children step to a slow 4/4 beat while maintaining personal space. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-and-2-and-3-and-4.
@@ -155,17 +150,17 @@ ON SCREEN: Track: lesson_full at 80 bpm
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the grounded posture and basic one-two step.
+NARRATION: You can now: the first steps of Blues dancing.
 NARRATION: Originally tied to spiritual and religious expressions among enslaved Africans, the dances shifted after Reconstruction to express secular pleasure, affection, and sexuality between partners in close physical contact.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Incorporate torso articulation and basic moves · 13 min
+## Chapter 2 · Building the dance — the building the dance of Blues dancing · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Incorporate torso articulation and basic moves.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Blues dancing.
 NARRATION: Level: intermediate. Difficulty of the dance overall: beginner.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
@@ -188,7 +183,6 @@ MUSIC: lesson_slow (clicks only until the step lands)
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Simple one-step or two-step
 NARRATION: Step 2: Slow dragging
-NARRATION: Drill: Isolate chest and pelvis to different rhythms
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 8
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -199,7 +193,6 @@ NARRATION: Step 3: Snake Hips
 NARRATION: Step 4: Fish Tail
 NARRATION: Fish Tail: Movement of the buttocks forms a variety of figure eights.
 NARRATION: Snake Hips: Knees are moved forward and back one by one while keeping feet together, resulting in hip rotation.
-NARRATION: Drill: Practice Snake Hips with feet together
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -209,7 +202,6 @@ COUNTS: 1-and-2-and-3-and-4 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Maintain tension through pushing and pulling
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -218,9 +210,7 @@ MUSIC: lesson_slow then lesson_full
 NARRATION: A loss of coolness and control places one squarely outside the tradition; in the Savoy Ballroom, laszive movements and enge Haltung (close posture) were not tolerated.
 NARRATION: Teachers of this dance warn against: doing the drum hit too hard and hurting your knees
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform upper body weight shifts and torso isolations while seated in a stable chair. · For children: A rhythm-matching game where children step to a slow 4/4 beat while maintaining personal space.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform upper body weight shifts and torso isolations while seated in a stable chair. · For children: A rhythm-matching game where children step to a slow 4/4 beat while maintaining personal space. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-and-2-and-3-and-4.
@@ -230,17 +220,17 @@ ON SCREEN: Track: lesson_full at 80 bpm
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Incorporate torso articulation and basic moves.
+NARRATION: You can now: the building the dance of Blues dancing.
 NARRATION: Key figures include W. C. Handy, Mura Dehn (documentarian of 'The Spirit Moves'), Albert Murray (essayist who coined 'blues-idiom dance'), Sugar Sullivan, Snowden, Earl Snakehips Tucker, and Ken 'Snakehips' Johnson.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Execute close-contact stylistic variations and improvisation · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Blues dancing · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Execute close-contact stylistic variations and improvisation.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Blues dancing.
 NARRATION: Level: advanced. Difficulty of the dance overall: beginner.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
@@ -263,7 +253,6 @@ MUSIC: lesson_slow (clicks only until the step lands)
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Snake Hips
 NARRATION: Step 2: Fish Tail
-NARRATION: Drill: Perform the Fish Tail figure-eight hip movements
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 8
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -271,7 +260,6 @@ COUNTS: 1-and-2-and-3-and-4 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Slow Drag: A slow, close-contact partner dance style.
-NARRATION: Drill: Dance 'on a dime' with minimal spatial travel
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -281,7 +269,6 @@ COUNTS: 1-and-2-and-3-and-4 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Improvise to the rhythm section of a live band
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -290,9 +277,7 @@ MUSIC: lesson_slow then lesson_full
 NARRATION: A loss of coolness and control places one squarely outside the tradition; in the Savoy Ballroom, laszive movements and enge Haltung (close posture) were not tolerated.
 NARRATION: Teachers of this dance warn against: doing the drum hit too hard and hurting your knees
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform upper body weight shifts and torso isolations while seated in a stable chair. · For children: A rhythm-matching game where children step to a slow 4/4 beat while maintaining personal space.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform upper body weight shifts and torso isolations while seated in a stable chair. · For children: A rhythm-matching game where children step to a slow 4/4 beat while maintaining personal space. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-and-2-and-3-and-4.
@@ -302,7 +287,7 @@ ON SCREEN: Track: lesson_full at 80 bpm
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Execute close-contact stylistic variations and improvisation.
+NARRATION: You can now: the dancing it fully of Blues dancing.
 NARRATION: Rooted in sub-Saharan African dance traditions and influenced by European-British immigration, blues dancing shares a lineage with jazz dances, influencing and being influenced by the Lindy Hop and Charleston.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

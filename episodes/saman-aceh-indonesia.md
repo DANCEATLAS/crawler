@@ -93,11 +93,11 @@ NARRATION: Sources: 6 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master basic seated body percussion · 13 min
+## Chapter 1 · First steps — the first steps of Saman Dance · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master basic seated body percussion.
-NARRATION: Level: Beginner. Difficulty of the dance overall: advanced.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Saman Dance.
+NARRATION: Level: beginner. Difficulty of the dance overall: advanced.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -121,7 +121,6 @@ NEEDS: tempo
 NARRATION: Step 1: Sit in a tight single row kneeling on heels in seiza position
 NARRATION: Step 2: Clap hands together in front of torso to establish rhythm
 NARRATION: Footwork from the sources: Static seated posture on heels or knees; foot movement is stationary
-NARRATION: Drill: Practice kneeling seiza posture comfortably
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -130,7 +129,6 @@ COUNTS: 1-2-3-4-5-6-7-8-9-10 / 1-2-3-4-5-6-7-8 · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Alternately slap chest and thighs with open palms
 NARRATION: Step 4: Strike the floor in front of knees with palms
-NARRATION: Drill: Learn basic clap-chest-thigh slap pattern at slow tempo
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4-5-6-7-8-9-10 / 1-2-3-4-5-6-7-8 · repetitions: 3
@@ -139,7 +137,6 @@ COUNTS: 1-2-3-4-5-6-7-8-9-10 / 1-2-3-4-5-6-7-8 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Practice snapping fingers in rhythm while maintaining posture
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -150,9 +147,7 @@ NARRATION: Teachers of this dance warn against: using fingers instead of the pal
 NARRATION: Teachers of this dance warn against: crossing arms incorrectly
 NARRATION: Teachers of this dance warn against: mirroring the wrong arm position
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform hand claps, chest slaps, and upper body sways while seated upright in a standard chair. · For children: Follow-the-leader seated rhythm game where children copy chest slaps and claps in unison.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform hand claps, chest slaps, and upper body sways while seated upright in a standard chair. · For children: Follow-the-leader seated rhythm game where children copy chest slaps and claps in unison. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4-5-6-7-8-9-10 / 1-2-3-4-5-6-7-8.
@@ -162,18 +157,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master basic seated body percussion.
+NARRATION: You can now: the first steps of Saman Dance.
 NARRATION: The Saman dance is traditionally staged to mark major national holidays, religious celebrations, and official gatherings.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Coordinate torso swaying with body beats · 13 min
+## Chapter 2 · Building the dance — the building the dance of Saman Dance · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Coordinate torso swaying with body beats.
-NARRATION: Level: Intermediate. Difficulty of the dance overall: advanced.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Saman Dance.
+NARRATION: Level: intermediate. Difficulty of the dance overall: advanced.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -195,7 +190,6 @@ NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Snap fingers while swaying torso and head in sync with neighboring dancers
-NARRATION: Drill: Combine torso swaying left-to-right with chest slaps
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -204,7 +198,6 @@ COUNTS: 1-2-3-4-5-6-7-8-9-10 / 1-2-3-4-5-6-7-8 · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Body Percussion Wave: Alternating chest slaps, hand claps, and thigh slaps executed across the line
 NARRATION: Torso Sway: Synchronized side-to-side and forward tilting of the upper body while seated
-NARRATION: Drill: Practice alternating percussive strikes with a partner
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -214,7 +207,6 @@ COUNTS: 1-2-3-4-5-6-7-8-9-10 / 1-2-3-4-5-6-7-8 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Follow accelerating tempo cues from a lead caller
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -225,9 +217,7 @@ NARRATION: Teachers of this dance warn against: using fingers instead of the pal
 NARRATION: Teachers of this dance warn against: crossing arms incorrectly
 NARRATION: Teachers of this dance warn against: mirroring the wrong arm position
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform hand claps, chest slaps, and upper body sways while seated upright in a standard chair. · For children: Follow-the-leader seated rhythm game where children copy chest slaps and claps in unison.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform hand claps, chest slaps, and upper body sways while seated upright in a standard chair. · For children: Follow-the-leader seated rhythm game where children copy chest slaps and claps in unison. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4-5-6-7-8-9-10 / 1-2-3-4-5-6-7-8.
@@ -237,18 +227,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Coordinate torso swaying with body beats.
+NARRATION: You can now: the building the dance of Saman Dance.
 NARRATION: The historical origin of the dance is tied to Sheikh Saman (Syekh Saman), the Gayo Islamic cleric who structured the dance for religious outreach.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Execute full-speed line unison · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Saman Dance · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Execute full-speed line unison.
-NARRATION: Level: Advanced. Difficulty of the dance overall: advanced.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Saman Dance.
+NARRATION: Level: advanced. Difficulty of the dance overall: advanced.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -271,7 +261,6 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Strike the floor in front of knees with palms
 NARRATION: Step 2: Snap fingers while swaying torso and head in sync with neighboring dancers
-NARRATION: Drill: Perform fast alternating wave patterns in a tight line
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -280,7 +269,6 @@ COUNTS: 1-2-3-4-5-6-7-8-9-10 / 1-2-3-4-5-6-7-8 · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Body Percussion Wave: Alternating chest slaps, hand claps, and thigh slaps executed across the line
 NARRATION: Torso Sway: Synchronized side-to-side and forward tilting of the upper body while seated
-NARRATION: Drill: Sing along to lead verses while maintaining full percussive speed
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -290,7 +278,6 @@ COUNTS: 1-2-3-4-5-6-7-8-9-10 / 1-2-3-4-5-6-7-8 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Execute abrupt structural stops precisely together
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -301,9 +288,7 @@ NARRATION: Teachers of this dance warn against: using fingers instead of the pal
 NARRATION: Teachers of this dance warn against: crossing arms incorrectly
 NARRATION: Teachers of this dance warn against: mirroring the wrong arm position
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform hand claps, chest slaps, and upper body sways while seated upright in a standard chair. · For children: Follow-the-leader seated rhythm game where children copy chest slaps and claps in unison.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform hand claps, chest slaps, and upper body sways while seated upright in a standard chair. · For children: Follow-the-leader seated rhythm game where children copy chest slaps and claps in unison. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4-5-6-7-8-9-10 / 1-2-3-4-5-6-7-8.
@@ -313,7 +298,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Execute full-speed line unison.
+NARRATION: You can now: the dancing it fully of Saman Dance.
 NARRATION: Rooted in traditional Gayo village customs and historical Islamic instruction, the dance has evolved from an exclusively male ritual performance into a widely practiced Indonesian cultural icon taught in educational institutions and showcased international cultural venues.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

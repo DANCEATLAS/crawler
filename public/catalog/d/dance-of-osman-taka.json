@@ -231,38 +231,11 @@
     "Discussion on the dance's role in modern Epirus and Albania.",
     "Final performance montage."
    ],
-   "lesson_ladder": [
-    {
-     "level": "Beginner",
-     "goal": "Master the slow-quick-quick rhythm.",
-     "drills": [
-      "Rhythmic walking",
-      "Step timing practice"
-     ]
-    },
-    {
-     "level": "Intermediate",
-     "goal": "Learn the row formation and hand-holding.",
-     "drills": [
-      "Group alignment",
-      "Elbow positioning"
-     ]
-    },
-    {
-     "level": "Advanced",
-     "goal": "Understand the bridge formation mechanics.",
-     "drills": [
-      "Core stability exercises",
-      "Safe weight distribution"
-     ]
-    }
-   ],
    "visual_motifs": [
     "Historical portraits of 19th-century Albanian fighters",
     "Close-ups of the bridge formation",
     "Wide shots of the row dance in traditional settings"
    ],
-   "instructor_persona": "A knowledgeable folk dance historian or a traditional Cham dance practitioner.",
    "music_cue": "Traditional clarinet-led folk melody in 2/4 time."
   },
   "connections": [
@@ -280,40 +253,21 @@
   "movie_ready": true,
   "schema": 5,
   "tradition_status": "living",
-  "adaptations": {
-   "seniors": {
-    "seated_version": "Perform the arm and upper body movements while seated, focusing on the 90-degree elbow bend and rhythmic hand gestures.",
-    "standing_version": "Perform the row dance steps without the bridge formation, focusing on the slow-quick-quick rhythm with support.",
-    "tempo_and_range": "Reduced tempo and limited range of motion for the legs.",
-    "counts": "Simplified 1-2-3 counts.",
-    "avoid": [
-     "bridge formation",
-     "jumps",
-     "rapid turns"
-    ]
-   },
-   "children": {
-    "game_version": "A game where children hold hands in a line and practice the slow-quick-quick rhythm while moving in a circle.",
-    "duration_minutes": "3",
-    "counts": "Simplified 1-2-3 counts.",
-    "avoid": [
-     "bridge formation",
-     "weight-bearing on others"
-    ]
-   },
-   "derived": true
-  },
   "researched_at": "2026-11-17T18:58:44Z",
   "qc_score": 10.0
  },
  "readiness": {
   "standard": "AR-2",
-  "have": 13,
+  "have": 12,
   "of": 15,
   "missing": [
    {
     "key": "footwork_counts",
     "label": "the steps with their counts"
+   },
+   {
+    "key": "lesson_plan",
+    "label": "ordered basic steps or a lesson ladder"
    },
    {
     "key": "study_video",
@@ -396,6 +350,6 @@
   "polished": false,
   "file": "episodes/dance-of-osman-taka.json"
  },
- "fingerprint": "450a801a4aa0b9c8",
- "updated": "2026-12-22"
+ "fingerprint": "3ca60501f6303400",
+ "updated": "2026-12-26"
 }

@@ -92,11 +92,11 @@ NARRATION: Sources: 6 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the rhythmic hand-clap and the basic bihunok step. · 13 min
+## Chapter 1 · First steps — the first steps of Kozachok · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the rhythmic hand-clap and the basic bihunok step..
-NARRATION: Level: The Signal. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Kozachok.
+NARRATION: Level: beginner. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -120,7 +120,6 @@ NEEDS: tempo
 NARRATION: Step 1: Bihunok (running step)
 NARRATION: Step 2: Dorizhka (pathway step)
 NARRATION: Footwork from the sources: Includes bihunok (running), dorizhka, and the male-specific prysiadka (squatting kicks).
-NARRATION: Drill: Clapping on the '1' of a 2/4 beat
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -129,7 +128,6 @@ COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Vykhyliasnyk
 NARRATION: Step 4: Virovochka (braiding step)
-NARRATION: Drill: Walking in a line to an accelerating metronome
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
@@ -138,7 +136,6 @@ COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: The basic bihunok (running step) in place
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -146,9 +143,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid losing synchronization with the increasing tempo; men should avoid improper form during prysiadka to prevent knee strain.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the hand-clapping signals and upper-body 'virovochka' arm movements while seated. · For children: A 'follow the leader' game where children must mimic the leader's claps and steps.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the hand-clapping signals and upper-body 'virovochka' arm movements while seated. · For children: A 'follow the leader' game where children must mimic the leader's claps and steps. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).
@@ -158,18 +153,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the rhythmic hand-clap and the basic bihunok step..
+NARRATION: You can now: the first steps of Kozachok.
 NARRATION: The dance serves as a jovial courtship ritual.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Practice the imitative partnership dynamic. · 13 min
+## Chapter 2 · Building the dance — the building the dance of Kozachok · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Practice the imitative partnership dynamic..
-NARRATION: Level: The Mirror. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Kozachok.
+NARRATION: Level: intermediate. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -191,7 +186,6 @@ NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Prysiadka (squat-thrusts for men)
-NARRATION: Drill: Follow-the-leader walking patterns
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -200,7 +194,6 @@ COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Prysiadka: A squat-thrust move where the dancer alternates between a deep crouch and extending legs.
 NARRATION: Virovochka: A 'braiding' step involving quick crossing of the feet.
-NARRATION: Drill: Synchronized dorizhka steps
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -210,7 +203,6 @@ COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Responding to a partner's clap with a change in direction
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -218,9 +210,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid losing synchronization with the increasing tempo; men should avoid improper form during prysiadka to prevent knee strain.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the hand-clapping signals and upper-body 'virovochka' arm movements while seated. · For children: A 'follow the leader' game where children must mimic the leader's claps and steps.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the hand-clapping signals and upper-body 'virovochka' arm movements while seated. · For children: A 'follow the leader' game where children must mimic the leader's claps and steps. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).
@@ -230,18 +220,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Practice the imitative partnership dynamic..
+NARRATION: You can now: the building the dance of Kozachok.
 NARRATION: Kazimierz Stanisław Rudomina-Dusiacki composed the first known lute arrangement in the 17th century.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Introduce the athletic prysiadka and virovochka. · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Kozachok · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Introduce the athletic prysiadka and virovochka..
-NARRATION: Level: The Cossack Challenge. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Kozachok.
+NARRATION: Level: advanced. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -264,7 +254,6 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Virovochka (braiding step)
 NARRATION: Step 2: Prysiadka (squat-thrusts for men)
-NARRATION: Drill: Slow-motion squat and kick (prysiadka) for balance
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -273,7 +262,6 @@ COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Prysiadka: A squat-thrust move where the dancer alternates between a deep crouch and extending legs.
 NARRATION: Virovochka: A 'braiding' step involving quick crossing of the feet.
-NARRATION: Drill: Rapid virovochka (braiding) footwork
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -283,7 +271,6 @@ COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Full speed acceleration sequence
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -291,9 +278,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid losing synchronization with the increasing tempo; men should avoid improper form during prysiadka to prevent knee strain.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the hand-clapping signals and upper-body 'virovochka' arm movements while seated. · For children: A 'follow the leader' game where children must mimic the leader's claps and steps.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the hand-clapping signals and upper-body 'virovochka' arm movements while seated. · For children: A 'follow the leader' game where children must mimic the leader's claps and steps. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).
@@ -303,7 +288,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Introduce the athletic prysiadka and virovochka..
+NARRATION: You can now: the dancing it fully of Kozachok.
 NARRATION: Derived from the Vertep puppet tradition; closely related to the Hopak but generally smoother and more lyrical.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

@@ -87,11 +87,11 @@ NARRATION: Sources: 5 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Understand basic posture and alignment. · 13 min
+## Chapter 1 · First steps — the first steps of Baroque dance · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Understand basic posture and alignment..
-NARRATION: Level: Beginner. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Baroque dance.
+NARRATION: Level: beginner. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -115,7 +115,6 @@ NEEDS: tempo
 NARRATION: Step 1: Upright posture maintenance
 NARRATION: Step 2: Footwork based on the five positions
 NARRATION: Footwork from the sources: Complex steps based on five positions, recorded in Beauchamp-Feuillet notation.
-NARRATION: Drill: Standing in first position
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -124,7 +123,6 @@ COUNTS: 1-2-3-4 · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Fluid arm movements
 NARRATION: Step 4: Step-sequences corresponding to musical bars
-NARRATION: Drill: Graceful arm carriage
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4 · repetitions: 3
@@ -139,9 +137,7 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 ON SCREEN: Correction withheld until evidence is available
-ON SCREEN: Options card: Seated or supported option: Focus on arm movements and upper body carriage while seated. · For children: Simplified floor pattern games based on English country dance.
 MUSIC: silence
-OPTIONS: Seated or supported option: Focus on arm movements and upper body carriage while seated. · For children: Simplified floor pattern games based on English country dance. (options are derived teaching suggestions, not facts from the sources)
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
@@ -152,7 +148,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Understand basic posture and alignment..
+NARRATION: You can now: the first steps of Baroque dance.
 NARRATION: Originally performed at social events, court ceremonies, and theatrical productions like opera-ballets, it served as a display of elegance, social status, and artistic refinement.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
@@ -210,9 +206,7 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 ON SCREEN: Correction withheld until evidence is available
-ON SCREEN: Options card: Seated or supported option: Focus on arm movements and upper body carriage while seated. · For children: Simplified floor pattern games based on English country dance.
 MUSIC: silence
-OPTIONS: Seated or supported option: Focus on arm movements and upper body carriage while seated. · For children: Simplified floor pattern games based on English country dance. (options are derived teaching suggestions, not facts from the sources)
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
@@ -279,9 +273,7 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 ON SCREEN: Correction withheld until evidence is available
-ON SCREEN: Options card: Seated or supported option: Focus on arm movements and upper body carriage while seated. · For children: Simplified floor pattern games based on English country dance.
 MUSIC: silence
-OPTIONS: Seated or supported option: Focus on arm movements and upper body carriage while seated. · For children: Simplified floor pattern games based on English country dance. (options are derived teaching suggestions, not facts from the sources)
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`

@@ -2,7 +2,7 @@
  "slug": "tourdion",
  "name": "Tourdion",
  "pack_version": "e2",
- "built_at": "2026-12-26T03:48:19Z",
+ "built_at": "2026-12-26T07:57:21Z",
  "researched_at": "2026-11-19T19:42:26Z",
  "qc_score": 9.65,
  "status": "draft",
@@ -127,7 +127,7 @@
      "Music is in triple meter (6/8 or 3/4), often featuring a recurring rhythm of a half note followed by a quarter note.",
      "Historical ensembles used flutes and tambourines.",
      "Listen for the Flute, Tambourine, Lute, Harpsichord.",
-     "The pulse is 3/4 or 6/8 at about 120 beats a minute.",
+     "The pulse is 3/4 or 6/8.",
      "A driving triple-meter pulse characterized by a 'jumping' rhythm in the accompaniment. The melody is often smooth with small intervals, supported by a rhythmic bass line that mimics a tambourine's strike."
     ],
     "on_screen": [
@@ -135,7 +135,10 @@
      "Listen later: La Magdalena — Pierre Attaingnant; Tourdion (Quand je bois du vin clairet) — Die Streuner",
      "Waveform or rhythm-pattern graphic: Half note followed by a quarter note (2+1 pulse)"
     ],
-    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original"
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "tempo"
+    ]
    },
    {
     "code": "costume",
@@ -220,16 +223,16 @@
   {
    "chapter": 1,
    "title": "First steps",
-   "goal": "Master the starting postures",
-   "level": "The Stance",
+   "goal": "the first steps of Tourdion",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 1 — First steps. Today: Master the starting postures.",
-      "Level: The Stance. Difficulty of the dance overall: intermediate."
+      "Chapter 1 — First steps. Today: the first steps of Tourdion.",
+      "Level: beginner. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -260,9 +263,12 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 84 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
@@ -271,8 +277,7 @@
      "narration": [
       "Step 1: Start in posture gauche (left foot slightly forward, weight even)",
       "Step 2: Pied en l'air droit: Small kick of right foot with a tiny hop on the left (Beat 1)",
-      "Footwork from the sources: Cinq pas: four small kicks (pieds en l'air) with hops, followed by a jump (saut moyen) and landing (cadence).",
-      "Drill: Practice Posture Droit (right foot forward)"
+      "Footwork from the sources: Cinq pas: four small kicks (pieds en l'air) with hops, followed by a jump (saut moyen) and landing (cadence)."
      ],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); three repetitions",
@@ -288,8 +293,7 @@
      "duration_s": 150,
      "narration": [
       "Step 3: Pied en l'air gauche: Small kick of left foot with a tiny hop on the right (Beat 2)",
-      "Step 4: Pied en l'air droit: Repeat kick/hop (Beat 3)",
-      "Drill: Practice Posture Gauche (left foot forward)"
+      "Step 4: Pied en l'air droit: Repeat kick/hop (Beat 3)"
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo"
@@ -305,8 +309,7 @@
      "narration": [
       "Step A, then Step B, without stopping. Slow first.",
       "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: Shift weight evenly between both feet"
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
      ],
      "on_screen": [
       "Split screen: front view / back view",
@@ -322,14 +325,10 @@
       "Avoid high leaps or violent gestures; keep the feet 'pegados al suelo' (close to the floor)."
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Perform the 'pied en l'air' as small toe-taps forward while seated, alternating feet to the rhythm. · For children: A 'follow the leader' game where children must keep their feet 'glued' to the floor while kicking."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Perform the 'pied en l'air' as small toe-taps forward while seated, alternating feet to the rhythm.",
-      "For children: A 'follow the leader' game where children must keep their feet 'glued' to the floor while kicking."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -342,7 +341,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 120 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -351,7 +350,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Master the starting postures.",
+      "You can now: the first steps of Tourdion.",
       "The tourdion was a social dance used for entertainment and courtship.",
       "Next: Chapter 2."
      ],
@@ -366,16 +365,16 @@
   {
    "chapter": 2,
    "title": "Building the dance",
-   "goal": "Execute the pied en l'air with a petit saut",
-   "level": "The Kicks",
+   "goal": "the building the dance of Tourdion",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 2 — Building the dance. Today: Execute the pied en l'air with a petit saut.",
-      "Level: The Kicks. Difficulty of the dance overall: intermediate."
+      "Chapter 2 — Building the dance. Today: the building the dance of Tourdion.",
+      "Level: intermediate. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -406,9 +405,12 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 84 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
@@ -416,8 +418,7 @@
      "duration_s": 150,
      "narration": [
       "Step 1: Pied en l'air gauche: Repeat kick/hop (Beat 4)",
-      "Step 2: Saut moyen: A small jump into the air (Beat 5)",
-      "Drill: Small kick with the right foot while hopping on the left"
+      "Step 2: Saut moyen: A small jump into the air (Beat 5)"
      ],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); three repetitions",
@@ -434,8 +435,7 @@
      "narration": [
       "Step 3: Cadence: Land in posture droit to finish the sequence (Beat 6)",
       "Cinq pas: Five steps executed over six beats, the core unit of the dance.",
-      "Pied en l'air: A small kick into the air accompanied by a hop on the opposite foot.",
-      "Drill: Small kick with the left foot while hopping on the right"
+      "Pied en l'air: A small kick into the air accompanied by a hop on the opposite foot."
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo",
@@ -452,8 +452,7 @@
      "narration": [
       "Step A, then Step B, without stopping. Slow first.",
       "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: Keep kicks low and rhythmic to a 120 BPM count"
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
      ],
      "on_screen": [
       "Split screen: front view / back view",
@@ -469,14 +468,10 @@
       "Avoid high leaps or violent gestures; keep the feet 'pegados al suelo' (close to the floor)."
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Perform the 'pied en l'air' as small toe-taps forward while seated, alternating feet to the rhythm. · For children: A 'follow the leader' game where children must keep their feet 'glued' to the floor while kicking."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Perform the 'pied en l'air' as small toe-taps forward while seated, alternating feet to the rhythm.",
-      "For children: A 'follow the leader' game where children must keep their feet 'glued' to the floor while kicking."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -489,7 +484,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 120 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -498,7 +493,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Execute the pied en l'air with a petit saut.",
+      "You can now: the building the dance of Tourdion.",
       "Thoinot Arbeau provided the primary technical description in 'Orchésographie'.",
       "Next: Chapter 3."
      ],
@@ -513,16 +508,16 @@
   {
    "chapter": 3,
    "title": "Dancing it fully",
-   "goal": "Complete the five-step sequence",
-   "level": "The Cadence",
+   "goal": "the dancing it fully of Tourdion",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 3 — Dancing it fully. Today: Complete the five-step sequence.",
-      "Level: The Cadence. Difficulty of the dance overall: intermediate."
+      "Chapter 3 — Dancing it fully. Today: the dancing it fully of Tourdion.",
+      "Level: advanced. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -553,9 +548,12 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 84 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
@@ -563,8 +561,7 @@
      "duration_s": 150,
      "narration": [
       "Step 1: Saut moyen: A small jump into the air (Beat 5)",
-      "Step 2: Cadence: Land in posture droit to finish the sequence (Beat 6)",
-      "Drill: Four alternating kicks followed by a small jump (saut moyen)"
+      "Step 2: Cadence: Land in posture droit to finish the sequence (Beat 6)"
      ],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); three repetitions",
@@ -579,8 +576,7 @@
      "title": "Step B — the next layer",
      "duration_s": 150,
      "narration": [
-      "Saut moyen: A moderate jump used to transition into the final posture of a sequence.",
-      "Drill: Land in the opposite posture from the start"
+      "Saut moyen: A moderate jump used to transition into the final posture of a sequence."
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo",
@@ -597,8 +593,7 @@
      "narration": [
       "Step A, then Step B, without stopping. Slow first.",
       "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: Repeat the full 6-beat cycle mirrored"
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
      ],
      "on_screen": [
       "Split screen: front view / back view",
@@ -614,14 +609,10 @@
       "Avoid high leaps or violent gestures; keep the feet 'pegados al suelo' (close to the floor)."
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Perform the 'pied en l'air' as small toe-taps forward while seated, alternating feet to the rhythm. · For children: A 'follow the leader' game where children must keep their feet 'glued' to the floor while kicking."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Perform the 'pied en l'air' as small toe-taps forward while seated, alternating feet to the rhythm.",
-      "For children: A 'follow the leader' game where children must keep their feet 'glued' to the floor while kicking."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -634,7 +625,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 120 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -643,7 +634,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Complete the five-step sequence.",
+      "You can now: the dancing it fully of Tourdion.",
       "It is a sibling to the galliard, sharing the same musical structure but differing in elevation.",
       "You know the dance. Go and dance it with people."
      ],
@@ -660,7 +651,7 @@
   "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
   "rights_status": "not_assessed",
   "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
-  "tempo_bpm": 120,
+  "tempo_bpm": null,
   "meter": "3/4 or 6/8",
   "rhythm_pattern": "Half note followed by a quarter note (2+1 pulse)",
   "instruments": [
@@ -682,7 +673,7 @@
    "La Magdalena — Pierre Attaingnant",
    "Tourdion (Quand je bois du vin clairet) — Die Streuner"
   ],
-  "prompt": "Original instrumental composition in the musical world of Tourdion (France). Meter 3/4 or 6/8. Tempo about 120 bpm. Rhythm pattern: Half note followed by a quarter note (2+1 pulse). Instruments: Flute, Tambourine, Lute, Harpsichord. Vocal style: Four-voice chanson (in later arrangements), often syllabic and rhythmic. Form: Two or three repeated phrases of four motifs. Mood: lively, brisk, festive, rhythmic. It should sound like this: A driving triple-meter pulse characterized by a 'jumping' rhythm in the accompaniment. The melody is often smooth with small intervals, supported by a rhythmic bass line that mimics a tambourine's strike. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "prompt": "Original instrumental composition in the musical world of Tourdion (France). Meter 3/4 or 6/8. Rhythm pattern: Half note followed by a quarter note (2+1 pulse). Instruments: Flute, Tambourine, Lute, Harpsichord. Vocal style: Four-voice chanson (in later arrangements), often syllabic and rhythmic. Form: Two or three repeated phrases of four motifs. Mood: lively, brisk, festive, rhythmic. It should sound like this: A driving triple-meter pulse characterized by a 'jumping' rhythm in the accompaniment. The melody is often smooth with small intervals, supported by a rhythmic bass line that mimics a tambourine's strike. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
   "tracks": [
    {
     "id": "theme",
@@ -698,13 +689,13 @@
     "id": "lesson_slow",
     "use": "chapters: step practice",
     "length_s": 240,
-    "tempo_bpm": 84
+    "tempo_bpm": null
    },
    {
     "id": "lesson_full",
     "use": "chapters: dance it to the music",
     "length_s": 240,
-    "tempo_bpm": 120
+    "tempo_bpm": null
    }
   ],
   "rules": [
@@ -762,6 +753,7 @@
   "steps_as_taught": []
  },
  "gaps": [
+  "tempo (bpm)",
   "a verified recording to listen to",
   "licensed images (3 needed)",
   "licensed reference footage"
@@ -777,6 +769,6 @@
  "claims_verified": 5,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "0f7a83e4134540b1004ad1af51c190ef52de40df178a3d4cf45bb9ba51f011bb",
+ "input_fingerprint": "1960673f21b138269c94ebefa5b95d7073056b554cd703105fc139c29a2b58cd",
  "hero_checked": "pass"
 }

@@ -69,7 +69,7 @@
    "level_notes": "Requires high physical control to simulate tremors without losing the musical beat."
   },
   "music_profile": {
-   "tempo_bpm": "90",
+   "tempo_bpm": "not described in sources",
    "meter": "2/4",
    "rhythm_pattern": "DUM-tak, DUM-tak steady pulse",
    "instruments": [
@@ -136,41 +136,13 @@
     "The leader tosses away the cane and leads the line with vigor.",
     "Final shot of the divers dancing together as the sun sets over the Aegean."
    ],
-   "lesson_ladder": [
-    {
-     "level": "beginner",
-     "goal": "Master the basic Issos step",
-     "drills": [
-      "Side-step right, close left",
-      "Side-step right, lift left knee slightly",
-      "Maintain shoulder hold in a line"
-     ]
-    },
-    {
-     "level": "intermediate",
-     "goal": "Simulate the mechanical tremor",
-     "drills": [
-      "Isolate shoulder shaking while feet remain still",
-      "Practice walking with locked knees to the beat",
-      "Coordinate the hand tremor with a walking stick"
-     ]
-    },
-    {
-     "level": "advanced",
-     "goal": "The transition",
-     "drills": [
-      "Move from tremors to fluid steps over 8 bars",
-      "Lead the line while maintaining the 'mihanikos' persona",
-      "Execute the final triumphant sequence with high energy"
-     ]
-    }
-   ],
+   "lesson_ladder": [],
    "visual_motifs": [
     "The wooden walking stick",
     "The black 'vraka' trousers",
     "The contrast between the blue sea and the white-washed square"
    ],
-   "instructor_persona": "A weathered Kalymnian elder with a deep respect for maritime history.",
+   "instructor_persona": "",
    "music_cue": "A traditional Kalymnian Issos played on a solo violin."
   },
   "connections": [
@@ -182,26 +154,7 @@
   ],
   "tradition_status": "living",
   "adaptations": {
-   "seniors": {
-    "seated_version": "Perform the hand and shoulder tremors while seated, focusing on upper body rhythm.",
-    "standing_version": "Use a sturdy chair or barre for support instead of a cane; reduce the intensity of the knee-locking.",
-    "tempo_and_range": "Maintain a slower, consistent tempo throughout.",
-    "counts": "1-2, 1-2 (steady pulse)",
-    "avoid": [
-     "Rapid torso shaking",
-     "Locked-knee walking",
-     "Sudden weight shifts"
-    ]
-   },
-   "children": {
-    "game_version": "A game of 'statues' where dancers must 'break' and then 'fix' their movements to the music.",
-    "duration_minutes": "3",
-    "counts": "1-2, 1-2",
-    "avoid": [
-     "Heavy walking sticks",
-     "Complex historical explanations of paralysis"
-    ]
-   },
+   "withheld": "not written: nothing in the sources teaches it",
    "derived": true
   },
   "confidence": 0.7,
@@ -262,5 +215,10 @@
  "unesco_ref": null,
  "unesco_related": null,
  "coords": null,
- "llm_calls": 62
+ "llm_calls": 62,
+ "tempo_check": {
+  "on": "2026-12-26",
+  "stands_in_the_sources": false,
+  "was": "90"
+ }
 }

@@ -2,7 +2,7 @@
  "slug": "monferrina",
  "name": "Monferrina",
  "pack_version": "e2",
- "built_at": "2026-12-26T03:48:18Z",
+ "built_at": "2026-12-26T07:57:20Z",
  "researched_at": "2026-12-23T17:32:46Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -127,7 +127,7 @@
      "The dance is defined by a 6/8 time signature.",
      "In Piedmont, it is often accompanied by singing.",
      "Listen for the Piffero, Accordion, Voice.",
-     "The pulse is 6/8 at about 130 beats a minute.",
+     "The pulse is 6/8.",
      "A bright, driving 6/8 melody led by the piercing tone of the piffero, supported by the rhythmic bellows of the accordion, often featuring repetitive, catchy folk motifs."
     ],
     "on_screen": [
@@ -135,7 +135,10 @@
      "Listen later: Monferrina (Smithsonian recording) — Traditional",
      "Waveform or rhythm-pattern graphic: Compound duple with a strong emphasis on the upbeat in the Four Provinces variant."
     ],
-    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original"
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "tempo"
+    ]
    },
    {
     "code": "costume",
@@ -218,16 +221,16 @@
   {
    "chapter": 1,
    "title": "First steps",
-   "goal": "Master the 6/8 promenade",
-   "level": "1",
+   "goal": "the first steps of Monferrina",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 1 — First steps. Today: Master the 6/8 promenade.",
-      "Level: 1. Difficulty of the dance overall: intermediate."
+      "Chapter 1 — First steps. Today: the first steps of Monferrina.",
+      "Level: beginner. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -259,9 +262,12 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 91 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
@@ -270,8 +276,7 @@
      "narration": [
       "Step 1: Circular promenade arm-in-arm with a march step",
       "Step 2: Face partner and join both hands",
-      "Footwork from the sources: A 'passo tipico' involving three supports: the first is long (on the upbeat) followed by two short, bouncing steps.",
-      "Drill: Marching in time to the 6/8 beat"
+      "Footwork from the sources: A 'passo tipico' involving three supports: the first is long (on the upbeat) followed by two short, bouncing steps."
      ],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); three repetitions",
@@ -287,8 +292,7 @@
      "duration_s": 150,
      "narration": [
       "Step 3: Cross-step with bent knees",
-      "Step 4: Mimed teasing and coaxing gestures",
-      "Drill: Walking in a counter-clockwise circle arm-in-arm"
+      "Step 4: Mimed teasing and coaxing gestures"
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo"
@@ -304,8 +308,7 @@
      "narration": [
       "Step A, then Step B, without stopping. Slow first.",
       "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: Maintaining upright posture while moving"
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
      ],
      "on_screen": [
       "Split screen: front view / back view",
@@ -321,14 +324,10 @@
       "Avoid flat-footedness; the dance requires staying on the balls of the feet to manage the 'rimbalzo' (bounce)."
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Perform the 6/8 march with feet while seated; use hands for the mimed teasing and coaxing gestures. · For children: A 'follow the leader' promenade where the leader chooses the mimed gesture (teasing, bowing, laughing)."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Perform the 6/8 march with feet while seated; use hands for the mimed teasing and coaxing gestures.",
-      "For children: A 'follow the leader' promenade where the leader chooses the mimed gesture (teasing, bowing, laughing)."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -341,7 +340,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 130 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -350,7 +349,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Master the 6/8 promenade.",
+      "You can now: the first steps of Monferrina.",
       "The Monferrina is a social and courtship dance.",
       "Next: Chapter 2."
      ],
@@ -365,16 +364,16 @@
   {
    "chapter": 2,
    "title": "Building the dance",
-   "goal": "The Bouncing Step",
-   "level": "2",
+   "goal": "the building the dance of Monferrina",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 2 — Building the dance. Today: The Bouncing Step.",
-      "Level: 2. Difficulty of the dance overall: intermediate."
+      "Chapter 2 — Building the dance. Today: the building the dance of Monferrina.",
+      "Level: intermediate. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -406,17 +405,19 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 91 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
      "narration": [
-      "Step 1: Bowing to partner",
-      "Drill: Practicing the long-short-short weight transfer"
+      "Step 1: Bowing to partner"
      ],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); three repetitions",
@@ -432,8 +433,7 @@
      "duration_s": 150,
      "narration": [
       "Passo delle Quattro Province: A bouncing three-step sequence designed for uneven terrain.",
-      "Mimed Teasing: Gestures of coaxing and playful avoidance between partners.",
-      "Drill: Adding the 'rimbalzo' (bounce) on the short steps"
+      "Mimed Teasing: Gestures of coaxing and playful avoidance between partners."
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo",
@@ -450,8 +450,7 @@
      "narration": [
       "Step A, then Step B, without stopping. Slow first.",
       "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: Executing the step while moving forward"
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
      ],
      "on_screen": [
       "Split screen: front view / back view",
@@ -467,14 +466,10 @@
       "Avoid flat-footedness; the dance requires staying on the balls of the feet to manage the 'rimbalzo' (bounce)."
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Perform the 6/8 march with feet while seated; use hands for the mimed teasing and coaxing gestures. · For children: A 'follow the leader' promenade where the leader chooses the mimed gesture (teasing, bowing, laughing)."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Perform the 6/8 march with feet while seated; use hands for the mimed teasing and coaxing gestures.",
-      "For children: A 'follow the leader' promenade where the leader chooses the mimed gesture (teasing, bowing, laughing)."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -487,7 +482,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 130 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -496,7 +491,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: The Bouncing Step.",
+      "You can now: the building the dance of Monferrina.",
       "While individual folk dancers are rarely recorded in historical texts, the composer Muzio Clementi famously codified the style for the piano in his '12 Monferrine, Op. 49'.",
       "Next: Chapter 3."
      ],
@@ -511,16 +506,16 @@
   {
    "chapter": 3,
    "title": "Dancing it fully",
-   "goal": "Partner Interaction",
-   "level": "3",
+   "goal": "the dancing it fully of Monferrina",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 3 — Dancing it fully. Today: Partner Interaction.",
-      "Level: 3. Difficulty of the dance overall: intermediate."
+      "Chapter 3 — Dancing it fully. Today: the dancing it fully of Monferrina.",
+      "Level: advanced. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -552,9 +547,12 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 91 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
@@ -562,8 +560,7 @@
      "duration_s": 150,
      "narration": [
       "Step 1: Mimed teasing and coaxing gestures",
-      "Step 2: Bowing to partner",
-      "Drill: The two-hand cross-step with bent knees"
+      "Step 2: Bowing to partner"
      ],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); three repetitions",
@@ -579,8 +576,7 @@
      "duration_s": 150,
      "narration": [
       "Passo delle Quattro Province: A bouncing three-step sequence designed for uneven terrain.",
-      "Mimed Teasing: Gestures of coaxing and playful avoidance between partners.",
-      "Drill: Coordinating the mimed teasing gestures with footwork"
+      "Mimed Teasing: Gestures of coaxing and playful avoidance between partners."
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo",
@@ -597,8 +593,7 @@
      "narration": [
       "Step A, then Step B, without stopping. Slow first.",
       "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: Executing the partner exchange in a circle formation"
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
      ],
      "on_screen": [
       "Split screen: front view / back view",
@@ -614,14 +609,10 @@
       "Avoid flat-footedness; the dance requires staying on the balls of the feet to manage the 'rimbalzo' (bounce)."
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Perform the 6/8 march with feet while seated; use hands for the mimed teasing and coaxing gestures. · For children: A 'follow the leader' promenade where the leader chooses the mimed gesture (teasing, bowing, laughing)."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Perform the 6/8 march with feet while seated; use hands for the mimed teasing and coaxing gestures.",
-      "For children: A 'follow the leader' promenade where the leader chooses the mimed gesture (teasing, bowing, laughing)."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -634,7 +625,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 130 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -643,7 +634,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Partner Interaction.",
+      "You can now: the dancing it fully of Monferrina.",
       "It shares structural similarities with other ancient Italian dances like the trescone, giga, and bergamesco.",
       "You know the dance. Go and dance it with people."
      ],
@@ -660,7 +651,7 @@
   "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
   "rights_status": "not_assessed",
   "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
-  "tempo_bpm": 130,
+  "tempo_bpm": null,
   "meter": "6/8",
   "rhythm_pattern": "Compound duple with a strong emphasis on the upbeat in the Four Provinces variant.",
   "instruments": [
@@ -680,7 +671,7 @@
   "listen_before_composing": [
    "Monferrina (Smithsonian recording) — Traditional"
   ],
-  "prompt": "Original instrumental composition in the musical world of Monferrina (Italy). Meter 6/8. Tempo about 130 bpm. Rhythm pattern: Compound duple with a strong emphasis on the upbeat in the Four Provinces variant.. Instruments: Piffero, Accordion, Voice. Vocal style: Traditional Piedmontese singing, often accompanying the dance in its home region.. Form: Two-part structure: a processional march followed by a faster couple figure.. Mood: lively, spirited, theatrical, rhythmic. It should sound like this: A bright, driving 6/8 melody led by the piercing tone of the piffero, supported by the rhythmic bellows of the accordion, often featuring repetitive, catchy folk motifs. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "prompt": "Original instrumental composition in the musical world of Monferrina (Italy). Meter 6/8. Rhythm pattern: Compound duple with a strong emphasis on the upbeat in the Four Provinces variant.. Instruments: Piffero, Accordion, Voice. Vocal style: Traditional Piedmontese singing, often accompanying the dance in its home region.. Form: Two-part structure: a processional march followed by a faster couple figure.. Mood: lively, spirited, theatrical, rhythmic. It should sound like this: A bright, driving 6/8 melody led by the piercing tone of the piffero, supported by the rhythmic bellows of the accordion, often featuring repetitive, catchy folk motifs. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
   "tracks": [
    {
     "id": "theme",
@@ -696,13 +687,13 @@
     "id": "lesson_slow",
     "use": "chapters: step practice",
     "length_s": 240,
-    "tempo_bpm": 91
+    "tempo_bpm": null
    },
    {
     "id": "lesson_full",
     "use": "chapters: dance it to the music",
     "length_s": 240,
-    "tempo_bpm": 130
+    "tempo_bpm": null
    }
   ],
   "rules": [
@@ -761,6 +752,7 @@
   "steps_as_taught": []
  },
  "gaps": [
+  "tempo (bpm)",
   "a verified recording to listen to",
   "licensed images (3 needed)",
   "licensed reference footage"
@@ -773,6 +765,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "e4cc3593537f69f129a50b1944f0e483ce1e52139b9475a25c1ce56953cb3349",
+ "input_fingerprint": "acf0e9db9ed9581b285c90469bcbc3662b7f9d3ba90684f0511330c3c962db42",
  "hero_checked": "pass"
 }

@@ -441,7 +441,7 @@
   ],
   "confidence": 1.0,
   "music_profile": {
-   "tempo_bpm": "60-200",
+   "tempo_bpm": "not described in sources",
    "meter": "12/8, 3/4, or 4/4",
    "rhythm_pattern": "Compás (e.g., 12-beat cycle with accents on 3, 6, 8, 10, 12)",
    "instruments": [
@@ -503,42 +503,12 @@
     "A masterclass on 'floreos', showing the micro-movements of the fingers.",
     "A finale performance where the dancer, singer, and guitarist reach a state of 'duende'."
    ],
-   "lesson_ladder": [
-    {
-     "level": "The Pulse",
-     "goal": "Master the 12-beat compás",
-     "drills": [
-      "Clapping on beats 3, 6, 8, 10, 12",
-      "Walking in time to the rhythm",
-      "Shouting 'Olé' on the silent beats"
-     ]
-    },
-    {
-     "level": "The Frame",
-     "goal": "Develop braceo and floreos",
-     "drills": [
-      "Slow wrist rotations (inward/outward)",
-      "Arm arcs from hip to above the head",
-      "Combining hand movements with a steady walk"
-     ]
-    },
-    {
-     "level": "The Strike",
-     "goal": "Basic zapateado coordination",
-     "drills": [
-      "Planta-tacón-tacón patterns",
-      "Alternating feet at increasing speeds",
-      "A 4-bar footwork sequence ending in a desplante"
-     ]
-    }
-   ],
    "visual_motifs": [
     "Dust rising from the wooden floor",
     "The tension in a singer's neck tendons",
     "Polka dots (lunares) on a swirling dress",
     "The rapid vibration of guitar strings"
    ],
-   "instructor_persona": "A seasoned 'bailaora' with a commanding presence, emphasizing emotional honesty over technical perfection.",
    "music_cue": "A solo guitar 'falseta' that transitions into a driving 'Bulerías' rhythm."
   },
   "connections": [
@@ -561,30 +531,6 @@
   "movie_ready": true,
   "schema": 5,
   "tradition_status": "living",
-  "adaptations": {
-   "seniors": {
-    "seated_version": "Perform 'braceo' and 'floreos' while seated, using the feet for light rhythmic tapping without full weight.",
-    "standing_version": "Hold onto a sturdy chair for balance while practicing slow 'planta' and 'tacón' movements.",
-    "tempo_and_range": "Reduce tempo by 50%; limit arm movements to shoulder height to avoid strain.",
-    "counts": "Focus on a simple 4-count rhythm instead of the complex 12-beat compás.",
-    "avoid": [
-     "Rapid zapateado",
-     "Sharp torso twists",
-     "High-impact stamping"
-    ]
-   },
-   "children": {
-    "game_version": "The 'Call and Response' game: the teacher claps a rhythm and the children must 'answer' with their feet.",
-    "duration_minutes": "15",
-    "counts": "Use animal sounds to mark the accents in the 12-beat cycle.",
-    "avoid": [
-     "Complex emotional themes",
-     "Heavy shoes (use sneakers to protect growing joints)",
-     "Long periods of standing still"
-    ]
-   },
-   "derived": true
-  },
   "footage": [
    {
     "title": "File:Theatre Flamenco Work Sample.webm",
@@ -1034,14 +980,14 @@
   }
  ],
  "episodes": {
-  "status": "complete",
+  "status": "draft",
   "chapters": 3,
   "scenes": 37,
-  "gaps": 0,
+  "gaps": 1,
   "runtime_min": 50,
   "polished": false,
   "file": "episodes/flamenco.json"
  },
- "fingerprint": "22679e0b29ee7aba",
+ "fingerprint": "3ebb520711e36fcd",
  "updated": "2026-12-26"
 }

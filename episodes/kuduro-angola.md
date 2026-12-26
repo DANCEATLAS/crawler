@@ -94,11 +94,11 @@ NARRATION: Sources: 6 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the 'Hard' Posture · 13 min
+## Chapter 1 · First steps — the first steps of Kuduro · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the 'Hard' Posture.
-NARRATION: Level: 1. Difficulty of the dance overall: advanced.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Kuduro.
+NARRATION: Level: beginner. Difficulty of the dance overall: advanced.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -121,7 +121,6 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NARRATION: Step 1: Assume a stiff, 'hard' posture with the core and glutes engaged
 NARRATION: Step 2: Execute rapid, staccato isolations of the hips and shoulders
 NARRATION: Footwork from the sources: Fast, rhythmic steps that mirror the 140 BPM tempo, often involving staccato movements.
-NARRATION: Drill: Tense the glutes and core while maintaining a slight knee bend
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -130,7 +129,6 @@ COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Incorporate 'pop and lock' movements in the arms and torso
 NARRATION: Step 4: Perform low-level floorwork, including crawling or moving on the knees
-NARRATION: Drill: Practice 4/4 stepping to a 130 BPM beat
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
@@ -139,7 +137,6 @@ COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Execute basic shoulder isolations on the beat
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -148,9 +145,7 @@ MUSIC: lesson_slow then lesson_full
 NARRATION: Avoid exoticizing the mimicry of disability; it is a specific cultural response to war trauma, not a generic 'funny' movement.
 NARRATION: Teachers of this dance warn against: forgetting to keep the left leg fixed during the turn sequence
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the sharp arm and shoulder isolations while seated, focusing on rhythmic 'pops' in the upper body. · For children: A 'follow the leader' circle game where children mimic the 'robot-like' stiff movements of the leader.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the sharp arm and shoulder isolations while seated, focusing on rhythmic 'pops' in the upper body. · For children: A 'follow the leader' circle game where children mimic the 'robot-like' stiff movements of the leader. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4-5-6-7-8.
@@ -160,18 +155,18 @@ ON SCREEN: Track: lesson_full at 140 bpm
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the 'Hard' Posture.
+NARRATION: You can now: the first steps of Kuduro.
 NARRATION: Kuduro serves as a form of artistic expression for Angolans to claim space in the city and criticize society.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Staccato Isolations · 13 min
+## Chapter 2 · Building the dance — the building the dance of Kuduro · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Staccato Isolations.
-NARRATION: Level: 2. Difficulty of the dance overall: advanced.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Kuduro.
+NARRATION: Level: intermediate. Difficulty of the dance overall: advanced.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -192,7 +187,6 @@ MUSIC: lesson_slow (clicks only until the step lands)
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Enter the center of the circle for a high-energy improvised solo
-NARRATION: Drill: Isolate the hips in a 'hard' rhythmic pattern
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -201,7 +195,6 @@ COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Performance of Debility: Mimicking the movements of an amputee or landmine victim, often dancing on the knees.
 NARRATION: Cu Duro: A movement where the dancer tenses the buttocks to create a 'hard' appearance while dancing aggressively.
-NARRATION: Drill: Combine arm 'pops' with the basic footwork
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -211,7 +204,6 @@ COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Practice rapid-fire weight shifts without losing the stiff posture
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -220,9 +212,7 @@ MUSIC: lesson_slow then lesson_full
 NARRATION: Avoid exoticizing the mimicry of disability; it is a specific cultural response to war trauma, not a generic 'funny' movement.
 NARRATION: Teachers of this dance warn against: forgetting to keep the left leg fixed during the turn sequence
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the sharp arm and shoulder isolations while seated, focusing on rhythmic 'pops' in the upper body. · For children: A 'follow the leader' circle game where children mimic the 'robot-like' stiff movements of the leader.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the sharp arm and shoulder isolations while seated, focusing on rhythmic 'pops' in the upper body. · For children: A 'follow the leader' circle game where children mimic the 'robot-like' stiff movements of the leader. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4-5-6-7-8.
@@ -232,18 +222,18 @@ ON SCREEN: Track: lesson_full at 140 bpm
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Staccato Isolations.
+NARRATION: You can now: the building the dance of Kuduro.
 NARRATION: Tony Amado is the self-proclaimed creator; Sebem is considered a founder of the genre.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Floorwork and Resilience · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Kuduro · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Floorwork and Resilience.
-NARRATION: Level: 3. Difficulty of the dance overall: advanced.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Kuduro.
+NARRATION: Level: advanced. Difficulty of the dance overall: advanced.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -265,7 +255,6 @@ MUSIC: lesson_slow (clicks only until the step lands)
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Perform low-level floorwork, including crawling or moving on the knees
 NARRATION: Step 2: Enter the center of the circle for a high-energy improvised solo
-NARRATION: Drill: Transition from standing to the knees while maintaining the rhythm
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -274,7 +263,6 @@ COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Performance of Debility: Mimicking the movements of an amputee or landmine victim, often dancing on the knees.
 NARRATION: Cu Duro: A movement where the dancer tenses the buttocks to create a 'hard' appearance while dancing aggressively.
-NARRATION: Drill: Simulate uncoordinated 'convulsive' movements with control
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -284,7 +272,6 @@ COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Improvise a 32-count solo for the center of the circle
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -293,9 +280,7 @@ MUSIC: lesson_slow then lesson_full
 NARRATION: Avoid exoticizing the mimicry of disability; it is a specific cultural response to war trauma, not a generic 'funny' movement.
 NARRATION: Teachers of this dance warn against: forgetting to keep the left leg fixed during the turn sequence
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the sharp arm and shoulder isolations while seated, focusing on rhythmic 'pops' in the upper body. · For children: A 'follow the leader' circle game where children mimic the 'robot-like' stiff movements of the leader.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the sharp arm and shoulder isolations while seated, focusing on rhythmic 'pops' in the upper body. · For children: A 'follow the leader' circle game where children mimic the 'robot-like' stiff movements of the leader. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4-5-6-7-8.
@@ -305,7 +290,7 @@ ON SCREEN: Track: lesson_full at 140 bpm
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Floorwork and Resilience.
+NARRATION: You can now: the dancing it fully of Kuduro.
 NARRATION: Kuduro is similar to semba and influenced by kilapanga, zouk béton, soca, and western techno.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

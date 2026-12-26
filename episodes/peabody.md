@@ -2,7 +2,7 @@
 
 *Status: draft · built 2026-12-26 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): a verified recording to listen to; licensed images (3 needed); licensed reference footage
+**Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; licensed images (3 needed); licensed reference footage
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)
@@ -45,12 +45,13 @@ MUSIC: diegetic (the video's own sound), underscore under narration
 NARRATION: Danced to 2/4 or 4/4 ragtime and early New Orleans jazz compositions played at fast tempos.
 NARRATION: Typical music includes pieces such as 'When the Saints Go Marching In,' 'Ain't She Sweet?,' 'Yes, We Have No Bananas,' 'Tiger Rag,' and 'Bourbon Street Parade.' Big band and mid-century tunes with suitable tempo, such as Glen Gray's 'Maniac's Ball' and Pat Ballard's 'Mr. Sandman,' are also used.
 NARRATION: Listen for the Piano, Brass, Reeds, Drums.
-NARRATION: The pulse is 2/4 or 4/4 at about 110 beats a minute.
+NARRATION: The pulse is 2/4 or 4/4.
 NARRATION: A high-tempo ragtime or New Orleans jazz ensemble featuring fast, syncopated brass and piano drive that propels continuous rapid gliding movement.
 ON SCREEN: Instrument names on screen as each is mentioned
 ON SCREEN: Listen later: Maniac's Ball — Glen Gray; Bourbon Street Parade — Sammy Ulano; Mr. Sandman — Pat Ballard
 ON SCREEN: Waveform or rhythm-pattern graphic: Brisk ragtime or fast one-step beat with steady accents and optional syncopation.
 MUSIC: the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original
+NEEDS: tempo
 
 ### 6. The costume and the setting (60 s) · `costume`
 NARRATION: In exhibitions and competitions, dancers frequently wear period ragtime clothing.
@@ -89,11 +90,11 @@ NARRATION: Sources: 5 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the right-outside partner hold and basic gliding stride. · 13 min
+## Chapter 1 · First steps — the first steps of Peabody · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the right-outside partner hold and basic gliding stride..
-NARRATION: Level: Basic. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Peabody.
+NARRATION: Level: beginner. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -109,14 +110,14 @@ NARRATION: Count: 1-2-3-4-5-6-7-8 / 1-2. The meter is 2/4 or 4/4.
 NARRATION: Rhythm pattern: Brisk ragtime or fast one-step beat with steady accents and optional syncopation..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 77 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Adopt the right-outside (English) partner position.
 NARRATION: Step 2: Initiate forward progress with long, smooth, gliding strides around the room.
 NARRATION: Footwork from the sources: Long, smooth gliding strides with occasional syncopations and quick directional changes.
-NARRATION: Drill: Practice holding right-outside frame while walking in straight lines.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -125,7 +126,6 @@ COUNTS: 1-2-3-4-5-6-7-8 / 1-2 · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Execute simple promenade walks while maintaining right-side alignment.
 NARRATION: Step 4: Incorporate simple left and right turns along the floor pattern.
-NARRATION: Drill: Execute continuous forward gliding steps to a moderate 2/4 rhythm.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4-5-6-7-8 / 1-2 · repetitions: 3
@@ -134,7 +134,6 @@ COUNTS: 1-2-3-4-5-6-7-8 / 1-2 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Maintain frame consistency while traveling counterclockwise along the floor boundary.
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -145,30 +144,28 @@ NARRATION: Teachers of this dance warn against: using contemporary ballroom tech
 NARRATION: Teachers of this dance warn against: getting confused by 2/4 versus 4/4 time signature timing
 NARRATION: Teachers of this dance warn against: follows leaning in and not providing enough resistance
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform upper-body frame holds and rhythmic foot taps in 2/4 ragtime tempo while seated. · For children: 'Traffic Cop Glide' game where children mirror officer signals while gliding in right-outside pairs around a marked track.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform upper-body frame holds and rhythmic foot taps in 2/4 ragtime tempo while seated. · For children: 'Traffic Cop Glide' game where children mirror officer signals while gliding in right-outside pairs around a marked track. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4-5-6-7-8 / 1-2.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 110 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the right-outside partner hold and basic gliding stride..
+NARRATION: You can now: the first steps of Peabody.
 NARRATION: Originally danced in ragtime social dance halls in 1910s and 1920s New York, the Peabody developed into a competitive ballroom category and exhibition feature.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Integrate simple turns and leader side-changes at speed. · 13 min
+## Chapter 2 · Building the dance — the building the dance of Peabody · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Integrate simple turns and leader side-changes at speed..
-NARRATION: Level: Intermediate. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Peabody.
+NARRATION: Level: intermediate. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -184,12 +181,12 @@ NARRATION: Count: 1-2-3-4-5-6-7-8 / 1-2. The meter is 2/4 or 4/4.
 NARRATION: Rhythm pattern: Brisk ragtime or fast one-step beat with steady accents and optional syncopation..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 77 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Add optional subtle upper-body dipping motions in tempo.
-NARRATION: Drill: Perform promenade walks transitioning into basic turns.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -198,7 +195,6 @@ COUNTS: 1-2-3-4-5-6-7-8 / 1-2 · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Right-Outside Glide: Continuous fast forward gliding strides taken while holding partner offset on the right side.
 NARRATION: Leader Side-Change Promenade: The leader changes side position while maintaining progress around the room.
-NARRATION: Drill: Practice leader side-changes without disrupting forward velocity.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -208,7 +204,6 @@ COUNTS: 1-2-3-4-5-6-7-8 / 1-2 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Dance full circuits around the floor to fast ragtime music (>50 measures per minute).
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -219,30 +214,28 @@ NARRATION: Teachers of this dance warn against: using contemporary ballroom tech
 NARRATION: Teachers of this dance warn against: getting confused by 2/4 versus 4/4 time signature timing
 NARRATION: Teachers of this dance warn against: follows leaning in and not providing enough resistance
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform upper-body frame holds and rhythmic foot taps in 2/4 ragtime tempo while seated. · For children: 'Traffic Cop Glide' game where children mirror officer signals while gliding in right-outside pairs around a marked track.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform upper-body frame holds and rhythmic foot taps in 2/4 ragtime tempo while seated. · For children: 'Traffic Cop Glide' game where children mirror officer signals while gliding in right-outside pairs around a marked track. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4-5-6-7-8 / 1-2.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Progressive partner travel covering large areas of the ballroom floor.
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 110 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Integrate simple turns and leader side-changes at speed..
+NARRATION: You can now: the building the dance of Peabody.
 NARRATION: Lieutenant William Frank Peabody (1873–1939), the New York police officer after whom the dance was named; exhibition dancers Tony DeMarco and Sally DeMarco; film performers Fred Astaire and Ginger Rogers; competitive and demonstration dancers Sandra Cameron, Paul Grecki, Chad Fasca, Midori Asakura, Mark Judkins, and Brenda Judkins.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Add syncopations and subtle upper-body dipping motions. · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Peabody · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Add syncopations and subtle upper-body dipping motions..
-NARRATION: Level: Advanced. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Peabody.
+NARRATION: Level: advanced. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -258,13 +251,13 @@ NARRATION: Count: 1-2-3-4-5-6-7-8 / 1-2. The meter is 2/4 or 4/4.
 NARRATION: Rhythm pattern: Brisk ragtime or fast one-step beat with steady accents and optional syncopation..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 77 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Incorporate simple left and right turns along the floor pattern.
 NARRATION: Step 2: Add optional subtle upper-body dipping motions in tempo.
-NARRATION: Drill: Drill syncopated step patterns within long gliding runs.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -272,7 +265,6 @@ COUNTS: 1-2-3-4-5-6-7-8 / 1-2 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Peabody Upper-Body Dip: A subtle dipping motion of the upper body integrated into the continuous gliding movement.
-NARRATION: Drill: Incorporate upper-body dips while maintaining balance and frame.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -282,7 +274,6 @@ COUNTS: 1-2-3-4-5-6-7-8 / 1-2 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Execute high-speed social or exhibition routines combining Peabody and Charleston steps.
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -293,19 +284,17 @@ NARRATION: Teachers of this dance warn against: using contemporary ballroom tech
 NARRATION: Teachers of this dance warn against: getting confused by 2/4 versus 4/4 time signature timing
 NARRATION: Teachers of this dance warn against: follows leaning in and not providing enough resistance
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform upper-body frame holds and rhythmic foot taps in 2/4 ragtime tempo while seated. · For children: 'Traffic Cop Glide' game where children mirror officer signals while gliding in right-outside pairs around a marked track.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform upper-body frame holds and rhythmic foot taps in 2/4 ragtime tempo while seated. · For children: 'Traffic Cop Glide' game where children mirror officer signals while gliding in right-outside pairs around a marked track. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4-5-6-7-8 / 1-2.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Progressive partner travel covering large areas of the ballroom floor.
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 110 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Add syncopations and subtle upper-body dipping motions..
+NARRATION: You can now: the dancing it fully of Peabody.
 NARRATION: Evolved from the fast foxtrot during the ragtime era of the 1910s and 1920s in New York City.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts
@@ -314,9 +303,9 @@ MUSIC: theme (10 s)
 
 ## Music brief (original, copyright-free)
 
-Original instrumental composition in the musical world of Peabody (United States). Meter 2/4 or 4/4. Tempo about 110 bpm. Rhythm pattern: Brisk ragtime or fast one-step beat with steady accents and optional syncopation.. Instruments: Piano, Brass, Reeds, Drums. Vocal style: Instrumental or classic ragtime/jazz vocals.. Form: Sectional ragtime, classic jazz, or big band arrangements.. Mood: Brisk, Playful, Joyous, Energetic, Smooth. It should sound like this: A high-tempo ragtime or New Orleans jazz ensemble featuring fast, syncopated brass and piano drive that propels continuous rapid gliding movement. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
+Original instrumental composition in the musical world of Peabody (United States). Meter 2/4 or 4/4. Rhythm pattern: Brisk ragtime or fast one-step beat with steady accents and optional syncopation.. Instruments: Piano, Brass, Reeds, Drums. Vocal style: Instrumental or classic ragtime/jazz vocals.. Form: Sectional ragtime, classic jazz, or big band arrangements.. Mood: Brisk, Playful, Joyous, Energetic, Smooth. It should sound like this: A high-tempo ragtime or New Orleans jazz ensemble featuring fast, syncopated brass and piano drive that propels continuous rapid gliding movement. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
 
-Tracks: theme (cold open and closing, 30 s); underscore (narration bed, low dynamics, 180 s); lesson_slow (chapters: step practice, 240 s, 77 bpm); lesson_full (chapters: dance it to the music, 240 s, 110 bpm)
+Tracks: theme (cold open and closing, 30 s); underscore (narration bed, low dynamics, 180 s); lesson_slow (chapters: step practice, 240 s); lesson_full (chapters: dance it to the music, 240 s)
 
 Listen before composing (never copy): Maniac's Ball — Glen Gray; Bourbon Street Parade — Sammy Ulano; Mr. Sandman — Pat Ballard
 

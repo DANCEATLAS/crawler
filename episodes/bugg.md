@@ -89,11 +89,11 @@ NARRATION: Sources: 3 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Learn basic step patterns · 13 min
+## Chapter 1 · First steps — the first steps of Bugg · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Learn basic step patterns.
-NARRATION: Level: Beginner. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Bugg.
+NARRATION: Level: beginner. Difficulty of the dance overall: beginner.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -113,14 +113,12 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NARRATION: Step 1: Leader: Step left on beat 1 or 3, step right on beat 2 or 4.
 NARRATION: Step 2: Follower: Step on every beat, left foot on 2 and 4, right foot on 1 and 3.
 NARRATION: Footwork from the sources: Leader: left on 1/3, right on 2/4. Follower: steps on every beat.
-NARRATION: Drill: Practice leader footwork on 1-2-3-4
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Drill: Practice follower footwork on every beat
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
@@ -137,9 +135,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Acrobatic moves, lifts, and full spins (spins are restricted).
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Upper body lead-and-follow exercises while seated. · For children: Follow-the-leader movement game.
 MUSIC: silence
-OPTIONS: Seated or supported option: Upper body lead-and-follow exercises while seated. · For children: Follow-the-leader movement game. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).
@@ -149,7 +145,7 @@ ON SCREEN: Track: lesson_full at 150 bpm
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Learn basic step patterns.
+NARRATION: You can now: the first steps of Bugg.
 NARRATION: Bugg is both a social dance and a competitive sport.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
@@ -203,9 +199,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Acrobatic moves, lifts, and full spins (spins are restricted).
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Upper body lead-and-follow exercises while seated. · For children: Follow-the-leader movement game.
 MUSIC: silence
-OPTIONS: Seated or supported option: Upper body lead-and-follow exercises while seated. · For children: Follow-the-leader movement game. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).
@@ -269,9 +263,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Acrobatic moves, lifts, and full spins (spins are restricted).
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Upper body lead-and-follow exercises while seated. · For children: Follow-the-leader movement game.
 MUSIC: silence
-OPTIONS: Seated or supported option: Upper body lead-and-follow exercises while seated. · For children: Follow-the-leader movement game. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).

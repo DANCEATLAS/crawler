@@ -90,11 +90,11 @@ NARRATION: Sources: 3 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Learn the basic line formation and shoulder hold · 13 min
+## Chapter 1 · First steps — the first steps of Teskoto · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Learn the basic line formation and shoulder hold.
-NARRATION: Level: Beginner. Difficulty of the dance overall: advanced.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Teskoto.
+NARRATION: Level: beginner. Difficulty of the dance overall: advanced.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -116,7 +116,6 @@ NEEDS: tempo
 NARRATION: Step 1: Stand in a line or circle holding fellow participants by the shoulders
 NARRATION: Step 2: Execute slow, non-metric precise lifts, steps, and leaps led by the improvising leader
 NARRATION: Footwork from the sources: Precise lifts, steps, and leaps; remaining on a single foot while mounting or descending the body
-NARRATION: Drill: Form a line and connect by the shoulders
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -125,7 +124,6 @@ COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Maintain balance on a single foot while raising or lowering the body
 NARRATION: Step 4: Transition into a faster tempo following the musical cue
-NARRATION: Drill: Practice walking in rhythm with the group
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
@@ -140,9 +138,7 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 ON SCREEN: Correction withheld until evidence is available
-ON SCREEN: Options card: Seated or supported option: Seated shoulder-hold line simulation with upper body weight shifts · For children: Simplified slow-to-fast group walking game holding shoulders
 MUSIC: silence
-OPTIONS: Seated or supported option: Seated shoulder-hold line simulation with upper body weight shifts · For children: Simplified slow-to-fast group walking game holding shoulders (options are derived teaching suggestions, not facts from the sources)
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
@@ -153,18 +149,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Learn the basic line formation and shoulder hold.
+NARRATION: You can now: the first steps of Teskoto.
 NARRATION: The dance symbolizes the hard life of people from the western Macedonian region, originally stemming from locals leaving their homeland for work and later representing the historical pain of the region.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Build lower body endurance and balance · 13 min
+## Chapter 2 · Building the dance — the building the dance of Teskoto · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Build lower body endurance and balance.
-NARRATION: Level: Intermediate. Difficulty of the dance overall: advanced.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Teskoto.
+NARRATION: Level: intermediate. Difficulty of the dance overall: advanced.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -184,7 +180,6 @@ NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Conclude in a fast 2/4 circular movement
-NARRATION: Drill: Practice slow single-leg stability exercises
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -192,7 +187,6 @@ COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Drum Climb: The oldest dancer mounts and dances for a few moments on the tapan when it is placed on the ground.
-NARRATION: Drill: Execute controlled body lowering and rising
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -208,9 +202,7 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 ON SCREEN: Correction withheld until evidence is available
-ON SCREEN: Options card: Seated or supported option: Seated shoulder-hold line simulation with upper body weight shifts · For children: Simplified slow-to-fast group walking game holding shoulders
 MUSIC: silence
-OPTIONS: Seated or supported option: Seated shoulder-hold line simulation with upper body weight shifts · For children: Simplified slow-to-fast group walking game holding shoulders (options are derived teaching suggestions, not facts from the sources)
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
@@ -221,18 +213,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Build lower body endurance and balance.
+NARRATION: You can now: the building the dance of Teskoto.
 NARRATION: Blaže Koneski is a notable figure who wrote the 1948 poem Teškoto inspired by the dance.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Execute the precise lifts, leaps, and final acceleration · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Teskoto · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Execute the precise lifts, leaps, and final acceleration.
-NARRATION: Level: Advanced. Difficulty of the dance overall: advanced.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Teskoto.
+NARRATION: Level: advanced. Difficulty of the dance overall: advanced.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -253,7 +245,6 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Transition into a faster tempo following the musical cue
 NARRATION: Step 2: Conclude in a fast 2/4 circular movement
-NARRATION: Drill: Practice non-metric leader-following cues
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -261,7 +252,6 @@ COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Drum Climb: The oldest dancer mounts and dances for a few moments on the tapan when it is placed on the ground.
-NARRATION: Drill: Simulate the fast 2/4 circle rotation
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -277,9 +267,7 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 ON SCREEN: Correction withheld until evidence is available
-ON SCREEN: Options card: Seated or supported option: Seated shoulder-hold line simulation with upper body weight shifts · For children: Simplified slow-to-fast group walking game holding shoulders
 MUSIC: silence
-OPTIONS: Seated or supported option: Seated shoulder-hold line simulation with upper body weight shifts · For children: Simplified slow-to-fast group walking game holding shoulders (options are derived teaching suggestions, not facts from the sources)
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
@@ -290,7 +278,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Execute the precise lifts, leaps, and final acceleration.
+NARRATION: You can now: the dancing it fully of Teskoto.
 NARRATION: Teškoto is a type of dance and a subclass of Macedonian oro.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

@@ -2,7 +2,7 @@
  "slug": "topeng-cirebon-java",
  "name": "Cirebonese Mask Dance",
  "pack_version": "e2",
- "built_at": "2026-12-26T03:48:19Z",
+ "built_at": "2026-12-26T07:57:21Z",
  "researched_at": "2026-12-19T16:35:35Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -127,7 +127,7 @@
      "The musical accompaniment is a gamelan ensemble where the drums (kendang) and fiddle (rebab) are the most prominent instruments.",
      "The music changes tempo and mood to match the specific mask being performed, such as the transition from the delicate sounds of Panji to the aggressive rhythms of Klana.",
      "Listen for the Kendang (drums), Rebab (fiddle), Gong, Saron.",
-     "The pulse is 4/4 at about 80 beats a minute.",
+     "The pulse is 4/4.",
      "The sound is defined by the sharp, driving rhythm of the kendang drums and the mournful, melodic wail of the rebab fiddle. The music transitions from sparse, quiet sections for the Panji mask to loud, chaotic, and fast-paced sections for the Klana mask."
     ],
     "on_screen": [
@@ -135,7 +135,10 @@
      "Listen later: Cirebon Mask Dance Music — Local Cirebon Gamelan Ensembles",
      "Waveform or rhythm-pattern graphic: Interlocking gamelan cycles with dynamic drum accents."
     ],
-    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original"
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "tempo"
+    ]
    },
    {
     "code": "costume",
@@ -215,16 +218,16 @@
   {
    "chapter": 1,
    "title": "First steps",
-   "goal": "Master the slow-motion control of Panji.",
-   "level": "The Delicate Soul",
+   "goal": "the first steps of Cirebonese Mask Dance",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 1 — First steps. Today: Master the slow-motion control of Panji..",
-      "Level: The Delicate Soul. Difficulty of the dance overall: advanced."
+      "Chapter 1 — First steps. Today: the first steps of Cirebonese Mask Dance.",
+      "Level: beginner. Difficulty of the dance overall: advanced."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -256,9 +259,12 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 56 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
@@ -267,8 +273,7 @@
      "narration": [
       "Step 1: Panji: Execute slow, soft gliding steps with minimal torso verticality.",
       "Step 2: Samba: Transition to swift, light-footed movements with frequent changes in direction.",
-      "Footwork from the sources: Gliding and soft for Panji; swift and agile for Samba; heavy and stomping for Klana.",
-      "Drill: Slow-motion arm extensions (16 counts)"
+      "Footwork from the sources: Gliding and soft for Panji; swift and agile for Samba; heavy and stomping for Klana."
      ],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
@@ -284,8 +289,7 @@
      "duration_s": 150,
      "narration": [
       "Step 3: Tumenggung: Adopt a wide, stable stance representing maturity and wisdom.",
-      "Step 4: Klana: Use heavy, stomping steps and abrupt, impatient head turns.",
-      "Drill: Gliding steps without vertical bobbing"
+      "Step 4: Klana: Use heavy, stomping steps and abrupt, impatient head turns."
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo"
@@ -301,8 +305,7 @@
      "narration": [
       "Step A, then Step B, without stopping. Slow first.",
       "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: Soft finger positioning"
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
      ],
      "on_screen": [
       "Split screen: front view / back view",
@@ -320,14 +323,10 @@
       "Teachers of this dance warn against: putting the kroong backward"
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Focus on the graceful hand and arm gestures of Panji and Rumyang while seated. · For children: A 'statue' game where children switch characters (Panji to Samba to Klana) when the drum changes."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Focus on the graceful hand and arm gestures of Panji and Rumyang while seated.",
-      "For children: A 'statue' game where children switch characters (Panji to Samba to Klana) when the drum changes."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -340,7 +339,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 80 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -349,7 +348,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Master the slow-motion control of Panji..",
+      "You can now: the first steps of Cirebonese Mask Dance.",
       "Performed for traditional celebrations, harvest rites, and for local officials.",
       "Next: Chapter 2."
      ],
@@ -364,16 +363,16 @@
   {
    "chapter": 2,
    "title": "Building the dance",
-   "goal": "Develop the swiftness of Samba.",
-   "level": "The Child's Mind",
+   "goal": "the building the dance of Cirebonese Mask Dance",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 2 — Building the dance. Today: Develop the swiftness of Samba..",
-      "Level: The Child's Mind. Difficulty of the dance overall: advanced."
+      "Chapter 2 — Building the dance. Today: the building the dance of Cirebonese Mask Dance.",
+      "Level: intermediate. Difficulty of the dance overall: advanced."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -405,17 +404,19 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 56 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
      "narration": [
-      "Step 1: Rumyang: Return to graceful, fluid motions as the mask is donned at dawn.",
-      "Drill: Quick directional pivots"
+      "Step 1: Rumyang: Return to graceful, fluid motions as the mask is donned at dawn."
      ],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
@@ -431,8 +432,7 @@
      "duration_s": 150,
      "narration": [
       "Panji Softness: Extremely slow, almost static movements representing a delicate soul.",
-      "Klana Outburst: Sudden, aggressive gestures and heavy steps depicting hotheadedness.",
-      "Drill: Light-footed hopping steps"
+      "Klana Outburst: Sudden, aggressive gestures and heavy steps depicting hotheadedness."
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo",
@@ -449,8 +449,7 @@
      "narration": [
       "Step A, then Step B, without stopping. Slow first.",
       "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: Rapid head tilts"
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
      ],
      "on_screen": [
       "Split screen: front view / back view",
@@ -468,14 +467,10 @@
       "Teachers of this dance warn against: putting the kroong backward"
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Focus on the graceful hand and arm gestures of Panji and Rumyang while seated. · For children: A 'statue' game where children switch characters (Panji to Samba to Klana) when the drum changes."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Focus on the graceful hand and arm gestures of Panji and Rumyang while seated.",
-      "For children: A 'statue' game where children switch characters (Panji to Samba to Klana) when the drum changes."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -488,7 +483,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 80 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -497,7 +492,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Develop the swiftness of Samba..",
+      "You can now: the building the dance of Cirebonese Mask Dance.",
       "Key figures include the late Mimi Rasinah, Ki Pandi Surono (maestro of Beber style), Ki Waryo (mask maker and puppeteer), and historical figures like Setian, Mimi Sonten, and Surawarcita who established the village lineages.",
       "Next: Chapter 3."
      ],
@@ -512,16 +507,16 @@
   {
    "chapter": 3,
    "title": "Dancing it fully",
-   "goal": "Channel the aggression of Klana.",
-   "level": "The Ego's Fire",
+   "goal": "the dancing it fully of Cirebonese Mask Dance",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 3 — Dancing it fully. Today: Channel the aggression of Klana..",
-      "Level: The Ego's Fire. Difficulty of the dance overall: advanced."
+      "Chapter 3 — Dancing it fully. Today: the dancing it fully of Cirebonese Mask Dance.",
+      "Level: advanced. Difficulty of the dance overall: advanced."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -553,9 +548,12 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 56 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
@@ -563,8 +561,7 @@
      "duration_s": 150,
      "narration": [
       "Step 1: Klana: Use heavy, stomping steps and abrupt, impatient head turns.",
-      "Step 2: Rumyang: Return to graceful, fluid motions as the mask is donned at dawn.",
-      "Drill: Heavy heel strikes"
+      "Step 2: Rumyang: Return to graceful, fluid motions as the mask is donned at dawn."
      ],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
@@ -580,8 +577,7 @@
      "duration_s": 150,
      "narration": [
       "Panji Softness: Extremely slow, almost static movements representing a delicate soul.",
-      "Klana Outburst: Sudden, aggressive gestures and heavy steps depicting hotheadedness.",
-      "Drill: Wide-arm 'impatient' gestures"
+      "Klana Outburst: Sudden, aggressive gestures and heavy steps depicting hotheadedness."
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo",
@@ -598,8 +594,7 @@
      "narration": [
       "Step A, then Step B, without stopping. Slow first.",
       "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: Low-crouched power walks"
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
      ],
      "on_screen": [
       "Split screen: front view / back view",
@@ -617,14 +612,10 @@
       "Teachers of this dance warn against: putting the kroong backward"
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Focus on the graceful hand and arm gestures of Panji and Rumyang while seated. · For children: A 'statue' game where children switch characters (Panji to Samba to Klana) when the drum changes."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Focus on the graceful hand and arm gestures of Panji and Rumyang while seated.",
-      "For children: A 'statue' game where children switch characters (Panji to Samba to Klana) when the drum changes."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -637,7 +628,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 80 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -646,7 +637,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Channel the aggression of Klana..",
+      "You can now: the dancing it fully of Cirebonese Mask Dance.",
       "The dance is passed down through 'Dalang' (master) lineages.",
       "You know the dance. Go and dance it with people."
      ],
@@ -663,7 +654,7 @@
   "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
   "rights_status": "not_assessed",
   "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
-  "tempo_bpm": 80,
+  "tempo_bpm": null,
   "meter": "4/4",
   "rhythm_pattern": "Interlocking gamelan cycles with dynamic drum accents.",
   "instruments": [
@@ -685,7 +676,7 @@
   "listen_before_composing": [
    "Cirebon Mask Dance Music — Local Cirebon Gamelan Ensembles"
   ],
-  "prompt": "Original instrumental composition in the musical world of Cirebonese Mask Dance (Indonesia). Meter 4/4. Tempo about 80 bpm. Rhythm pattern: Interlocking gamelan cycles with dynamic drum accents.. Instruments: Kendang (drums), Rebab (fiddle), Gong, Saron, Bonang. Vocal style: Occasional dramatic narration or chanting by the dalang.. Form: Cyclical acts corresponding to the five masks.. Mood: spiritual, dynamic, archetypal, rhythmic. It should sound like this: The sound is defined by the sharp, driving rhythm of the kendang drums and the mournful, melodic wail of the rebab fiddle. The music transitions from sparse, quiet sections for the Panji mask to loud, chaotic, and fast-paced sections for the Klana mask. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "prompt": "Original instrumental composition in the musical world of Cirebonese Mask Dance (Indonesia). Meter 4/4. Rhythm pattern: Interlocking gamelan cycles with dynamic drum accents.. Instruments: Kendang (drums), Rebab (fiddle), Gong, Saron, Bonang. Vocal style: Occasional dramatic narration or chanting by the dalang.. Form: Cyclical acts corresponding to the five masks.. Mood: spiritual, dynamic, archetypal, rhythmic. It should sound like this: The sound is defined by the sharp, driving rhythm of the kendang drums and the mournful, melodic wail of the rebab fiddle. The music transitions from sparse, quiet sections for the Panji mask to loud, chaotic, and fast-paced sections for the Klana mask. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
   "tracks": [
    {
     "id": "theme",
@@ -701,13 +692,13 @@
     "id": "lesson_slow",
     "use": "chapters: step practice",
     "length_s": 240,
-    "tempo_bpm": 56
+    "tempo_bpm": null
    },
    {
     "id": "lesson_full",
     "use": "chapters: dance it to the music",
     "length_s": 240,
-    "tempo_bpm": 80
+    "tempo_bpm": null
    }
   ],
   "rules": [
@@ -882,6 +873,7 @@
   ]
  },
  "gaps": [
+  "tempo (bpm)",
   "a verified recording to listen to",
   "licensed reference footage"
  ],
@@ -892,6 +884,6 @@
  "claims_verified": 7,
  "claims": 7,
  "polished": false,
- "input_fingerprint": "6937935e40bdadd7e3504a5f204efae319b578cbb050f14beba2a033de73fe51",
+ "input_fingerprint": "6d3561f602a792a91ae2129a47c0b1487e40ad8c3d259cfab2b308bdc9a387da",
  "hero_checked": "pass"
 }

@@ -87,11 +87,11 @@ NARRATION: Sources: 2 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Learn the basic foot touches. · 13 min
+## Chapter 1 · First steps — the first steps of Nutbush (dance) · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Learn the basic foot touches..
-NARRATION: Level: Beginner. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Nutbush (dance).
+NARRATION: Level: beginner. Difficulty of the dance overall: beginner.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -115,7 +115,6 @@ NEEDS: tempo
 NARRATION: Step 1: Touch right foot to side twice, then left foot to side twice.
 NARRATION: Step 2: Step back half a pace with right foot twice, then left foot twice.
 NARRATION: Footwork from the sources: Touches, half-pace steps, and kicks across the body.
-NARRATION: Drill: Right foot touch
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -124,7 +123,6 @@ COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Lift right knee to left hip twice, then left knee to right hip twice.
 NARRATION: Step 4: Kick right leg across body, then left leg across body.
-NARRATION: Drill: Left foot touch
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
@@ -139,9 +137,7 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 ON SCREEN: Correction withheld until evidence is available
-ON SCREEN: Options card: Seated or supported option: Perform foot touches and knee lifts while seated. · For children: Incorporate as a follow-the-leader game.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform foot touches and knee lifts while seated. · For children: Incorporate as a follow-the-leader game. (options are derived teaching suggestions, not facts from the sources)
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
@@ -152,18 +148,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Learn the basic foot touches..
+NARRATION: You can now: the first steps of Nutbush (dance).
 NARRATION: It is a social dance used for community building and record-breaking challenges, reflecting its role as a shared cultural experience in Australia.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Coordinate knee lifts and kicks. · 13 min
+## Chapter 2 · Building the dance — the building the dance of Nutbush (dance) · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Coordinate knee lifts and kicks..
-NARRATION: Level: Intermediate. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Nutbush (dance).
+NARRATION: Level: intermediate. Difficulty of the dance overall: beginner.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -185,7 +181,6 @@ NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Turn clockwise 90 degrees and clap.
-NARRATION: Drill: Knee to opposite hip
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -194,7 +189,6 @@ COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Turn-and-clap: A quarter-turn clockwise followed by a pause and a clap.
 NARRATION: Criss-cross: A variation of the final step involving jumping feet out, crossing legs, and uncrossing.
-NARRATION: Drill: Cross-body kick
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -210,9 +204,7 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 ON SCREEN: Correction withheld until evidence is available
-ON SCREEN: Options card: Seated or supported option: Perform foot touches and knee lifts while seated. · For children: Incorporate as a follow-the-leader game.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform foot touches and knee lifts while seated. · For children: Incorporate as a follow-the-leader game. (options are derived teaching suggestions, not facts from the sources)
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
@@ -223,18 +215,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Coordinate knee lifts and kicks..
+NARRATION: You can now: the building the dance of Nutbush (dance).
 NARRATION: Tina Turner (namesake, though she never performed the dance).
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Perform the full sequence with the turn-and-clap. · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Nutbush (dance) · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Perform the full sequence with the turn-and-clap..
-NARRATION: Level: Advanced. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Nutbush (dance).
+NARRATION: Level: advanced. Difficulty of the dance overall: beginner.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -257,7 +249,6 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Kick right leg across body, then left leg across body.
 NARRATION: Step 2: Turn clockwise 90 degrees and clap.
-NARRATION: Drill: Full sequence transition
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -266,7 +257,6 @@ COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Turn-and-clap: A quarter-turn clockwise followed by a pause and a clap.
 NARRATION: Criss-cross: A variation of the final step involving jumping feet out, crossing legs, and uncrossing.
-NARRATION: Drill: Quarter-turn timing
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -282,9 +272,7 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 ON SCREEN: Correction withheld until evidence is available
-ON SCREEN: Options card: Seated or supported option: Perform foot touches and knee lifts while seated. · For children: Incorporate as a follow-the-leader game.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform foot touches and knee lifts while seated. · For children: Incorporate as a follow-the-leader game. (options are derived teaching suggestions, not facts from the sources)
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
@@ -295,7 +283,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Perform the full sequence with the turn-and-clap..
+NARRATION: You can now: the dancing it fully of Nutbush (dance).
 NARRATION: Potentially derived from or related to the Madison or the dance accompanying 'Alley Cat'.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

@@ -87,11 +87,11 @@ NARRATION: Sources: 2 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the tap and weight transfer. · 13 min
+## Chapter 1 · First steps — the first steps of Urban Kiz · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the tap and weight transfer..
-NARRATION: Level: Beginner. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Urban Kiz.
+NARRATION: Level: beginner. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -113,7 +113,6 @@ NEEDS: tempo, meter
 NARRATION: Step 1: Tap step: Place 10-20% of body weight on the moving foot.
 NARRATION: Step 2: Gradual weight transfer: Shift remaining weight to the tapped foot.
 NARRATION: Footwork from the sources: Uses the '&-principle': tap (10-20% weight) followed by a gradual weight transfer.
-NARRATION: Drill: Practice the 10-20% weight tap.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -122,7 +121,6 @@ COUNTS: 1-2-3-4-5-6-7 · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Linear movement: Travel along a straight path.
 NARRATION: Step 4: Perpendicular turn: Change direction at a 90-degree angle.
-NARRATION: Drill: Execute the gradual weight shift.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4-5-6-7 · repetitions: 3
@@ -151,18 +149,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the tap and weight transfer..
+NARRATION: You can now: the first steps of Urban Kiz.
 NARRATION: Urban Kiz is primarily a social partner dance performed in clubs and at international dance festivals.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Maintain linear paths and perpendicular turns. · 13 min
+## Chapter 2 · Building the dance — the building the dance of Urban Kiz · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Maintain linear paths and perpendicular turns..
-NARRATION: Level: Intermediate. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Urban Kiz.
+NARRATION: Level: intermediate. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -183,7 +181,6 @@ NEEDS: tempo, meter
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Tap step: Place 10-20% of body weight on the moving foot.
 NARRATION: Step 2: Gradual weight transfer: Shift remaining weight to the tapped foot.
-NARRATION: Drill: Walk in straight lines.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -194,7 +191,6 @@ NARRATION: Step 3: Linear movement: Travel along a straight path.
 NARRATION: Step 4: Perpendicular turn: Change direction at a 90-degree angle.
 NARRATION: The &-principle: A step that begins with a tap (10-20% weight) followed by a gradual transfer of body weight.
 NARRATION: Perpendicular turns: Changing direction at sharp 90-degree angles.
-NARRATION: Drill: Execute 90-degree directional changes.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -224,7 +220,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Maintain linear paths and perpendicular turns..
+NARRATION: You can now: the building the dance of Urban Kiz.
 NARRATION: Curtis Seldon, Cherazad Benyoucef, Enah Lebon, and Moun are widely recognized as the pioneers who established the UrbanKiz brand in Paris.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts

@@ -1,84 +1,7 @@
 {
   "candidate_material": {
-    "adaptations": {
-      "children": {
-        "avoid": [
-          "High-impact rapid hip shaking",
-          "Complex multi-row spatial choreography"
-        ],
-        "counts": "not described in sources",
-        "duration_minutes": "3",
-        "game_version": "A rhythm-following game mimicking simple hand gestures of nature such as a butterfly."
-      },
-      "derived": true,
-      "seniors": {
-        "avoid": [
-          "Rapid hip shaking",
-          "Scissor leg jumps or quick footwork",
-          "Straining knees and lower back"
-        ],
-        "counts": "not described in sources",
-        "seated_version": "Seated upper-body gesture and arm movement drill maintaining rhythm alignment.",
-        "standing_version": "Supported standing stance focusing on arm and hand gestures without rapid hip shaking or scissor footwork.",
-        "tempo_and_range": "Reduced tempo and limited range of motion focusing on upper body coordination."
-      }
-    },
-    "interaction_profile": {
-      "feedback_rules": [
-        {
-          "description": "Verify synchronization of arm movements across the dancer group against the percussion beat.",
-          "source": "https://fr.wikipedia.org/wiki/Otea"
-        }
-      ],
-      "learning_units": [
-        {
-          "description": "Execute male pa'oti scissor leg movement in time with the to'ere percussion rhythm.",
-          "source": "https://fr.wikipedia.org/wiki/Otea"
-        },
-        {
-          "description": "Perform synchronized group arm and hand gestures corresponding to the thematic narrative.",
-          "source": "https://en.wikipedia.org/wiki/%27ote%27a"
-        }
-      ],
-      "prerequisites": [
-        {
-          "description": "Core stability and lower body endurance for rapid hip shaking and leg movements.",
-          "source": "https://en.wikipedia.org/wiki/%27ote%27a"
-        }
-      ],
-      "social_formats": [
-        {
-          "description": "Group performance in multiple rows with gender-segregated or mixed formations.",
-          "source": "https://en.wikipedia.org/wiki/%27ote%27a"
-        }
-      ]
-    },
-    "movement_profile": {
-      "arms_and_hands": "Identical arm and hand movements across the group, executing abstract or thematic gestures",
-      "difficulty": "advanced",
-      "footwork": "Scissor leg movement for men",
-      "formation_and_space": "Standing in several rows, executing choreographed figures and spatial layouts",
-      "hips_and_torso": "Rapid hip-shaking and swaying for women",
-      "levels_and_jumps": "not described in sources",
-      "partnering": "Solo or group formation without partner holding",
-      "posture": "Standing upright with engaged core",
-      "signature_moves": [
-        {
-          "description": "Scissor leg movement executed by male dancers",
-          "name": "Pa'oti"
-        },
-        {
-          "description": "Hip movement executed by female dancers",
-          "name": "Varu"
-        },
-        {
-          "description": "Rapid hip-shaking motion",
-          "name": "Fa'arapu"
-        }
-      ],
-      "tempo_feel": "Fast and driving",
-      "what_to_avoid": "not described in sources"
-    },
+    "interaction_profile": {},
+    "movement_profile": {},
     "music_profile": {
       "instruments": [
         "tōʻere",
@@ -99,22 +22,10 @@
       "tempo_bpm": "not described in sources",
       "vocal_style": "no singing"
     },
-    "teaching": {
-      "basic_steps": [
-        "Pa'oti (scissor leg movement for men)",
-        "Varu (hip movement for women)",
-        "Tamau",
-        "Otamu",
-        "Ami",
-        "Fa'arapu"
-      ],
-      "formation": "Several rows of dancers standing together",
-      "level_notes": "Heiva competition rules limit male dancers to a lexically defined set of 23 steps.",
-      "rhythm": "Fast percussion rhythm"
-    }
+    "teaching": {}
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "7b9ddb6fa09e34ed38b6431f8448b04790c9ca03e2d6dd2c4fea8c4858465b38",
+  "fingerprint": "91b074dfc09d9f39d7909030addb03ff3e3b1aba639f4434a797b673c1d4a0e1",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -138,7 +49,10 @@
     "rights": [
       "Two musically reviewed choices with composition AND recording rights for intended uses"
     ],
-    "video": []
+    "video": [
+      "Timestamped movement and teaching evidence with observation limits",
+      "Compare independent teachers/variants; preserve unique methods"
+    ]
   },
   "id": "atlas:otea-french-polynesia",
   "kind": "atlas",
@@ -175,16 +89,5 @@
     "https://fr.wikipedia.org/wiki/Otea"
   ],
   "state": "teaching_withheld",
-  "video_evidence": [
-    {
-      "file": "pedagogy/videos/5lJMem05rSI.json",
-      "status": "candidate_unreviewed",
-      "url": "https://www.youtube.com/watch?v=5lJMem05rSI"
-    },
-    {
-      "file": "pedagogy/videos/Kn540JcIYo0.json",
-      "status": "candidate_unreviewed",
-      "url": "https://www.youtube.com/watch?v=Kn540JcIYo0"
-    }
-  ]
+  "video_evidence": []
 }

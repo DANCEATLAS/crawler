@@ -89,11 +89,11 @@ NARRATION: Sources: 2 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the 6-count footwork sequence in isolation · 13 min
+## Chapter 1 · First steps — the first steps of Akdağmadeni halay · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the 6-count footwork sequence in isolation.
-NARRATION: Level: Beginner. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Akdağmadeni halay.
+NARRATION: Level: beginner. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -117,7 +117,6 @@ NEEDS: tempo, meter
 NARRATION: Step 1: Step right diagonally right (Count 1)
 NARRATION: Step 2: Step left diagonally right (Count 2)
 NARRATION: Footwork from the sources: Diagonal steps to the right followed by center extensions and backward left-foot placements with toe inward and heel outward
-NARRATION: Drill: Practice three diagonal steps to the right
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -125,7 +124,6 @@ MUSIC: lesson_slow
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Step right diagonally right (Count 3)
 NARRATION: Step 4: Extend feet toward the center of the circle (Count 4)
-NARRATION: Drill: Practice center foot extension on count 4
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 
@@ -133,7 +131,6 @@ MUSIC: lesson_slow
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Practice toe-inward heel-outward placement on count 5
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -141,9 +138,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid breaking line connection or rushing the initial slow tempo.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the 6-count sequence seated: tap right foot diagonally on 1-3, extend both feet on 4, touch left toe inward with heel outward on 5, return to center on 6. · For children: Follow-the-leader chain game where the front dancer waves the mendil and speeds up the group.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the 6-count sequence seated: tap right foot diagonally on 1-3, extend both feet on 4, touch left toe inward with heel outward on 5, return to center on 6. · For children: Follow-the-leader chain game where the front dancer waves the mendil and speeds up the group. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: .
@@ -153,18 +148,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the 6-count footwork sequence in isolation.
+NARRATION: You can now: the first steps of Akdağmadeni halay.
 NARRATION: Originally performed by mining families as a social and community dance, it served as a shared cultural tradition among Pontic Greek and Anatolian communities in Yozgat.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Integrate knee bends and hold line formation with partners · 13 min
+## Chapter 2 · Building the dance — the building the dance of Akdağmadeni halay · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Integrate knee bends and hold line formation with partners.
-NARRATION: Level: Intermediate. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Akdağmadeni halay.
+NARRATION: Level: intermediate. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -187,14 +182,12 @@ NEEDS: tempo, meter
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Step backward with left foot, placing toe inward and heel outward (Count 5)
 NARRATION: Step 2: Return left foot to the center-extended position of count 4 (Count 6)
-NARRATION: Drill: Execute footwork while holding fingers or shoulders in a line
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Left Foot Inward Placement: Stepping backward on the left foot while angling the toe inward and the heel outward.
-NARRATION: Drill: Add deep knee flexions on counts 4 through 6
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -210,9 +203,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid breaking line connection or rushing the initial slow tempo.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the 6-count sequence seated: tap right foot diagonally on 1-3, extend both feet on 4, touch left toe inward with heel outward on 5, return to center on 6. · For children: Follow-the-leader chain game where the front dancer waves the mendil and speeds up the group.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the 6-count sequence seated: tap right foot diagonally on 1-3, extend both feet on 4, touch left toe inward with heel outward on 5, return to center on 6. · For children: Follow-the-leader chain game where the front dancer waves the mendil and speeds up the group. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: .
@@ -222,18 +213,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Integrate knee bends and hold line formation with partners.
+NARRATION: You can now: the building the dance of Akdağmadeni halay.
 NARRATION: Hamit Zübeyir Koşay and İshak Işıtman documented the broader halay tradition in their 1932 ethnographic compilation Anadilden Derlemeler.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Dance at full speed while holding mendil lead role · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Akdağmadeni halay · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Dance at full speed while holding mendil lead role.
-NARRATION: Level: Advanced. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Akdağmadeni halay.
+NARRATION: Level: advanced. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -256,14 +247,12 @@ NEEDS: tempo, meter
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Step backward with left foot, placing toe inward and heel outward (Count 5)
 NARRATION: Step 2: Return left foot to the center-extended position of count 4 (Count 6)
-NARRATION: Drill: Lead the line using mendil handkerchief cues
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Left Foot Inward Placement: Stepping backward on the left foot while angling the toe inward and the heel outward.
-NARRATION: Drill: Maintain structural accuracy during gradual tempo acceleration
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -279,9 +268,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid breaking line connection or rushing the initial slow tempo.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the 6-count sequence seated: tap right foot diagonally on 1-3, extend both feet on 4, touch left toe inward with heel outward on 5, return to center on 6. · For children: Follow-the-leader chain game where the front dancer waves the mendil and speeds up the group.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the 6-count sequence seated: tap right foot diagonally on 1-3, extend both feet on 4, touch left toe inward with heel outward on 5, return to center on 6. · For children: Follow-the-leader chain game where the front dancer waves the mendil and speeds up the group. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: .
@@ -291,7 +278,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Dance at full speed while holding mendil lead role.
+NARRATION: You can now: the dancing it fully of Akdağmadeni halay.
 NARRATION: Akdağmadeni halay belongs to the broader halay family of Anatolian circular and line dances and shares structural similarities with regional Caucasian and Middle Eastern line traditions such as Azerbaijani Yalli.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

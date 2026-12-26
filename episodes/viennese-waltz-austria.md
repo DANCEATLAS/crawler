@@ -93,11 +93,11 @@ NARRATION: Sources: 5 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master non-rotating changes and basic directional turns · 13 min
+## Chapter 1 · First steps — the first steps of Viennese Waltz · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master non-rotating changes and basic directional turns.
-NARRATION: Level: Bronze. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Viennese Waltz.
+NARRATION: Level: beginner. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -120,7 +120,6 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NARRATION: Step 1: Natural Turn (clockwise rotation step pattern across six counts / two bars)
 NARRATION: Step 2: Reverse Turn (counter-clockwise rotation step pattern across six counts / two bars)
 NARRATION: Footwork from the sources: Six-step basic pattern across two 3/4 bars; reduced foot rise with flat execution on step six.
-NARRATION: Drill: Practice forward and backward change steps on count to 3/4 tempo.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -128,7 +127,6 @@ COUNTS: 1-2-3, 2-2-3 (three counts a bar) · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Closed Change (non-rotating transition step to switch between natural and reverse turns)
-NARRATION: Drill: Perform half-turns in natural direction while maintaining frame.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-2-3, 2-2-3 (three counts a bar) · repetitions: 3
@@ -144,9 +142,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid pulling with arms rather than leading from the torso, popping up onto toes excessively, or blocking the partner's path when moving backward.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform 3-count torso sways left and right in a chair, mimicking the rotational rhythm of waltz music without floor movement. · For children: 'Carousel Spin': Children hold hands in pairs and complete one soft half-turn per 3-beat measure, switching directions when the leader signals.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform 3-count torso sways left and right in a chair, mimicking the rotational rhythm of waltz music without floor movement. · For children: 'Carousel Spin': Children hold hands in pairs and complete one soft half-turn per 3-beat measure, switching directions when the leader signals. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3, 2-2-3 (three counts a bar).
@@ -156,18 +152,18 @@ ON SCREEN: Track: lesson_full at 180 bpm
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master non-rotating changes and basic directional turns.
+NARRATION: You can now: the first steps of Viennese Waltz.
 NARRATION: Historically described as the 'Marseillaise of the heart' by critic Eduard Hanslick, the dance served as an expression of political mood during times of upheaval in Vienna.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Seamlessly alternate natural and reverse turns · 13 min
+## Chapter 2 · Building the dance — the building the dance of Viennese Waltz · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Seamlessly alternate natural and reverse turns.
-NARRATION: Level: Silver. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Viennese Waltz.
+NARRATION: Level: intermediate. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -189,7 +185,6 @@ MUSIC: lesson_slow (clicks only until the step lands)
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Natural Turn (clockwise rotation step pattern across six counts / two bars)
 NARRATION: Step 2: Reverse Turn (counter-clockwise rotation step pattern across six counts / two bars)
-NARRATION: Drill: Execute 6-count Natural Turn continuously along the line of dance.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -199,7 +194,6 @@ COUNTS: 1-2-3, 2-2-3 (three counts a bar) · repetitions: 3
 NARRATION: Step 3: Closed Change (non-rotating transition step to switch between natural and reverse turns)
 NARRATION: Natural Turn: Continuous clockwise turning movement traveling along the line of dance.
 NARRATION: Reverse Turn: Continuous counter-clockwise turning movement traveling along the line of dance.
-NARRATION: Drill: Integrate Closed Change to switch into 6-count Reverse Turn.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -216,9 +210,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid pulling with arms rather than leading from the torso, popping up onto toes excessively, or blocking the partner's path when moving backward.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform 3-count torso sways left and right in a chair, mimicking the rotational rhythm of waltz music without floor movement. · For children: 'Carousel Spin': Children hold hands in pairs and complete one soft half-turn per 3-beat measure, switching directions when the leader signals.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform 3-count torso sways left and right in a chair, mimicking the rotational rhythm of waltz music without floor movement. · For children: 'Carousel Spin': Children hold hands in pairs and complete one soft half-turn per 3-beat measure, switching directions when the leader signals. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3, 2-2-3 (three counts a bar).
@@ -228,18 +220,18 @@ ON SCREEN: Track: lesson_full at 180 bpm
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Seamlessly alternate natural and reverse turns.
+NARRATION: You can now: the building the dance of Viennese Waltz.
 NARRATION: Key historical figures include composers Josef Lanner, Johann Strauss I, and Johann Strauss II, who established the musical form.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Execute advanced rotational figures · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Viennese Waltz · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Execute advanced rotational figures.
-NARRATION: Level: Gold. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Viennese Waltz.
+NARRATION: Level: advanced. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -261,7 +253,6 @@ MUSIC: lesson_slow (clicks only until the step lands)
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Reverse Turn (counter-clockwise rotation step pattern across six counts / two bars)
 NARRATION: Step 2: Closed Change (non-rotating transition step to switch between natural and reverse turns)
-NARRATION: Drill: Practice high-speed Fleckerl turns in center floor.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -270,7 +261,6 @@ COUNTS: 1-2-3, 2-2-3 (three counts a bar) · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Closed Change: Non-rotating step pattern used to switch between natural and reverse turns.
 NARRATION: Fleckerl: Fast, tight rotation performed on or near a fixed spot on the floor.
-NARRATION: Drill: Refine contra check transitions in closed competition frame.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -287,9 +277,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid pulling with arms rather than leading from the torso, popping up onto toes excessively, or blocking the partner's path when moving backward.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform 3-count torso sways left and right in a chair, mimicking the rotational rhythm of waltz music without floor movement. · For children: 'Carousel Spin': Children hold hands in pairs and complete one soft half-turn per 3-beat measure, switching directions when the leader signals.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform 3-count torso sways left and right in a chair, mimicking the rotational rhythm of waltz music without floor movement. · For children: 'Carousel Spin': Children hold hands in pairs and complete one soft half-turn per 3-beat measure, switching directions when the leader signals. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3, 2-2-3 (three counts a bar).
@@ -299,7 +287,7 @@ ON SCREEN: Track: lesson_full at 180 bpm
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Execute advanced rotational figures.
+NARRATION: You can now: the dancing it fully of Viennese Waltz.
 NARRATION: Derived from the German dance and the Ländler in Austria during the second half of the 18th century; precursor to the English (slow) waltz and modern competitive standard ballroom waltzes.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

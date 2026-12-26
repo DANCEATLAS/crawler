@@ -91,11 +91,11 @@ NARRATION: Sources: 4 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Internalize the 16-beat gegaboran rhythm and lively stance. · 13 min
+## Chapter 1 · First steps — the first steps of Condong · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Internalize the 16-beat gegaboran rhythm and lively stance..
-NARRATION: Level: Level 1: Foundation. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Condong.
+NARRATION: Level: beginner. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -117,7 +117,6 @@ NEEDS: tempo
 NARRATION: Step 1: Solo entrance onto the performance space
 NARRATION: Step 2: Sharp, intense character routine depicting the maidservant's duties
 NARRATION: Footwork from the sources: Simplified versions of legong footwork executed with sharp and intense precision
-NARRATION: Drill: Count through the 16-beat cycle with gamelan accompaniment.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -126,7 +125,6 @@ COUNTS: 1-2-3-4-5-6 · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Meeting and dancing with incoming legong dancers
 NARRATION: Step 4: Presentation of fans to each legong dancer
-NARRATION: Drill: Practice holding the intense, focused gaze required of the condong maidservant.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4-5-6 · repetitions: 3
@@ -135,7 +133,6 @@ COUNTS: 1-2-3-4-5-6 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Execute basic entrance steps to the opening melodic phrase.
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -143,9 +140,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid sluggish or loose movements, maintaining the sharp, lively, and intense precision characteristic of Balinese female court dance.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the maidservant's upper-body gestures and fan presentations seated upright in a stable chair, following the 16-beat melodic count. · For children: The Royal Messenger game: children carry and hand off fans to partners on count 16 without dropping the rhythm.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the maidservant's upper-body gestures and fan presentations seated upright in a stable chair, following the 16-beat melodic count. · For children: The Royal Messenger game: children carry and hand off fans to partners on count 16 without dropping the rhythm. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4-5-6.
@@ -155,18 +150,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Internalize the 16-beat gegaboran rhythm and lively stance..
+NARRATION: You can now: the first steps of Condong.
 NARRATION: Traditionally danced for the pleasure of Balinese royal families, Condong introduces royal legong, gambuh, and arja theatrical suites.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Coordinate sharp movement transitions and prop handoffs. · 13 min
+## Chapter 2 · Building the dance — the building the dance of Condong · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Coordinate sharp movement transitions and prop handoffs..
-NARRATION: Level: Level 2: Character and Fanwork. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Condong.
+NARRATION: Level: intermediate. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -186,7 +181,6 @@ NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Stage withdrawal prior to the main legong dance
-NARRATION: Drill: Drill the sharp, sudden directional shifts characteristic of the routine.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -195,7 +189,6 @@ COUNTS: 1-2-3-4-5-6 · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Fan presentation: Dancing with the incoming legong performers and handing a fan to each dancer before withdrawing.
 NARRATION: Raven omen dance: Re-entering the stage wearing raven wings to foretell the death of King Lasem.
-NARRATION: Drill: Rehearse the ceremonial grip and presentation of the fan.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -205,7 +198,6 @@ COUNTS: 1-2-3-4-5-6 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Coordinate step timing during the transition into batel meter.
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -213,9 +205,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid sluggish or loose movements, maintaining the sharp, lively, and intense precision characteristic of Balinese female court dance.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the maidservant's upper-body gestures and fan presentations seated upright in a stable chair, following the 16-beat melodic count. · For children: The Royal Messenger game: children carry and hand off fans to partners on count 16 without dropping the rhythm.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the maidservant's upper-body gestures and fan presentations seated upright in a stable chair, following the 16-beat melodic count. · For children: The Royal Messenger game: children carry and hand off fans to partners on count 16 without dropping the rhythm. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4-5-6.
@@ -225,18 +215,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Coordinate sharp movement transitions and prop handoffs..
+NARRATION: You can now: the building the dance of Condong.
 NARRATION: Choreographer and teacher Ni Ketut Arini; master instructors Ni Reneng of Kedaton and I.G.A. Susilawati; choreographer I Wayan Berata (who adapted condong movements into Panyembrama in 1971); and dancer Putu Evie Suyadnyani of Mekar Bhuana Conservatory.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Sustain the 15-minute choreography with stamina and dramatic presence. · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Condong · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Sustain the 15-minute choreography with stamina and dramatic presence..
-NARRATION: Level: Level 3: Full Performance. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Condong.
+NARRATION: Level: advanced. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -257,7 +247,6 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Presentation of fans to each legong dancer
 NARRATION: Step 2: Stage withdrawal prior to the main legong dance
-NARRATION: Drill: Execute the full 15-minute solo endurance run.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -266,7 +255,6 @@ COUNTS: 1-2-3-4-5-6 · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Fan presentation: Dancing with the incoming legong performers and handing a fan to each dancer before withdrawing.
 NARRATION: Raven omen dance: Re-entering the stage wearing raven wings to foretell the death of King Lasem.
-NARRATION: Drill: Coordinate spatial transitions with two incoming legong partners.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -276,7 +264,6 @@ COUNTS: 1-2-3-4-5-6 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Perform the dramatic raven-wing omen sequence for Legong Lasem.
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -284,9 +271,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid sluggish or loose movements, maintaining the sharp, lively, and intense precision characteristic of Balinese female court dance.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the maidservant's upper-body gestures and fan presentations seated upright in a stable chair, following the 16-beat melodic count. · For children: The Royal Messenger game: children carry and hand off fans to partners on count 16 without dropping the rhythm.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the maidservant's upper-body gestures and fan presentations seated upright in a stable chair, following the 16-beat melodic count. · For children: The Royal Messenger game: children carry and hand off fans to partners on count 16 without dropping the rhythm. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4-5-6.
@@ -296,7 +281,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Sustain the 15-minute choreography with stamina and dramatic presence..
+NARRATION: You can now: the dancing it fully of Condong.
 NARRATION: Derived from royal 19th-century court dances and legong prototypes; gave rise to the 1971 modern classic Panyembrama choreographed by I Wayan Berata, and continues as a foundational teaching tool in contemporary Balinese conservatories.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

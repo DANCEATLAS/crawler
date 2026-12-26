@@ -91,11 +91,11 @@ NARRATION: Sources: 2 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master set alignment and the basic Circle Left figure · 13 min
+## Chapter 1 · First steps — the first steps of Angloise · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master set alignment and the basic Circle Left figure.
-NARRATION: Level: Level 1: Formation and Framing. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Angloise.
+NARRATION: Level: beginner. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -116,7 +116,6 @@ NEEDS: tempo
 NARRATION: Step 1: Stand in set formation facing partners or opposite lines
 NARRATION: Step 2: Trace circular path to the left (Circle Left)
 NARRATION: Footwork from the sources: Regional and period-dependent stepping mixing English and French styling
-NARRATION: Drill: Establish longways facing lines with equal partner spacing
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -125,7 +124,6 @@ COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Weave through opposite lines in progressive interaction (Strip the Willow)
 NARRATION: Step 4: Progress to new position in the set on the 32-bar cycle
-NARRATION: Drill: Walk a four-couple circle to the left returning to home spot
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
@@ -134,7 +132,6 @@ COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Practice rhythmic walking step to 32-bar musical phrasing
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -142,9 +139,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Dancing independently without regard to the set's progressive geometry
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform arm-turns and progressive hand-clapping patterns in facing seated rows matching 32-bar phrasing. · For children: Partner trading game where children navigate floor pathways like Circle Left and change spots each musical strain.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform arm-turns and progressive hand-clapping patterns in facing seated rows matching 32-bar phrasing. · For children: Partner trading game where children navigate floor pathways like Circle Left and change spots each musical strain. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).
@@ -154,18 +149,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master set alignment and the basic Circle Left figure.
+NARRATION: You can now: the first steps of Angloise.
 NARRATION: The dance was conceived for broad social participation rather than solo spectacle.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Execute interactive couple figures and minor set changes · 13 min
+## Chapter 2 · Building the dance — the building the dance of Angloise · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Execute interactive couple figures and minor set changes.
-NARRATION: Level: Level 2: Progressive Patterns. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Angloise.
+NARRATION: Level: intermediate. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -185,7 +180,6 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Stand in set formation facing partners or opposite lines
 NARRATION: Step 2: Trace circular path to the left (Circle Left)
-NARRATION: Drill: Partner pass-through and cast off to adjacent set slot
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -196,7 +190,6 @@ NARRATION: Step 3: Weave through opposite lines in progressive interaction (Stri
 NARRATION: Step 4: Progress to new position in the set on the 32-bar cycle
 NARRATION: Circle Left: Intuitive circular floor pattern traced by dancers together in the set
 NARRATION: Strip the Willow: Complex weaving figure executed across the set
-NARRATION: Drill: Two-couple right-and-left crossing pattern
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -206,7 +199,6 @@ COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Timing the 32-bar phrase to complete progression precisely on beat one
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -214,9 +206,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Dancing independently without regard to the set's progressive geometry
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform arm-turns and progressive hand-clapping patterns in facing seated rows matching 32-bar phrasing. · For children: Partner trading game where children navigate floor pathways like Circle Left and change spots each musical strain.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform arm-turns and progressive hand-clapping patterns in facing seated rows matching 32-bar phrasing. · For children: Partner trading game where children navigate floor pathways like Circle Left and change spots each musical strain. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).
@@ -226,18 +216,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Execute interactive couple figures and minor set changes.
+NARRATION: You can now: the building the dance of Angloise.
 NARRATION: Key historical figures include King Louis XIV of France, who welcomed the dance to his court in 1684; André Lorin, who presented an English dance manuscript to the French monarch; Raoul Auger Feuillet, who published the 1706 notation manual Recüeil de Contredances; John Essex, who translated Feuillet's work into English; dance writer Thomas Wilson (1808, 1820); and classical composers Wolfgang Amadeus Mozart and Ludwig van Beethoven.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Execute the intricate 'Strip the Willow' figure smoothly across the full line · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Angloise · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Execute the intricate 'Strip the Willow' figure smoothly across the full line.
-NARRATION: Level: Level 3: Complex Figures. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Angloise.
+NARRATION: Level: advanced. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -257,7 +247,6 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Weave through opposite lines in progressive interaction (Strip the Willow)
 NARRATION: Step 2: Progress to new position in the set on the 32-bar cycle
-NARRATION: Drill: Top couple arm-turn drill progressing down alternating lines
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -266,7 +255,6 @@ COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Circle Left: Intuitive circular floor pattern traced by dancers together in the set
 NARRATION: Strip the Willow: Complex weaving figure executed across the set
-NARRATION: Drill: Rejoining the bottom of the set without interrupting phrase tempo
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -276,7 +264,6 @@ COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Full set continuous progression drill through multiple tune repeats
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -284,9 +271,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Dancing independently without regard to the set's progressive geometry
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform arm-turns and progressive hand-clapping patterns in facing seated rows matching 32-bar phrasing. · For children: Partner trading game where children navigate floor pathways like Circle Left and change spots each musical strain.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform arm-turns and progressive hand-clapping patterns in facing seated rows matching 32-bar phrasing. · For children: Partner trading game where children navigate floor pathways like Circle Left and change spots each musical strain. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).
@@ -296,7 +281,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Execute the intricate 'Strip the Willow' figure smoothly across the full line.
+NARRATION: You can now: the dancing it fully of Angloise.
 NARRATION: Emanating from English country dances documented in works such as John Playford's 1651 The English Dancing Master, the Angloise synthesized British country figures with French court dance.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

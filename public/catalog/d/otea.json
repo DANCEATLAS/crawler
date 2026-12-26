@@ -4,7 +4,6 @@
  "name": "Otea",
  "state": "story_ready_teaching_withheld",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
- "same_as": "otea-french-polynesia",
  "countries": [
   "PF"
  ],
@@ -171,7 +170,7 @@
   },
   "confidence": 1.0,
   "music_profile": {
-   "tempo_bpm": "120-160",
+   "tempo_bpm": "not described in sources",
    "meter": "4/4",
    "rhythm_pattern": "Rapid, syncopated sixteenth-note patterns on the to'ere against a steady pahu beat.",
    "instruments": [
@@ -247,22 +246,18 @@
  "readiness": {
   "standard": "AR-2",
   "have": 6,
-  "of": 6,
-  "via": {
-   "footwork_counts": "lesson",
-   "study_video": "lesson"
-  }
+  "of": 6
  },
  "teaching_withheld": "Another entry of this dance in the atlas is withheld as sacred or restricted (Ōte'a): the story is told, the dance is not taught under any of its entries.",
  "episodes": {
   "status": "withheld-chapters",
   "chapters": 0,
   "scenes": 10,
-  "gaps": 2,
+  "gaps": 3,
   "runtime_min": 9,
   "polished": false,
   "file": "episodes/otea.json"
  },
- "fingerprint": "1bc2f04224772162",
+ "fingerprint": "67580a9ef483b454",
  "updated": "2026-12-26"
 }

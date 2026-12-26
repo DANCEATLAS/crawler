@@ -91,11 +91,11 @@ NARRATION: Sources: 4 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Internalize the 9/8 rhythm and spatial discipline · 13 min
+## Chapter 1 · First steps — the first steps of Zeibekiko · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Internalize the 9/8 rhythm and spatial discipline.
-NARRATION: Level: Beginner. Difficulty of the dance overall: advanced.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Zeibekiko.
+NARRATION: Level: beginner. Difficulty of the dance overall: advanced.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -117,7 +117,6 @@ NEEDS: tempo
 NARRATION: Step 1: Improvised steps and turns executed within a one-square-meter boundary
 NARRATION: Step 2: Adapting jumps and figures to the 9/8 rhythmic meter
 NARRATION: Footwork from the sources: improvised steps, figures, and turns confined to an area not surpassing one square metre
-NARRATION: Drill: Clapping in 9/8 time
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -125,7 +124,6 @@ COUNTS: 1-2-3-4-5-6-7-8-9 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Interacting with floor props such as a glass of wine
-NARRATION: Drill: Practicing spatial awareness within a one-meter box
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4-5-6-7-8-9 · repetitions: 3
@@ -134,7 +132,6 @@ COUNTS: 1-2-3-4-5-6-7-8-9 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Basic weight shifts to tempo
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -142,9 +139,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Teachers of this dance warn against: losing the center reference point
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: seated upper body swaying and rhythmic hand clapping · For children: following a leader's footsteps inside a marked one-meter square box
 MUSIC: silence
-OPTIONS: Seated or supported option: seated upper body swaying and rhythmic hand clapping · For children: following a leader's footsteps inside a marked one-meter square box (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4-5-6-7-8-9.
@@ -154,7 +149,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Internalize the 9/8 rhythm and spatial discipline.
+NARRATION: You can now: the first steps of Zeibekiko.
 NARRATION: The zeibekiko is often performed during festive gatherings, celebrations, and moments of personal introspection or melancholy, symbolizing unfulfilled love, sorrow, or resilience.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
@@ -210,9 +205,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Teachers of this dance warn against: losing the center reference point
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: seated upper body swaying and rhythmic hand clapping · For children: following a leader's footsteps inside a marked one-meter square box
 MUSIC: silence
-OPTIONS: Seated or supported option: seated upper body swaying and rhythmic hand clapping · For children: following a leader's footsteps inside a marked one-meter square box (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4-5-6-7-8-9.
@@ -276,9 +269,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Teachers of this dance warn against: losing the center reference point
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: seated upper body swaying and rhythmic hand clapping · For children: following a leader's footsteps inside a marked one-meter square box
 MUSIC: silence
-OPTIONS: Seated or supported option: seated upper body swaying and rhythmic hand clapping · For children: following a leader's footsteps inside a marked one-meter square box (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4-5-6-7-8-9.

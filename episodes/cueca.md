@@ -93,11 +93,11 @@ NARRATION: Sources: 6 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Learn basic handkerchief handling and circular tracing steps · 13 min
+## Chapter 1 · First steps — the first steps of Cueca · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Learn basic handkerchief handling and circular tracing steps.
-NARRATION: Level: Beginner. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Cueca.
+NARRATION: Level: beginner. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -120,7 +120,6 @@ NEEDS: tempo
 NARRATION: Step 1: Approaching partner and offering arm
 NARRATION: Step 2: Walking around the room facing each other
 NARRATION: Footwork from the sources: Circular steps, turns, and half-turns executed in time with the ternary meter
-NARRATION: Drill: Holding and twirling the handkerchief in the right hand
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -129,7 +128,6 @@ COUNTS: 1-2-3 · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Tracing circular figures with turns and half-turns using a handkerchief
 NARRATION: Step 4: Finishing with the man kneeling and the woman placing her foot on his knee
-NARRATION: Drill: Walking in semi-circles facing a partner
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-2-3 · repetitions: 3
@@ -138,7 +136,6 @@ COUNTS: 1-2-3 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Maintaining eye contact and courtship posture
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -147,9 +144,7 @@ MUSIC: lesson_slow then lesson_full
 NARRATION: Teachers of this dance warn against: pañuelo muy adelante y muy atrás
 NARRATION: Teachers of this dance warn against: pañuelo muy abajo ni muy arriba
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Seated handkerchief waving and upper body tracing to the 6/8 rhythm · For children: Partner handkerchief-tag and circular follow-the-leader game mimicking animal courtship
 MUSIC: silence
-OPTIONS: Seated or supported option: Seated handkerchief waving and upper body tracing to the 6/8 rhythm · For children: Partner handkerchief-tag and circular follow-the-leader game mimicking animal courtship (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3.
@@ -159,18 +154,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Learn basic handkerchief handling and circular tracing steps.
+NARRATION: You can now: the first steps of Cueca.
 NARRATION: Cueca is performed during national holidays such as the Fiestas Patrias in September, public exhibitions, school championships, and community gatherings known as ruedas cuequeras, esquinazos, and cuecadas.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Integrate turns, half-turns, and musical phrasing · 13 min
+## Chapter 2 · Building the dance — the building the dance of Cueca · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Integrate turns, half-turns, and musical phrasing.
-NARRATION: Level: Intermediate. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Cueca.
+NARRATION: Level: intermediate. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -192,7 +187,6 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Approaching partner and offering arm
 NARRATION: Step 2: Walking around the room facing each other
-NARRATION: Drill: Executing half-turns on the ternary beat
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -202,7 +196,6 @@ COUNTS: 1-2-3 · repetitions: 3
 NARRATION: Step 3: Tracing circular figures with turns and half-turns using a handkerchief
 NARRATION: Step 4: Finishing with the man kneeling and the woman placing her foot on his knee
 NARRATION: Handkerchief Courtship Flourish: Tracing circular patterns and half-turns with a white handkerchief while circling the partner, ending with a kneeling pose.
-NARRATION: Drill: Matching footwork to the guitar slap rhythm
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -212,7 +205,6 @@ COUNTS: 1-2-3 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Transitioning between copla and seguidilla sections
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -221,9 +213,7 @@ MUSIC: lesson_slow then lesson_full
 NARRATION: Teachers of this dance warn against: pañuelo muy adelante y muy atrás
 NARRATION: Teachers of this dance warn against: pañuelo muy abajo ni muy arriba
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Seated handkerchief waving and upper body tracing to the 6/8 rhythm · For children: Partner handkerchief-tag and circular follow-the-leader game mimicking animal courtship
 MUSIC: silence
-OPTIONS: Seated or supported option: Seated handkerchief waving and upper body tracing to the 6/8 rhythm · For children: Partner handkerchief-tag and circular follow-the-leader game mimicking animal courtship (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3.
@@ -233,18 +223,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Integrate turns, half-turns, and musical phrasing.
+NARRATION: You can now: the building the dance of Cueca.
 NARRATION: Key figures include Violeta Zúñiga and members of the Association of Families of the Detained-Disappeared (AFDD) who created the cueca sola; Hernán Núñez, poet and musician; Emilio Ignacio Santana, cueca specialist; Abelardo Gamarra, who renamed the Peruvian counterpart; and Ricardo de la Fuente, composer of the Bicentennial Cueca.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Perform the complete three-section cueca with stylistic flourish · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Cueca · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Perform the complete three-section cueca with stylistic flourish.
-NARRATION: Level: Advanced. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Cueca.
+NARRATION: Level: advanced. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -266,7 +256,6 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Tracing circular figures with turns and half-turns using a handkerchief
 NARRATION: Step 2: Finishing with the man kneeling and the woman placing her foot on his knee
-NARRATION: Drill: Executing the final kneeling pose and foot placement
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -274,7 +263,6 @@ COUNTS: 1-2-3 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Handkerchief Courtship Flourish: Tracing circular patterns and half-turns with a white handkerchief while circling the partner, ending with a kneeling pose.
-NARRATION: Drill: Adapting style for regional variations like Cuyan or northern cueca
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -292,9 +280,7 @@ MUSIC: lesson_slow then lesson_full
 NARRATION: Teachers of this dance warn against: pañuelo muy adelante y muy atrás
 NARRATION: Teachers of this dance warn against: pañuelo muy abajo ni muy arriba
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Seated handkerchief waving and upper body tracing to the 6/8 rhythm · For children: Partner handkerchief-tag and circular follow-the-leader game mimicking animal courtship
 MUSIC: silence
-OPTIONS: Seated or supported option: Seated handkerchief waving and upper body tracing to the 6/8 rhythm · For children: Partner handkerchief-tag and circular follow-the-leader game mimicking animal courtship (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3.
@@ -304,7 +290,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Perform the complete three-section cueca with stylistic flourish.
+NARRATION: You can now: the dancing it fully of Cueca.
 NARRATION: Directly descended from and related to the Peruvian zamacueca, and shares a sibling lineage with the Peruvian marinera and Argentine chacarera.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

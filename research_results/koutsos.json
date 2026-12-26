@@ -68,7 +68,7 @@
    "level_notes": "Focus on the weight distribution during the 'limp' beat to avoid falling out of sync with the circle."
   },
   "music_profile": {
-   "tempo_bpm": "80-100",
+   "tempo_bpm": "not described in sources",
    "meter": "7/8 or 5/8",
    "rhythm_pattern": "Long-short-short or Short-short-long depending on the specific village variant",
    "instruments": [
@@ -134,39 +134,14 @@
     "A montage of older dancers explaining the 'limp' as a rhythmic choice, not a physical one.",
     "The dance reaches its peak as the sun sets over the stone houses."
    ],
-   "lesson_ladder": [
-    {
-     "level": "1",
-     "goal": "Master the 7/8 pulse",
-     "drills": [
-      "Clap the rhythm: 1-2-3, 1-2, 1-2",
-      "March in place to the beat"
-     ]
-    },
-    {
-     "level": "2",
-     "goal": "Execute the Koutsos step",
-     "drills": [
-      "Practice the delayed weight shift on the '3' count",
-      "Walk in a straight line using the limping gait"
-     ]
-    },
-    {
-     "level": "3",
-     "goal": "Circle cohesion",
-     "drills": [
-      "Join the circle and maintain the shoulder hold",
-      "Follow the leader's subtle tempo changes"
-     ]
-    }
-   ],
+   "lesson_ladder": [],
    "visual_motifs": [
     "Stone textures",
     "Clarinet reeds",
     "Heavy woolen fabrics",
     "Interlocked hands"
    ],
-   "instructor_persona": "A village elder with a deep voice and a steady, unshakeable gaze.",
+   "instructor_persona": "",
    "music_cue": "A slow, solo clarinet taksim that transitions into a steady 7/8 rhythm."
   },
   "connections": [
@@ -178,24 +153,7 @@
   ],
   "tradition_status": "living",
   "adaptations": {
-   "seniors": {
-    "seated_version": "Perform the footwork while seated, tapping heels to emphasize the syncopated beat.",
-    "standing_version": "Use a chair for balance while performing the weight shifts.",
-    "tempo_and_range": "Reduce the tempo by 20% and keep steps small.",
-    "counts": "1-2-3 (hold), 4-5, 6-7",
-    "avoid": [
-     "Rapid weight changes",
-     "Deep knee bends"
-    ]
-   },
-   "children": {
-    "game_version": "Follow the leader: the leader exaggerates the 'limp' and the children must copy it exactly.",
-    "duration_minutes": "3",
-    "counts": "Step-step-LIMP",
-    "avoid": [
-     "Complex 7/8 time signatures initially; start with 4/4"
-    ]
-   },
+   "withheld": "not written: nothing in the sources teaches it",
    "derived": true
   },
   "confidence": 0.7,
@@ -266,5 +224,10 @@
  "unesco_ref": null,
  "unesco_related": null,
  "coords": null,
- "llm_calls": 54
+ "llm_calls": 54,
+ "tempo_check": {
+  "on": "2026-12-26",
+  "stands_in_the_sources": false,
+  "was": "80-100"
+ }
 }

@@ -94,11 +94,11 @@ NARRATION: Sources: 9 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Establish basic posture, frame, and weight transfer. · 13 min
+## Chapter 1 · First steps — the first steps of Ballroom dance · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Establish basic posture, frame, and weight transfer..
-NARRATION: Level: Newcomer. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Ballroom dance.
+NARRATION: Level: beginner. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -122,7 +122,6 @@ NEEDS: tempo
 NARRATION: Step 1: Forward walk using heel leads for Standard or toe leads for Latin
 NARRATION: Step 2: Closed change step in 3/4 time for waltz
 NARRATION: Footwork from the sources: Heel leads for new steps in Standard dances; toe-first action for new steps in Latin American dances.
-NARRATION: Drill: Spine alignment and wall posture check
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -130,7 +129,6 @@ COUNTS: 1-2-3 / slow-quick-quick / 1-to-8 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Basic side-to-side chassis for Latin rumba or cha-cha
-NARRATION: Drill: Forward and backward walking with correct heel/toe leads
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-2-3 / slow-quick-quick / 1-to-8 · repetitions: 3
@@ -139,7 +137,6 @@ COUNTS: 1-2-3 / slow-quick-quick / 1-to-8 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Basic weight shift side-to-side
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -148,9 +145,7 @@ MUSIC: lesson_slow then lesson_full
 NARRATION: Breaking the partner frame, slouching the spine, erratic stepping off the line of dance, and executing unapproved open figures in strict syllabus divisions.
 NARRATION: Teachers of this dance warn against: not changing body weight on the together steps
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Seated upper-body frame and arm movement exercises mimicking ballroom styling without lower-limb stress. · For children: A rhythmic matching game focusing on stepping to musical beats in pairs or circles.
 MUSIC: silence
-OPTIONS: Seated or supported option: Seated upper-body frame and arm movement exercises mimicking ballroom styling without lower-limb stress. · For children: A rhythmic matching game focusing on stepping to musical beats in pairs or circles. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3 / slow-quick-quick / 1-to-8.
@@ -160,18 +155,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Establish basic posture, frame, and weight transfer..
+NARRATION: You can now: the first steps of Ballroom dance.
 NARRATION: Historically reserved for aristocratic court balls and privileged social classes, ballroom dancing has transitioned into a widespread recreational, educational, and competitive activity.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Execute basic box step and rhythm timing. · 13 min
+## Chapter 2 · Building the dance — the building the dance of Ballroom dance · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Execute basic box step and rhythm timing..
-NARRATION: Level: Bronze. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Ballroom dance.
+NARRATION: Level: intermediate. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -194,7 +189,6 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Forward walk using heel leads for Standard or toe leads for Latin
 NARRATION: Step 2: Closed change step in 3/4 time for waltz
-NARRATION: Drill: Box step breakdown in 3/4 waltz time
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -204,7 +198,6 @@ COUNTS: 1-2-3 / slow-quick-quick / 1-to-8 · repetitions: 3
 NARRATION: Step 3: Basic side-to-side chassis for Latin rumba or cha-cha
 NARRATION: Natural Turn: A progressive turning figure moving clockwise around the floor in waltz and standard dances.
 NARRATION: Chasse: A triple-step side movement used to transition weight across beats.
-NARRATION: Drill: Partner connection and frame maintenance drill
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -214,7 +207,6 @@ COUNTS: 1-2-3 / slow-quick-quick / 1-to-8 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Progressive forward change steps
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -223,9 +215,7 @@ MUSIC: lesson_slow then lesson_full
 NARRATION: Breaking the partner frame, slouching the spine, erratic stepping off the line of dance, and executing unapproved open figures in strict syllabus divisions.
 NARRATION: Teachers of this dance warn against: not changing body weight on the together steps
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Seated upper-body frame and arm movement exercises mimicking ballroom styling without lower-limb stress. · For children: A rhythmic matching game focusing on stepping to musical beats in pairs or circles.
 MUSIC: silence
-OPTIONS: Seated or supported option: Seated upper-body frame and arm movement exercises mimicking ballroom styling without lower-limb stress. · For children: A rhythmic matching game focusing on stepping to musical beats in pairs or circles. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3 / slow-quick-quick / 1-to-8.
@@ -235,18 +225,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Execute basic box step and rhythm timing..
+NARRATION: You can now: the building the dance of Ballroom dance.
 NARRATION: Key historical figures include Jehan Tabourot (Thoinot-Arbeau), who documented Renaissance dance in 1588, and King Louis XIV, who established royal dance academies.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Introduce turns and line-of-dance progression. · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Ballroom dance · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Introduce turns and line-of-dance progression..
-NARRATION: Level: Silver. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Ballroom dance.
+NARRATION: Level: advanced. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -269,7 +259,6 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Closed change step in 3/4 time for waltz
 NARRATION: Step 2: Basic side-to-side chassis for Latin rumba or cha-cha
-NARRATION: Drill: Natural turn footwork sequence
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -278,7 +267,6 @@ COUNTS: 1-2-3 / slow-quick-quick / 1-to-8 · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Natural Turn: A progressive turning figure moving clockwise around the floor in waltz and standard dances.
 NARRATION: Chasse: A triple-step side movement used to transition weight across beats.
-NARRATION: Drill: Floor craft and navigation spacing drill
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -288,7 +276,6 @@ COUNTS: 1-2-3 / slow-quick-quick / 1-to-8 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Chasse timing exercises
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -297,9 +284,7 @@ MUSIC: lesson_slow then lesson_full
 NARRATION: Breaking the partner frame, slouching the spine, erratic stepping off the line of dance, and executing unapproved open figures in strict syllabus divisions.
 NARRATION: Teachers of this dance warn against: not changing body weight on the together steps
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Seated upper-body frame and arm movement exercises mimicking ballroom styling without lower-limb stress. · For children: A rhythmic matching game focusing on stepping to musical beats in pairs or circles.
 MUSIC: silence
-OPTIONS: Seated or supported option: Seated upper-body frame and arm movement exercises mimicking ballroom styling without lower-limb stress. · For children: A rhythmic matching game focusing on stepping to musical beats in pairs or circles. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3 / slow-quick-quick / 1-to-8.
@@ -309,7 +294,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Introduce turns and line-of-dance progression..
+NARRATION: You can now: the dancing it fully of Ballroom dance.
 NARRATION: Ballroom dance descends from European Renaissance court dances, French peasant dances like the minuet, and nineteenth-century partner crazes including the waltz, polka, and mazurka.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

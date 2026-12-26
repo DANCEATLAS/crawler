@@ -2,7 +2,7 @@
  "slug": "kalbelia-india",
  "name": "Kalbelia",
  "pack_version": "e2",
- "built_at": "2026-12-26T03:48:17Z",
+ "built_at": "2026-12-26T07:57:20Z",
  "researched_at": "2026-12-16T20:39:36Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -127,7 +127,7 @@
      "The primary instrument is the poongi (or been), a woodwind made from a dried bottle-gourd with bamboo pipes.",
      "Percussion is provided by the dholak (drum), khanjari (tambourine), dufli (frame drum), and morchang (jew's harp).",
      "Listen for the Poongi (Been), Dholak, Khanjari, Dufli.",
-     "The pulse is 4/4 or 2/4 at about 130 beats a minute.",
+     "The pulse is 4/4 or 2/4.",
      "The sound is dominated by the high-pitched, continuous drone and melody of the poongi, creating a 'snake-charming' atmosphere. This is underpinned by sharp, fast percussion from the khanjari and dholak, which drives the tempo upward."
     ],
     "on_screen": [
@@ -135,7 +135,10 @@
      "Listen later: Kalbelia: Kamla Sallu nath sapera & Party — Kamla Sallu Nath Sapera",
      "Waveform or rhythm-pattern graphic: Driving, repetitive percussion that increases in frequency."
     ],
-    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original"
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "tempo"
+    ]
    },
    {
     "code": "costume",
@@ -216,16 +219,16 @@
   {
    "chapter": 1,
    "title": "First steps",
-   "goal": "Mastering the fluid arm undulations.",
-   "level": "The Serpent's Breath",
+   "goal": "the first steps of Kalbelia",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 1 — First steps. Today: Mastering the fluid arm undulations..",
-      "Level: The Serpent's Breath. Difficulty of the dance overall: advanced."
+      "Chapter 1 — First steps. Today: the first steps of Kalbelia.",
+      "Level: beginner. Difficulty of the dance overall: advanced."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -257,9 +260,12 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 91 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
@@ -268,8 +274,7 @@
      "narration": [
       "Step 1: Serpentine undulation of the torso and arms",
       "Step 2: Slow circular walking to establish the rhythm",
-      "Footwork from the sources: Fast, rhythmic stepping that transitions into rapid pivots on the balls of the feet.",
-      "Drill: Isolated wrist circles"
+      "Footwork from the sources: Fast, rhythmic stepping that transitions into rapid pivots on the balls of the feet."
      ],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 8",
@@ -285,8 +290,7 @@
      "duration_s": 150,
      "narration": [
       "Step 3: Gradual acceleration of footwork in sync with the poongi",
-      "Step 4: Rapid stationary spinning (chakkars) to flare the skirt",
-      "Drill: Wave-like arm extensions"
+      "Step 4: Rapid stationary spinning (chakkars) to flare the skirt"
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo"
@@ -302,8 +306,7 @@
      "narration": [
       "Step A, then Step B, without stopping. Slow first.",
       "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: Synchronizing arm waves with a 4-count step"
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
      ],
      "on_screen": [
       "Split screen: front view / back view",
@@ -320,14 +323,10 @@
       "Teachers of this dance warn against: jumping up and down instead of keeping weight on the earth"
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Focus on the serpentine arm and hand gestures while seated, mimicking the 'cobra hood' and 'wave' motions. · For children: A 'follow the leader' game where children mimic the 'snake' movements of the lead dancer."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Focus on the serpentine arm and hand gestures while seated, mimicking the 'cobra hood' and 'wave' motions.",
-      "For children: A 'follow the leader' game where children mimic the 'snake' movements of the lead dancer."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -340,7 +339,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 130 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -349,7 +348,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Mastering the fluid arm undulations..",
+      "You can now: the first steps of Kalbelia.",
       "The dance is performed for social and ceremonial occasions, most notably during Holi, the festival of colors.",
       "Next: Chapter 2."
      ],
@@ -364,16 +363,16 @@
   {
    "chapter": 2,
    "title": "Building the dance",
-   "goal": "Establishing the rhythmic footwork.",
-   "level": "The Desert Pulse",
+   "goal": "the building the dance of Kalbelia",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 2 — Building the dance. Today: Establishing the rhythmic footwork..",
-      "Level: The Desert Pulse. Difficulty of the dance overall: advanced."
+      "Chapter 2 — Building the dance. Today: the building the dance of Kalbelia.",
+      "Level: intermediate. Difficulty of the dance overall: advanced."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -405,17 +404,19 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 91 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
      "narration": [
-      "Step 1: Acrobatic floor work or backbends (advanced)",
-      "Drill: Basic rhythmic stomping"
+      "Step 1: Acrobatic floor work or backbends (advanced)"
      ],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 8",
@@ -431,8 +432,7 @@
      "duration_s": 150,
      "narration": [
       "Serpent Whirl: High-speed spinning where the black lehenga flares out like an umbrella.",
-      "Cobra Undulation: Sinuous waving of the arms and torso while moving across the floor.",
-      "Drill: The 'traveling snake' walk"
+      "Cobra Undulation: Sinuous waving of the arms and torso while moving across the floor."
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo",
@@ -449,8 +449,7 @@
      "narration": [
       "Step A, then Step B, without stopping. Slow first.",
       "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: Coordinating footwork with the khanjari beat"
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
      ],
      "on_screen": [
       "Split screen: front view / back view",
@@ -467,14 +466,10 @@
       "Teachers of this dance warn against: jumping up and down instead of keeping weight on the earth"
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Focus on the serpentine arm and hand gestures while seated, mimicking the 'cobra hood' and 'wave' motions. · For children: A 'follow the leader' game where children mimic the 'snake' movements of the lead dancer."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Focus on the serpentine arm and hand gestures while seated, mimicking the 'cobra hood' and 'wave' motions.",
-      "For children: A 'follow the leader' game where children mimic the 'snake' movements of the lead dancer."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -487,7 +482,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 130 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -496,7 +491,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Establishing the rhythmic footwork..",
+      "You can now: the building the dance of Kalbelia.",
       "Dr. Gulabo Sapera is the most prominent figure, awarded the Padma Shri for reviving the dance form and bringing it to global recognition after it was threatened by the ban on snake charming.",
       "Next: Chapter 3."
      ],
@@ -511,16 +506,16 @@
   {
    "chapter": 3,
    "title": "Dancing it fully",
-   "goal": "Executing the signature spin.",
-   "level": "The Great Whirl",
+   "goal": "the dancing it fully of Kalbelia",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 3 — Dancing it fully. Today: Executing the signature spin..",
-      "Level: The Great Whirl. Difficulty of the dance overall: advanced."
+      "Chapter 3 — Dancing it fully. Today: the dancing it fully of Kalbelia.",
+      "Level: advanced. Difficulty of the dance overall: advanced."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -552,9 +547,12 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 91 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
@@ -562,8 +560,7 @@
      "duration_s": 150,
      "narration": [
       "Step 1: Rapid stationary spinning (chakkars) to flare the skirt",
-      "Step 2: Acrobatic floor work or backbends (advanced)",
-      "Drill: Spotting technique for rotation"
+      "Step 2: Acrobatic floor work or backbends (advanced)"
      ],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 8",
@@ -579,8 +576,7 @@
      "duration_s": 150,
      "narration": [
       "Serpent Whirl: High-speed spinning where the black lehenga flares out like an umbrella.",
-      "Cobra Undulation: Sinuous waving of the arms and torso while moving across the floor.",
-      "Drill: Controlled skirt flaring"
+      "Cobra Undulation: Sinuous waving of the arms and torso while moving across the floor."
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo",
@@ -597,8 +593,7 @@
      "narration": [
       "Step A, then Step B, without stopping. Slow first.",
       "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: Increasing spin velocity safely"
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
      ],
      "on_screen": [
       "Split screen: front view / back view",
@@ -615,14 +610,10 @@
       "Teachers of this dance warn against: jumping up and down instead of keeping weight on the earth"
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Focus on the serpentine arm and hand gestures while seated, mimicking the 'cobra hood' and 'wave' motions. · For children: A 'follow the leader' game where children mimic the 'snake' movements of the lead dancer."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Focus on the serpentine arm and hand gestures while seated, mimicking the 'cobra hood' and 'wave' motions.",
-      "For children: A 'follow the leader' game where children mimic the 'snake' movements of the lead dancer."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -635,7 +626,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 130 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -644,7 +635,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Executing the signature spin..",
+      "You can now: the dancing it fully of Kalbelia.",
       "The Kalbelia belong to the Nath Shaiva sect and are followers of Sage Kanifnath.",
       "You know the dance. Go and dance it with people."
      ],
@@ -661,7 +652,7 @@
   "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
   "rights_status": "not_assessed",
   "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
-  "tempo_bpm": 130,
+  "tempo_bpm": null,
   "meter": "4/4 or 2/4",
   "rhythm_pattern": "Driving, repetitive percussion that increases in frequency.",
   "instruments": [
@@ -684,7 +675,7 @@
   "listen_before_composing": [
    "Kalbelia: Kamla Sallu nath sapera & Party — Kamla Sallu Nath Sapera"
   ],
-  "prompt": "Original instrumental composition in the musical world of Kalbelia (India). Meter 4/4 or 2/4. Tempo about 130 bpm. Rhythm pattern: Driving, repetitive percussion that increases in frequency.. Instruments: Poongi (Been), Dholak, Khanjari, Dufli, Morchang, Khuralio. Vocal style: Spontaneously improvised, storytelling, folk-style singing.. Form: Linear acceleration with improvised lyrical verses.. Mood: hypnotic, energetic, plaintive, celebratory. It should sound like this: The sound is dominated by the high-pitched, continuous drone and melody of the poongi, creating a 'snake-charming' atmosphere. This is underpinned by sharp, fast percussion from the khanjari and dholak, which drives the tempo upward. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "prompt": "Original instrumental composition in the musical world of Kalbelia (India). Meter 4/4 or 2/4. Rhythm pattern: Driving, repetitive percussion that increases in frequency.. Instruments: Poongi (Been), Dholak, Khanjari, Dufli, Morchang, Khuralio. Vocal style: Spontaneously improvised, storytelling, folk-style singing.. Form: Linear acceleration with improvised lyrical verses.. Mood: hypnotic, energetic, plaintive, celebratory. It should sound like this: The sound is dominated by the high-pitched, continuous drone and melody of the poongi, creating a 'snake-charming' atmosphere. This is underpinned by sharp, fast percussion from the khanjari and dholak, which drives the tempo upward. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
   "tracks": [
    {
     "id": "theme",
@@ -700,13 +691,13 @@
     "id": "lesson_slow",
     "use": "chapters: step practice",
     "length_s": 240,
-    "tempo_bpm": 91
+    "tempo_bpm": null
    },
    {
     "id": "lesson_full",
     "use": "chapters: dance it to the music",
     "length_s": 240,
-    "tempo_bpm": 130
+    "tempo_bpm": null
    }
   ],
   "rules": [
@@ -914,6 +905,7 @@
   ]
  },
  "gaps": [
+  "tempo (bpm)",
   "a verified recording to listen to"
  ],
  "sources": [
@@ -926,6 +918,6 @@
  "claims_verified": 7,
  "claims": 7,
  "polished": false,
- "input_fingerprint": "9e4438a71318c774b845540250d358638d89788e303bccbbd281cdc092429c42",
+ "input_fingerprint": "6d09b39844910f0ccb1a0a25c43938d93dd037547dfdbbedc7d6b1a1e304f70b",
  "hero_checked": "pass"
 }

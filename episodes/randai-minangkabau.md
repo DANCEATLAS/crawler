@@ -90,11 +90,11 @@ NARRATION: Sources: 3 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the Trouser Slap · 13 min
+## Chapter 1 · First steps — the first steps of Randai · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the Trouser Slap.
-NARRATION: Level: 1. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Randai.
+NARRATION: Level: beginner. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -118,7 +118,6 @@ NEEDS: tempo, meter
 NARRATION: Step 1: Form a circle facing inward toward the center.
 NARRATION: Step 2: Execute the galombang: a rhythmic, low-center-of-gravity walk following the circle's perimeter.
 NARRATION: Footwork from the sources: Circular walking patterns derived from silat footwork.
-NARRATION: Drill: Stand in a wide squat with galembong trousers.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -127,7 +126,6 @@ COUNTS: 1-2-3 · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Perform silat-based strikes and blocks in synchronization with the group.
 NARRATION: Step 4: Slap the sides of the wide-legged trousers to create a percussive 'clap' sound on specific beats.
-NARRATION: Drill: Practice the rhythmic slap on the outer thigh to produce a sharp sound.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-2-3 · repetitions: 3
@@ -136,7 +134,6 @@ COUNTS: 1-2-3 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Coordinate the slap with a single step forward.
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -147,9 +144,7 @@ NARRATION: Teachers of this dance warn against: striking too high on the galembo
 NARRATION: Teachers of this dance warn against: bending the body or spine incorrectly instead of keeping it flat
 NARRATION: Teachers of this dance warn against: bending the raised leg incorrectly instead of keeping it sideways and flat
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the rhythmic hand-slapping and arm gestures of the silat blocks while seated in a circle. · For children: A 'follow the leader' game where children mimic the martial poses and trouser slaps in a circle.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the rhythmic hand-slapping and arm gestures of the silat blocks while seated in a circle. · For children: A 'follow the leader' game where children mimic the martial poses and trouser slaps in a circle. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3.
@@ -159,18 +154,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the Trouser Slap.
+NARRATION: You can now: the first steps of Randai.
 NARRATION: Randai is performed for traditional ceremonies, festivals, and weddings.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — The Galombang Walk · 13 min
+## Chapter 2 · Building the dance — the building the dance of Randai · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: The Galombang Walk.
-NARRATION: Level: 2. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Randai.
+NARRATION: Level: intermediate. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -192,7 +187,6 @@ NEEDS: tempo, meter
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Transition from movement to a stationary crouch for the dramatic storytelling segments.
-NARRATION: Drill: Maintain a low silat stance while walking in a circle.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -200,7 +194,6 @@ COUNTS: 1-2-3 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Galombang: The circular movement sequence based on silat that transitions between story scenes.
-NARRATION: Drill: Integrate hand blocks and strikes into the walking pattern.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -210,7 +203,6 @@ COUNTS: 1-2-3 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Sync the movement with the talempong rhythm.
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -221,9 +213,7 @@ NARRATION: Teachers of this dance warn against: striking too high on the galembo
 NARRATION: Teachers of this dance warn against: bending the body or spine incorrectly instead of keeping it flat
 NARRATION: Teachers of this dance warn against: bending the raised leg incorrectly instead of keeping it sideways and flat
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the rhythmic hand-slapping and arm gestures of the silat blocks while seated in a circle. · For children: A 'follow the leader' game where children mimic the martial poses and trouser slaps in a circle.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the rhythmic hand-slapping and arm gestures of the silat blocks while seated in a circle. · For children: A 'follow the leader' game where children mimic the martial poses and trouser slaps in a circle. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3.
@@ -233,17 +223,17 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: The Galombang Walk.
+NARRATION: You can now: the building the dance of Randai.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Narrative Transition · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Randai · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Narrative Transition.
-NARRATION: Level: 3. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Randai.
+NARRATION: Level: advanced. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -266,7 +256,6 @@ NEEDS: tempo, meter
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Slap the sides of the wide-legged trousers to create a percussive 'clap' sound on specific beats.
 NARRATION: Step 2: Transition from movement to a stationary crouch for the dramatic storytelling segments.
-NARRATION: Drill: Practice transitioning from the active galombang to a stationary acting pose.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -274,7 +263,6 @@ COUNTS: 1-2-3 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Galombang: The circular movement sequence based on silat that transitions between story scenes.
-NARRATION: Drill: Coordinate the group stop with a vocal cue from the singer.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -284,7 +272,6 @@ COUNTS: 1-2-3 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Maintain character while in the circular formation.
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -295,9 +282,7 @@ NARRATION: Teachers of this dance warn against: striking too high on the galembo
 NARRATION: Teachers of this dance warn against: bending the body or spine incorrectly instead of keeping it flat
 NARRATION: Teachers of this dance warn against: bending the raised leg incorrectly instead of keeping it sideways and flat
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the rhythmic hand-slapping and arm gestures of the silat blocks while seated in a circle. · For children: A 'follow the leader' game where children mimic the martial poses and trouser slaps in a circle.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the rhythmic hand-slapping and arm gestures of the silat blocks while seated in a circle. · For children: A 'follow the leader' game where children mimic the martial poses and trouser slaps in a circle. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3.
@@ -307,7 +292,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Narrative Transition.
+NARRATION: You can now: the dancing it fully of Randai.
 NARRATION: Randai is a subclass of Indonesian folk dance and folk theater, with its physical vocabulary directly descending from the pencak silat martial arts tradition.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

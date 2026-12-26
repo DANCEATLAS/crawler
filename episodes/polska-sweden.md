@@ -92,11 +92,11 @@ NARRATION: Sources: 3 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the resting walk and internalize the 1-and-3 timing. · 13 min
+## Chapter 1 · First steps — the first steps of Polska (Sweden) · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the resting walk and internalize the 1-and-3 timing..
-NARRATION: Level: Level 1: The Resting Promenade. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Polska (Sweden).
+NARRATION: Level: beginner. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -120,7 +120,6 @@ NEEDS: tempo
 NARRATION: Step 1: Escort promenade walk stepping forward on count 1 and count 3 while pausing or gliding through count 2.
 NARRATION: Step 2: Close facing couple hold maintaining central axis of balance.
 NARRATION: Footwork from the sources: Walking steps timed to beats 1 and 3 during promenade; continuous pivot stepping supporting one full revolution per 3/4 bar during polska turns.
-NARRATION: Drill: Foot tap practice on counts 1 and 3 to fiddle music.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -129,7 +128,6 @@ COUNTS: 1-2-3, 2-2-3 (three counts a bar) · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Clockwise couple pivot executing one complete 360-degree rotation across the three beats of a single measure.
 NARRATION: Step 4: Bakmes turn rotating counterclockwise across two full measures (six beats) in western styles.
-NARRATION: Drill: Solo forward walking stepping on counts 1 and 3, holding on count 2.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-2-3, 2-2-3 (three counts a bar) · repetitions: 3
@@ -138,7 +136,6 @@ COUNTS: 1-2-3, 2-2-3 (three counts a bar) · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Partner escort walk following the counterclockwise perimeter.
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -146,9 +143,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid pulling away from partner during rotation; avoid forcing even beats when dancing to asymmetrical regional polska fiddling.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the 1-and-3 foot tapping while seated, accompanying torso sway and partner hand holds on counts 1 and 3. · For children: Promenade parade: pairs march around the room stepping strictly on beats 1 and 3, freezing like statues whenever the fiddle stops.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the 1-and-3 foot tapping while seated, accompanying torso sway and partner hand holds on counts 1 and 3. · For children: Promenade parade: pairs march around the room stepping strictly on beats 1 and 3, freezing like statues whenever the fiddle stops. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3, 2-2-3 (three counts a bar).
@@ -158,18 +153,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the resting walk and internalize the 1-and-3 timing..
+NARRATION: You can now: the first steps of Polska (Sweden).
 NARRATION: Originally danced as village and social entertainment across rural parishes, polska expressed regional community identity, with distinct stylistic variations preserved between villages only a few kilometers apart.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Learn rotational partner mechanics across two full measures. · 13 min
+## Chapter 2 · Building the dance — the building the dance of Polska (Sweden) · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Learn rotational partner mechanics across two full measures..
-NARRATION: Level: Level 2: The Two-Bar Bakmes. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Polska (Sweden).
+NARRATION: Level: intermediate. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -191,7 +186,6 @@ NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Underarm turn pattern releasing one hand to let partner pass underneath before reconnecting (slängpolska style).
-NARRATION: Drill: Facing partner balance and counter-tension check.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -200,7 +194,6 @@ COUNTS: 1-2-3, 2-2-3 (three counts a bar) · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Polska turn: Clockwise couple rotation completing one full 360-degree turn per measure.
 NARRATION: Bakmes turn: Counterclockwise couple rotation completing one full revolution over two measures.
-NARRATION: Drill: Step pattern for half-turn per bar rotating counterclockwise.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -210,7 +203,6 @@ COUNTS: 1-2-3, 2-2-3 (three counts a bar) · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Seamless transition from escort walk into bakmes rotation.
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -218,9 +210,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid pulling away from partner during rotation; avoid forcing even beats when dancing to asymmetrical regional polska fiddling.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the 1-and-3 foot tapping while seated, accompanying torso sway and partner hand holds on counts 1 and 3. · For children: Promenade parade: pairs march around the room stepping strictly on beats 1 and 3, freezing like statues whenever the fiddle stops.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the 1-and-3 foot tapping while seated, accompanying torso sway and partner hand holds on counts 1 and 3. · For children: Promenade parade: pairs march around the room stepping strictly on beats 1 and 3, freezing like statues whenever the fiddle stops. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3, 2-2-3 (three counts a bar).
@@ -230,18 +220,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Learn rotational partner mechanics across two full measures..
+NARRATION: You can now: the building the dance of Polska (Sweden).
 NARRATION: King Sigismund (connected to the arrival of Polish musicians in Sweden around 1587).
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Execute continuous clockwise rotations at one turn per measure. · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Polska (Sweden) · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Execute continuous clockwise rotations at one turn per measure..
-NARRATION: Level: Level 3: The Full Polska Turn. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Polska (Sweden).
+NARRATION: Level: advanced. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -264,7 +254,6 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Bakmes turn rotating counterclockwise across two full measures (six beats) in western styles.
 NARRATION: Step 2: Underarm turn pattern releasing one hand to let partner pass underneath before reconnecting (slängpolska style).
-NARRATION: Drill: Pivot step mechanics turning 360 degrees across beats 1, 2, and 3.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -273,7 +262,6 @@ COUNTS: 1-2-3, 2-2-3 (three counts a bar) · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Slängpolska underarm turn: Intricate spot turn with underarm passes and shifting hand holds.
 NARRATION: Escort promenade: Resting forward walk stepping specifically on beats one and three.
-NARRATION: Drill: Coupled pivot maintaining shared rotational axis.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -283,7 +271,6 @@ COUNTS: 1-2-3, 2-2-3 (three counts a bar) · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Alternating four bars of promenade with four bars of polska turns.
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -291,9 +278,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid pulling away from partner during rotation; avoid forcing even beats when dancing to asymmetrical regional polska fiddling.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the 1-and-3 foot tapping while seated, accompanying torso sway and partner hand holds on counts 1 and 3. · For children: Promenade parade: pairs march around the room stepping strictly on beats 1 and 3, freezing like statues whenever the fiddle stops.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the 1-and-3 foot tapping while seated, accompanying torso sway and partner hand holds on counts 1 and 3. · For children: Promenade parade: pairs march around the room stepping strictly on beats 1 and 3, freezing like statues whenever the fiddle stops. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3, 2-2-3 (three counts a bar).
@@ -303,7 +288,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Execute continuous clockwise rotations at one turn per measure..
+NARRATION: You can now: the dancing it fully of Polska (Sweden).
 NARRATION: Derived from Renaissance/Baroque court dances including the polonaise, minuet, and early Nordic song melodies (visor); sibling to Norwegian pols, springleik, and springar, and Finnish/Danish polsk; parent offshoot to the early 20th-century Swedish national dance, the hambo.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

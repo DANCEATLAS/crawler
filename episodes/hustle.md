@@ -93,11 +93,11 @@ NARRATION: Sources: 3 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the '&1 2 3' rhythm without swinging or rocking the hips aggressively. · 13 min
+## Chapter 1 · First steps — the first steps of Hustle · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the '&1 2 3' rhythm without swinging or rocking the hips aggressively..
-NARRATION: Level: Level 1: The Syncopated Basic. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Hustle.
+NARRATION: Level: beginner. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -121,7 +121,6 @@ NEEDS: tempo
 NARRATION: Step 1: Leader steps back on the left foot, followed by a forward replacement step on the right foot (&1 count)
 NARRATION: Step 2: Leader steps forward or sideways on the left foot (count 2)
 NARRATION: Footwork from the sources: Leader begins back-forward steps with the left foot (&1 or 1, 2), stepping without swinging or rocking due to high speed; follower executes natural opposite footwork; count patterns include '&1 2 3', '1, 2 & 3', '1&23', '12&3', or '123&'.
-NARRATION: Drill: Practice the back-and-forward foot action on '&1' in place without shifting body weight too far backward.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -130,7 +129,6 @@ COUNTS: 1-2-3-4 / and-1-and-2 · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Leader steps forward or sideways on the right foot (count 3), completing the basic syncopated module
 NARRATION: Step 4: Rotate 180 degrees clockwise between counts 2 and 3 after the rock-step for a basic Turn
-NARRATION: Drill: Walk counts '2' and '3' with continuous forward movement, adding a soft hip roll.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4 / and-1-and-2 · repetitions: 3
@@ -139,7 +137,6 @@ COUNTS: 1-2-3-4 / and-1-and-2 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Count out loud: '&1, 2, 3' against a straight four-on-the-floor disco beat.
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -148,9 +145,7 @@ MUSIC: lesson_slow then lesson_full
 NARRATION: Avoid rocking back on the heels during the rock-step; avoid jerky or over-accentuated hip hits on counts 2 and 3; avoid dancing with swing-style delayed bounce.
 NARRATION: Teachers of this dance warn against: putting all weight on the rock step
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the '&1 2 3' foot rhythm seated by tapping the left heel and toe on '&1', followed by alternate flat foot steps on 2 and 3, mimicking the arm bellows of the Wheel with hands clasped. · For children: 'The Bellows Wheel Challenge': Partners link hands and try to steer together like a ship's wheel for 180 degrees before freezing on the count of 3.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the '&1 2 3' foot rhythm seated by tapping the left heel and toe on '&1', followed by alternate flat foot steps on 2 and 3, mimicking the arm bellows of the Wheel with hands clasped. · For children: 'The Bellows Wheel Challenge': Partners link hands and try to steer together like a ship's wheel for 180 degrees before freezing on the count of 3. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4 / and-1-and-2.
@@ -160,18 +155,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the '&1 2 3' rhythm without swinging or rocking the hips aggressively..
+NARRATION: You can now: the first steps of Hustle.
 NARRATION: The Hustle served as a youthful social rebellion against parental restrictions on slow grinding dances, quickly transforming into a tool for community peacemaking.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Execute clean 180-degree clockwise turns and side breaks with partner connection. · 13 min
+## Chapter 2 · Building the dance — the building the dance of Hustle · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Execute clean 180-degree clockwise turns and side breaks with partner connection..
-NARRATION: Level: Level 2: Directional Turns and Breaks. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Hustle.
+NARRATION: Level: intermediate. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -194,7 +189,6 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Rotate 180 degrees counterclockwise between counts 1 and 2 after the rock-step for a Left Turn
 NARRATION: Step 2: Execute the Wheel by maintaining a double hand-hold and pumping arms like a bellows while revolving 180 degrees clockwise
-NARRATION: Drill: Drill individual 180-degree clockwise pivot between counts 2 and 3, recovering directly into '&1'.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -203,7 +197,6 @@ COUNTS: 1-2-3-4 / and-1-and-2 · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: The Basic: Back-forward step initiated at the beginning of the count sequence without a rocking delay.
 NARRATION: Turn: 180-degree clockwise rotation executed between counts 2 and 3, followed by a rock-step.
-NARRATION: Drill: Practice the Left Turn pivot between counts 1 and 2.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -213,7 +206,6 @@ COUNTS: 1-2-3-4 / and-1-and-2 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Partner drill: Lead the Follower into an open Side Break, catching the left hand smoothly on count 3.
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -222,9 +214,7 @@ MUSIC: lesson_slow then lesson_full
 NARRATION: Avoid rocking back on the heels during the rock-step; avoid jerky or over-accentuated hip hits on counts 2 and 3; avoid dancing with swing-style delayed bounce.
 NARRATION: Teachers of this dance warn against: putting all weight on the rock step
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the '&1 2 3' foot rhythm seated by tapping the left heel and toe on '&1', followed by alternate flat foot steps on 2 and 3, mimicking the arm bellows of the Wheel with hands clasped. · For children: 'The Bellows Wheel Challenge': Partners link hands and try to steer together like a ship's wheel for 180 degrees before freezing on the count of 3.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the '&1 2 3' foot rhythm seated by tapping the left heel and toe on '&1', followed by alternate flat foot steps on 2 and 3, mimicking the arm bellows of the Wheel with hands clasped. · For children: 'The Bellows Wheel Challenge': Partners link hands and try to steer together like a ship's wheel for 180 degrees before freezing on the count of 3. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4 / and-1-and-2.
@@ -234,18 +224,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Execute clean 180-degree clockwise turns and side breaks with partner connection..
+NARRATION: You can now: the building the dance of Hustle.
 NARRATION: Key pioneers include Willie 'Marine Boy' Estrada, author of 'The Dancing Gangsters of the South Bronx: Rise of the Latin Hustle'; members of the Imperial Bachelors gang; Billy Fajardo and the performance team Disco Dance Dimensions; Latin Symbolics; television producer Marty Angelo, who created 'Disco Step-by-Step' and the Hustle Hall of Fame (later managed by Ron Bess and Mark James); musician Joe Bataan; DJ David Todd; songwriter Van McCoy; producer Charlie Kipps Jr.; and choreographer Deney Terrio.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Combine the bellows-action Wheel with dynamic inside loop spins. · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Hustle · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Combine the bellows-action Wheel with dynamic inside loop spins..
-NARRATION: Level: Level 3: Rotational Figures and Styling. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Hustle.
+NARRATION: Level: advanced. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -268,7 +258,6 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Rotate 180 degrees counterclockwise between counts 1 and 2 after the rock-step for a Left Turn
 NARRATION: Step 2: Execute the Wheel by maintaining a double hand-hold and pumping arms like a bellows while revolving 180 degrees clockwise
-NARRATION: Drill: Double hand-hold bellows arm pump drill while executing a 180-degree clockwise unit rotation.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -278,7 +267,6 @@ COUNTS: 1-2-3-4 / and-1-and-2 · repetitions: 3
 NARRATION: Left Turn: 180-degree counterclockwise rotation taken between counts 1 and 2, followed by a rock-step.
 NARRATION: Side Break: The leader releases the follower outward while retaining the left hand connection, then retrieves them.
 NARRATION: The Wheel: Couple joins in double hand-hold, pumps arms like a bellows, and rotates 180 degrees clockwise as a unit.
-NARRATION: Drill: Follower 360-degree counterclockwise Inside Turn drill under leader's arched left hand.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -288,7 +276,6 @@ COUNTS: 1-2-3-4 / and-1-and-2 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Continuous combination linking Basic, Inside Turn, Wheel, and Side Break.
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -297,9 +284,7 @@ MUSIC: lesson_slow then lesson_full
 NARRATION: Avoid rocking back on the heels during the rock-step; avoid jerky or over-accentuated hip hits on counts 2 and 3; avoid dancing with swing-style delayed bounce.
 NARRATION: Teachers of this dance warn against: putting all weight on the rock step
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the '&1 2 3' foot rhythm seated by tapping the left heel and toe on '&1', followed by alternate flat foot steps on 2 and 3, mimicking the arm bellows of the Wheel with hands clasped. · For children: 'The Bellows Wheel Challenge': Partners link hands and try to steer together like a ship's wheel for 180 degrees before freezing on the count of 3.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the '&1 2 3' foot rhythm seated by tapping the left heel and toe on '&1', followed by alternate flat foot steps on 2 and 3, mimicking the arm bellows of the Wheel with hands clasped. · For children: 'The Bellows Wheel Challenge': Partners link hands and try to steer together like a ship's wheel for 180 degrees before freezing on the count of 3. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4 / and-1-and-2.
@@ -309,7 +294,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Combine the bellows-action Wheel with dynamic inside loop spins..
+NARRATION: You can now: the dancing it fully of Hustle.
 NARRATION: Hustle shares technical and stylistic ancestry with Mambo, Salsa, and single-step Swing, while integrating the undulating torso and hip isolations of son cubano.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

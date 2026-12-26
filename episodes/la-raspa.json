@@ -2,7 +2,7 @@
  "slug": "la-raspa",
  "name": "La Raspa",
  "pack_version": "e2",
- "built_at": "2026-12-26T03:48:18Z",
+ "built_at": "2026-12-26T07:57:20Z",
  "researched_at": "2026-11-26T19:31:37Z",
  "qc_score": 9.25,
  "status": "draft",
@@ -123,7 +123,7 @@
      "The music is defined by a 6/8 time signature and the use of the Güiro, a scraper instrument that produces a ratchet-like sound.",
      "It is often performed by folk ensembles and is a key component of the 'Mexican Hat Dance' medley.",
      "Listen for the Güiro, Violin, Trumpet, Guitar.",
-     "The pulse is 6/8 at about 120 beats a minute.",
+     "The pulse is 6/8.",
      "A bright, driving 6/8 melody characterized by the prominent, rhythmic rasping sound of the Güiro scraper and brassy mariachi-style accents."
     ],
     "on_screen": [
@@ -131,7 +131,10 @@
      "Verified recording — MISSING",
      "Waveform or rhythm-pattern graphic: Continuous eighth notes with emphasis on the 1 and 4"
     ],
-    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original"
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "tempo"
+    ]
    },
    {
     "code": "costume",
@@ -214,16 +217,16 @@
   {
    "chapter": 1,
    "title": "First steps",
-   "goal": "Master the basic heel-switch",
-   "level": "The Scrape",
+   "goal": "the first steps of La Raspa",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 1 — First steps. Today: Master the basic heel-switch.",
-      "Level: The Scrape. Difficulty of the dance overall: beginner."
+      "Chapter 1 — First steps. Today: the first steps of La Raspa.",
+      "Level: beginner. Difficulty of the dance overall: beginner."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -255,9 +258,12 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 84 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
@@ -266,8 +272,7 @@
      "narration": [
       "Step 1: Jump and extend the right heel forward while leaning slightly back.",
       "Step 2: Jump and switch, extending the left heel forward.",
-      "Footwork from the sources: Alternating heel-forward jumps (bleking steps) in a 'quick-quick-slow' or '1-2-3' rhythm.",
-      "Drill: Slow motion heel touches without the jump"
+      "Footwork from the sources: Alternating heel-forward jumps (bleking steps) in a 'quick-quick-slow' or '1-2-3' rhythm."
      ],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); three repetitions",
@@ -283,8 +288,7 @@
      "duration_s": 150,
      "narration": [
       "Step 3: Jump and switch back to the right heel.",
-      "Step 4: Pause or clap on the final beat of the sequence.",
-      "Drill: Rhythmic clapping to the 6/8 beat"
+      "Step 4: Pause or clap on the final beat of the sequence."
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo"
@@ -300,8 +304,7 @@
      "narration": [
       "Step A, then Step B, without stopping. Slow first.",
       "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: The '1-2-3' jump-switch sequence"
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
      ],
      "on_screen": [
       "Split screen: front view / back view",
@@ -317,14 +320,10 @@
       "Leaning too far forward, which disrupts the 'scraping' aesthetic and balance."
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Perform the heel-thrusts while seated, extending legs forward alternately to the rhythm. · For children: The 'Chicken Scratch' game: dancers must mimic a chicken's movements during the scraping part."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Perform the heel-thrusts while seated, extending legs forward alternately to the rhythm.",
-      "For children: The 'Chicken Scratch' game: dancers must mimic a chicken's movements during the scraping part."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -337,7 +336,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 120 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -346,7 +345,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Master the basic heel-switch.",
+      "You can now: the first steps of La Raspa.",
       "La Raspa is a celebratory dance used for social gatherings.",
       "Next: Chapter 2."
      ],
@@ -361,16 +360,16 @@
   {
    "chapter": 2,
    "title": "Building the dance",
-   "goal": "Coordinate with a partner",
-   "level": "The Spin",
+   "goal": "the building the dance of La Raspa",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 2 — Building the dance. Today: Coordinate with a partner.",
-      "Level: The Spin. Difficulty of the dance overall: beginner."
+      "Chapter 2 — Building the dance. Today: the building the dance of La Raspa.",
+      "Level: intermediate. Difficulty of the dance overall: beginner."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -402,17 +401,19 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 84 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
      "narration": [
-      "Step 1: Link elbows with a partner and skip in a circle during the chorus.",
-      "Drill: Elbow-link positioning"
+      "Step 1: Link elbows with a partner and skip in a circle during the chorus."
      ],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); three repetitions",
@@ -427,8 +428,7 @@
      "title": "Step B — the next layer",
      "duration_s": 150,
      "narration": [
-      "The Scraping Step: A rhythmic jump-kick where the heel touches the floor in front of the body.",
-      "Drill: Clockwise and counter-clockwise skipping"
+      "The Scraping Step: A rhythmic jump-kick where the heel touches the floor in front of the body."
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo",
@@ -445,8 +445,7 @@
      "narration": [
       "Step A, then Step B, without stopping. Slow first.",
       "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: Transitioning from footwork to the spin"
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
      ],
      "on_screen": [
       "Split screen: front view / back view",
@@ -462,14 +461,10 @@
       "Leaning too far forward, which disrupts the 'scraping' aesthetic and balance."
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Perform the heel-thrusts while seated, extending legs forward alternately to the rhythm. · For children: The 'Chicken Scratch' game: dancers must mimic a chicken's movements during the scraping part."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Perform the heel-thrusts while seated, extending legs forward alternately to the rhythm.",
-      "For children: The 'Chicken Scratch' game: dancers must mimic a chicken's movements during the scraping part."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -482,7 +477,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 120 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -491,7 +486,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Coordinate with a partner.",
+      "You can now: the building the dance of La Raspa.",
       "Specific individual creators are not named in sources, but the dance was popularized internationally after 1950, spreading through social dance circles in Europe.",
       "Next: Chapter 3."
      ],
@@ -506,16 +501,16 @@
   {
    "chapter": 3,
    "title": "Dancing it fully",
-   "goal": "Full dance sequence",
-   "level": "The Celebration",
+   "goal": "the dancing it fully of La Raspa",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 3 — Dancing it fully. Today: Full dance sequence.",
-      "Level: The Celebration. Difficulty of the dance overall: beginner."
+      "Chapter 3 — Dancing it fully. Today: the dancing it fully of La Raspa.",
+      "Level: advanced. Difficulty of the dance overall: beginner."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -547,9 +542,12 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 84 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
@@ -557,8 +555,7 @@
      "duration_s": 150,
      "narration": [
       "Step 1: Pause or clap on the final beat of the sequence.",
-      "Step 2: Link elbows with a partner and skip in a circle during the chorus.",
-      "Drill: Combining 4 sets of scrapes with 1 spin"
+      "Step 2: Link elbows with a partner and skip in a circle during the chorus."
      ],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); three repetitions",
@@ -573,8 +570,7 @@
      "title": "Step B — the next layer",
      "duration_s": 150,
      "narration": [
-      "The Scraping Step: A rhythmic jump-kick where the heel touches the floor in front of the body.",
-      "Drill: Maintaining tempo through the transition"
+      "The Scraping Step: A rhythmic jump-kick where the heel touches the floor in front of the body."
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo",
@@ -591,8 +587,7 @@
      "narration": [
       "Step A, then Step B, without stopping. Slow first.",
       "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: Adding traditional arm flourishes"
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
      ],
      "on_screen": [
       "Split screen: front view / back view",
@@ -608,14 +603,10 @@
       "Leaning too far forward, which disrupts the 'scraping' aesthetic and balance."
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Perform the heel-thrusts while seated, extending legs forward alternately to the rhythm. · For children: The 'Chicken Scratch' game: dancers must mimic a chicken's movements during the scraping part."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Perform the heel-thrusts while seated, extending legs forward alternately to the rhythm.",
-      "For children: The 'Chicken Scratch' game: dancers must mimic a chicken's movements during the scraping part."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -628,7 +619,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 120 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -637,7 +628,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Full dance sequence.",
+      "You can now: the dancing it fully of La Raspa.",
       "Subclass of Mexican folk dance; potentially influenced by or related to the European 'Wechselhupftanz' (alternating jump dance) tradition.",
       "You know the dance. Go and dance it with people."
      ],
@@ -654,7 +645,7 @@
   "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
   "rights_status": "not_assessed",
   "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
-  "tempo_bpm": 120,
+  "tempo_bpm": null,
   "meter": "6/8",
   "rhythm_pattern": "Continuous eighth notes with emphasis on the 1 and 4",
   "instruments": [
@@ -674,7 +665,7 @@
   ],
   "sound_description": "A bright, driving 6/8 melody characterized by the prominent, rhythmic rasping sound of the Güiro scraper and brassy mariachi-style accents.",
   "listen_before_composing": [],
-  "prompt": "Original instrumental composition in the musical world of La Raspa (Mexico). Meter 6/8. Tempo about 120 bpm. Rhythm pattern: Continuous eighth notes with emphasis on the 1 and 4. Instruments: Güiro, Violin, Trumpet, Guitar, Vihuela. Vocal style: Usually instrumental; occasional rhythmic shouts. Form: A-B (Scraping section followed by a melodic chorus). Mood: playful, energetic, festive, rhythmic. It should sound like this: A bright, driving 6/8 melody characterized by the prominent, rhythmic rasping sound of the Güiro scraper and brassy mariachi-style accents. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "prompt": "Original instrumental composition in the musical world of La Raspa (Mexico). Meter 6/8. Rhythm pattern: Continuous eighth notes with emphasis on the 1 and 4. Instruments: Güiro, Violin, Trumpet, Guitar, Vihuela. Vocal style: Usually instrumental; occasional rhythmic shouts. Form: A-B (Scraping section followed by a melodic chorus). Mood: playful, energetic, festive, rhythmic. It should sound like this: A bright, driving 6/8 melody characterized by the prominent, rhythmic rasping sound of the Güiro scraper and brassy mariachi-style accents. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
   "tracks": [
    {
     "id": "theme",
@@ -690,13 +681,13 @@
     "id": "lesson_slow",
     "use": "chapters: step practice",
     "length_s": 240,
-    "tempo_bpm": 84
+    "tempo_bpm": null
    },
    {
     "id": "lesson_full",
     "use": "chapters: dance it to the music",
     "length_s": 240,
-    "tempo_bpm": 120
+    "tempo_bpm": null
    }
   ],
   "rules": [
@@ -813,6 +804,7 @@
   ]
  },
  "gaps": [
+  "tempo (bpm)",
   "a verified recording to listen to",
   "licensed images (3 needed)",
   "licensed reference footage"
@@ -825,6 +817,6 @@
  "claims_verified": 7,
  "claims": 7,
  "polished": false,
- "input_fingerprint": "6ca4686d25b34ef9fc11b6c0a7d2eaccf37b72f412255a3ab45aa659bcf733ae",
+ "input_fingerprint": "14238db768d27859da1629ca1b4b65398d265316aa926f3e5130bfa023142e7e",
  "hero_checked": "pass"
 }

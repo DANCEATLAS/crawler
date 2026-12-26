@@ -87,11 +87,11 @@ NARRATION: Sources: 2 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the side-to-side movement · 13 min
+## Chapter 1 · First steps — the first steps of Cupid Shuffle · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the side-to-side movement.
-NARRATION: Level: The Lateral Slide. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Cupid Shuffle.
+NARRATION: Level: beginner. Difficulty of the dance overall: beginner.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -115,7 +115,6 @@ NEEDS: tempo
 NARRATION: Step 1: Step to the right four times
 NARRATION: Step 2: Step to the left four times
 NARRATION: Footwork from the sources: Side-steps (grapevine or simple steps), heel digs, and a rhythmic march
-NARRATION: Drill: Four steps right with a clap
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -124,7 +123,6 @@ COUNTS: 1-2-3-4 / 5-6-7-8 · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Alternate heel touches in place four times
 NARRATION: Step 4: Turn 90 degrees to the left while 'walking it out'
-NARRATION: Drill: Four steps left with a clap
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4 / 5-6-7-8 · repetitions: 3
@@ -141,9 +139,7 @@ MUSIC: lesson_slow then lesson_full
 NARRATION: Over-complicating the steps; the goal is group synchronization
 NARRATION: Teachers of this dance warn against: stiff movements
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform side-taps with feet while seated; use heel touches in front; march in place for the turn without rotating the chair. · For children: Follow the Leader: The 'caller' adds a funny arm movement to the 'walk it out' section that everyone must copy.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform side-taps with feet while seated; use heel touches in front; march in place for the turn without rotating the chair. · For children: Follow the Leader: The 'caller' adds a funny arm movement to the 'walk it out' section that everyone must copy. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4 / 5-6-7-8.
@@ -153,18 +149,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the side-to-side movement.
+NARRATION: You can now: the first steps of Cupid Shuffle.
 NARRATION: The dance is performed at weddings, parties, and sporting events.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Maintain rhythm while alternating feet · 13 min
+## Chapter 2 · Building the dance — the building the dance of Cupid Shuffle · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Maintain rhythm while alternating feet.
-NARRATION: Level: The Heel Dig. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Cupid Shuffle.
+NARRATION: Level: intermediate. Difficulty of the dance overall: beginner.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -187,7 +183,6 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Step to the right four times
 NARRATION: Step 2: Step to the left four times
-NARRATION: Drill: Right heel touch and return
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -198,7 +193,6 @@ NARRATION: Step 3: Alternate heel touches in place four times
 NARRATION: Step 4: Turn 90 degrees to the left while 'walking it out'
 NARRATION: To the Right: Four steps to the right, often ending with a touch
 NARRATION: Heel Touch: Alternating heel digs in front of the body
-NARRATION: Drill: Left heel touch and return
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -208,7 +202,6 @@ COUNTS: 1-2-3-4 / 5-6-7-8 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Four consecutive touches in rhythm
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -217,9 +210,7 @@ MUSIC: lesson_slow then lesson_full
 NARRATION: Over-complicating the steps; the goal is group synchronization
 NARRATION: Teachers of this dance warn against: stiff movements
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform side-taps with feet while seated; use heel touches in front; march in place for the turn without rotating the chair. · For children: Follow the Leader: The 'caller' adds a funny arm movement to the 'walk it out' section that everyone must copy.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform side-taps with feet while seated; use heel touches in front; march in place for the turn without rotating the chair. · For children: Follow the Leader: The 'caller' adds a funny arm movement to the 'walk it out' section that everyone must copy. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4 / 5-6-7-8.
@@ -229,18 +220,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Maintain rhythm while alternating feet.
+NARRATION: You can now: the building the dance of Cupid Shuffle.
 NARRATION: Cupid (the artist), CeeLo Green (who recognized the artist on The Voice), and NFL player Ronnie Brown (who performed it as a celebration).
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Complete the 90-degree rotation · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Cupid Shuffle · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Complete the 90-degree rotation.
-NARRATION: Level: The Quarter Turn. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Cupid Shuffle.
+NARRATION: Level: advanced. Difficulty of the dance overall: beginner.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -263,7 +254,6 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Alternate heel touches in place four times
 NARRATION: Step 2: Turn 90 degrees to the left while 'walking it out'
-NARRATION: Drill: Marching in place for 8 counts
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -271,7 +261,6 @@ COUNTS: 1-2-3-4 / 5-6-7-8 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Walk it Out: A rhythmic 8-count turn to the left
-NARRATION: Drill: Gradual 90-degree turn to the left over 8 counts
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -281,7 +270,6 @@ COUNTS: 1-2-3-4 / 5-6-7-8 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Combining the turn with the 'walk it out' style
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -290,9 +278,7 @@ MUSIC: lesson_slow then lesson_full
 NARRATION: Over-complicating the steps; the goal is group synchronization
 NARRATION: Teachers of this dance warn against: stiff movements
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform side-taps with feet while seated; use heel touches in front; march in place for the turn without rotating the chair. · For children: Follow the Leader: The 'caller' adds a funny arm movement to the 'walk it out' section that everyone must copy.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform side-taps with feet while seated; use heel touches in front; march in place for the turn without rotating the chair. · For children: Follow the Leader: The 'caller' adds a funny arm movement to the 'walk it out' section that everyone must copy. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4 / 5-6-7-8.
@@ -302,7 +288,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Complete the 90-degree rotation.
+NARRATION: You can now: the dancing it fully of Cupid Shuffle.
 NARRATION: It is frequently compared to the 'Cha Cha Slide' by DJ Casper and belongs to the tradition of R&B instructional line dances.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

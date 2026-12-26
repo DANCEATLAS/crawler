@@ -92,11 +92,11 @@ NARRATION: Sources: 2 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master high single stepping and basic stick grip. · 13 min
+## Chapter 1 · First steps — the first steps of Border Morris · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master high single stepping and basic stick grip..
-NARRATION: Level: Basic. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Border Morris.
+NARRATION: Level: beginner. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -120,7 +120,6 @@ NEEDS: tempo
 NARRATION: Step 1: High single step (lifting knee high in a country dance style step-hop)
 NARRATION: Step 2: Stick clash (striking short wooden stick against partner's stick on phrase beats)
 NARRATION: Footwork from the sources: High single stepping akin to regional country dance steps; stepping can include clog dancing in specific industrial variants.
-NARRATION: Drill: Practice high knee step-hops in place.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -129,7 +128,6 @@ COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Ground clash (striking stick sharply downward against the floor or ground)
 NARRATION: Step 4: Bowing and hat-raising (formal salute figure performed during set movement)
-NARRATION: Drill: Partner stick taps on downbeats.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
@@ -145,9 +143,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid limp arm movements, soft stick contacts, or losing set alignment during high steps.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform stick clashes seated using lightweight sticks or foam batons, striking left, right, and center on downbeats. · For children: Stick-clash freeze game where children march high and clash sticks on signal, freezing when the music stops.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform stick clashes seated using lightweight sticks or foam batons, striking left, right, and center on downbeats. · For children: Stick-clash freeze game where children march high and clash sticks on signal, freezing when the music stops. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).
@@ -157,18 +153,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master high single stepping and basic stick grip..
+NARRATION: You can now: the first steps of Border Morris.
 NARRATION: Border Morris developed as a seasonal winter tradition performed by local villagers for personal enjoyment, social celebration, and fundraising.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Combine stepping with set figures and turnarounds. · 13 min
+## Chapter 2 · Building the dance — the building the dance of Border Morris · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Combine stepping with set figures and turnarounds..
-NARRATION: Level: Intermediate. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Border Morris.
+NARRATION: Level: intermediate. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -191,7 +187,6 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: High single step (lifting knee high in a country dance style step-hop)
 NARRATION: Step 2: Stick clash (striking short wooden stick against partner's stick on phrase beats)
-NARRATION: Drill: Line passes while maintaining high single steps.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -202,7 +197,6 @@ NARRATION: Step 3: Ground clash (striking stick sharply downward against the flo
 NARRATION: Step 4: Bowing and hat-raising (formal salute figure performed during set movement)
 NARRATION: Stick Clash: Rhythmic, forceful striking of short wooden sticks with a partner.
 NARRATION: Ground Clash: Striking the stick firmly directly onto the ground surface.
-NARRATION: Drill: Alternating overhead and low stick clashes.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -219,9 +213,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid limp arm movements, soft stick contacts, or losing set alignment during high steps.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform stick clashes seated using lightweight sticks or foam batons, striking left, right, and center on downbeats. · For children: Stick-clash freeze game where children march high and clash sticks on signal, freezing when the music stops.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform stick clashes seated using lightweight sticks or foam batons, striking left, right, and center on downbeats. · For children: Stick-clash freeze game where children march high and clash sticks on signal, freezing when the music stops. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).
@@ -231,18 +223,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Combine stepping with set figures and turnarounds..
+NARRATION: You can now: the building the dance of Border Morris.
 NARRATION: Key figures include folklorist E.C. Cawte, who documented the tradition and proposed its classification; Cecil Sharp and Ella Mary Leather, who collected tunes in Leominster in 1909 from gypsy fiddler John Locke; Tom Postons, a Leominster dancer whose recollections helped revive local stick dances; Dave Jones and Keith Francis of Silurian Morris; and John Kirkpatrick, founder of the Shropshire Bedlams in 1975.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Execute a full village dance routine with whooping and ground clashes. · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Border Morris · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Execute a full village dance routine with whooping and ground clashes..
-NARRATION: Level: Advanced. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Border Morris.
+NARRATION: Level: advanced. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -265,7 +257,6 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Ground clash (striking stick sharply downward against the floor or ground)
 NARRATION: Step 2: Bowing and hat-raising (formal salute figure performed during set movement)
-NARRATION: Drill: Full speed sequence integration with live music.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -273,7 +264,6 @@ COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: High Single Step: An elevated, bouncy single step-hop derived from local country dancing.
-NARRATION: Drill: Ground clash and hat-raise timing.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -290,9 +280,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid limp arm movements, soft stick contacts, or losing set alignment during high steps.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform stick clashes seated using lightweight sticks or foam batons, striking left, right, and center on downbeats. · For children: Stick-clash freeze game where children march high and clash sticks on signal, freezing when the music stops.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform stick clashes seated using lightweight sticks or foam batons, striking left, right, and center on downbeats. · For children: Stick-clash freeze game where children march high and clash sticks on signal, freezing when the music stops. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).
@@ -302,7 +290,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Execute a full village dance routine with whooping and ground clashes..
+NARRATION: You can now: the dancing it fully of Border Morris.
 NARRATION: Border Morris is a sub-branch of the broader English Morris dance family tree, closely linked to regional Welsh border folk customs and mummers' plays.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

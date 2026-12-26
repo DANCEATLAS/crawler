@@ -89,11 +89,11 @@ NARRATION: Sources: 7 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Learn basic muscle contraction (hit) · 13 min
+## Chapter 1 · First steps — the first steps of Popping · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Learn basic muscle contraction (hit).
-NARRATION: Level: Beginner. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Popping.
+NARRATION: Level: beginner. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -115,14 +115,12 @@ MUSIC: lesson_slow (clicks only until the step lands)
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Neck-o-flex
 NARRATION: Footwork from the sources: includes steps like the Fresno, transferring body weight left to right by shifting heels like car windshield wipers
-NARRATION: Drill: Isolate the chest pop
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: boom / ca-ca-ca · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Drill: Isolate arm hits to the snare
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: boom / ca-ca-ca · repetitions: 3
@@ -132,7 +130,6 @@ NEEDS: teaching steps
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Practice steady posture
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -142,9 +139,7 @@ NARRATION: Teachers of this dance warn against: overdoing the arms during vibrat
 NARRATION: Teachers of this dance warn against: going from fast to slow continuously without stopping
 NARRATION: Teachers of this dance warn against: going too fast and lacking musicality
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform upper body hits and arm isolations while seated in a chair · For children: Freeze-dance game mimicking a robot or animation stop-motion
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform upper body hits and arm isolations while seated in a chair · For children: Freeze-dance game mimicking a robot or animation stop-motion (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: boom / ca-ca-ca.
@@ -154,18 +149,18 @@ ON SCREEN: Track: lesson_full at 105 bpm
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Learn basic muscle contraction (hit).
+NARRATION: You can now: the first steps of Popping.
 NARRATION: Popping is performed in social gatherings, talent shows, showcases, and competitive street battles where dancers improvise and interact with crowds and peers.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Execute the Fresno footwork · 13 min
+## Chapter 2 · Building the dance — the building the dance of Popping · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Execute the Fresno footwork.
-NARRATION: Level: Intermediate. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Popping.
+NARRATION: Level: intermediate. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -186,7 +181,6 @@ MUSIC: lesson_slow (clicks only until the step lands)
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Neck-o-flex
-NARRATION: Drill: Weight shift with heels
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -195,7 +189,6 @@ COUNTS: boom / ca-ca-ca · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Fresno: transferring body weight left to right by shifting heels in an offset motion
 NARRATION: Neck-o-flex: turning the head and body separately in 180-degree increments
-NARRATION: Drill: Combine Fresno with a chest hit
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -205,7 +198,6 @@ COUNTS: boom / ca-ca-ca · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Isolate head turns
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -215,9 +207,7 @@ NARRATION: Teachers of this dance warn against: overdoing the arms during vibrat
 NARRATION: Teachers of this dance warn against: going from fast to slow continuously without stopping
 NARRATION: Teachers of this dance warn against: going too fast and lacking musicality
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform upper body hits and arm isolations while seated in a chair · For children: Freeze-dance game mimicking a robot or animation stop-motion
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform upper body hits and arm isolations while seated in a chair · For children: Freeze-dance game mimicking a robot or animation stop-motion (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: boom / ca-ca-ca.
@@ -227,18 +217,18 @@ ON SCREEN: Track: lesson_full at 105 bpm
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Execute the Fresno footwork.
+NARRATION: You can now: the building the dance of Popping.
 NARRATION: Key figures in popping history include Boogaloo Sam (Sam Solomon), Boogaloo Shrimp (Michael Chambers), Popin' Pete, Nonstop, Mr. Wiggles, Suga Pop, Salah, Skeeter Rabbit, Slim Boogie, Mr. Animation, Poppin John, and Salah Benlemqawanssa.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Combine waving and tutting · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Popping · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Combine waving and tutting.
-NARRATION: Level: Advanced. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Popping.
+NARRATION: Level: advanced. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -259,7 +249,6 @@ MUSIC: lesson_slow (clicks only until the step lands)
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Neck-o-flex
-NARRATION: Drill: Geometric hand angles
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -268,7 +257,6 @@ COUNTS: boom / ca-ca-ca · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Fresno: transferring body weight left to right by shifting heels in an offset motion
 NARRATION: Neck-o-flex: turning the head and body separately in 180-degree increments
-NARRATION: Drill: Fluid arm waves
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -278,7 +266,6 @@ COUNTS: boom / ca-ca-ca · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Improvisational battle flow
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -288,9 +275,7 @@ NARRATION: Teachers of this dance warn against: overdoing the arms during vibrat
 NARRATION: Teachers of this dance warn against: going from fast to slow continuously without stopping
 NARRATION: Teachers of this dance warn against: going too fast and lacking musicality
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform upper body hits and arm isolations while seated in a chair · For children: Freeze-dance game mimicking a robot or animation stop-motion
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform upper body hits and arm isolations while seated in a chair · For children: Freeze-dance game mimicking a robot or animation stop-motion (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: boom / ca-ca-ca.
@@ -300,7 +285,7 @@ ON SCREEN: Track: lesson_full at 105 bpm
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Combine waving and tutting.
+NARRATION: You can now: the dancing it fully of Popping.
 NARRATION: Popping developed directly from the Oakland boogaloo tradition and influenced subsequent street dance traditions, including hip-hop dance styles and turfing.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

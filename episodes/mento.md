@@ -2,7 +2,7 @@
 
 *Status: draft · built 2026-12-26 · judge 9.25 · 6/6 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): licensed images (3 needed); licensed reference footage
+**Gaps** (handed to the research queue): tempo (bpm); licensed images (3 needed); licensed reference footage
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)
@@ -44,12 +44,13 @@ MUSIC: diegetic (the video's own sound), underscore under narration
 NARRATION: Acoustic ensembles featuring banjo, guitar, hand drums, and the rhumba box (a bass mbira).
 NARRATION: Percussion often includes maracas and metal scrapers like the guayo.
 NARRATION: Listen for the Banjo, Acoustic guitar, Rhumba box (marímbula), Hand drums.
-NARRATION: The pulse is 4/4 at about 110 beats a minute.
+NARRATION: The pulse is 4/4.
 NARRATION: An acoustic, percussive sound dominated by the bright, metallic plucking of the banjo and the deep, resonant 'thump' of the rhumba box. The rhythm is highly syncopated, creating a 'loping' feel that invites movement.
 ON SCREEN: Instrument names on screen as each is mentioned
 ON SCREEN: Listen later: Day-O (The Banana Boat Song) — Harry Belafonte; Blu-Lu-Lup — Lord Fly; Take Her to Jamaica — Lord Messam
 ON SCREEN: Waveform or rhythm-pattern graphic: 
 MUSIC: the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original
+NEEDS: tempo
 
 ### 6. The costume and the setting (60 s) · `costume`
 NARRATION: Performed at rural house parties, tea parties, and nine-nights.
@@ -89,11 +90,11 @@ NARRATION: Sources: 6 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the 3-3-2 rhythm · 13 min
+## Chapter 1 · First steps — the first steps of Mento · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the 3-3-2 rhythm.
-NARRATION: Level: The Pulse. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Mento.
+NARRATION: Level: beginner. Difficulty of the dance overall: beginner.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -108,14 +109,14 @@ MUSIC: silence
 NARRATION: Count: 1-2-3-4 then 5-6-7-8 (eight counts, two bars). The meter is 4/4.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 77 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Maintain a constant bent-knee posture (soft bounce).
 NARRATION: Step 2: Shift weight from side to side in a 3-3-2 rhythm.
 NARRATION: Footwork from the sources: Small, rhythmic steps following the 3-3-2 pattern; described as a 'careful balancing act.'
-NARRATION: Drill: Clap the 3-3-2 pattern: 1-2-3, 1-2-3, 1-2.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -124,7 +125,6 @@ COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Initiate a gentle pelvic circle or 'hip sway' on the syncopated beats.
 NARRATION: Step 4: Perform small 'dips' or 'feints' with the feet, mimicking a balancing act.
-NARRATION: Drill: March in place with bent knees on every beat.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
@@ -133,7 +133,6 @@ COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Accent the '1' of each group with a deeper knee bend.
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -141,30 +140,28 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid stiff legs or overly formal ballroom-style posture; the dance should feel 'country' and relaxed.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the 3-3-2 rhythm using hand claps and lap taps while seated. · For children: Musical statues using the 'feint' move when the music stops.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the 3-3-2 rhythm using hand claps and lap taps while seated. · For children: Musical statues using the 'feint' move when the music stops. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 110 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the 3-3-2 rhythm.
+NARRATION: You can now: the first steps of Mento.
 NARRATION: A secular music for entertainment and social commentary.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Integrate hip movement · 13 min
+## Chapter 2 · Building the dance — the building the dance of Mento · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Integrate hip movement.
-NARRATION: Level: The Sway. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Mento.
+NARRATION: Level: intermediate. Difficulty of the dance overall: beginner.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -179,12 +176,12 @@ MUSIC: silence
 NARRATION: Count: 1-2-3-4 then 5-6-7-8 (eight counts, two bars). The meter is 4/4.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 77 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Maintain loose contact with a partner while rotating slowly in space.
-NARRATION: Drill: Isolate the hips in a circular motion while feet are stationary.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -193,7 +190,6 @@ COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Pelvic Circling: Rhythmic rotation of the hips following the bass line of the rhumba box.
 NARRATION: The Feint: A subtle shift in weight or foot placement that mimics a loss of balance.
-NARRATION: Drill: Combine the 3-3-2 footwork with a hip sway on the third beat.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -203,7 +199,6 @@ COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Practice the 'feint'—a sudden weight shift to the side.
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -211,19 +206,17 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid stiff legs or overly formal ballroom-style posture; the dance should feel 'country' and relaxed.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the 3-3-2 rhythm using hand claps and lap taps while seated. · For children: Musical statues using the 'feint' move when the music stops.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the 3-3-2 rhythm using hand claps and lap taps while seated. · For children: Musical statues using the 'feint' move when the music stops. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).
 NARRATION: Full tempo, the whole sequence, twice. Formation: Couples dancing in a shared space, often moving in small circles or staying in place.
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 110 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Integrate hip movement.
+NARRATION: You can now: the building the dance of Mento.
 NARRATION: Major artists include Count Lasher, Lord Flea, Harold Richardson, Louise Bennett, and The Jolly Boys.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
@@ -249,8 +242,9 @@ MUSIC: silence
 NARRATION: Count: 1-2-3-4 then 5-6-7-8 (eight counts, two bars). The meter is 4/4.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 77 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Perform small 'dips' or 'feints' with the feet, mimicking a balancing act.
@@ -279,15 +273,13 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid stiff legs or overly formal ballroom-style posture; the dance should feel 'country' and relaxed.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the 3-3-2 rhythm using hand claps and lap taps while seated. · For children: Musical statues using the 'feint' move when the music stops.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the 3-3-2 rhythm using hand claps and lap taps while seated. · For children: Musical statues using the 'feint' move when the music stops. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).
 NARRATION: Full tempo, the whole sequence, twice. Formation: Couples dancing in a shared space, often moving in small circles or staying in place.
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 110 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
@@ -300,9 +292,9 @@ MUSIC: theme (10 s)
 
 ## Music brief (original, copyright-free)
 
-Original instrumental composition in the musical world of Mento (Jamaica). Meter 4/4. Tempo about 110 bpm. Instruments: Banjo, Acoustic guitar, Rhumba box (marímbula), Hand drums, Bamboo saxophone, Guayo (metal scraper). Vocal style: Call-and-response, witty, social commentary. Form: Strophic with repeating choruses. Mood: humorous, upbeat, rural, witty, acoustic. It should sound like this: An acoustic, percussive sound dominated by the bright, metallic plucking of the banjo and the deep, resonant 'thump' of the rhumba box. The rhythm is highly syncopated, creating a 'loping' feel that invites movement. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
+Original instrumental composition in the musical world of Mento (Jamaica). Meter 4/4. Instruments: Banjo, Acoustic guitar, Rhumba box (marímbula), Hand drums, Bamboo saxophone, Guayo (metal scraper). Vocal style: Call-and-response, witty, social commentary. Form: Strophic with repeating choruses. Mood: humorous, upbeat, rural, witty, acoustic. It should sound like this: An acoustic, percussive sound dominated by the bright, metallic plucking of the banjo and the deep, resonant 'thump' of the rhumba box. The rhythm is highly syncopated, creating a 'loping' feel that invites movement. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
 
-Tracks: theme (cold open and closing, 30 s); underscore (narration bed, low dynamics, 180 s); lesson_slow (chapters: step practice, 240 s, 77 bpm); lesson_full (chapters: dance it to the music, 240 s, 110 bpm)
+Tracks: theme (cold open and closing, 30 s); underscore (narration bed, low dynamics, 180 s); lesson_slow (chapters: step practice, 240 s); lesson_full (chapters: dance it to the music, 240 s)
 
 Listen before composing (never copy): Day-O (The Banana Boat Song) — Harry Belafonte; Blu-Lu-Lup — Lord Fly; Take Her to Jamaica — Lord Messam; Calypso — Harry Belafonte (1956)
 

@@ -90,10 +90,10 @@ NARRATION: Sources: 2 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the pestle grip · 13 min
+## Chapter 1 · First steps — the first steps of Mussoll · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the pestle grip.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Mussoll.
 NARRATION: Level: beginner. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
@@ -117,7 +117,6 @@ NEEDS: tempo, meter
 NARRATION: Step 1: March in two parallel rows holding the pestle vertically
 NARRATION: Step 2: Step forward in synchronization with the ghumot beat
 NARRATION: Footwork from the sources: Stepping forward to a specific beat in rows
-NARRATION: Drill: Vertical hold of the musall
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -125,7 +124,6 @@ MUSIC: lesson_slow
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Form a circle around a central point
 NARRATION: Step 4: Thrust the pestle downward and inward toward the center of the circle
-NARRATION: Drill: Rhythmic vertical strike
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 
@@ -133,7 +131,6 @@ MUSIC: lesson_slow
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Synchronized step-touch in a row
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -141,9 +138,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Breaking the synchronization of the pestle strikes
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the pounding motion with a lighter stick while seated in a circle · For children: A 'follow the leader' march with the 'bear' at the front
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the pounding motion with a lighter stick while seated in a circle · For children: A 'follow the leader' march with the 'bear' at the front (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: .
@@ -153,7 +148,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the pestle grip.
+NARRATION: You can now: the first steps of Mussoll.
 NARRATION: Originally a Shigmo tradition, it is now performed on the second day of the Goa Carnival.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
@@ -206,9 +201,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Breaking the synchronization of the pestle strikes
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the pounding motion with a lighter stick while seated in a circle · For children: A 'follow the leader' march with the 'bear' at the front
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the pounding motion with a lighter stick while seated in a circle · For children: A 'follow the leader' march with the 'bear' at the front (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: .
@@ -272,9 +265,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Breaking the synchronization of the pestle strikes
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the pounding motion with a lighter stick while seated in a circle · For children: A 'follow the leader' march with the 'bear' at the front
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the pounding motion with a lighter stick while seated in a circle · For children: A 'follow the leader' march with the 'bear' at the front (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: .

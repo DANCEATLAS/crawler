@@ -83,11 +83,11 @@ NARRATION: Sources: 2 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Establish the light, aristocratic posture of Persian concert presentation · 13 min
+## Chapter 1 · First steps — the first steps of Classical Persian Dance · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Establish the light, aristocratic posture of Persian concert presentation.
-NARRATION: Level: Level 1: Carriage and Poise. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Classical Persian Dance.
+NARRATION: Level: beginner. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -106,7 +106,6 @@ NEEDS: tempo, meter
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Footwork from the sources: Delicate footwork influenced by ballet principles introduced in 1928
-NARRATION: Drill: Upright spine alignment holding an imaginary jeweled aigrette headpiece
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 8
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -114,7 +113,6 @@ COUNTS: 1-2-3-4 · repetitions: 3
 NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Drill: Slow walking balance drill focusing on silent toe-heel weight transfers
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4 · repetitions: 3
@@ -134,9 +132,7 @@ NARRATION: Teachers of this dance warn against: صادقانه بالا بردن
 NARRATION: Teachers of this dance warn against: صاف آوردن دست بالا
 NARRATION: Teachers of this dance warn against: moving hands in the same line
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform seated in an upright chair, maintaining regal head carriage and performing gentle stepping motions with toes on the floor. · For children: 'The Royal Messenger': Dancers move across the room as lightly as feathers without making a sound to deliver a jewel to the Shah.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform seated in an upright chair, maintaining regal head carriage and performing gentle stepping motions with toes on the floor. · For children: 'The Royal Messenger': Dancers move across the room as lightly as feathers without making a sound to deliver a jewel to the Shah. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4.
@@ -146,18 +142,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Establish the light, aristocratic posture of Persian concert presentation.
+NARRATION: You can now: the first steps of Classical Persian Dance.
 NARRATION: Court dancers originally performed for entertainment in the Shah's court during momentous celebrations such as coronations, aristocratic weddings, and Norouz (Iranian new year).
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Execute gentle, ballet-influenced weight shifts across the floor · 13 min
+## Chapter 2 · Building the dance — the building the dance of Classical Persian Dance · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Execute gentle, ballet-influenced weight shifts across the floor.
-NARRATION: Level: Level 2: Delicate Footwork. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Classical Persian Dance.
+NARRATION: Level: intermediate. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -175,7 +171,6 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo, meter
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Drill: Light stepping drills maintaining elevated posture across small spaces
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 8
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -183,7 +178,6 @@ COUNTS: 1-2-3-4 · repetitions: 3
 NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Drill: Directional changes maintaining lightness and upper-body stillness
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4 · repetitions: 3
@@ -203,9 +197,7 @@ NARRATION: Teachers of this dance warn against: صادقانه بالا بردن
 NARRATION: Teachers of this dance warn against: صاف آوردن دست بالا
 NARRATION: Teachers of this dance warn against: moving hands in the same line
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform seated in an upright chair, maintaining regal head carriage and performing gentle stepping motions with toes on the floor. · For children: 'The Royal Messenger': Dancers move across the room as lightly as feathers without making a sound to deliver a jewel to the Shah.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform seated in an upright chair, maintaining regal head carriage and performing gentle stepping motions with toes on the floor. · For children: 'The Royal Messenger': Dancers move across the room as lightly as feathers without making a sound to deliver a jewel to the Shah. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4.
@@ -215,17 +207,17 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Execute gentle, ballet-influenced weight shifts across the floor.
+NARRATION: You can now: the building the dance of Classical Persian Dance.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Integrate musical response with stage presence · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Classical Persian Dance · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Integrate musical response with stage presence.
-NARRATION: Level: Level 3: Concert Artistry. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Classical Persian Dance.
+NARRATION: Level: advanced. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -243,7 +235,6 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo, meter
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Drill: Choreographic phrase matching a slow melodic line
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 8
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -251,7 +242,6 @@ COUNTS: 1-2-3-4 · repetitions: 3
 NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Drill: Stage entry and bow reflecting historical court decorum
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4 · repetitions: 3
@@ -271,9 +261,7 @@ NARRATION: Teachers of this dance warn against: صادقانه بالا بردن
 NARRATION: Teachers of this dance warn against: صاف آوردن دست بالا
 NARRATION: Teachers of this dance warn against: moving hands in the same line
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform seated in an upright chair, maintaining regal head carriage and performing gentle stepping motions with toes on the floor. · For children: 'The Royal Messenger': Dancers move across the room as lightly as feathers without making a sound to deliver a jewel to the Shah.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform seated in an upright chair, maintaining regal head carriage and performing gentle stepping motions with toes on the floor. · For children: 'The Royal Messenger': Dancers move across the room as lightly as feathers without making a sound to deliver a jewel to the Shah. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4.
@@ -283,7 +271,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Integrate musical response with stage presence.
+NARRATION: You can now: the dancing it fully of Classical Persian Dance.
 NARRATION: Evolved from Qajar-era Iranian court dance, cross-pollinated with Western classical ballet after 1928, and developed into twentieth-century concert stage dance.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

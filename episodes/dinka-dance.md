@@ -92,11 +92,11 @@ NARRATION: Sources: 2 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the cattle-horn posture and basic pulse. · 13 min
+## Chapter 1 · First steps — the first steps of Dinka jumping dance · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the cattle-horn posture and basic pulse..
-NARRATION: Level: Foundation. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Dinka jumping dance.
+NARRATION: Level: beginner. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -120,7 +120,6 @@ NEEDS: tempo
 NARRATION: Step 1: Stand with feet hip-width apart, weight on the balls of the feet.
 NARRATION: Step 2: Raise arms above the head, curving them inward to mimic bull horns.
 NARRATION: Footwork from the sources: Vertical jumping from the balls of the feet; rhythmic stepping in circular formations.
-NARRATION: Drill: Static arm hold in 'horn' shape for 2 minutes.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -129,7 +128,6 @@ COUNTS: count the Polyrhythmic bar out loud, then in pairs of bars · repetition
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Engage the core and perform a vertical leap, extending the legs fully.
 NARRATION: Step 4: Land softly on the balls of the feet and immediately prepare for the next pulse.
-NARRATION: Drill: Rhythmic weight shifting to a pentatonic beat.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: count the Polyrhythmic bar out loud, then in pairs of bars · repetitions: 3
@@ -138,7 +136,6 @@ COUNTS: count the Polyrhythmic bar out loud, then in pairs of bars · repetition
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Synchronized handclapping in 4/4 against a 3/4 pulse.
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -146,9 +143,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid improvisation before mastering the traditional form; respect the gender-segregated roles of the specific performance.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the 'horn' arm gestures and rhythmic handclapping while seated. · For children: A 'follow the leader' jumping game where children mimic the height of the leader.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the 'horn' arm gestures and rhythmic handclapping while seated. · For children: A 'follow the leader' jumping game where children mimic the height of the leader. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: count the Polyrhythmic bar out loud, then in pairs of bars.
@@ -158,18 +153,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the cattle-horn posture and basic pulse..
+NARRATION: You can now: the first steps of Dinka jumping dance.
 NARRATION: The dance is performed for rites of passage, marriage, and funerals.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Develop the calf strength for the Nilotic leap. · 13 min
+## Chapter 2 · Building the dance — the building the dance of Dinka jumping dance · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Develop the calf strength for the Nilotic leap..
-NARRATION: Level: The Pulse. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Dinka jumping dance.
+NARRATION: Level: intermediate. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -191,7 +186,6 @@ NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Join the communal circle, moving rhythmically to the pentatonic chant.
-NARRATION: Drill: Repeated small bounces on the balls of the feet.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -200,7 +194,6 @@ COUNTS: count the Polyrhythmic bar out loud, then in pairs of bars · repetition
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: The Horn Gesture: Raising both arms above the head and curving them to represent the horns of a bull.
 NARRATION: The Vertical Leap: A high jump performed from a standing start to demonstrate physical strength.
-NARRATION: Drill: Low-impact jumps maintaining a straight spine.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -210,7 +203,6 @@ COUNTS: count the Polyrhythmic bar out loud, then in pairs of bars · repetition
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Coordinating the 'horn' arms with a rhythmic step-touch.
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -218,9 +210,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid improvisation before mastering the traditional form; respect the gender-segregated roles of the specific performance.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the 'horn' arm gestures and rhythmic handclapping while seated. · For children: A 'follow the leader' jumping game where children mimic the height of the leader.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the 'horn' arm gestures and rhythmic handclapping while seated. · For children: A 'follow the leader' jumping game where children mimic the height of the leader. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: count the Polyrhythmic bar out loud, then in pairs of bars.
@@ -230,18 +220,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Develop the calf strength for the Nilotic leap..
+NARRATION: You can now: the building the dance of Dinka jumping dance.
 NARRATION: The sources do not name individual Dinka dancers, but note that 'master dancers and drummers' are responsible for teaching the youth to perform the movements exactly as passed down through generations.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Execute the full vertical leap within the circle. · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Dinka jumping dance · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Execute the full vertical leap within the circle..
-NARRATION: Level: The Display. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Dinka jumping dance.
+NARRATION: Level: advanced. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -264,7 +254,6 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Land softly on the balls of the feet and immediately prepare for the next pulse.
 NARRATION: Step 2: Join the communal circle, moving rhythmically to the pentatonic chant.
-NARRATION: Drill: Maximum height vertical jumps from a standing start.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -273,7 +262,6 @@ COUNTS: count the Polyrhythmic bar out loud, then in pairs of bars · repetition
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: The Horn Gesture: Raising both arms above the head and curving them to represent the horns of a bull.
 NARRATION: The Vertical Leap: A high jump performed from a standing start to demonstrate physical strength.
-NARRATION: Drill: Jumping in sequence with other dancers.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -283,7 +271,6 @@ COUNTS: count the Polyrhythmic bar out loud, then in pairs of bars · repetition
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Maintaining the 'horn' gesture at the apex of the jump.
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -291,9 +278,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid improvisation before mastering the traditional form; respect the gender-segregated roles of the specific performance.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the 'horn' arm gestures and rhythmic handclapping while seated. · For children: A 'follow the leader' jumping game where children mimic the height of the leader.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the 'horn' arm gestures and rhythmic handclapping while seated. · For children: A 'follow the leader' jumping game where children mimic the height of the leader. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: count the Polyrhythmic bar out loud, then in pairs of bars.
@@ -303,7 +288,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Execute the full vertical leap within the circle..
+NARRATION: You can now: the dancing it fully of Dinka jumping dance.
 NARRATION: The dance belongs to the Nilotic family of traditions, sharing traits with the Nuer and Maasai.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

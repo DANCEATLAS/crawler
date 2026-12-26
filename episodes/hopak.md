@@ -87,11 +87,11 @@ NARRATION: Sources: 2 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Learn basic rhythm and footwork · 13 min
+## Chapter 1 · First steps — the first steps of Hopak · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Learn basic rhythm and footwork.
-NARRATION: Level: Beginner. Difficulty of the dance overall: advanced.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Hopak.
+NARRATION: Level: beginner. Difficulty of the dance overall: advanced.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -112,7 +112,6 @@ NEEDS: tempo
 NARRATION: Step 1: Prysiadka (squatting kicks)
 NARRATION: Step 2: Strybky (acrobatic jumps)
 NARRATION: Footwork from the sources: Squatting sequences and quick steps
-NARRATION: Drill: Rhythmic stepping
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 10
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -120,7 +119,6 @@ COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Unison footwork for women
-NARRATION: Drill: Basic arm positioning
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
@@ -129,7 +127,6 @@ COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Simple circle movement
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -139,9 +136,7 @@ NARRATION: Teachers of this dance warn against: dancing with curved back
 NARRATION: Teachers of this dance warn against: looking down at feet
 NARRATION: Teachers of this dance warn against: blocking space between knees and stomach with hands
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Seated rhythmic clapping and upper body swaying to 2/4 music. · For children: Circle dance game focusing on simple hopping and following a leader.
 MUSIC: silence
-OPTIONS: Seated or supported option: Seated rhythmic clapping and upper body swaying to 2/4 music. · For children: Circle dance game focusing on simple hopping and following a leader. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).
@@ -151,18 +146,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Learn basic rhythm and footwork.
+NARRATION: You can now: the first steps of Hopak.
 NARRATION: Originally a post-battle celebration, it is now a concert showpiece often performed at the end of programs due to its high energy requirements.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Incorporate partner coordination · 13 min
+## Chapter 2 · Building the dance — the building the dance of Hopak · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Incorporate partner coordination.
-NARRATION: Level: Intermediate. Difficulty of the dance overall: advanced.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Hopak.
+NARRATION: Level: intermediate. Difficulty of the dance overall: advanced.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -182,7 +177,6 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Prysiadka (squatting kicks)
 NARRATION: Step 2: Strybky (acrobatic jumps)
-NARRATION: Drill: Pair movement
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 10
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -192,7 +186,6 @@ COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
 NARRATION: Step 3: Unison footwork for women
 NARRATION: Prysiadka: Squatting kicks performed by male dancers.
 NARRATION: Strybky: Acrobatic jumps.
-NARRATION: Drill: Transitioning between tempos
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -202,7 +195,6 @@ COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Synchronized group steps
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -212,9 +204,7 @@ NARRATION: Teachers of this dance warn against: dancing with curved back
 NARRATION: Teachers of this dance warn against: looking down at feet
 NARRATION: Teachers of this dance warn against: blocking space between knees and stomach with hands
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Seated rhythmic clapping and upper body swaying to 2/4 music. · For children: Circle dance game focusing on simple hopping and following a leader.
 MUSIC: silence
-OPTIONS: Seated or supported option: Seated rhythmic clapping and upper body swaying to 2/4 music. · For children: Circle dance game focusing on simple hopping and following a leader. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).
@@ -224,18 +214,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Incorporate partner coordination.
+NARRATION: You can now: the building the dance of Hopak.
 NARRATION: Vasyl Verkhovynets, Leonid Zhukov, Vasyl Avramenko, Pavlo Virsky, and Sergei Makarov.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Execute signature acrobatic elements · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Hopak · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Execute signature acrobatic elements.
-NARRATION: Level: Advanced. Difficulty of the dance overall: advanced.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Hopak.
+NARRATION: Level: advanced. Difficulty of the dance overall: advanced.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -255,7 +245,6 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Strybky (acrobatic jumps)
 NARRATION: Step 2: Unison footwork for women
-NARRATION: Drill: Squatting mechanics
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 10
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -264,7 +253,6 @@ COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Prysiadka: Squatting kicks performed by male dancers.
 NARRATION: Strybky: Acrobatic jumps.
-NARRATION: Drill: Jump technique
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -274,7 +262,6 @@ COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Improvisational flow
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -284,9 +271,7 @@ NARRATION: Teachers of this dance warn against: dancing with curved back
 NARRATION: Teachers of this dance warn against: looking down at feet
 NARRATION: Teachers of this dance warn against: blocking space between knees and stomach with hands
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Seated rhythmic clapping and upper body swaying to 2/4 music. · For children: Circle dance game focusing on simple hopping and following a leader.
 MUSIC: silence
-OPTIONS: Seated or supported option: Seated rhythmic clapping and upper body swaying to 2/4 music. · For children: Circle dance game focusing on simple hopping and following a leader. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).
@@ -296,7 +281,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Execute signature acrobatic elements.
+NARRATION: You can now: the dancing it fully of Hopak.
 NARRATION: Derived from Cossack social dances and influenced by ritual dances like the Khorovod.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

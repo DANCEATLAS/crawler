@@ -2,7 +2,7 @@
  "slug": "lakalaka",
  "name": "Lakalaka",
  "pack_version": "e2",
- "built_at": "2026-12-26T03:48:18Z",
+ "built_at": "2026-12-26T07:57:20Z",
  "researched_at": "2026-12-13T01:49:13Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -125,7 +125,7 @@
      "Lakalaka is primarily a sung polyphonic dance featuring vocal accompaniment from both the dancers and a standing chorus positioned behind them.",
      "There is minimal to no instrumental accompaniment; rhythmic drive is provided by hand clapping and vocal cadences.",
      "Listen for the Vocal chorus, Hand clapping.",
-     "The pulse is 4/4 at about 80 beats a minute.",
+     "The pulse is 4/4.",
      "A rich tapestry of unaccompanied multi-part vocal polyphony where dancers and background chorus sing in unison and harmony, punctuated by rhythmic hand clapping and accelerating tempo."
     ],
     "on_screen": [
@@ -133,7 +133,10 @@
      "Verified recording — MISSING",
      "Waveform or rhythm-pattern graphic: Vocal polyphonic cadence supported by rhythmic hand-clapping, accelerating in tempo in later stanzas"
     ],
-    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original"
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "tempo"
+    ]
    },
    {
     "code": "costume",
@@ -214,16 +217,16 @@
   {
    "chapter": 1,
    "title": "First steps",
-   "goal": "Master basic stance and gentle left-right side stepping",
-   "level": "Foundation",
+   "goal": "the first steps of Lakalaka",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 1 — First steps. Today: Master basic stance and gentle left-right side stepping.",
-      "Level: Foundation. Difficulty of the dance overall: intermediate."
+      "Chapter 1 — First steps. Today: the first steps of Lakalaka.",
+      "Level: beginner. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -255,9 +258,12 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 56 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
@@ -266,8 +272,7 @@
      "narration": [
       "Step 1: Side step left with feet together",
       "Step 2: Side step right with feet together",
-      "Footwork from the sources: Women perform small, controlled side-steps to the left and right; men perform steps, direction changes, turns, and occasional knee bends or floor movements",
-      "Drill: Side step left and right to four-count vocal tempo"
+      "Footwork from the sources: Women perform small, controlled side-steps to the left and right; men perform steps, direction changes, turns, and occasional knee bends or floor movements"
      ],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); three repetitions",
@@ -283,8 +288,7 @@
      "duration_s": 150,
      "narration": [
       "Step 3: Fluid arm extension forward and outward (laufola)",
-      "Step 4: Rhythmic single-stick feather head nod on beat (teki)",
-      "Drill: Basic hand clap (pasi) on count 1 and 3"
+      "Step 4: Rhythmic single-stick feather head nod on beat (teki)"
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo"
@@ -316,14 +320,10 @@
       "Avoid moving if higher in social rank than the guest of honor; avoid placing lower-ranked dancers in reserved spots (vāhenga, fakapotu, tāʻofi vāhenga)."
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Perform arm gestures (laufola) and head nods (teki) while seated in aligned rows. · For children: 'Follow the Punake': Children mirror the lead dancer's hand gestures and head nods while practicing row alignment."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Perform arm gestures (laufola) and head nods (teki) while seated in aligned rows.",
-      "For children: 'Follow the Punake': Children mirror the lead dancer's hand gestures and head nods while practicing row alignment."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -336,7 +336,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 80 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -345,7 +345,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Master basic stance and gentle left-right side stepping.",
+      "You can now: the first steps of Lakalaka.",
       "Lakalaka is performed at major national and community celebrations, including royal coronations, the king's birthday, and church centenaries.",
       "Next: Chapter 2."
      ],
@@ -360,16 +360,16 @@
   {
    "chapter": 2,
    "title": "Building the dance",
-   "goal": "Coordinate laufola arm gestures with head nods (teki)",
-   "level": "Intermediate",
+   "goal": "the building the dance of Lakalaka",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 2 — Building the dance. Today: Coordinate laufola arm gestures with head nods (teki).",
-      "Level: Intermediate. Difficulty of the dance overall: intermediate."
+      "Chapter 2 — Building the dance. Today: the building the dance of Lakalaka.",
+      "Level: intermediate. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -401,17 +401,19 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 56 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
      "narration": [
-      "Step 1: Synchronized hand clap (pasi) on vocal cues",
-      "Drill: Outstretched arm sweeps while maintaining steady footwork"
+      "Step 1: Synchronized hand clap (pasi) on vocal cues"
      ],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); three repetitions",
@@ -427,8 +429,7 @@
      "duration_s": 150,
      "narration": [
       "Tekitekism / Teki: Rhythmic nod of the head on the musical beat to accentuate the feather headpiece",
-      "Laufola: Fluid, outstretched arm movements extending away from the torso to interpret poetic lyrics",
-      "Drill: Rhythmic teki head tilts synchronized with hand claps"
+      "Laufola: Fluid, outstretched arm movements extending away from the torso to interpret poetic lyrics"
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo",
@@ -461,14 +462,10 @@
       "Avoid moving if higher in social rank than the guest of honor; avoid placing lower-ranked dancers in reserved spots (vāhenga, fakapotu, tāʻofi vāhenga)."
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Perform arm gestures (laufola) and head nods (teki) while seated in aligned rows. · For children: 'Follow the Punake': Children mirror the lead dancer's hand gestures and head nods while practicing row alignment."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Perform arm gestures (laufola) and head nods (teki) while seated in aligned rows.",
-      "For children: 'Follow the Punake': Children mirror the lead dancer's hand gestures and head nods while practicing row alignment."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -481,7 +478,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 80 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -490,7 +487,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Coordinate laufola arm gestures with head nods (teki).",
+      "You can now: the building the dance of Lakalaka.",
       "Key historic figures include Tukuʻaho (1858–1897), the high chief and preacher credited with revitalising the dance into its modern form, and Queen Sālote Tupou III, who composed renowned Lakalaka works such as Takafalu, Nailasikau, Sāngone, ʻOtu langi, and Tuaikaepau.",
       "Next: Chapter 3."
      ],
@@ -505,16 +502,16 @@
   {
    "chapter": 3,
    "title": "Dancing it fully",
-   "goal": "Execute the sipa line transformation while singing in polyphony",
-   "level": "Advanced",
+   "goal": "the dancing it fully of Lakalaka",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 3 — Dancing it fully. Today: Execute the sipa line transformation while singing in polyphony.",
-      "Level: Advanced. Difficulty of the dance overall: intermediate."
+      "Chapter 3 — Dancing it fully. Today: the dancing it fully of Lakalaka.",
+      "Level: advanced. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -546,9 +543,12 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 56 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
@@ -556,8 +556,7 @@
      "duration_s": 150,
      "narration": [
       "Step 1: Rhythmic single-stick feather head nod on beat (teki)",
-      "Step 2: Synchronized hand clap (pasi) on vocal cues",
-      "Drill: Group row crossing drills without breaking foot rhythm"
+      "Step 2: Synchronized hand clap (pasi) on vocal cues"
      ],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); three repetitions",
@@ -572,8 +571,7 @@
      "title": "Step B — the next layer",
      "duration_s": 150,
      "narration": [
-      "Sipa: Cross-over movement during mid-performance stanzas where male and female groups pass through each other's lines",
-      "Drill: Full sequence integration with multi-part chorus singing"
+      "Sipa: Cross-over movement during mid-performance stanzas where male and female groups pass through each other's lines"
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo",
@@ -606,14 +604,10 @@
       "Avoid moving if higher in social rank than the guest of honor; avoid placing lower-ranked dancers in reserved spots (vāhenga, fakapotu, tāʻofi vāhenga)."
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Perform arm gestures (laufola) and head nods (teki) while seated in aligned rows. · For children: 'Follow the Punake': Children mirror the lead dancer's hand gestures and head nods while practicing row alignment."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Perform arm gestures (laufola) and head nods (teki) while seated in aligned rows.",
-      "For children: 'Follow the Punake': Children mirror the lead dancer's hand gestures and head nods while practicing row alignment."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -626,7 +620,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 80 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -635,7 +629,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Execute the sipa line transformation while singing in polyphony.",
+      "You can now: the dancing it fully of Lakalaka.",
       "Lakalaka descended directly from the pre-Christian Tongan group dance meʻelaufola.",
       "You know the dance. Go and dance it with people."
      ],
@@ -652,7 +646,7 @@
   "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
   "rights_status": "not_assessed",
   "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
-  "tempo_bpm": 80,
+  "tempo_bpm": null,
   "meter": "4/4",
   "rhythm_pattern": "Vocal polyphonic cadence supported by rhythmic hand-clapping, accelerating in tempo in later stanzas",
   "instruments": [
@@ -670,7 +664,7 @@
   ],
   "sound_description": "A rich tapestry of unaccompanied multi-part vocal polyphony where dancers and background chorus sing in unison and harmony, punctuated by rhythmic hand clapping and accelerating tempo.",
   "listen_before_composing": [],
-  "prompt": "Original instrumental composition in the musical world of Lakalaka (Tonga). Meter 4/4. Tempo about 80 bpm. Rhythm pattern: Vocal polyphonic cadence supported by rhythmic hand-clapping, accelerating in tempo in later stanzas. Instruments: Vocal chorus, Hand clapping. Vocal style: Multi-part choral polyphony, sung speech, and call-and-response between dancers and chorus. Form: Strophic stanzaic structure, opening with a deferential preamble and featuring a sipa section with rank crossover. Mood: regal, reverent, energetic, stately, festive. It should sound like this: A rich tapestry of unaccompanied multi-part vocal polyphony where dancers and background chorus sing in unison and harmony, punctuated by rhythmic hand clapping and accelerating tempo. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "prompt": "Original instrumental composition in the musical world of Lakalaka (Tonga). Meter 4/4. Rhythm pattern: Vocal polyphonic cadence supported by rhythmic hand-clapping, accelerating in tempo in later stanzas. Instruments: Vocal chorus, Hand clapping. Vocal style: Multi-part choral polyphony, sung speech, and call-and-response between dancers and chorus. Form: Strophic stanzaic structure, opening with a deferential preamble and featuring a sipa section with rank crossover. Mood: regal, reverent, energetic, stately, festive. It should sound like this: A rich tapestry of unaccompanied multi-part vocal polyphony where dancers and background chorus sing in unison and harmony, punctuated by rhythmic hand clapping and accelerating tempo. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
   "tracks": [
    {
     "id": "theme",
@@ -686,13 +680,13 @@
     "id": "lesson_slow",
     "use": "chapters: step practice",
     "length_s": 240,
-    "tempo_bpm": 56
+    "tempo_bpm": null
    },
    {
     "id": "lesson_full",
     "use": "chapters: dance it to the music",
     "length_s": 240,
-    "tempo_bpm": 80
+    "tempo_bpm": null
    }
   ],
   "rules": [
@@ -787,6 +781,7 @@
   "steps_as_taught": []
  },
  "gaps": [
+  "tempo (bpm)",
   "a verified recording to listen to",
   "licensed reference footage"
  ],
@@ -802,6 +797,6 @@
  "claims_verified": 8,
  "claims": 8,
  "polished": false,
- "input_fingerprint": "ea197ec6f6e6c587c6d77c8b19971007af39fc99672efa8687f5fd79af8ea88e",
+ "input_fingerprint": "a54d627ad0045f3dbafab2bf10e176884180e020255363dcf3ca65d1931c1975",
  "hero_checked": "pass"
 }

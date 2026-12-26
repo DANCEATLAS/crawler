@@ -2,7 +2,7 @@
 
 *Status: draft · built 2026-12-26 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): the hero video's vision check; licensed images (3 needed); licensed reference footage
+**Gaps** (handed to the research queue): tempo (bpm); the hero video's vision check; licensed images (3 needed); licensed reference footage
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)
@@ -46,12 +46,13 @@ MUSIC: diegetic (the video's own sound), underscore under narration
 NARRATION: Samba funk is built on a blend of binary samba measures and quaternary funk measures.
 NARRATION: The instrumentation typically includes keyboards (Rhodes electric piano, clavinet), electric guitar with wah-wah effects, bass guitar, drums, and percussion.
 NARRATION: Listen for the Rhodes electric piano, Clavinet, Moog synthesizer, Oberheim synthesizer.
-NARRATION: The pulse is 4/4 at about 102 beats a minute.
+NARRATION: The pulse is 4/4.
 NARRATION: A dense, groovy mix of 1970s analog synthesizers and sharp electric guitar wah-wah, driven by a bass line that oscillates between Brazilian swing and American funk.
 ON SCREEN: Instrument names on screen as each is mentioned
 ON SCREEN: Listen later: Som, Sangue e Raça — Dom Salvador e Grupo Abolição; Maria Fumaça — Banda Black Rio; Maria Fumaça — Banda Black Rio (1977)
 ON SCREEN: Waveform or rhythm-pattern graphic: A blend of binary samba syncopation and quaternary funk backbeats
 MUSIC: the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original
+NEEDS: tempo
 
 ### 6. The costume and the setting (60 s) · `costume`
 NARRATION: The dance is primarily found in ballroom settings (dança de salão) and urban dance clubs.
@@ -93,11 +94,11 @@ NARRATION: Sources: 4 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the funk-samba rhythm · 13 min
+## Chapter 1 · First steps — the first steps of Samba funk · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the funk-samba rhythm.
-NARRATION: Level: 1. Difficulty of the dance overall: advanced.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Samba funk.
+NARRATION: Level: beginner. Difficulty of the dance overall: advanced.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -113,14 +114,14 @@ NARRATION: Count: 1-2-3-4 then 5-6-7-8 (eight counts, two bars). The meter is 4/
 NARRATION: Rhythm pattern: A blend of binary samba syncopation and quaternary funk backbeats.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 71 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Establish a samba de gafieira frame with a partner
 NARRATION: Step 2: Execute a 'broken' walk, incorporating hip-hop-influenced body isolations
 NARRATION: Footwork from the sources: Based on samba de gafieira but with syncopated 'breaks' and pauses
-NARRATION: Drill: Clap the binary samba beat
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -129,7 +130,6 @@ COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Identify a 'break' or temporal pause in the music
 NARRATION: Step 4: Freeze the body movement instantly to create a 'photograph' effect
-NARRATION: Drill: Clap the quaternary funk beat
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
@@ -138,7 +138,6 @@ COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Step on the 'breaks' in a reference track
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -146,30 +145,28 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid continuous, fluid motion without the characteristic 'breaks' or pauses
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Focus on upper body 'funkeado' isolations and rhythmic arm pauses while seated. · For children: Musical Statues: Dancers must strike a 'photograph' pose whenever the music hits a break.
 MUSIC: silence
-OPTIONS: Seated or supported option: Focus on upper body 'funkeado' isolations and rhythmic arm pauses while seated. · For children: Musical Statues: Dancers must strike a 'photograph' pose whenever the music hits a break. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 102 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the funk-samba rhythm.
+NARRATION: You can now: the first steps of Samba funk.
 NARRATION: Originally a form of countercultural expression during the military dictatorship, it represents the cross-pollination of Afro-Brazilian and African-American cultures.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — The Funkeado Isolation · 13 min
+## Chapter 2 · Building the dance — the building the dance of Samba funk · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: The Funkeado Isolation.
-NARRATION: Level: 2. Difficulty of the dance overall: advanced.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Samba funk.
+NARRATION: Level: intermediate. Difficulty of the dance overall: advanced.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -185,12 +182,12 @@ NARRATION: Count: 1-2-3-4 then 5-6-7-8 (eight counts, two bars). The meter is 4/
 NARRATION: Rhythm pattern: A blend of binary samba syncopation and quaternary funk backbeats.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 71 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Resume movement by transitioning the weight through a funkeado body roll
-NARRATION: Drill: Torso isolations to the beat
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -199,7 +196,6 @@ COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Photograph pause: A sudden temporal pause in movement that mimics a still photo
 NARRATION: Movimento funkeado: A broken body movement influenced by hip-hop and soul aesthetics
-NARRATION: Drill: Practice the 'broken' walk with a partner
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -209,7 +205,6 @@ COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Weight shifts that mimic hip-hop 'charme' style
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -217,30 +212,28 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid continuous, fluid motion without the characteristic 'breaks' or pauses
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Focus on upper body 'funkeado' isolations and rhythmic arm pauses while seated. · For children: Musical Statues: Dancers must strike a 'photograph' pose whenever the music hits a break.
 MUSIC: silence
-OPTIONS: Seated or supported option: Focus on upper body 'funkeado' isolations and rhythmic arm pauses while seated. · For children: Musical Statues: Dancers must strike a 'photograph' pose whenever the music hits a break. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).
 NARRATION: Full tempo, the whole sequence, twice. Formation: Partnered ballroom dance moving through the dance floor, but with frequent static pauses
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 102 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: The Funkeado Isolation.
+NARRATION: You can now: the building the dance of Samba funk.
 NARRATION: Dom Salvador is credited as the inventor of the musical genre.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — The Photograph Freeze · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Samba funk · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: The Photograph Freeze.
-NARRATION: Level: 3. Difficulty of the dance overall: advanced.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Samba funk.
+NARRATION: Level: advanced. Difficulty of the dance overall: advanced.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -256,13 +249,13 @@ NARRATION: Count: 1-2-3-4 then 5-6-7-8 (eight counts, two bars). The meter is 4/
 NARRATION: Rhythm pattern: A blend of binary samba syncopation and quaternary funk backbeats.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 71 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Freeze the body movement instantly to create a 'photograph' effect
 NARRATION: Step 2: Resume movement by transitioning the weight through a funkeado body roll
-NARRATION: Drill: Dance a basic gafieira sequence
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -271,7 +264,6 @@ COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Photograph pause: A sudden temporal pause in movement that mimics a still photo
 NARRATION: Movimento funkeado: A broken body movement influenced by hip-hop and soul aesthetics
-NARRATION: Drill: Freeze instantly on a random musical cue
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -281,7 +273,6 @@ COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Hold a 'photograph' pose for 2 beats before resuming
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -289,19 +280,17 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid continuous, fluid motion without the characteristic 'breaks' or pauses
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Focus on upper body 'funkeado' isolations and rhythmic arm pauses while seated. · For children: Musical Statues: Dancers must strike a 'photograph' pose whenever the music hits a break.
 MUSIC: silence
-OPTIONS: Seated or supported option: Focus on upper body 'funkeado' isolations and rhythmic arm pauses while seated. · For children: Musical Statues: Dancers must strike a 'photograph' pose whenever the music hits a break. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).
 NARRATION: Full tempo, the whole sequence, twice. Formation: Partnered ballroom dance moving through the dance floor, but with frequent static pauses
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 102 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: The Photograph Freeze.
+NARRATION: You can now: the dancing it fully of Samba funk.
 NARRATION: Samba funk is a subgenre of samba and funk.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts
@@ -310,9 +299,9 @@ MUSIC: theme (10 s)
 
 ## Music brief (original, copyright-free)
 
-Original instrumental composition in the musical world of Samba funk (Brazil). Meter 4/4. Tempo about 102 bpm. Rhythm pattern: A blend of binary samba syncopation and quaternary funk backbeats. Instruments: Rhodes electric piano, Clavinet, Moog synthesizer, Oberheim synthesizer, Electric guitar with wah-wah, Electric bass, Drums, Percussion. Vocal style: Soulful, rhythmic, often featuring call-and-response or gritty delivery. Form: Verse-chorus with extended instrumental breaks for dancing. Mood: contagious, hybrid, gritty, urban, syncopated. It should sound like this: A dense, groovy mix of 1970s analog synthesizers and sharp electric guitar wah-wah, driven by a bass line that oscillates between Brazilian swing and American funk. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
+Original instrumental composition in the musical world of Samba funk (Brazil). Meter 4/4. Rhythm pattern: A blend of binary samba syncopation and quaternary funk backbeats. Instruments: Rhodes electric piano, Clavinet, Moog synthesizer, Oberheim synthesizer, Electric guitar with wah-wah, Electric bass, Drums, Percussion. Vocal style: Soulful, rhythmic, often featuring call-and-response or gritty delivery. Form: Verse-chorus with extended instrumental breaks for dancing. Mood: contagious, hybrid, gritty, urban, syncopated. It should sound like this: A dense, groovy mix of 1970s analog synthesizers and sharp electric guitar wah-wah, driven by a bass line that oscillates between Brazilian swing and American funk. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
 
-Tracks: theme (cold open and closing, 30 s); underscore (narration bed, low dynamics, 180 s); lesson_slow (chapters: step practice, 240 s, 71 bpm); lesson_full (chapters: dance it to the music, 240 s, 102 bpm)
+Tracks: theme (cold open and closing, 30 s); underscore (narration bed, low dynamics, 180 s); lesson_slow (chapters: step practice, 240 s); lesson_full (chapters: dance it to the music, 240 s)
 
 Listen before composing (never copy): Som, Sangue e Raça — Dom Salvador e Grupo Abolição; Maria Fumaça — Banda Black Rio; Maria Fumaça — Banda Black Rio (1977)
 

@@ -138,7 +138,7 @@
    "level_notes": "Beginners start on the lead (tenor) pan to learn the layout of the circle of fifths."
   },
   "music_profile": {
-   "tempo_bpm": "80",
+   "tempo_bpm": "not described in sources",
    "meter": "4/4",
    "rhythm_pattern": "Syncopated calypso beat with heavy emphasis on the 'and' of the beat.",
    "instruments": [
@@ -210,42 +210,14 @@
     "The intensity of the 'Engine Room' during a Panorama rehearsal.",
     "The 2024 legal declaration of the pan as the national instrument."
    ],
-   "lesson_ladder": [
-    {
-     "level": "1",
-     "goal": "Master the basic strike",
-     "drills": [
-      "Wrist flick exercise without sticks",
-      "Single note rebound strike",
-      "Alternating hands on a single note"
-     ]
-    },
-    {
-     "level": "2",
-     "goal": "Navigate the circle of fifths",
-     "drills": [
-      "Scale patterns on a tenor pan",
-      "Basic 1-4-5 chord progression strikes",
-      "Moving between notes while maintaining a 'chip' step"
-     ]
-    },
-    {
-     "level": "3",
-     "goal": "Ensemble timing",
-     "drills": [
-      "Playing a simple calypso melody with a metronome",
-      "Call and response with the 'iron' rhythm",
-      "Coordinated section swaying while playing"
-     ]
-    }
-   ],
+   "lesson_ladder": [],
    "visual_motifs": [
     "The concave, shimmering surface of a chrome-plated pan",
     "Sparks flying during the tuning process",
     "The massive wheeled racks of a 120-person band",
     "The 'Engine Room' percussionists with brake hubs"
    ],
-   "instructor_persona": "A veteran 'panman' or captain from a legendary panyard, emphasizing both technical precision and the spirit of the 'engine room'.",
+   "instructor_persona": "",
    "music_cue": "A high-tempo soca arrangement featuring a full steelband with a prominent 'iron' percussion section."
   },
   "connections": [
@@ -262,25 +234,7 @@
   ],
   "tradition_status": "living",
   "adaptations": {
-   "seniors": {
-    "seated_version": "Pans can be mounted on adjustable stands for seated playing.",
-    "standing_version": "Standard playing with minimal 'chipping' to maintain balance.",
-    "tempo_and_range": "Reduced tempo; focus on central notes to limit arm reach.",
-    "counts": "Simple 1-2-3-4 pulse.",
-    "avoid": [
-     "Extended periods of standing",
-     "Rapid cross-pan movements that challenge balance"
-    ]
-   },
-   "children": {
-    "game_version": "Musical chairs style where children rotate between different pans in a circle.",
-    "duration_minutes": "15",
-    "counts": "Simple 4-count rhythms.",
-    "avoid": [
-     "Heavy lifting of pans",
-     "Using sticks without rubber tips"
-    ]
-   },
+   "withheld": "not written: nothing in the sources teaches it",
    "derived": true
   },
   "confidence": 1.0,
@@ -418,5 +372,10 @@
  "unesco_ref": null,
  "unesco_related": null,
  "coords": null,
- "llm_calls": 67
+ "llm_calls": 67,
+ "tempo_check": {
+  "on": "2026-12-26",
+  "stands_in_the_sources": false,
+  "was": "80"
+ }
 }

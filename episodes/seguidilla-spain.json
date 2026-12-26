@@ -2,7 +2,7 @@
  "slug": "seguidilla-spain",
  "name": "Seguidilla",
  "pack_version": "e2",
- "built_at": "2026-12-26T03:48:19Z",
+ "built_at": "2026-12-26T07:57:21Z",
  "researched_at": "2026-12-19T16:30:13Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -126,7 +126,7 @@
      "The musical structure is set in a moderately fast 3/4 triple meter, typically in a major key, often starting on an offbeat.",
      "Performance begins with a brief instrumental introduction, followed by a vocal false start called a 'salida'.",
      "Listen for the Guitar, Castanets, Percussion.",
-     "The pulse is 3/4 at about 60 beats a minute.",
+     "The pulse is 3/4.",
      "Bright acoustic guitar strumming and fast castanet rhythms supporting short vocal stanzas in a major key and quick 3/4 time."
     ],
     "on_screen": [
@@ -134,7 +134,10 @@
      "Listen later: Seguidilla murciana (from Siete canciones populares españolas) — Manuel de Falla; Seguidilla — Isaac Albéniz",
      "Waveform or rhythm-pattern graphic: Quick triple meter starting frequently on an offbeat with vocal copla and instrumental interludes."
     ],
-    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original"
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "tempo"
+    ]
    },
    {
     "code": "costume",
@@ -218,16 +221,16 @@
   {
    "chapter": 1,
    "title": "First steps",
-   "goal": "Master basic triple time stepping",
-   "level": "Beginner",
+   "goal": "the first steps of Seguidilla",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 1 — First steps. Today: Master basic triple time stepping.",
-      "Level: Beginner. Difficulty of the dance overall: intermediate."
+      "Chapter 1 — First steps. Today: the first steps of Seguidilla.",
+      "Level: beginner. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -259,9 +262,12 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 42 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
@@ -270,8 +276,7 @@
      "narration": [
       "Step 1: Light springing step in 3/4 meter matching guitar accents",
       "Step 2: Restrained upper body alignment with subtle torso positioning",
-      "Footwork from the sources: Animated footwork with light steps in triple time matching guitar and percussive rhythms.",
-      "Drill: Count 1-2-3 triple stepping in place"
+      "Footwork from the sources: Animated footwork with light steps in triple time matching guitar and percussive rhythms."
      ],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); three repetitions",
@@ -287,8 +292,7 @@
      "duration_s": 150,
      "narration": [
       "Step 3: Rhythmic castanet striking on primary beats",
-      "Step 4: Bien parado sudden complete movement freeze at stanza conclusion",
-      "Drill: Add hand clicks or castanet pulse on beat one"
+      "Step 4: Bien parado sudden complete movement freeze at stanza conclusion"
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo"
@@ -320,14 +324,10 @@
       "Avoid excessive upper body wildness or breaking posture during the bien parado freeze."
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Seated rhythmic tapping of triple meter feet while playing castanets or clapping on primary beats. · For children: 'Statue Seguidilla': Children dance in triple steps and must freeze instantly like a statue when the instructor calls 'Bien parado!' while music continues."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Seated rhythmic tapping of triple meter feet while playing castanets or clapping on primary beats.",
-      "For children: 'Statue Seguidilla': Children dance in triple steps and must freeze instantly like a statue when the instructor calls 'Bien parado!' while music continues."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -340,7 +340,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 60 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -349,7 +349,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Master basic triple time stepping.",
+      "You can now: the first steps of Seguidilla.",
       "Serving historically as a popular courtship dance, the seguidilla provided a rhythmic vehicle for social interaction, romance, and humor.",
       "Next: Chapter 2."
      ],
@@ -364,16 +364,16 @@
   {
    "chapter": 2,
    "title": "Building the dance",
-   "goal": "Execute the Bien Parado freeze",
-   "level": "Intermediate",
+   "goal": "the building the dance of Seguidilla",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 2 — Building the dance. Today: Execute the Bien Parado freeze.",
-      "Level: Intermediate. Difficulty of the dance overall: intermediate."
+      "Chapter 2 — Building the dance. Today: the building the dance of Seguidilla.",
+      "Level: intermediate. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -405,9 +405,12 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 42 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
@@ -415,8 +418,7 @@
      "duration_s": 150,
      "narration": [
       "Step 1: Light springing step in 3/4 meter matching guitar accents",
-      "Step 2: Restrained upper body alignment with subtle torso positioning",
-      "Drill: Dance 4 bars of triple steps and hold on bar 4 beat 3"
+      "Step 2: Restrained upper body alignment with subtle torso positioning"
      ],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); three repetitions",
@@ -433,8 +435,7 @@
      "narration": [
       "Step 3: Rhythmic castanet striking on primary beats",
       "Step 4: Bien parado sudden complete movement freeze at stanza conclusion",
-      "Bien parado: A sudden complete freeze of movement at the end of a music section or vocal stanza while instruments continue playing.",
-      "Drill: Maintain upright posture without wobbling during instrumental play-through"
+      "Bien parado: A sudden complete freeze of movement at the end of a music section or vocal stanza while instruments continue playing."
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo",
@@ -467,14 +468,10 @@
       "Avoid excessive upper body wildness or breaking posture during the bien parado freeze."
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Seated rhythmic tapping of triple meter feet while playing castanets or clapping on primary beats. · For children: 'Statue Seguidilla': Children dance in triple steps and must freeze instantly like a statue when the instructor calls 'Bien parado!' while music continues."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Seated rhythmic tapping of triple meter feet while playing castanets or clapping on primary beats.",
-      "For children: 'Statue Seguidilla': Children dance in triple steps and must freeze instantly like a statue when the instructor calls 'Bien parado!' while music continues."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -487,7 +484,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 60 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -496,7 +493,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Execute the Bien Parado freeze.",
+      "You can now: the building the dance of Seguidilla.",
       "Poet Juan Álvarez Gato recorded the earliest Spanish written text.",
       "Next: Chapter 3."
      ],
@@ -552,9 +549,12 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 42 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
@@ -610,14 +610,10 @@
       "Avoid excessive upper body wildness or breaking posture during the bien parado freeze."
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Seated rhythmic tapping of triple meter feet while playing castanets or clapping on primary beats. · For children: 'Statue Seguidilla': Children dance in triple steps and must freeze instantly like a statue when the instructor calls 'Bien parado!' while music continues."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Seated rhythmic tapping of triple meter feet while playing castanets or clapping on primary beats.",
-      "For children: 'Statue Seguidilla': Children dance in triple steps and must freeze instantly like a statue when the instructor calls 'Bien parado!' while music continues."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -630,7 +626,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 60 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -656,7 +652,7 @@
   "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
   "rights_status": "not_assessed",
   "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
-  "tempo_bpm": 60,
+  "tempo_bpm": null,
   "meter": "3/4",
   "rhythm_pattern": "Quick triple meter starting frequently on an offbeat with vocal copla and instrumental interludes.",
   "instruments": [
@@ -677,7 +673,7 @@
    "Seguidilla murciana (from Siete canciones populares españolas) — Manuel de Falla",
    "Seguidilla — Isaac Albéniz"
   ],
-  "prompt": "Original instrumental composition in the musical world of Seguidilla (Spain). Meter 3/4. Tempo about 60 bpm. Rhythm pattern: Quick triple meter starting frequently on an offbeat with vocal copla and instrumental interludes.. Instruments: Guitar, Castanets, Percussion. Vocal style: Short vocal stanzas (coplas) introduced by a false-start entrance (salida).. Form: Instrumental introduction, vocal salida, alternating coplas and instrumental interludios.. Mood: Lively, Animated, Spirited, Courtly. It should sound like this: Bright acoustic guitar strumming and fast castanet rhythms supporting short vocal stanzas in a major key and quick 3/4 time. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "prompt": "Original instrumental composition in the musical world of Seguidilla (Spain). Meter 3/4. Rhythm pattern: Quick triple meter starting frequently on an offbeat with vocal copla and instrumental interludes.. Instruments: Guitar, Castanets, Percussion. Vocal style: Short vocal stanzas (coplas) introduced by a false-start entrance (salida).. Form: Instrumental introduction, vocal salida, alternating coplas and instrumental interludios.. Mood: Lively, Animated, Spirited, Courtly. It should sound like this: Bright acoustic guitar strumming and fast castanet rhythms supporting short vocal stanzas in a major key and quick 3/4 time. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
   "tracks": [
    {
     "id": "theme",
@@ -693,13 +689,13 @@
     "id": "lesson_slow",
     "use": "chapters: step practice",
     "length_s": 240,
-    "tempo_bpm": 42
+    "tempo_bpm": null
    },
    {
     "id": "lesson_full",
     "use": "chapters: dance it to the music",
     "length_s": 240,
-    "tempo_bpm": 60
+    "tempo_bpm": null
    }
   ],
   "rules": [
@@ -801,6 +797,7 @@
   ]
  },
  "gaps": [
+  "tempo (bpm)",
   "a verified recording to listen to",
   "licensed images (3 needed)"
  ],
@@ -816,6 +813,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "17af48e2a1ff0d218c15320f01de3738ce7f32533c0c57f6487fc437894a3b32",
+ "input_fingerprint": "e78ee3c7fa1f48a5772c6e33f8caabd7bde7b62ddd5c7af99f72076220295e70",
  "hero_checked": "pass"
 }

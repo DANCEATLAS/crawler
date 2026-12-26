@@ -91,11 +91,11 @@ NARRATION: Sources: 4 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the 3/4 triple step. · 13 min
+## Chapter 1 · First steps — the first steps of Vira · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the 3/4 triple step..
-NARRATION: Level: Beginner. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Vira.
+NARRATION: Level: beginner. Difficulty of the dance overall: beginner.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -118,7 +118,6 @@ NEEDS: tempo
 NARRATION: Step 1: Triple-step rhythm (1-2-3) performed with a turning motion.
 NARRATION: Step 2: Circle rotation in a counter-clockwise direction.
 NARRATION: Footwork from the sources: Triple-step rhythm; striking the floor with the right foot in specific figures.
-NARRATION: Drill: Rhythmic stepping to 3/4 music
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -126,7 +125,6 @@ COUNTS: 1-2-3, 2-2-3 (three counts a bar) · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Center-entry figure: stepping into the circle and striking the floor with the right foot.
-NARRATION: Drill: Basic turning in place
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-2-3, 2-2-3 (three counts a bar) · repetitions: 3
@@ -141,9 +139,7 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 ON SCREEN: Correction withheld until evidence is available
-ON SCREEN: Options card: Seated or supported option: Perform the 3/4 rhythmic arm movements and seated foot-tapping. · For children: Circle game focusing on the counter-clockwise rotation and simple rhythmic stepping.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the 3/4 rhythmic arm movements and seated foot-tapping. · For children: Circle game focusing on the counter-clockwise rotation and simple rhythmic stepping. (options are derived teaching suggestions, not facts from the sources)
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
@@ -154,18 +150,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the 3/4 triple step..
+NARRATION: You can now: the first steps of Vira.
 NARRATION: The vira is performed at festivals and community gatherings.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Execute the circle rotation. · 13 min
+## Chapter 2 · Building the dance — the building the dance of Vira · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Execute the circle rotation..
-NARRATION: Level: Intermediate. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Vira.
+NARRATION: Level: intermediate. Difficulty of the dance overall: beginner.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -187,7 +183,6 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Triple-step rhythm (1-2-3) performed with a turning motion.
 NARRATION: Step 2: Circle rotation in a counter-clockwise direction.
-NARRATION: Drill: Maintaining counter-clockwise flow
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -196,7 +191,6 @@ COUNTS: 1-2-3, 2-2-3 (three counts a bar) · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Center-entry figure: stepping into the circle and striking the floor with the right foot.
 NARRATION: Center-entry: Dancer leaves the circle, strikes the floor with the right foot, and returns.
-NARRATION: Drill: Coordinating finger snaps with steps
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -212,9 +206,7 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 ON SCREEN: Correction withheld until evidence is available
-ON SCREEN: Options card: Seated or supported option: Perform the 3/4 rhythmic arm movements and seated foot-tapping. · For children: Circle game focusing on the counter-clockwise rotation and simple rhythmic stepping.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the 3/4 rhythmic arm movements and seated foot-tapping. · For children: Circle game focusing on the counter-clockwise rotation and simple rhythmic stepping. (options are derived teaching suggestions, not facts from the sources)
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
@@ -225,18 +217,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Execute the circle rotation..
+NARRATION: You can now: the building the dance of Vira.
 NARRATION: Manuel Raposo Marques (composer), Gil Vicente (playwright), Gonçalo Sampaio (researcher), Mario de Sampayo Ribeiro (researcher), Tomaz Ribas (researcher).
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Perform the center-entry figure. · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Vira · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Perform the center-entry figure..
-NARRATION: Level: Advanced. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Vira.
+NARRATION: Level: advanced. Difficulty of the dance overall: beginner.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -258,7 +250,6 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Circle rotation in a counter-clockwise direction.
 NARRATION: Step 2: Center-entry figure: stepping into the circle and striking the floor with the right foot.
-NARRATION: Drill: Timing the exit from the circle
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -266,7 +257,6 @@ COUNTS: 1-2-3, 2-2-3 (three counts a bar) · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Center-entry: Dancer leaves the circle, strikes the floor with the right foot, and returns.
-NARRATION: Drill: Precise floor-striking technique
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -282,9 +272,7 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 ON SCREEN: Correction withheld until evidence is available
-ON SCREEN: Options card: Seated or supported option: Perform the 3/4 rhythmic arm movements and seated foot-tapping. · For children: Circle game focusing on the counter-clockwise rotation and simple rhythmic stepping.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the 3/4 rhythmic arm movements and seated foot-tapping. · For children: Circle game focusing on the counter-clockwise rotation and simple rhythmic stepping. (options are derived teaching suggestions, not facts from the sources)
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
@@ -295,7 +283,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Perform the center-entry figure..
+NARRATION: You can now: the dancing it fully of Vira.
 NARRATION: Linked to the tordion, fandango, and the 18th-century waltz.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

@@ -2,7 +2,7 @@
 
 *Status: draft · built 2026-12-26 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): the hero video's vision check; licensed images (3 needed)
+**Gaps** (handed to the research queue): tempo (bpm); the hero video's vision check; licensed images (3 needed)
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)
@@ -47,12 +47,13 @@ MUSIC: diegetic (the video's own sound), underscore under narration
 NARRATION: The core of Plena music is the pandereta (frame drum).
 NARRATION: Three sizes are used: the Seguidor (large/bass), Punteador (medium), and Requinto (small/lead).
 NARRATION: Listen for the Pandereta (Seguidor, Punteador, Requinto), Güiro, Cuatro, Accordion.
-NARRATION: The pulse is 2/4 at about 105 beats a minute.
+NARRATION: The pulse is 2/4.
 NARRATION: A driving, percussive sound dominated by the sharp cracks of hand-held frame drums and the dry scrape of the güiro, topped with melodic lines from the cuatro or accordion and narrative vocals.
 ON SCREEN: Instrument names on screen as each is mentioned
 ON SCREEN: Listen later: Para Todos Ustedes — Los Pleneros de la 21; El Bombón de Elena — Ismael Rivera and Rafael Cortijo; Para todos ustedes — Los Pleneros de la 21 (2005)
 ON SCREEN: Waveform or rhythm-pattern graphic: Steady pulse on the seguidor with improvisational flourishes on the requinto
 MUSIC: the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original
+NEEDS: tempo
 
 ### 6. The costume and the setting (60 s) · `costume`
 NARRATION: Plena was traditionally danced in 'cafetines' (bars) and neighborhood streets.
@@ -93,11 +94,11 @@ NARRATION: Sources: 6 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the 2/4 beat · 13 min
+## Chapter 1 · First steps — the first steps of Plena · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the 2/4 beat.
-NARRATION: Level: The Pulse. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Plena.
+NARRATION: Level: beginner. Difficulty of the dance overall: beginner.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -113,14 +114,14 @@ NARRATION: Count: 1-1-2 / 1-1-2-3. The meter is 2/4.
 NARRATION: Rhythm pattern: Steady pulse on the seguidor with improvisational flourishes on the requinto.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 73 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Step to the 2/4 pulse of the panderetas
 NARRATION: Step 2: Maintain a social couple formation
 NARRATION: Footwork from the sources: Simple rhythmic stepping following the 2/4 beat
-NARRATION: Drill: Clapping on the downbeat of the Seguidor
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -129,7 +130,6 @@ COUNTS: 1-1-2 / 1-1-2-3 · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Engage in call-and-response singing while moving
 NARRATION: Step 4: Incorporate rhythmic clapping with the audience
-NARRATION: Drill: Walking in place to the 2/4 rhythm
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-1-2 / 1-1-2-3 · repetitions: 3
@@ -138,7 +138,6 @@ COUNTS: 1-1-2 / 1-1-2-3 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Basic side-to-side step
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -147,30 +146,28 @@ MUSIC: lesson_slow then lesson_full
 NARRATION: Avoid the complex dancer-drummer dialogue characteristic of Bomba; Plena is more rhythmically steady.
 NARRATION: Teachers of this dance warn against: stiff legs (the teacher advises keeping a slight bend in the knees)
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the 2/4 pulse using hand-clapping or tapping on knees while seated. · For children: A 'news-reporting' game where children make up a rhyme about their day to the Plena beat.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the 2/4 pulse using hand-clapping or tapping on knees while seated. · For children: A 'news-reporting' game where children make up a rhyme about their day to the Plena beat. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-1-2 / 1-1-2-3.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 105 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the 2/4 beat.
+NARRATION: You can now: the first steps of Plena.
 NARRATION: Known as the 'periodico cantado' (sung newspaper), Plena serves to spread news, gossip, and political satire.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Integrate the güiro rhythm · 13 min
+## Chapter 2 · Building the dance — the building the dance of Plena · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Integrate the güiro rhythm.
-NARRATION: Level: The Scrape. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Plena.
+NARRATION: Level: intermediate. Difficulty of the dance overall: beginner.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -186,13 +183,13 @@ NARRATION: Count: 1-1-2 / 1-1-2-3. The meter is 2/4.
 NARRATION: Rhythm pattern: Steady pulse on the seguidor with improvisational flourishes on the requinto.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 73 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Step to the 2/4 pulse of the panderetas
 NARRATION: Step 2: Maintain a social couple formation
-NARRATION: Drill: Mimicking the güiro scrape with hands
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -202,7 +199,6 @@ COUNTS: 1-1-2 / 1-1-2-3 · repetitions: 3
 NARRATION: Step 3: Engage in call-and-response singing while moving
 NARRATION: Step 4: Incorporate rhythmic clapping with the audience
 NARRATION: The Periodico Step: A rhythmic walking step used while singing or listening to the narrative verses
-NARRATION: Drill: Adding a slight hip sway to the scrape rhythm
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -212,7 +208,6 @@ COUNTS: 1-1-2 / 1-1-2-3 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Call-and-response vocal practice while stepping
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -221,30 +216,28 @@ MUSIC: lesson_slow then lesson_full
 NARRATION: Avoid the complex dancer-drummer dialogue characteristic of Bomba; Plena is more rhythmically steady.
 NARRATION: Teachers of this dance warn against: stiff legs (the teacher advises keeping a slight bend in the knees)
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the 2/4 pulse using hand-clapping or tapping on knees while seated. · For children: A 'news-reporting' game where children make up a rhyme about their day to the Plena beat.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the 2/4 pulse using hand-clapping or tapping on knees while seated. · For children: A 'news-reporting' game where children make up a rhyme about their day to the Plena beat. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-1-2 / 1-1-2-3.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Couples moving within a social space; often circular or informal
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 105 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Integrate the güiro rhythm.
+NARRATION: You can now: the building the dance of Plena.
 NARRATION: Key figures include Manuel 'El Canario' Jiménez, who helped popularize the genre internationally; Rafael Cortijo and Ismael Rivera, who modernized it with brass; and contemporary groups like Los Pleneros de la 21, Plena Libre, and Viento de Agua.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Partner coordination · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Plena · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Partner coordination.
-NARRATION: Level: The Social. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Plena.
+NARRATION: Level: advanced. Difficulty of the dance overall: beginner.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -260,13 +253,13 @@ NARRATION: Count: 1-1-2 / 1-1-2-3. The meter is 2/4.
 NARRATION: Rhythm pattern: Steady pulse on the seguidor with improvisational flourishes on the requinto.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 73 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Engage in call-and-response singing while moving
 NARRATION: Step 2: Incorporate rhythmic clapping with the audience
-NARRATION: Drill: Dancing the basic step with a partner (non-contact)
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -274,7 +267,6 @@ COUNTS: 1-1-2 / 1-1-2-3 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: The Periodico Step: A rhythmic walking step used while singing or listening to the narrative verses
-NARRATION: Drill: Transitioning to a partner hold
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -284,7 +276,6 @@ COUNTS: 1-1-2 / 1-1-2-3 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Rotating the couple in a social circle
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -293,19 +284,17 @@ MUSIC: lesson_slow then lesson_full
 NARRATION: Avoid the complex dancer-drummer dialogue characteristic of Bomba; Plena is more rhythmically steady.
 NARRATION: Teachers of this dance warn against: stiff legs (the teacher advises keeping a slight bend in the knees)
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the 2/4 pulse using hand-clapping or tapping on knees while seated. · For children: A 'news-reporting' game where children make up a rhyme about their day to the Plena beat.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the 2/4 pulse using hand-clapping or tapping on knees while seated. · For children: A 'news-reporting' game where children make up a rhyme about their day to the Plena beat. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-1-2 / 1-1-2-3.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Couples moving within a social space; often circular or informal
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 105 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Partner coordination.
+NARRATION: You can now: the dancing it fully of Plena.
 NARRATION: Plena has African roots and was heavily influenced by the Bomba style.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts
@@ -314,9 +303,9 @@ MUSIC: theme (10 s)
 
 ## Music brief (original, copyright-free)
 
-Original instrumental composition in the musical world of Plena (Puerto Rico). Meter 2/4. Tempo about 105 bpm. Rhythm pattern: Steady pulse on the seguidor with improvisational flourishes on the requinto. Instruments: Pandereta (Seguidor, Punteador, Requinto), Güiro, Cuatro, Accordion, Guitar. Vocal style: Antiphonal call-and-response; soloist and chorus. Form: Verse-chorus with octosyllabic lyrics. Mood: satirical, narrative, rhythmic, communal. It should sound like this: A driving, percussive sound dominated by the sharp cracks of hand-held frame drums and the dry scrape of the güiro, topped with melodic lines from the cuatro or accordion and narrative vocals. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
+Original instrumental composition in the musical world of Plena (Puerto Rico). Meter 2/4. Rhythm pattern: Steady pulse on the seguidor with improvisational flourishes on the requinto. Instruments: Pandereta (Seguidor, Punteador, Requinto), Güiro, Cuatro, Accordion, Guitar. Vocal style: Antiphonal call-and-response; soloist and chorus. Form: Verse-chorus with octosyllabic lyrics. Mood: satirical, narrative, rhythmic, communal. It should sound like this: A driving, percussive sound dominated by the sharp cracks of hand-held frame drums and the dry scrape of the güiro, topped with melodic lines from the cuatro or accordion and narrative vocals. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
 
-Tracks: theme (cold open and closing, 30 s); underscore (narration bed, low dynamics, 180 s); lesson_slow (chapters: step practice, 240 s, 73 bpm); lesson_full (chapters: dance it to the music, 240 s, 105 bpm)
+Tracks: theme (cold open and closing, 30 s); underscore (narration bed, low dynamics, 180 s); lesson_slow (chapters: step practice, 240 s); lesson_full (chapters: dance it to the music, 240 s)
 
 Listen before composing (never copy): Para Todos Ustedes — Los Pleneros de la 21; El Bombón de Elena — Ismael Rivera and Rafael Cortijo; Para todos ustedes — Los Pleneros de la 21 (2005); DeBÍ TiRAR MáS FOToS — Bad Bunny (2025)
 

@@ -2,7 +2,7 @@
 
 *Status: draft · built 2026-12-26 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): a verified recording to listen to; licensed reference footage
+**Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; licensed reference footage
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)
@@ -46,12 +46,13 @@ MUSIC: diegetic (the video's own sound), underscore under narration
 NARRATION: The traditional ensemble is the 'trio huasteco,' comprising a violin for the melody, a jarana huasteca (small five-stringed instrument) for harmony, and a quinta huapanguera (large five- or eight-stringed guitar) for the deep rhythmic base.
 NARRATION: The music is characterized by the use of falsetto singing and improvised verses.
 NARRATION: Listen for the Violin, Jarana huasteca, Quinta huapanguera.
-NARRATION: The pulse is 6/8 and 3/4 at about 150 beats a minute.
+NARRATION: The pulse is 6/8 and 3/4.
 NARRATION: A bright, driving sound dominated by the agile, often improvised melody of a violin, supported by the percussive strumming of the jarana and the deep, resonant thrum of the huapanguera. The texture is punctuated by high-pitched falsetto vocals and the sharp, rhythmic clatter of feet on wood.
 ON SCREEN: Instrument names on screen as each is mentioned
 ON SCREEN: Listen later: El Querreque — Various Trio Huastecos; Huapango — José Pablo Moncayo
 ON SCREEN: Waveform or rhythm-pattern graphic: Sesquialtera (alternating duple and triple feel)
 MUSIC: the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original
+NEEDS: tempo
 
 ### 6. The costume and the setting (60 s) · `costume`
 NARRATION: The setting is traditionally a wooden platform called a tarima.
@@ -111,8 +112,9 @@ NARRATION: Count: 1-2-3. The meter is 6/8 and 3/4.
 NARRATION: Rhythm pattern: Sesquialtera (alternating duple and triple feel).
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 105 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Zapateado (rhythmic heel strikes on the tarima)
@@ -149,7 +151,7 @@ MUSIC: silence
 NARRATION: Count-in: 1-2-3.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 150 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
@@ -180,8 +182,9 @@ NARRATION: Count: 1-2-3. The meter is 6/8 and 3/4.
 NARRATION: Rhythm pattern: Sesquialtera (alternating duple and triple feel).
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 105 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Zapateado (rhythmic heel strikes on the tarima)
@@ -219,7 +222,7 @@ MUSIC: silence
 NARRATION: Count-in: 1-2-3.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Couples dancing in a designated space, often centered on a small wooden tarima.
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 150 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
@@ -250,8 +253,9 @@ NARRATION: Count: 1-2-3. The meter is 6/8 and 3/4.
 NARRATION: Rhythm pattern: Sesquialtera (alternating duple and triple feel).
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 105 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Partnered mirroring and circling
@@ -287,7 +291,7 @@ MUSIC: silence
 NARRATION: Count-in: 1-2-3.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Couples dancing in a designated space, often centered on a small wooden tarima.
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 150 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
@@ -300,9 +304,9 @@ MUSIC: theme (10 s)
 
 ## Music brief (original, copyright-free)
 
-Original instrumental composition in the musical world of Huapango (Mexico). Meter 6/8 and 3/4. Tempo about 150 bpm. Rhythm pattern: Sesquialtera (alternating duple and triple feel). Instruments: Violin, Jarana huasteca, Quinta huapanguera. Vocal style: Falsetto, often in duet or alternating verses. Form: Instrumental introductions and interludes (violin) alternating with sung verses (coplas). Mood: energetic, festive, rhythmic, witty. It should sound like this: A bright, driving sound dominated by the agile, often improvised melody of a violin, supported by the percussive strumming of the jarana and the deep, resonant thrum of the huapanguera. The texture is punctuated by high-pitched falsetto vocals and the sharp, rhythmic clatter of feet on wood. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
+Original instrumental composition in the musical world of Huapango (Mexico). Meter 6/8 and 3/4. Rhythm pattern: Sesquialtera (alternating duple and triple feel). Instruments: Violin, Jarana huasteca, Quinta huapanguera. Vocal style: Falsetto, often in duet or alternating verses. Form: Instrumental introductions and interludes (violin) alternating with sung verses (coplas). Mood: energetic, festive, rhythmic, witty. It should sound like this: A bright, driving sound dominated by the agile, often improvised melody of a violin, supported by the percussive strumming of the jarana and the deep, resonant thrum of the huapanguera. The texture is punctuated by high-pitched falsetto vocals and the sharp, rhythmic clatter of feet on wood. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
 
-Tracks: theme (cold open and closing, 30 s); underscore (narration bed, low dynamics, 180 s); lesson_slow (chapters: step practice, 240 s, 105 bpm); lesson_full (chapters: dance it to the music, 240 s, 150 bpm)
+Tracks: theme (cold open and closing, 30 s); underscore (narration bed, low dynamics, 180 s); lesson_slow (chapters: step practice, 240 s); lesson_full (chapters: dance it to the music, 240 s)
 
 Listen before composing (never copy): El Querreque — Various Trio Huastecos; Huapango — José Pablo Moncayo
 

@@ -90,11 +90,11 @@ NARRATION: Sources: 7 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Understand the basic candombe rhythm and posture · 13 min
+## Chapter 1 · First steps — the first steps of Candombe · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Understand the basic candombe rhythm and posture.
-NARRATION: Level: Beginner. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Candombe.
+NARRATION: Level: beginner. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -117,7 +117,6 @@ NEEDS: tempo
 NARRATION: Step 1: Steady forward marching step aligned with the pulse
 NARRATION: Step 2: Improvised weight shifts responding to the repique drum
 NARRATION: Footwork from the sources: improvised steps to suit the energetic rhythm of the comparsa
-NARRATION: Drill: Marching to a steady pulse
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -125,7 +124,6 @@ COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Upright torso carriage with coordinated arm swings
-NARRATION: Drill: Basic arm swings
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
@@ -134,7 +132,6 @@ COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Clapping the 3-2 clave
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -142,9 +139,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Teachers of this dance warn against: me equivoqué / era al revés
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Seated upper-body rhythm tapping matching the 3-2 clave and gentle arm movements. · For children: A call-and-response rhythm game using handheld percussion and a simulated parade march.
 MUSIC: silence
-OPTIONS: Seated or supported option: Seated upper-body rhythm tapping matching the 3-2 clave and gentle arm movements. · For children: A call-and-response rhythm game using handheld percussion and a simulated parade march. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4-5-6-7-8.
@@ -154,7 +149,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Understand the basic candombe rhythm and posture.
+NARRATION: You can now: the first steps of Candombe.
 NARRATION: Traditionally performed on Sundays, New Year's Eve, Christmas, and during the annual Carnival celebrations (such as Las Llamadas), candombe serves as a profound symbol of community identity, memory, and resistance.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
@@ -211,9 +206,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Teachers of this dance warn against: me equivoqué / era al revés
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Seated upper-body rhythm tapping matching the 3-2 clave and gentle arm movements. · For children: A call-and-response rhythm game using handheld percussion and a simulated parade march.
 MUSIC: silence
-OPTIONS: Seated or supported option: Seated upper-body rhythm tapping matching the 3-2 clave and gentle arm movements. · For children: A call-and-response rhythm game using handheld percussion and a simulated parade march. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4-5-6-7-8.
@@ -279,9 +272,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Teachers of this dance warn against: me equivoqué / era al revés
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Seated upper-body rhythm tapping matching the 3-2 clave and gentle arm movements. · For children: A call-and-response rhythm game using handheld percussion and a simulated parade march.
 MUSIC: silence
-OPTIONS: Seated or supported option: Seated upper-body rhythm tapping matching the 3-2 clave and gentle arm movements. · For children: A call-and-response rhythm game using handheld percussion and a simulated parade march. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4-5-6-7-8.

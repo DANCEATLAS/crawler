@@ -2,7 +2,7 @@
 
 *Status: draft · built 2026-12-26 · judge 10.0 · 8/8 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): a verified recording to listen to; licensed reference footage
+**Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; licensed reference footage
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)
@@ -46,12 +46,13 @@ MUSIC: diegetic (the video's own sound), underscore under narration
 NARRATION: Geommu is accompanied by Samhyeon-nyukgak, a traditional six-instrument ensemble comprising two piri (bamboo double-reed oboes), one daegeum (large bamboo transverse flute), one haegeum (two-string bowed fiddle), one janggu (double-headed hourglass drum), and one buk (barrel drum).
 NARRATION: The janggu uses different leather skins on each head to produce distinct pitches, while the buk is struck with an open hand and a wooden stick.
 NARRATION: Listen for the Piri (2), Daegeum, Haegeum, Janggu.
-NARRATION: The pulse is Varied changdan meters at about 100 beats a minute.
+NARRATION: The pulse is Varied changdan meters.
 NARRATION: A wind-and-percussion soundscape dominated by the resonant bamboo reeding of twin piri and the breathy transverse tones of the daegeum, underpinned by the dual-pitched skin tones of the janggu drum, punctuated by the metallic clinking of sword rings.
 ON SCREEN: Instrument names on screen as each is mentioned
 ON SCREEN: Verified recording — MISSING
 ON SCREEN: Waveform or rhythm-pattern graphic: Changdan cycles defined by dual-pitched Janggu strokes and accentuating Buk strikes.
 MUSIC: the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original
+NEEDS: tempo
 
 ### 6. The costume and the setting (60 s) · `costume`
 NARRATION: Performers wear a stylized Joseon Dynasty military uniform over a hanbok.
@@ -91,11 +92,11 @@ NARRATION: Sources: 4 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master facing line alignment and sleeve movements. · 13 min
+## Chapter 1 · First steps — the first steps of Geommu · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master facing line alignment and sleeve movements..
-NARRATION: Level: Beginner. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Geommu.
+NARRATION: Level: beginner. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -111,14 +112,14 @@ NARRATION: Count: one-two-three-four. The meter is Varied changdan meters.
 NARRATION: Rhythm pattern: Changdan cycles defined by dual-pitched Janggu strokes and accentuating Buk strikes..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 70 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Ipchum-sawi: Form two parallel rows facing your partner, standing tall with arms extended in saektonghansam sleeves.
 NARRATION: Step 2: Sleeve release and floor passage: Perform controlled sleeve waves around swords lying on the floor.
 NARRATION: Footwork from the sources: Smooth gliding step executed in thick white socks (beoseon) without outer shoes, progressing into swift circular walking and floor pivots.
-NARRATION: Drill: Practice standing posture with extended arms while wearing sleeve extensions.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -127,7 +128,6 @@ COUNTS: one-two-three-four · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Anjeon-sawi: Lower smoothly onto knees maintaining the two facing rows, keeping upper body upright.
 NARRATION: Step 4: Sword lift: Lift the twin short swords (ssang dan geom) from the floor while maintaining knee placement or standing up.
-NARRATION: Drill: Execute basic forward gliding steps in beoseon socks.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: one-two-three-four · repetitions: 3
@@ -136,7 +136,6 @@ COUNTS: one-two-three-four · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Learn Ipchum-sawi facing line spatial positioning.
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -144,30 +143,28 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid sudden uncoordinated wrist snaps that cause erratic sword ring clattering; maintain smooth torso balance while dropping into kneeling positions.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform Ipchum-sawi upper-body arm swoops and wrist blade twirling while seated firmly in a chair. · For children: Sleeve and Ring Tag: Children practice waving sleeve extensions and sounding toy sword rings in coordinated row patterns.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform Ipchum-sawi upper-body arm swoops and wrist blade twirling while seated firmly in a chair. · For children: Sleeve and Ring Tag: Children practice waving sleeve extensions and sounding toy sword rings in coordinated row patterns. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: one-two-three-four.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 100 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master facing line alignment and sleeve movements..
+NARRATION: You can now: the first steps of Geommu.
 NARRATION: Originally a memorial and court entertainment performance, Geommu bridges military symbolism and theatrical elegance.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Integrate kneeling transitions and replica sword handling. · 13 min
+## Chapter 2 · Building the dance — the building the dance of Geommu · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Integrate kneeling transitions and replica sword handling..
-NARRATION: Level: Intermediate. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Geommu.
+NARRATION: Level: intermediate. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -183,12 +180,12 @@ NARRATION: Count: one-two-three-four. The meter is Varied changdan meters.
 NARRATION: Rhythm pattern: Changdan cycles defined by dual-pitched Janggu strokes and accentuating Buk strikes..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 70 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Yeonpungdae: Form a large group circle and rotate smoothly in spatial coordination while twirling the short blades.
-NARRATION: Drill: Practice Anjeon-sawi knee drops with vertical torso alignment.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -197,7 +194,6 @@ COUNTS: one-two-three-four · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Ipchum-sawi: Standing dance motion performed in two parallel lines facing one another.
 NARRATION: Anjeon-sawi: Kneeling dance motion executed while preserving the two facing rows.
-NARRATION: Drill: Practice smooth floor pickups of twin short swords.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -207,7 +203,6 @@ COUNTS: one-two-three-four · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Twirl short swords to generate consistent metallic ring sounds.
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -215,30 +210,28 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid sudden uncoordinated wrist snaps that cause erratic sword ring clattering; maintain smooth torso balance while dropping into kneeling positions.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform Ipchum-sawi upper-body arm swoops and wrist blade twirling while seated firmly in a chair. · For children: Sleeve and Ring Tag: Children practice waving sleeve extensions and sounding toy sword rings in coordinated row patterns.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform Ipchum-sawi upper-body arm swoops and wrist blade twirling while seated firmly in a chair. · For children: Sleeve and Ring Tag: Children practice waving sleeve extensions and sounding toy sword rings in coordinated row patterns. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: one-two-three-four.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Transitions between two facing parallel lines (Ipchum-sawi, Anjeon-sawi) and a revolving group circle (Yeonpungdae).
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 100 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Integrate kneeling transitions and replica sword handling..
+NARRATION: You can now: the building the dance of Geommu.
 NARRATION: Historical accounts credit Horace Newton Allen with writing the first detailed Western eyewitness description of the dance in 1896.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Perform full group circular rotations (Yeonpungdae) at accelerated tempo. · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Geommu · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Perform full group circular rotations (Yeonpungdae) at accelerated tempo..
-NARRATION: Level: Advanced. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Geommu.
+NARRATION: Level: advanced. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -254,13 +247,13 @@ NARRATION: Count: one-two-three-four. The meter is Varied changdan meters.
 NARRATION: Rhythm pattern: Changdan cycles defined by dual-pitched Janggu strokes and accentuating Buk strikes..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 70 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Sword lift: Lift the twin short swords (ssang dan geom) from the floor while maintaining knee placement or standing up.
 NARRATION: Step 2: Yeonpungdae: Form a large group circle and rotate smoothly in spatial coordination while twirling the short blades.
-NARRATION: Drill: Practice synchronized circular rotation in group formation.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -268,7 +261,6 @@ COUNTS: one-two-three-four · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Yeonpungdae: Circular formation movement where dancers rotate and turn in unison.
-NARRATION: Drill: Combine swift foot pivots with continuous blade twirling.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -278,7 +270,6 @@ COUNTS: one-two-three-four · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Execute full performance piece following Changdan acceleration.
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -286,19 +277,17 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid sudden uncoordinated wrist snaps that cause erratic sword ring clattering; maintain smooth torso balance while dropping into kneeling positions.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform Ipchum-sawi upper-body arm swoops and wrist blade twirling while seated firmly in a chair. · For children: Sleeve and Ring Tag: Children practice waving sleeve extensions and sounding toy sword rings in coordinated row patterns.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform Ipchum-sawi upper-body arm swoops and wrist blade twirling while seated firmly in a chair. · For children: Sleeve and Ring Tag: Children practice waving sleeve extensions and sounding toy sword rings in coordinated row patterns. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: one-two-three-four.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Transitions between two facing parallel lines (Ipchum-sawi, Anjeon-sawi) and a revolving group circle (Yeonpungdae).
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 100 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Perform full group circular rotations (Yeonpungdae) at accelerated tempo..
+NARRATION: You can now: the dancing it fully of Geommu.
 NARRATION: Traces from ancient Silla sword rituals and Hwangchangmu mask dances to Joseon court Kisaeng repertoire taught at Gwonbeon institutions, preserved today as Intangible Cultural Property No. 12.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts
@@ -307,9 +296,9 @@ MUSIC: theme (10 s)
 
 ## Music brief (original, copyright-free)
 
-Original instrumental composition in the musical world of Geommu (South Korea). Meter Varied changdan meters. Tempo about 100 bpm. Rhythm pattern: Changdan cycles defined by dual-pitched Janggu strokes and accentuating Buk strikes.. Instruments: Piri (2), Daegeum, Haegeum, Janggu, Buk. Vocal style: Instrumental ensemble accompaniment without vocalists.. Form: Samhyeon-nyukgak suite structure transitioning through distinct changdan rhythmic phases.. Mood: stately, ceremonial, dynamic, melancholic, spirited. It should sound like this: A wind-and-percussion soundscape dominated by the resonant bamboo reeding of twin piri and the breathy transverse tones of the daegeum, underpinned by the dual-pitched skin tones of the janggu drum, punctuated by the metallic clinking of sword rings. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
+Original instrumental composition in the musical world of Geommu (South Korea). Meter Varied changdan meters. Rhythm pattern: Changdan cycles defined by dual-pitched Janggu strokes and accentuating Buk strikes.. Instruments: Piri (2), Daegeum, Haegeum, Janggu, Buk. Vocal style: Instrumental ensemble accompaniment without vocalists.. Form: Samhyeon-nyukgak suite structure transitioning through distinct changdan rhythmic phases.. Mood: stately, ceremonial, dynamic, melancholic, spirited. It should sound like this: A wind-and-percussion soundscape dominated by the resonant bamboo reeding of twin piri and the breathy transverse tones of the daegeum, underpinned by the dual-pitched skin tones of the janggu drum, punctuated by the metallic clinking of sword rings. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
 
-Tracks: theme (cold open and closing, 30 s); underscore (narration bed, low dynamics, 180 s); lesson_slow (chapters: step practice, 240 s, 70 bpm); lesson_full (chapters: dance it to the music, 240 s, 100 bpm)
+Tracks: theme (cold open and closing, 30 s); underscore (narration bed, low dynamics, 180 s); lesson_slow (chapters: step practice, 240 s); lesson_full (chapters: dance it to the music, 240 s)
 
 Rules: Original composition only — no sampling, no melody of any existing recording, no lyrics from any song. Traditional public-domain tunes may be used only when the profile names them and a public-domain source is on file; otherwise compose new material in the idiom. Keep the proportions true: the meter, the tempo range and the instrument roles the sources describe. Label every generated track with the tool, the date and this brief, so provenance is always clear.
 

@@ -92,11 +92,11 @@ NARRATION: Sources: 2 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the shoulder hold · 13 min
+## Chapter 1 · First steps — the first steps of Svadbarsko · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the shoulder hold.
-NARRATION: Level: The Connection. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Svadbarsko.
+NARRATION: Level: beginner. Difficulty of the dance overall: beginner.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -119,7 +119,6 @@ NEEDS: tempo
 NARRATION: Step 1: Stand in a half-circle and place hands firmly on the shoulders of the dancers on either side.
 NARRATION: Step 2: Step with the whole foot, ensuring the heel and toe land simultaneously to create a grounded feel.
 NARRATION: Footwork from the sources: Steps are performed on the whole foot, avoiding the balls of the feet for a 'peaceful' and 'steady' effect.
-NARRATION: Drill: Practice standing in a line and finding the correct hand placement on neighbors' shoulders.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -128,7 +127,6 @@ COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Maintain a steady 2/4 beat, moving the circle in a peaceful, controlled manner.
 NARRATION: Step 4: Keep the upper body stable and connected through the shoulder grip.
-NARRATION: Drill: Shift weight as a unit without breaking the line.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
@@ -144,9 +142,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid dancing on the toes or adding bouncy, energetic movements that disrupt the 'peaceful' aesthetic.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Participants sit in a semi-circle, placing hands on the shoulders of neighbors if comfortable, or on their own thighs, and tap the whole foot to the 2/4 beat. · For children: The 'Human Wall' game: children must move as a single unit without breaking the shoulder connection, trying to keep a steady beat like a clock.
 MUSIC: silence
-OPTIONS: Seated or supported option: Participants sit in a semi-circle, placing hands on the shoulders of neighbors if comfortable, or on their own thighs, and tap the whole foot to the 2/4 beat. · For children: The 'Human Wall' game: children must move as a single unit without breaking the shoulder connection, trying to keep a steady beat like a clock. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).
@@ -156,18 +152,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the shoulder hold.
+NARRATION: You can now: the first steps of Svadbarsko.
 NARRATION: As the name Svadbarsko implies, the dance is central to wedding celebrations.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Execute the whole-foot step · 13 min
+## Chapter 2 · Building the dance — the building the dance of Svadbarsko · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Execute the whole-foot step.
-NARRATION: Level: The Grounding. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Svadbarsko.
+NARRATION: Level: intermediate. Difficulty of the dance overall: beginner.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -189,7 +185,6 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Stand in a half-circle and place hands firmly on the shoulders of the dancers on either side.
 NARRATION: Step 2: Step with the whole foot, ensuring the heel and toe land simultaneously to create a grounded feel.
-NARRATION: Drill: Walk in place, ensuring the entire foot hits the floor simultaneously.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -199,7 +194,6 @@ COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
 NARRATION: Step 3: Maintain a steady 2/4 beat, moving the circle in a peaceful, controlled manner.
 NARRATION: Step 4: Keep the upper body stable and connected through the shoulder grip.
 NARRATION: Whole-foot step: A deliberate step where the entire sole of the foot contacts the ground at once.
-NARRATION: Drill: Practice the 2/4 pulse while maintaining the flat-footed contact.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -216,9 +210,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid dancing on the toes or adding bouncy, energetic movements that disrupt the 'peaceful' aesthetic.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Participants sit in a semi-circle, placing hands on the shoulders of neighbors if comfortable, or on their own thighs, and tap the whole foot to the 2/4 beat. · For children: The 'Human Wall' game: children must move as a single unit without breaking the shoulder connection, trying to keep a steady beat like a clock.
 MUSIC: silence
-OPTIONS: Seated or supported option: Participants sit in a semi-circle, placing hands on the shoulders of neighbors if comfortable, or on their own thighs, and tap the whole foot to the 2/4 beat. · For children: The 'Human Wall' game: children must move as a single unit without breaking the shoulder connection, trying to keep a steady beat like a clock. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).
@@ -228,18 +220,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Execute the whole-foot step.
+NARRATION: You can now: the building the dance of Svadbarsko.
 NARRATION: Mihailo Dimovski is the primary researcher associated with the documentation of this dance, having included it in his 1977 work 'Macedonian Folk Dances' (Македонски народни ора).
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Complete the half-circle movement · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Svadbarsko · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Complete the half-circle movement.
-NARRATION: Level: The Oro. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Svadbarsko.
+NARRATION: Level: advanced. Difficulty of the dance overall: beginner.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -261,7 +253,6 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Maintain a steady 2/4 beat, moving the circle in a peaceful, controlled manner.
 NARRATION: Step 2: Keep the upper body stable and connected through the shoulder grip.
-NARRATION: Drill: Combine the shoulder hold and whole-foot steps into a slow rotation.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -269,7 +260,6 @@ COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Whole-foot step: A deliberate step where the entire sole of the foot contacts the ground at once.
-NARRATION: Drill: Maintain the 'peaceful' tempo for three minutes without speeding up.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -286,9 +276,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid dancing on the toes or adding bouncy, energetic movements that disrupt the 'peaceful' aesthetic.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Participants sit in a semi-circle, placing hands on the shoulders of neighbors if comfortable, or on their own thighs, and tap the whole foot to the 2/4 beat. · For children: The 'Human Wall' game: children must move as a single unit without breaking the shoulder connection, trying to keep a steady beat like a clock.
 MUSIC: silence
-OPTIONS: Seated or supported option: Participants sit in a semi-circle, placing hands on the shoulders of neighbors if comfortable, or on their own thighs, and tap the whole foot to the 2/4 beat. · For children: The 'Human Wall' game: children must move as a single unit without breaking the shoulder connection, trying to keep a steady beat like a clock. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).
@@ -298,7 +286,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Complete the half-circle movement.
+NARRATION: You can now: the dancing it fully of Svadbarsko.
 NARRATION: Svadbarsko is a subclass of the Macedonian oro.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

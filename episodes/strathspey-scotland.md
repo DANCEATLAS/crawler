@@ -92,11 +92,11 @@ NARRATION: Sources: 7 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the dotted Scotch snap step timing in 4/4 meter · 13 min
+## Chapter 1 · First steps — the first steps of Strathspey · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the dotted Scotch snap step timing in 4/4 meter.
-NARRATION: Level: Beginner. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Strathspey.
+NARRATION: Level: beginner. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -119,7 +119,6 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NARRATION: Step 1: Strathspey travelling step
 NARRATION: Step 2: Setting step
 NARRATION: Footwork from the sources: Slower, deliberate strathspey travelling step and setting steps derived from Highland Fling mechanics
-NARRATION: Drill: Clap Scotch snap rhythm (sixteenth to dotted eighth)
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 8
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -128,7 +127,6 @@ COUNTS: step-close-step-hop · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Reel of four figure
 NARRATION: Step 4: Turn partner with both hands
-NARRATION: Drill: Practice basic strathspey travelling step in place
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: step-close-step-hop · repetitions: 3
@@ -137,7 +135,6 @@ COUNTS: step-close-step-hop · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Execute forward travelling step down a straight line
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -147,9 +144,7 @@ NARRATION: Rushing the tempo; ignoring the dotted snap articulation; collapsing 
 NARRATION: Teachers of this dance warn against: arm drooping while moving to the side
 NARRATION: Teachers of this dance warn against: doing the hop too early before the end of the step
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform hand-clapping Scotch snap rhythms and seated heel-toe tapping along 4/4 counts. · For children: Play 'Snap and Freeze' where children walk on stately strathspey steps and freeze on the Scotch snap beat.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform hand-clapping Scotch snap rhythms and seated heel-toe tapping along 4/4 counts. · For children: Play 'Snap and Freeze' where children walk on stately strathspey steps and freeze on the Scotch snap beat. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: step-close-step-hop.
@@ -159,18 +154,18 @@ ON SCREEN: Track: lesson_full at 134 bpm
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the dotted Scotch snap step timing in 4/4 meter.
+NARRATION: You can now: the first steps of Strathspey.
 NARRATION: Strathspeys form one of the three core dance types in Scottish country dancing alongside jigs and reels.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Perform partner figures and turn mechanics · 13 min
+## Chapter 2 · Building the dance — the building the dance of Strathspey · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Perform partner figures and turn mechanics.
-NARRATION: Level: Intermediate. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Strathspey.
+NARRATION: Level: intermediate. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -191,7 +186,6 @@ MUSIC: lesson_slow (clicks only until the step lands)
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Lead down the middle and up again
-NARRATION: Drill: Two-hand partner turn in strathspey tempo
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 8
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -200,7 +194,6 @@ COUNTS: step-close-step-hop · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Reel of four: An eight-measure travelling figure where four dancers weave past one another in a continuous path.
 NARRATION: Setting step: An eight-measure localized footwork sequence performed individually by each dancer.
-NARRATION: Drill: Lead down the middle and cast off figure
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -210,7 +203,6 @@ COUNTS: step-close-step-hop · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Perform setting steps in four-bar blocks
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -220,9 +212,7 @@ NARRATION: Rushing the tempo; ignoring the dotted snap articulation; collapsing 
 NARRATION: Teachers of this dance warn against: arm drooping while moving to the side
 NARRATION: Teachers of this dance warn against: doing the hop too early before the end of the step
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform hand-clapping Scotch snap rhythms and seated heel-toe tapping along 4/4 counts. · For children: Play 'Snap and Freeze' where children walk on stately strathspey steps and freeze on the Scotch snap beat.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform hand-clapping Scotch snap rhythms and seated heel-toe tapping along 4/4 counts. · For children: Play 'Snap and Freeze' where children walk on stately strathspey steps and freeze on the Scotch snap beat. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: step-close-step-hop.
@@ -232,18 +222,18 @@ ON SCREEN: Track: lesson_full at 134 bpm
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Perform partner figures and turn mechanics.
+NARRATION: You can now: the building the dance of Strathspey.
 NARRATION: Key composers and historical figures include Niel Gow, Nathaniel Gow, William Marshall, Magdalene Stirling, Angus Cumming, and James Scott Skinner ('the Strathspey King').
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Execute full four-person Highland Strathspey and Reel set · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Strathspey · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Execute full four-person Highland Strathspey and Reel set.
-NARRATION: Level: Advanced. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Strathspey.
+NARRATION: Level: advanced. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -265,7 +255,6 @@ MUSIC: lesson_slow (clicks only until the step lands)
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Turn partner with both hands
 NARRATION: Step 2: Lead down the middle and up again
-NARRATION: Drill: 8-measure reel of four spatial pathing
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 8
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -274,7 +263,6 @@ COUNTS: step-close-step-hop · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Reel of four: An eight-measure travelling figure where four dancers weave past one another in a continuous path.
 NARRATION: Setting step: An eight-measure localized footwork sequence performed individually by each dancer.
-NARRATION: Drill: Combine 8 bars travelling figure with 8 bars setting steps
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -284,7 +272,6 @@ COUNTS: step-close-step-hop · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Execute seamless tempo switch from Strathspey (120 bpm) to Reel
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -294,9 +281,7 @@ NARRATION: Rushing the tempo; ignoring the dotted snap articulation; collapsing 
 NARRATION: Teachers of this dance warn against: arm drooping while moving to the side
 NARRATION: Teachers of this dance warn against: doing the hop too early before the end of the step
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform hand-clapping Scotch snap rhythms and seated heel-toe tapping along 4/4 counts. · For children: Play 'Snap and Freeze' where children walk on stately strathspey steps and freeze on the Scotch snap beat.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform hand-clapping Scotch snap rhythms and seated heel-toe tapping along 4/4 counts. · For children: Play 'Snap and Freeze' where children walk on stately strathspey steps and freeze on the Scotch snap beat. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: step-close-step-hop.
@@ -306,7 +291,7 @@ ON SCREEN: Track: lesson_full at 134 bpm
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Execute full four-person Highland Strathspey and Reel set.
+NARRATION: You can now: the dancing it fully of Strathspey.
 NARRATION: Evolved from 18th-century Speyside fiddle reels into distinct country, highland, and step dance traditions, influencing Irish folk music and Cape Breton step dancing across the Atlantic.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

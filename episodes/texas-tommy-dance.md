@@ -2,7 +2,7 @@
 
 *Status: draft · built 2026-12-26 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): a verified recording to listen to; licensed images (3 needed); licensed reference footage
+**Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; licensed images (3 needed); licensed reference footage
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)
@@ -46,12 +46,13 @@ MUSIC: diegetic (the video's own sound), underscore under narration
 NARRATION: The musical foundation was built on early 1910s syncopated popular music and ragtime.
 NARRATION: Orchestras, house bands, and ragtime groups supplied driving rhythms using brass, banjos, fiddles, and drums.
 NARRATION: Listen for the Banjo, Fiddle, Brass, Piano.
-NARRATION: The pulse is 4/4 at about 120 beats a minute.
+NARRATION: The pulse is 4/4.
 NARRATION: Bright ragtime brass and banjo driving an upbeat, syncopated 4/4 tempo punctuated by theatrical breaks and lively vaudeville vocal hooks.
 ON SCREEN: Instrument names on screen as each is mentioned
 ON SCREEN: Listen later: Texas Tommy Swing — American Quartet
 ON SCREEN: Waveform or rhythm-pattern graphic: Syncopated early ragtime two-step rhythm with driving accents
 MUSIC: the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original
+NEEDS: tempo
 
 ### 6. The costume and the setting (60 s) · `costume`
 NARRATION: Early performances took place in Barbary Coast dance halls, cabarets, and upscale hotel ballrooms such as the Fairmont.
@@ -91,11 +92,11 @@ NARRATION: Sources: 3 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the basic 8-count footwork sequence · 13 min
+## Chapter 1 · First steps — the first steps of Texas Tommy (dance) · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the basic 8-count footwork sequence.
-NARRATION: Level: Beginner. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Texas Tommy (dance).
+NARRATION: Level: beginner. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -111,14 +112,14 @@ NARRATION: Count: 1-2-3-4-5-6-7-8-9-10. The meter is 4/4.
 NARRATION: Rhythm pattern: Syncopated early ragtime two-step rhythm with driving accents.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 84 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Loose step forward
 NARRATION: Step 2: Hop-kick on support leg while extending opposite leg
 NARRATION: Footwork from the sources: Loose steps, hop-kicks, runs, and slides integrated into an 8-count sequence.
-NARRATION: Drill: Practice loose step and hop-kick on alternating feet
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -127,7 +128,6 @@ COUNTS: 1-2-3-4-5-6-7-8-9-10 · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Loose step transition
 NARRATION: Step 4: Hop-kick on opposite leg
-NARRATION: Drill: Combine four running steps with hop-kicks in solo rhythm
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4-5-6-7-8-9-10 · repetitions: 3
@@ -136,7 +136,6 @@ COUNTS: 1-2-3-4-5-6-7-8-9-10 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Dance the basic sequence in place with a tempo track
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -147,30 +146,28 @@ NARRATION: Teachers of this dance warn against: holding the follower's hand too 
 NARRATION: Teachers of this dance warn against: stopping the momentum
 NARRATION: Teachers of this dance warn against: trying to put the hand behind the back too early or into a standard handshake position
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the hop-kick footwork tap rhythm seated in a chair while maintaining gentle arm sway. · For children: The Spin and Catch Game: partners dance in place and perform a single-hand spin on count 5, freezing in place when caught.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the hop-kick footwork tap rhythm seated in a chair while maintaining gentle arm sway. · For children: The Spin and Catch Game: partners dance in place and perform a single-hand spin on count 5, freezing in place when caught. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4-5-6-7-8-9-10.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 120 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the basic 8-count footwork sequence.
+NARRATION: You can now: the first steps of Texas Tommy (dance).
 NARRATION: Originally performed as an expressive social dance in African American cabarets and Barbary Coast venues, the Texas Tommy evolved into a popular vaudeville and stage act.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Execute the partner breakaway spin safely · 13 min
+## Chapter 2 · Building the dance — the building the dance of Texas Tommy (dance) · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Execute the partner breakaway spin safely.
-NARRATION: Level: Intermediate. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Texas Tommy (dance).
+NARRATION: Level: intermediate. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -186,12 +183,12 @@ NARRATION: Count: 1-2-3-4-5-6-7-8-9-10. The meter is 4/4.
 NARRATION: Rhythm pattern: Syncopated early ragtime two-step rhythm with driving accents.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 84 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Four quick running steps into breakaway position
-NARRATION: Drill: Practice closed to open arm-tension hold
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -200,7 +197,6 @@ COUNTS: 1-2-3-4-5-6-7-8-9-10 · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Breakaway Spin: Leader spins follower outward from closed position to single-hand open extension.
 NARRATION: Hop-Kick Slide: Rhythmic combination of a kick and hop three times on each foot followed by a gliding slide.
-NARRATION: Drill: Execute leader-initiated spin release on count 5
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -210,7 +206,6 @@ COUNTS: 1-2-3-4-5-6-7-8-9-10 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Catch and arrest follower momentum on count 8
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -221,19 +216,17 @@ NARRATION: Teachers of this dance warn against: holding the follower's hand too 
 NARRATION: Teachers of this dance warn against: stopping the momentum
 NARRATION: Teachers of this dance warn against: trying to put the hand behind the back too early or into a standard handshake position
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the hop-kick footwork tap rhythm seated in a chair while maintaining gentle arm sway. · For children: The Spin and Catch Game: partners dance in place and perform a single-hand spin on count 5, freezing in place when caught.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the hop-kick footwork tap rhythm seated in a chair while maintaining gentle arm sway. · For children: The Spin and Catch Game: partners dance in place and perform a single-hand spin on count 5, freezing in place when caught. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4-5-6-7-8-9-10.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Non-progressive couple dancing within a stationary spot on the dance floor.
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 120 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Execute the partner breakaway spin safely.
+NARRATION: You can now: the building the dance of Texas Tommy (dance).
 NARRATION: Johnny Peters is credited as a key innovator who developed the dance before 1910.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
@@ -260,8 +253,9 @@ NARRATION: Count: 1-2-3-4-5-6-7-8-9-10. The meter is 4/4.
 NARRATION: Rhythm pattern: Syncopated early ragtime two-step rhythm with driving accents.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 84 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Hop-kick on opposite leg
@@ -293,15 +287,13 @@ NARRATION: Teachers of this dance warn against: holding the follower's hand too 
 NARRATION: Teachers of this dance warn against: stopping the momentum
 NARRATION: Teachers of this dance warn against: trying to put the hand behind the back too early or into a standard handshake position
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the hop-kick footwork tap rhythm seated in a chair while maintaining gentle arm sway. · For children: The Spin and Catch Game: partners dance in place and perform a single-hand spin on count 5, freezing in place when caught.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the hop-kick footwork tap rhythm seated in a chair while maintaining gentle arm sway. · For children: The Spin and Catch Game: partners dance in place and perform a single-hand spin on count 5, freezing in place when caught. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4-5-6-7-8-9-10.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Non-progressive couple dancing within a stationary spot on the dance floor.
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 120 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
@@ -314,9 +306,9 @@ MUSIC: theme (10 s)
 
 ## Music brief (original, copyright-free)
 
-Original instrumental composition in the musical world of Texas Tommy (dance) (United States). Meter 4/4. Tempo about 120 bpm. Rhythm pattern: Syncopated early ragtime two-step rhythm with driving accents. Instruments: Banjo, Fiddle, Brass, Piano, Drums. Vocal style: Vaudeville theatrical or syncopated ragtime vocal style. Form: Verse-chorus ragtime song structure. Mood: Energetic, Syncopated, Vigorous, Theatrical, Playful. It should sound like this: Bright ragtime brass and banjo driving an upbeat, syncopated 4/4 tempo punctuated by theatrical breaks and lively vaudeville vocal hooks. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
+Original instrumental composition in the musical world of Texas Tommy (dance) (United States). Meter 4/4. Rhythm pattern: Syncopated early ragtime two-step rhythm with driving accents. Instruments: Banjo, Fiddle, Brass, Piano, Drums. Vocal style: Vaudeville theatrical or syncopated ragtime vocal style. Form: Verse-chorus ragtime song structure. Mood: Energetic, Syncopated, Vigorous, Theatrical, Playful. It should sound like this: Bright ragtime brass and banjo driving an upbeat, syncopated 4/4 tempo punctuated by theatrical breaks and lively vaudeville vocal hooks. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
 
-Tracks: theme (cold open and closing, 30 s); underscore (narration bed, low dynamics, 180 s); lesson_slow (chapters: step practice, 240 s, 84 bpm); lesson_full (chapters: dance it to the music, 240 s, 120 bpm)
+Tracks: theme (cold open and closing, 30 s); underscore (narration bed, low dynamics, 180 s); lesson_slow (chapters: step practice, 240 s); lesson_full (chapters: dance it to the music, 240 s)
 
 Listen before composing (never copy): Texas Tommy Swing — American Quartet
 

@@ -93,11 +93,11 @@ NARRATION: Sources: 8 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the duple pulse · 13 min
+## Chapter 1 · First steps — the first steps of Rigaudon · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the duple pulse.
-NARRATION: Level: 1. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Rigaudon.
+NARRATION: Level: beginner. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -121,7 +121,6 @@ NEEDS: tempo
 NARRATION: Step 1: Start with a quarter-note upbeat (anacrouse)
 NARRATION: Step 2: Perform the 'pas de rigaudon': a hopping step executed in place
 NARRATION: Footwork from the sources: Hopping steps (pas de rigaudon) performed in place without advancing or retreating.
-NARRATION: Drill: Clap the 2/4 rhythm with the quarter-note upbeat
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -130,7 +129,6 @@ COUNTS: count the 2/2, 2/4, or 4/4 bar out loud, then in pairs of bars · repeti
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Maintain legs in active motion while keeping the torso stable
 NARRATION: Step 4: In circle variants, walk counter-clockwise while clapping hands on the inside of the circle
-NARRATION: Drill: March in place to the tempo of Rameau's Dardanus
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: count the 2/2, 2/4, or 4/4 bar out loud, then in pairs of bars · repetitions: 3
@@ -139,7 +137,6 @@ COUNTS: count the 2/2, 2/4, or 4/4 bar out loud, then in pairs of bars · repeti
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Practice the 'anacrouse' start
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -147,9 +144,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid excessive travel during the pas de rigaudon; the step should remain centered.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the rhythmic claps and foot taps while seated; focus on the 2/4 pulse. · For children: A 'follow the leader' circle where children must hop in place whenever the music hits a specific phrase end.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the rhythmic claps and foot taps while seated; focus on the 2/4 pulse. · For children: A 'follow the leader' circle where children must hop in place whenever the music hits a specific phrase end. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: count the 2/2, 2/4, or 4/4 bar out loud, then in pairs of bars.
@@ -159,18 +154,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the duple pulse.
+NARRATION: You can now: the first steps of Rigaudon.
 NARRATION: The rigaudon is synonymous with joy and amusement ('rigoler').
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — The Pas de Rigaudon · 13 min
+## Chapter 2 · Building the dance — the building the dance of Rigaudon · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: The Pas de Rigaudon.
-NARRATION: Level: 2. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Rigaudon.
+NARRATION: Level: intermediate. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -192,7 +187,6 @@ NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Execute a 'balletto' (small dance) with a partner during musical shifts
-NARRATION: Drill: Small hops in place on the beat
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -200,7 +194,6 @@ COUNTS: count the 2/2, 2/4, or 4/4 bar out loud, then in pairs of bars · repeti
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Pas de rigaudon: A hopping step where the legs execute movements while the dancer remains in the same spot.
-NARRATION: Drill: Adding leg extensions while maintaining the hop
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -210,7 +203,6 @@ COUNTS: count the 2/2, 2/4, or 4/4 bar out loud, then in pairs of bars · repeti
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Staying on one spot (no traveling)
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -218,9 +210,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid excessive travel during the pas de rigaudon; the step should remain centered.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the rhythmic claps and foot taps while seated; focus on the 2/4 pulse. · For children: A 'follow the leader' circle where children must hop in place whenever the music hits a specific phrase end.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the rhythmic claps and foot taps while seated; focus on the 2/4 pulse. · For children: A 'follow the leader' circle where children must hop in place whenever the music hits a specific phrase end. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: count the 2/2, 2/4, or 4/4 bar out loud, then in pairs of bars.
@@ -230,18 +220,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: The Pas de Rigaudon.
+NARRATION: You can now: the building the dance of Rigaudon.
 NARRATION: Jean-Jacques Rousseau attributed the dance to a Parisian dancing master named M. Rigaud.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — The Social Circle · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Rigaudon · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: The Social Circle.
-NARRATION: Level: 3. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Rigaudon.
+NARRATION: Level: advanced. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -264,7 +254,6 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: In circle variants, walk counter-clockwise while clapping hands on the inside of the circle
 NARRATION: Step 2: Execute a 'balletto' (small dance) with a partner during musical shifts
-NARRATION: Drill: Walking counter-clockwise with internal claps
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -272,7 +261,6 @@ COUNTS: count the 2/2, 2/4, or 4/4 bar out loud, then in pairs of bars · repeti
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Pas de rigaudon: A hopping step where the legs execute movements while the dancer remains in the same spot.
-NARRATION: Drill: Executing the 'balletto' turn with a partner
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -282,7 +270,6 @@ COUNTS: count the 2/2, 2/4, or 4/4 bar out loud, then in pairs of bars · repeti
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Combining the hop with the circle progression
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -290,9 +277,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid excessive travel during the pas de rigaudon; the step should remain centered.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the rhythmic claps and foot taps while seated; focus on the 2/4 pulse. · For children: A 'follow the leader' circle where children must hop in place whenever the music hits a specific phrase end.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the rhythmic claps and foot taps while seated; focus on the 2/4 pulse. · For children: A 'follow the leader' circle where children must hop in place whenever the music hits a specific phrase end. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: count the 2/2, 2/4, or 4/4 bar out loud, then in pairs of bars.
@@ -302,7 +287,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: The Social Circle.
+NARRATION: You can now: the dancing it fully of Rigaudon.
 NARRATION: It is closely related to the bourrée and gavotte.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

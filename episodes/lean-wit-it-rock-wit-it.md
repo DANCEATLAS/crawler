@@ -2,7 +2,7 @@
 
 *Status: draft · built 2026-12-26 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): licensed images (3 needed); licensed reference footage
+**Gaps** (handed to the research queue): tempo (bpm); licensed images (3 needed); licensed reference footage
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)
@@ -46,12 +46,13 @@ MUSIC: diegetic (the video's own sound), underscore under narration
 NARRATION: The music is characterized by the 'snap music' genre, featuring heavy 808 bass and prominent finger-snap percussion.
 NARRATION: The original track was produced by Classic Buck$ and Maurice 'Parlae' Gleaton.
 NARRATION: Listen for the Drum machine (808), Synthesizer, Finger snaps.
-NARRATION: The pulse is 4/4 at about 80 beats a minute.
+NARRATION: The pulse is 4/4.
 NARRATION: A sparse, percussion-driven sound where the finger snap is as important as the bass. The tempo is a relaxed mid-tempo hip-hop beat.
 ON SCREEN: Instrument names on screen as each is mentioned
 ON SCREEN: Listen later: Lean wit It, Rock wit It — Dem Franchize Boyz; On Top of Our Game — Dem Franchize Boyz (2006)
 ON SCREEN: Waveform or rhythm-pattern graphic: Minimalist 808 kicks with a sharp snap on beats 2 and 4.
 MUSIC: the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original
+NEEDS: tempo
 
 ### 6. The costume and the setting (60 s) · `costume`
 NARRATION: Associated with the mid-2000s 'white tee' aesthetic, including oversized T-shirts and urban streetwear.
@@ -90,11 +91,11 @@ NARRATION: Sources: 2 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the basic 4/4 sway. · 13 min
+## Chapter 1 · First steps — the first steps of Lean wit It, Rock wit It · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the basic 4/4 sway..
-NARRATION: Level: The Foundation. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Lean wit It, Rock wit It.
+NARRATION: Level: beginner. Difficulty of the dance overall: beginner.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -110,14 +111,14 @@ NARRATION: Count: 1-2-3-4 then 5-6-7-8 (eight counts, two bars). The meter is 4/
 NARRATION: Rhythm pattern: Minimalist 808 kicks with a sharp snap on beats 2 and 4..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 56 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Stand with feet shoulder-width apart and knees slightly loose.
 NARRATION: Step 2: Lean the torso to the left side on beat 1.
 NARRATION: Footwork from the sources: Stationary or small rhythmic steps/shifts in weight from foot to foot.
-NARRATION: Drill: Weight shifting side to side.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -126,7 +127,6 @@ COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Snap fingers on the left side on beat 2.
 NARRATION: Step 4: Lean the torso to the right side on beat 3.
-NARRATION: Drill: Isolating the torso lean.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
@@ -135,7 +135,6 @@ COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Matching the lean to the 808 kick.
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -143,30 +142,28 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Over-extending the lean which may cause loss of balance; snapping off-beat.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the torso lean and finger snaps while seated in a sturdy chair. · For children: Snap Tag: Dancers must 'lean and snap' to move across the floor.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the torso lean and finger snaps while seated in a sturdy chair. · For children: Snap Tag: Dancers must 'lean and snap' to move across the floor. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 80 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the basic 4/4 sway..
+NARRATION: You can now: the first steps of Lean wit It, Rock wit It.
 NARRATION: The dance serves as a social identifier for Atlanta hip-hop culture.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Integrate the rhythmic snap. · 13 min
+## Chapter 2 · Building the dance — the building the dance of Lean wit It, Rock wit It · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Integrate the rhythmic snap..
-NARRATION: Level: The Snap. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Lean wit It, Rock wit It.
+NARRATION: Level: intermediate. Difficulty of the dance overall: beginner.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -182,12 +179,12 @@ NARRATION: Count: 1-2-3-4 then 5-6-7-8 (eight counts, two bars). The meter is 4/
 NARRATION: Rhythm pattern: Minimalist 808 kicks with a sharp snap on beats 2 and 4..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 56 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Snap fingers on the right side on beat 4.
-NARRATION: Drill: Snapping on beats 2 and 4.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -196,7 +193,6 @@ COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: The Lean: A lateral tilt of the upper body to the rhythm.
 NARRATION: The Snap: A rhythmic finger snap that punctuates the lean.
-NARRATION: Drill: Coordinating the snap with the peak of the lean.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -206,7 +202,6 @@ COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Alternating hands.
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -214,30 +209,28 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Over-extending the lean which may cause loss of balance; snapping off-beat.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the torso lean and finger snaps while seated in a sturdy chair. · For children: Snap Tag: Dancers must 'lean and snap' to move across the floor.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the torso lean and finger snaps while seated in a sturdy chair. · For children: Snap Tag: Dancers must 'lean and snap' to move across the floor. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).
 NARRATION: Full tempo, the whole sequence, twice. Formation: Small footprint; suitable for crowded social spaces.
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 80 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Integrate the rhythmic snap..
+NARRATION: You can now: the building the dance of Lean wit It, Rock wit It.
 NARRATION: Dem Franchize Boyz (Peanut, Charlay, Parlae, Pimpin, Buddie, Jizzal Phazz) and producers Classic Buck$ and Jermaine Dupri.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Add personal style and flow. · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Lean wit It, Rock wit It · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Add personal style and flow..
-NARRATION: Level: The Vibe. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Lean wit It, Rock wit It.
+NARRATION: Level: advanced. Difficulty of the dance overall: beginner.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -253,13 +246,13 @@ NARRATION: Count: 1-2-3-4 then 5-6-7-8 (eight counts, two bars). The meter is 4/
 NARRATION: Rhythm pattern: Minimalist 808 kicks with a sharp snap on beats 2 and 4..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 56 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Lean the torso to the right side on beat 3.
 NARRATION: Step 2: Snap fingers on the right side on beat 4.
-NARRATION: Drill: Adding a head nod.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -268,7 +261,6 @@ COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: The Lean: A lateral tilt of the upper body to the rhythm.
 NARRATION: The Snap: A rhythmic finger snap that punctuates the lean.
-NARRATION: Drill: Varying the depth of the lean.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -278,7 +270,6 @@ COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Freestyling within the snap rhythm.
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -286,19 +277,17 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Over-extending the lean which may cause loss of balance; snapping off-beat.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the torso lean and finger snaps while seated in a sturdy chair. · For children: Snap Tag: Dancers must 'lean and snap' to move across the floor.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the torso lean and finger snaps while seated in a sturdy chair. · For children: Snap Tag: Dancers must 'lean and snap' to move across the floor. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).
 NARRATION: Full tempo, the whole sequence, twice. Formation: Small footprint; suitable for crowded social spaces.
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 80 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Add personal style and flow..
+NARRATION: You can now: the dancing it fully of Lean wit It, Rock wit It.
 NARRATION: A core component of the snap music movement, influencing later hip-hop dance trends and being sampled by artists like Juice Wrld and Twenty One Pilots.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts
@@ -307,9 +296,9 @@ MUSIC: theme (10 s)
 
 ## Music brief (original, copyright-free)
 
-Original instrumental composition in the musical world of Lean wit It, Rock wit It (USA). Meter 4/4. Tempo about 80 bpm. Rhythm pattern: Minimalist 808 kicks with a sharp snap on beats 2 and 4.. Instruments: Drum machine (808), Synthesizer, Finger snaps. Vocal style: Rapped verses with a repetitive, melodic hook.. Form: Verse-chorus structure with a prominent bridge.. Mood: cool, minimalist, rhythmic, urban. It should sound like this: A sparse, percussion-driven sound where the finger snap is as important as the bass. The tempo is a relaxed mid-tempo hip-hop beat. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
+Original instrumental composition in the musical world of Lean wit It, Rock wit It (USA). Meter 4/4. Rhythm pattern: Minimalist 808 kicks with a sharp snap on beats 2 and 4.. Instruments: Drum machine (808), Synthesizer, Finger snaps. Vocal style: Rapped verses with a repetitive, melodic hook.. Form: Verse-chorus structure with a prominent bridge.. Mood: cool, minimalist, rhythmic, urban. It should sound like this: A sparse, percussion-driven sound where the finger snap is as important as the bass. The tempo is a relaxed mid-tempo hip-hop beat. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
 
-Tracks: theme (cold open and closing, 30 s); underscore (narration bed, low dynamics, 180 s); lesson_slow (chapters: step practice, 240 s, 56 bpm); lesson_full (chapters: dance it to the music, 240 s, 80 bpm)
+Tracks: theme (cold open and closing, 30 s); underscore (narration bed, low dynamics, 180 s); lesson_slow (chapters: step practice, 240 s); lesson_full (chapters: dance it to the music, 240 s)
 
 Listen before composing (never copy): Lean wit It, Rock wit It — Dem Franchize Boyz; On Top of Our Game — Dem Franchize Boyz (2006)
 

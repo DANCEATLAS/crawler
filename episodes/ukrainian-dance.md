@@ -88,11 +88,11 @@ NARRATION: Sources: 7 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Learn basic folk steps like bihunets and tynok · 13 min
+## Chapter 1 · First steps — the first steps of Ukrainian dance · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Learn basic folk steps like bihunets and tynok.
-NARRATION: Level: Beginner. Difficulty of the dance overall: advanced.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Ukrainian dance.
+NARRATION: Level: beginner. Difficulty of the dance overall: advanced.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -115,7 +115,6 @@ NEEDS: tempo, meter
 NARRATION: Step 1: bihunets
 NARRATION: Step 2: steps, squats, turns, and jumps
 NARRATION: Footwork from the sources: steps, sentadillas (squats), turns, jumps, golubtsi, trópaky, bihunets, tynok
-NARRATION: Drill: Basic step practice
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -123,7 +122,6 @@ COUNTS: 1-and-2-and · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: golubtsi
-NARRATION: Drill: Simple circle formation walking
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-and-2-and · repetitions: 3
@@ -132,16 +130,13 @@ COUNTS: 1-and-2-and · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Posture alignment with hands on hips
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 ON SCREEN: Correction withheld until evidence is available
-ON SCREEN: Options card: Seated or supported option: Seated upper-body gesture and hand-placement drills mimicking traditional postures. · For children: Playful circle game based on traditional pantomime-illustrative khorovody like Zaienka or Perépilka.
 MUSIC: silence
-OPTIONS: Seated or supported option: Seated upper-body gesture and hand-placement drills mimicking traditional postures. · For children: Playful circle game based on traditional pantomime-illustrative khorovody like Zaienka or Perépilka. (options are derived teaching suggestions, not facts from the sources)
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
@@ -152,18 +147,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Learn basic folk steps like bihunets and tynok.
+NARRATION: You can now: the first steps of Ukrainian dance.
 NARRATION: Traditional dances were performed during common community circumstances such as weddings, calendar rites, seasonal festivals, and pre-harvest celebrations.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Incorporate pair dances and traditional pantomime · 13 min
+## Chapter 2 · Building the dance — the building the dance of Ukrainian dance · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Incorporate pair dances and traditional pantomime.
-NARRATION: Level: Intermediate. Difficulty of the dance overall: advanced.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Ukrainian dance.
+NARRATION: Level: intermediate. Difficulty of the dance overall: advanced.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -185,7 +180,6 @@ NEEDS: tempo, meter
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: bihunets
 NARRATION: Step 2: steps, squats, turns, and jumps
-NARRATION: Drill: Courting pantomime drills
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -195,7 +189,6 @@ COUNTS: 1-and-2-and · repetitions: 3
 NARRATION: Step 3: golubtsi
 NARRATION: Hopak: Originally a men's solo dance of improvisation and competition featuring acrobatic agility and jumps.
 NARRATION: Arkan: A ritual warrior dance of the Hutsuls serving as physical and spiritual preparation for battle.
-NARRATION: Drill: Polka and kolomyika basic steps
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -205,16 +198,13 @@ COUNTS: 1-and-2-and · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Partner synchronization
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 ON SCREEN: Correction withheld until evidence is available
-ON SCREEN: Options card: Seated or supported option: Seated upper-body gesture and hand-placement drills mimicking traditional postures. · For children: Playful circle game based on traditional pantomime-illustrative khorovody like Zaienka or Perépilka.
 MUSIC: silence
-OPTIONS: Seated or supported option: Seated upper-body gesture and hand-placement drills mimicking traditional postures. · For children: Playful circle game based on traditional pantomime-illustrative khorovody like Zaienka or Perépilka. (options are derived teaching suggestions, not facts from the sources)
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
@@ -225,18 +215,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Incorporate pair dances and traditional pantomime.
+NARRATION: You can now: the building the dance of Ukrainian dance.
 NARRATION: Key figures include Vasyl Verkhovynets, author of the foundational 1919 textbook; Vasyl Avramenko, who spread the art across North America and the diaspora; Pavlo Virsky and Mykola Bolotov, founders of the State Folk Dance Ensemble of the Ukrainian SSR; Hryhoriy Veryovka, choir director; Yaroslav Chuperchuk; Kim Vasylenko; Anatoliy Krivokhyzha; Roma Pryma-Bohachevsky; and modern diaspora directors like Dave Ganert and John Pichlyk.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Execute energetic jumps and squat sequences · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Ukrainian dance · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Execute energetic jumps and squat sequences.
-NARRATION: Level: Advanced. Difficulty of the dance overall: advanced.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Ukrainian dance.
+NARRATION: Level: advanced. Difficulty of the dance overall: advanced.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -258,7 +248,6 @@ NEEDS: tempo, meter
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: steps, squats, turns, and jumps
 NARRATION: Step 2: golubtsi
-NARRATION: Drill: Half-sentadilla conditioning
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -267,7 +256,6 @@ COUNTS: 1-and-2-and · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Hopak: Originally a men's solo dance of improvisation and competition featuring acrobatic agility and jumps.
 NARRATION: Arkan: A ritual warrior dance of the Hutsuls serving as physical and spiritual preparation for battle.
-NARRATION: Drill: Acrobatic jump execution
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -277,16 +265,13 @@ COUNTS: 1-and-2-and · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Stage spatial patterns
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 ON SCREEN: Correction withheld until evidence is available
-ON SCREEN: Options card: Seated or supported option: Seated upper-body gesture and hand-placement drills mimicking traditional postures. · For children: Playful circle game based on traditional pantomime-illustrative khorovody like Zaienka or Perépilka.
 MUSIC: silence
-OPTIONS: Seated or supported option: Seated upper-body gesture and hand-placement drills mimicking traditional postures. · For children: Playful circle game based on traditional pantomime-illustrative khorovody like Zaienka or Perépilka. (options are derived teaching suggestions, not facts from the sources)
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
@@ -297,7 +282,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Execute energetic jumps and squat sequences.
+NARRATION: You can now: the dancing it fully of Ukrainian dance.
 NARRATION: Rooted in ancient Slavic folk traditions and ritual practices, Ukrainian dance absorbed influences from neighboring cultures and foreign social dances like the polka and quadrille, subsequently branching into codified folk-stage arts and contemporary theatrical dance.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

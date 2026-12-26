@@ -81,11 +81,11 @@ NARRATION: Sources: 2 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Establish axial orientation without spatial drift · 13 min
+## Chapter 1 · First steps — the first steps of Sogdian Whirl dance · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Establish axial orientation without spatial drift.
-NARRATION: Level: Level 1: Grounding the Center. Difficulty of the dance overall: advanced.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Sogdian Whirl dance.
+NARRATION: Level: beginner. Difficulty of the dance overall: advanced.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -107,7 +107,6 @@ NEEDS: tempo, meter
 NARRATION: Step 1: Establish a compact stance inside a small marked circle
 NARRATION: Step 2: Initiate rotations using multi-rotating foot pedals
 NARRATION: Footwork from the sources: Multi-rotating pedals generating rapid turns inside a circle
-NARRATION: Drill: Mark a small circle on the floor and hold central balance
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -115,7 +114,6 @@ COUNTS: 5-6-7-8 and 1-2-3-4-5-6-7-8 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Maintain continuous spinning while remaining centered within the circular boundary
-NARRATION: Drill: Execute quarter-turn foot steps on beat
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 5-6-7-8 and 1-2-3-4-5-6-7-8 · repetitions: 3
@@ -124,7 +122,6 @@ COUNTS: 5-6-7-8 and 1-2-3-4-5-6-7-8 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Complete slow half-turns staying strictly within the circle
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -134,9 +131,7 @@ NARRATION: Drifting outside the circular boundary or losing balance during rapid
 NARRATION: Teachers of this dance warn against: 把缎子往外抛而不是挡住
 NARRATION: Teachers of this dance warn against: 手抓得太紧没有虚拿的状态
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform rhythmic upper-body quarter-turns and alternating foot taps while seated firmly in a stable chair. · For children: Draw a chalk circle on the floor; dancers take turns spinning slowly inside without stepping over the chalk border, freezing on a drum stop.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform rhythmic upper-body quarter-turns and alternating foot taps while seated firmly in a stable chair. · For children: Draw a chalk circle on the floor; dancers take turns spinning slowly inside without stepping over the chalk border, freezing on a drum stop. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 5-6-7-8 and 1-2-3-4-5-6-7-8.
@@ -146,18 +141,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Establish axial orientation without spatial drift.
+NARRATION: You can now: the first steps of Sogdian Whirl dance.
 NARRATION: Performed as entertainment at the Tang imperial court and throughout civic settings in China, the dance served as a celebrated display of dexterity and rotational balance.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Build continuous spinning cadence using alternating pedal steps · 13 min
+## Chapter 2 · Building the dance — the building the dance of Sogdian Whirl dance · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Build continuous spinning cadence using alternating pedal steps.
-NARRATION: Level: Level 2: Rotational Momentum. Difficulty of the dance overall: advanced.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Sogdian Whirl dance.
+NARRATION: Level: intermediate. Difficulty of the dance overall: advanced.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -178,7 +173,6 @@ NEEDS: tempo, meter
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Establish a compact stance inside a small marked circle
 NARRATION: Step 2: Initiate rotations using multi-rotating foot pedals
-NARRATION: Drill: Practice continuous foot-pedal stepping in place
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -187,7 +181,6 @@ COUNTS: 5-6-7-8 and 1-2-3-4-5-6-7-8 · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Maintain continuous spinning while remaining centered within the circular boundary
 NARRATION: Circular Whirl: Continuous, rapid axial spinning sustained strictly within a small circular boundary.
-NARRATION: Drill: Initiate continuous single spins pausing on clear beats
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -197,7 +190,6 @@ COUNTS: 5-6-7-8 and 1-2-3-4-5-6-7-8 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Sustain four consecutive spins while maintaining eye focus
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -207,9 +199,7 @@ NARRATION: Drifting outside the circular boundary or losing balance during rapid
 NARRATION: Teachers of this dance warn against: 把缎子往外抛而不是挡住
 NARRATION: Teachers of this dance warn against: 手抓得太紧没有虚拿的状态
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform rhythmic upper-body quarter-turns and alternating foot taps while seated firmly in a stable chair. · For children: Draw a chalk circle on the floor; dancers take turns spinning slowly inside without stepping over the chalk border, freezing on a drum stop.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform rhythmic upper-body quarter-turns and alternating foot taps while seated firmly in a stable chair. · For children: Draw a chalk circle on the floor; dancers take turns spinning slowly inside without stepping over the chalk border, freezing on a drum stop. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 5-6-7-8 and 1-2-3-4-5-6-7-8.
@@ -219,18 +209,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Build continuous spinning cadence using alternating pedal steps.
+NARRATION: You can now: the building the dance of Sogdian Whirl dance.
 NARRATION: Notable historical figures associated with dancing the Sogdian Whirl at the Tang court include Emperor Xuanzong of Tang and his consort Yang Guifei, alongside traveling Sogdian merchant-dancers whose identities remain anonymous.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Maintain rapid rotational speed across a lively rhythm inside the circle · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Sogdian Whirl dance · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Maintain rapid rotational speed across a lively rhythm inside the circle.
-NARRATION: Level: Level 3: Sustained Whirl. Difficulty of the dance overall: advanced.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Sogdian Whirl dance.
+NARRATION: Level: advanced. Difficulty of the dance overall: advanced.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -251,7 +241,6 @@ NEEDS: tempo, meter
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Initiate rotations using multi-rotating foot pedals
 NARRATION: Step 2: Maintain continuous spinning while remaining centered within the circular boundary
-NARRATION: Drill: Perform multi-rotating pedal turns up to speed
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -259,7 +248,6 @@ COUNTS: 5-6-7-8 and 1-2-3-4-5-6-7-8 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Circular Whirl: Continuous, rapid axial spinning sustained strictly within a small circular boundary.
-NARRATION: Drill: Execute prolonged spinning sequence without leaving the circle boundary
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -269,7 +257,6 @@ COUNTS: 5-6-7-8 and 1-2-3-4-5-6-7-8 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Decelerate smoothly to a clean upright halt
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -279,9 +266,7 @@ NARRATION: Drifting outside the circular boundary or losing balance during rapid
 NARRATION: Teachers of this dance warn against: 把缎子往外抛而不是挡住
 NARRATION: Teachers of this dance warn against: 手抓得太紧没有虚拿的状态
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform rhythmic upper-body quarter-turns and alternating foot taps while seated firmly in a stable chair. · For children: Draw a chalk circle on the floor; dancers take turns spinning slowly inside without stepping over the chalk border, freezing on a drum stop.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform rhythmic upper-body quarter-turns and alternating foot taps while seated firmly in a stable chair. · For children: Draw a chalk circle on the floor; dancers take turns spinning slowly inside without stepping over the chalk border, freezing on a drum stop. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 5-6-7-8 and 1-2-3-4-5-6-7-8.
@@ -291,7 +276,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Maintain rapid rotational speed across a lively rhythm inside the circle.
+NARRATION: You can now: the dancing it fully of Sogdian Whirl dance.
 NARRATION: Originated as a folk dance from the Western Regions in Sogdia, assimilated into Tang dynasty court and urban dance repertoires in China, and preserved historically through depiction in Sogdian and native Chinese funerary art.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

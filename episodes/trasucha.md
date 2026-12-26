@@ -89,11 +89,11 @@ NARRATION: Sources: 6 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the binary 2/4 half-step progression in personal space. · 13 min
+## Chapter 1 · First steps — the first steps of Trasucha · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the binary 2/4 half-step progression in personal space..
-NARRATION: Level: Level 1: Foundation. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Trasucha.
+NARRATION: Level: beginner. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -117,7 +117,6 @@ NEEDS: tempo
 NARRATION: Step 1: Begin facing partner in closed or semi-closed social dance hold.
 NARRATION: Step 2: Execute a half-step moving along the circular path in 2/4 meter.
 NARRATION: Footwork from the sources: Half-steps (pas) with turning mechanics and small decorative steps
-NARRATION: Drill: Marching on counts 1 and 2 in place to internalize the binary meter.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -126,7 +125,6 @@ COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Execute a half-turn with partner while stepping on the balls of the feet.
 NARRATION: Step 4: Incorporate small decorative pas (quick alternating foot taps or steps) on accented beats.
-NARRATION: Drill: Gliding half-steps forward along a straight line.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
@@ -135,7 +133,6 @@ COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Weight transfers with rhythmic pauses on the balls of the feet.
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -143,9 +140,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid falling out of synchronization with partner during circular turns or losing the strict 2/4 binary cadence.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the 2/4 binary foot rhythm seated by tapping alternate heels and toes, accompanied by small rotational arm movements to mirror partner turns. · For children: Circle Relay: Pairs hold hands in a large ring, alternating half-steps with calling out rhyming verses or clapping on the beat.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the 2/4 binary foot rhythm seated by tapping alternate heels and toes, accompanied by small rotational arm movements to mirror partner turns. · For children: Circle Relay: Pairs hold hands in a large ring, alternating half-steps with calling out rhyming verses or clapping on the beat. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).
@@ -155,18 +150,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the binary 2/4 half-step progression in personal space..
+NARRATION: You can now: the first steps of Trasucha.
 NARRATION: Regarded as a symbol of a typical Belarusian folk dance, Trasucha exemplifies how nineteenth-century social dance forms assimilated into rural choreographic folklore, serving as a display of festive endurance, agility, and communal musical dialogue.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Coordinate the half-step with a partner along a circular path. · 13 min
+## Chapter 2 · Building the dance — the building the dance of Trasucha · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Coordinate the half-step with a partner along a circular path..
-NARRATION: Level: Level 2: Partner Rotation. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Trasucha.
+NARRATION: Level: intermediate. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -189,7 +184,6 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Begin facing partner in closed or semi-closed social dance hold.
 NARRATION: Step 2: Execute a half-step moving along the circular path in 2/4 meter.
-NARRATION: Drill: Partner connection practice maintaining frame during forward movement.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -200,7 +194,6 @@ NARRATION: Step 3: Execute a half-turn with partner while stepping on the balls 
 NARRATION: Step 4: Incorporate small decorative pas (quick alternating foot taps or steps) on accented beats.
 NARRATION: Circular half-step turn: A pair-based turn executed while advancing along a circular path via half-steps.
 NARRATION: Small pas embellishments: Quick, light footwork decorations accentuating the 2/4 cadence.
-NARRATION: Drill: Executing half-turns every two measures while stepping.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -210,7 +203,6 @@ COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Continuous circular travel maintaining constant distance.
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -218,9 +210,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid falling out of synchronization with partner during circular turns or losing the strict 2/4 binary cadence.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the 2/4 binary foot rhythm seated by tapping alternate heels and toes, accompanied by small rotational arm movements to mirror partner turns. · For children: Circle Relay: Pairs hold hands in a large ring, alternating half-steps with calling out rhyming verses or clapping on the beat.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the 2/4 binary foot rhythm seated by tapping alternate heels and toes, accompanied by small rotational arm movements to mirror partner turns. · For children: Circle Relay: Pairs hold hands in a large ring, alternating half-steps with calling out rhyming verses or clapping on the beat. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).
@@ -230,17 +220,17 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Coordinate the half-step with a partner along a circular path..
+NARRATION: You can now: the building the dance of Trasucha.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Integrate small decorative pas and rapid turning tempo. · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Trasucha · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Integrate small decorative pas and rapid turning tempo..
-NARRATION: Level: Level 3: Ornamentation & Endurance. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Trasucha.
+NARRATION: Level: advanced. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -263,7 +253,6 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Execute a half-turn with partner while stepping on the balls of the feet.
 NARRATION: Step 2: Incorporate small decorative pas (quick alternating foot taps or steps) on accented beats.
-NARRATION: Drill: Isolating small quick foot taps between main beats.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -272,7 +261,6 @@ COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Circular half-step turn: A pair-based turn executed while advancing along a circular path via half-steps.
 NARRATION: Small pas embellishments: Quick, light footwork decorations accentuating the 2/4 cadence.
-NARRATION: Drill: Sustained partner circling at full tempo.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -282,7 +270,6 @@ COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Integrating call-and-response rhythm matching traditional chastushkae pacing.
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -290,9 +277,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid falling out of synchronization with partner during circular turns or losing the strict 2/4 binary cadence.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the 2/4 binary foot rhythm seated by tapping alternate heels and toes, accompanied by small rotational arm movements to mirror partner turns. · For children: Circle Relay: Pairs hold hands in a large ring, alternating half-steps with calling out rhyming verses or clapping on the beat.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the 2/4 binary foot rhythm seated by tapping alternate heels and toes, accompanied by small rotational arm movements to mirror partner turns. · For children: Circle Relay: Pairs hold hands in a large ring, alternating half-steps with calling out rhyming verses or clapping on the beat. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).
@@ -302,7 +287,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Integrate small decorative pas and rapid turning tempo..
+NARRATION: You can now: the dancing it fully of Trasucha.
 NARRATION: Trasucha traces its lineage to the Bohemian polka that developed around 1830 and dispersed through European urban centers before integrating into Belarusian traditional dance during the 1850s.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

@@ -1570,18 +1570,6 @@
    },
    "near": [
     {
-     "slug": "amaggunju",
-     "name": "Amaggunju",
-     "score": 2.05,
-     "ready": false,
-     "why": [
-      "same country",
-      "same family of dances",
-      "same meter",
-      "shared instruments: drum"
-     ]
-    },
-    {
      "slug": "okeme",
      "name": "Okeme",
      "score": 2.05,
@@ -1607,17 +1595,6 @@
     {
      "slug": "ekitaguriro",
      "name": "Ekitaguriro",
-     "score": 1.8,
-     "ready": false,
-     "why": [
-      "same country",
-      "same family of dances",
-      "same meter"
-     ]
-    },
-    {
-     "slug": "akogo",
-     "name": "Akogo",
      "score": 1.8,
      "ready": false,
      "why": [
@@ -1657,6 +1634,30 @@
       "same country",
       "same family of dances",
       "same meter"
+     ]
+    },
+    {
+     "slug": "mdundiko",
+     "name": "Mdundiko",
+     "score": 1.63,
+     "ready": false,
+     "why": [
+      "same region",
+      "same family of dances",
+      "same meter",
+      "shared instruments: drum"
+     ]
+    },
+    {
+     "slug": "muchongoyo-zimbabwe",
+     "name": "Muchongoyo",
+     "score": 1.63,
+     "ready": false,
+     "why": [
+      "same region",
+      "same family of dances",
+      "same meter",
+      "shared instruments: drum"
      ]
     }
    ],
@@ -1717,18 +1718,6 @@
      ]
     },
     {
-     "slug": "amaggunju",
-     "name": "Amaggunju",
-     "score": 2.05,
-     "ready": false,
-     "why": [
-      "same country",
-      "same family of dances",
-      "same meter",
-      "shared instruments: drum"
-     ]
-    },
-    {
      "slug": "okeme",
      "name": "Okeme",
      "score": 2.05,
@@ -1752,8 +1741,8 @@
      ]
     },
     {
-     "slug": "akogo",
-     "name": "Akogo",
+     "slug": "ekikibi",
+     "name": "Ekikibi",
      "score": 1.8,
      "ready": false,
      "why": [
@@ -1763,8 +1752,19 @@
      ]
     },
     {
-     "slug": "ekikibi",
-     "name": "Ekikibi",
+     "slug": "entogoro",
+     "name": "Entogoro",
+     "score": 1.8,
+     "ready": false,
+     "why": [
+      "same country",
+      "same family of dances",
+      "same meter"
+     ]
+    },
+    {
+     "slug": "larakaraka",
+     "name": "Larakaraka",
      "score": 1.8,
      "ready": false,
      "why": [
@@ -2495,114 +2495,6 @@
     }
    ]
   },
-  "akogo": {
-   "entry": {
-    "score": 10,
-    "because": [
-     "its profile says of its difficulty: advanced",
-     "no partner is needed"
-    ],
-    "measure": "a first rule of thumb; not tested with learners"
-   },
-   "near": [
-    {
-     "slug": "orunyege-ntogoro",
-     "name": "Orunyege-Ntogoro",
-     "score": 1.8,
-     "ready": true,
-     "why": [
-      "same country",
-      "same family of dances",
-      "same meter"
-     ]
-    },
-    {
-     "slug": "ekitaguriro",
-     "name": "Ekitaguriro",
-     "score": 1.8,
-     "ready": false,
-     "why": [
-      "same country",
-      "same family of dances",
-      "same meter"
-     ]
-    },
-    {
-     "slug": "agwara",
-     "name": "Agwara",
-     "score": 1.8,
-     "ready": false,
-     "why": [
-      "same country",
-      "same family of dances",
-      "same meter"
-     ]
-    },
-    {
-     "slug": "agwara-dance",
-     "name": "Agwara",
-     "score": 1.8,
-     "ready": false,
-     "why": [
-      "same country",
-      "same family of dances",
-      "same meter"
-     ]
-    },
-    {
-     "slug": "amaggunju",
-     "name": "Amaggunju",
-     "score": 1.8,
-     "ready": false,
-     "why": [
-      "same country",
-      "same family of dances",
-      "same meter"
-     ]
-    },
-    {
-     "slug": "ekikibi",
-     "name": "Ekikibi",
-     "score": 1.8,
-     "ready": false,
-     "why": [
-      "same country",
-      "same family of dances",
-      "same meter"
-     ]
-    },
-    {
-     "slug": "entogoro",
-     "name": "Entogoro",
-     "score": 1.8,
-     "ready": false,
-     "why": [
-      "same country",
-      "same family of dances",
-      "same meter"
-     ]
-    },
-    {
-     "slug": "larakaraka",
-     "name": "Larakaraka",
-     "score": 1.8,
-     "ready": false,
-     "why": [
-      "same country",
-      "same family of dances",
-      "same meter"
-     ]
-    }
-   ],
-   "named": [
-    {
-     "name": "Endongo",
-     "relation": "shares_music",
-     "slug": null,
-     "state": null
-    }
-   ]
-  },
   "al-ayyala": {
    "entry": {
     "score": 22,
@@ -2923,12 +2815,11 @@
     {
      "slug": "flamenco",
      "name": "Flamenco",
-     "score": 3.3,
+     "score": 3.0,
      "ready": true,
      "why": [
       "listed as related on Alegrías's page",
-      "same country",
-      "tempos that overlap"
+      "same country"
      ]
     },
     {
@@ -3486,123 +3377,6 @@
      "relation": "influence",
      "slug": "contra-dance",
      "state": "active_ready"
-    }
-   ]
-  },
-  "amaggunju": {
-   "entry": {
-    "score": 12,
-    "because": [
-     "its profile says of its difficulty: intermediate"
-    ],
-    "measure": "a first rule of thumb; not tested with learners"
-   },
-   "near": [
-    {
-     "slug": "okeme",
-     "name": "Okeme",
-     "score": 2.13,
-     "ready": false,
-     "why": [
-      "same country",
-      "same family of dances",
-      "same meter",
-      "shared instruments: drum"
-     ]
-    },
-    {
-     "slug": "agwara",
-     "name": "Agwara",
-     "score": 2.05,
-     "ready": false,
-     "why": [
-      "same country",
-      "same family of dances",
-      "same meter",
-      "shared instruments: drum"
-     ]
-    },
-    {
-     "slug": "agwara-dance",
-     "name": "Agwara",
-     "score": 2.05,
-     "ready": false,
-     "why": [
-      "same country",
-      "same family of dances",
-      "same meter",
-      "shared instruments: drum"
-     ]
-    },
-    {
-     "slug": "ekikibi",
-     "name": "Ekikibi",
-     "score": 2.05,
-     "ready": false,
-     "why": [
-      "same country",
-      "same family of dances",
-      "same meter",
-      "shared instruments: drum"
-     ]
-    },
-    {
-     "slug": "orunyege-ntogoro",
-     "name": "Orunyege-Ntogoro",
-     "score": 1.8,
-     "ready": true,
-     "why": [
-      "same country",
-      "same family of dances",
-      "same meter"
-     ]
-    },
-    {
-     "slug": "ekitaguriro",
-     "name": "Ekitaguriro",
-     "score": 1.8,
-     "ready": false,
-     "why": [
-      "same country",
-      "same family of dances",
-      "same meter"
-     ]
-    },
-    {
-     "slug": "akogo",
-     "name": "Akogo",
-     "score": 1.8,
-     "ready": false,
-     "why": [
-      "same country",
-      "same family of dances",
-      "same meter"
-     ]
-    },
-    {
-     "slug": "entogoro",
-     "name": "Entogoro",
-     "score": 1.8,
-     "ready": false,
-     "why": [
-      "same country",
-      "same family of dances",
-      "same meter"
-     ]
-    }
-   ],
-   "named": [
-    {
-     "name": "Bakisimba",
-     "relation": "sibling",
-     "slug": "bakisimba",
-     "state": "story_ready_teaching_withheld"
-    },
-    {
-     "name": "Nankasa",
-     "relation": "sibling",
-     "slug": "bakisimba",
-     "state": "story_ready_teaching_withheld"
     }
    ]
   },
@@ -4391,17 +4165,6 @@
   "anyeint": {
    "entry": null,
    "near": [
-    {
-     "slug": "zat-pwe-myanmar",
-     "name": "Zat Pwe",
-     "score": 4.3,
-     "ready": false,
-     "why": [
-      "one is a variant of the other",
-      "same country",
-      "same meter"
-     ]
-    },
     {
      "slug": "apsara-dance",
      "name": "Apsara Dance",
@@ -5214,17 +4977,6 @@
      ]
     },
     {
-     "slug": "hutsulka",
-     "name": "Hutsulka",
-     "score": 1.8,
-     "ready": false,
-     "why": [
-      "same country",
-      "same family of dances",
-      "same meter"
-     ]
-    },
-    {
      "slug": "kolomyika",
      "name": "Kolomyika",
      "score": 1.8,
@@ -5265,6 +5017,16 @@
       "same country",
       "same family of dances"
      ]
+    },
+    {
+     "slug": "ukrainian-dance",
+     "name": "Ukrainian dance",
+     "score": 1.5,
+     "ready": false,
+     "why": [
+      "same country",
+      "same family of dances"
+     ]
     }
    ],
    "named": [
@@ -5294,18 +5056,6 @@
     "measure": "a first rule of thumb; not tested with learners"
    },
    "near": [
-    {
-     "slug": "hutsulka",
-     "name": "Hutsulka",
-     "score": 4.8,
-     "ready": false,
-     "why": [
-      "siblings: they grew from one root",
-      "same country",
-      "same family of dances",
-      "same meter"
-     ]
-    },
     {
      "slug": "kolomyika-ukraine",
      "name": "Kolomyika",
@@ -5385,6 +5135,16 @@
       "same country",
       "same family of dances",
       "both danced in a group"
+     ]
+    },
+    {
+     "slug": "qaytarma",
+     "name": "Qaytarma",
+     "score": 1.5,
+     "ready": true,
+     "why": [
+      "same country",
+      "same family of dances"
      ]
     }
    ],
@@ -7409,13 +7169,12 @@
      ]
     },
     {
-     "slug": "meringue-haiti",
-     "name": "Haitian Meringue",
+     "slug": "merengue-tipico",
+     "name": "Merengue típico",
      "score": 1.6,
      "ready": false,
      "why": [
-      "same region",
-      "same family of dances",
+      "same country",
       "tempos that overlap",
       "both danced in a pair"
      ]
@@ -7838,28 +7597,6 @@
      ]
     },
     {
-     "slug": "akogo",
-     "name": "Akogo",
-     "score": 1.8,
-     "ready": false,
-     "why": [
-      "same country",
-      "same family of dances",
-      "same meter"
-     ]
-    },
-    {
-     "slug": "amaggunju",
-     "name": "Amaggunju",
-     "score": 1.8,
-     "ready": false,
-     "why": [
-      "same country",
-      "same family of dances",
-      "same meter"
-     ]
-    },
-    {
      "slug": "ekikibi",
      "name": "Ekikibi",
      "score": 1.8,
@@ -7873,6 +7610,28 @@
     {
      "slug": "entogoro",
      "name": "Entogoro",
+     "score": 1.8,
+     "ready": false,
+     "why": [
+      "same country",
+      "same family of dances",
+      "same meter"
+     ]
+    },
+    {
+     "slug": "larakaraka",
+     "name": "Larakaraka",
+     "score": 1.8,
+     "ready": false,
+     "why": [
+      "same country",
+      "same family of dances",
+      "same meter"
+     ]
+    },
+    {
+     "slug": "okeme",
+     "name": "Okeme",
      "score": 1.8,
      "ready": false,
      "why": [
@@ -7900,18 +7659,6 @@
   "bakisimba": {
    "entry": null,
    "near": [
-    {
-     "slug": "amaggunju",
-     "name": "Amaggunju",
-     "score": 4.8,
-     "ready": false,
-     "why": [
-      "siblings: they grew from one root",
-      "same country",
-      "same family of dances",
-      "same meter"
-     ]
-    },
     {
      "slug": "orunyege-ntogoro",
      "name": "Orunyege-Ntogoro",
@@ -7985,6 +7732,17 @@
     {
      "slug": "agwara-dance",
      "name": "Agwara",
+     "score": 1.8,
+     "ready": false,
+     "why": [
+      "same country",
+      "same family of dances",
+      "same meter"
+     ]
+    },
+    {
+     "slug": "ekikibi",
+     "name": "Ekikibi",
      "score": 1.8,
      "ready": false,
      "why": [
@@ -8526,17 +8284,6 @@
      ]
     },
     {
-     "slug": "danza-prima",
-     "name": "Danza Prima",
-     "score": 1.8,
-     "ready": false,
-     "why": [
-      "same country",
-      "same family of dances",
-      "both danced in a group"
-     ]
-    },
-    {
      "slug": "sardana-de-l-alcalde",
      "name": "Sardana de l'Alcalde",
      "score": 1.8,
@@ -8598,6 +8345,18 @@
     {
      "slug": "apanomeritis",
      "name": "Apanomeritis",
+     "score": 1.6,
+     "ready": false,
+     "why": [
+      "same region",
+      "same family of dances",
+      "same meter",
+      "both danced in a group"
+     ]
+    },
+    {
+     "slug": "crnogorka-dance",
+     "name": "Crnogorka (dance)",
      "score": 1.6,
      "ready": false,
      "why": [
@@ -11659,15 +11418,6 @@
      ]
     },
     {
-     "slug": "kalela",
-     "name": "Kalela",
-     "score": 3.0,
-     "ready": false,
-     "why": [
-      "one is a variant of the other"
-     ]
-    },
-    {
      "slug": "morris-dance",
      "name": "Morris dance",
      "score": 2.5,
@@ -11706,6 +11456,15 @@
       "listed as related on its page",
       "same family of dances"
      ]
+    },
+    {
+     "slug": "abbots-bromley-horn-dance",
+     "name": "Abbots Bromley Horn Dance",
+     "score": 2.0,
+     "ready": false,
+     "why": [
+      "listed as related on its page"
+     ]
     }
    ],
    "named": [
@@ -11725,7 +11484,7 @@
      "name": "Kalela",
      "relation": "variant",
      "slug": "kalela",
-     "state": "building"
+     "state": "not_published"
     }
    ]
   },
@@ -13600,55 +13359,6 @@
     {
      "name": "Mbolé",
      "relation": "child",
-     "slug": null,
-     "state": null
-    }
-   ]
-  },
-  "bird-dance": {
-   "entry": null,
-   "near": [
-    {
-     "slug": "salsa",
-     "name": "Salsa",
-     "score": 2.0,
-     "ready": true,
-     "why": [
-      "listed as related on Bird Dance's page"
-     ]
-    },
-    {
-     "slug": "hip-hop",
-     "name": "Hip Hop Dance",
-     "score": 2.0,
-     "ready": false,
-     "why": [
-      "listed as related on Bird Dance's page"
-     ]
-    },
-    {
-     "slug": "charleston",
-     "name": "Charleston",
-     "score": 2.0,
-     "ready": false,
-     "why": [
-      "listed as related on Bird Dance's page"
-     ]
-    },
-    {
-     "slug": "lindy-hop",
-     "name": "Lindy Hop",
-     "score": 2.0,
-     "ready": false,
-     "why": [
-      "listed as related on Bird Dance's page"
-     ]
-    }
-   ],
-   "named": [
-    {
-     "name": "Chicken Dance",
-     "relation": "shares_name",
      "slug": null,
      "state": null
     }
@@ -17637,12 +17347,11 @@
     {
      "slug": "flamenco",
      "name": "Flamenco",
-     "score": 2.13,
+     "score": 1.83,
      "ready": true,
      "why": [
       "same country",
       "same family of dances",
-      "tempos that overlap",
       "shared instruments: flamenco guitar, palma"
      ]
     },
@@ -18640,17 +18349,6 @@
      ]
     },
     {
-     "slug": "zat-pwe-myanmar",
-     "name": "Zat Pwe",
-     "score": 4.3,
-     "ready": false,
-     "why": [
-      "it grew out of Burmese dance",
-      "same country",
-      "same meter"
-     ]
-    },
-    {
      "slug": "apsara-dance",
      "name": "Apsara Dance",
      "score": 3.3,
@@ -18694,6 +18392,16 @@
      "why": [
       "listed as related on Burmese dance's page",
       "same region"
+     ]
+    },
+    {
+     "slug": "acro-dance",
+     "name": "Acro dance",
+     "score": 2.3,
+     "ready": true,
+     "why": [
+      "listed as related on its page",
+      "same meter"
      ]
     }
    ],
@@ -19015,18 +18723,6 @@
      "why": [
       "Women's Fancy Shawl Dance grew out of it",
       "siblings: they grew from one root",
-      "same country",
-      "same meter",
-      "shared instruments: drum"
-     ]
-    },
-    {
-     "slug": "sneak-up-dance",
-     "name": "Sneak-Up Dance",
-     "score": 4.3,
-     "ready": false,
-     "why": [
-      "listed as related on Women's Fancy Shawl Dance's page",
       "same country",
       "same meter",
       "shared instruments: drum"
@@ -22162,32 +21858,6 @@
      ]
     },
     {
-     "slug": "moshing",
-     "name": "moshing",
-     "score": 2.4,
-     "ready": true,
-     "why": [
-      "same country",
-      "same family of dances",
-      "same meter",
-      "tempos that overlap",
-      "both danced in a pair"
-     ]
-    },
-    {
-     "slug": "pony",
-     "name": "Pony",
-     "score": 2.4,
-     "ready": false,
-     "why": [
-      "same country",
-      "same family of dances",
-      "same meter",
-      "tempos that overlap",
-      "both danced in a pair"
-     ]
-    },
-    {
      "slug": "charleston-stroll",
      "name": "Charleston Stroll",
      "score": 2.1,
@@ -22209,6 +21879,30 @@
       "same family of dances",
       "same meter",
       "both danced in a pair"
+     ]
+    },
+    {
+     "slug": "moshing",
+     "name": "moshing",
+     "score": 2.1,
+     "ready": true,
+     "why": [
+      "same country",
+      "same family of dances",
+      "same meter",
+      "both danced in a pair"
+     ]
+    },
+    {
+     "slug": "west-coast-swing",
+     "name": "West Coast Swing",
+     "score": 2.1,
+     "ready": false,
+     "why": [
+      "same country",
+      "same family of dances",
+      "same meter",
+      "tempos that overlap"
      ]
     }
    ],
@@ -22975,17 +22669,6 @@
      ]
     },
     {
-     "slug": "the-lambeth-walk",
-     "name": "The Lambeth Walk",
-     "score": 1.8,
-     "ready": false,
-     "why": [
-      "same country",
-      "same family of dances",
-      "tempos that overlap"
-     ]
-    },
-    {
      "slug": "seann-triubhas",
      "name": "Seann Triubhas",
      "score": 1.6,
@@ -22999,6 +22682,16 @@
     {
      "slug": "ballroom-dance",
      "name": "Ballroom dance",
+     "score": 1.5,
+     "ready": true,
+     "why": [
+      "same country",
+      "same family of dances"
+     ]
+    },
+    {
+     "slug": "quickstep-england",
+     "name": "Quickstep",
      "score": 1.5,
      "ready": true,
      "why": [
@@ -24989,20 +24682,6 @@
      ]
     },
     {
-     "slug": "texas-tommy-dance",
-     "name": "Texas Tommy (dance)",
-     "score": 2.9,
-     "ready": true,
-     "why": [
-      "same country",
-      "same family of dances",
-      "same meter",
-      "tempos that overlap",
-      "shared instruments: bras, drum, piano",
-      "both danced in a pair"
-     ]
-    },
-    {
      "slug": "swing",
      "name": "Swing",
      "score": 2.69,
@@ -25025,6 +24704,19 @@
       "listed as related on Charleston's page",
       "same meter",
       "shared instruments: bras, drum"
+     ]
+    },
+    {
+     "slug": "texas-tommy-dance",
+     "name": "Texas Tommy (dance)",
+     "score": 2.6,
+     "ready": true,
+     "why": [
+      "same country",
+      "same family of dances",
+      "same meter",
+      "shared instruments: bras, drum, piano",
+      "both danced in a pair"
      ]
     },
     {
@@ -25139,18 +24831,6 @@
      ]
     },
     {
-     "slug": "peabody",
-     "name": "Peabody",
-     "score": 3.9,
-     "ready": false,
-     "why": [
-      "listed as related on its page",
-      "same country",
-      "tempos that overlap",
-      "shared instruments: bras, drum, reed"
-     ]
-    },
-    {
      "slug": "balboa",
      "name": "Balboa",
      "score": 3.89,
@@ -25185,6 +24865,17 @@
       "same country",
       "same family of dances",
       "same meter"
+     ]
+    },
+    {
+     "slug": "quickstep-england",
+     "name": "Quickstep",
+     "score": 3.63,
+     "ready": true,
+     "why": [
+      "it grew out of Charleston",
+      "same meter",
+      "shared instruments: bras, drum"
      ]
     }
    ],
@@ -28037,12 +27728,11 @@
     {
      "slug": "kizomba",
      "name": "Kizomba",
-     "score": 2.8,
+     "score": 2.5,
      "ready": false,
      "why": [
       "listed as related on Coladeira's page",
-      "same family of dances",
-      "tempos that overlap"
+      "same family of dances"
      ]
     },
     {
@@ -31136,24 +30826,23 @@
      ]
     },
     {
-     "slug": "porro",
-     "name": "Porro",
-     "score": 2.1,
-     "ready": true,
-     "why": [
-      "same country",
-      "same family of dances",
-      "tempos that overlap",
-      "both danced in a pair"
-     ]
-    },
-    {
      "slug": "currulao",
      "name": "Currulao",
      "score": 2.0,
      "ready": true,
      "why": [
       "listed as related on Cumbia (Colombia)'s page"
+     ]
+    },
+    {
+     "slug": "porro",
+     "name": "Porro",
+     "score": 1.8,
+     "ready": true,
+     "why": [
+      "same country",
+      "same family of dances",
+      "both danced in a pair"
      ]
     },
     {
@@ -31675,11 +31364,10 @@
   },
   "dabke": {
    "entry": {
-    "score": 77,
+    "score": 72,
     "because": [
      "its profile says of its difficulty: intermediate",
      "no partner is needed",
-     "its music can be as slow as 110 beats a minute",
      "a lesson was found",
      "a lesson is made for beginners",
      "its steps are on record with counts",
@@ -31691,12 +31379,11 @@
     {
      "slug": "halay",
      "name": "Halay",
-     "score": 5.1,
+     "score": 4.8,
      "ready": true,
      "why": [
       "siblings: they grew from one root",
       "same family of dances",
-      "tempos that overlap",
       "both danced in a group"
      ]
     },
@@ -31743,17 +31430,6 @@
      ]
     },
     {
-     "slug": "zeybek",
-     "name": "Zeybek",
-     "score": 2.8,
-     "ready": true,
-     "why": [
-      "listed as related on its page",
-      "same family of dances",
-      "tempos that overlap"
-     ]
-    },
-    {
      "slug": "khorovod",
      "name": "Khorovod",
      "score": 2.8,
@@ -31767,6 +31443,16 @@
     {
      "slug": "tarantella",
      "name": "Tarantella",
+     "score": 2.5,
+     "ready": true,
+     "why": [
+      "listed as related on its page",
+      "same family of dances"
+     ]
+    },
+    {
+     "slug": "zeybek",
+     "name": "Zeybek",
      "score": 2.5,
      "ready": true,
      "why": [
@@ -33082,57 +32768,6 @@
     }
    ]
   },
-  "danza-de-la-pluma": {
-   "entry": {
-    "score": 25,
-    "because": [
-     "a lesson was found",
-     "three lessons or more were found"
-    ],
-    "measure": "a first rule of thumb; not tested with learners"
-   },
-   "near": [
-    {
-     "slug": "hip-hop",
-     "name": "Hip Hop Dance",
-     "score": 2.3,
-     "ready": false,
-     "why": [
-      "listed as related on Danza de la Pluma's page",
-      "same meter"
-     ]
-    },
-    {
-     "slug": "lindy-hop",
-     "name": "Lindy Hop",
-     "score": 2.3,
-     "ready": false,
-     "why": [
-      "listed as related on Danza de la Pluma's page",
-      "same meter"
-     ]
-    },
-    {
-     "slug": "salsa",
-     "name": "Salsa",
-     "score": 2.0,
-     "ready": true,
-     "why": [
-      "listed as related on Danza de la Pluma's page"
-     ]
-    },
-    {
-     "slug": "charleston",
-     "name": "Charleston",
-     "score": 2.0,
-     "ready": false,
-     "why": [
-      "listed as related on Danza de la Pluma's page"
-     ]
-    }
-   ],
-   "named": []
-  },
   "danza-de-las-tijeras": {
    "entry": null,
    "near": [
@@ -33288,17 +32923,6 @@
      "why": [
       "listed as related on Danza de los Voladores's page"
      ]
-    },
-    {
-     "slug": "danza-de-la-pluma",
-     "name": "Danza de la Pluma",
-     "score": 1.97,
-     "ready": false,
-     "why": [
-      "same country",
-      "same meter",
-      "shared instruments: drum, flute"
-     ]
     }
    ],
    "named": [
@@ -33378,112 +33002,6 @@
      "name": "Huayno",
      "relation": "shares_region",
      "slug": "huayno",
-     "state": "active_ready"
-    }
-   ]
-  },
-  "danza-prima": {
-   "entry": {
-    "score": 35,
-    "because": [
-     "its profile says of its difficulty: beginner",
-     "no partner is needed"
-    ],
-    "measure": "a first rule of thumb; not tested with learners"
-   },
-   "near": [
-    {
-     "slug": "muneira",
-     "name": "Muneira",
-     "score": 4.5,
-     "ready": true,
-     "why": [
-      "one is a variant of the other",
-      "same country",
-      "same family of dances"
-     ]
-    },
-    {
-     "slug": "flamenco",
-     "name": "Flamenco",
-     "score": 3.5,
-     "ready": true,
-     "why": [
-      "listed as related on Danza Prima's page",
-      "same country",
-      "same family of dances"
-     ]
-    },
-    {
-     "slug": "sevillanas",
-     "name": "Sevillanas",
-     "score": 3.5,
-     "ready": false,
-     "why": [
-      "listed as related on Danza Prima's page",
-      "same country",
-      "same family of dances"
-     ]
-    },
-    {
-     "slug": "ballet",
-     "name": "Ballet",
-     "score": 2.3,
-     "ready": false,
-     "why": [
-      "listed as related on Danza Prima's page",
-      "same meter"
-     ]
-    },
-    {
-     "slug": "sardana-de-l-alcalde",
-     "name": "Sardana de l'Alcalde",
-     "score": 2.1,
-     "ready": false,
-     "why": [
-      "same country",
-      "same family of dances",
-      "same meter",
-      "both danced in a group"
-     ]
-    },
-    {
-     "slug": "waltz",
-     "name": "Waltz",
-     "score": 2.0,
-     "ready": true,
-     "why": [
-      "listed as related on Danza Prima's page"
-     ]
-    },
-    {
-     "slug": "taranto-flamenco-spain",
-     "name": "Taranto",
-     "score": 1.83,
-     "ready": false,
-     "why": [
-      "same country",
-      "same family of dances",
-      "shared instruments: vocal"
-     ]
-    },
-    {
-     "slug": "ball-de-bastons",
-     "name": "ball de bastons",
-     "score": 1.8,
-     "ready": false,
-     "why": [
-      "same country",
-      "same family of dances",
-      "both danced in a group"
-     ]
-    }
-   ],
-   "named": [
-    {
-     "name": "muñeira",
-     "relation": "regional_variant",
-     "slug": "muneira",
      "state": "active_ready"
     }
    ]
@@ -33674,10 +33192,9 @@
   },
   "dashing-white-sergeant": {
    "entry": {
-    "score": 60,
+    "score": 55,
     "because": [
      "its profile says of its difficulty: beginner",
-     "its music can be as slow as 110 beats a minute",
      "a lesson was found",
      "its steps are on record with counts"
     ],
@@ -34112,18 +33629,6 @@
       "same region",
       "same family of dances",
       "same meter",
-      "both danced in a group"
-     ]
-    },
-    {
-     "slug": "danza-prima",
-     "name": "Danza Prima",
-     "score": 1.6,
-     "ready": false,
-     "why": [
-      "same family of dances",
-      "same meter",
-      "shared instruments: vocal",
       "both danced in a group"
      ]
     },
@@ -35867,17 +35372,6 @@
      ]
     },
     {
-     "slug": "south-galway-set",
-     "name": "South Galway Set",
-     "score": 1.8,
-     "ready": false,
-     "why": [
-      "same country",
-      "same family of dances",
-      "tempos that overlap"
-     ]
-    },
-    {
      "slug": "treble-reel",
      "name": "Treble reel",
      "score": 1.5,
@@ -35930,6 +35424,16 @@
     {
      "slug": "step-dance-ireland",
      "name": "Irish stepdance",
+     "score": 1.5,
+     "ready": false,
+     "why": [
+      "same country",
+      "same family of dances"
+     ]
+    },
+    {
+     "slug": "barn-dance",
+     "name": "Barn dance",
      "score": 1.5,
      "ready": false,
      "why": [
@@ -36196,10 +35700,9 @@
   },
   "dunhuang-dance": {
    "entry": {
-    "score": 45,
+    "score": 40,
     "because": [
      "its profile says of its difficulty: advanced",
-     "its music can be as slow as 60 beats a minute",
      "a lesson was found",
      "its steps are on record with counts",
      "its page holds everything on the starting line"
@@ -36342,11 +35845,10 @@
   },
   "dutty-wine": {
    "entry": {
-    "score": 45,
+    "score": 40,
     "because": [
      "its profile says of its difficulty: advanced",
      "no partner is needed",
-     "its music can be as slow as 100 beats a minute",
      "a lesson was found",
      "its steps are on record with counts"
     ],
@@ -36393,11 +35895,10 @@
   },
   "earl-of-erroll": {
    "entry": {
-    "score": 55,
+    "score": 50,
     "because": [
      "its profile says of its difficulty: advanced",
      "no partner is needed",
-     "its music can be as slow as 100 beats a minute",
      "a lesson was found",
      "its steps are on record with counts",
      "its page holds everything on the starting line"
@@ -36515,10 +36016,9 @@
   },
   "earsdon-sword-dance": {
    "entry": {
-    "score": 5,
+    "score": 0,
     "because": [
-     "its profile says of its difficulty: advanced",
-     "its music can be as slow as 110 beats a minute"
+     "its profile says of its difficulty: advanced"
     ],
     "measure": "a first rule of thumb; not tested with learners"
    },
@@ -37335,18 +36835,6 @@
      ]
     },
     {
-     "slug": "amaggunju",
-     "name": "Amaggunju",
-     "score": 2.05,
-     "ready": false,
-     "why": [
-      "same country",
-      "same family of dances",
-      "same meter",
-      "shared instruments: drum"
-     ]
-    },
-    {
      "slug": "okeme",
      "name": "Okeme",
      "score": 2.05,
@@ -37372,6 +36860,17 @@
     },
     {
      "slug": "agwara",
+     "name": "Agwara",
+     "score": 1.8,
+     "ready": false,
+     "why": [
+      "same country",
+      "same family of dances",
+      "same meter"
+     ]
+    },
+    {
+     "slug": "agwara-dance",
      "name": "Agwara",
      "score": 1.8,
      "ready": false,
@@ -37466,8 +36965,8 @@
      ]
     },
     {
-     "slug": "akogo",
-     "name": "Akogo",
+     "slug": "okeme",
+     "name": "Okeme",
      "score": 1.8,
      "ready": false,
      "why": [
@@ -37477,14 +36976,15 @@
      ]
     },
     {
-     "slug": "amaggunju",
-     "name": "Amaggunju",
-     "score": 1.8,
+     "slug": "zaouli-cote-divoire",
+     "name": "Zaouli",
+     "score": 1.63,
      "ready": false,
      "why": [
-      "same country",
+      "same region",
       "same family of dances",
-      "same meter"
+      "same meter",
+      "shared instruments: drum, flute"
      ]
     }
    ],
@@ -38066,10 +37566,9 @@
   },
   "english-country-dance": {
    "entry": {
-    "score": 55,
+    "score": 50,
     "because": [
      "its profile says of its difficulty: beginner",
-     "its music can be as slow as 110 beats a minute",
      "a lesson was found",
      "a lesson is made for beginners"
     ],
@@ -38319,8 +37818,8 @@
      ]
     },
     {
-     "slug": "akogo",
-     "name": "Akogo",
+     "slug": "okeme",
+     "name": "Okeme",
      "score": 1.8,
      "ready": false,
      "why": [
@@ -38330,14 +37829,15 @@
      ]
     },
     {
-     "slug": "amaggunju",
-     "name": "Amaggunju",
-     "score": 1.8,
+     "slug": "zaouli-cote-divoire",
+     "name": "Zaouli",
+     "score": 1.7,
      "ready": false,
      "why": [
-      "same country",
+      "same region",
       "same family of dances",
-      "same meter"
+      "same meter",
+      "shared instruments: drum, flute"
      ]
     }
    ],
@@ -38696,26 +38196,13 @@
   },
   "estonian-folk-dance": {
    "entry": {
-    "score": 30,
+    "score": 25,
     "because": [
-     "its profile says of its difficulty: beginner",
-     "its music can be as slow as 80 beats a minute"
+     "its profile says of its difficulty: beginner"
     ],
     "measure": "a first rule of thumb; not tested with learners"
    },
    "near": [
-    {
-     "slug": "tuljak",
-     "name": "Tuljak",
-     "score": 4.8,
-     "ready": false,
-     "why": [
-      "one is a variant of the other",
-      "same country",
-      "same family of dances",
-      "both danced in a pair"
-     ]
-    },
     {
      "slug": "polka",
      "name": "Polka",
@@ -38765,19 +38252,6 @@
      ]
     },
     {
-     "slug": "hambo",
-     "name": "Hambo",
-     "score": 1.85,
-     "ready": false,
-     "why": [
-      "same region",
-      "same family of dances",
-      "tempos that overlap",
-      "shared instruments: accordion",
-      "both danced in a pair"
-     ]
-    },
-    {
      "slug": "gay-gordons",
      "name": "Gay Gordons",
      "score": 1.8,
@@ -38790,15 +38264,39 @@
      ]
     },
     {
-     "slug": "seann-triubhas",
-     "name": "Seann Triubhas",
-     "score": 1.8,
+     "slug": "dashing-white-sergeant",
+     "name": "Dashing White Sergeant",
+     "score": 1.63,
      "ready": false,
      "why": [
       "same region",
       "same family of dances",
-      "tempos that overlap",
-      "shared instruments: bagpipe, fiddle"
+      "shared instruments: accordion, fiddle",
+      "both danced in a pair"
+     ]
+    },
+    {
+     "slug": "jenkka",
+     "name": "Jenkka",
+     "score": 1.63,
+     "ready": false,
+     "why": [
+      "same region",
+      "same family of dances",
+      "shared instruments: accordion, fiddle",
+      "both danced in a pair"
+     ]
+    },
+    {
+     "slug": "english-country-dance",
+     "name": "English country dance",
+     "score": 1.59,
+     "ready": false,
+     "why": [
+      "same region",
+      "same family of dances",
+      "shared instruments: accordion, fiddle",
+      "both danced in a pair"
      ]
     }
    ],
@@ -38813,7 +38311,7 @@
      "name": "Tuljak",
      "relation": "variant",
      "slug": "tuljak",
-     "state": "building"
+     "state": "not_published"
     }
    ]
   },
@@ -38922,26 +38420,6 @@
      ]
     },
     {
-     "slug": "akogo",
-     "name": "Akogo",
-     "score": 1.5,
-     "ready": false,
-     "why": [
-      "same country",
-      "same family of dances"
-     ]
-    },
-    {
-     "slug": "amaggunju",
-     "name": "Amaggunju",
-     "score": 1.5,
-     "ready": false,
-     "why": [
-      "same country",
-      "same family of dances"
-     ]
-    },
-    {
      "slug": "ekikibi",
      "name": "Ekikibi",
      "score": 1.5,
@@ -38954,6 +38432,26 @@
     {
      "slug": "entogoro",
      "name": "Entogoro",
+     "score": 1.5,
+     "ready": false,
+     "why": [
+      "same country",
+      "same family of dances"
+     ]
+    },
+    {
+     "slug": "larakaraka",
+     "name": "Larakaraka",
+     "score": 1.5,
+     "ready": false,
+     "why": [
+      "same country",
+      "same family of dances"
+     ]
+    },
+    {
+     "slug": "okeme",
+     "name": "Okeme",
      "score": 1.5,
      "ready": false,
      "why": [
@@ -39296,17 +38794,6 @@
     {
      "slug": "butterfly-dance-plains",
      "name": "Women's Fancy Shawl Dance",
-     "score": 2.3,
-     "ready": false,
-     "why": [
-      "same country",
-      "same meter",
-      "shared instruments: drum"
-     ]
-    },
-    {
-     "slug": "sneak-up-dance",
-     "name": "Sneak-Up Dance",
      "score": 2.3,
      "ready": false,
      "why": [
@@ -39757,18 +39244,6 @@
      ]
     },
     {
-     "slug": "amaggunju",
-     "name": "Amaggunju",
-     "score": 1.8,
-     "ready": false,
-     "why": [
-      "same region",
-      "same family of dances",
-      "same meter",
-      "shared instruments: drum"
-     ]
-    },
-    {
      "slug": "matamuerte",
      "name": "Matamuerte",
      "score": 1.8,
@@ -39794,6 +39269,18 @@
     {
      "slug": "zaouli-cote-divoire",
      "name": "Zaouli",
+     "score": 1.63,
+     "ready": false,
+     "why": [
+      "same region",
+      "same family of dances",
+      "same meter",
+      "shared instruments: drum"
+     ]
+    },
+    {
+     "slug": "agwara-dance",
+     "name": "Agwara",
      "score": 1.63,
      "ready": false,
      "why": [
@@ -40281,11 +39768,10 @@
   },
   "finger-tutting": {
    "entry": {
-    "score": 65,
+    "score": 60,
     "because": [
      "its profile says of its difficulty: advanced",
      "no partner is needed",
-     "its music can be as slow as 80 beats a minute",
      "a lesson was found",
      "three lessons or more were found",
      "a lesson is made for beginners",
@@ -40311,28 +39797,26 @@
     {
      "slug": "tutting-dance",
      "name": "Tutting (dance)",
-     "score": 5.5,
+     "score": 5.2,
      "ready": false,
      "why": [
       "Finger Tutting grew out of it",
       "same country",
       "same family of dances",
       "same meter",
-      "tempos that overlap",
       "shared instruments: drum machine, synthesizer"
      ]
     },
     {
      "slug": "popping",
      "name": "Popping",
-     "score": 4.6,
+     "score": 4.3,
      "ready": false,
      "why": [
       "listed as related on Finger Tutting's page",
       "same country",
       "same family of dances",
       "same meter",
-      "tempos that overlap",
       "shared instruments: drum machine, synthesizer"
      ]
     },
@@ -40385,9 +39869,9 @@
      ]
     },
     {
-     "slug": "shmoney-dance",
-     "name": "Shmoney dance",
-     "score": 2.3,
+     "slug": "gangsta-walking",
+     "name": "Gangsta Walking",
+     "score": 2.2,
      "ready": false,
      "why": [
       "same country",
@@ -40649,10 +40133,9 @@
   },
   "flamenco": {
    "entry": {
-    "score": 65,
+    "score": 60,
     "because": [
      "its profile says of its difficulty: advanced",
-     "its music can be as slow as 60 beats a minute",
      "a lesson was found",
      "three lessons or more were found",
      "a lesson is made for beginners",
@@ -40665,12 +40148,11 @@
     {
      "slug": "rumba-flamenca",
      "name": "rumba flamenca",
-     "score": 5.3,
+     "score": 5.0,
      "ready": false,
      "why": [
       "it grew out of Flamenco",
       "same country",
-      "tempos that overlap",
       "shared instruments: cajon, castanet, flamenco guitar, palma"
      ]
     },
@@ -41227,10 +40709,9 @@
   },
   "formation-dance": {
    "entry": {
-    "score": 17,
+    "score": 12,
     "because": [
-     "its profile says of its difficulty: intermediate to advanced",
-     "its music can be as slow as 84 beats a minute"
+     "its profile says of its difficulty: intermediate to advanced"
     ],
     "measure": "a first rule of thumb; not tested with learners"
    },
@@ -42662,30 +42143,6 @@
     }
    ]
   },
-  "gaga-rd": {
-   "entry": null,
-   "near": [],
-   "named": [
-    {
-     "name": "Haitian Rara",
-     "relation": "parent",
-     "slug": null,
-     "state": null
-    },
-    {
-     "name": "Palos",
-     "relation": "shares_music",
-     "slug": null,
-     "state": null
-    },
-    {
-     "name": "Cuban Gaga",
-     "relation": "sibling",
-     "slug": null,
-     "state": null
-    }
-   ]
-  },
   "gainjeonmokdan": {
    "entry": {
     "score": 35,
@@ -43726,10 +43183,9 @@
   },
   "ganggangsullae-korea": {
    "entry": {
-    "score": 45,
+    "score": 40,
     "because": [
      "its profile says of its difficulty: beginner",
-     "its music can be as slow as 60 beats a minute",
      "a lesson was found"
     ],
     "measure": "a first rule of thumb; not tested with learners"
@@ -43743,17 +43199,6 @@
      "why": [
       "same country",
       "same family of dances",
-      "shared instruments: buk, janggu"
-     ]
-    },
-    {
-     "slug": "geommu",
-     "name": "Geommu",
-     "score": 1.7,
-     "ready": true,
-     "why": [
-      "same country",
-      "tempos that overlap",
       "shared instruments: buk, janggu"
      ]
     },
@@ -44208,28 +43653,6 @@
      ]
     },
     {
-     "slug": "kalbelia-india",
-     "name": "Kalbelia",
-     "score": 1.8,
-     "ready": true,
-     "why": [
-      "same country",
-      "same family of dances",
-      "tempos that overlap"
-     ]
-    },
-    {
-     "slug": "lezim",
-     "name": "Lezim",
-     "score": 1.8,
-     "ready": true,
-     "why": [
-      "same country",
-      "same family of dances",
-      "tempos that overlap"
-     ]
-    },
-    {
      "slug": "matki-dance",
      "name": "Matki Dance",
      "score": 1.75,
@@ -44249,6 +43672,27 @@
       "same country",
       "same family of dances",
       "shared instruments: dhol, dholak"
+     ]
+    },
+    {
+     "slug": "khada-nach",
+     "name": "Khada Nach",
+     "score": 1.75,
+     "ready": false,
+     "why": [
+      "same country",
+      "same family of dances",
+      "shared instruments: dhol"
+     ]
+    },
+    {
+     "slug": "bihu-dance-india",
+     "name": "Bihu Dance",
+     "score": 1.5,
+     "ready": true,
+     "why": [
+      "same country",
+      "same family of dances"
      ]
     }
    ],
@@ -45047,10 +44491,9 @@
   },
   "gavotte-france": {
    "entry": {
-    "score": 47,
+    "score": 42,
     "because": [
      "its profile says of its difficulty: intermediate",
-     "its music can be as slow as 72 beats a minute",
      "a lesson was found",
      "its steps are on record with counts"
     ],
@@ -45568,10 +45011,9 @@
   },
   "geommu": {
    "entry": {
-    "score": 57,
+    "score": 52,
     "because": [
      "its profile says of its difficulty: intermediate",
-     "its music can be as slow as 60 beats a minute",
      "a lesson was found",
      "its steps are on record with counts",
      "its page holds everything on the starting line"
@@ -45610,17 +45052,6 @@
       "listed as related on its page",
       "same country",
       "same family of dances"
-     ]
-    },
-    {
-     "slug": "ganggangsullae-korea",
-     "name": "Ganggangsullae",
-     "score": 1.7,
-     "ready": false,
-     "why": [
-      "same country",
-      "tempos that overlap",
-      "shared instruments: buk, janggu"
      ]
     },
     {
@@ -45859,9 +45290,9 @@
      ]
     },
     {
-     "slug": "shmoney-dance",
-     "name": "Shmoney dance",
-     "score": 2.3,
+     "slug": "gangsta-walking",
+     "name": "Gangsta Walking",
+     "score": 2.2,
      "ready": false,
      "why": [
       "same country",
@@ -47659,17 +47090,6 @@
       "same meter",
       "shared instruments: drum"
      ]
-    },
-    {
-     "slug": "sneak-up-dance",
-     "name": "Sneak-Up Dance",
-     "score": 1.8,
-     "ready": false,
-     "why": [
-      "same country",
-      "same meter",
-      "shared instruments: drum"
-     ]
     }
    ],
    "named": [
@@ -48822,11 +48242,10 @@
   },
   "gumboot": {
    "entry": {
-    "score": 57,
+    "score": 52,
     "because": [
      "its profile says of its difficulty: intermediate",
      "no partner is needed",
-     "its music can be as slow as 110 beats a minute",
      "a lesson was found",
      "its steps are on record with counts"
     ],
@@ -49311,23 +48730,22 @@
      ]
     },
     {
-     "slug": "meringue-haiti",
-     "name": "Haitian Meringue",
-     "score": 4.3,
-     "ready": false,
-     "why": [
-      "Haitian dance grew out of it",
-      "same country",
-      "tempos that overlap"
-     ]
-    },
-    {
      "slug": "kompa",
      "name": "Compas",
      "score": 4.0,
      "ready": false,
      "why": [
       "it grew out of Haitian dance",
+      "same country"
+     ]
+    },
+    {
+     "slug": "meringue-haiti",
+     "name": "Haitian Meringue",
+     "score": 4.0,
+     "ready": false,
+     "why": [
+      "Haitian dance grew out of it",
       "same country"
      ]
     },
@@ -49556,11 +48974,10 @@
   },
   "halay": {
    "entry": {
-    "score": 80,
+    "score": 75,
     "because": [
      "its profile says of its difficulty: beginner",
      "no partner is needed",
-     "its music can be as slow as 60 beats a minute",
      "a lesson was found",
      "its steps are on record with counts",
      "its page holds everything on the starting line"
@@ -49585,24 +49002,11 @@
     {
      "slug": "dabke",
      "name": "Dabke",
-     "score": 5.1,
+     "score": 4.8,
      "ready": true,
      "why": [
       "siblings: they grew from one root",
       "same family of dances",
-      "tempos that overlap",
-      "both danced in a group"
-     ]
-    },
-    {
-     "slug": "tovlama",
-     "name": "Tovlama",
-     "score": 4.1,
-     "ready": false,
-     "why": [
-      "it grew out of Halay",
-      "same family of dances",
-      "tempos that overlap",
       "both danced in a group"
      ]
     },
@@ -49638,6 +49042,17 @@
      "why": [
       "listed as related on its page",
       "same country",
+      "same family of dances",
+      "both danced in a group"
+     ]
+    },
+    {
+     "slug": "tovlama",
+     "name": "Tovlama",
+     "score": 3.8,
+     "ready": false,
+     "why": [
+      "it grew out of Halay",
       "same family of dances",
       "both danced in a group"
      ]
@@ -51086,17 +50501,6 @@
      ]
     },
     {
-     "slug": "shmoney-dance",
-     "name": "Shmoney dance",
-     "score": 4.5,
-     "ready": false,
-     "why": [
-      "it grew out of Hip Hop Dance",
-      "same country",
-      "same family of dances"
-     ]
-    },
-    {
      "slug": "hiplet-dance-style",
      "name": "Hiplet (dance style)",
      "score": 4.3,
@@ -51138,6 +50542,18 @@
       "one influenced the other",
       "same family of dances",
       "both danced in a group"
+     ]
+    },
+    {
+     "slug": "litefeet",
+     "name": "Litefeet",
+     "score": 3.8,
+     "ready": false,
+     "why": [
+      "listed as related on its page",
+      "same country",
+      "same family of dances",
+      "same meter"
      ]
     }
    ],
@@ -51414,10 +50830,9 @@
   },
   "history-of-hip-hop-dance": {
    "entry": {
-    "score": 5,
+    "score": 0,
     "because": [
-     "its profile says of its difficulty: advanced",
-     "its music can be as slow as 90 beats a minute"
+     "its profile says of its difficulty: advanced"
     ],
     "measure": "a first rule of thumb; not tested with learners"
    },
@@ -51655,11 +51070,10 @@
   },
   "hitch-hike": {
    "entry": {
-    "score": 65,
+    "score": 60,
     "because": [
      "its profile says of its difficulty: beginner",
      "no partner is needed",
-     "its music can be as slow as 110 beats a minute",
      "a lesson was found",
      "a lesson is made for beginners"
     ],
@@ -51681,12 +51095,11 @@
     {
      "slug": "jazz-dance",
      "name": "Jazz dance",
-     "score": 4.3,
+     "score": 4.0,
      "ready": true,
      "why": [
       "one influenced the other",
-      "same country",
-      "tempos that overlap"
+      "same country"
      ]
     },
     {
@@ -51705,54 +51118,13 @@
     {
      "slug": "locking",
      "name": "Locking",
-     "score": 3.0,
+     "score": 2.7,
      "ready": false,
      "why": [
       "same country",
       "same family of dances",
       "same meter",
-      "tempos that overlap",
       "shared instruments: brass section, drum, electric guitar",
-      "both danced alone"
-     ]
-    },
-    {
-     "slug": "moshing",
-     "name": "moshing",
-     "score": 2.7,
-     "ready": true,
-     "why": [
-      "same country",
-      "same family of dances",
-      "same meter",
-      "tempos that overlap",
-      "shared instruments: bass guitar, drum, electric guitar"
-     ]
-    },
-    {
-     "slug": "pony",
-     "name": "Pony",
-     "score": 2.7,
-     "ready": false,
-     "why": [
-      "same country",
-      "same family of dances",
-      "same meter",
-      "tempos that overlap",
-      "shared instruments: bass guitar, drum, electric guitar"
-     ]
-    },
-    {
-     "slug": "the-frug",
-     "name": "The Frug",
-     "score": 2.5,
-     "ready": false,
-     "why": [
-      "same region",
-      "same family of dances",
-      "same meter",
-      "tempos that overlap",
-      "shared instruments: bass guitar, drum, electric guitar",
       "both danced alone"
      ]
     },
@@ -51767,6 +51139,43 @@
       "same meter",
       "shared instruments: bass guitar, drum",
       "both danced alone"
+     ]
+    },
+    {
+     "slug": "breaking-bboying",
+     "name": "Breaking (B-boying)",
+     "score": 2.43,
+     "ready": false,
+     "why": [
+      "same country",
+      "same family of dances",
+      "same meter",
+      "shared instruments: bass guitar, drum",
+      "both danced alone"
+     ]
+    },
+    {
+     "slug": "moshing",
+     "name": "moshing",
+     "score": 2.4,
+     "ready": true,
+     "why": [
+      "same country",
+      "same family of dances",
+      "same meter",
+      "shared instruments: bass guitar, drum, electric guitar"
+     ]
+    },
+    {
+     "slug": "pony",
+     "name": "Pony",
+     "score": 2.4,
+     "ready": false,
+     "why": [
+      "same country",
+      "same family of dances",
+      "same meter",
+      "shared instruments: bass guitar, drum, electric guitar"
      ]
     }
    ],
@@ -52287,17 +51696,6 @@
       "same meter",
       "shared instruments: drum"
      ]
-    },
-    {
-     "slug": "sneak-up-dance",
-     "name": "Sneak-Up Dance",
-     "score": 1.8,
-     "ready": false,
-     "why": [
-      "same country",
-      "same meter",
-      "shared instruments: drum"
-     ]
     }
    ],
    "named": [
@@ -52434,11 +51832,10 @@
   },
   "hora-dance": {
    "entry": {
-    "score": 100,
+    "score": 95,
     "because": [
      "its profile says of its difficulty: beginner",
      "no partner is needed",
-     "its music can be as slow as 60 beats a minute",
      "a lesson was found",
      "three lessons or more were found",
      "a lesson is made for beginners",
@@ -52451,13 +51848,12 @@
     {
      "slug": "kolo-dance",
      "name": "Kolo (dance)",
-     "score": 5.6,
+     "score": 5.3,
      "ready": true,
      "why": [
       "siblings: they grew from one root",
       "same region",
       "same family of dances",
-      "tempos that overlap",
       "both danced in a group"
      ]
     },
@@ -52661,10 +52057,9 @@
   },
   "hora-romania": {
    "entry": {
-    "score": 80,
+    "score": 75,
     "because": [
      "its profile says of its difficulty: beginner",
-     "its music can be as slow as 110 beats a minute",
      "a lesson was found",
      "a lesson is made for beginners",
      "its steps are on record with counts",
@@ -52676,13 +52071,12 @@
     {
      "slug": "kolo-dance",
      "name": "Kolo (dance)",
-     "score": 4.55,
+     "score": 4.25,
      "ready": true,
      "why": [
       "siblings: they grew from one root",
       "same region",
       "same family of dances",
-      "tempos that overlap",
       "shared instruments: accordion, saxophone, violin"
      ]
     },
@@ -53763,13 +53157,12 @@
     {
      "slug": "son-jarocho",
      "name": "Son Jarocho",
-     "score": 5.1,
+     "score": 4.8,
      "ready": false,
      "why": [
       "siblings: they grew from one root",
       "same country",
       "same family of dances",
-      "tempos that overlap",
       "both danced in a pair"
      ]
     },
@@ -53786,22 +53179,11 @@
     {
      "slug": "salsa",
      "name": "Salsa",
-     "score": 2.6,
+     "score": 2.3,
      "ready": true,
      "why": [
       "listed as related on Huapango's page",
-      "tempos that overlap",
       "both danced in a pair"
-     ]
-    },
-    {
-     "slug": "charleston",
-     "name": "Charleston",
-     "score": 2.3,
-     "ready": false,
-     "why": [
-      "listed as related on Huapango's page",
-      "tempos that overlap"
      ]
     },
     {
@@ -53817,6 +53199,15 @@
     {
      "slug": "hip-hop",
      "name": "Hip Hop Dance",
+     "score": 2.0,
+     "ready": false,
+     "why": [
+      "listed as related on Huapango's page"
+     ]
+    },
+    {
+     "slug": "charleston",
+     "name": "Charleston",
      "score": 2.0,
      "ready": false,
      "why": [
@@ -53852,10 +53243,9 @@
   },
   "huayno": {
    "entry": {
-    "score": 57,
+    "score": 52,
     "because": [
      "its profile says of its difficulty: intermediate",
-     "its music can be as slow as 80 beats a minute",
      "a lesson was found",
      "its steps are on record with counts",
      "its page holds everything on the starting line"
@@ -54314,8 +53704,8 @@
      ]
     },
     {
-     "slug": "katrilli",
-     "name": "Katrilli",
+     "slug": "letkajenkka",
+     "name": "Letkajenkka",
      "score": 1.5,
      "ready": false,
      "why": [
@@ -54656,130 +54046,6 @@
      "relation": "sibling",
      "slug": null,
      "state": null
-    }
-   ]
-  },
-  "hutsulka": {
-   "entry": {
-    "score": 17,
-    "because": [
-     "its profile says of its difficulty: intermediate",
-     "its music can be as slow as 110 beats a minute"
-    ],
-    "measure": "a first rule of thumb; not tested with learners"
-   },
-   "near": [
-    {
-     "slug": "kozachok",
-     "name": "Kozachok",
-     "score": 5.8,
-     "ready": false,
-     "why": [
-      "one influenced the other",
-      "one is a variant of the other",
-      "same country",
-      "same family of dances",
-      "same meter"
-     ]
-    },
-    {
-     "slug": "kolomyika-ukraine",
-     "name": "Kolomyika",
-     "score": 5.43,
-     "ready": false,
-     "why": [
-      "one is a variant of the other",
-      "same country",
-      "same family of dances",
-      "same meter",
-      "tempos that overlap",
-      "shared instruments: accordion, sopilka, violin"
-     ]
-    },
-    {
-     "slug": "kolomyika",
-     "name": "Kolomyika",
-     "score": 5.13,
-     "ready": false,
-     "why": [
-      "siblings: they grew from one root",
-      "same country",
-      "same family of dances",
-      "same meter",
-      "shared instruments: accordion, sopilka, violin"
-     ]
-    },
-    {
-     "slug": "arkan",
-     "name": "Arkan",
-     "score": 4.8,
-     "ready": false,
-     "why": [
-      "siblings: they grew from one root",
-      "same country",
-      "same family of dances",
-      "same meter"
-     ]
-    },
-    {
-     "slug": "flamenco",
-     "name": "Flamenco",
-     "score": 2.8,
-     "ready": true,
-     "why": [
-      "listed as related on Hutsulka's page",
-      "same family of dances",
-      "tempos that overlap"
-     ]
-    },
-    {
-     "slug": "sevillanas",
-     "name": "Sevillanas",
-     "score": 2.5,
-     "ready": false,
-     "why": [
-      "listed as related on Hutsulka's page",
-      "same family of dances"
-     ]
-    },
-    {
-     "slug": "waltz",
-     "name": "Waltz",
-     "score": 2.3,
-     "ready": true,
-     "why": [
-      "listed as related on Hutsulka's page",
-      "tempos that overlap"
-     ]
-    },
-    {
-     "slug": "ballet",
-     "name": "Ballet",
-     "score": 2.0,
-     "ready": false,
-     "why": [
-      "listed as related on Hutsulka's page"
-     ]
-    }
-   ],
-   "named": [
-    {
-     "name": "Kolomyika",
-     "relation": "parent",
-     "slug": null,
-     "state": null
-    },
-    {
-     "name": "Kozachok",
-     "relation": "influence",
-     "slug": "kozachok",
-     "state": "building"
-    },
-    {
-     "name": "Arkan",
-     "relation": "sibling",
-     "slug": "arkan",
-     "state": "building"
     }
    ]
   },
@@ -55250,11 +54516,10 @@
   },
   "international-folk-dance": {
    "entry": {
-    "score": 40,
+    "score": 35,
     "because": [
      "its profile says of its difficulty: beginner",
-     "no partner is needed",
-     "its music can be as slow as 60 beats a minute"
+     "no partner is needed"
     ],
     "measure": "a first rule of thumb; not tested with learners"
    },
@@ -55294,17 +54559,6 @@
      ]
     },
     {
-     "slug": "syrtos",
-     "name": "Syrtos",
-     "score": 2.8,
-     "ready": false,
-     "why": [
-      "listed as related on international folk dance's page",
-      "same family of dances",
-      "tempos that overlap"
-     ]
-    },
-    {
      "slug": "kolo",
      "name": "Kolo",
      "score": 2.5,
@@ -55325,19 +54579,29 @@
      ]
     },
     {
-     "slug": "jazz-dance",
-     "name": "Jazz dance",
-     "score": 1.8,
-     "ready": true,
+     "slug": "syrtos",
+     "name": "Syrtos",
+     "score": 2.5,
+     "ready": false,
      "why": [
-      "same country",
-      "same family of dances",
-      "tempos that overlap"
+      "listed as related on international folk dance's page",
+      "same family of dances"
      ]
     },
     {
      "slug": "line-dance",
      "name": "Line dance",
+     "score": 1.8,
+     "ready": true,
+     "why": [
+      "same country",
+      "same family of dances",
+      "both danced in a group"
+     ]
+    },
+    {
+     "slug": "clogging",
+     "name": "Clogging",
      "score": 1.8,
      "ready": true,
      "why": [
@@ -56492,10 +55756,9 @@
   },
   "j-setting": {
    "entry": {
-    "score": 5,
+    "score": 0,
     "because": [
-     "its profile says of its difficulty: advanced",
-     "its music can be as slow as 100 beats a minute"
+     "its profile says of its difficulty: advanced"
     ],
     "measure": "a first rule of thumb; not tested with learners"
    },
@@ -57852,10 +57115,9 @@
   },
   "jazz-dance": {
    "entry": {
-    "score": 90,
+    "score": 85,
     "because": [
      "its profile says of its difficulty: beginner to advanced depending on style",
-     "its music can be as slow as 100 beats a minute",
      "a lesson was found",
      "three lessons or more were found",
      "a lesson is made for beginners",
@@ -57885,17 +57147,6 @@
       "they share music",
       "same country",
       "both danced in a pair"
-     ]
-    },
-    {
-     "slug": "hitch-hike",
-     "name": "Hitch hike",
-     "score": 4.3,
-     "ready": false,
-     "why": [
-      "one influenced the other",
-      "same country",
-      "tempos that overlap"
      ]
     },
     {
@@ -57947,6 +57198,16 @@
      "ready": false,
      "why": [
       "they share music",
+      "same country"
+     ]
+    },
+    {
+     "slug": "hitch-hike",
+     "name": "Hitch hike",
+     "score": 4.0,
+     "ready": false,
+     "why": [
+      "one influenced the other",
       "same country"
      ]
     }
@@ -58174,18 +57435,6 @@
      ]
     },
     {
-     "slug": "katrilli",
-     "name": "Katrilli",
-     "score": 2.13,
-     "ready": false,
-     "why": [
-      "same country",
-      "same family of dances",
-      "shared instruments: accordion, fiddle",
-      "both danced in a pair"
-     ]
-    },
-    {
      "slug": "gay-gordons",
      "name": "Gay Gordons",
      "score": 2.1,
@@ -58208,6 +57457,18 @@
       "same family of dances",
       "same meter",
       "shared instruments: accordion, fiddle",
+      "both danced in a pair"
+     ]
+    },
+    {
+     "slug": "strathspey-scotland",
+     "name": "Strathspey",
+     "score": 1.73,
+     "ready": false,
+     "why": [
+      "same region",
+      "same family of dances",
+      "shared instruments: accordion, fiddle, guitar",
       "both danced in a pair"
      ]
     }
@@ -59217,17 +58478,6 @@
     {
      "slug": "fancy-shawl-dance",
      "name": "Fancy Shawl Dance",
-     "score": 1.8,
-     "ready": false,
-     "why": [
-      "same country",
-      "same meter",
-      "shared instruments: drum"
-     ]
-    },
-    {
-     "slug": "sneak-up-dance",
-     "name": "Sneak-Up Dance",
      "score": 1.8,
      "ready": false,
      "why": [
@@ -60554,18 +59804,6 @@
       "same meter",
       "shared instruments: drum machine"
      ]
-    },
-    {
-     "slug": "pogo",
-     "name": "Pogo",
-     "score": 1.6,
-     "ready": false,
-     "why": [
-      "same region",
-      "same family of dances",
-      "same meter",
-      "tempos that overlap"
-     ]
     }
    ],
    "named": [
@@ -61529,11 +60767,10 @@
   },
   "kalbelia-india": {
    "entry": {
-    "score": 75,
+    "score": 70,
     "because": [
      "its profile says of its difficulty: advanced",
      "no partner is needed",
-     "its music can be as slow as 80 beats a minute",
      "a lesson was found",
      "three lessons or more were found",
      "a lesson is made for beginners",
@@ -61557,13 +60794,12 @@
     {
      "slug": "lezim",
      "name": "Lezim",
-     "score": 2.1,
+     "score": 1.8,
      "ready": true,
      "why": [
       "same country",
       "same family of dances",
-      "same meter",
-      "tempos that overlap"
+      "same meter"
      ]
     },
     {
@@ -61803,76 +61039,6 @@
      "state": "building"
     }
    ]
-  },
-  "kalela": {
-   "entry": {
-    "score": 35,
-    "because": [
-     "its profile says of its difficulty: beginner",
-     "no partner is needed"
-    ],
-    "measure": "a first rule of thumb; not tested with learners"
-   },
-   "near": [
-    {
-     "slug": "malipenga-malawi",
-     "name": "Malipenga",
-     "score": 3.6,
-     "ready": false,
-     "why": [
-      "siblings: they grew from one root",
-      "same meter",
-      "both danced in a group"
-     ]
-    },
-    {
-     "slug": "malipenga",
-     "name": "Malipenga",
-     "score": 3.3,
-     "ready": false,
-     "why": [
-      "siblings: they grew from one root",
-      "same meter"
-     ]
-    },
-    {
-     "slug": "beni-ngoma",
-     "name": "Beni Ngoma",
-     "score": 3.0,
-     "ready": false,
-     "why": [
-      "one is a variant of the other"
-     ]
-    },
-    {
-     "slug": "semba",
-     "name": "Semba",
-     "score": 2.0,
-     "ready": false,
-     "why": [
-      "listed as related on Kalela's page"
-     ]
-    },
-    {
-     "slug": "gumboot",
-     "name": "Gumboot",
-     "score": 2.0,
-     "ready": false,
-     "why": [
-      "listed as related on Kalela's page"
-     ]
-    },
-    {
-     "slug": "kizomba",
-     "name": "Kizomba",
-     "score": 2.0,
-     "ready": false,
-     "why": [
-      "listed as related on Kalela's page"
-     ]
-    }
-   ],
-   "named": []
   },
   "kalikapatadi": {
    "entry": null,
@@ -62236,35 +61402,12 @@
     {
      "slug": "suleiman-aga",
      "name": "Suleiman Aga",
-     "score": 2.1,
+     "score": 1.8,
      "ready": false,
      "why": [
       "same country",
       "same family of dances",
-      "same meter",
-      "tempos that overlap"
-     ]
-    },
-    {
-     "slug": "halay",
-     "name": "Halay",
-     "score": 1.8,
-     "ready": true,
-     "why": [
-      "same country",
-      "same family of dances",
-      "tempos that overlap"
-     ]
-    },
-    {
-     "slug": "zeybek",
-     "name": "Zeybek",
-     "score": 1.8,
-     "ready": true,
-     "why": [
-      "same country",
-      "same family of dances",
-      "tempos that overlap"
+      "same meter"
      ]
     },
     {
@@ -62276,6 +61419,26 @@
       "same country",
       "same family of dances",
       "same meter"
+     ]
+    },
+    {
+     "slug": "halay",
+     "name": "Halay",
+     "score": 1.5,
+     "ready": true,
+     "why": [
+      "same country",
+      "same family of dances"
+     ]
+    },
+    {
+     "slug": "zeybek",
+     "name": "Zeybek",
+     "score": 1.5,
+     "ready": true,
+     "why": [
+      "same country",
+      "same family of dances"
      ]
     },
     {
@@ -62794,11 +61957,10 @@
   },
   "kara-jorgo-kyrgyzstan": {
    "entry": {
-    "score": 27,
+    "score": 22,
     "because": [
      "its profile says of its difficulty: intermediate",
-     "no partner is needed",
-     "its music can be as slow as 90 beats a minute"
+     "no partner is needed"
     ],
     "measure": "a first rule of thumb; not tested with learners"
    },
@@ -64131,127 +63293,6 @@
      "relation": "influence",
      "slug": "mudiyettu-india",
      "state": "story_ready_teaching_withheld"
-    }
-   ]
-  },
-  "katrilli": {
-   "entry": {
-    "score": 17,
-    "because": [
-     "its profile says of its difficulty: intermediate",
-     "its music can be as slow as 110 beats a minute"
-    ],
-    "measure": "a first rule of thumb; not tested with learners"
-   },
-   "near": [
-    {
-     "slug": "les-lanciers",
-     "name": "Les Lanciers",
-     "score": 3.0,
-     "ready": false,
-     "why": [
-      "listed as related on Katrilli's page",
-      "same region",
-      "same family of dances"
-     ]
-    },
-    {
-     "slug": "jenkka",
-     "name": "Jenkka",
-     "score": 2.13,
-     "ready": false,
-     "why": [
-      "same country",
-      "same family of dances",
-      "shared instruments: accordion, fiddle",
-      "both danced in a pair"
-     ]
-    },
-    {
-     "slug": "gay-gordons",
-     "name": "Gay Gordons",
-     "score": 1.8,
-     "ready": true,
-     "why": [
-      "same region",
-      "same family of dances",
-      "shared instruments: accordion, fiddle",
-      "both danced in a pair"
-     ]
-    },
-    {
-     "slug": "dashing-white-sergeant",
-     "name": "Dashing White Sergeant",
-     "score": 1.63,
-     "ready": false,
-     "why": [
-      "same region",
-      "same family of dances",
-      "shared instruments: accordion, fiddle",
-      "both danced in a pair"
-     ]
-    },
-    {
-     "slug": "chapelloise",
-     "name": "Chapelloise",
-     "score": 1.63,
-     "ready": false,
-     "why": [
-      "same region",
-      "same family of dances",
-      "shared instruments: accordion, fiddle",
-      "both danced in a pair"
-     ]
-    },
-    {
-     "slug": "estonian-folk-dance",
-     "name": "Estonian folk dance",
-     "score": 1.63,
-     "ready": false,
-     "why": [
-      "same region",
-      "same family of dances",
-      "shared instruments: accordion, fiddle",
-      "both danced in a pair"
-     ]
-    },
-    {
-     "slug": "reel-of-the-51st-highlanders",
-     "name": "Reel of the 51st Highlanders",
-     "score": 1.63,
-     "ready": false,
-     "why": [
-      "same region",
-      "same family of dances",
-      "shared instruments: accordion, fiddle",
-      "both danced in a pair"
-     ]
-    },
-    {
-     "slug": "scottish-country-dance",
-     "name": "Scottish country dance",
-     "score": 1.63,
-     "ready": false,
-     "why": [
-      "same region",
-      "same family of dances",
-      "shared instruments: accordion, fiddle",
-      "both danced in a pair"
-     ]
-    }
-   ],
-   "named": [
-    {
-     "name": "Purpuri",
-     "relation": "sibling",
-     "slug": "purpuri",
-     "state": "not_published"
-    },
-    {
-     "name": "Polkka",
-     "relation": "shares_music",
-     "slug": null,
-     "state": null
     }
    ]
   },
@@ -66469,10 +65510,9 @@
   },
   "kizomba": {
    "entry": {
-    "score": 57,
+    "score": 52,
     "because": [
      "its profile says of its difficulty: intermediate",
-     "its music can be as slow as 85 beats a minute",
      "a lesson was found",
      "a lesson is made for beginners",
      "its steps are on record with counts"
@@ -66554,12 +65594,11 @@
     {
      "slug": "coladeira",
      "name": "Coladeira",
-     "score": 2.8,
+     "score": 2.5,
      "ready": false,
      "why": [
       "listed as related on its page",
-      "same family of dances",
-      "tempos that overlap"
+      "same family of dances"
      ]
     }
    ],
@@ -67410,13 +66449,12 @@
     {
      "slug": "hora-dance",
      "name": "Hora (dance)",
-     "score": 5.6,
+     "score": 5.3,
      "ready": true,
      "why": [
       "siblings: they grew from one root",
       "same region",
       "same family of dances",
-      "tempos that overlap",
       "both danced in a group"
      ]
     },
@@ -67433,19 +66471,6 @@
      ]
     },
     {
-     "slug": "hora-romania",
-     "name": "Hora",
-     "score": 4.55,
-     "ready": true,
-     "why": [
-      "siblings: they grew from one root",
-      "same region",
-      "same family of dances",
-      "tempos that overlap",
-      "shared instruments: accordion, saxophone, violin"
-     ]
-    },
-    {
      "slug": "horo-bulgaria",
      "name": "Horo",
      "score": 4.3,
@@ -67458,15 +66483,26 @@
      ]
     },
     {
-     "slug": "kolomyika-ukraine",
-     "name": "Kolomyika",
-     "score": 4.3,
-     "ready": false,
+     "slug": "hora-romania",
+     "name": "Hora",
+     "score": 4.25,
+     "ready": true,
      "why": [
       "siblings: they grew from one root",
       "same region",
       "same family of dances",
-      "tempos that overlap"
+      "shared instruments: accordion, saxophone, violin"
+     ]
+    },
+    {
+     "slug": "kolomyika-ukraine",
+     "name": "Kolomyika",
+     "score": 4.0,
+     "ready": false,
+     "why": [
+      "siblings: they grew from one root",
+      "same region",
+      "same family of dances"
      ]
     },
     {
@@ -67773,20 +66809,6 @@
    },
    "near": [
     {
-     "slug": "hutsulka",
-     "name": "Hutsulka",
-     "score": 5.43,
-     "ready": false,
-     "why": [
-      "one is a variant of the other",
-      "same country",
-      "same family of dances",
-      "same meter",
-      "tempos that overlap",
-      "shared instruments: accordion, sopilka, violin"
-     ]
-    },
-    {
      "slug": "arkan",
      "name": "Arkan",
      "score": 4.8,
@@ -67813,13 +66835,12 @@
     {
      "slug": "kolo-dance",
      "name": "Kolo (dance)",
-     "score": 4.3,
+     "score": 4.0,
      "ready": true,
      "why": [
       "siblings: they grew from one root",
       "same region",
-      "same family of dances",
-      "tempos that overlap"
+      "same family of dances"
      ]
     },
     {
@@ -67867,6 +66888,18 @@
       "same meter",
       "shared instruments: accordion, bandura, violin"
      ]
+    },
+    {
+     "slug": "hopak",
+     "name": "Hopak",
+     "score": 2.23,
+     "ready": false,
+     "why": [
+      "same country",
+      "same family of dances",
+      "same meter",
+      "shared instruments: bandura, sopilka, violin"
+     ]
     }
    ],
    "named": [
@@ -67874,7 +66907,7 @@
      "name": "Hutsulka",
      "relation": "variant",
      "slug": "hutsulka",
-     "state": "building"
+     "state": "not_published"
     },
     {
      "name": "Kozachok",
@@ -67908,25 +66941,13 @@
    },
    "near": [
     {
-     "slug": "hutsulka",
-     "name": "Hutsulka",
-     "score": 5.13,
-     "ready": false,
-     "why": [
-      "siblings: they grew from one root",
-      "same country",
-      "same family of dances",
-      "same meter",
-      "shared instruments: accordion, sopilka, violin"
-     ]
-    },
-    {
      "slug": "kozachok",
      "name": "Kozachok",
-     "score": 4.8,
+     "score": 5.8,
      "ready": false,
      "why": [
       "siblings: they grew from one root",
+      "one is a variant of the other",
       "same country",
       "same family of dances",
       "same meter"
@@ -68001,6 +67022,17 @@
       "same meter",
       "shared instruments: bandura, sopilka, violin"
      ]
+    },
+    {
+     "slug": "arkan-dance",
+     "name": "Arkan",
+     "score": 1.8,
+     "ready": false,
+     "why": [
+      "same country",
+      "same family of dances",
+      "same meter"
+     ]
     }
    ],
    "named": [
@@ -68008,7 +67040,7 @@
      "name": "Hutsulka",
      "relation": "sibling",
      "slug": "hutsulka",
-     "state": "building"
+     "state": "not_published"
     },
     {
      "name": "Kozachok",
@@ -68635,12 +67667,12 @@
      ]
     },
     {
-     "slug": "hutsulka",
-     "name": "Hutsulka",
+     "slug": "kolomyika",
+     "name": "Kolomyika",
      "score": 5.8,
      "ready": false,
      "why": [
-      "one influenced the other",
+      "siblings: they grew from one root",
       "one is a variant of the other",
       "same country",
       "same family of dances",
@@ -68654,18 +67686,6 @@
      "ready": false,
      "why": [
       "one is a variant of the other",
-      "same country",
-      "same family of dances",
-      "same meter"
-     ]
-    },
-    {
-     "slug": "kolomyika",
-     "name": "Kolomyika",
-     "score": 4.8,
-     "ready": false,
-     "why": [
-      "siblings: they grew from one root",
       "same country",
       "same family of dances",
       "same meter"
@@ -68713,6 +67733,16 @@
       "listed as related on Kozachok's page",
       "same family of dances"
      ]
+    },
+    {
+     "slug": "ballet",
+     "name": "Ballet",
+     "score": 2.3,
+     "ready": false,
+     "why": [
+      "listed as related on Kozachok's page",
+      "both danced in a pair"
+     ]
     }
    ],
    "named": [
@@ -68725,7 +67755,7 @@
     {
      "name": "Kolomyika",
      "relation": "variant",
-     "slug": "hutsulka",
+     "slug": "kolomyika",
      "state": "building"
     }
    ]
@@ -69085,20 +68115,6 @@
      ]
     },
     {
-     "slug": "popping",
-     "name": "Popping",
-     "score": 4.6,
-     "ready": false,
-     "why": [
-      "listed as related on Krumping's page",
-      "same country",
-      "same family of dances",
-      "same meter",
-      "tempos that overlap",
-      "shared instruments: drum machine, synthesizer"
-     ]
-    },
-    {
      "slug": "vogueing",
      "name": "Vogueing",
      "score": 4.47,
@@ -69118,6 +68134,19 @@
      "ready": false,
      "why": [
       "listed as related on its page",
+      "same country",
+      "same family of dances",
+      "same meter",
+      "shared instruments: drum machine, synthesizer"
+     ]
+    },
+    {
+     "slug": "popping",
+     "name": "Popping",
+     "score": 4.3,
+     "ready": false,
+     "why": [
+      "listed as related on Krumping's page",
       "same country",
       "same family of dances",
       "same meter",
@@ -69731,11 +68760,10 @@
   },
   "kullawada": {
    "entry": {
-    "score": 67,
+    "score": 62,
     "because": [
      "its profile says of its difficulty: intermediate",
      "no partner is needed",
-     "its music can be as slow as 90 beats a minute",
      "a lesson was found",
      "its steps are on record with counts",
      "its page holds everything on the starting line"
@@ -70960,16 +69988,6 @@
      ]
     },
     {
-     "slug": "zwiefacher",
-     "name": "Zwiefacher",
-     "score": 2.3,
-     "ready": false,
-     "why": [
-      "listed as related on Landler's page",
-      "tempos that overlap"
-     ]
-    },
-    {
      "slug": "allemande-germany",
      "name": "Allemande",
      "score": 2.0,
@@ -70985,6 +70003,15 @@
      "ready": false,
      "why": [
       "listed as related on its page"
+     ]
+    },
+    {
+     "slug": "zwiefacher",
+     "name": "Zwiefacher",
+     "score": 2.0,
+     "ready": false,
+     "why": [
+      "listed as related on Landler's page"
      ]
     }
    ],
@@ -71142,11 +70169,10 @@
   },
   "lakalaka": {
    "entry": {
-    "score": 27,
+    "score": 22,
     "because": [
      "its profile says of its difficulty: intermediate",
-     "no partner is needed",
-     "its music can be as slow as 80 beats a minute"
+     "no partner is needed"
     ],
     "measure": "a first rule of thumb; not tested with learners"
    },
@@ -71424,10 +70450,9 @@
   },
   "lambada-brazil": {
    "entry": {
-    "score": 47,
+    "score": 42,
     "because": [
      "its profile says of its difficulty: intermediate",
-     "its music can be as slow as 100 beats a minute",
      "a lesson was found",
      "its steps are on record with counts"
     ],
@@ -71526,10 +70551,9 @@
   },
   "lambada": {
    "entry": {
-    "score": 57,
+    "score": 52,
     "because": [
      "its profile says of its difficulty: intermediate",
-     "its music can be as slow as 110 beats a minute",
      "a lesson was found",
      "its steps are on record with counts",
      "its page holds everything on the starting line"
@@ -71571,19 +70595,6 @@
      ]
     },
     {
-     "slug": "bachata-dance",
-     "name": "Bachata (dance)",
-     "score": 1.65,
-     "ready": true,
-     "why": [
-      "same family of dances",
-      "same meter",
-      "tempos that overlap",
-      "shared instruments: bass guitar, electric guitar",
-      "both danced in a pair"
-     ]
-    },
-    {
      "slug": "forro",
      "name": "Forro",
      "score": 1.6,
@@ -71592,17 +70603,6 @@
       "same country",
       "same meter",
       "both danced in a pair"
-     ]
-    },
-    {
-     "slug": "maculele-dance",
-     "name": "Maculelê (dance)",
-     "score": 1.6,
-     "ready": false,
-     "why": [
-      "same country",
-      "same meter",
-      "tempos that overlap"
      ]
     },
     {
@@ -71812,12 +70812,11 @@
     {
      "slug": "zwiefacher",
      "name": "Zwiefacher",
-     "score": 2.8,
+     "score": 2.5,
      "ready": false,
      "why": [
       "listed as related on Landler's page",
-      "same family of dances",
-      "tempos that overlap"
+      "same family of dances"
      ]
     }
    ],
@@ -72417,11 +71416,10 @@
   },
   "lean-wit-it-rock-wit-it": {
    "entry": {
-    "score": 55,
+    "score": 50,
     "because": [
      "its profile says of its difficulty: beginner",
      "no partner is needed",
-     "its music can be as slow as 80 beats a minute",
      "its steps are on record with counts"
     ],
     "measure": "a first rule of thumb; not tested with learners"
@@ -72511,15 +71509,14 @@
      ]
     },
     {
-     "slug": "shmoney-dance",
-     "name": "Shmoney dance",
+     "slug": "the-frug",
+     "name": "The Frug",
      "score": 1.8,
      "ready": false,
      "why": [
-      "same region",
+      "same country",
       "same family of dances",
-      "same meter",
-      "shared instruments: drum machine, synthesizer"
+      "same meter"
      ]
     }
    ],
@@ -72894,17 +71891,6 @@
       "Les Lanciers grew out of it",
       "same family of dances",
       "shared instruments: piano"
-     ]
-    },
-    {
-     "slug": "katrilli",
-     "name": "Katrilli",
-     "score": 3.0,
-     "ready": false,
-     "why": [
-      "listed as related on its page",
-      "same region",
-      "same family of dances"
      ]
     },
     {
@@ -73575,18 +72561,6 @@
    },
    "near": [
     {
-     "slug": "kalbelia-india",
-     "name": "Kalbelia",
-     "score": 2.1,
-     "ready": true,
-     "why": [
-      "same country",
-      "same family of dances",
-      "same meter",
-      "tempos that overlap"
-     ]
-    },
-    {
      "slug": "marfa",
      "name": "Marfa",
      "score": 2.1,
@@ -73607,6 +72581,17 @@
       "same country",
       "same family of dances",
       "both danced in a group"
+     ]
+    },
+    {
+     "slug": "kalbelia-india",
+     "name": "Kalbelia",
+     "score": 1.8,
+     "ready": true,
+     "why": [
+      "same country",
+      "same family of dances",
+      "same meter"
      ]
     },
     {
@@ -74960,11 +73945,10 @@
   },
   "locking": {
    "entry": {
-    "score": 77,
+    "score": 72,
     "because": [
      "its profile says of its difficulty: intermediate",
      "no partner is needed",
-     "its music can be as slow as 100 beats a minute",
      "a lesson was found",
      "three lessons or more were found",
      "a lesson is made for beginners",
@@ -74989,14 +73973,13 @@
     {
      "slug": "popping",
      "name": "Popping",
-     "score": 6.1,
+     "score": 5.8,
      "ready": false,
      "why": [
       "siblings: they grew from one root",
       "same country",
       "same family of dances",
-      "same meter",
-      "tempos that overlap"
+      "same meter"
      ]
     },
     {
@@ -75060,16 +74043,15 @@
      ]
     },
     {
-     "slug": "tutting-dance",
-     "name": "Tutting (dance)",
-     "score": 4.1,
+     "slug": "jerkin",
+     "name": "Jerkin'",
+     "score": 3.8,
      "ready": false,
      "why": [
-      "listed as related on its page",
+      "listed as related on Locking's page",
       "same country",
       "same family of dances",
-      "same meter",
-      "tempos that overlap"
+      "both danced alone"
      ]
     }
    ],
@@ -75378,17 +74360,6 @@
      "ready": false,
      "why": [
       "listed as related on Los Voladores's page"
-     ]
-    },
-    {
-     "slug": "danza-de-la-pluma",
-     "name": "Danza de la Pluma",
-     "score": 1.97,
-     "ready": false,
-     "why": [
-      "same country",
-      "same meter",
-      "shared instruments: drum, flute"
      ]
     }
    ],
@@ -75823,25 +74794,13 @@
   },
   "lurish-dances": {
    "entry": {
-    "score": 17,
+    "score": 12,
     "because": [
-     "its profile says of its difficulty: intermediate",
-     "its music can be as slow as 70 beats a minute"
+     "its profile says of its difficulty: intermediate"
     ],
     "measure": "a first rule of thumb; not tested with learners"
    },
    "near": [
-    {
-     "slug": "tovlama",
-     "name": "Tovlama",
-     "score": 1.8,
-     "ready": false,
-     "why": [
-      "same country",
-      "same family of dances",
-      "tempos that overlap"
-     ]
-    },
     {
      "slug": "bandari-dance",
      "name": "Bandari dance",
@@ -75855,6 +74814,16 @@
     {
      "slug": "choobazi",
      "name": "Choobazi",
+     "score": 1.5,
+     "ready": false,
+     "why": [
+      "same country",
+      "same family of dances"
+     ]
+    },
+    {
+     "slug": "tovlama",
+     "name": "Tovlama",
      "score": 1.5,
      "ready": false,
      "why": [
@@ -76376,10 +75345,9 @@
   },
   "maculele-dance": {
    "entry": {
-    "score": 47,
+    "score": 42,
     "because": [
      "its profile says of its difficulty: intermediate",
-     "its music can be as slow as 100 beats a minute",
      "a lesson was found",
      "its steps are on record with counts"
     ],
@@ -76405,28 +75373,6 @@
      "why": [
       "one influenced the other",
       "same country"
-     ]
-    },
-    {
-     "slug": "lambada",
-     "name": "Lambada",
-     "score": 1.6,
-     "ready": true,
-     "why": [
-      "same country",
-      "same meter",
-      "tempos that overlap"
-     ]
-    },
-    {
-     "slug": "samba-funk",
-     "name": "Samba funk",
-     "score": 1.6,
-     "ready": false,
-     "why": [
-      "same country",
-      "same meter",
-      "tempos that overlap"
      ]
     }
    ],
@@ -77422,17 +76368,6 @@
    "entry": null,
    "near": [
     {
-     "slug": "joget",
-     "name": "Joget",
-     "score": 1.8,
-     "ready": false,
-     "why": [
-      "same country",
-      "same family of dances",
-      "tempos that overlap"
-     ]
-    },
-    {
      "slug": "dikir-barat",
      "name": "Dikir barat",
      "score": 1.5,
@@ -77485,6 +76420,16 @@
     {
      "slug": "cinta-sayang",
      "name": "Cinta Sayang",
+     "score": 1.5,
+     "ready": false,
+     "why": [
+      "same country",
+      "same family of dances"
+     ]
+    },
+    {
+     "slug": "joget",
+     "name": "Joget",
      "score": 1.5,
      "ready": false,
      "why": [
@@ -77553,17 +76498,6 @@
      ]
     },
     {
-     "slug": "kalela",
-     "name": "Kalela",
-     "score": 3.6,
-     "ready": false,
-     "why": [
-      "siblings: they grew from one root",
-      "same meter",
-      "both danced in a group"
-     ]
-    },
-    {
      "slug": "mwinoghe",
      "name": "Mwinoghe",
      "score": 2.1,
@@ -77624,6 +76558,18 @@
       "same meter",
       "both danced in a group"
      ]
+    },
+    {
+     "slug": "giddha",
+     "name": "Giddha",
+     "score": 1.6,
+     "ready": true,
+     "why": [
+      "same region",
+      "same family of dances",
+      "same meter",
+      "both danced in a group"
+     ]
     }
    ],
    "named": [
@@ -77643,7 +76589,7 @@
      "name": "Kalela",
      "relation": "sibling",
      "slug": "kalela",
-     "state": "building"
+     "state": "not_published"
     }
    ]
   },
@@ -77688,16 +76634,6 @@
      "why": [
       "one is a variant of the other",
       "same country",
-      "same meter"
-     ]
-    },
-    {
-     "slug": "kalela",
-     "name": "Kalela",
-     "score": 3.3,
-     "ready": false,
-     "why": [
-      "siblings: they grew from one root",
       "same meter"
      ]
     },
@@ -77752,7 +76688,7 @@
      "name": "Kalela",
      "relation": "sibling",
      "slug": "kalela",
-     "state": "building"
+     "state": "not_published"
     },
     {
      "name": "Mganda",
@@ -78458,11 +77394,10 @@
   },
   "mangambeu": {
    "entry": {
-    "score": 42,
+    "score": 37,
     "because": [
      "its profile says of its difficulty: intermediate",
      "no partner is needed",
-     "its music can be as slow as 110 beats a minute",
      "its steps are on record with counts"
     ],
     "measure": "a first rule of thumb; not tested with learners"
@@ -79493,11 +78428,10 @@
   },
   "maskarada-of-soule": {
    "entry": {
-    "score": 15,
+    "score": 10,
     "because": [
      "its profile says of its difficulty: advanced",
-     "no partner is needed",
-     "its music can be as slow as 110 beats a minute"
+     "no partner is needed"
     ],
     "measure": "a first rule of thumb; not tested with learners"
    },
@@ -79522,17 +78456,6 @@
       "same country",
       "same family of dances",
       "same meter"
-     ]
-    },
-    {
-     "slug": "rigaudon-france",
-     "name": "Rigaudon",
-     "score": 1.8,
-     "ready": false,
-     "why": [
-      "same country",
-      "same family of dances",
-      "tempos that overlap"
      ]
     },
     {
@@ -79578,6 +78501,16 @@
     {
      "slug": "branle-france",
      "name": "Branle",
+     "score": 1.5,
+     "ready": false,
+     "why": [
+      "same country",
+      "same family of dances"
+     ]
+    },
+    {
+     "slug": "chapelloise",
+     "name": "Chapelloise",
      "score": 1.5,
      "ready": false,
      "why": [
@@ -80101,11 +79034,10 @@
   },
   "maypole-dance": {
    "entry": {
-    "score": 80,
+    "score": 75,
     "because": [
      "its profile says of its difficulty: beginner",
      "no partner is needed",
-     "its music can be as slow as 100 beats a minute",
      "a lesson was found",
      "its steps are on record with counts",
      "its page holds everything on the starting line"
@@ -80159,21 +79091,20 @@
      ]
     },
     {
-     "slug": "molly-dance",
-     "name": "Molly dance",
-     "score": 2.13,
+     "slug": "goathland-plough-stots",
+     "name": "Goathland Plough Stots",
+     "score": 2.0,
      "ready": false,
      "why": [
       "same country",
       "same family of dances",
-      "tempos that overlap",
       "shared instruments: accordion, fiddle"
      ]
     },
     {
-     "slug": "goathland-plough-stots",
-     "name": "Goathland Plough Stots",
-     "score": 2.0,
+     "slug": "molly-dance",
+     "name": "Molly dance",
+     "score": 1.83,
      "ready": false,
      "why": [
       "same country",
@@ -80811,18 +79742,6 @@
      ]
     },
     {
-     "slug": "amaggunju",
-     "name": "Amaggunju",
-     "score": 1.8,
-     "ready": false,
-     "why": [
-      "same region",
-      "same family of dances",
-      "same meter",
-      "shared instruments: drum"
-     ]
-    },
-    {
      "slug": "beni-ngoma-tanzania",
      "name": "Beni ngoma",
      "score": 1.8,
@@ -80855,6 +79774,18 @@
       "same meter",
       "shared instruments: drum"
      ]
+    },
+    {
+     "slug": "zaouli-cote-divoire",
+     "name": "Zaouli",
+     "score": 1.63,
+     "ready": false,
+     "why": [
+      "same region",
+      "same family of dances",
+      "same meter",
+      "shared instruments: drum"
+     ]
     }
    ],
    "named": [
@@ -80874,10 +79805,9 @@
   },
   "meetuupaki-tonga": {
    "entry": {
-    "score": 17,
+    "score": 12,
     "because": [
-     "its profile says of its difficulty: intermediate",
-     "its music can be as slow as 60 beats a minute"
+     "its profile says of its difficulty: intermediate"
     ],
     "measure": "a first rule of thumb; not tested with learners"
    },
@@ -81297,17 +80227,6 @@
      ]
     },
     {
-     "slug": "sneak-up-dance",
-     "name": "Sneak-Up Dance",
-     "score": 2.3,
-     "ready": false,
-     "why": [
-      "same country",
-      "same meter",
-      "shared instruments: drum"
-     ]
-    },
-    {
      "slug": "charleston",
      "name": "Charleston",
      "score": 2.25,
@@ -81338,10 +80257,9 @@
   },
   "mento": {
    "entry": {
-    "score": 45,
+    "score": 40,
     "because": [
      "its profile says of its difficulty: beginner",
-     "its music can be as slow as 110 beats a minute",
      "its steps are on record with counts"
     ],
     "measure": "a first rule of thumb; not tested with learners"
@@ -81837,10 +80755,9 @@
   },
   "meringue-haiti": {
    "entry": {
-    "score": 57,
+    "score": 52,
     "because": [
      "its profile says of its difficulty: intermediate",
-     "its music can be as slow as 80 beats a minute",
      "a lesson was found",
      "a lesson is made for beginners",
      "its steps are on record with counts"
@@ -81930,14 +80847,14 @@
      ]
     },
     {
-     "slug": "bachata",
-     "name": "Bachata",
+     "slug": "contradanza",
+     "name": "Contradanza",
      "score": 1.6,
-     "ready": true,
+     "ready": false,
      "why": [
       "same region",
       "same family of dances",
-      "tempos that overlap",
+      "same meter",
       "both danced in a pair"
      ]
     }
@@ -83468,10 +82385,9 @@
   },
   "molly-dance": {
    "entry": {
-    "score": 30,
+    "score": 25,
     "because": [
-     "its profile says of its difficulty: beginner",
-     "its music can be as slow as 100 beats a minute"
+     "its profile says of its difficulty: beginner"
     ],
     "measure": "a first rule of thumb; not tested with learners"
    },
@@ -83511,22 +82427,21 @@
      ]
     },
     {
-     "slug": "maypole-dance",
-     "name": "Maypole dance",
-     "score": 2.13,
-     "ready": true,
-     "why": [
-      "same country",
-      "same family of dances",
-      "tempos that overlap",
-      "shared instruments: accordion, fiddle"
-     ]
-    },
-    {
      "slug": "goathland-plough-stots",
      "name": "Goathland Plough Stots",
      "score": 2.0,
      "ready": false,
+     "why": [
+      "same country",
+      "same family of dances",
+      "shared instruments: accordion, fiddle"
+     ]
+    },
+    {
+     "slug": "maypole-dance",
+     "name": "Maypole dance",
+     "score": 1.83,
+     "ready": true,
      "why": [
       "same country",
       "same family of dances",
@@ -83556,14 +82471,14 @@
      ]
     },
     {
-     "slug": "seann-triubhas",
-     "name": "Seann Triubhas",
-     "score": 1.8,
+     "slug": "english-country-dance",
+     "name": "English country dance",
+     "score": 1.79,
      "ready": false,
      "why": [
       "same country",
       "same family of dances",
-      "tempos that overlap"
+      "shared instruments: accordion, fiddle"
      ]
     }
    ],
@@ -83675,12 +82590,11 @@
     {
      "slug": "flamenco",
      "name": "Flamenco",
-     "score": 2.8,
+     "score": 2.5,
      "ready": true,
      "why": [
       "listed as related on Monferrina's page",
-      "same family of dances",
-      "tempos that overlap"
+      "same family of dances"
      ]
     },
     {
@@ -83696,11 +82610,10 @@
     {
      "slug": "waltz",
      "name": "Waltz",
-     "score": 2.3,
+     "score": 2.0,
      "ready": true,
      "why": [
-      "listed as related on Monferrina's page",
-      "tempos that overlap"
+      "listed as related on Monferrina's page"
      ]
     },
     {
@@ -84188,18 +83101,6 @@
       "same family of dances",
       "same meter"
      ]
-    },
-    {
-     "slug": "moshing",
-     "name": "moshing",
-     "score": 1.6,
-     "ready": true,
-     "why": [
-      "same family of dances",
-      "same meter",
-      "tempos that overlap",
-      "shared instruments: bass guitar, electric guitar, synthesizer"
-     ]
     }
    ],
    "named": [
@@ -84231,10 +83132,9 @@
   },
   "morenada": {
    "entry": {
-    "score": 47,
+    "score": 42,
     "because": [
      "its profile says of its difficulty: intermediate",
-     "its music can be as slow as 80 beats a minute",
      "a lesson was found",
      "its steps are on record with counts"
     ],
@@ -84614,10 +83514,9 @@
   },
   "morris-dance": {
    "entry": {
-    "score": 67,
+    "score": 62,
     "because": [
      "its profile says of its difficulty: intermediate",
-     "its music can be as slow as 110 beats a minute",
      "a lesson was found",
      "a lesson is made for beginners",
      "its steps are on record with counts",
@@ -84739,10 +83638,9 @@
   },
   "moshing": {
    "entry": {
-    "score": 57,
+    "score": 52,
     "because": [
      "its profile says of its difficulty: intermediate",
-     "its music can be as slow as 70 beats a minute",
      "a lesson was found",
      "its steps are on record with counts",
      "its page holds everything on the starting line"
@@ -84753,13 +83651,12 @@
     {
      "slug": "pogo",
      "name": "Pogo",
-     "score": 5.5,
+     "score": 5.2,
      "ready": false,
      "why": [
       "moshing grew out of it",
       "same family of dances",
       "same meter",
-      "tempos that overlap",
       "shared instruments: drum, electric guitar"
      ]
     },
@@ -84778,28 +83675,14 @@
     {
      "slug": "pony",
      "name": "Pony",
-     "score": 3.0,
-     "ready": false,
-     "why": [
-      "same country",
-      "same family of dances",
-      "same meter",
-      "tempos that overlap",
-      "shared instruments: bass guitar, drum, electric guitar",
-      "both danced in a pair"
-     ]
-    },
-    {
-     "slug": "hitch-hike",
-     "name": "Hitch hike",
      "score": 2.7,
      "ready": false,
      "why": [
       "same country",
       "same family of dances",
       "same meter",
-      "tempos that overlap",
-      "shared instruments: bass guitar, drum, electric guitar"
+      "shared instruments: bass guitar, drum, electric guitar",
+      "both danced in a pair"
      ]
     },
     {
@@ -84816,32 +83699,6 @@
      ]
     },
     {
-     "slug": "pom-squad",
-     "name": "Pom Squad",
-     "score": 2.5,
-     "ready": false,
-     "why": [
-      "same country",
-      "same family of dances",
-      "same meter",
-      "tempos that overlap",
-      "shared instruments: drum, synthesizer"
-     ]
-    },
-    {
-     "slug": "locking",
-     "name": "Locking",
-     "score": 2.43,
-     "ready": false,
-     "why": [
-      "same country",
-      "same family of dances",
-      "same meter",
-      "tempos that overlap",
-      "shared instruments: drum, electric guitar"
-     ]
-    },
-    {
      "slug": "breaking-usa",
      "name": "Breaking (B-boying)",
      "score": 2.4,
@@ -84851,6 +83708,42 @@
       "same family of dances",
       "same meter",
       "shared instruments: bass guitar, drum, synthesizer"
+     ]
+    },
+    {
+     "slug": "batusi",
+     "name": "Batusi",
+     "score": 2.4,
+     "ready": false,
+     "why": [
+      "same country",
+      "same family of dances",
+      "same meter",
+      "shared instruments: bass guitar, drum, electric guitar"
+     ]
+    },
+    {
+     "slug": "hitch-hike",
+     "name": "Hitch hike",
+     "score": 2.4,
+     "ready": false,
+     "why": [
+      "same country",
+      "same family of dances",
+      "same meter",
+      "shared instruments: bass guitar, drum, electric guitar"
+     ]
+    },
+    {
+     "slug": "robot",
+     "name": "robot",
+     "score": 2.2,
+     "ready": true,
+     "why": [
+      "same country",
+      "same family of dances",
+      "shared instruments: bass guitar, synthesizer",
+      "both danced in a pair"
      ]
     }
    ],
@@ -85108,18 +84001,6 @@
      ]
     },
     {
-     "slug": "amaggunju",
-     "name": "Amaggunju",
-     "score": 1.8,
-     "ready": false,
-     "why": [
-      "same region",
-      "same family of dances",
-      "same meter",
-      "shared instruments: drum"
-     ]
-    },
-    {
      "slug": "matamuerte",
      "name": "Matamuerte",
      "score": 1.8,
@@ -85156,6 +84037,18 @@
     {
      "slug": "zaouli-cote-divoire",
      "name": "Zaouli",
+     "score": 1.63,
+     "ready": false,
+     "why": [
+      "same region",
+      "same family of dances",
+      "same meter",
+      "shared instruments: drum"
+     ]
+    },
+    {
+     "slug": "agwara-dance",
+     "name": "Agwara",
      "score": 1.63,
      "ready": false,
      "why": [
@@ -85713,17 +84606,6 @@
    },
    "near": [
     {
-     "slug": "danza-prima",
-     "name": "Danza Prima",
-     "score": 4.5,
-     "ready": false,
-     "why": [
-      "one is a variant of the other",
-      "same country",
-      "same family of dances"
-     ]
-    },
-    {
      "slug": "tarantella",
      "name": "Tarantella",
      "score": 4.3,
@@ -85799,6 +84681,16 @@
       "same country",
       "same family of dances"
      ]
+    },
+    {
+     "slug": "fandango",
+     "name": "Fandango",
+     "score": 1.5,
+     "ready": true,
+     "why": [
+      "same country",
+      "same family of dances"
+     ]
     }
    ],
    "named": [
@@ -85818,10 +84710,9 @@
   },
   "murga": {
    "entry": {
-    "score": 17,
+    "score": 12,
     "because": [
-     "its profile says of its difficulty: intermediate",
-     "its music can be as slow as 100 beats a minute"
+     "its profile says of its difficulty: intermediate"
     ],
     "measure": "a first rule of thumb; not tested with learners"
    },
@@ -87795,10 +86686,9 @@
   },
   "nisiotika": {
    "entry": {
-    "score": 30,
+    "score": 25,
     "because": [
-     "its profile says of its difficulty: beginner",
-     "its music can be as slow as 90 beats a minute"
+     "its profile says of its difficulty: beginner"
     ],
     "measure": "a first rule of thumb; not tested with learners"
    },
@@ -87818,13 +86708,12 @@
     {
      "slug": "syrtos",
      "name": "Syrtos",
-     "score": 5.09,
+     "score": 4.79,
      "ready": false,
      "why": [
       "one is a variant of the other",
       "same country",
       "same family of dances",
-      "tempos that overlap",
       "shared instruments: laouto, violin"
      ]
     },
@@ -87886,14 +86775,14 @@
      ]
     },
     {
-     "slug": "monodiplos",
-     "name": "Monodiplos",
-     "score": 1.8,
-     "ready": false,
+     "slug": "tsamiko",
+     "name": "Tsamiko",
+     "score": 1.75,
+     "ready": true,
      "why": [
       "same country",
       "same family of dances",
-      "tempos that overlap"
+      "shared instruments: laouto, violin"
      ]
     }
    ],
@@ -87950,11 +86839,10 @@
   },
   "noh": {
    "entry": {
-    "score": 30,
+    "score": 25,
     "because": [
      "its profile says of its difficulty: advanced",
      "no partner is needed",
-     "its music can be as slow as 30 beats a minute",
      "a lesson was found"
     ],
     "measure": "a first rule of thumb; not tested with learners"
@@ -89004,18 +87892,6 @@
    },
    "near": [
     {
-     "slug": "amaggunju",
-     "name": "Amaggunju",
-     "score": 2.13,
-     "ready": false,
-     "why": [
-      "same country",
-      "same family of dances",
-      "same meter",
-      "shared instruments: drum"
-     ]
-    },
-    {
      "slug": "agwara",
      "name": "Agwara",
      "score": 2.05,
@@ -89074,8 +87950,8 @@
      ]
     },
     {
-     "slug": "akogo",
-     "name": "Akogo",
+     "slug": "entogoro",
+     "name": "Entogoro",
      "score": 1.8,
      "ready": false,
      "why": [
@@ -89085,14 +87961,26 @@
      ]
     },
     {
-     "slug": "entogoro",
-     "name": "Entogoro",
+     "slug": "larakaraka",
+     "name": "Larakaraka",
      "score": 1.8,
      "ready": false,
      "why": [
       "same country",
       "same family of dances",
       "same meter"
+     ]
+    },
+    {
+     "slug": "mdundiko",
+     "name": "Mdundiko",
+     "score": 1.8,
+     "ready": false,
+     "why": [
+      "same region",
+      "same family of dances",
+      "same meter",
+      "shared instruments: drum"
      ]
     }
    ],
@@ -89245,28 +88133,6 @@
      ]
     },
     {
-     "slug": "syrtos",
-     "name": "Syrtos",
-     "score": 1.8,
-     "ready": false,
-     "why": [
-      "same country",
-      "same family of dances",
-      "tempos that overlap"
-     ]
-    },
-    {
-     "slug": "nisiotika",
-     "name": "Nisiotika",
-     "score": 1.8,
-     "ready": false,
-     "why": [
-      "same country",
-      "same family of dances",
-      "tempos that overlap"
-     ]
-    },
-    {
      "slug": "zeibekiko",
      "name": "Zeibekiko",
      "score": 1.5,
@@ -89289,6 +88155,26 @@
     {
      "slug": "sirtaki",
      "name": "Sirtaki",
+     "score": 1.5,
+     "ready": true,
+     "why": [
+      "same country",
+      "same family of dances"
+     ]
+    },
+    {
+     "slug": "horos",
+     "name": "Horos",
+     "score": 1.5,
+     "ready": true,
+     "why": [
+      "same country",
+      "same family of dances"
+     ]
+    },
+    {
+     "slug": "tsamiko",
+     "name": "Tsamiko",
      "score": 1.5,
      "ready": true,
      "why": [
@@ -89757,8 +88643,8 @@
      ]
     },
     {
-     "slug": "akogo",
-     "name": "Akogo",
+     "slug": "okeme",
+     "name": "Okeme",
      "score": 1.8,
      "ready": false,
      "why": [
@@ -90099,17 +88985,6 @@
      ]
     },
     {
-     "slug": "amaggunju",
-     "name": "Amaggunju",
-     "score": 1.8,
-     "ready": false,
-     "why": [
-      "same country",
-      "same meter",
-      "shared instruments: drum"
-     ]
-    },
-    {
      "slug": "okeme",
      "name": "Okeme",
      "score": 1.8,
@@ -90140,6 +89015,17 @@
       "same country",
       "same meter",
       "shared instruments: drum"
+     ]
+    },
+    {
+     "slug": "muchongoyo-dance",
+     "name": "Muchongoyo dance",
+     "score": 1.6,
+     "ready": false,
+     "why": [
+      "same meter",
+      "shared instruments: drum",
+      "both danced in a group"
      ]
     }
    ],
@@ -91338,11 +90224,10 @@
   },
   "panthi": {
    "entry": {
-    "score": 30,
+    "score": 25,
     "because": [
      "its profile says of its difficulty: advanced",
      "no partner is needed",
-     "its music can be as slow as 90 beats a minute",
      "a lesson was found"
     ],
     "measure": "a first rule of thumb; not tested with learners"
@@ -91851,19 +90736,7 @@
   },
   "parachico": {
    "entry": null,
-   "near": [
-    {
-     "slug": "danza-de-la-pluma",
-     "name": "Danza de la Pluma",
-     "score": 1.55,
-     "ready": false,
-     "why": [
-      "same country",
-      "same meter",
-      "shared instruments: drum"
-     ]
-    }
-   ],
+   "near": [],
    "named": []
   },
   "parai-attam": {
@@ -92631,11 +91504,10 @@
   },
   "passacaglia": {
    "entry": {
-    "score": 77,
+    "score": 72,
     "because": [
      "its profile says of its difficulty: intermediate",
      "no partner is needed",
-     "its music can be as slow as 106 beats a minute",
      "a lesson was found",
      "three lessons or more were found",
      "its steps are on record with counts",
@@ -92978,10 +91850,9 @@
   },
   "pavane": {
    "entry": {
-    "score": 80,
+    "score": 75,
     "because": [
      "its profile says of its difficulty: beginner",
-     "its music can be as slow as 60 beats a minute",
      "a lesson was found",
      "three lessons or more were found",
      "its steps are on record with counts",
@@ -93321,10 +92192,9 @@
   },
   "peabody": {
    "entry": {
-    "score": 57,
+    "score": 52,
     "because": [
      "its profile says of its difficulty: intermediate",
-     "its music can be as slow as 50 beats a minute",
      "a lesson was found",
      "a lesson is made for beginners",
      "its steps are on record with counts"
@@ -93354,18 +92224,6 @@
       "same country",
       "shared instruments: drum, piano",
       "both danced in a pair"
-     ]
-    },
-    {
-     "slug": "charleston",
-     "name": "Charleston",
-     "score": 3.9,
-     "ready": false,
-     "why": [
-      "listed as related on Peabody's page",
-      "same country",
-      "tempos that overlap",
-      "shared instruments: bras, drum, reed"
      ]
     },
     {
@@ -93404,26 +92262,37 @@
      ]
     },
     {
-     "slug": "charleston-usa",
+     "slug": "charleston",
      "name": "Charleston",
-     "score": 2.2,
+     "score": 3.6,
+     "ready": false,
+     "why": [
+      "listed as related on Peabody's page",
+      "same country",
+      "shared instruments: bras, drum, reed"
+     ]
+    },
+    {
+     "slug": "western-swing",
+     "name": "Western swing",
+     "score": 2.1,
      "ready": false,
      "why": [
       "same country",
-      "tempos that overlap",
-      "shared instruments: bras, drum, piano",
+      "same family of dances",
+      "same meter",
       "both danced in a pair"
      ]
     },
     {
-     "slug": "jazz-dance",
-     "name": "Jazz dance",
-     "score": 2.1,
-     "ready": true,
+     "slug": "jive",
+     "name": "Jive",
+     "score": 2.05,
+     "ready": false,
      "why": [
       "same country",
-      "tempos that overlap",
-      "shared instruments: bras, drum, piano",
+      "same family of dances",
+      "shared instruments: drum, piano",
       "both danced in a pair"
      ]
     }
@@ -94986,10 +93855,9 @@
   },
   "plena-puerto-rico": {
    "entry": {
-    "score": 60,
+    "score": 55,
     "because": [
      "its profile says of its difficulty: beginner",
-     "its music can be as slow as 80 beats a minute",
      "a lesson was found",
      "its steps are on record with counts"
     ],
@@ -95086,10 +93954,9 @@
   },
   "plena": {
    "entry": {
-    "score": 60,
+    "score": 55,
     "because": [
      "its profile says of its difficulty: beginner",
-     "its music can be as slow as 90 beats a minute",
      "a lesson was found",
      "its steps are on record with counts"
     ],
@@ -95538,13 +94405,12 @@
     {
      "slug": "moshing",
      "name": "moshing",
-     "score": 5.5,
+     "score": 5.2,
      "ready": true,
      "why": [
       "it grew out of Pogo",
       "same family of dances",
       "same meter",
-      "tempos that overlap",
       "shared instruments: drum, electric guitar"
      ]
     },
@@ -95580,29 +94446,6 @@
       "same family of dances",
       "same meter",
       "shared instruments: drum, electric guitar"
-     ]
-    },
-    {
-     "slug": "jumpstyle",
-     "name": "Jumpstyle",
-     "score": 1.6,
-     "ready": true,
-     "why": [
-      "same region",
-      "same family of dances",
-      "same meter",
-      "tempos that overlap"
-     ]
-    },
-    {
-     "slug": "strathspey-scotland",
-     "name": "Strathspey",
-     "score": 1.6,
-     "ready": false,
-     "why": [
-      "same country",
-      "same meter",
-      "tempos that overlap"
      ]
     },
     {
@@ -95723,10 +94566,9 @@
   },
   "pointe-technique": {
    "entry": {
-    "score": 65,
+    "score": 60,
     "because": [
      "its profile says of its difficulty: advanced",
-     "its music can be as slow as 60 beats a minute",
      "a lesson was found",
      "three lessons or more were found",
      "a lesson is made for beginners",
@@ -95757,18 +94599,6 @@
       "Pointe technique grew out of it",
       "same region",
       "same family of dances"
-     ]
-    },
-    {
-     "slug": "pavane",
-     "name": "Pavane",
-     "score": 1.6,
-     "ready": true,
-     "why": [
-      "same region",
-      "same family of dances",
-      "tempos that overlap",
-      "both danced in a pair"
      ]
     }
    ],
@@ -96608,19 +95438,6 @@
    },
    "near": [
     {
-     "slug": "moshing",
-     "name": "moshing",
-     "score": 2.5,
-     "ready": true,
-     "why": [
-      "same country",
-      "same family of dances",
-      "same meter",
-      "tempos that overlap",
-      "shared instruments: drum, synthesizer"
-     ]
-    },
-    {
      "slug": "breaking-usa",
      "name": "Breaking (B-boying)",
      "score": 2.2,
@@ -96633,27 +95450,15 @@
      ]
     },
     {
-     "slug": "gloving",
-     "name": "Gloving",
-     "score": 2.1,
+     "slug": "moshing",
+     "name": "moshing",
+     "score": 2.2,
      "ready": true,
      "why": [
       "same country",
       "same family of dances",
       "same meter",
-      "tempos that overlap"
-     ]
-    },
-    {
-     "slug": "waacking",
-     "name": "Waacking",
-     "score": 2.1,
-     "ready": false,
-     "why": [
-      "same country",
-      "same family of dances",
-      "same meter",
-      "tempos that overlap"
+      "shared instruments: drum, synthesizer"
      ]
     },
     {
@@ -96681,6 +95486,17 @@
      ]
     },
     {
+     "slug": "gloving",
+     "name": "Gloving",
+     "score": 1.8,
+     "ready": true,
+     "why": [
+      "same country",
+      "same family of dances",
+      "same meter"
+     ]
+    },
+    {
      "slug": "charleston-stroll",
      "name": "Charleston Stroll",
      "score": 1.8,
@@ -96694,6 +95510,17 @@
     {
      "slug": "cupid-shuffle",
      "name": "Cupid Shuffle",
+     "score": 1.8,
+     "ready": true,
+     "why": [
+      "same country",
+      "same family of dances",
+      "same meter"
+     ]
+    },
+    {
+     "slug": "hustle",
+     "name": "Hustle",
      "score": 1.8,
      "ready": true,
      "why": [
@@ -96883,40 +95710,13 @@
     {
      "slug": "moshing",
      "name": "moshing",
-     "score": 3.0,
+     "score": 2.7,
      "ready": true,
      "why": [
       "same country",
       "same family of dances",
       "same meter",
-      "tempos that overlap",
       "shared instruments: bass guitar, drum, electric guitar",
-      "both danced in a pair"
-     ]
-    },
-    {
-     "slug": "hitch-hike",
-     "name": "Hitch hike",
-     "score": 2.7,
-     "ready": false,
-     "why": [
-      "same country",
-      "same family of dances",
-      "same meter",
-      "tempos that overlap",
-      "shared instruments: bass guitar, drum, electric guitar"
-     ]
-    },
-    {
-     "slug": "carolina-shag",
-     "name": "Carolina shag",
-     "score": 2.4,
-     "ready": false,
-     "why": [
-      "same country",
-      "same family of dances",
-      "same meter",
-      "tempos that overlap",
       "both danced in a pair"
      ]
     },
@@ -96933,16 +95733,39 @@
      ]
     },
     {
-     "slug": "the-frug",
-     "name": "The Frug",
-     "score": 2.2,
+     "slug": "hitch-hike",
+     "name": "Hitch hike",
+     "score": 2.4,
      "ready": false,
      "why": [
-      "same region",
+      "same country",
       "same family of dances",
       "same meter",
-      "tempos that overlap",
       "shared instruments: bass guitar, drum, electric guitar"
+     ]
+    },
+    {
+     "slug": "breaking-usa",
+     "name": "Breaking (B-boying)",
+     "score": 2.13,
+     "ready": true,
+     "why": [
+      "same country",
+      "same family of dances",
+      "same meter",
+      "shared instruments: bass guitar, drum"
+     ]
+    },
+    {
+     "slug": "locking",
+     "name": "Locking",
+     "score": 2.13,
+     "ready": false,
+     "why": [
+      "same country",
+      "same family of dances",
+      "same meter",
+      "shared instruments: drum, electric guitar"
      ]
     }
    ],
@@ -97153,19 +95976,6 @@
    },
    "near": [
     {
-     "slug": "locking",
-     "name": "Locking",
-     "score": 6.1,
-     "ready": false,
-     "why": [
-      "siblings: they grew from one root",
-      "same country",
-      "same family of dances",
-      "same meter",
-      "tempos that overlap"
-     ]
-    },
-    {
      "slug": "tutting-dance",
      "name": "Tutting (dance)",
      "score": 5.85,
@@ -97177,6 +95987,18 @@
       "same meter",
       "tempos that overlap",
       "shared instruments: drum machine, snare drum, synthesizer"
+     ]
+    },
+    {
+     "slug": "locking",
+     "name": "Locking",
+     "score": 5.8,
+     "ready": false,
+     "why": [
+      "siblings: they grew from one root",
+      "same country",
+      "same family of dances",
+      "same meter"
      ]
     },
     {
@@ -97229,26 +96051,23 @@
      ]
     },
     {
-     "slug": "finger-tutting",
-     "name": "Finger Tutting",
-     "score": 4.6,
-     "ready": false,
-     "why": [
-      "listed as related on its page",
-      "same country",
-      "same family of dances",
-      "same meter",
-      "tempos that overlap",
-      "shared instruments: drum machine, synthesizer"
-     ]
-    },
-    {
      "slug": "turfing",
      "name": "Turfing",
      "score": 4.5,
      "ready": true,
      "why": [
       "it grew out of Popping",
+      "same country",
+      "same family of dances"
+     ]
+    },
+    {
+     "slug": "hip-hop-dance",
+     "name": "Hip-Hop Dance",
+     "score": 4.5,
+     "ready": true,
+     "why": [
+      "siblings: they grew from one root",
       "same country",
       "same family of dances"
      ]
@@ -97277,10 +96096,9 @@
   },
   "porro": {
    "entry": {
-    "score": 70,
+    "score": 65,
     "because": [
      "its profile says of its difficulty: beginner",
-     "its music can be as slow as 90 beats a minute",
      "a lesson was found",
      "its steps are on record with counts",
      "its page holds everything on the starting line"
@@ -97321,24 +96139,23 @@
      ]
     },
     {
-     "slug": "cumbia-colombia",
-     "name": "Cumbia (Colombia)",
-     "score": 2.1,
-     "ready": true,
-     "why": [
-      "same country",
-      "same family of dances",
-      "tempos that overlap",
-      "both danced in a pair"
-     ]
-    },
-    {
      "slug": "mexican-cumbia",
      "name": "Mexican cumbia",
      "score": 2.0,
      "ready": true,
      "why": [
       "listed as related on its page"
+     ]
+    },
+    {
+     "slug": "cumbia-colombia",
+     "name": "Cumbia (Colombia)",
+     "score": 1.8,
+     "ready": true,
+     "why": [
+      "same country",
+      "same family of dances",
+      "both danced in a pair"
      ]
     },
     {
@@ -97865,35 +96682,6 @@
     {
      "name": "Triple two-step",
      "relation": "sibling",
-     "slug": null,
-     "state": null
-    }
-   ]
-  },
-  "pryvit": {
-   "entry": {
-    "score": 12,
-    "because": [
-     "its profile says of its difficulty: intermediate"
-    ],
-    "measure": "a first rule of thumb; not tested with learners"
-   },
-   "near": [
-    {
-     "slug": "hopak",
-     "name": "Hopak",
-     "score": 3.0,
-     "ready": false,
-     "why": [
-      "listed as related on Pryvit's page",
-      "same country"
-     ]
-    }
-   ],
-   "named": [
-    {
-     "name": "Chorovod",
-     "relation": "parent",
      "slug": null,
      "state": null
     }
@@ -99469,10 +98257,9 @@
   },
   "raqs-baladi-egypt": {
    "entry": {
-    "score": 77,
+    "score": 72,
     "because": [
      "its profile says of its difficulty: intermediate",
-     "its music can be as slow as 80 beats a minute",
      "a lesson was found",
      "three lessons or more were found",
      "a lesson is made for beginners",
@@ -99792,7 +98579,7 @@
      "name": "Gagá",
      "relation": "variant",
      "slug": "gaga-rd",
-     "state": "story_ready_teaching_withheld"
+     "state": "not_published"
     }
    ]
   },
@@ -100793,10 +99580,9 @@
   },
   "reggaeton": {
    "entry": {
-    "score": 70,
+    "score": 65,
     "because": [
      "its profile says of its difficulty: beginner",
-     "its music can be as slow as 90 beats a minute",
      "a lesson was found",
      "a lesson is made for beginners",
      "its steps are on record with counts"
@@ -101327,10 +100113,9 @@
   },
   "rigaudon-france": {
    "entry": {
-    "score": 17,
+    "score": 12,
     "because": [
-     "its profile says of its difficulty: intermediate",
-     "its music can be as slow as 110 beats a minute"
+     "its profile says of its difficulty: intermediate"
     ],
     "measure": "a first rule of thumb; not tested with learners"
    },
@@ -101379,17 +100164,6 @@
      ]
     },
     {
-     "slug": "maskarada-of-soule",
-     "name": "Maskarada of Soule",
-     "score": 1.8,
-     "ready": false,
-     "why": [
-      "same country",
-      "same family of dances",
-      "tempos that overlap"
-     ]
-    },
-    {
      "slug": "branle",
      "name": "Branle",
      "score": 1.75,
@@ -101414,6 +100188,16 @@
     {
      "slug": "quadrille",
      "name": "Quadrille",
+     "score": 1.5,
+     "ready": true,
+     "why": [
+      "same country",
+      "same family of dances"
+     ]
+    },
+    {
+     "slug": "an-dro",
+     "name": "An Dro",
      "score": 1.5,
      "ready": true,
      "why": [
@@ -101554,10 +100338,9 @@
   },
   "rigodon": {
    "entry": {
-    "score": 57,
+    "score": 52,
     "because": [
      "its profile says of its difficulty: intermediate",
-     "its music can be as slow as 110 beats a minute",
      "a lesson was found",
      "its steps are on record with counts",
      "its page holds everything on the starting line"
@@ -102517,18 +101300,6 @@
    },
    "near": [
     {
-     "slug": "flamenco",
-     "name": "Flamenco",
-     "score": 5.3,
-     "ready": true,
-     "why": [
-      "rumba flamenca grew out of it",
-      "same country",
-      "tempos that overlap",
-      "shared instruments: cajon, castanet, flamenco guitar, palma"
-     ]
-    },
-    {
      "slug": "catalan-rumba",
      "name": "Catalan rumba",
      "score": 5.3,
@@ -102538,6 +101309,17 @@
       "one is a variant of the other",
       "same country",
       "same meter"
+     ]
+    },
+    {
+     "slug": "flamenco",
+     "name": "Flamenco",
+     "score": 5.0,
+     "ready": true,
+     "why": [
+      "rumba flamenca grew out of it",
+      "same country",
+      "shared instruments: cajon, castanet, flamenco guitar, palma"
      ]
     },
     {
@@ -103685,11 +102467,10 @@
   },
   "saman": {
    "entry": {
-    "score": 15,
+    "score": 10,
     "because": [
      "its profile says of its difficulty: advanced",
-     "no partner is needed",
-     "its music can be as slow as 80 beats a minute"
+     "no partner is needed"
     ],
     "measure": "a first rule of thumb; not tested with learners"
    },
@@ -103727,17 +102508,6 @@
      ]
     },
     {
-     "slug": "topeng-cirebon-java",
-     "name": "Cirebonese Mask Dance",
-     "score": 1.8,
-     "ready": true,
-     "why": [
-      "same country",
-      "same family of dances",
-      "tempos that overlap"
-     ]
-    },
-    {
      "slug": "janger-dance",
      "name": "Janger dance",
      "score": 1.8,
@@ -103772,6 +102542,16 @@
     {
      "slug": "janger",
      "name": "Janger",
+     "score": 1.5,
+     "ready": true,
+     "why": [
+      "same country",
+      "same family of dances"
+     ]
+    },
+    {
+     "slug": "topeng-cirebon-java",
+     "name": "Cirebonese Mask Dance",
      "score": 1.5,
      "ready": true,
      "why": [
@@ -103900,19 +102680,6 @@
    },
    "near": [
     {
-     "slug": "samba-funk",
-     "name": "Samba funk",
-     "score": 5.1,
-     "ready": false,
-     "why": [
-      "it grew out of Samba de Gafieira",
-      "same country",
-      "same family of dances",
-      "tempos that overlap",
-      "both danced in a pair"
-     ]
-    },
-    {
      "slug": "samba-ballroom-dance",
      "name": "Samba (ballroom dance)",
      "score": 4.8,
@@ -103931,6 +102698,18 @@
      "ready": true,
      "why": [
       "one influenced the other",
+      "same country",
+      "same family of dances",
+      "both danced in a pair"
+     ]
+    },
+    {
+     "slug": "samba-funk",
+     "name": "Samba funk",
+     "score": 4.8,
+     "ready": false,
+     "why": [
+      "it grew out of Samba de Gafieira",
       "same country",
       "same family of dances",
       "both danced in a pair"
@@ -104136,10 +102915,9 @@
   },
   "samba-funk": {
    "entry": {
-    "score": 5,
+    "score": 0,
     "because": [
-     "its profile says of its difficulty: advanced",
-     "its music can be as slow as 90 beats a minute"
+     "its profile says of its difficulty: advanced"
     ],
     "measure": "a first rule of thumb; not tested with learners"
    },
@@ -104147,13 +102925,12 @@
     {
      "slug": "samba-de-gafieira",
      "name": "Samba de Gafieira",
-     "score": 5.1,
+     "score": 4.8,
      "ready": true,
      "why": [
       "Samba funk grew out of it",
       "same country",
       "same family of dances",
-      "tempos that overlap",
       "both danced in a pair"
      ]
     },
@@ -104191,17 +102968,6 @@
      ]
     },
     {
-     "slug": "maculele-dance",
-     "name": "Maculelê (dance)",
-     "score": 1.6,
-     "ready": false,
-     "why": [
-      "same country",
-      "same meter",
-      "tempos that overlap"
-     ]
-    },
-    {
      "slug": "lambada-brazil",
      "name": "Lambada",
      "score": 1.6,
@@ -104229,6 +102995,16 @@
      "name": "Samba (ballroom dance)",
      "score": 1.5,
      "ready": true,
+     "why": [
+      "same country",
+      "same family of dances"
+     ]
+    },
+    {
+     "slug": "bossa-nova-dance",
+     "name": "Bossa Nova (dance)",
+     "score": 1.5,
+     "ready": false,
      "why": [
       "same country",
       "same family of dances"
@@ -105457,10 +104233,9 @@
   },
   "sarabande-spain": {
    "entry": {
-    "score": 32,
+    "score": 27,
     "because": [
      "its profile says of its difficulty: intermediate",
-     "its music can be as slow as 50 beats a minute",
      "its steps are on record with counts"
     ],
     "measure": "a first rule of thumb; not tested with learners"
@@ -105587,18 +104362,6 @@
      ]
     },
     {
-     "slug": "danza-prima",
-     "name": "Danza Prima",
-     "score": 2.1,
-     "ready": false,
-     "why": [
-      "same country",
-      "same family of dances",
-      "same meter",
-      "both danced in a group"
-     ]
-    },
-    {
      "slug": "ball-de-bastons",
      "name": "ball de bastons",
      "score": 1.8,
@@ -105658,6 +104421,18 @@
     {
      "slug": "troika",
      "name": "Troika",
+     "score": 1.6,
+     "ready": false,
+     "why": [
+      "same region",
+      "same family of dances",
+      "same meter",
+      "both danced in a group"
+     ]
+    },
+    {
+     "slug": "podaraki",
+     "name": "Podaraki",
      "score": 1.6,
      "ready": false,
      "why": [
@@ -106159,10 +104934,9 @@
   },
   "schottische-bohemia": {
    "entry": {
-    "score": 70,
+    "score": 65,
     "because": [
      "its profile says of its difficulty: beginner",
-     "its music can be as slow as 80 beats a minute",
      "a lesson was found",
      "its steps are on record with counts",
      "its page holds everything on the starting line"
@@ -106642,13 +105416,12 @@
     {
      "slug": "flamenco",
      "name": "Flamenco",
-     "score": 3.3,
+     "score": 3.0,
      "ready": true,
      "why": [
       "listed as related on Scottish sword dances's page",
       "same region",
-      "same family of dances",
-      "tempos that overlap"
+      "same family of dances"
      ]
     },
     {
@@ -107150,10 +105923,9 @@
   },
   "seguidilla-spain": {
    "entry": {
-    "score": 47,
+    "score": 42,
     "because": [
      "its profile says of its difficulty: intermediate",
-     "its music can be as slow as 60 beats a minute",
      "a lesson was found",
      "its steps are on record with counts"
     ],
@@ -107591,8 +106363,8 @@
      ]
     },
     {
-     "slug": "kalela",
-     "name": "Kalela",
+     "slug": "larakaraka",
+     "name": "Larakaraka",
      "score": 2.0,
      "ready": false,
      "why": [
@@ -108860,118 +107632,6 @@
      "relation": "shares_music",
      "slug": "lindy-hop-usa",
      "state": "active_ready"
-    }
-   ]
-  },
-  "shmoney-dance": {
-   "entry": {
-    "score": 40,
-    "because": [
-     "its profile says of its difficulty: beginner",
-     "no partner is needed",
-     "its music can be as slow as 84 beats a minute"
-    ],
-    "measure": "a first rule of thumb; not tested with learners"
-   },
-   "near": [
-    {
-     "slug": "hip-hop",
-     "name": "Hip Hop Dance",
-     "score": 4.5,
-     "ready": false,
-     "why": [
-      "Shmoney dance grew out of it",
-      "same country",
-      "same family of dances"
-     ]
-    },
-    {
-     "slug": "breaking",
-     "name": "Breaking",
-     "score": 3.8,
-     "ready": false,
-     "why": [
-      "listed as related on Shmoney dance's page",
-      "same country",
-      "same family of dances",
-      "same meter"
-     ]
-    },
-    {
-     "slug": "salsa",
-     "name": "Salsa",
-     "score": 3.3,
-     "ready": true,
-     "why": [
-      "listed as related on Shmoney dance's page",
-      "same country",
-      "same meter"
-     ]
-    },
-    {
-     "slug": "charleston",
-     "name": "Charleston",
-     "score": 3.3,
-     "ready": false,
-     "why": [
-      "listed as related on Shmoney dance's page",
-      "same country",
-      "same meter"
-     ]
-    },
-    {
-     "slug": "lindy-hop",
-     "name": "Lindy Hop",
-     "score": 3.0,
-     "ready": false,
-     "why": [
-      "listed as related on Shmoney dance's page",
-      "same country"
-     ]
-    },
-    {
-     "slug": "cat-daddy",
-     "name": "Cat Daddy",
-     "score": 2.47,
-     "ready": false,
-     "why": [
-      "same country",
-      "same family of dances",
-      "same meter",
-      "shared instruments: drum machine, synthesizer"
-     ]
-    },
-    {
-     "slug": "vogueing",
-     "name": "Vogueing",
-     "score": 2.47,
-     "ready": false,
-     "why": [
-      "same country",
-      "same family of dances",
-      "same meter",
-      "shared instruments: drum machine, synthesizer"
-     ]
-    },
-    {
-     "slug": "gloving",
-     "name": "Gloving",
-     "score": 2.3,
-     "ready": true,
-     "why": [
-      "same country",
-      "same family of dances",
-      "same meter",
-      "shared instruments: drum machine, synthesizer"
-     ]
-    }
-   ],
-   "named": [
-    {
-     "name": "hip-hop",
-     "relation": "parent",
-     "slug": "hip-hop",
-     "state": "building"
     }
    ]
   },
@@ -110326,10 +108986,9 @@
   },
   "skudrinka": {
    "entry": {
-    "score": 32,
+    "score": 27,
     "because": [
      "its profile says of its difficulty: intermediate",
-     "its music can be as slow as 90 beats a minute",
      "its steps are on record with counts"
     ],
     "measure": "a first rule of thumb; not tested with learners"
@@ -110855,88 +109514,6 @@
     }
    ],
    "named": []
-  },
-  "sneak-up-dance": {
-   "entry": {
-    "score": 12,
-    "because": [
-     "its profile says of its difficulty: intermediate"
-    ],
-    "measure": "a first rule of thumb; not tested with learners"
-   },
-   "near": [
-    {
-     "slug": "butterfly-dance-plains",
-     "name": "Women's Fancy Shawl Dance",
-     "score": 4.3,
-     "ready": false,
-     "why": [
-      "listed as related on its page",
-      "same country",
-      "same meter",
-      "shared instruments: drum"
-     ]
-    },
-    {
-     "slug": "lindy-hop",
-     "name": "Lindy Hop",
-     "score": 2.3,
-     "ready": false,
-     "why": [
-      "listed as related on Sneak-Up Dance's page",
-      "same meter"
-     ]
-    },
-    {
-     "slug": "fancy-shawl-dance",
-     "name": "Fancy Shawl Dance",
-     "score": 2.3,
-     "ready": false,
-     "why": [
-      "same country",
-      "same meter",
-      "shared instruments: drum"
-     ]
-    },
-    {
-     "slug": "mens-fancy-dance",
-     "name": "Men's Fancy Dance",
-     "score": 2.3,
-     "ready": false,
-     "why": [
-      "same country",
-      "same meter",
-      "shared instruments: drum"
-     ]
-    },
-    {
-     "slug": "charleston",
-     "name": "Charleston",
-     "score": 2.25,
-     "ready": false,
-     "why": [
-      "listed as related on Sneak-Up Dance's page",
-      "shared instruments: drum"
-     ]
-    },
-    {
-     "slug": "salsa",
-     "name": "Salsa",
-     "score": 2.0,
-     "ready": true,
-     "why": [
-      "listed as related on Sneak-Up Dance's page"
-     ]
-    }
-   ],
-   "named": [
-    {
-     "name": "Men’s Traditional Dance",
-     "relation": "sibling",
-     "slug": null,
-     "state": null
-    }
-   ]
   },
   "snoa": {
    "entry": {
@@ -111501,10 +110078,9 @@
   },
   "son-cubano": {
    "entry": {
-    "score": 67,
+    "score": 62,
     "because": [
      "its profile says of its difficulty: intermediate",
-     "its music can be as slow as 80 beats a minute",
      "a lesson was found",
      "a lesson is made for beginners",
      "its steps are on record with counts",
@@ -111682,13 +110258,12 @@
     {
      "slug": "huapango",
      "name": "Huapango",
-     "score": 5.1,
+     "score": 4.8,
      "ready": false,
      "why": [
       "siblings: they grew from one root",
       "same country",
       "same family of dances",
-      "tempos that overlap",
       "both danced in a pair"
      ]
     },
@@ -112411,10 +110986,9 @@
   },
   "south-galway-set": {
    "entry": {
-    "score": 32,
+    "score": 27,
     "because": [
      "its profile says of its difficulty: intermediate",
-     "its music can be as slow as 110 beats a minute",
      "its steps are on record with counts"
     ],
     "measure": "a first rule of thumb; not tested with learners"
@@ -112478,30 +111052,6 @@
      ]
     },
     {
-     "slug": "strathspey-scotland",
-     "name": "Strathspey",
-     "score": 1.6,
-     "ready": false,
-     "why": [
-      "same region",
-      "same family of dances",
-      "tempos that overlap",
-      "both danced in a pair"
-     ]
-    },
-    {
-     "slug": "stave-dancing",
-     "name": "Stave dancing",
-     "score": 1.6,
-     "ready": false,
-     "why": [
-      "same region",
-      "same family of dances",
-      "tempos that overlap",
-      "both danced in a pair"
-     ]
-    },
-    {
      "slug": "duke-of-perth",
      "name": "Duke of Perth",
      "score": 1.55,
@@ -112511,6 +111061,28 @@
       "same family of dances",
       "shared instruments: fiddle",
       "both danced in a pair"
+     ]
+    },
+    {
+     "slug": "polska-sweden",
+     "name": "Polska (Sweden)",
+     "score": 1.55,
+     "ready": false,
+     "why": [
+      "same region",
+      "same family of dances",
+      "shared instruments: fiddle",
+      "both danced in a pair"
+     ]
+    },
+    {
+     "slug": "treble-reel",
+     "name": "Treble reel",
+     "score": 1.5,
+     "ready": true,
+     "why": [
+      "same country",
+      "same family of dances"
      ]
     }
    ],
@@ -113044,10 +111616,9 @@
   },
   "stave-dancing": {
    "entry": {
-    "score": 17,
+    "score": 12,
     "because": [
-     "its profile says of its difficulty: intermediate",
-     "its music can be as slow as 110 beats a minute"
+     "its profile says of its difficulty: intermediate"
     ],
     "measure": "a first rule of thumb; not tested with learners"
    },
@@ -113073,18 +111644,6 @@
       "same region",
       "same family of dances",
       "shared instruments: accordion",
-      "both danced in a pair"
-     ]
-    },
-    {
-     "slug": "strathspey-scotland",
-     "name": "Strathspey",
-     "score": 2.1,
-     "ready": false,
-     "why": [
-      "same country",
-      "same family of dances",
-      "tempos that overlap",
       "both danced in a pair"
      ]
     },
@@ -113142,6 +111701,17 @@
       "same region",
       "same family of dances",
       "shared instruments: accordion",
+      "both danced in a pair"
+     ]
+    },
+    {
+     "slug": "hand-jive",
+     "name": "Hand Jive",
+     "score": 1.8,
+     "ready": true,
+     "why": [
+      "same country",
+      "same family of dances",
       "both danced in a pair"
      ]
     }
@@ -113506,11 +112076,10 @@
   },
   "stiletto-dance": {
    "entry": {
-    "score": 55,
+    "score": 50,
     "because": [
      "its profile says of its difficulty: advanced",
      "no partner is needed",
-     "its music can be as slow as 90 beats a minute",
      "a lesson was found",
      "a lesson is made for beginners",
      "its steps are on record with counts"
@@ -113531,11 +112100,10 @@
     {
      "slug": "jazz-dance",
      "name": "Jazz dance",
-     "score": 3.3,
+     "score": 3.0,
      "ready": true,
      "why": [
-      "Stiletto dance grew out of it",
-      "tempos that overlap"
+      "Stiletto dance grew out of it"
      ]
     },
     {
@@ -113572,13 +112140,12 @@
     {
      "slug": "finger-tutting",
      "name": "Finger Tutting",
-     "score": 2.0,
+     "score": 1.7,
      "ready": false,
      "why": [
       "same region",
       "same family of dances",
       "same meter",
-      "tempos that overlap",
       "shared instruments: drum machine, synthesizer"
      ]
     },
@@ -113592,18 +112159,6 @@
       "same meter",
       "shared instruments: drum machine, synthesizer",
       "both danced alone"
-     ]
-    },
-    {
-     "slug": "popping",
-     "name": "Popping",
-     "score": 1.5,
-     "ready": false,
-     "why": [
-      "same family of dances",
-      "same meter",
-      "tempos that overlap",
-      "shared instruments: drum machine, synthesizer"
      ]
     }
    ],
@@ -113802,10 +112357,9 @@
   },
   "strip-the-willow": {
    "entry": {
-    "score": 45,
+    "score": 40,
     "because": [
      "its profile says of its difficulty: beginner",
-     "its music can be as slow as 110 beats a minute",
      "its steps are on record with counts"
     ],
     "measure": "a first rule of thumb; not tested with learners"
@@ -113845,17 +112399,6 @@
      ]
     },
     {
-     "slug": "scottish-sword-dances",
-     "name": "Scottish sword dances",
-     "score": 1.8,
-     "ready": false,
-     "why": [
-      "same country",
-      "same family of dances",
-      "tempos that overlap"
-     ]
-    },
-    {
      "slug": "duke-of-perth",
      "name": "Duke of Perth",
      "score": 1.75,
@@ -113864,18 +112407,6 @@
       "same country",
       "same family of dances",
       "shared instruments: fiddle"
-     ]
-    },
-    {
-     "slug": "strathspey-scotland",
-     "name": "Strathspey",
-     "score": 1.73,
-     "ready": false,
-     "why": [
-      "same region",
-      "same family of dances",
-      "tempos that overlap",
-      "shared instruments: accordion, fiddle, piano"
      ]
     },
     {
@@ -113890,15 +112421,34 @@
      ]
     },
     {
-     "slug": "stave-dancing",
-     "name": "Stave dancing",
-     "score": 1.55,
-     "ready": false,
+     "slug": "earl-of-erroll",
+     "name": "Earl of Erroll",
+     "score": 1.5,
+     "ready": true,
+     "why": [
+      "same country",
+      "same family of dances"
+     ]
+    },
+    {
+     "slug": "sean-nos-dance",
+     "name": "Sean-nós dance",
+     "score": 1.5,
+     "ready": true,
      "why": [
       "same region",
       "same family of dances",
-      "tempos that overlap",
-      "shared instruments: accordion"
+      "shared instruments: accordion, fiddle"
+     ]
+    },
+    {
+     "slug": "highland-dance",
+     "name": "Highland dance",
+     "score": 1.5,
+     "ready": true,
+     "why": [
+      "same country",
+      "same family of dances"
      ]
     }
    ],
@@ -114230,30 +112780,6 @@
      ]
     },
     {
-     "slug": "kamilierikos",
-     "name": "Kamilierikos",
-     "score": 2.1,
-     "ready": false,
-     "why": [
-      "same country",
-      "same family of dances",
-      "same meter",
-      "tempos that overlap"
-     ]
-    },
-    {
-     "slug": "zeybek",
-     "name": "Zeybek",
-     "score": 2.09,
-     "ready": true,
-     "why": [
-      "same country",
-      "same family of dances",
-      "tempos that overlap",
-      "shared instruments: davul, zurna"
-     ]
-    },
-    {
      "slug": "bar",
      "name": "Bar",
      "score": 2.0,
@@ -114276,17 +112802,6 @@
      ]
     },
     {
-     "slug": "halay",
-     "name": "Halay",
-     "score": 1.8,
-     "ready": true,
-     "why": [
-      "same country",
-      "same family of dances",
-      "tempos that overlap"
-     ]
-    },
-    {
      "slug": "tamzara",
      "name": "Tamzara",
      "score": 1.8,
@@ -114295,6 +112810,39 @@
       "same region",
       "same family of dances",
       "same meter",
+      "shared instruments: davul, zurna"
+     ]
+    },
+    {
+     "slug": "kamilierikos",
+     "name": "Kamilierikos",
+     "score": 1.8,
+     "ready": false,
+     "why": [
+      "same country",
+      "same family of dances",
+      "same meter"
+     ]
+    },
+    {
+     "slug": "zeybek",
+     "name": "Zeybek",
+     "score": 1.79,
+     "ready": true,
+     "why": [
+      "same country",
+      "same family of dances",
+      "shared instruments: davul, zurna"
+     ]
+    },
+    {
+     "slug": "horon",
+     "name": "Horon",
+     "score": 1.79,
+     "ready": false,
+     "why": [
+      "same country",
+      "same family of dances",
       "shared instruments: davul, zurna"
      ]
     }
@@ -115192,10 +113740,9 @@
   },
   "syrtos": {
    "entry": {
-    "score": 60,
+    "score": 55,
     "because": [
      "its profile says of its difficulty: beginner",
-     "its music can be as slow as 80 beats a minute",
      "a lesson was found",
      "its steps are on record with counts"
     ],
@@ -115217,27 +113764,13 @@
     {
      "slug": "tsamiko",
      "name": "Tsamiko",
-     "score": 5.3,
+     "score": 5.0,
      "ready": true,
      "why": [
       "siblings: they grew from one root",
       "same country",
       "same family of dances",
-      "tempos that overlap",
       "shared instruments: clarinet, laouto, violin"
-     ]
-    },
-    {
-     "slug": "nisiotika",
-     "name": "Nisiotika",
-     "score": 5.09,
-     "ready": false,
-     "why": [
-      "one is a variant of the other",
-      "same country",
-      "same family of dances",
-      "tempos that overlap",
-      "shared instruments: laouto, violin"
      ]
     },
     {
@@ -115262,6 +113795,18 @@
       "same country",
       "same family of dances",
       "same meter"
+     ]
+    },
+    {
+     "slug": "nisiotika",
+     "name": "Nisiotika",
+     "score": 4.79,
+     "ready": false,
+     "why": [
+      "one is a variant of the other",
+      "same country",
+      "same family of dances",
+      "shared instruments: laouto, violin"
      ]
     },
     {
@@ -115546,17 +114091,6 @@
      ]
     },
     {
-     "slug": "danza-prima",
-     "name": "Danza Prima",
-     "score": 1.8,
-     "ready": false,
-     "why": [
-      "same country",
-      "same family of dances",
-      "same meter"
-     ]
-    },
-    {
      "slug": "sardana-de-l-alcalde",
      "name": "Sardana de l'Alcalde",
      "score": 1.8,
@@ -115610,6 +114144,16 @@
     {
      "slug": "jota-aragonesa",
      "name": "Jota Aragonesa",
+     "score": 1.5,
+     "ready": true,
+     "why": [
+      "same country",
+      "same family of dances"
+     ]
+    },
+    {
+     "slug": "jota-spain",
+     "name": "Jota",
      "score": 1.5,
      "ready": true,
      "why": [
@@ -117075,10 +115619,9 @@
   },
   "tappa-dance": {
    "entry": {
-    "score": 17,
+    "score": 12,
     "because": [
-     "its profile says of its difficulty: intermediate",
-     "its music can be as slow as 60 beats a minute"
+     "its profile says of its difficulty: intermediate"
     ],
     "measure": "a first rule of thumb; not tested with learners"
    },
@@ -117261,19 +115804,6 @@
      ]
     },
     {
-     "slug": "strathspey-scotland",
-     "name": "Strathspey",
-     "score": 1.96,
-     "ready": false,
-     "why": [
-      "same region",
-      "same family of dances",
-      "tempos that overlap",
-      "shared instruments: accordion, fiddle, flute, guitar",
-      "both danced in a pair"
-     ]
-    },
-    {
      "slug": "liscio",
      "name": "Liscio",
      "score": 1.8,
@@ -117315,6 +115845,17 @@
       "same country",
       "same family of dances",
       "both danced in a pair"
+     ]
+    },
+    {
+     "slug": "monferrina",
+     "name": "Monferrina",
+     "score": 1.8,
+     "ready": false,
+     "why": [
+      "same country",
+      "same family of dances",
+      "same meter"
      ]
     }
    ],
@@ -117532,17 +116073,6 @@
      ]
     },
     {
-     "slug": "danza-prima",
-     "name": "Danza Prima",
-     "score": 1.83,
-     "ready": false,
-     "why": [
-      "same country",
-      "same family of dances",
-      "shared instruments: vocal"
-     ]
-    },
-    {
      "slug": "el-vito",
      "name": "El vito",
      "score": 1.83,
@@ -117572,6 +116102,17 @@
      "why": [
       "same region",
       "same family of dances",
+      "shared instruments: guitar",
+      "both danced alone"
+     ]
+    },
+    {
+     "slug": "farruca",
+     "name": "Farruca",
+     "score": 1.8,
+     "ready": false,
+     "why": [
+      "same country",
       "shared instruments: guitar",
       "both danced alone"
      ]
@@ -117966,11 +116507,10 @@
   },
   "tautoga": {
    "entry": {
-    "score": 67,
+    "score": 62,
     "because": [
      "its profile says of its difficulty: intermediate",
      "no partner is needed",
-     "its music can be as slow as 80 beats a minute",
      "a lesson was found",
      "a lesson is made for beginners",
      "its steps are on record with counts"
@@ -118510,10 +117050,9 @@
   },
   "texas-tommy-dance": {
    "entry": {
-    "score": 67,
+    "score": 62,
     "because": [
      "its profile says of its difficulty: intermediate",
-     "its music can be as slow as 110 beats a minute",
      "a lesson was found",
      "three lessons or more were found",
      "its steps are on record with counts",
@@ -118582,13 +117121,12 @@
     {
      "slug": "charleston-usa",
      "name": "Charleston",
-     "score": 2.9,
+     "score": 2.6,
      "ready": false,
      "why": [
       "same country",
       "same family of dances",
       "same meter",
-      "tempos that overlap",
       "shared instruments: bras, drum, piano",
       "both danced in a pair"
      ]
@@ -118607,16 +117145,16 @@
      ]
     },
     {
-     "slug": "charleston",
-     "name": "Charleston",
-     "score": 2.39,
-     "ready": false,
+     "slug": "swing",
+     "name": "Swing",
+     "score": 2.35,
+     "ready": true,
      "why": [
       "same country",
       "same family of dances",
       "same meter",
-      "tempos that overlap",
-      "shared instruments: bras, drum"
+      "shared instruments: drum, piano",
+      "both danced in a pair"
      ]
     }
    ],
@@ -118994,11 +117532,10 @@
   },
   "the-chicken": {
    "entry": {
-    "score": 40,
+    "score": 35,
     "because": [
      "its profile says of its difficulty: beginner",
-     "no partner is needed",
-     "its music can be as slow as 110 beats a minute"
+     "no partner is needed"
     ],
     "measure": "a first rule of thumb; not tested with learners"
    },
@@ -119231,11 +117768,10 @@
   },
   "the-frug": {
    "entry": {
-    "score": 40,
+    "score": 35,
     "because": [
      "its profile says of its difficulty: beginner",
-     "no partner is needed",
-     "its music can be as slow as 110 beats a minute"
+     "no partner is needed"
     ],
     "measure": "a first rule of thumb; not tested with learners"
    },
@@ -119294,20 +117830,6 @@
      ]
     },
     {
-     "slug": "hitch-hike",
-     "name": "Hitch hike",
-     "score": 2.5,
-     "ready": false,
-     "why": [
-      "same region",
-      "same family of dances",
-      "same meter",
-      "tempos that overlap",
-      "shared instruments: bass guitar, drum, electric guitar",
-      "both danced alone"
-     ]
-    },
-    {
      "slug": "tranky-doo",
      "name": "Tranky Doo",
      "score": 2.39,
@@ -119321,30 +117843,41 @@
      ]
     },
     {
-     "slug": "locking",
-     "name": "Locking",
-     "score": 2.23,
+     "slug": "batusi",
+     "name": "Batusi",
+     "score": 2.2,
      "ready": false,
      "why": [
       "same region",
       "same family of dances",
       "same meter",
-      "tempos that overlap",
-      "shared instruments: drum, electric guitar",
+      "shared instruments: bass guitar, drum, electric guitar",
       "both danced alone"
      ]
     },
     {
-     "slug": "moshing",
-     "name": "moshing",
+     "slug": "hitch-hike",
+     "name": "Hitch hike",
      "score": 2.2,
-     "ready": true,
+     "ready": false,
      "why": [
       "same region",
       "same family of dances",
       "same meter",
-      "tempos that overlap",
-      "shared instruments: bass guitar, drum, electric guitar"
+      "shared instruments: bass guitar, drum, electric guitar",
+      "both danced alone"
+     ]
+    },
+    {
+     "slug": "twist-dance",
+     "name": "Twist (dance)",
+     "score": 2.1,
+     "ready": false,
+     "why": [
+      "same region",
+      "same family of dances",
+      "same meter",
+      "shared instruments: bass guitar, drum, electric guitar, saxophone"
      ]
     }
    ],
@@ -119503,17 +118036,6 @@
    },
    "near": [
     {
-     "slug": "ceroc",
-     "name": "Ceroc",
-     "score": 1.8,
-     "ready": true,
-     "why": [
-      "same country",
-      "same family of dances",
-      "tempos that overlap"
-     ]
-    },
-    {
      "slug": "ballroom-dance",
      "name": "Ballroom dance",
      "score": 1.5,
@@ -119536,6 +118058,16 @@
     {
      "slug": "regency-dance",
      "name": "Regency dance",
+     "score": 1.5,
+     "ready": true,
+     "why": [
+      "same country",
+      "same family of dances"
+     ]
+    },
+    {
+     "slug": "ceroc",
+     "name": "Ceroc",
      "score": 1.5,
      "ready": true,
      "why": [
@@ -119788,10 +118320,9 @@
   },
   "the-stroll": {
    "entry": {
-    "score": 60,
+    "score": 55,
     "because": [
      "its profile says of its difficulty: beginner",
-     "its music can be as slow as 80 beats a minute",
      "a lesson was found",
      "its steps are on record with counts"
     ],
@@ -119833,32 +118364,6 @@
      ]
     },
     {
-     "slug": "moshing",
-     "name": "moshing",
-     "score": 2.19,
-     "ready": true,
-     "why": [
-      "same country",
-      "same meter",
-      "tempos that overlap",
-      "shared instruments: drum, electric guitar",
-      "both danced in a pair"
-     ]
-    },
-    {
-     "slug": "charleston-usa",
-     "name": "Charleston",
-     "score": 2.19,
-     "ready": false,
-     "why": [
-      "same country",
-      "same meter",
-      "tempos that overlap",
-      "shared instruments: drum, piano",
-      "both danced in a pair"
-     ]
-    },
-    {
      "slug": "jive",
      "name": "Jive",
      "score": 2.17,
@@ -119891,6 +118396,30 @@
       "same country",
       "same meter",
       "shared instruments: double bas, drum, piano",
+      "both danced in a pair"
+     ]
+    },
+    {
+     "slug": "twist-dance",
+     "name": "Twist (dance)",
+     "score": 2.03,
+     "ready": false,
+     "why": [
+      "same country",
+      "same meter",
+      "shared instruments: drum, electric guitar, saxophone",
+      "both danced in a pair"
+     ]
+    },
+    {
+     "slug": "breakaway",
+     "name": "Breakaway",
+     "score": 2.03,
+     "ready": false,
+     "why": [
+      "same country",
+      "same meter",
+      "shared instruments: drum, piano, saxophone",
       "both danced in a pair"
      ]
     }
@@ -120481,10 +119010,9 @@
   },
   "tinikling": {
    "entry": {
-    "score": 47,
+    "score": 42,
     "because": [
      "its profile says of its difficulty: intermediate",
-     "its music can be as slow as 100 beats a minute",
      "a lesson was found",
      "its steps are on record with counts"
     ],
@@ -121410,11 +119938,10 @@
   },
   "topeng-cirebon-java": {
    "entry": {
-    "score": 55,
+    "score": 50,
     "because": [
      "its profile says of its difficulty: advanced",
      "no partner is needed",
-     "its music can be as slow as 40 beats a minute",
      "a lesson was found",
      "its steps are on record with counts",
      "its page holds everything on the starting line"
@@ -121458,17 +119985,6 @@
      ]
     },
     {
-     "slug": "saman",
-     "name": "Saman",
-     "score": 1.8,
-     "ready": false,
-     "why": [
-      "same country",
-      "same family of dances",
-      "tempos that overlap"
-     ]
-    },
-    {
      "slug": "gandrung",
      "name": "Gandrung",
      "score": 1.75,
@@ -121502,6 +120018,16 @@
     {
      "slug": "yapong-dance",
      "name": "Yapong dance",
+     "score": 1.5,
+     "ready": true,
+     "why": [
+      "same country",
+      "same family of dances"
+     ]
+    },
+    {
+     "slug": "cendrawasih",
+     "name": "Cendrawasih",
      "score": 1.5,
      "ready": true,
      "why": [
@@ -121990,12 +120516,11 @@
     {
      "slug": "halay",
      "name": "Halay",
-     "score": 4.1,
+     "score": 3.8,
      "ready": true,
      "why": [
       "Tovlama grew out of it",
       "same family of dances",
-      "tempos that overlap",
       "both danced in a group"
      ]
     },
@@ -122011,19 +120536,18 @@
      ]
     },
     {
-     "slug": "lurish-dances",
-     "name": "Lurish dances",
-     "score": 1.8,
+     "slug": "choobazi",
+     "name": "Choobazi",
+     "score": 1.5,
      "ready": false,
      "why": [
       "same country",
-      "same family of dances",
-      "tempos that overlap"
+      "same family of dances"
      ]
     },
     {
-     "slug": "choobazi",
-     "name": "Choobazi",
+     "slug": "lurish-dances",
+     "name": "Lurish dances",
      "score": 1.5,
      "ready": false,
      "why": [
@@ -123344,28 +121868,6 @@
      ]
     },
     {
-     "slug": "kalbelia-india",
-     "name": "Kalbelia",
-     "score": 1.8,
-     "ready": true,
-     "why": [
-      "same country",
-      "same family of dances",
-      "tempos that overlap"
-     ]
-    },
-    {
-     "slug": "lezim",
-     "name": "Lezim",
-     "score": 1.8,
-     "ready": true,
-     "why": [
-      "same country",
-      "same family of dances",
-      "tempos that overlap"
-     ]
-    },
-    {
      "slug": "panthi",
      "name": "Panthi",
      "score": 1.8,
@@ -123397,8 +121899,28 @@
      ]
     },
     {
+     "slug": "kalbelia-india",
+     "name": "Kalbelia",
+     "score": 1.5,
+     "ready": true,
+     "why": [
+      "same country",
+      "same family of dances"
+     ]
+    },
+    {
      "slug": "kummi-tamil-nadu",
      "name": "Kummi",
+     "score": 1.5,
+     "ready": true,
+     "why": [
+      "same country",
+      "same family of dances"
+     ]
+    },
+    {
+     "slug": "lavani",
+     "name": "Lavani",
      "score": 1.5,
      "ready": true,
      "why": [
@@ -124245,10 +122767,9 @@
   },
   "tsamiko": {
    "entry": {
-    "score": 57,
+    "score": 52,
     "because": [
      "its profile says of its difficulty: intermediate",
-     "its music can be as slow as 70 beats a minute",
      "a lesson was found",
      "its steps are on record with counts",
      "its page holds everything on the starting line"
@@ -124259,13 +122780,12 @@
     {
      "slug": "syrtos",
      "name": "Syrtos",
-     "score": 5.3,
+     "score": 5.0,
      "ready": false,
      "why": [
       "siblings: they grew from one root",
       "same country",
       "same family of dances",
-      "tempos that overlap",
       "shared instruments: clarinet, laouto, violin"
      ]
     },
@@ -124880,127 +123400,11 @@
    ],
    "named": []
   },
-  "tuljak": {
+  "tumba-francesa": {
    "entry": {
     "score": 12,
     "because": [
      "its profile says of its difficulty: intermediate"
-    ],
-    "measure": "a first rule of thumb; not tested with learners"
-   },
-   "near": [
-    {
-     "slug": "estonian-folk-dance",
-     "name": "Estonian folk dance",
-     "score": 4.8,
-     "ready": false,
-     "why": [
-      "one is a variant of the other",
-      "same country",
-      "same family of dances",
-      "both danced in a pair"
-     ]
-    },
-    {
-     "slug": "ukrainian-dance",
-     "name": "Ukrainian dance",
-     "score": 1.6,
-     "ready": false,
-     "why": [
-      "same region",
-      "same family of dances",
-      "same meter",
-      "both danced in a pair"
-     ]
-    },
-    {
-     "slug": "hungarian-dance",
-     "name": "Hungarian dance",
-     "score": 1.6,
-     "ready": false,
-     "why": [
-      "same region",
-      "same family of dances",
-      "same meter",
-      "both danced in a pair"
-     ]
-    },
-    {
-     "slug": "liscio",
-     "name": "Liscio",
-     "score": 1.6,
-     "ready": false,
-     "why": [
-      "same region",
-      "same family of dances",
-      "same meter",
-      "both danced in a pair"
-     ]
-    },
-    {
-     "slug": "bailarico",
-     "name": "Bailarico",
-     "score": 1.6,
-     "ready": false,
-     "why": [
-      "same region",
-      "same family of dances",
-      "same meter",
-      "both danced in a pair"
-     ]
-    },
-    {
-     "slug": "ball-dels-cossiers",
-     "name": "Ball dels Cossiers",
-     "score": 1.6,
-     "ready": false,
-     "why": [
-      "same region",
-      "same family of dances",
-      "same meter",
-      "both danced in a pair"
-     ]
-    },
-    {
-     "slug": "balos",
-     "name": "Balos",
-     "score": 1.6,
-     "ready": false,
-     "why": [
-      "same region",
-      "same family of dances",
-      "same meter",
-      "both danced in a pair"
-     ]
-    },
-    {
-     "slug": "irish-set-dance",
-     "name": "Irish set dance",
-     "score": 1.6,
-     "ready": false,
-     "why": [
-      "same region",
-      "same family of dances",
-      "same meter",
-      "both danced in a pair"
-     ]
-    }
-   ],
-   "named": [
-    {
-     "name": "Kaerajaan",
-     "relation": "sibling",
-     "slug": "kaerajaan",
-     "state": "not_published"
-    }
-   ]
-  },
-  "tumba-francesa": {
-   "entry": {
-    "score": 17,
-    "because": [
-     "its profile says of its difficulty: intermediate",
-     "its music can be as slow as 110 beats a minute"
     ],
     "measure": "a first rule of thumb; not tested with learners"
    },
@@ -125292,14 +123696,13 @@
     {
      "slug": "finger-tutting",
      "name": "Finger Tutting",
-     "score": 5.5,
+     "score": 5.2,
      "ready": false,
      "why": [
       "it grew out of Tutting (dance)",
       "same country",
       "same family of dances",
       "same meter",
-      "tempos that overlap",
       "shared instruments: drum machine, synthesizer"
      ]
     },
@@ -125315,19 +123718,6 @@
      ]
     },
     {
-     "slug": "locking",
-     "name": "Locking",
-     "score": 4.1,
-     "ready": false,
-     "why": [
-      "listed as related on Tutting (dance)'s page",
-      "same country",
-      "same family of dances",
-      "same meter",
-      "tempos that overlap"
-     ]
-    },
-    {
      "slug": "robot",
      "name": "robot",
      "score": 3.9,
@@ -125337,6 +123727,18 @@
       "same country",
       "same family of dances",
       "shared instruments: drum machine, synthesizer"
+     ]
+    },
+    {
+     "slug": "locking",
+     "name": "Locking",
+     "score": 3.8,
+     "ready": false,
+     "why": [
+      "listed as related on Tutting (dance)'s page",
+      "same country",
+      "same family of dances",
+      "same meter"
      ]
     },
     {
@@ -126766,20 +125168,19 @@
      ]
     },
     {
-     "slug": "katrilli",
-     "name": "Katrilli",
-     "score": 1.55,
-     "ready": false,
+     "slug": "gay-gordons",
+     "name": "Gay Gordons",
+     "score": 1.5,
+     "ready": true,
      "why": [
       "same region",
       "same family of dances",
-      "same meter",
       "shared instruments: accordion"
      ]
     },
     {
-     "slug": "gay-gordons",
-     "name": "Gay Gordons",
+     "slug": "redowa",
+     "name": "redowa",
      "score": 1.5,
      "ready": true,
      "why": [
@@ -127148,28 +125549,6 @@
      ]
     },
     {
-     "slug": "kalbelia-india",
-     "name": "Kalbelia",
-     "score": 1.8,
-     "ready": true,
-     "why": [
-      "same country",
-      "same family of dances",
-      "tempos that overlap"
-     ]
-    },
-    {
-     "slug": "lezim",
-     "name": "Lezim",
-     "score": 1.8,
-     "ready": true,
-     "why": [
-      "same country",
-      "same family of dances",
-      "tempos that overlap"
-     ]
-    },
-    {
      "slug": "bhangra-india",
      "name": "Bhangra",
      "score": 1.5,
@@ -127190,6 +125569,16 @@
      ]
     },
     {
+     "slug": "kalbelia-india",
+     "name": "Kalbelia",
+     "score": 1.5,
+     "ready": true,
+     "why": [
+      "same country",
+      "same family of dances"
+     ]
+    },
+    {
      "slug": "kummi-tamil-nadu",
      "name": "Kummi",
      "score": 1.5,
@@ -127202,6 +125591,16 @@
     {
      "slug": "lavani",
      "name": "Lavani",
+     "score": 1.5,
+     "ready": true,
+     "why": [
+      "same country",
+      "same family of dances"
+     ]
+    },
+    {
+     "slug": "lezim",
+     "name": "Lezim",
      "score": 1.5,
      "ready": true,
      "why": [
@@ -128443,10 +126842,9 @@
   },
   "virginia-reel": {
    "entry": {
-    "score": 57,
+    "score": 52,
     "because": [
      "its profile says of its difficulty: intermediate",
-     "its music can be as slow as 110 beats a minute",
      "a lesson was found",
      "its steps are on record with counts",
      "its page holds everything on the starting line"
@@ -129193,18 +127591,6 @@
      ]
     },
     {
-     "slug": "gloving",
-     "name": "Gloving",
-     "score": 2.1,
-     "ready": true,
-     "why": [
-      "same country",
-      "same family of dances",
-      "same meter",
-      "tempos that overlap"
-     ]
-    },
-    {
      "slug": "breaking-usa",
      "name": "Breaking (B-boying)",
      "score": 2.1,
@@ -129217,15 +127603,27 @@
      ]
     },
     {
-     "slug": "moshing",
-     "name": "moshing",
+     "slug": "dab",
+     "name": "Dab",
      "score": 2.1,
-     "ready": true,
+     "ready": false,
      "why": [
       "same country",
       "same family of dances",
       "same meter",
-      "tempos that overlap"
+      "both danced alone"
+     ]
+    },
+    {
+     "slug": "breaking",
+     "name": "Breaking",
+     "score": 2.1,
+     "ready": false,
+     "why": [
+      "same country",
+      "same family of dances",
+      "same meter",
+      "both danced alone"
      ]
     }
    ],
@@ -129537,17 +127935,6 @@
      ]
     },
     {
-     "slug": "zwiefacher",
-     "name": "Zwiefacher",
-     "score": 4.3,
-     "ready": false,
-     "why": [
-      "one influenced the other",
-      "same country",
-      "tempos that overlap"
-     ]
-    },
-    {
      "slug": "viennese-waltz",
      "name": "Viennese Waltz",
      "score": 4.0,
@@ -129576,6 +127963,17 @@
      "ready": true,
      "why": [
       "one influenced the other",
+      "same region",
+      "same family of dances"
+     ]
+    },
+    {
+     "slug": "viennese-waltz-austria",
+     "name": "Viennese Waltz",
+     "score": 4.0,
+     "ready": false,
+     "why": [
+      "one is a variant of the other",
       "same region",
       "same family of dances"
      ]
@@ -132549,98 +130947,6 @@
     }
    ]
   },
-  "yemaya-dance": {
-   "entry": null,
-   "near": [
-    {
-     "slug": "bolero",
-     "name": "Bolero",
-     "score": 4.0,
-     "ready": true,
-     "why": [
-      "they share music",
-      "same country"
-     ]
-    },
-    {
-     "slug": "son-cubano",
-     "name": "Son Cubano",
-     "score": 4.0,
-     "ready": true,
-     "why": [
-      "they share music",
-      "same country"
-     ]
-    },
-    {
-     "slug": "cuban-rumba",
-     "name": "Cuban Rumba",
-     "score": 3.5,
-     "ready": true,
-     "why": [
-      "listed as related on Yemaya dance's page",
-      "same country",
-      "same family of dances"
-     ]
-    },
-    {
-     "slug": "yuka",
-     "name": "Yuka",
-     "score": 1.8,
-     "ready": false,
-     "why": [
-      "same country",
-      "same family of dances",
-      "same meter"
-     ]
-    },
-    {
-     "slug": "juego-de-man",
-     "name": "Juego de mani",
-     "score": 1.8,
-     "ready": false,
-     "why": [
-      "same country",
-      "same family of dances",
-      "same meter"
-     ]
-    },
-    {
-     "slug": "casino-cuban",
-     "name": "Casino",
-     "score": 1.5,
-     "ready": true,
-     "why": [
-      "same country",
-      "same family of dances"
-     ]
-    },
-    {
-     "slug": "pachanga",
-     "name": "pachanga",
-     "score": 1.5,
-     "ready": true,
-     "why": [
-      "same country",
-      "same family of dances"
-     ]
-    }
-   ],
-   "named": [
-    {
-     "name": "bolero",
-     "relation": "shares_music",
-     "slug": "bolero",
-     "state": "active_ready"
-    },
-    {
-     "name": "son cubano",
-     "relation": "shares_music",
-     "slug": "son-cubano",
-     "state": "active_ready"
-    }
-   ]
-  },
   "yingge-dance": {
    "entry": {
     "score": 27,
@@ -133006,10 +131312,9 @@
   },
   "zamacueca": {
    "entry": {
-    "score": 57,
+    "score": 52,
     "because": [
      "its profile says of its difficulty: intermediate",
-     "its music can be as slow as 100 beats a minute",
      "a lesson was found",
      "its steps are on record with counts",
      "its page holds everything on the starting line"
@@ -133566,8 +131871,8 @@
      ]
     },
     {
-     "slug": "amaggunju",
-     "name": "Amaggunju",
+     "slug": "okeme",
+     "name": "Okeme",
      "score": 1.55,
      "ready": false,
      "why": [
@@ -134110,30 +132415,6 @@
     }
    ]
   },
-  "zat-pwe-myanmar": {
-   "entry": {
-    "score": 12,
-    "because": [
-     "its profile says of its difficulty: intermediate"
-    ],
-    "measure": "a first rule of thumb; not tested with learners"
-   },
-   "near": [],
-   "named": [
-    {
-     "name": "Anyeint",
-     "relation": "variant",
-     "slug": "anyeint",
-     "state": "story_ready_teaching_withheld"
-    },
-    {
-     "name": "Burmese dance",
-     "relation": "parent",
-     "slug": "burmese-dance",
-     "state": "story_ready_teaching_withheld"
-    }
-   ]
-  },
   "zbojnicki": {
    "entry": {
     "score": 0,
@@ -134433,11 +132714,10 @@
   },
   "zeybek": {
    "entry": {
-    "score": 67,
+    "score": 62,
     "because": [
      "its profile says of its difficulty: intermediate",
      "no partner is needed",
-     "its music can be as slow as 60 beats a minute",
      "a lesson was found",
      "its steps are on record with counts",
      "its page holds everything on the starting line"
@@ -134459,12 +132739,11 @@
     {
      "slug": "dabke",
      "name": "Dabke",
-     "score": 2.8,
+     "score": 2.5,
      "ready": true,
      "why": [
       "listed as related on Zeybek's page",
-      "same family of dances",
-      "tempos that overlap"
+      "same family of dances"
      ]
     },
     {
@@ -134475,18 +132754,6 @@
      "why": [
       "listed as related on Zeybek's page",
       "same family of dances"
-     ]
-    },
-    {
-     "slug": "suleiman-aga",
-     "name": "Suleiman Aga",
-     "score": 2.09,
-     "ready": false,
-     "why": [
-      "same country",
-      "same family of dances",
-      "tempos that overlap",
-      "shared instruments: davul, zurna"
      ]
     },
     {
@@ -134510,25 +132777,36 @@
      ]
     },
     {
-     "slug": "halay",
-     "name": "Halay",
-     "score": 1.8,
-     "ready": true,
-     "why": [
-      "same country",
-      "same family of dances",
-      "tempos that overlap"
-     ]
-    },
-    {
-     "slug": "kamilierikos",
-     "name": "Kamilierikos",
-     "score": 1.8,
+     "slug": "akdagmadeni-halay",
+     "name": "Akdağmadeni halay",
+     "score": 1.79,
      "ready": false,
      "why": [
       "same country",
       "same family of dances",
-      "tempos that overlap"
+      "shared instruments: davul, zurna"
+     ]
+    },
+    {
+     "slug": "suleiman-aga",
+     "name": "Suleiman Aga",
+     "score": 1.79,
+     "ready": false,
+     "why": [
+      "same country",
+      "same family of dances",
+      "shared instruments: davul, zurna"
+     ]
+    },
+    {
+     "slug": "horon",
+     "name": "Horon",
+     "score": 1.75,
+     "ready": false,
+     "why": [
+      "same country",
+      "same family of dances",
+      "shared instruments: davul, zurna"
      ]
     }
    ],
@@ -134881,12 +133159,11 @@
     {
      "slug": "waltz",
      "name": "Waltz",
-     "score": 4.3,
+     "score": 4.0,
      "ready": true,
      "why": [
       "one influenced the other",
-      "same country",
-      "tempos that overlap"
+      "same country"
      ]
     },
     {
@@ -134926,22 +133203,20 @@
     {
      "slug": "landler",
      "name": "Landler",
-     "score": 2.8,
+     "score": 2.5,
      "ready": true,
      "why": [
       "listed as related on its page",
-      "same family of dances",
-      "tempos that overlap"
+      "same family of dances"
      ]
     },
     {
      "slug": "laendler",
      "name": "Landler",
-     "score": 2.3,
+     "score": 2.0,
      "ready": false,
      "why": [
-      "listed as related on its page",
-      "tempos that overlap"
+      "listed as related on its page"
      ]
     },
     {
@@ -135233,6 +133508,11 @@
     "named_by": 3
    },
    {
+    "slug": "kalela",
+    "name": "Kalela",
+    "named_by": 3
+   },
+   {
     "slug": "arcan",
     "name": "Arcan",
     "named_by": 2
@@ -135250,6 +133530,11 @@
    {
     "slug": "hooping",
     "name": "Hooping",
+    "named_by": 2
+   },
+   {
+    "slug": "hutsulka",
+    "name": "Hutsulka",
     "named_by": 2
    },
    {
@@ -135353,6 +133638,11 @@
     "named_by": 1
    },
    {
+    "slug": "gaga-rd",
+    "name": "Gaga",
+    "named_by": 1
+   },
+   {
     "slug": "graj",
     "name": "Graj",
     "named_by": 1
@@ -135365,11 +133655,6 @@
    {
     "slug": "indingala",
     "name": "Indingala",
-    "named_by": 1
-   },
-   {
-    "slug": "kaerajaan",
-    "name": "Kaerajaan",
     "named_by": 1
    },
    {
@@ -135408,11 +133693,6 @@
     "named_by": 1
    },
    {
-    "slug": "purpuri",
-    "name": "Purpuri",
-    "named_by": 1
-   },
-   {
     "slug": "robam-trot",
     "name": "Robam Trot",
     "named_by": 1
@@ -135435,6 +133715,11 @@
    {
     "slug": "stanky-legg",
     "name": "Stanky Legg",
+    "named_by": 1
+   },
+   {
+    "slug": "tuljak",
+    "name": "Tuljak",
     "named_by": 1
    },
    {
@@ -136804,7 +135089,7 @@
    [
     {
      "slug": "kalela",
-     "state": "building"
+     "state": "not_published"
     },
     {
      "slug": "kalela-dance",

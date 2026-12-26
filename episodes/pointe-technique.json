@@ -2,7 +2,7 @@
  "slug": "pointe-technique",
  "name": "Pointe technique",
  "pack_version": "e2",
- "built_at": "2026-12-26T03:48:18Z",
+ "built_at": "2026-12-26T07:57:20Z",
  "researched_at": "2026-12-10T00:50:43Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -126,7 +126,7 @@
      "Pointe work is set to orchestral classical ballet scores, romantic compositions, and contemporary music.",
      "Slow adagios utilize controlled relevé and piqué movements to match lyrical, sustained melodies played by strings and woodwinds.",
      "Listen for the Orchestral strings, Woodwinds, Brass, Timpani.",
-     "The pulse is 2/4, 3/4, 4/4, or 6/8 at about 110 beats a minute.",
+     "The pulse is 2/4, 3/4, 4/4, or 6/8.",
      "Pointe work is accompanied by full symphonic or chamber orchestration. Soft, sustained string and woodwind passages support slow adagio extensions and balances, while crisp staccato rhythms and percussion punctuate rapid jumps, turns, and allegro footwork."
     ],
     "on_screen": [
@@ -134,7 +134,10 @@
      "Verified recording — MISSING",
      "Waveform or rhythm-pattern graphic: Varies from sustained, lyrical adagio rhythms to sharp, accented allegro pulse patterns."
     ],
-    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original"
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "tempo"
+    ]
    },
    {
     "code": "costume",
@@ -215,16 +218,16 @@
   {
    "chapter": 1,
    "title": "First steps",
-   "goal": "Build ankle, leg, and core strength at the barre.",
-   "level": "Pre-Pointe Foundation",
+   "goal": "the first steps of Pointe technique",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 1 — First steps. Today: Build ankle, leg, and core strength at the barre..",
-      "Level: Pre-Pointe Foundation. Difficulty of the dance overall: advanced."
+      "Chapter 1 — First steps. Today: the first steps of Pointe technique.",
+      "Level: beginner. Difficulty of the dance overall: advanced."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -256,9 +259,12 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 77 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
@@ -267,8 +273,7 @@
      "narration": [
       "Step 1: Relevé: smooth articulation of the foot rolling from flat or demi-pointe onto full pointe",
       "Step 2: Échappé: sliding the feet from a closed position to an open position en pointe",
-      "Footwork from the sources: Extending the foot so the instep is fully stretched, toes perpendicular to the floor, resting squarely on the flat platform of the toe box.",
-      "Drill: Barre relevés in first and second positions"
+      "Footwork from the sources: Extending the foot so the instep is fully stretched, toes perpendicular to the floor, resting squarely on the flat platform of the toe box."
      ],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
@@ -284,8 +289,7 @@
      "duration_s": 150,
      "narration": [
       "Step 3: Piqué: stepping directly onto a straight leg on full pointe",
-      "Step 4: Sauté en pointe: springing into the air from plié and landing directly on the tips of the shoes",
-      "Drill: Tendus and jetés focusing on full instep extension"
+      "Step 4: Sauté en pointe: springing into the air from plié and landing directly on the tips of the shoes"
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo"
@@ -301,8 +305,7 @@
      "narration": [
       "Step A, then Step B, without stopping. Slow first.",
       "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: Two-foot balances in demi-pointe"
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
      ],
      "on_screen": [
       "Split screen: front view / back view",
@@ -321,14 +324,10 @@
       "Teachers of this dance warn against: using too much padding"
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Perform ankle plantarflexion and dorsiflexion articulation, toe points, and port de bras while seated upright in a chair. · For children: Pre-pointe balance games on soft flat shoes, practicing 'tiptoe tall as a giraffe' while maintaining straight posture."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Perform ankle plantarflexion and dorsiflexion articulation, toe points, and port de bras while seated upright in a chair.",
-      "For children: Pre-pointe balance games on soft flat shoes, practicing 'tiptoe tall as a giraffe' while maintaining straight posture."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -341,7 +340,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 110 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -350,7 +349,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Build ankle, leg, and core strength at the barre..",
+      "You can now: the first steps of Pointe technique.",
       "Originally developed in the Romantic era to symbolize supernatural weightlessness, spiritual grace, and ethereal figures like sylphs and Willis, pointe technique became a core aesthetic component of 19th-century classical repertory including Swan Lake, The Sleeping Beauty, and The Nutcracker.",
       "Next: Chapter 2."
      ],
@@ -365,16 +364,16 @@
   {
    "chapter": 2,
    "title": "Building the dance",
-   "goal": "Master proper weight placement on full pointe at the barre.",
-   "level": "Introductory Pointe Work",
+   "goal": "the building the dance of Pointe technique",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 2 — Building the dance. Today: Master proper weight placement on full pointe at the barre..",
-      "Level: Introductory Pointe Work. Difficulty of the dance overall: advanced."
+      "Chapter 2 — Building the dance. Today: the building the dance of Pointe technique.",
+      "Level: intermediate. Difficulty of the dance overall: advanced."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -406,9 +405,12 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 77 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
@@ -416,8 +418,7 @@
      "duration_s": 150,
      "narration": [
       "Step 1: Pas de bourrée en pointe: small, quick travelling steps performed while maintaining full height on pointe",
-      "Step 2: Retiré en pointe: drawing one foot up to the knee of the supporting leg while standing en pointe",
-      "Drill: Two-foot relevés rolling up through demi-pointe"
+      "Step 2: Retiré en pointe: drawing one foot up to the knee of the supporting leg while standing en pointe"
      ],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
@@ -433,8 +434,7 @@
      "duration_s": 150,
      "narration": [
       "Relevé en pointe: Rolling up smoothly through the foot to balance on the shoe platform.",
-      "Piqué sur la pointe: Stepping out directly onto a fully extended vertical leg.",
-      "Drill: Échappé to second position en pointe"
+      "Piqué sur la pointe: Stepping out directly onto a fully extended vertical leg."
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo",
@@ -451,8 +451,7 @@
      "narration": [
       "Step A, then Step B, without stopping. Slow first.",
       "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: Pas de bourrée transitions holding barre support"
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
      ],
      "on_screen": [
       "Split screen: front view / back view",
@@ -471,14 +470,10 @@
       "Teachers of this dance warn against: using too much padding"
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Perform ankle plantarflexion and dorsiflexion articulation, toe points, and port de bras while seated upright in a chair. · For children: Pre-pointe balance games on soft flat shoes, practicing 'tiptoe tall as a giraffe' while maintaining straight posture."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Perform ankle plantarflexion and dorsiflexion articulation, toe points, and port de bras while seated upright in a chair.",
-      "For children: Pre-pointe balance games on soft flat shoes, practicing 'tiptoe tall as a giraffe' while maintaining straight posture."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -491,7 +486,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 110 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -500,7 +495,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Master proper weight placement on full pointe at the barre..",
+      "You can now: the building the dance of Pointe technique.",
       "Historical pioneers of pointe work include Geneviève Gosselin, Amalia Brugnoli, Marie Taglioni, and Anna Pavlova.",
       "Next: Chapter 3."
      ],
@@ -515,16 +510,16 @@
   {
    "chapter": 3,
    "title": "Dancing it fully",
-   "goal": "Execute single-leg balances and dynamic transitions away from the barre.",
-   "level": "Center Precision",
+   "goal": "the dancing it fully of Pointe technique",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 3 — Dancing it fully. Today: Execute single-leg balances and dynamic transitions away from the barre..",
-      "Level: Center Precision. Difficulty of the dance overall: advanced."
+      "Chapter 3 — Dancing it fully. Today: the dancing it fully of Pointe technique.",
+      "Level: advanced. Difficulty of the dance overall: advanced."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -556,9 +551,12 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 77 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
@@ -566,8 +564,7 @@
      "duration_s": 150,
      "narration": [
       "Step 1: Pas de bourrée en pointe: small, quick travelling steps performed while maintaining full height on pointe",
-      "Step 2: Retiré en pointe: drawing one foot up to the knee of the supporting leg while standing en pointe",
-      "Drill: Center relevés on one foot"
+      "Step 2: Retiré en pointe: drawing one foot up to the knee of the supporting leg while standing en pointe"
      ],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
@@ -582,8 +579,7 @@
      "title": "Step B — the next layer",
      "duration_s": 150,
      "narration": [
-      "Sauté en pointe: Springing off the floor and landing directly en pointe.",
-      "Drill: Piqué turns across the diagonal"
+      "Sauté en pointe: Springing off the floor and landing directly en pointe."
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo",
@@ -600,8 +596,7 @@
      "narration": [
       "Step A, then Step B, without stopping. Slow first.",
       "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: Retiré balances en pointe"
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
      ],
      "on_screen": [
       "Split screen: front view / back view",
@@ -620,14 +615,10 @@
       "Teachers of this dance warn against: using too much padding"
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Perform ankle plantarflexion and dorsiflexion articulation, toe points, and port de bras while seated upright in a chair. · For children: Pre-pointe balance games on soft flat shoes, practicing 'tiptoe tall as a giraffe' while maintaining straight posture."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Perform ankle plantarflexion and dorsiflexion articulation, toe points, and port de bras while seated upright in a chair.",
-      "For children: Pre-pointe balance games on soft flat shoes, practicing 'tiptoe tall as a giraffe' while maintaining straight posture."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -640,7 +631,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 110 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -649,7 +640,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Execute single-leg balances and dynamic transitions away from the barre..",
+      "You can now: the dancing it fully of Pointe technique.",
       "Pointe technique descended from 18th-century French and Italian classical ballet traditions, evolving through Romantic ballet in Paris and 19th-century Russian Imperial academies into modern classical and contemporary ballet frameworks worldwide.",
       "You know the dance. Go and dance it with people."
      ],
@@ -666,7 +657,7 @@
   "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
   "rights_status": "not_assessed",
   "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
-  "tempo_bpm": 110,
+  "tempo_bpm": null,
   "meter": "2/4, 3/4, 4/4, or 6/8",
   "rhythm_pattern": "Varies from sustained, lyrical adagio rhythms to sharp, accented allegro pulse patterns.",
   "instruments": [
@@ -687,7 +678,7 @@
   ],
   "sound_description": "Pointe work is accompanied by full symphonic or chamber orchestration. Soft, sustained string and woodwind passages support slow adagio extensions and balances, while crisp staccato rhythms and percussion punctuate rapid jumps, turns, and allegro footwork.",
   "listen_before_composing": [],
-  "prompt": "Original instrumental composition in the musical world of Pointe technique (France, Italy). Meter 2/4, 3/4, 4/4, or 6/8. Tempo about 110 bpm. Rhythm pattern: Varies from sustained, lyrical adagio rhythms to sharp, accented allegro pulse patterns.. Instruments: Orchestral strings, Woodwinds, Brass, Timpani, Piano. Vocal style: Instrumental orchestral music; vocal accompaniment is rare in traditional repertory.. Form: Symphonic ballet suite structure, including variation, adagio, coda, and corps de ballet ensembles.. Mood: Ethereal, Lyrical, Dramatic, Virtuosic, Precise. It should sound like this: Pointe work is accompanied by full symphonic or chamber orchestration. Soft, sustained string and woodwind passages support slow adagio extensions and balances, while crisp staccato rhythms and percussion punctuate rapid jumps, turns, and allegro footwork. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "prompt": "Original instrumental composition in the musical world of Pointe technique (France, Italy). Meter 2/4, 3/4, 4/4, or 6/8. Rhythm pattern: Varies from sustained, lyrical adagio rhythms to sharp, accented allegro pulse patterns.. Instruments: Orchestral strings, Woodwinds, Brass, Timpani, Piano. Vocal style: Instrumental orchestral music; vocal accompaniment is rare in traditional repertory.. Form: Symphonic ballet suite structure, including variation, adagio, coda, and corps de ballet ensembles.. Mood: Ethereal, Lyrical, Dramatic, Virtuosic, Precise. It should sound like this: Pointe work is accompanied by full symphonic or chamber orchestration. Soft, sustained string and woodwind passages support slow adagio extensions and balances, while crisp staccato rhythms and percussion punctuate rapid jumps, turns, and allegro footwork. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
   "tracks": [
    {
     "id": "theme",
@@ -703,13 +694,13 @@
     "id": "lesson_slow",
     "use": "chapters: step practice",
     "length_s": 240,
-    "tempo_bpm": 77
+    "tempo_bpm": null
    },
    {
     "id": "lesson_full",
     "use": "chapters: dance it to the music",
     "length_s": 240,
-    "tempo_bpm": 110
+    "tempo_bpm": null
    }
   ],
   "rules": [
@@ -879,6 +870,7 @@
   ]
  },
  "gaps": [
+  "tempo (bpm)",
   "a verified recording to listen to",
   "licensed reference footage"
  ],
@@ -893,6 +885,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "ea12ddc776dd7b62cdc93cbb71f371e86b57c5745a6e261112e28079900fd394",
+ "input_fingerprint": "cfca2149e8a83e4fb32e508cc272c82701718737b46e499c81237ad301ed5d46",
  "hero_checked": "pass"
 }

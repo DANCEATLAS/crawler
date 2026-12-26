@@ -2,7 +2,7 @@
 
 *Status: draft · built 2026-12-26 · judge 10.0 · 8/8 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): a verified recording to listen to; licensed images (3 needed); licensed reference footage
+**Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; licensed images (3 needed); licensed reference footage
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)
@@ -45,12 +45,13 @@ MUSIC: diegetic (the video's own sound), underscore under narration
 NARRATION: Tsamiko music is set in a ternary 3/4 meter (with regional variations noted in 3/8 or 6/8).
 NARRATION: The tempo remains strict and deliberate, slowing down considerably in Epirote traditions.
 NARRATION: Listen for the Clarinet, Violin, Laouto, Daouli.
-NARRATION: The pulse is 3/4 at about 85 beats a minute.
+NARRATION: The pulse is 3/4.
 NARRATION: Stately 3/4 melodic phrases driven by resonant clarinet or zournas melodies over a steady, pulse-marking daouli or laouto accompaniment.
 ON SCREEN: Instrument names on screen as each is mentioned
 ON SCREEN: Verified recording — MISSING
 ON SCREEN: Waveform or rhythm-pattern graphic: Ternary 3/4 meter with deliberate accentuation on the primary beats
 MUSIC: the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original
+NEEDS: tempo
 
 ### 6. The costume and the setting (60 s) · `costume`
 NARRATION: Performers often wear traditional Greek dress, including the white pleated fustanella skirt historically worn by mainland fighters.
@@ -89,11 +90,11 @@ NARRATION: Sources: 4 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master handhold positioning and standard 6-measure footwork. · 13 min
+## Chapter 1 · First steps — the first steps of Tsamiko · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master handhold positioning and standard 6-measure footwork..
-NARRATION: Level: Beginner. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Tsamiko.
+NARRATION: Level: beginner. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -109,14 +110,14 @@ NARRATION: Count: 1-2-3-4-5-6-7. The meter is 3/4.
 NARRATION: Rhythm pattern: Ternary 3/4 meter with deliberate accentuation on the primary beats.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 59 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Measure 1: Side step to the right on the right foot (counts 1-2), cross left foot in front of right (count 3).
 NARRATION: Step 2: Measures 2-3: Repeat Measure 1 sequence twice more while moving right.
 NARRATION: Footwork from the sources: Precise lateral steps crossing in front, interspersed with low hops on the supporting leg.
-NARRATION: Drill: Practice holding elbows bent at 90 degrees in line.
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -125,7 +126,6 @@ COUNTS: 1-2-3-4-5-6-7 · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Measure 4: Side step to the right on the right foot (counts 1-2), slight hop on right foot while bending left leg behind right (count 3).
 NARRATION: Step 4: Measure 5: Side step to the left on the left foot (counts 1-2), cross right foot in front of left (count 3).
-NARRATION: Drill: Execute side-step and cross-step timing to a slow 3/4 count.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4-5-6-7 · repetitions: 3
@@ -134,7 +134,6 @@ COUNTS: 1-2-3-4-5-6-7 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Combine lateral right progression with hop-and-bend accents.
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -142,19 +141,17 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid rushing the steps; emphasis must remain on posture, control, and rhythm rather than speed.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform arm holds at chest height and tap side-cross steps with feet while seated. · For children: Follow-the-leader game where children take turns leading the line with simple creative poses.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform arm holds at chest height and tap side-cross steps with feet while seated. · For children: Follow-the-leader game where children take turns leading the line with simple creative poses. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4-5-6-7.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 85 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master handhold positioning and standard 6-measure footwork..
+NARRATION: You can now: the first steps of Tsamiko.
 NARRATION: Tsamiko serves as both a festive social dance and a national symbol of bravery and independence.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
@@ -181,8 +178,9 @@ NARRATION: Count: 1-2-3-4-5-6-7. The meter is 3/4.
 NARRATION: Rhythm pattern: Ternary 3/4 meter with deliberate accentuation on the primary beats.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 59 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Measure 6: Side step to the left on the left foot (counts 1-2), slight hop on left foot while bending right leg in front of left (count 3).
@@ -209,15 +207,13 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid rushing the steps; emphasis must remain on posture, control, and rhythm rather than speed.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform arm holds at chest height and tap side-cross steps with feet while seated. · For children: Follow-the-leader game where children take turns leading the line with simple creative poses.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform arm holds at chest height and tap side-cross steps with feet while seated. · For children: Follow-the-leader game where children take turns leading the line with simple creative poses. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4-5-6-7.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Open circle or curved line progressing counterclockwise.
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 85 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
@@ -248,8 +244,9 @@ NARRATION: Count: 1-2-3-4-5-6-7. The meter is 3/4.
 NARRATION: Rhythm pattern: Ternary 3/4 meter with deliberate accentuation on the primary beats.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 59 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Measure 5: Side step to the left on the left foot (counts 1-2), cross right foot in front of left (count 3).
@@ -277,15 +274,13 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid rushing the steps; emphasis must remain on posture, control, and rhythm rather than speed.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform arm holds at chest height and tap side-cross steps with feet while seated. · For children: Follow-the-leader game where children take turns leading the line with simple creative poses.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform arm holds at chest height and tap side-cross steps with feet while seated. · For children: Follow-the-leader game where children take turns leading the line with simple creative poses. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4-5-6-7.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Open circle or curved line progressing counterclockwise.
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 85 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
@@ -298,9 +293,9 @@ MUSIC: theme (10 s)
 
 ## Music brief (original, copyright-free)
 
-Original instrumental composition in the musical world of Tsamiko (Greece). Meter 3/4. Tempo about 85 bpm. Rhythm pattern: Ternary 3/4 meter with deliberate accentuation on the primary beats. Instruments: Clarinet, Violin, Laouto, Daouli, Zournas. Vocal style: Instrumental or accompanied by traditional Greek folk vocalists. Form: Strophic repeating melodic phrases structured around line progressions. Mood: Proud, Stately, Heroic, Deliberate. It should sound like this: Stately 3/4 melodic phrases driven by resonant clarinet or zournas melodies over a steady, pulse-marking daouli or laouto accompaniment. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
+Original instrumental composition in the musical world of Tsamiko (Greece). Meter 3/4. Rhythm pattern: Ternary 3/4 meter with deliberate accentuation on the primary beats. Instruments: Clarinet, Violin, Laouto, Daouli, Zournas. Vocal style: Instrumental or accompanied by traditional Greek folk vocalists. Form: Strophic repeating melodic phrases structured around line progressions. Mood: Proud, Stately, Heroic, Deliberate. It should sound like this: Stately 3/4 melodic phrases driven by resonant clarinet or zournas melodies over a steady, pulse-marking daouli or laouto accompaniment. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
 
-Tracks: theme (cold open and closing, 30 s); underscore (narration bed, low dynamics, 180 s); lesson_slow (chapters: step practice, 240 s, 59 bpm); lesson_full (chapters: dance it to the music, 240 s, 85 bpm)
+Tracks: theme (cold open and closing, 30 s); underscore (narration bed, low dynamics, 180 s); lesson_slow (chapters: step practice, 240 s); lesson_full (chapters: dance it to the music, 240 s)
 
 Rules: Original composition only — no sampling, no melody of any existing recording, no lyrics from any song. Traditional public-domain tunes may be used only when the profile names them and a public-domain source is on file; otherwise compose new material in the idiom. Keep the proportions true: the meter, the tempo range and the instrument roles the sources describe. Label every generated track with the tool, the date and this brief, so provenance is always clear.
 

@@ -95,11 +95,11 @@ NARRATION: Sources: 3 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the grounded stance and foot pivot mechanic. · 13 min
+## Chapter 1 · First steps — the first steps of Azonto · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the grounded stance and foot pivot mechanic..
-NARRATION: Level: Basic Stance & Pivot. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Azonto.
+NARRATION: Level: beginner. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -123,7 +123,6 @@ NEEDS: tempo
 NARRATION: Step 1: Plant one foot firmly while keeping the opposite foot on the ball to pivot and twist the leg.
 NARRATION: Step 2: Slouch the shoulders slightly, tilt the head to one side, and hold a flirtatious or defiant expression.
 NARRATION: Footwork from the sources: One foot planted firmly while the other pivots and twists on its ball.
-NARRATION: Drill: Practice holding slouched shoulders with head tilted.
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -132,7 +131,6 @@ COUNTS: 1-2-3-4 · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Bend the knees and engage the hips in sync with the musical beat.
 NARRATION: Step 4: Execute flowing circular motions with both hands, tracing space from head level down to the waist.
-NARRATION: Drill: Execute ball-of-foot pivots on the right leg while keeping the left foot planted.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4 · repetitions: 3
@@ -141,7 +139,6 @@ COUNTS: 1-2-3-4 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Combine knee bends with continuous foot pivoting.
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -150,9 +147,7 @@ MUSIC: lesson_slow then lesson_full
 NARRATION: Stiff non-expressive face, rigid posture without knee flex, or omitting the ball-of-foot pivot.
 NARRATION: Teachers of this dance warn against: tilting to the wrong side during shaku shaku
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform hand mimes (driving, washing, ironing) and facial expressions while seated, tapping feet on the floor to the beat. · For children: 'Mime the Chore' freeze game where children perform an Azonto chore gesture until the music stops.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform hand mimes (driving, washing, ironing) and facial expressions while seated, tapping feet on the floor to the beat. · For children: 'Mime the Chore' freeze game where children perform an Azonto chore gesture until the music stops. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4.
@@ -162,18 +157,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the grounded stance and foot pivot mechanic..
+NARRATION: You can now: the first steps of Azonto.
 NARRATION: Azonto functions as a communicative and highly expressive medium.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Add arm patterns and mimetic storytelling. · 13 min
+## Chapter 2 · Building the dance — the building the dance of Azonto · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Add arm patterns and mimetic storytelling..
-NARRATION: Level: Circular Arms & Mimes. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Azonto.
+NARRATION: Level: intermediate. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -195,7 +190,6 @@ NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Incorporate mimetic gestures such as driving, washing, or ironing while maintaining foot pivots.
-NARRATION: Drill: Trace circular hand paths from head to waist height.
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -204,7 +198,6 @@ COUNTS: 1-2-3-4 · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Ironing: Miming the back-and-forth pressing of clothes while pivoting on one foot.
 NARRATION: Driving: Steering an imaginary wheel while dropping levels with knee bends.
-NARRATION: Drill: Practice the 'ironing' hand mime while maintaining footwork.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -214,7 +207,6 @@ COUNTS: 1-2-3-4 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Practice the 'driving' gesture with dynamic level shifts.
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -223,9 +215,7 @@ MUSIC: lesson_slow then lesson_full
 NARRATION: Stiff non-expressive face, rigid posture without knee flex, or omitting the ball-of-foot pivot.
 NARRATION: Teachers of this dance warn against: tilting to the wrong side during shaku shaku
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform hand mimes (driving, washing, ironing) and facial expressions while seated, tapping feet on the floor to the beat. · For children: 'Mime the Chore' freeze game where children perform an Azonto chore gesture until the music stops.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform hand mimes (driving, washing, ironing) and facial expressions while seated, tapping feet on the floor to the beat. · For children: 'Mime the Chore' freeze game where children perform an Azonto chore gesture until the music stops. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4.
@@ -235,18 +225,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Add arm patterns and mimetic storytelling..
+NARRATION: You can now: the building the dance of Azonto.
 NARRATION: Key figures in the rise and popularization of Azonto include musical artists Sarkodie, E.L., Guru, Fuse ODG, Gasmilla, Castro, Stay Jay, Sister Deborah (Deborah Owusu-Bonsu), Buk Bak, and record producer NshonnaMusick.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Integrate comedic facial expressions and playful battles. · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Azonto · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Integrate comedic facial expressions and playful battles..
-NARRATION: Level: Facial Expressiveness & Battles. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Azonto.
+NARRATION: Level: advanced. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -269,7 +259,6 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Execute flowing circular motions with both hands, tracing space from head level down to the waist.
 NARRATION: Step 2: Incorporate mimetic gestures such as driving, washing, or ironing while maintaining foot pivots.
-NARRATION: Drill: Perform moves while maintaining a flirtatious or defiant smirk.
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -277,7 +266,6 @@ COUNTS: 1-2-3-4 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Washing: Scrubbing hands together in circular motions downward toward the waist.
-NARRATION: Drill: Alternate rapidly between different mimed chores on beat.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -287,7 +275,6 @@ COUNTS: 1-2-3-4 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Engage in a friendly face-to-face battle exchange.
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -296,9 +283,7 @@ MUSIC: lesson_slow then lesson_full
 NARRATION: Stiff non-expressive face, rigid posture without knee flex, or omitting the ball-of-foot pivot.
 NARRATION: Teachers of this dance warn against: tilting to the wrong side during shaku shaku
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform hand mimes (driving, washing, ironing) and facial expressions while seated, tapping feet on the floor to the beat. · For children: 'Mime the Chore' freeze game where children perform an Azonto chore gesture until the music stops.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform hand mimes (driving, washing, ironing) and facial expressions while seated, tapping feet on the floor to the beat. · For children: 'Mime the Chore' freeze game where children perform an Azonto chore gesture until the music stops. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4.
@@ -308,7 +293,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Integrate comedic facial expressions and playful battles..
+NARRATION: You can now: the dancing it fully of Azonto.
 NARRATION: Azonto descends from traditional Ga recreational dancing, specifically Kpanlogo, combined with modern Ghanaian hiplife and urban street culture.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

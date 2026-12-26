@@ -1,64 +1,7 @@
 {
   "candidate_material": {
-    "adaptations": {
-      "children": {
-        "avoid": [
-          "Real weapon props",
-          "High-impact acrobatic landings"
-        ],
-        "counts": "Simple 4-count rhythmic steps",
-        "duration_minutes": "15",
-        "game_version": "Animal gait imitation game practicing chalis and topkas (walking like lions, birds, and deer)."
-      },
-      "derived": true,
-      "seniors": {
-        "avoid": [
-          "Jumps",
-          "Acrobatic flips",
-          "Heavy full-face heavy masks restricting vision"
-        ],
-        "counts": "Slow 4-count rhythm matching simple drum patterns.",
-        "seated_version": "Seated gestural practice focusing on chest, arm, and facial/head posture representation of epic characters.",
-        "standing_version": "Gentle standing stances omitting high jumps and acrobatic combat rolls.",
-        "tempo_and_range": "Reduced tempo with limited limb extension."
-      }
-    },
-    "interaction_profile": {
-      "feedback_rules": [],
-      "learning_units": [],
-      "prerequisites": [],
-      "social_formats": []
-    },
-    "movement_profile": {
-      "arms_and_hands": "Stylized mock combat gestures holding weapons or symbolic poses depicting mythological characters.",
-      "difficulty": "advanced",
-      "footwork": "Extensive ground gaits, wide martial stances, leaps, and animal-like walking steps.",
-      "formation_and_space": "Performed in an open circular arena (akhada or asar).",
-      "hips_and_torso": "Highly active torso rotations supporting dramatic jumps, turns, and acrobatic combat maneuvers.",
-      "levels_and_jumps": "High athletic leaps, acrobatic flips, and ground-level crouched combat postures.",
-      "partnering": "Mock combat pairings and group theatrical portrayals of epic scenes.",
-      "posture": "Upright, dynamic stance blending virile martial readiness (Tandava) with fluid bodily curves (Lasya).",
-      "signature_moves": [
-        {
-          "description": "Mock combat techniques derived from traditional martial arts.",
-          "name": "Khel"
-        },
-        {
-          "description": "Stylized gaits imitating animal movements.",
-          "name": "Chalis"
-        },
-        {
-          "description": "Stylized bird gaits and leaps.",
-          "name": "Topkas"
-        },
-        {
-          "description": "Movements modeled on the daily domestic chores of village housewives.",
-          "name": "Uflis"
-        }
-      ],
-      "tempo_feel": "Energetic, rhythmic, dynamic acceleration during battle sequences.",
-      "what_to_avoid": "Avoid modern superficial footwork; maintain authentic martial stances and specific stylized gaits."
-    },
+    "interaction_profile": {},
+    "movement_profile": {},
     "music_profile": {
       "instruments": [
         "mohuri",
@@ -81,20 +24,10 @@
       "tempo_bpm": "not described in sources",
       "vocal_style": "Instrumental driven; spoken texts limited to brief introductions"
     },
-    "teaching": {
-      "basic_steps": [
-        "Khel (mock combat martial stances)",
-        "Chalis (stylized animal walking gaits)",
-        "Topkas (bird-inspired leaps and steps)",
-        "Uflis (gestural steps based on domestic village chores)"
-      ],
-      "formation": "Open circular arena (akhada)",
-      "level_notes": "Requires high physical stamina, martial agility, and acrobatic flexibility.",
-      "rhythm": "Rhythmic folk patterns anchored by dhol and dhumsa drums"
-    }
+    "teaching": {}
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "e54ba38326e829205d39b577f50460b9ad3041d8b77275dec81b7175a0e97cee",
+  "fingerprint": "28a167079b8d85a7b6235f6e47d4cf5aa91a0bcf90e5a922f962d8757a796fda",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -117,6 +50,7 @@
       "Two musically reviewed choices with composition AND recording rights for intended uses"
     ],
     "video": [
+      "Timestamped movement and teaching evidence with observation limits",
       "Compare independent teachers/variants; preserve unique methods",
       "Investigate: What specific visual footage exists documenting step-by-step training of uflis and topkas gaits? Evidence needed: Sangeet Natak Akademi archived instructional videos."
     ]
@@ -161,11 +95,5 @@
     "https://archive.org/details/celebrationoflif0000pani"
   ],
   "state": "teaching_withheld",
-  "video_evidence": [
-    {
-      "file": "pedagogy/videos/-x3Qqn3eEBo.json",
-      "status": "candidate_unreviewed",
-      "url": "https://www.youtube.com/watch?v=-x3Qqn3eEBo"
-    }
-  ]
+  "video_evidence": []
 }

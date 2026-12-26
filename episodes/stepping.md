@@ -93,11 +93,11 @@ NARRATION: Sources: 4 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the primary body-percussion strikes · 13 min
+## Chapter 1 · First steps — the first steps of stepping · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the primary body-percussion strikes.
-NARRATION: Level: Foundation. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 1 — First steps. Today: the first steps of stepping.
+NARRATION: Level: beginner. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -121,7 +121,6 @@ NEEDS: tempo
 NARRATION: Step 1: Stomp right foot heavily onto floor to create bass beat
 NARRATION: Step 2: Clap both hands crisply in front of chest
 NARRATION: Footwork from the sources: Heavy foot stomps, walking in circles, marching steps, and percussive heel-toe strikes.
-NARRATION: Drill: Practice alternating heavy right and left foot stomps on a 4-count beat.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -130,7 +129,6 @@ COUNTS: 5-6-7-and · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Slap right thigh with open palm
 NARRATION: Step 4: Stomp left foot firmly while chanting organizational cadence
-NARRATION: Drill: Add crisp chest-level hand claps on counts 2 and 4.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 5-6-7-and · repetitions: 3
@@ -139,7 +137,6 @@ COUNTS: 5-6-7-and · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Combine stomp-clap combinations with open-palm thigh slaps.
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -147,9 +144,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid executing signature organization-specific moves or chants (e.g. Q Hop, Alpha Train) if not an initiated member of that specific fraternity or sorority.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform hand claps, chest pats, and alternating seated foot stomps on a firm chair. · For children: Call-and-response clapping game where kids echo the leader's rhythmic body-strikes and vocal chants.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform hand claps, chest pats, and alternating seated foot stomps on a firm chair. · For children: Call-and-response clapping game where kids echo the leader's rhythmic body-strikes and vocal chants. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 5-6-7-and.
@@ -159,18 +154,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the primary body-percussion strikes.
+NARRATION: You can now: the first steps of stepping.
 NARRATION: Stepping serves as a visual and auditory declaration of organizational brotherhood, sisterhood, unit solidarity, and historical lineage.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Integrate spoken-word chants with percussive execution · 13 min
+## Chapter 2 · Building the dance — the building the dance of stepping · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Integrate spoken-word chants with percussive execution.
-NARRATION: Level: Rhythm & Voice. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of stepping.
+NARRATION: Level: intermediate. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -193,7 +188,6 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Stomp right foot heavily onto floor to create bass beat
 NARRATION: Step 2: Clap both hands crisply in front of chest
-NARRATION: Drill: Recite a call-and-response chant while maintaining steady foot stomps.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -204,7 +198,6 @@ NARRATION: Step 3: Slap right thigh with open palm
 NARRATION: Step 4: Stomp left foot firmly while chanting organizational cadence
 NARRATION: The Alpha Train: Staple signature routine move belonging to Alpha Phi Alpha fraternity.
 NARRATION: The Q Hop: Signature acrobatic jump move originating from Omega Psi Phi fraternity.
-NARRATION: Drill: Execute synchronized turning steps in a 4-person line formation.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -221,9 +214,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid executing signature organization-specific moves or chants (e.g. Q Hop, Alpha Train) if not an initiated member of that specific fraternity or sorority.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform hand claps, chest pats, and alternating seated foot stomps on a firm chair. · For children: Call-and-response clapping game where kids echo the leader's rhythmic body-strikes and vocal chants.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform hand claps, chest pats, and alternating seated foot stomps on a firm chair. · For children: Call-and-response clapping game where kids echo the leader's rhythmic body-strikes and vocal chants. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 5-6-7-and.
@@ -233,18 +224,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Integrate spoken-word chants with percussive execution.
+NARRATION: You can now: the building the dance of stepping.
 NARRATION: Key pioneers in modern stepping include Frank Mercardo Valdes, who created the first nationally syndicated step contest television program *S.T.O.M.P.* in 1992 alongside producers World African Network and Vic Bulluck.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Execute precision line changes and group cadences · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of stepping · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Execute precision line changes and group cadences.
-NARRATION: Level: Formations. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of stepping.
+NARRATION: Level: advanced. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -267,7 +258,6 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Slap right thigh with open palm
 NARRATION: Step 2: Stomp left foot firmly while chanting organizational cadence
-NARRATION: Drill: Perform close-order drill shifts while maintaining percussive clapping.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -277,7 +267,6 @@ COUNTS: 5-6-7-and · repetitions: 3
 NARRATION: The Nut Cracker: Signature percussive routine move unique to Phi Beta Sigma fraternity.
 NARRATION: The Dove: Signature stylized movement routine unique to Zeta Phi Beta sorority.
 NARRATION: The Poodle Prance: Signature rhythmic walk move belonging to Sigma Gamma Rho sorority.
-NARRATION: Drill: Run a continuous acapella step sequence with a squad leader call.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -294,9 +283,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid executing signature organization-specific moves or chants (e.g. Q Hop, Alpha Train) if not an initiated member of that specific fraternity or sorority.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform hand claps, chest pats, and alternating seated foot stomps on a firm chair. · For children: Call-and-response clapping game where kids echo the leader's rhythmic body-strikes and vocal chants.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform hand claps, chest pats, and alternating seated foot stomps on a firm chair. · For children: Call-and-response clapping game where kids echo the leader's rhythmic body-strikes and vocal chants. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 5-6-7-and.
@@ -306,7 +293,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Execute precision line changes and group cadences.
+NARRATION: You can now: the dancing it fully of stepping.
 NARRATION: Stepping derives directly from eighteenth-century African American plantation body-percussion traditions forged after the colonial ban on slave drumming post-1739.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

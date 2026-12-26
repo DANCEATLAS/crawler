@@ -94,11 +94,11 @@ NARRATION: Sources: 4 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master row alignment and basic foot hopping · 13 min
+## Chapter 1 · First steps — the first steps of Al-Ayyala · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master row alignment and basic foot hopping.
-NARRATION: Level: Beginner. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Al-Ayyala.
+NARRATION: Level: beginner. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -122,7 +122,6 @@ NEEDS: tempo
 NARRATION: Step 1: Stand in line shoulder-to-shoulder, holding a thin bamboo stick vertically in one hand.
 NARRATION: Step 2: Step hopping from foot to foot in place or with small forward-backward shifts.
 NARRATION: Footwork from the sources: Hopping rhythmically from one foot to the other (saltellano da un piede all'altro); in Oman, swaying steps moving forward and back.
-NARRATION: Drill: Practice alternating weight from foot to foot in place.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -131,7 +130,6 @@ COUNTS: count the irregular repeated pattern bar out loud, then in pairs of bars
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Tilt and nod the head synchronously up and down to the drum rhythm.
 NARRATION: Step 4: Raise and lower the bamboo stick in cadence with the head movement and chanted drum count.
-NARRATION: Drill: Hold a light wooden dowel vertically at shoulder height.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: count the irregular repeated pattern bar out loud, then in pairs of bars · repetitions: 3
@@ -140,7 +138,6 @@ COUNTS: count the irregular repeated pattern bar out loud, then in pairs of bars
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Coordinate soft head nods with every downbeat.
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -148,9 +145,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid out-of-sync head nodding; avoid mishandling wooden or metal weapon props near central musicians.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Performers sit in facing rows, holding light bamboo dowels and practicing rhythmic up-and-down arm and head movements to drum counts. · For children: 'Mirror Battle Line': two lines of kids copy the lead dancer's stick tilts and drum counts, earning points for unison movement.
 MUSIC: silence
-OPTIONS: Seated or supported option: Performers sit in facing rows, holding light bamboo dowels and practicing rhythmic up-and-down arm and head movements to drum counts. · For children: 'Mirror Battle Line': two lines of kids copy the lead dancer's stick tilts and drum counts, earning points for unison movement. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: count the irregular repeated pattern bar out loud, then in pairs of bars.
@@ -160,18 +155,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master row alignment and basic foot hopping.
+NARRATION: You can now: the first steps of Al-Ayyala.
 NARRATION: Al-Ayyala is regularly performed during national holidays, weddings, official state visits, cultural festivals, and major sporting events such as football matches across the UAE, Oman, and Qatar.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Synchronize bamboo tilting and chanted poetry rhythm · 13 min
+## Chapter 2 · Building the dance — the building the dance of Al-Ayyala · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Synchronize bamboo tilting and chanted poetry rhythm.
-NARRATION: Level: Intermediate. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Al-Ayyala.
+NARRATION: Level: intermediate. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -193,7 +188,6 @@ NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: For female performers in front: sway torso and flip long hair rhythmically from side to side (al-naash).
-NARRATION: Drill: Combine foot-hopping with rhythmic stick elevation.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -202,7 +196,6 @@ COUNTS: count the irregular repeated pattern bar out loud, then in pairs of bars
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Bamboo Stick Nodding: Synchronized up-and-down tilting of thin bamboo sticks matched exactly to head movements and drum beats.
 NARRATION: Al-Naash (Hair Tossing): Side-to-side rhythmic whipping of long hair by women standing at the front of the line.
-NARRATION: Drill: Practice call-and-response chant cadence while maintaining posture.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -212,7 +205,6 @@ COUNTS: count the irregular repeated pattern bar out loud, then in pairs of bars
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Execute the Omani camel-sway forward and backward shift.
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -220,9 +212,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid out-of-sync head nodding; avoid mishandling wooden or metal weapon props near central musicians.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Performers sit in facing rows, holding light bamboo dowels and practicing rhythmic up-and-down arm and head movements to drum counts. · For children: 'Mirror Battle Line': two lines of kids copy the lead dancer's stick tilts and drum counts, earning points for unison movement.
 MUSIC: silence
-OPTIONS: Seated or supported option: Performers sit in facing rows, holding light bamboo dowels and practicing rhythmic up-and-down arm and head movements to drum counts. · For children: 'Mirror Battle Line': two lines of kids copy the lead dancer's stick tilts and drum counts, earning points for unison movement. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: count the irregular repeated pattern bar out loud, then in pairs of bars.
@@ -232,18 +222,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Synchronize bamboo tilting and chanted poetry rhythm.
+NARRATION: You can now: the building the dance of Al-Ayyala.
 NARRATION: The Dubai Department of Tourism and Commerce Marketing established the Shaikh Hamdan bin Mohammed bin Rashid Al Maktoum Championship in 2002, incorporating a competitive Yowlah Championship.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Perform central weapon trickery or al-naash dynamics · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Al-Ayyala · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Perform central weapon trickery or al-naash dynamics.
-NARRATION: Level: Advanced. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Al-Ayyala.
+NARRATION: Level: advanced. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -266,7 +256,6 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Raise and lower the bamboo stick in cadence with the head movement and chanted drum count.
 NARRATION: Step 2: For female performers in front: sway torso and flip long hair rhythmically from side to side (al-naash).
-NARRATION: Drill: Practice vertical prop throws and hand-catches while stepping.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -275,7 +264,6 @@ COUNTS: count the irregular repeated pattern bar out loud, then in pairs of bars
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Camel Head Sway: Forward-and-backward rock step in Omani tradition simulating the gait of a moving camel.
 NARRATION: Weapon Twirling: Solo performance in the center aisle involving throwing and catching dummy or real rifles and swords.
-NARRATION: Drill: Master head-sweeping dynamics for al-naash hair tossing without losing balance.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -292,9 +280,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid out-of-sync head nodding; avoid mishandling wooden or metal weapon props near central musicians.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Performers sit in facing rows, holding light bamboo dowels and practicing rhythmic up-and-down arm and head movements to drum counts. · For children: 'Mirror Battle Line': two lines of kids copy the lead dancer's stick tilts and drum counts, earning points for unison movement.
 MUSIC: silence
-OPTIONS: Seated or supported option: Performers sit in facing rows, holding light bamboo dowels and practicing rhythmic up-and-down arm and head movements to drum counts. · For children: 'Mirror Battle Line': two lines of kids copy the lead dancer's stick tilts and drum counts, earning points for unison movement. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: count the irregular repeated pattern bar out loud, then in pairs of bars.
@@ -304,7 +290,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Perform central weapon trickery or al-naash dynamics.
+NARRATION: You can now: the dancing it fully of Al-Ayyala.
 NARRATION: Al-Ayyala belongs to the broader family of Arabian Peninsula weapon and battle performance traditions.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

@@ -2,7 +2,7 @@
 
 *Status: draft · built 2026-12-26 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): a verified recording to listen to; licensed images (3 needed)
+**Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; licensed images (3 needed)
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)
@@ -46,12 +46,13 @@ MUSIC: diegetic (the video's own sound), underscore under narration
 NARRATION: The primary instrument is the tambourine (tamburello or tammorra), which provides a driving, irregular, or frantic beat.
 NARRATION: Melodic accompaniment includes the mandolin, guitar, accordion, and occasionally the zampogna (bagpipes) or lyra.
 NARRATION: Listen for the Tambourine, Mandolin, Guitar, Accordion.
-NARRATION: The pulse is 6/8 at about 140 beats a minute.
+NARRATION: The pulse is 6/8.
 NARRATION: A driving, percussive sound dominated by the rapid-fire shaking and striking of tambourines, overlaid with bright, staccato mandolin or accordion melodies.
 ON SCREEN: Instrument names on screen as each is mentioned
 ON SCREEN: Listen later: La Danza — Gioachino Rossini; Pizzica enregistrée à Galatone — Alan Lomax (1954)
 ON SCREEN: Waveform or rhythm-pattern graphic: Continuous triplets with heavy accents on the first beat of each measure.
 MUSIC: the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original
+NEEDS: tempo
 
 ### 6. The costume and the setting (60 s) · `costume`
 NARRATION: Traditional performances occur in town squares, during religious pilgrimages, or at weddings.
@@ -93,11 +94,11 @@ NARRATION: Sources: 9 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the basic skipping step · 13 min
+## Chapter 1 · First steps — the first steps of Tarantella · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the basic skipping step.
-NARRATION: Level: 1. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Tarantella.
+NARRATION: Level: beginner. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -113,14 +114,14 @@ NARRATION: Count: 1-2-1-2. The meter is 6/8.
 NARRATION: Rhythm pattern: Continuous triplets with heavy accents on the first beat of each measure..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 98 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Step on right foot
 NARRATION: Step 2: Cross left foot raised in front
 NARRATION: Footwork from the sources: Characterized by 'skipping steps' (a step followed by a hop) and stationary steps where one leg is raised and crossed in front.
-NARRATION: Drill: Step-hop in place to a slow 6/8 count
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -129,7 +130,6 @@ COUNTS: 1-2-1-2 · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Hop on right foot
 NARRATION: Step 4: Repeat on opposite side
-NARRATION: Drill: 8 skips forward, 8 skips back
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-2-1-2 · repetitions: 3
@@ -138,7 +138,6 @@ COUNTS: 1-2-1-2 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Maintaining posture while arms are raised
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -146,30 +145,28 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid physical contact with partners unless specified by a modern regional variant; do not lose the triplet feel of the 6/8 meter.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the 'step-hop' rhythm using heel taps and knee lifts while seated; use hand-clapping to mimic the tambourine. · For children: A 'freeze dance' where children skip in a circle and must stop or change direction when the tambourine stops.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the 'step-hop' rhythm using heel taps and knee lifts while seated; use hand-clapping to mimic the tambourine. · For children: A 'freeze dance' where children skip in a circle and must stop or change direction when the tambourine stops. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-1-2.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 140 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the basic skipping step.
+NARRATION: You can now: the first steps of Tarantella.
 NARRATION: The dance serves multiple roles: a therapeutic 'emergency therapy' for psychological or physical distress, a courtship ritual between couples, and a communal celebration for religious holidays like the feast of Saints Peter and Paul.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Directional changes and turns · 13 min
+## Chapter 2 · Building the dance — the building the dance of Tarantella · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Directional changes and turns.
-NARRATION: Level: 2. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Tarantella.
+NARRATION: Level: intermediate. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -185,13 +182,13 @@ NARRATION: Count: 1-2-1-2. The meter is 6/8.
 NARRATION: Rhythm pattern: Continuous triplets with heavy accents on the first beat of each measure..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 98 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Execute 8 skipping steps (step-hop) advancing
 NARRATION: Step 2: Execute 8 skipping steps backward
-NARRATION: Drill: Clockwise circle skipping
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -200,7 +197,6 @@ COUNTS: 1-2-1-2 · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Skipping Step: A hop preceded by a step, danced staccato.
 NARRATION: The Duel: A competitive interaction where the dancer tries to outlast the drummer's speed.
-NARRATION: Drill: Rapid direction switch on a musical cue
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -210,7 +206,6 @@ COUNTS: 1-2-1-2 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Four hops on one leg while turning
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -218,30 +213,28 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid physical contact with partners unless specified by a modern regional variant; do not lose the triplet feel of the 6/8 meter.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the 'step-hop' rhythm using heel taps and knee lifts while seated; use hand-clapping to mimic the tambourine. · For children: A 'freeze dance' where children skip in a circle and must stop or change direction when the tambourine stops.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the 'step-hop' rhythm using heel taps and knee lifts while seated; use hand-clapping to mimic the tambourine. · For children: A 'freeze dance' where children skip in a circle and must stop or change direction when the tambourine stops. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-1-2.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Danced in a circle (ronde) or as facing couples within a circle; involves advancing and retreating paths.
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 140 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Directional changes and turns.
+NARRATION: You can now: the building the dance of Tarantella.
 NARRATION: Key traditional groups include Canzoniere Grecanico Salentino and Officina Zoé.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — The Courtship Duel · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Tarantella · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: The Courtship Duel.
-NARRATION: Level: 3. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Tarantella.
+NARRATION: Level: advanced. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -257,13 +250,13 @@ NARRATION: Count: 1-2-1-2. The meter is 6/8.
 NARRATION: Rhythm pattern: Continuous triplets with heavy accents on the first beat of each measure..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 98 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Execute 8 skipping steps (step-hop) advancing
 NARRATION: Step 2: Execute 8 skipping steps backward
-NARRATION: Drill: Facing a partner without contact
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -272,7 +265,6 @@ COUNTS: 1-2-1-2 · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Skipping Step: A hop preceded by a step, danced staccato.
 NARRATION: The Duel: A competitive interaction where the dancer tries to outlast the drummer's speed.
-NARRATION: Drill: Advancing and retreating while playing imaginary castanets
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -282,7 +274,6 @@ COUNTS: 1-2-1-2 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Increasing tempo to 'prestissimo' while maintaining the step-hop
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -290,19 +281,17 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid physical contact with partners unless specified by a modern regional variant; do not lose the triplet feel of the 6/8 meter.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the 'step-hop' rhythm using heel taps and knee lifts while seated; use hand-clapping to mimic the tambourine. · For children: A 'freeze dance' where children skip in a circle and must stop or change direction when the tambourine stops.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the 'step-hop' rhythm using heel taps and knee lifts while seated; use hand-clapping to mimic the tambourine. · For children: A 'freeze dance' where children skip in a circle and must stop or change direction when the tambourine stops. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-1-2.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Danced in a circle (ronde) or as facing couples within a circle; involves advancing and retreating paths.
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 140 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: The Courtship Duel.
+NARRATION: You can now: the dancing it fully of Tarantella.
 NARRATION: The Neapolitan version is theorized to be a 15th-century fusion of the Spanish Fandango and the Moresque 'ballo di sfessartia'.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts
@@ -311,9 +300,9 @@ MUSIC: theme (10 s)
 
 ## Music brief (original, copyright-free)
 
-Original instrumental composition in the musical world of Tarantella (Italy). Meter 6/8. Tempo about 140 bpm. Rhythm pattern: Continuous triplets with heavy accents on the first beat of each measure.. Instruments: Tambourine, Mandolin, Guitar, Accordion, Castanets. Vocal style: High-energy, often improvised lyrics, sometimes featuring a central singer.. Form: Binary form with alternating minor and major sections.. Mood: frenetic, upbeat, agitated, joyful, therapeutic. It should sound like this: A driving, percussive sound dominated by the rapid-fire shaking and striking of tambourines, overlaid with bright, staccato mandolin or accordion melodies. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
+Original instrumental composition in the musical world of Tarantella (Italy). Meter 6/8. Rhythm pattern: Continuous triplets with heavy accents on the first beat of each measure.. Instruments: Tambourine, Mandolin, Guitar, Accordion, Castanets. Vocal style: High-energy, often improvised lyrics, sometimes featuring a central singer.. Form: Binary form with alternating minor and major sections.. Mood: frenetic, upbeat, agitated, joyful, therapeutic. It should sound like this: A driving, percussive sound dominated by the rapid-fire shaking and striking of tambourines, overlaid with bright, staccato mandolin or accordion melodies. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
 
-Tracks: theme (cold open and closing, 30 s); underscore (narration bed, low dynamics, 180 s); lesson_slow (chapters: step practice, 240 s, 98 bpm); lesson_full (chapters: dance it to the music, 240 s, 140 bpm)
+Tracks: theme (cold open and closing, 30 s); underscore (narration bed, low dynamics, 180 s); lesson_slow (chapters: step practice, 240 s); lesson_full (chapters: dance it to the music, 240 s)
 
 Listen before composing (never copy): La Danza — Gioachino Rossini; Pizzica enregistrée à Galatone — Alan Lomax (1954)
 

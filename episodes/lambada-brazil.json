@@ -2,7 +2,7 @@
  "slug": "lambada-brazil",
  "name": "Lambada",
  "pack_version": "e2",
- "built_at": "2026-12-26T03:48:18Z",
+ "built_at": "2026-12-26T07:57:20Z",
  "researched_at": "2026-12-22T18:08:36Z",
  "qc_score": 9.5,
  "status": "draft",
@@ -127,7 +127,7 @@
      "The music began as a fusion of Carimbó with metallic and electronic Caribbean sounds.",
      "Key instruments include drums made of thinned wood trunks (in its Carimbó roots) and the electric guitar (Guitarrada).",
      "Listen for the Electric guitar, Drums, Synthesizers, Bass guitar.",
-     "The pulse is 4/4 at about 100 beats a minute.",
+     "The pulse is 4/4.",
      "A fusion of Caribbean metallic and electronic sounds with Brazilian Carimbó. It features a driving, syncopated 4/4 beat, prominent electric guitar riffs (Guitarrada), and bright synthesizer melodies."
     ],
     "on_screen": [
@@ -135,7 +135,10 @@
      "Listen later: Lambada (Chorando se foi) — Kaoma; Lambada (Sambão) — Pinduca; Lambada das Quebradas — Mestre Vieira",
      "Waveform or rhythm-pattern graphic: Strongly syncopated with a 'quick-quick-slow' pulse"
     ],
-    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original"
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "tempo"
+    ]
    },
    {
     "code": "costume",
@@ -221,16 +224,16 @@
   {
    "chapter": 1,
    "title": "First steps",
-   "goal": "Master the side-to-side weight transfer",
-   "level": "Beginner",
+   "goal": "the first steps of Lambada",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 1 — First steps. Today: Master the side-to-side weight transfer.",
-      "Level: Beginner. Difficulty of the dance overall: intermediate."
+      "Chapter 1 — First steps. Today: the first steps of Lambada.",
+      "Level: beginner. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -262,9 +265,12 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 70 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
@@ -273,8 +279,7 @@
      "narration": [
       "Step 1: Adopt a close embrace with arched legs",
       "Step 2: Step side-to-side on the 'quick-quick-slow' rhythm (1, 2, and)",
-      "Footwork from the sources: Side-to-side steps on 'quick-quick-slow' counts; no front-to-back movement in original form",
-      "Drill: Side-to-side stepping in place with arched legs"
+      "Footwork from the sources: Side-to-side steps on 'quick-quick-slow' counts; no front-to-back movement in original form"
      ],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); three repetitions",
@@ -290,8 +295,7 @@
      "duration_s": 150,
      "narration": [
       "Step 3: Incorporate a lateral hip swing with body lifting and lowering on each beat",
-      "Step 4: Execute a reactive outward rotation of the free leg on the 'slow' count",
-      "Drill: Isolating hip sways from the shoulders"
+      "Step 4: Execute a reactive outward rotation of the free leg on the 'slow' count"
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo"
@@ -307,8 +311,7 @@
      "narration": [
       "Step A, then Step B, without stopping. Slow first.",
       "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: The 'quick-quick-slow' weight shift"
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
      ],
      "on_screen": [
       "Split screen: front view / back view",
@@ -324,14 +327,10 @@
       "Separating from the partner (traditionally grounds for disqualification in contests); front-to-back steps"
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Focus on upper body waves and rhythmic arm movements while seated; avoid head rolls to prevent dizziness. · For children: The 'Spinning Skirt' game: focus on the swirling motion of the dance; use hula hoops to visualize the hip circle."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Focus on upper body waves and rhythmic arm movements while seated; avoid head rolls to prevent dizziness.",
-      "For children: The 'Spinning Skirt' game: focus on the swirling motion of the dance; use hula hoops to visualize the hip circle."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -344,7 +343,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 100 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -353,7 +352,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Master the side-to-side weight transfer.",
+      "You can now: the first steps of Lambada.",
       "Originally a social and summer hit in Bahia's Carnival, it became a symbol of 1980s pop culture.",
       "Next: Chapter 2."
      ],
@@ -368,16 +367,16 @@
   {
    "chapter": 2,
    "title": "Building the dance",
-   "goal": "Introduce the body wave and close embrace",
-   "level": "Intermediate",
+   "goal": "the building the dance of Lambada",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 2 — Building the dance. Today: Introduce the body wave and close embrace.",
-      "Level: Intermediate. Difficulty of the dance overall: intermediate."
+      "Chapter 2 — Building the dance. Today: the building the dance of Lambada.",
+      "Level: intermediate. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -409,17 +408,19 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 70 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
      "narration": [
-      "Step 1: Maintain upper body contact while allowing the hips to move in a wave-like motion",
-      "Drill: Coordinated spine ripples (the whip motion)"
+      "Step 1: Maintain upper body contact while allowing the hips to move in a wave-like motion"
      ],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); three repetitions",
@@ -435,8 +436,7 @@
      "duration_s": 150,
      "narration": [
       "Balão apagado: The follower rotates her head in a circular motion while it hangs loose",
-      "Peão: The follower swings her head from side to side like a toy doll",
-      "Drill: Maintaining chest contact during turns"
+      "Peão: The follower swings her head from side to side like a toy doll"
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo",
@@ -453,8 +453,7 @@
      "narration": [
       "Step A, then Step B, without stopping. Slow first.",
       "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: Basic double-hand overhead spins"
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
      ],
      "on_screen": [
       "Split screen: front view / back view",
@@ -470,14 +469,10 @@
       "Separating from the partner (traditionally grounds for disqualification in contests); front-to-back steps"
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Focus on upper body waves and rhythmic arm movements while seated; avoid head rolls to prevent dizziness. · For children: The 'Spinning Skirt' game: focus on the swirling motion of the dance; use hula hoops to visualize the hip circle."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Focus on upper body waves and rhythmic arm movements while seated; avoid head rolls to prevent dizziness.",
-      "For children: The 'Spinning Skirt' game: focus on the swirling motion of the dance; use hula hoops to visualize the hip circle."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -490,7 +485,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 100 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -499,7 +494,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Introduce the body wave and close embrace.",
+      "You can now: the building the dance of Lambada.",
       "Pinduca is considered the 'father' of Lambada music; Mestre Vieira invented the Guitarrada style.",
       "Next: Chapter 3."
      ],
@@ -514,16 +509,16 @@
   {
    "chapter": 3,
    "title": "Dancing it fully",
-   "goal": "Execute signature head movements and cambrés",
-   "level": "Advanced",
+   "goal": "the dancing it fully of Lambada",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 3 — Dancing it fully. Today: Execute signature head movements and cambrés.",
-      "Level: Advanced. Difficulty of the dance overall: intermediate."
+      "Chapter 3 — Dancing it fully. Today: the dancing it fully of Lambada.",
+      "Level: advanced. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -555,9 +550,12 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 70 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
@@ -565,8 +563,7 @@
      "duration_s": 150,
      "narration": [
       "Step 1: Execute a reactive outward rotation of the free leg on the 'slow' count",
-      "Step 2: Maintain upper body contact while allowing the hips to move in a wave-like motion",
-      "Drill: Balão apagado head rolls"
+      "Step 2: Maintain upper body contact while allowing the hips to move in a wave-like motion"
      ],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); three repetitions",
@@ -581,8 +578,7 @@
      "title": "Step B — the next layer",
      "duration_s": 150,
      "narration": [
-      "Chicote: A fast head throw where the follower's head is flicked backward",
-      "Drill: Deep back bends (cambrés) with partner support"
+      "Chicote: A fast head throw where the follower's head is flicked backward"
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo",
@@ -599,8 +595,7 @@
      "narration": [
       "Step A, then Step B, without stopping. Slow first.",
       "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: High-speed chicote head throws"
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
      ],
      "on_screen": [
       "Split screen: front view / back view",
@@ -616,14 +611,10 @@
       "Separating from the partner (traditionally grounds for disqualification in contests); front-to-back steps"
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Focus on upper body waves and rhythmic arm movements while seated; avoid head rolls to prevent dizziness. · For children: The 'Spinning Skirt' game: focus on the swirling motion of the dance; use hula hoops to visualize the hip circle."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Focus on upper body waves and rhythmic arm movements while seated; avoid head rolls to prevent dizziness.",
-      "For children: The 'Spinning Skirt' game: focus on the swirling motion of the dance; use hula hoops to visualize the hip circle."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -636,7 +627,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 100 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -645,7 +636,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Execute signature head movements and cambrés.",
+      "You can now: the dancing it fully of Lambada.",
       "Lambada is a descendant of Carimbó and Maxixe.",
       "You know the dance. Go and dance it with people."
      ],
@@ -662,7 +653,7 @@
   "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
   "rights_status": "not_assessed",
   "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
-  "tempo_bpm": 100,
+  "tempo_bpm": null,
   "meter": "4/4",
   "rhythm_pattern": "Strongly syncopated with a 'quick-quick-slow' pulse",
   "instruments": [
@@ -688,7 +679,7 @@
    "Lambada das Quebradas — Mestre Vieira",
    "Worldbeat — Kaoma (1989)"
   ],
-  "prompt": "Original instrumental composition in the musical world of Lambada (Brazil). Meter 4/4. Tempo about 100 bpm. Rhythm pattern: Strongly syncopated with a 'quick-quick-slow' pulse. Instruments: Electric guitar, Drums, Synthesizers, Bass guitar, Percussion. Vocal style: Melodic, often high-pitched and emotive, sung in Portuguese. Form: Verse-chorus pop structure with instrumental breaks for dancing. Mood: Sensual, Energetic, Tropical, Summer, Syncopated. It should sound like this: A fusion of Caribbean metallic and electronic sounds with Brazilian Carimbó. It features a driving, syncopated 4/4 beat, prominent electric guitar riffs (Guitarrada), and bright synthesizer melodies. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "prompt": "Original instrumental composition in the musical world of Lambada (Brazil). Meter 4/4. Rhythm pattern: Strongly syncopated with a 'quick-quick-slow' pulse. Instruments: Electric guitar, Drums, Synthesizers, Bass guitar, Percussion. Vocal style: Melodic, often high-pitched and emotive, sung in Portuguese. Form: Verse-chorus pop structure with instrumental breaks for dancing. Mood: Sensual, Energetic, Tropical, Summer, Syncopated. It should sound like this: A fusion of Caribbean metallic and electronic sounds with Brazilian Carimbó. It features a driving, syncopated 4/4 beat, prominent electric guitar riffs (Guitarrada), and bright synthesizer melodies. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
   "tracks": [
    {
     "id": "theme",
@@ -704,13 +695,13 @@
     "id": "lesson_slow",
     "use": "chapters: step practice",
     "length_s": 240,
-    "tempo_bpm": 70
+    "tempo_bpm": null
    },
    {
     "id": "lesson_full",
     "use": "chapters: dance it to the music",
     "length_s": 240,
-    "tempo_bpm": 100
+    "tempo_bpm": null
    }
   ],
   "rules": [
@@ -797,6 +788,7 @@
   "steps_as_taught": []
  },
  "gaps": [
+  "tempo (bpm)",
   "licensed images (3 needed)"
  ],
  "sources": [
@@ -810,6 +802,6 @@
  "claims_verified": 5,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "3229c185bea9a73a2a446ff4888b18550c72a0fb75c6f79b06d109344e53e394",
+ "input_fingerprint": "24656d1671bf06875035c725a928e9444787cba697f6b7c0e07d5080c67ea1ad",
  "hero_checked": "pass"
 }

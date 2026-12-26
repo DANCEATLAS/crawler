@@ -90,11 +90,11 @@ NARRATION: Sources: 3 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the basic rhythmic foot stomp. · 13 min
+## Chapter 1 · First steps — the first steps of Atilogwu · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the basic rhythmic foot stomp..
-NARRATION: Level: Beginner. Difficulty of the dance overall: advanced.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Atilogwu.
+NARRATION: Level: beginner. Difficulty of the dance overall: advanced.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -118,7 +118,6 @@ NEEDS: tempo, meter
 NARRATION: Step 1: Measured foot taps in rhythm with the ogene
 NARRATION: Step 2: Waist shaking and arm swinging while moving in a row
 NARRATION: Footwork from the sources: Rhythmic foot stomps and measured taps accented by leg rattles.
-NARRATION: Drill: Stomp to the beat of the ogene
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -126,7 +125,6 @@ MUSIC: lesson_slow
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Forward movement signaled by 'Iru nuo' chant
 NARRATION: Step 4: Backward movement signaled by 'Azu nuo' chant
-NARRATION: Drill: Coordinate arm swings with foot taps
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 
@@ -151,18 +149,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the basic rhythmic foot stomp..
+NARRATION: You can now: the first steps of Atilogwu.
 NARRATION: Performed at festivals, coronations, marriage ceremonies, and harvest thanksgiving.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Learn the directional cues. · 13 min
+## Chapter 2 · Building the dance — the building the dance of Atilogwu · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Learn the directional cues..
-NARRATION: Level: Intermediate. Difficulty of the dance overall: advanced.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Atilogwu.
+NARRATION: Level: intermediate. Difficulty of the dance overall: advanced.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -185,7 +183,6 @@ NEEDS: tempo, meter
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Measured foot taps in rhythm with the ogene
 NARRATION: Step 2: Waist shaking and arm swinging while moving in a row
-NARRATION: Drill: Practice 'Iru nuo' forward movement
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -194,7 +191,6 @@ MUSIC: lesson_slow
 NARRATION: Step 3: Forward movement signaled by 'Iru nuo' chant
 NARRATION: Step 4: Backward movement signaled by 'Azu nuo' chant
 NARRATION: Human Tower: A formation where five or six dancers climb and balance on each other.
-NARRATION: Drill: Practice 'Azu nuo' backward movement
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -220,18 +216,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Learn the directional cues..
+NARRATION: You can now: the building the dance of Atilogwu.
 NARRATION: Augustine Ene, a dancer who popularized the form in the 1950s, and the Nkpokiti dance group, which gained fame in 1970.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Understand formation transitions. · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Atilogwu · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Understand formation transitions..
-NARRATION: Level: Advanced. Difficulty of the dance overall: advanced.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Atilogwu.
+NARRATION: Level: advanced. Difficulty of the dance overall: advanced.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -254,14 +250,12 @@ NEEDS: tempo, meter
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Forward movement signaled by 'Iru nuo' chant
 NARRATION: Step 2: Backward movement signaled by 'Azu nuo' chant
-NARRATION: Drill: Group synchronization in a row
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Human Tower: A formation where five or six dancers climb and balance on each other.
-NARRATION: Drill: Safe transition into basic human formations
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -287,7 +281,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Understand formation transitions..
+NARRATION: You can now: the dancing it fully of Atilogwu.
 NARRATION: Part of the broader Igbo dance tradition; some researchers have hypothesized links to other acrobatic traditions, though these remain unverified.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

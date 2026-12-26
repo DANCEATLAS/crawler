@@ -90,11 +90,11 @@ NARRATION: Sources: 6 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Learn basic zapateado footwork and posture · 13 min
+## Chapter 1 · First steps — the first steps of La Bamba · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Learn basic zapateado footwork and posture.
-NARRATION: Level: Beginner. Difficulty of the dance overall: Intermediate due to precise footwork and coordination.
+NARRATION: Chapter 1 — First steps. Today: the first steps of La Bamba.
+NARRATION: Level: beginner. Difficulty of the dance overall: Intermediate due to precise footwork and coordination.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -116,7 +116,6 @@ NEEDS: tempo
 NARRATION: Step 1: Stand erect with straight posture
 NARRATION: Step 2: Perform zapateado footwork emphasizing right heel
 NARRATION: Footwork from the sources: Intricate zapateado emphasizing right heel, performed to fast binary rhythm
-NARRATION: Drill: Practice right heel taps to 2/4 rhythm
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -125,7 +124,6 @@ COUNTS: 1-2-3-4-5-6-7 · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Practice tying a large ribbon into a knot using feet
 NARRATION: Step 4: Maintain fast, binary rhythm foot taps
-NARRATION: Drill: Maintain erect posture while stepping
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4-5-6-7 · repetitions: 3
@@ -134,7 +132,6 @@ COUNTS: 1-2-3-4-5-6-7 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Coordinate simple foot taps with partner
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -142,9 +139,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid disrespecting the symbolic ribbon tying; do not improvise offensive lyrics in social settings
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: For children: simplified foot tapping game with ribbon passing
 MUSIC: silence
-OPTIONS: For children: simplified foot tapping game with ribbon passing (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4-5-6-7.
@@ -154,18 +149,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Learn basic zapateado footwork and posture.
+NARRATION: You can now: the first steps of La Bamba.
 NARRATION: La Bamba is performed at weddings, folkloric festivals, and social events in Veracruz and Mexican communities.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Perform ribbon knot tying and toss · 13 min
+## Chapter 2 · Building the dance — the building the dance of La Bamba · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Perform ribbon knot tying and toss.
-NARRATION: Level: Intermediate. Difficulty of the dance overall: Intermediate due to precise footwork and coordination.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of La Bamba.
+NARRATION: Level: intermediate. Difficulty of the dance overall: Intermediate due to precise footwork and coordination.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -185,7 +180,6 @@ NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Coordinate with partner to toss the tied ribbon into the air
-NARRATION: Drill: Practice foot coordination to tie ribbon knot
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -194,7 +188,6 @@ COUNTS: 1-2-3-4-5-6-7 · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Ribbon knot tying: Dancers use their feet to tie a large red ribbon into a lover's knot on the floor
 NARRATION: Ribbon toss: The tied ribbon knot is tossed into the air as a climax of the dance
-NARRATION: Drill: Synchronize movements with partner
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -204,7 +197,6 @@ COUNTS: 1-2-3-4-5-6-7 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Add rhythmic variations to zapateado
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -212,9 +204,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid disrespecting the symbolic ribbon tying; do not improvise offensive lyrics in social settings
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: For children: simplified foot tapping game with ribbon passing
 MUSIC: silence
-OPTIONS: For children: simplified foot tapping game with ribbon passing (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4-5-6-7.
@@ -224,18 +214,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Perform ribbon knot tying and toss.
+NARRATION: You can now: the building the dance of La Bamba.
 NARRATION: Ritchie Valens popularized La Bamba internationally with his 1958 rock and roll version, learned from his cousin Dickie Cota.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Improvise lyrics and lead dance · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of La Bamba · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Improvise lyrics and lead dance.
-NARRATION: Level: Advanced. Difficulty of the dance overall: Intermediate due to precise footwork and coordination.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of La Bamba.
+NARRATION: Level: advanced. Difficulty of the dance overall: Intermediate due to precise footwork and coordination.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -256,7 +246,6 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Maintain fast, binary rhythm foot taps
 NARRATION: Step 2: Coordinate with partner to toss the tied ribbon into the air
-NARRATION: Drill: Compose improvised verses respecting tradition
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -265,7 +254,6 @@ COUNTS: 1-2-3-4-5-6-7 · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Ribbon knot tying: Dancers use their feet to tie a large red ribbon into a lover's knot on the floor
 NARRATION: Ribbon toss: The tied ribbon knot is tossed into the air as a climax of the dance
-NARRATION: Drill: Lead partner in complex footwork sequences
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -275,7 +263,6 @@ COUNTS: 1-2-3-4-5-6-7 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Perform with multiple couples in formation
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -283,9 +270,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid disrespecting the symbolic ribbon tying; do not improvise offensive lyrics in social settings
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: For children: simplified foot tapping game with ribbon passing
 MUSIC: silence
-OPTIONS: For children: simplified foot tapping game with ribbon passing (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4-5-6-7.
@@ -295,7 +280,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Improvise lyrics and lead dance.
+NARRATION: You can now: the dancing it fully of La Bamba.
 NARRATION: La Bamba descends from the son jarocho tradition, itself a fusion of Spanish Andalusian, indigenous Mexican, and African musical and dance elements.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

@@ -2,7 +2,7 @@
 
 *Status: draft · built 2026-12-26 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): a verified recording to listen to; the hero video's vision check; licensed images (3 needed); licensed reference footage; the costume & setting section; two or more connections
+**Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; the hero video's vision check; licensed images (3 needed); licensed reference footage; the costume & setting section; two or more connections
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)
@@ -46,12 +46,13 @@ MUSIC: diegetic (the video's own sound), underscore under narration
 NARRATION: Skudrinka is danced to a 2/4 meter rhythm.
 NARRATION: Specific traditional instruments for the Dolna Reka region are not detailed in the available primary source text, though performance groups execute the piece to traditional Macedonian folk arrangements.
 NARRATION: Listen for the Traditional Macedonian folk instruments.
-NARRATION: The pulse is 2/4 at about 105 beats a minute.
+NARRATION: The pulse is 2/4.
 NARRATION: A steady, driving 2/4 Balkan folk rhythm designed to support synchronized half-foot steps, turns, and jumps in a line formation.
 ON SCREEN: Instrument names on screen as each is mentioned
 ON SCREEN: Verified recording — MISSING
 ON SCREEN: Waveform or rhythm-pattern graphic: Simple duple 2/4 meter
 MUSIC: the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original
+NEEDS: tempo
 
 ### 6. The costume and the setting (60 s) · `costume`
 ON SCREEN: Images — MISSING
@@ -87,11 +88,11 @@ NARRATION: Sources: 2 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the half-circle line alignment and horizontal stick grip. · 13 min
+## Chapter 1 · First steps — the first steps of Skudrinka · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the half-circle line alignment and horizontal stick grip..
-NARRATION: Level: Beginner. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Skudrinka.
+NARRATION: Level: beginner. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -107,14 +108,14 @@ NARRATION: Count: 1-2, 1-2 (two beats a bar; practice pulse only). The meter is 
 NARRATION: Rhythm pattern: Simple duple 2/4 meter.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 73 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Form a half-circle line holding a wooden stick horizontally between neighboring dancers.
 NARRATION: Step 2: Execute steady stepping movements weight-centered on the half-feet (balls of the feet).
 NARRATION: Footwork from the sources: Steady movements on the half-feet (balls of the feet) with turns and jumps.
-NARRATION: Drill: Practice standing in line holding a stick horizontally with a partner.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -123,7 +124,6 @@ COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Perform deliberate turnings around while maintaining the horizontal stick grip.
 NARRATION: Step 4: Incorporate upward jumps coordinated with the 2/4 rhythm.
-NARRATION: Drill: March in place in 2/4 time on the balls of the feet.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
@@ -139,30 +139,28 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Dropping the horizontal arm line or losing grip on the shared connecting stick.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Seated in a semi-circle, participants hold a lightweight dowel or stick between them horizontally, tapping heels and toes in 2/4 rhythm without jumping. · For children: The 'Stick-Pass Circle': Children hold colorful sticks in a half-circle, trying not to drop the stick while taking steady half-foot steps and jumping together on count 2.
 MUSIC: silence
-OPTIONS: Seated or supported option: Seated in a semi-circle, participants hold a lightweight dowel or stick between them horizontally, tapping heels and toes in 2/4 rhythm without jumping. · For children: The 'Stick-Pass Circle': Children hold colorful sticks in a half-circle, trying not to drop the stick while taking steady half-foot steps and jumping together on count 2. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 105 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the half-circle line alignment and horizontal stick grip..
+NARRATION: You can now: the first steps of Skudrinka.
 NARRATION: Skudrinka is a traditional community oro (folk dance).
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Combine half-foot stepping with synchronized 180-degree turns. · 13 min
+## Chapter 2 · Building the dance — the building the dance of Skudrinka · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Combine half-foot stepping with synchronized 180-degree turns..
-NARRATION: Level: Intermediate. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Skudrinka.
+NARRATION: Level: intermediate. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -178,13 +176,13 @@ NARRATION: Count: 1-2, 1-2 (two beats a bar; practice pulse only). The meter is 
 NARRATION: Rhythm pattern: Simple duple 2/4 meter.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 73 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Form a half-circle line holding a wooden stick horizontally between neighboring dancers.
 NARRATION: Step 2: Execute steady stepping movements weight-centered on the half-feet (balls of the feet).
-NARRATION: Drill: Execute half-foot turns while maintaining horizontal arm alignment.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -195,7 +193,6 @@ NARRATION: Step 3: Perform deliberate turnings around while maintaining the hori
 NARRATION: Step 4: Incorporate upward jumps coordinated with the 2/4 rhythm.
 NARRATION: Stick hold position: Dancers maintain horizontal hand positions holding shared wooden sticks between them.
 NARRATION: Half-foot turn and jump: Turning step executed on the balls of the feet punctuated by a vertical jump.
-NARRATION: Drill: Practice half-circle lateral movement in duple meter.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -212,30 +209,28 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Dropping the horizontal arm line or losing grip on the shared connecting stick.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Seated in a semi-circle, participants hold a lightweight dowel or stick between them horizontally, tapping heels and toes in 2/4 rhythm without jumping. · For children: The 'Stick-Pass Circle': Children hold colorful sticks in a half-circle, trying not to drop the stick while taking steady half-foot steps and jumping together on count 2.
 MUSIC: silence
-OPTIONS: Seated or supported option: Seated in a semi-circle, participants hold a lightweight dowel or stick between them horizontally, tapping heels and toes in 2/4 rhythm without jumping. · For children: The 'Stick-Pass Circle': Children hold colorful sticks in a half-circle, trying not to drop the stick while taking steady half-foot steps and jumping together on count 2. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).
 NARRATION: Full tempo, the whole sequence, twice. Formation: Half-circle chain formation traveling along a curved path.
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 105 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Combine half-foot stepping with synchronized 180-degree turns..
+NARRATION: You can now: the building the dance of Skudrinka.
 NARRATION: Mihailo Dimovski documented and published the notation for Skudrinka in 1977 (pages 86–91 of Macedonian Folk Dances).
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Integrate jumps and full dynamic turns into the line sequence. · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Skudrinka · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Integrate jumps and full dynamic turns into the line sequence..
-NARRATION: Level: Advanced. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Skudrinka.
+NARRATION: Level: advanced. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -251,13 +246,13 @@ NARRATION: Count: 1-2, 1-2 (two beats a bar; practice pulse only). The meter is 
 NARRATION: Rhythm pattern: Simple duple 2/4 meter.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 73 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Perform deliberate turnings around while maintaining the horizontal stick grip.
 NARRATION: Step 2: Incorporate upward jumps coordinated with the 2/4 rhythm.
-NARRATION: Drill: Perform full sequence including jumps without disrupting the neighbor's stick grip.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -282,19 +277,17 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Dropping the horizontal arm line or losing grip on the shared connecting stick.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Seated in a semi-circle, participants hold a lightweight dowel or stick between them horizontally, tapping heels and toes in 2/4 rhythm without jumping. · For children: The 'Stick-Pass Circle': Children hold colorful sticks in a half-circle, trying not to drop the stick while taking steady half-foot steps and jumping together on count 2.
 MUSIC: silence
-OPTIONS: Seated or supported option: Seated in a semi-circle, participants hold a lightweight dowel or stick between them horizontally, tapping heels and toes in 2/4 rhythm without jumping. · For children: The 'Stick-Pass Circle': Children hold colorful sticks in a half-circle, trying not to drop the stick while taking steady half-foot steps and jumping together on count 2. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).
 NARRATION: Full tempo, the whole sequence, twice. Formation: Half-circle chain formation traveling along a curved path.
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 105 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Integrate jumps and full dynamic turns into the line sequence..
+NARRATION: You can now: the dancing it fully of Skudrinka.
 NARRATION: Skudrinka is classified as a subclass of the Macedonian oro folk dance tradition.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts
@@ -303,9 +296,9 @@ MUSIC: theme (10 s)
 
 ## Music brief (original, copyright-free)
 
-Original instrumental composition in the musical world of Skudrinka (North Macedonia). Meter 2/4. Tempo about 105 bpm. Rhythm pattern: Simple duple 2/4 meter. Instruments: Traditional Macedonian folk instruments. Vocal style: Instrumental dance music. Form: Cyclic Balkan oro form. Mood: steady, energetic, rhythmic, traditional. It should sound like this: A steady, driving 2/4 Balkan folk rhythm designed to support synchronized half-foot steps, turns, and jumps in a line formation. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
+Original instrumental composition in the musical world of Skudrinka (North Macedonia). Meter 2/4. Rhythm pattern: Simple duple 2/4 meter. Instruments: Traditional Macedonian folk instruments. Vocal style: Instrumental dance music. Form: Cyclic Balkan oro form. Mood: steady, energetic, rhythmic, traditional. It should sound like this: A steady, driving 2/4 Balkan folk rhythm designed to support synchronized half-foot steps, turns, and jumps in a line formation. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
 
-Tracks: theme (cold open and closing, 30 s); underscore (narration bed, low dynamics, 180 s); lesson_slow (chapters: step practice, 240 s, 73 bpm); lesson_full (chapters: dance it to the music, 240 s, 105 bpm)
+Tracks: theme (cold open and closing, 30 s); underscore (narration bed, low dynamics, 180 s); lesson_slow (chapters: step practice, 240 s); lesson_full (chapters: dance it to the music, 240 s)
 
 Rules: Original composition only — no sampling, no melody of any existing recording, no lyrics from any song. Traditional public-domain tunes may be used only when the profile names them and a public-domain source is on file; otherwise compose new material in the idiom. Keep the proportions true: the meter, the tempo range and the instrument roles the sources describe. Label every generated track with the tool, the date and this brief, so provenance is always clear.
 

@@ -94,11 +94,11 @@ NARRATION: Sources: 3 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the dooplé stance and the bell rhythm · 13 min
+## Chapter 1 · First steps — the first steps of Agbadza · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the dooplé stance and the bell rhythm.
-NARRATION: Level: The Foundation. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Agbadza.
+NARRATION: Level: beginner. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -122,7 +122,6 @@ NEEDS: tempo
 NARRATION: Step 1: Assume the dooplé posture with knees flexed and torso slightly forward.
 NARRATION: Step 2: Position arms partially folded across the chest, mimicking wings.
 NARRATION: Footwork from the sources: Feet strike the ground alternately in synchronization with the shoulder movements
-NARRATION: Drill: Practice the constant knee flex (dooplé) without moving the upper body.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -131,7 +130,6 @@ COUNTS: count the Compound (often 12/8 feel) bar out loud, then in pairs of bars
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Initiate rhythmic contractions of the shoulders and shoulder blades.
 NARRATION: Step 4: Strike the feet alternately against the ground in time with the Gankogui bell.
-NARRATION: Drill: Clap the Gankogui timeline rhythm while maintaining the knee flex.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: count the Compound (often 12/8 feel) bar out loud, then in pairs of bars · repetitions: 3
@@ -140,7 +138,6 @@ COUNTS: count the Compound (often 12/8 feel) bar out loud, then in pairs of bars
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Step in place on the main beats of the bell.
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -148,9 +145,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid standing with straight legs; the dooplé (flexed knees) is essential for the rhythm.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the shoulder and arm 'wing' motions while seated, maintaining the rhythmic contraction of the shoulder blades. · For children: The 'Follow the Leader' game where children mimic the 'chicken' motions of the lead dancer.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the shoulder and arm 'wing' motions while seated, maintaining the rhythmic contraction of the shoulder blades. · For children: The 'Follow the Leader' game where children mimic the 'chicken' motions of the lead dancer. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: count the Compound (often 12/8 feel) bar out loud, then in pairs of bars.
@@ -160,18 +155,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the dooplé stance and the bell rhythm.
+NARRATION: You can now: the first steps of Agbadza.
 NARRATION: Agbadza serves as a primary emblem of Ewe identity.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Incorporate the signature shoulder movements · 13 min
+## Chapter 2 · Building the dance — the building the dance of Agbadza · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Incorporate the signature shoulder movements.
-NARRATION: Level: The Wings. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Agbadza.
+NARRATION: Level: intermediate. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -193,7 +188,6 @@ NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Increase intensity and speed as the Sogo drum signals the transition to Vutsortsor.
-NARRATION: Drill: Isolate the shoulder blades, moving them back and forth like wings.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -201,7 +195,6 @@ COUNTS: count the Compound (often 12/8 feel) bar out loud, then in pairs of bars
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Chicken Motion: Bird-like flapping motions created by the rhythmic contraction of the shoulder blades.
-NARRATION: Drill: Sync the shoulder contractions with the foot strikes.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -211,7 +204,6 @@ COUNTS: count the Compound (often 12/8 feel) bar out loud, then in pairs of bars
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Practice the 'light' version of the movement used in the early stages of the dance.
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -219,9 +211,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid standing with straight legs; the dooplé (flexed knees) is essential for the rhythm.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the shoulder and arm 'wing' motions while seated, maintaining the rhythmic contraction of the shoulder blades. · For children: The 'Follow the Leader' game where children mimic the 'chicken' motions of the lead dancer.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the shoulder and arm 'wing' motions while seated, maintaining the rhythmic contraction of the shoulder blades. · For children: The 'Follow the Leader' game where children mimic the 'chicken' motions of the lead dancer. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: count the Compound (often 12/8 feel) bar out loud, then in pairs of bars.
@@ -231,18 +221,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Incorporate the signature shoulder movements.
+NARRATION: You can now: the building the dance of Agbadza.
 NARRATION: In Benin, the dance and its rhythms were popularized by artists Gnonnas Pedro and Gbessi Zolawadji.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Build intensity and respond to drum cues · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Agbadza · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Build intensity and respond to drum cues.
-NARRATION: Level: The Vutsortsor. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Agbadza.
+NARRATION: Level: advanced. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -265,7 +255,6 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Strike the feet alternately against the ground in time with the Gankogui bell.
 NARRATION: Step 2: Increase intensity and speed as the Sogo drum signals the transition to Vutsortsor.
-NARRATION: Drill: Listen for the Sogo drum's signal to increase energy.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -273,7 +262,6 @@ COUNTS: count the Compound (often 12/8 feel) bar out loud, then in pairs of bars
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Chicken Motion: Bird-like flapping motions created by the rhythmic contraction of the shoulder blades.
-NARRATION: Drill: Transition from light movements to 'brutal' energetic shoulder work.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -283,7 +271,6 @@ COUNTS: count the Compound (often 12/8 feel) bar out loud, then in pairs of bars
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Perform the full sequence through a simulated call-and-response song.
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -291,9 +278,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid standing with straight legs; the dooplé (flexed knees) is essential for the rhythm.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the shoulder and arm 'wing' motions while seated, maintaining the rhythmic contraction of the shoulder blades. · For children: The 'Follow the Leader' game where children mimic the 'chicken' motions of the lead dancer.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the shoulder and arm 'wing' motions while seated, maintaining the rhythmic contraction of the shoulder blades. · For children: The 'Follow the Leader' game where children mimic the 'chicken' motions of the lead dancer. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: count the Compound (often 12/8 feel) bar out loud, then in pairs of bars.
@@ -303,7 +288,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Build intensity and respond to drum cues.
+NARRATION: You can now: the dancing it fully of Agbadza.
 NARRATION: Agbadza is the direct descendant of Atrikpui.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

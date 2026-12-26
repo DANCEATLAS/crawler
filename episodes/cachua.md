@@ -89,11 +89,11 @@ NARRATION: Sources: 4 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Form a circle and grasp hands · 13 min
+## Chapter 1 · First steps — the first steps of Cachua · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Form a circle and grasp hands.
-NARRATION: Level: Beginner. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Cachua.
+NARRATION: Level: beginner. Difficulty of the dance overall: beginner.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -115,7 +115,6 @@ NEEDS: tempo
 NARRATION: Step 1: Join hands in a circle formation
 NARRATION: Step 2: Step in rapid 2/4 time alternating quarter and eighth notes
 NARRATION: Footwork from the sources: men strike with the shoes
-NARRATION: Drill: Join hands in a circle
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -123,7 +122,6 @@ COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Men strike with shoes while women spin on their axis
-NARRATION: Drill: Walk in 2/4 time
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
@@ -132,16 +130,13 @@ COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Practice basic step alternation
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 ON SCREEN: Correction withheld until evidence is available
-ON SCREEN: Options card: Seated or supported option: Seated hand-holding circle simulation with upper body sway · For children: Simplified hand-holding circle game focusing on walking to a 2/4 beat
 MUSIC: silence
-OPTIONS: Seated or supported option: Seated hand-holding circle simulation with upper body sway · For children: Simplified hand-holding circle game focusing on walking to a 2/4 beat (options are derived teaching suggestions, not facts from the sources)
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
@@ -152,7 +147,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Form a circle and grasp hands.
+NARRATION: You can now: the first steps of Cachua.
 NARRATION: Occasions range from betrothals and Christmas celebrations to regional festivals like the Carnaval Chico de San Sebastián in Amantaní, Puno.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
@@ -208,9 +203,7 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 ON SCREEN: Correction withheld until evidence is available
-ON SCREEN: Options card: Seated or supported option: Seated hand-holding circle simulation with upper body sway · For children: Simplified hand-holding circle game focusing on walking to a 2/4 beat
 MUSIC: silence
-OPTIONS: Seated or supported option: Seated hand-holding circle simulation with upper body sway · For children: Simplified hand-holding circle game focusing on walking to a 2/4 beat (options are derived teaching suggestions, not facts from the sources)
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
@@ -276,9 +269,7 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 ON SCREEN: Correction withheld until evidence is available
-ON SCREEN: Options card: Seated or supported option: Seated hand-holding circle simulation with upper body sway · For children: Simplified hand-holding circle game focusing on walking to a 2/4 beat
 MUSIC: silence
-OPTIONS: Seated or supported option: Seated hand-holding circle simulation with upper body sway · For children: Simplified hand-holding circle game focusing on walking to a 2/4 beat (options are derived teaching suggestions, not facts from the sources)
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`

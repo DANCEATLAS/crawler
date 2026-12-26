@@ -88,10 +88,10 @@ NARRATION: Sources: 3 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the downbeat stomp · 13 min
+## Chapter 1 · First steps — the first steps of Indlamu · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the downbeat stomp.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Indlamu.
 NARRATION: Level: beginner. Difficulty of the dance overall: advanced.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
@@ -114,7 +114,6 @@ NEEDS: tempo, meter
 NARRATION: Step 1: Stand in an alert, upright posture with weight balanced
 NARRATION: Step 2: Lift one leg high, aiming to bring the foot above head level
 NARRATION: Footwork from the sources: High leg throws followed by sharp, forceful stomps on the downbeat
-NARRATION: Drill: Marching in place to the izigubhu rhythm
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -122,7 +121,6 @@ MUSIC: lesson_slow
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Bring the foot down with maximum force
 NARRATION: Step 4: Land the foot squarely on the ground on the musical downbeat
-NARRATION: Drill: Practicing the forceful downward strike with the flat of the foot
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 
@@ -130,7 +128,6 @@ MUSIC: lesson_slow
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Timing the strike to a metronome or drum beat
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -138,9 +135,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Landing off the downbeat; losing synchronization with the partner
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the stomp while seated, lifting the knee as high as comfortable and bringing the foot down firmly on the beat. · For children: Shadow Tag: One child leads with a movement or stomp, and the other must mirror it exactly on the beat.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the stomp while seated, lifting the knee as high as comfortable and bringing the foot down firmly on the beat. · For children: Shadow Tag: One child leads with a movement or stomp, and the other must mirror it exactly on the beat. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: .
@@ -150,17 +145,17 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the downbeat stomp.
+NARRATION: You can now: the first steps of Indlamu.
 NARRATION: Historically performed for war preparation and harvests, it is now seen at weddings and other significant Zulu and Ndebele cultural ceremonies.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Develop the high kick · 13 min
+## Chapter 2 · Building the dance — the building the dance of Indlamu · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Develop the high kick.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Indlamu.
 NARRATION: Level: intermediate. Difficulty of the dance overall: advanced.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
@@ -181,14 +176,12 @@ NEEDS: tempo, meter
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Synchronize movements with a partner to mirror their timing
-NARRATION: Drill: Dynamic stretching for hamstring flexibility
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: The High Kick: Lifting one foot over the head before bringing it down sharply
-NARRATION: Drill: Controlled leg lifts to waist height
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -197,7 +190,6 @@ MUSIC: lesson_slow
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Combining the high lift with the forceful stomp
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -205,9 +197,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Landing off the downbeat; losing synchronization with the partner
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the stomp while seated, lifting the knee as high as comfortable and bringing the foot down firmly on the beat. · For children: Shadow Tag: One child leads with a movement or stomp, and the other must mirror it exactly on the beat.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the stomp while seated, lifting the knee as high as comfortable and bringing the foot down firmly on the beat. · For children: Shadow Tag: One child leads with a movement or stomp, and the other must mirror it exactly on the beat. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: .
@@ -217,17 +207,17 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Develop the high kick.
+NARRATION: You can now: the building the dance of Indlamu.
 NARRATION: King Shaka is the central historical figure associated with the dance's development as a military tool.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Synchronized shadowing · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Indlamu · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Synchronized shadowing.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Indlamu.
 NARRATION: Level: advanced. Difficulty of the dance overall: advanced.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
@@ -249,14 +239,12 @@ NEEDS: tempo, meter
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Land the foot squarely on the ground on the musical downbeat
 NARRATION: Step 2: Synchronize movements with a partner to mirror their timing
-NARRATION: Drill: Mirroring a partner's basic steps without music
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: The High Kick: Lifting one foot over the head before bringing it down sharply
-NARRATION: Drill: Full Indlamu sequence with a partner to a live drum
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -265,7 +253,6 @@ MUSIC: lesson_slow
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Maintaining perfect unison during high-speed kicks
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -273,9 +260,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Landing off the downbeat; losing synchronization with the partner
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the stomp while seated, lifting the knee as high as comfortable and bringing the foot down firmly on the beat. · For children: Shadow Tag: One child leads with a movement or stomp, and the other must mirror it exactly on the beat.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the stomp while seated, lifting the knee as high as comfortable and bringing the foot down firmly on the beat. · For children: Shadow Tag: One child leads with a movement or stomp, and the other must mirror it exactly on the beat. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: .
@@ -285,7 +270,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Synchronized shadowing.
+NARRATION: You can now: the dancing it fully of Indlamu.
 NARRATION: Indlamu is a subclass of war dance within the broader tradition of Southern African Nguni dances.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

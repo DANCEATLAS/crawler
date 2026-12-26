@@ -93,11 +93,11 @@ NARRATION: Sources: 3 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master basic percussive timing · 13 min
+## Chapter 1 · First steps — the first steps of Gigue québécoise · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master basic percussive timing.
-NARRATION: Level: Beginner. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Gigue québécoise.
+NARRATION: Level: beginner. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -119,7 +119,6 @@ NEEDS: tempo
 NARRATION: Step 1: Step-dancing (la gigue) percussive footwork
 NARRATION: Step 2: Whole set progression in columns
 NARRATION: Footwork from the sources: Percussive steps known as 'la gigue', involving 'stepdancing' and 'trebling' techniques.
-NARRATION: Drill: Basic step-tap rhythm to a slow reel
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -128,7 +127,6 @@ COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Figures within a square (set carré)
 NARRATION: Step 4: Jigly jigle move
-NARRATION: Drill: Finding the 'downbeat' with the heel
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
@@ -137,7 +135,6 @@ COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Simple column walking patterns
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -145,9 +142,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid confusing the Quebecois gigue with the purely Irish form, as the Quebecois version is often danced to reels.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform percussive footwork patterns while seated to maintain rhythmic engagement without balance risk. · For children: A 'follow the leader' column dance where children mimic the percussive sounds of the lead couple.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform percussive footwork patterns while seated to maintain rhythmic engagement without balance risk. · For children: A 'follow the leader' column dance where children mimic the percussive sounds of the lead couple. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).
@@ -157,18 +152,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master basic percussive timing.
+NARRATION: You can now: the first steps of Gigue québécoise.
 NARRATION: The dance served as a vital social fabric during colonization and remains a symbol of Quebecois identity.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Integrate gigue steps into figures · 13 min
+## Chapter 2 · Building the dance — the building the dance of Gigue québécoise · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Integrate gigue steps into figures.
-NARRATION: Level: Intermediate. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Gigue québécoise.
+NARRATION: Level: intermediate. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -189,7 +184,6 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Step-dancing (la gigue) percussive footwork
 NARRATION: Step 2: Whole set progression in columns
-NARRATION: Drill: The 'jigly jigle' move
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -199,7 +193,6 @@ COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
 NARRATION: Step 3: Figures within a square (set carré)
 NARRATION: Step 4: Jigly jigle move
 NARRATION: jigly jigle: A 'funny move' created within the Quebecois tradition.
-NARRATION: Drill: Executing a gigue step while moving through a 'whole set' figure
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -209,7 +202,6 @@ COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Coordinating footwork with a caller's instructions
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -217,9 +209,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid confusing the Quebecois gigue with the purely Irish form, as the Quebecois version is often danced to reels.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform percussive footwork patterns while seated to maintain rhythmic engagement without balance risk. · For children: A 'follow the leader' column dance where children mimic the percussive sounds of the lead couple.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform percussive footwork patterns while seated to maintain rhythmic engagement without balance risk. · For children: A 'follow the leader' column dance where children mimic the percussive sounds of the lead couple. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).
@@ -229,7 +219,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Integrate gigue steps into figures.
+NARRATION: You can now: the building the dance of Gigue québécoise.
 NARRATION: While the sources focus on contemporary ballet and modern figures like Édouard Lock and Louise Lecavalier, the traditional gigue is noted as being preserved by various heritage organizations and through long-running cultural broadcasts.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
@@ -284,9 +274,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid confusing the Quebecois gigue with the purely Irish form, as the Quebecois version is often danced to reels.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform percussive footwork patterns while seated to maintain rhythmic engagement without balance risk. · For children: A 'follow the leader' column dance where children mimic the percussive sounds of the lead couple.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform percussive footwork patterns while seated to maintain rhythmic engagement without balance risk. · For children: A 'follow the leader' column dance where children mimic the percussive sounds of the lead couple. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).

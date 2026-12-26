@@ -2,7 +2,7 @@
 
 *Status: draft · built 2026-12-26 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): licensed images (3 needed); licensed reference footage
+**Gaps** (handed to the research queue): tempo (bpm); licensed images (3 needed); licensed reference footage
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)
@@ -47,12 +47,13 @@ MUSIC: diegetic (the video's own sound), underscore under narration
 NARRATION: Musically, the Rigodon is similar to the bourrée but rhythmically simpler, often featuring regular eight-measure phrases and starting with an upbeat (anacrusis).
 NARRATION: In Provence, it was traditionally accompanied by the galoubet (pipe) and tambourin (drum).
 NARRATION: Listen for the Fiddle, Galoubet, Tambourin, Harpsichord.
-NARRATION: The pulse is 2/2 at about 110 beats a minute.
+NARRATION: The pulse is 2/2.
 NARRATION: A brisk, driving duple rhythm characterized by clear, regular phrasing. It often features two or three sustained half-notes at the beginning of a phrase followed by rapid eighth-note movement.
 ON SCREEN: Instrument names on screen as each is mentioned
 ON SCREEN: Listen later: Le Tombeau de Couperin: Rigaudon — Maurice Ravel; Water Music: Rigaudon — George Frideric Handel; L'Europe galante — André Campra, Les Nouveaux Caractères, Sébastien d’Hérin (2018)
 ON SCREEN: Waveform or rhythm-pattern graphic: Regular 8-bar phrases starting with a quarter-note anacrusis.
 MUSIC: the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original
+NEEDS: tempo
 
 ### 6. The costume and the setting (60 s) · `costume`
 NARRATION: In its folk context, the Rigodon was danced in domestic settings like kitchens during winter 'veillées' (vigils), in barns, or outdoors on the grass during village festivals.
@@ -94,11 +95,11 @@ NARRATION: Sources: 7 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the basic duple pulse · 13 min
+## Chapter 1 · First steps — the first steps of Rigodon · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the basic duple pulse.
-NARRATION: Level: Beginner. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Rigodon.
+NARRATION: Level: beginner. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -114,14 +115,14 @@ NARRATION: Count: 1-2-3-4. The meter is 2/2.
 NARRATION: Rhythm pattern: Regular 8-bar phrases starting with a quarter-note anacrusis..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 77 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Pas de rigaudon (hopping on the spot)
 NARRATION: Step 2: Counter-clockwise promenade in a circle
 NARRATION: Footwork from the sources: The 'pas de rigaudon' is a hopping step performed on the spot without lateral or forward travel.
-NARRATION: Drill: Walking to a 2/2 beat with a quarter-note upbeat
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -130,7 +131,6 @@ COUNTS: 1-2-3-4 · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Hand clapping toward the center of the circle
 NARRATION: Step 4: Turning to face the partner behind
-NARRATION: Drill: Clapping on the internal beat of the circle
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4 · repetitions: 3
@@ -146,30 +146,28 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid traveling during the pas de rigaudon; the step must remain centered.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the hand-clapping patterns and rhythmic foot-tapping while seated. · For children: A 'follow the leader' circle where children must freeze during the 'pas de rigaudon' beats.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the hand-clapping patterns and rhythmic foot-tapping while seated. · For children: A 'follow the leader' circle where children must freeze during the 'pas de rigaudon' beats. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 110 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the basic duple pulse.
+NARRATION: You can now: the first steps of Rigodon.
 NARRATION: The dance was a versatile social tool used for Sunday balls, New Year's celebrations, weddings, and 'vogues' (patronal feasts).
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Execute the pas de rigaudon · 13 min
+## Chapter 2 · Building the dance — the building the dance of Rigodon · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Execute the pas de rigaudon.
-NARRATION: Level: Intermediate. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Rigodon.
+NARRATION: Level: intermediate. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -185,12 +183,12 @@ NARRATION: Count: 1-2-3-4. The meter is 2/2.
 NARRATION: Rhythm pattern: Regular 8-bar phrases starting with a quarter-note anacrusis..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 77 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Turning to face the partner in front
-NARRATION: Drill: Hopping on the spot without moving the feet from the center point
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -198,7 +196,6 @@ COUNTS: 1-2-3-4 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Pas de rigaudon: A jumping step executed on the spot with leg movements but no change in floor position.
-NARRATION: Drill: Coordinating the hop with the 8-bar musical phrase
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -215,30 +212,28 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid traveling during the pas de rigaudon; the step must remain centered.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the hand-clapping patterns and rhythmic foot-tapping while seated. · For children: A 'follow the leader' circle where children must freeze during the 'pas de rigaudon' beats.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the hand-clapping patterns and rhythmic foot-tapping while seated. · For children: A 'follow the leader' circle where children must freeze during the 'pas de rigaudon' beats. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Commonly a circle (ronde) or a double line of couples.
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 110 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Execute the pas de rigaudon.
+NARRATION: You can now: the building the dance of Rigodon.
 NARRATION: Jean-Jacques Rousseau documented the dance in his 1787 Dictionary of Music.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Perform the circular figure · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Rigodon · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Perform the circular figure.
-NARRATION: Level: Advanced. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Rigodon.
+NARRATION: Level: advanced. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -254,13 +249,13 @@ NARRATION: Count: 1-2-3-4. The meter is 2/2.
 NARRATION: Rhythm pattern: Regular 8-bar phrases starting with a quarter-note anacrusis..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 77 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Turning to face the partner behind
 NARRATION: Step 2: Turning to face the partner in front
-NARRATION: Drill: Transitioning from the promenade to the partner 'ballet'
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -268,7 +263,6 @@ COUNTS: 1-2-3-4 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Pas de rigaudon: A jumping step executed on the spot with leg movements but no change in floor position.
-NARRATION: Drill: Maintaining high-energy jumps throughout a full set
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -285,19 +279,17 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid traveling during the pas de rigaudon; the step must remain centered.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the hand-clapping patterns and rhythmic foot-tapping while seated. · For children: A 'follow the leader' circle where children must freeze during the 'pas de rigaudon' beats.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the hand-clapping patterns and rhythmic foot-tapping while seated. · For children: A 'follow the leader' circle where children must freeze during the 'pas de rigaudon' beats. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Commonly a circle (ronde) or a double line of couples.
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 110 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Perform the circular figure.
+NARRATION: You can now: the dancing it fully of Rigodon.
 NARRATION: The Rigodon is closely related to the bourrée and the gavotte.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts
@@ -306,9 +298,9 @@ MUSIC: theme (10 s)
 
 ## Music brief (original, copyright-free)
 
-Original instrumental composition in the musical world of Rigodon (France). Meter 2/2. Tempo about 110 bpm. Rhythm pattern: Regular 8-bar phrases starting with a quarter-note anacrusis.. Instruments: Fiddle, Galoubet, Tambourin, Harpsichord, Voice. Vocal style: Rhythmic singing used to accompany dancing in the absence of instruments.. Form: Binary (A-B) or ternary (A-B-A), often paired as Rigodon I and II.. Mood: lively, cheerful, festive, sprightly. It should sound like this: A brisk, driving duple rhythm characterized by clear, regular phrasing. It often features two or three sustained half-notes at the beginning of a phrase followed by rapid eighth-note movement. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
+Original instrumental composition in the musical world of Rigodon (France). Meter 2/2. Rhythm pattern: Regular 8-bar phrases starting with a quarter-note anacrusis.. Instruments: Fiddle, Galoubet, Tambourin, Harpsichord, Voice. Vocal style: Rhythmic singing used to accompany dancing in the absence of instruments.. Form: Binary (A-B) or ternary (A-B-A), often paired as Rigodon I and II.. Mood: lively, cheerful, festive, sprightly. It should sound like this: A brisk, driving duple rhythm characterized by clear, regular phrasing. It often features two or three sustained half-notes at the beginning of a phrase followed by rapid eighth-note movement. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
 
-Tracks: theme (cold open and closing, 30 s); underscore (narration bed, low dynamics, 180 s); lesson_slow (chapters: step practice, 240 s, 77 bpm); lesson_full (chapters: dance it to the music, 240 s, 110 bpm)
+Tracks: theme (cold open and closing, 30 s); underscore (narration bed, low dynamics, 180 s); lesson_slow (chapters: step practice, 240 s); lesson_full (chapters: dance it to the music, 240 s)
 
 Listen before composing (never copy): Le Tombeau de Couperin: Rigaudon — Maurice Ravel; Water Music: Rigaudon — George Frideric Handel; L'Europe galante — André Campra, Les Nouveaux Caractères, Sébastien d’Hérin (2018); Water Music — George Frideric Handel (year unknown)
 

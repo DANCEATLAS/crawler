@@ -2,7 +2,7 @@
 
 *Status: draft · built 2026-12-26 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): a verified recording to listen to; notable figures
+**Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; notable figures
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)
@@ -46,12 +46,13 @@ MUSIC: diegetic (the video's own sound), underscore under narration
 NARRATION: The primary traditional accompaniment is provided by the zurna woodwind and davul shoulder drum.
 NARRATION: Additional instruments include the saz (baglama), violin, oud, balaban, and nagara drums.
 NARRATION: Listen for the zurna, davul, saz, balaban.
-NARRATION: The pulse is 2/4, 4/4, 6/8 at about 105 beats a minute.
+NARRATION: The pulse is 2/4, 4/4, 6/8.
 NARRATION: Piercing double-reed zurna melodies driven by heavy, acoustic or electronic davul drum bass hits that steadily speed up in tempo.
 ON SCREEN: Instrument names on screen as each is mentioned
 ON SCREEN: Verified recording — MISSING
 ON SCREEN: Waveform or rhythm-pattern graphic: Accelerating driving rhythm punctuated by bass drum hits.
 MUSIC: the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original
+NEEDS: tempo
 
 ### 6. The costume and the setting (60 s) · `costume`
 NARRATION: Halay is danced in traditional folk costumes during stage presentations, while casual or festive attire is worn at social gatherings.
@@ -89,11 +90,11 @@ NARRATION: Sources: 5 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the basic 6-step footwork sequence · 13 min
+## Chapter 1 · First steps — the first steps of Halay · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the basic 6-step footwork sequence.
-NARRATION: Level: Beginner. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Halay.
+NARRATION: Level: beginner. Difficulty of the dance overall: beginner.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -109,14 +110,14 @@ NARRATION: Count: 1-2-3-4-5-6-7-8. The meter is 2/4, 4/4, 6/8.
 NARRATION: Rhythm pattern: Accelerating driving rhythm punctuated by bass drum hits..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 73 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Start with right foot, taking three steps diagonally to the right.
 NARRATION: Step 2: On the fourth step, extend feet toward the center of the circle.
 NARRATION: Footwork from the sources: Diagonal steps to the right, center foot extensions, backward left steps with toe turned inward and heel outward.
-NARRATION: Drill: Practice three diagonal right steps in count.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -125,7 +126,6 @@ COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Step backward with the left foot on the fifth step, placing the toe inward and the heel outward.
 NARRATION: Step 4: Return to the fourth step position on the sixth step.
-NARRATION: Drill: Practice extending the foot inward and outward on counts 4, 5, and 6.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
@@ -144,19 +144,17 @@ NARRATION: Teachers of this dance warn against: clasping hands too tightly
 NARRATION: Teachers of this dance warn against: bending too low
 NARRATION: Teachers of this dance warn against: holding hands too high or low
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the arm swinging, shoulder shaking, and foot tapping patterns while seated in a row holding hands or ribbons. · For children: Follow the leader line game where kids follow the halaybaşı waving a colorful cloth around obstacles.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the arm swinging, shoulder shaking, and foot tapping patterns while seated in a row holding hands or ribbons. · For children: Follow the leader line game where kids follow the halaybaşı waving a colorful cloth around obstacles. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4-5-6-7-8.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 105 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the basic 6-step footwork sequence.
+NARRATION: You can now: the first steps of Halay.
 NARRATION: Halay is central to weddings, engagements, henna nights, and festive assemblies, serving as an emblem of community unity and cooperation.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
@@ -183,8 +181,9 @@ NARRATION: Count: 1-2-3-4-5-6-7-8. The meter is 2/4, 4/4, 6/8.
 NARRATION: Rhythm pattern: Accelerating driving rhythm punctuated by bass drum hits..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 73 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Start with right foot, taking three steps diagonally to the right.
@@ -218,15 +217,13 @@ NARRATION: Teachers of this dance warn against: clasping hands too tightly
 NARRATION: Teachers of this dance warn against: bending too low
 NARRATION: Teachers of this dance warn against: holding hands too high or low
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the arm swinging, shoulder shaking, and foot tapping patterns while seated in a row holding hands or ribbons. · For children: Follow the leader line game where kids follow the halaybaşı waving a colorful cloth around obstacles.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the arm swinging, shoulder shaking, and foot tapping patterns while seated in a row holding hands or ribbons. · For children: Follow the leader line game where kids follow the halaybaşı waving a colorful cloth around obstacles. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4-5-6-7-8.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Straight line, arc, circle, or spiral coil.
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 105 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
@@ -256,8 +253,9 @@ NARRATION: Count: 1-2-3-4-5-6-7-8. The meter is 2/4, 4/4, 6/8.
 NARRATION: Rhythm pattern: Accelerating driving rhythm punctuated by bass drum hits..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 73 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Step backward with the left foot on the fifth step, placing the toe inward and the heel outward.
@@ -289,15 +287,13 @@ NARRATION: Teachers of this dance warn against: clasping hands too tightly
 NARRATION: Teachers of this dance warn against: bending too low
 NARRATION: Teachers of this dance warn against: holding hands too high or low
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the arm swinging, shoulder shaking, and foot tapping patterns while seated in a row holding hands or ribbons. · For children: Follow the leader line game where kids follow the halaybaşı waving a colorful cloth around obstacles.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the arm swinging, shoulder shaking, and foot tapping patterns while seated in a row holding hands or ribbons. · For children: Follow the leader line game where kids follow the halaybaşı waving a colorful cloth around obstacles. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4-5-6-7-8.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Straight line, arc, circle, or spiral coil.
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 105 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
@@ -310,9 +306,9 @@ MUSIC: theme (10 s)
 
 ## Music brief (original, copyright-free)
 
-Original instrumental composition in the musical world of Halay (Turkiye). Meter 2/4, 4/4, 6/8. Tempo about 105 bpm. Rhythm pattern: Accelerating driving rhythm punctuated by bass drum hits.. Instruments: zurna, davul, saz, balaban, oud, violin, electronic instruments. Vocal style: Optional communal singing by dancers, particularly when performed by women.. Form: Sectional modal melodies with accelerating tempo.. Mood: festive, energetic, communal, celebratory. It should sound like this: Piercing double-reed zurna melodies driven by heavy, acoustic or electronic davul drum bass hits that steadily speed up in tempo. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
+Original instrumental composition in the musical world of Halay (Turkiye). Meter 2/4, 4/4, 6/8. Rhythm pattern: Accelerating driving rhythm punctuated by bass drum hits.. Instruments: zurna, davul, saz, balaban, oud, violin, electronic instruments. Vocal style: Optional communal singing by dancers, particularly when performed by women.. Form: Sectional modal melodies with accelerating tempo.. Mood: festive, energetic, communal, celebratory. It should sound like this: Piercing double-reed zurna melodies driven by heavy, acoustic or electronic davul drum bass hits that steadily speed up in tempo. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
 
-Tracks: theme (cold open and closing, 30 s); underscore (narration bed, low dynamics, 180 s); lesson_slow (chapters: step practice, 240 s, 73 bpm); lesson_full (chapters: dance it to the music, 240 s, 105 bpm)
+Tracks: theme (cold open and closing, 30 s); underscore (narration bed, low dynamics, 180 s); lesson_slow (chapters: step practice, 240 s); lesson_full (chapters: dance it to the music, 240 s)
 
 Rules: Original composition only — no sampling, no melody of any existing recording, no lyrics from any song. Traditional public-domain tunes may be used only when the profile names them and a public-domain source is on file; otherwise compose new material in the idiom. Keep the proportions true: the meter, the tempo range and the instrument roles the sources describe. Label every generated track with the tool, the date and this brief, so provenance is always clear.
 

@@ -94,11 +94,11 @@ NARRATION: Sources: 6 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the heavy, turned-out gait · 13 min
+## Chapter 1 · First steps — the first steps of Grizzly Bear · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the heavy, turned-out gait.
-NARRATION: Level: The Bear Walk. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Grizzly Bear.
+NARRATION: Level: beginner. Difficulty of the dance overall: beginner.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -122,7 +122,6 @@ NEEDS: tempo
 NARRATION: Step 1: Assume a close chest-to-chest embrace with partner
 NARRATION: Step 2: Place arms loosely on partner's shoulders with fingers curled like claws
 NARRATION: Footwork from the sources: Walking steps performed with feet turned outward; heavy, swaying gait mimicking a bear.
-NARRATION: Drill: Walk in time to a ragtime beat with feet turned outward
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -131,7 +130,6 @@ COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Step forward with feet turned outward in a heavy, swaying gait
 NARRATION: Step 4: Incorporate lateral hip oscillations (swaying) on each step
-NARRATION: Drill: Add a lateral sway to the hips with every step
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
@@ -140,7 +138,6 @@ COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Practice leaning the torso slightly forward while walking
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -148,9 +145,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid formal, rounded ballroom frames; avoid elegant, upright posture.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the lateral swaying of the torso and the 'claw' hand gestures while seated; march feet in place with toes turned out. · For children: A 'Follow the Bear' game where children mimic the bear's gait and claws to the music.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the lateral swaying of the torso and the 'claw' hand gestures while seated; march feet in place with toes turned out. · For children: A 'Follow the Bear' game where children mimic the bear's gait and claws to the music. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).
@@ -160,18 +155,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the heavy, turned-out gait.
+NARRATION: You can now: the first steps of Grizzly Bear.
 NARRATION: The dance served as a playful break from social conventions, offering 'immediate physical pleasure' through movement.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Establish the signature Grizzly hold · 13 min
+## Chapter 2 · Building the dance — the building the dance of Grizzly Bear · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Establish the signature Grizzly hold.
-NARRATION: Level: The Embrace. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Grizzly Bear.
+NARRATION: Level: intermediate. Difficulty of the dance overall: beginner.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -194,7 +189,6 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Rock the torso and abdomen forward and back in time with the music
 NARRATION: Step 2: Add syncopated 'wriggling' of the trunk during turns
-NARRATION: Drill: Partner up in a close chest-to-chest position
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -203,7 +197,6 @@ COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Bear-like embrace: A very close, chest-to-chest hold with arms over the partner's shoulders.
 NARRATION: Swaying gait: A heavy walk with feet turned out and lateral hip movement.
-NARRATION: Drill: Rest arms on partner's shoulders and curl fingers like claws
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -213,7 +206,6 @@ COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Practice the swaying walk while maintaining the close hold
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -221,9 +213,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid formal, rounded ballroom frames; avoid elegant, upright posture.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the lateral swaying of the torso and the 'claw' hand gestures while seated; march feet in place with toes turned out. · For children: A 'Follow the Bear' game where children mimic the bear's gait and claws to the music.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the lateral swaying of the torso and the 'claw' hand gestures while seated; march feet in place with toes turned out. · For children: A 'Follow the Bear' game where children mimic the bear's gait and claws to the music. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).
@@ -233,18 +223,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Establish the signature Grizzly hold.
+NARRATION: You can now: the building the dance of Grizzly Bear.
 NARRATION: Irving Berlin composed the most famous songs for the dance.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Add syncopation and improvisation · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Grizzly Bear · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Add syncopation and improvisation.
-NARRATION: Level: The Ragtime Wriggle. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Grizzly Bear.
+NARRATION: Level: advanced. Difficulty of the dance overall: beginner.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -267,7 +257,6 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Rock the torso and abdomen forward and back in time with the music
 NARRATION: Step 2: Add syncopated 'wriggling' of the trunk during turns
-NARRATION: Drill: Introduce a 'wriggling' motion of the trunk while turning
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -275,7 +264,6 @@ COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: The Spiel: Closely embraced couple turning and moving in small circles.
-NARRATION: Drill: Practice shifting speed (double time) for four counts
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -285,7 +273,6 @@ COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Improvise arm accents (shrugs) against the steady bass
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -293,9 +280,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid formal, rounded ballroom frames; avoid elegant, upright posture.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the lateral swaying of the torso and the 'claw' hand gestures while seated; march feet in place with toes turned out. · For children: A 'Follow the Bear' game where children mimic the bear's gait and claws to the music.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the lateral swaying of the torso and the 'claw' hand gestures while seated; march feet in place with toes turned out. · For children: A 'Follow the Bear' game where children mimic the bear's gait and claws to the music. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).
@@ -305,7 +290,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Add syncopation and improvisation.
+NARRATION: You can now: the dancing it fully of Grizzly Bear.
 NARRATION: It belongs to the 'animal dance' family of the early 20th century.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

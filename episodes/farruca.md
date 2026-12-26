@@ -89,11 +89,11 @@ NARRATION: Sources: 7 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the 8-beat compás pulse. · 13 min
+## Chapter 1 · First steps — the first steps of Farruca · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the 8-beat compás pulse..
-NARRATION: Level: Beginner. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Farruca.
+NARRATION: Level: beginner. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -117,7 +117,6 @@ NEEDS: tempo
 NARRATION: Step 1: Upright, proud posture with contained arm movements.
 NARRATION: Step 2: Marking the compás with a strong, rhythmic step on the 1st, 3rd, 5th, and 7th beats.
 NARRATION: Footwork from the sources: Sharp zapateado with accents on 1, 3, 5, 7.
-NARRATION: Drill: Clapping the 1, 3, 5, 7 accents.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -126,7 +125,6 @@ COUNTS: 1-2-3-4 / y-tac-tac · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Executing sharp, percussive zapateado (footwork) sequences.
 NARRATION: Step 4: Incorporating sudden, dramatic pauses to contrast with the footwork.
-NARRATION: Drill: Walking in time to the pulse.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4 / y-tac-tac · repetitions: 3
@@ -142,9 +140,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid lack of rhythmic precision; maintain the sober, dramatic character.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the arm movements and rhythmic clapping while seated. · For children: A rhythm game focusing on the 'stop and go' nature of the dance.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the arm movements and rhythmic clapping while seated. · For children: A rhythm game focusing on the 'stop and go' nature of the dance. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4 / y-tac-tac.
@@ -154,18 +150,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the 8-beat compás pulse..
+NARRATION: You can now: the first steps of Farruca.
 NARRATION: Traditionally a theatrical solo, it is performed in stage settings and concert halls.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Execute basic zapateado. · 13 min
+## Chapter 2 · Building the dance — the building the dance of Farruca · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Execute basic zapateado..
-NARRATION: Level: Intermediate. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Farruca.
+NARRATION: Level: intermediate. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -188,7 +184,6 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Upright, proud posture with contained arm movements.
 NARRATION: Step 2: Marking the compás with a strong, rhythmic step on the 1st, 3rd, 5th, and 7th beats.
-NARRATION: Drill: Practicing heel strikes on the beat.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -199,7 +194,6 @@ NARRATION: Step 3: Executing sharp, percussive zapateado (footwork) sequences.
 NARRATION: Step 4: Incorporating sudden, dramatic pauses to contrast with the footwork.
 NARRATION: Zapateado: Forceful, percussive footwork.
 NARRATION: Llamada: A signal or cadence used to cue transitions between sections.
-NARRATION: Drill: Combining footwork with a static, proud posture.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -216,9 +210,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid lack of rhythmic precision; maintain the sober, dramatic character.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the arm movements and rhythmic clapping while seated. · For children: A rhythm game focusing on the 'stop and go' nature of the dance.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the arm movements and rhythmic clapping while seated. · For children: A rhythm game focusing on the 'stop and go' nature of the dance. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4 / y-tac-tac.
@@ -228,18 +220,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Execute basic zapateado..
+NARRATION: You can now: the building the dance of Farruca.
 NARRATION: Faíco, Ramón Montoya, Carmen Amaya, Sara Baras, Antonio Gades, El Güito, Mario Maya, Manolete, Sabicas, Paco Peña.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Integrate dramatic pauses. · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Farruca · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Integrate dramatic pauses..
-NARRATION: Level: Advanced. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Farruca.
+NARRATION: Level: advanced. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -262,7 +254,6 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Executing sharp, percussive zapateado (footwork) sequences.
 NARRATION: Step 2: Incorporating sudden, dramatic pauses to contrast with the footwork.
-NARRATION: Drill: Stopping abruptly on the final beat of a phrase.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -271,7 +262,6 @@ COUNTS: 1-2-3-4 / y-tac-tac · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Zapateado: Forceful, percussive footwork.
 NARRATION: Llamada: A signal or cadence used to cue transitions between sections.
-NARRATION: Drill: Transitioning from fast footwork to a held pose.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -288,9 +278,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid lack of rhythmic precision; maintain the sober, dramatic character.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the arm movements and rhythmic clapping while seated. · For children: A rhythm game focusing on the 'stop and go' nature of the dance.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the arm movements and rhythmic clapping while seated. · For children: A rhythm game focusing on the 'stop and go' nature of the dance. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4 / y-tac-tac.
@@ -300,7 +288,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Integrate dramatic pauses..
+NARRATION: You can now: the dancing it fully of Farruca.
 NARRATION: Related to garrotín, tangos, and tientos due to shared binary meter and historical development in early 20th-century staged flamenco.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

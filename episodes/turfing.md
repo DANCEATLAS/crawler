@@ -82,11 +82,11 @@ NARRATION: Sources: 2 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Learn basic foundational steps · 13 min
+## Chapter 1 · First steps — the first steps of Turfing · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Learn basic foundational steps.
-NARRATION: Level: Beginner. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Turfing.
+NARRATION: Level: beginner. Difficulty of the dance overall: beginner.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -107,7 +107,6 @@ NEEDS: tempo, meter
 NARRATION: Step 1: Two step
 NARRATION: Step 2: Brookfield
 NARRATION: Footwork from the sources: Gliding is heavily used to create optical illusions.
-NARRATION: Drill: Practice the two step
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -116,7 +115,6 @@ COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: The busta
 NARRATION: Step 4: Cliffhangers
-NARRATION: Drill: Practice the brookfield step
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
@@ -125,7 +123,6 @@ COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Practice the auntie step
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -133,9 +130,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Teachers of this dance warn against: don't have it too loose because it'll lose the effect
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Focus on arm and hand movements such as waving, tutting, and flexing while seated. · For children: Use storytelling pantomime to act out simple everyday activities or animal movements.
 MUSIC: silence
-OPTIONS: Seated or supported option: Focus on arm and hand movements such as waving, tutting, and flexing while seated. · For children: Use storytelling pantomime to act out simple everyday activities or animal movements. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4-5-6-7-8.
@@ -145,7 +140,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Learn basic foundational steps.
+NARRATION: You can now: the first steps of Turfing.
 NARRATION: Turfing is a social critique used to honor lost lives, address police brutality, and promote peace and empathy within the community.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
@@ -199,9 +194,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Teachers of this dance warn against: don't have it too loose because it'll lose the effect
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Focus on arm and hand movements such as waving, tutting, and flexing while seated. · For children: Use storytelling pantomime to act out simple everyday activities or animal movements.
 MUSIC: silence
-OPTIONS: Seated or supported option: Focus on arm and hand movements such as waving, tutting, and flexing while seated. · For children: Use storytelling pantomime to act out simple everyday activities or animal movements. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4-5-6-7-8.
@@ -266,9 +259,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Teachers of this dance warn against: don't have it too loose because it'll lose the effect
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Focus on arm and hand movements such as waving, tutting, and flexing while seated. · For children: Use storytelling pantomime to act out simple everyday activities or animal movements.
 MUSIC: silence
-OPTIONS: Seated or supported option: Focus on arm and hand movements such as waving, tutting, and flexing while seated. · For children: Use storytelling pantomime to act out simple everyday activities or animal movements. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4-5-6-7-8.

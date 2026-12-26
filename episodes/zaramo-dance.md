@@ -84,11 +84,11 @@ NARRATION: Sources: 2 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the initial step-drag toward the center · 13 min
+## Chapter 1 · First steps — the first steps of Zaramo (dance) · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the initial step-drag toward the center.
-NARRATION: Level: Level 1. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Zaramo (dance).
+NARRATION: Level: beginner. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -110,14 +110,12 @@ NEEDS: tempo, meter
 NARRATION: Step 1: Step toward the center on the left foot while dragging the right foot forward
 NARRATION: Step 2: Lift the right knee forward (men: high knee lift; women: slight lift off the ground)
 NARRATION: Footwork from the sources: Step toward center on left foot dragging right foot forward, followed by step-behind-step moving in line of direction
-NARRATION: Drill: Practice stepping left toward center while dragging the right foot forward
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Execute a step-behind-step figure moving in the line of direction
-NARRATION: Drill: Maintain proper shoulder-hold connection in a static line
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 
@@ -131,9 +129,7 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 ON SCREEN: Correction withheld until evidence is available
-ON SCREEN: Options card: Seated or supported option: Perform the left step and right foot drag forward while seated, executing a low knee lift and light side-to-side foot taps to mirror the step-behind-step figure without weight burden. · For children: Follow-the-leader chain game where children hold shoulders, drag their foot into the circle, and try to match high knee lifts on cue.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the left step and right foot drag forward while seated, executing a low knee lift and light side-to-side foot taps to mirror the step-behind-step figure without weight burden. · For children: Follow-the-leader chain game where children hold shoulders, drag their foot into the circle, and try to match high knee lifts on cue. (options are derived teaching suggestions, not facts from the sources)
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
@@ -144,17 +140,17 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the initial step-drag toward the center.
+NARRATION: You can now: the first steps of Zaramo (dance).
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Execute gender-specific lifts and step-behind-step traveling · 13 min
+## Chapter 2 · Building the dance — the building the dance of Zaramo (dance) · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Execute gender-specific lifts and step-behind-step traveling.
-NARRATION: Level: Level 2. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Zaramo (dance).
+NARRATION: Level: intermediate. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -175,7 +171,6 @@ NEEDS: tempo, meter
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Step toward the center on the left foot while dragging the right foot forward
 NARRATION: Step 2: Lift the right knee forward (men: high knee lift; women: slight lift off the ground)
-NARRATION: Drill: Perform high right-knee lifts for men and slight lifts for women following the drag
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -184,7 +179,6 @@ MUSIC: lesson_slow
 NARRATION: Step 3: Execute a step-behind-step figure moving in the line of direction
 NARRATION: Center step with right foot drag: Step toward the center on the left foot while dragging the right foot forward.
 NARRATION: Gender-differentiated right leg lift: Men bring the right knee forward into a lift while women lift the right leg only slightly off the ground.
-NARRATION: Drill: Connect the lift into a rhythmic step-behind-step figure moving in the line of direction
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -199,9 +193,7 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 ON SCREEN: Correction withheld until evidence is available
-ON SCREEN: Options card: Seated or supported option: Perform the left step and right foot drag forward while seated, executing a low knee lift and light side-to-side foot taps to mirror the step-behind-step figure without weight burden. · For children: Follow-the-leader chain game where children hold shoulders, drag their foot into the circle, and try to match high knee lifts on cue.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the left step and right foot drag forward while seated, executing a low knee lift and light side-to-side foot taps to mirror the step-behind-step figure without weight burden. · For children: Follow-the-leader chain game where children hold shoulders, drag their foot into the circle, and try to match high knee lifts on cue. (options are derived teaching suggestions, not facts from the sources)
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
@@ -212,18 +204,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Execute gender-specific lifts and step-behind-step traveling.
+NARRATION: You can now: the building the dance of Zaramo (dance).
 NARRATION: Joan Friedberg documented the dance in research covering the Florina and Lake Prespa region.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Transition into accelerated regional variations · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Zaramo (dance) · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Transition into accelerated regional variations.
-NARRATION: Level: Level 3. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Zaramo (dance).
+NARRATION: Level: advanced. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -244,14 +236,12 @@ NEEDS: tempo, meter
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Lift the right knee forward (men: high knee lift; women: slight lift off the ground)
 NARRATION: Step 2: Execute a step-behind-step figure moving in the line of direction
-NARRATION: Drill: Practice evolving the line into Teshkoto dynamics
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step-behind-step figure: Traveling figure moving sideways in the line of direction following the leg lift.
-NARRATION: Drill: Drill syncopated hops in place for the Florina Hasapiko segue
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -266,9 +256,7 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 ON SCREEN: Correction withheld until evidence is available
-ON SCREEN: Options card: Seated or supported option: Perform the left step and right foot drag forward while seated, executing a low knee lift and light side-to-side foot taps to mirror the step-behind-step figure without weight burden. · For children: Follow-the-leader chain game where children hold shoulders, drag their foot into the circle, and try to match high knee lifts on cue.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the left step and right foot drag forward while seated, executing a low knee lift and light side-to-side foot taps to mirror the step-behind-step figure without weight burden. · For children: Follow-the-leader chain game where children hold shoulders, drag their foot into the circle, and try to match high knee lifts on cue. (options are derived teaching suggestions, not facts from the sources)
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
@@ -279,7 +267,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Transition into accelerated regional variations.
+NARRATION: You can now: the dancing it fully of Zaramo (dance).
 NARRATION: Zaramo is classified as a subclass of both Macedonian oro and Greek folk dance, with regional links to Teshkoto in North Macedonia and Hasapiko in the Florina region of Greece.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

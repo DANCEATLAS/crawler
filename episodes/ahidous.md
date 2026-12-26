@@ -88,11 +88,11 @@ NARRATION: Sources: 5 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the shoulder-to-shoulder connection. · 13 min
+## Chapter 1 · First steps — the first steps of Ahidous · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the shoulder-to-shoulder connection..
-NARRATION: Level: Beginner. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Ahidous.
+NARRATION: Level: beginner. Difficulty of the dance overall: beginner.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -116,7 +116,6 @@ NEEDS: tempo, meter
 NARRATION: Step 1: Stand shoulder to shoulder with partners.
 NARRATION: Step 2: Execute collective rhythmic stomping.
 NARRATION: Footwork from the sources: Collective stomping and rhythmic stepping.
-NARRATION: Drill: Standing in a line with neighbors.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -124,7 +123,6 @@ MUSIC: lesson_slow
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Perform trembling movements through the torso.
 NARRATION: Step 4: Create large, undulating waves with the arms and body.
-NARRATION: Drill: Matching the rhythm of the drum with feet.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 
@@ -132,16 +130,13 @@ MUSIC: lesson_slow
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Coordinating handclaps with the group.
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 ON SCREEN: Correction withheld until evidence is available
-ON SCREEN: Options card: Seated or supported option: Perform the rhythmic handclapping and upper body undulations while seated in a circle. · For children: A circle game focusing on matching the leader's rhythm.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the rhythmic handclapping and upper body undulations while seated in a circle. · For children: A circle game focusing on matching the leader's rhythm. (options are derived teaching suggestions, not facts from the sources)
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
@@ -152,7 +147,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the shoulder-to-shoulder connection..
+NARRATION: You can now: the first steps of Ahidous.
 NARRATION: Ahidous is performed at festivals, weddings, naming ceremonies, and after the harvest.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
@@ -208,9 +203,7 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 ON SCREEN: Correction withheld until evidence is available
-ON SCREEN: Options card: Seated or supported option: Perform the rhythmic handclapping and upper body undulations while seated in a circle. · For children: A circle game focusing on matching the leader's rhythm.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the rhythmic handclapping and upper body undulations while seated in a circle. · For children: A circle game focusing on matching the leader's rhythm. (options are derived teaching suggestions, not facts from the sources)
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
@@ -274,9 +267,7 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 ON SCREEN: Correction withheld until evidence is available
-ON SCREEN: Options card: Seated or supported option: Perform the rhythmic handclapping and upper body undulations while seated in a circle. · For children: A circle game focusing on matching the leader's rhythm.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the rhythmic handclapping and upper body undulations while seated in a circle. · For children: A circle game focusing on matching the leader's rhythm. (options are derived teaching suggestions, not facts from the sources)
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`

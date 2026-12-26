@@ -2,7 +2,7 @@
  "slug": "porro",
  "name": "Porro",
  "pack_version": "e2",
- "built_at": "2026-12-26T03:48:18Z",
+ "built_at": "2026-12-26T07:57:20Z",
  "researched_at": "2026-12-08T22:22:28Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -127,7 +127,7 @@
      "The music is played in 2/2 time (compás partido).",
      "Traditional 'papayera' bands use trumpets, clarinets, trombones, bombardinos (euphoniums), tubas, and percussion including the bombo (bass drum), redoblante (snare), and cymbals.",
      "Listen for the Trumpet, Clarinet, Trombone, Bombardino.",
-     "The pulse is 2/2 at about 105 beats a minute.",
+     "The pulse is 2/2.",
      "A bright, brass-heavy sound characterized by the 'dialogue' between the bombardino and clarinets, underpinned by a driving bass drum and syncopated snare."
     ],
     "on_screen": [
@@ -135,7 +135,10 @@
      "Listen later: María Varilla — Traditional / Alejandro Ramírez Ayazo; Pachito E'ché — Wolfano Alejandro Tovar García / Benny Moré; Lucho Bermúdez y Su Orquesta — Lucho Bermúdez (2011)",
      "Waveform or rhythm-pattern graphic: Syncopated with strong emphasis on the off-beat in the percussion"
     ],
-    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original"
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "tempo"
+    ]
    },
    {
     "code": "costume",
@@ -221,16 +224,16 @@
   {
    "chapter": 1,
    "title": "First steps",
-   "goal": "Master the 2/2 compás partido",
-   "level": "The Pulse",
+   "goal": "the first steps of Porro",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 1 — First steps. Today: Master the 2/2 compás partido.",
-      "Level: The Pulse. Difficulty of the dance overall: beginner."
+      "Chapter 1 — First steps. Today: the first steps of Porro.",
+      "Level: beginner. Difficulty of the dance overall: beginner."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -262,9 +265,12 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 73 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
@@ -273,8 +279,7 @@
      "narration": [
       "Step 1: Establish a cadent, rhythmic bounce in 2/2 time",
       "Step 2: Maintain a close or semi-open couple hold",
-      "Footwork from the sources: Circular walking steps that repeat; movements are described as 'cadencioso' (rhythmic/cadent)",
-      "Drill: Marching in place to the 2/2 beat"
+      "Footwork from the sources: Circular walking steps that repeat; movements are described as 'cadencioso' (rhythmic/cadent)"
      ],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); three repetitions",
@@ -290,8 +295,7 @@
      "duration_s": 150,
      "narration": [
       "Step 3: Execute repetitive circular walking steps following the beat",
-      "Step 4: Incorporate complex turns (in urban/ballroom styles)",
-      "Drill: Clapping the syncopated off-beat of the redoblante"
+      "Step 4: Incorporate complex turns (in urban/ballroom styles)"
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo"
@@ -307,8 +311,7 @@
      "narration": [
       "Step A, then Step B, without stopping. Slow first.",
       "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: The 'cadent' bounce: softening the knees on every beat"
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
      ],
      "on_screen": [
       "Split screen: front view / back view",
@@ -324,14 +327,10 @@
       "Avoid rigid upper body posture; the dance requires a 'cadencioso' (rhythmic) flow"
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Perform the 2/2 pulse using heel taps and knee bounces; use arms to mimic the 'dialogue' of the clarinets. · For children: Musical Statues: Dancers must move in a circle when the brass plays and freeze when the 'palitiao' rim-strike stops."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Perform the 2/2 pulse using heel taps and knee bounces; use arms to mimic the 'dialogue' of the clarinets.",
-      "For children: Musical Statues: Dancers must move in a circle when the brass plays and freeze when the 'palitiao' rim-strike stops."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -344,7 +343,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 105 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -353,7 +352,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Master the 2/2 compás partido.",
+      "You can now: the first steps of Porro.",
       "Porro is a 'fiestero' (festive) rhythm used for celebrations, political events, and public holidays.",
       "Next: Chapter 2."
      ],
@@ -368,16 +367,16 @@
   {
    "chapter": 2,
    "title": "Building the dance",
-   "goal": "Basic couple travel",
-   "level": "The Circle",
+   "goal": "the building the dance of Porro",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 2 — Building the dance. Today: Basic couple travel.",
-      "Level: The Circle. Difficulty of the dance overall: beginner."
+      "Chapter 2 — Building the dance. Today: the building the dance of Porro.",
+      "Level: intermediate. Difficulty of the dance overall: beginner."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -409,17 +408,19 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 73 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
      "narration": [
-      "Step 1: Respond to the 'palitiao' rim-strikes with increased energy",
-      "Drill: Walking in a counter-clockwise circle with a partner"
+      "Step 1: Respond to the 'palitiao' rim-strikes with increased energy"
      ],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); three repetitions",
@@ -435,8 +436,7 @@
      "duration_s": 150,
      "narration": [
       "Circular repetition: Continuous movement in a circle without a fixed choreography",
-      "Complex turns: Intricate patterns of rotation between partners found in urban ballroom variants",
-      "Drill: Maintaining the couple frame while rotating"
+      "Complex turns: Intricate patterns of rotation between partners found in urban ballroom variants"
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo",
@@ -453,8 +453,7 @@
      "narration": [
       "Step A, then Step B, without stopping. Slow first.",
       "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: Step-together-step patterns in time with the clarinet melody"
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
      ],
      "on_screen": [
       "Split screen: front view / back view",
@@ -470,14 +469,10 @@
       "Avoid rigid upper body posture; the dance requires a 'cadencioso' (rhythmic) flow"
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Perform the 2/2 pulse using heel taps and knee bounces; use arms to mimic the 'dialogue' of the clarinets. · For children: Musical Statues: Dancers must move in a circle when the brass plays and freeze when the 'palitiao' rim-strike stops."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Perform the 2/2 pulse using heel taps and knee bounces; use arms to mimic the 'dialogue' of the clarinets.",
-      "For children: Musical Statues: Dancers must move in a circle when the brass plays and freeze when the 'palitiao' rim-strike stops."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -490,7 +485,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 105 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -499,7 +494,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Basic couple travel.",
+      "You can now: the building the dance of Porro.",
       "Key figures include Lucho Bermúdez and Pacho Galán, who orchestrated the genre for international audiences.",
       "Next: Chapter 3."
      ],
@@ -514,16 +509,16 @@
   {
    "chapter": 3,
    "title": "Dancing it fully",
-   "goal": "Introduction to turns",
-   "level": "The Flair",
+   "goal": "the dancing it fully of Porro",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 3 — Dancing it fully. Today: Introduction to turns.",
-      "Level: The Flair. Difficulty of the dance overall: beginner."
+      "Chapter 3 — Dancing it fully. Today: the dancing it fully of Porro.",
+      "Level: advanced. Difficulty of the dance overall: beginner."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -555,9 +550,12 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 73 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
@@ -565,8 +563,7 @@
      "duration_s": 150,
      "narration": [
       "Step 1: Incorporate complex turns (in urban/ballroom styles)",
-      "Step 2: Respond to the 'palitiao' rim-strikes with increased energy",
-      "Drill: Simple under-arm turn for the follower"
+      "Step 2: Respond to the 'palitiao' rim-strikes with increased energy"
      ],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); three repetitions",
@@ -582,8 +579,7 @@
      "duration_s": 150,
      "narration": [
       "Circular repetition: Continuous movement in a circle without a fixed choreography",
-      "Complex turns: Intricate patterns of rotation between partners found in urban ballroom variants",
-      "Drill: The 'Sabanero' sway: adding hip fluidity to the walk"
+      "Complex turns: Intricate patterns of rotation between partners found in urban ballroom variants"
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo",
@@ -600,8 +596,7 @@
      "narration": [
       "Step A, then Step B, without stopping. Slow first.",
       "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: Coordinating turns with the responsorial 'dialogue' in the music"
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
      ],
      "on_screen": [
       "Split screen: front view / back view",
@@ -617,14 +612,10 @@
       "Avoid rigid upper body posture; the dance requires a 'cadencioso' (rhythmic) flow"
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Perform the 2/2 pulse using heel taps and knee bounces; use arms to mimic the 'dialogue' of the clarinets. · For children: Musical Statues: Dancers must move in a circle when the brass plays and freeze when the 'palitiao' rim-strike stops."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Perform the 2/2 pulse using heel taps and knee bounces; use arms to mimic the 'dialogue' of the clarinets.",
-      "For children: Musical Statues: Dancers must move in a circle when the brass plays and freeze when the 'palitiao' rim-strike stops."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -637,7 +628,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 105 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -646,7 +637,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Introduction to turns.",
+      "You can now: the dancing it fully of Porro.",
       "Porro is a subgenre of the Colombian Cumbia family. it shares roots with the Gaita and Fandango traditions and has influenced modern Latin American genres through its mid-century orchestral adaptations.",
       "You know the dance. Go and dance it with people."
      ],
@@ -663,7 +654,7 @@
   "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
   "rights_status": "not_assessed",
   "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
-  "tempo_bpm": 105,
+  "tempo_bpm": null,
   "meter": "2/2",
   "rhythm_pattern": "Syncopated with strong emphasis on the off-beat in the percussion",
   "instruments": [
@@ -690,7 +681,7 @@
    "Pachito E'ché — Wolfano Alejandro Tovar García / Benny Moré",
    "Lucho Bermúdez y Su Orquesta — Lucho Bermúdez (2011)"
   ],
-  "prompt": "Original instrumental composition in the musical world of Porro (Colombia). Meter 2/2. Tempo about 105 bpm. Rhythm pattern: Syncopated with strong emphasis on the off-beat in the percussion. Instruments: Trumpet, Clarinet, Trombone, Bombardino, Tuba, Bombo, Redoblante, Cymbals. Vocal style: Often instrumental; when vocal, it follows a 'baile cantado' or responsorial pattern. Form: 8-bar introduction followed by regular rhythmic sections with responsorial dialogues. Mood: festive, joyful, cadent, energetic. It should sound like this: A bright, brass-heavy sound characterized by the 'dialogue' between the bombardino and clarinets, underpinned by a driving bass drum and syncopated snare. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "prompt": "Original instrumental composition in the musical world of Porro (Colombia). Meter 2/2. Rhythm pattern: Syncopated with strong emphasis on the off-beat in the percussion. Instruments: Trumpet, Clarinet, Trombone, Bombardino, Tuba, Bombo, Redoblante, Cymbals. Vocal style: Often instrumental; when vocal, it follows a 'baile cantado' or responsorial pattern. Form: 8-bar introduction followed by regular rhythmic sections with responsorial dialogues. Mood: festive, joyful, cadent, energetic. It should sound like this: A bright, brass-heavy sound characterized by the 'dialogue' between the bombardino and clarinets, underpinned by a driving bass drum and syncopated snare. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
   "tracks": [
    {
     "id": "theme",
@@ -706,13 +697,13 @@
     "id": "lesson_slow",
     "use": "chapters: step practice",
     "length_s": 240,
-    "tempo_bpm": 73
+    "tempo_bpm": null
    },
    {
     "id": "lesson_full",
     "use": "chapters: dance it to the music",
     "length_s": 240,
-    "tempo_bpm": 105
+    "tempo_bpm": null
    }
   ],
   "rules": [
@@ -853,6 +844,7 @@
   ]
  },
  "gaps": [
+  "tempo (bpm)",
   "licensed images (3 needed)",
   "licensed reference footage"
  ],
@@ -865,6 +857,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "b21900898f6e4f345ce211106d6f49c2be9537c61312139ab77e88a091a15619",
+ "input_fingerprint": "fea95c4997e0c90cacaf7ea42a1f4ca5486ec6fef3c71364376bfbfe097a663c",
  "hero_checked": "pass"
 }

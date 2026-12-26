@@ -90,11 +90,11 @@ NARRATION: Sources: 3 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the small close step and basic waist rotation · 13 min
+## Chapter 1 · First steps — the first steps of Assiko · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the small close step and basic waist rotation.
-NARRATION: Level: Beginner. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Assiko.
+NARRATION: Level: beginner. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -118,7 +118,6 @@ NEEDS: tempo
 NARRATION: Step 1: Small close walks executed with low-impact foot placement while maintaining soft knees
 NARRATION: Step 2: Lop-sided walk shifting weight laterally from side to side
 NARRATION: Footwork from the sources: Successive small close steps and lop-sided walks performed barefoot
-NARRATION: Drill: Practice small close-walking steps in place
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -127,7 +126,6 @@ COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Supple waist and hip rotation while stepping
 NARRATION: Step 4: Level change from tall standing into a deep crouch
-NARRATION: Drill: Isolate waist rotations while maintaining barefoot contact with ground
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
@@ -143,9 +141,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid stiffening the lower back or waist, which prevents natural hip rotation.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform waist rotations and upper body fluid isolations while seated in a sturdy chair, tapping feet to the bottle rhythm. · For children: The 'Bottle Balance Challenge' where kids practice walking on soft feet while balancing a small plastic cup on their heads.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform waist rotations and upper body fluid isolations while seated in a sturdy chair, tapping feet to the bottle rhythm. · For children: The 'Bottle Balance Challenge' where kids practice walking on soft feet while balancing a small plastic cup on their heads. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).
@@ -155,18 +151,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the small close step and basic waist rotation.
+NARRATION: You can now: the first steps of Assiko.
 NARRATION: Once performed as a sacred therapeutic healing ritual, Assiko transformed into a social dance for celebrations, festive gatherings, and stage demonstrations.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Incorporate level changes while stepping · 13 min
+## Chapter 2 · Building the dance — the building the dance of Assiko · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Incorporate level changes while stepping.
-NARRATION: Level: Intermediate. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Assiko.
+NARRATION: Level: intermediate. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -188,7 +184,6 @@ NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Head balance exercise maintaining upright spine with object overhead
-NARRATION: Drill: Transition smoothly between standing and half-crouch while stepping
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -197,7 +192,6 @@ COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Bottle balance crouch: Lowering into a full crouch while balancing a glass bottle on the head.
 NARRATION: Lop-sided floating step: Rapid small close steps that give the visual illusion of floating across the ground.
-NARRATION: Drill: Practice lop-sided walking patterns to the up-tempo bottle beat
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -214,9 +208,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid stiffening the lower back or waist, which prevents natural hip rotation.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform waist rotations and upper body fluid isolations while seated in a sturdy chair, tapping feet to the bottle rhythm. · For children: The 'Bottle Balance Challenge' where kids practice walking on soft feet while balancing a small plastic cup on their heads.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform waist rotations and upper body fluid isolations while seated in a sturdy chair, tapping feet to the bottle rhythm. · For children: The 'Bottle Balance Challenge' where kids practice walking on soft feet while balancing a small plastic cup on their heads. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).
@@ -226,18 +218,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Incorporate level changes while stepping.
+NARRATION: You can now: the building the dance of Assiko.
 NARRATION: Key historic and modern Assiko artists and guitarists include Jean Bikoko (alias 'Aladin'), Olivier de Clovis Bonga, Samson Chaud Gars, Martin Kon Mbogol, Limala Joseph, Mongo Mbea, Paul Balomog, Défense, Fleur Devault, Viviane Etienne, Kristo Numpuby, Tchuck Élizé, Jackson, Asta Djimbé, and Kilama.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Perform balance and contortion feats · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Assiko · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Perform balance and contortion feats.
-NARRATION: Level: Advanced. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Assiko.
+NARRATION: Level: advanced. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -260,7 +252,6 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Level change from tall standing into a deep crouch
 NARRATION: Step 2: Head balance exercise maintaining upright spine with object overhead
-NARRATION: Drill: Balance a lightweight object on the head while walking
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -269,7 +260,6 @@ COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Bottle balance crouch: Lowering into a full crouch while balancing a glass bottle on the head.
 NARRATION: Lop-sided floating step: Rapid small close steps that give the visual illusion of floating across the ground.
-NARRATION: Drill: Lower into a deep crouch while maintaining posture and head balance
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -286,9 +276,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid stiffening the lower back or waist, which prevents natural hip rotation.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform waist rotations and upper body fluid isolations while seated in a sturdy chair, tapping feet to the bottle rhythm. · For children: The 'Bottle Balance Challenge' where kids practice walking on soft feet while balancing a small plastic cup on their heads.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform waist rotations and upper body fluid isolations while seated in a sturdy chair, tapping feet to the bottle rhythm. · For children: The 'Bottle Balance Challenge' where kids practice walking on soft feet while balancing a small plastic cup on their heads. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).
@@ -298,7 +286,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Perform balance and contortion feats.
+NARRATION: You can now: the dancing it fully of Assiko.
 NARRATION: Rooted in traditional Bassa therapeutic practices, Assiko evolved into an acoustic palm-wine style, sharing structural features with Maringa and Jūjū while leaving traces on Senegalese music through migrant Bassa networks.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

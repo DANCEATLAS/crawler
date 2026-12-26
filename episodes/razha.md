@@ -93,10 +93,10 @@ NARRATION: Sources: 4 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the antiphonal rhythm · 13 min
+## Chapter 1 · First steps — the first steps of Razha · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the antiphonal rhythm.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Razha.
 NARRATION: Level: beginner. Difficulty of the dance overall: advanced.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
@@ -121,7 +121,6 @@ NEEDS: tempo, meter
 NARRATION: Step 1: Stand in one of two facing rows, maintaining a firm posture.
 NARRATION: Step 2: Engage in the antiphonal chanting of Nabati poetry verses.
 NARRATION: Footwork from the sources: Vertical leaps followed by a stable, non-faltering landing.
-NARRATION: Drill: Practice the call-and-response chanting pattern
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -129,7 +128,6 @@ MUSIC: lesson_slow
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Grip the heavy sword firmly in one hand.
 NARRATION: Step 4: Leap vertically into the air while maintaining control of the weapon.
-NARRATION: Drill: Basic rhythmic stepping in a row formation
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 
@@ -137,7 +135,6 @@ MUSIC: lesson_slow
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Coordinated handclapping to the Kasir beat
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -145,9 +142,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Faltering or stumbling upon landing from the leap, which is seen as a sign of weakness.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Focus on the antiphonal chanting and rhythmic handclapping while seated in facing rows. · For children: A 'follow the leader' poetry game where children mimic the rhythmic chants and simple hops.
 MUSIC: silence
-OPTIONS: Seated or supported option: Focus on the antiphonal chanting and rhythmic handclapping while seated in facing rows. · For children: A 'follow the leader' poetry game where children mimic the rhythmic chants and simple hops. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: .
@@ -157,17 +152,17 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the antiphonal rhythm.
+NARRATION: You can now: the first steps of Razha.
 NARRATION: Razha is performed during weddings, religious festivals, and national celebrations.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Weapon handling and posture · 13 min
+## Chapter 2 · Building the dance — the building the dance of Razha · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Weapon handling and posture.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Razha.
 NARRATION: Level: intermediate. Difficulty of the dance overall: advanced.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
@@ -190,7 +185,6 @@ NEEDS: tempo, meter
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Land with both feet, ensuring total stability without faltering.
-NARRATION: Drill: Holding the sword with the correct martial grip
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -198,7 +192,6 @@ MUSIC: lesson_slow
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: The Razha Leap: A high vertical jump while carrying a heavy sword, requiring a perfectly steady landing.
 NARRATION: Sword Toss: Throwing the sword into the air and catching it to demonstrate prowess.
-NARRATION: Drill: Synchronized row movements while brandishing the weapon
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -207,7 +200,6 @@ MUSIC: lesson_slow
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Controlled low jumps to build landing stability
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -215,9 +207,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Faltering or stumbling upon landing from the leap, which is seen as a sign of weakness.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Focus on the antiphonal chanting and rhythmic handclapping while seated in facing rows. · For children: A 'follow the leader' poetry game where children mimic the rhythmic chants and simple hops.
 MUSIC: silence
-OPTIONS: Seated or supported option: Focus on the antiphonal chanting and rhythmic handclapping while seated in facing rows. · For children: A 'follow the leader' poetry game where children mimic the rhythmic chants and simple hops. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: .
@@ -227,17 +217,17 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Weapon handling and posture.
+NARRATION: You can now: the building the dance of Razha.
 NARRATION: While specific historical dancers are rarely named in general texts, the tradition is maintained by a community of 'bearers' including poets, musicians, and weapon-makers.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — The full Razha leap · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Razha · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: The full Razha leap.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Razha.
 NARRATION: Level: advanced. Difficulty of the dance overall: advanced.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
@@ -261,7 +251,6 @@ NEEDS: tempo, meter
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Leap vertically into the air while maintaining control of the weapon.
 NARRATION: Step 2: Land with both feet, ensuring total stability without faltering.
-NARRATION: Drill: High vertical leaps with the weight of the sword
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -269,7 +258,6 @@ MUSIC: lesson_slow
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: The Razha Leap: A high vertical jump while carrying a heavy sword, requiring a perfectly steady landing.
 NARRATION: Sword Toss: Throwing the sword into the air and catching it to demonstrate prowess.
-NARRATION: Drill: Landing drills focusing on immediate stillness
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -278,7 +266,6 @@ MUSIC: lesson_slow
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Sword tossing and catching while maintaining rhythmic timing
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -286,9 +273,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Faltering or stumbling upon landing from the leap, which is seen as a sign of weakness.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Focus on the antiphonal chanting and rhythmic handclapping while seated in facing rows. · For children: A 'follow the leader' poetry game where children mimic the rhythmic chants and simple hops.
 MUSIC: silence
-OPTIONS: Seated or supported option: Focus on the antiphonal chanting and rhythmic handclapping while seated in facing rows. · For children: A 'follow the leader' poetry game where children mimic the rhythmic chants and simple hops. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: .
@@ -298,7 +283,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: The full Razha leap.
+NARRATION: You can now: the dancing it fully of Razha.
 NARRATION: Razha is part of a broader family of Omani martial dances, including the Al-Razfa (or Yowlah) and the Aiyalah.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

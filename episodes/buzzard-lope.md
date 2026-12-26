@@ -86,11 +86,11 @@ NARRATION: Sources: 2 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the spatial orientation and arm extension around the floor target. · 13 min
+## Chapter 1 · First steps — the first steps of Buzzard lope · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the spatial orientation and arm extension around the floor target..
-NARRATION: Level: Level 1: The Carrion Circle. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Buzzard lope.
+NARRATION: Level: beginner. Difficulty of the dance overall: beginner.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -112,7 +112,6 @@ NEEDS: tempo, meter
 NARRATION: Step 1: Place a piece of cloth on the ground to establish the central point.
 NARRATION: Step 2: Extend both arms fully outward to imitate the outstretched wings of a buzzard.
 NARRATION: Footwork from the sources: A shuffle step combined with a small hop executed along a circular pathway.
-NARRATION: Drill: Set a cloth marker and walk in an even circle maintaining eye contact with the cloth.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -120,7 +119,6 @@ MUSIC: lesson_slow
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Execute a low shuffle step moving along a circular path around the cloth.
 NARRATION: Step 4: Add a small hop into the shuffle while maintaining the arm extension and circular trajectory.
-NARRATION: Drill: Extend arms horizontally, holding posture steady for two full revolutions.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 
@@ -128,7 +126,6 @@ MUSIC: lesson_slow
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Add gentle wing-like arm tilts while walking the perimeter.
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -136,9 +133,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid modern theatrical exaggeration that strips away the specific comic hokum sensibility or the grounding shuffle step.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform seated while extending arms wide like bird wings, shuffling feet forward and back on the floor, accompanied by gentle thigh patting. · For children: A game where children pretend to be buzzards circling a cloth 'carrion', listening for sideline thigh claps to freeze or hop.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform seated while extending arms wide like bird wings, shuffling feet forward and back on the floor, accompanied by gentle thigh patting. · For children: A game where children pretend to be buzzards circling a cloth 'carrion', listening for sideline thigh claps to freeze or hop. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: .
@@ -148,18 +143,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the spatial orientation and arm extension around the floor target..
+NARRATION: You can now: the first steps of Buzzard lope.
 NARRATION: The dance enacts a dramatic representation of a turkey buzzard circling and preparing to feed upon a carcass, historically reported as either a dead mule or cow.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Integrate the signature shuffle step and hop while circling. · 13 min
+## Chapter 2 · Building the dance — the building the dance of Buzzard lope · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Integrate the signature shuffle step and hop while circling..
-NARRATION: Level: Level 2: The Shuffle-Hop. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Buzzard lope.
+NARRATION: Level: intermediate. Difficulty of the dance overall: beginner.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -180,7 +175,6 @@ NEEDS: tempo, meter
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Place a piece of cloth on the ground to establish the central point.
 NARRATION: Step 2: Extend both arms fully outward to imitate the outstretched wings of a buzzard.
-NARRATION: Drill: Practice a continuous flat-footed shuffle step in place.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -189,7 +183,6 @@ MUSIC: lesson_slow
 NARRATION: Step 3: Execute a low shuffle step moving along a circular path around the cloth.
 NARRATION: Step 4: Add a small hop into the shuffle while maintaining the arm extension and circular trajectory.
 NARRATION: Buzzard Wing Hop: Circling with fully extended arms while executing a shuffle step punctuated by a small hop around central carrion.
-NARRATION: Drill: Introduce a small hop every two shuffle counts.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -198,7 +191,6 @@ MUSIC: lesson_slow
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Combine the shuffle-hop while navigating the circular path with outstretched arms.
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -206,9 +198,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid modern theatrical exaggeration that strips away the specific comic hokum sensibility or the grounding shuffle step.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform seated while extending arms wide like bird wings, shuffling feet forward and back on the floor, accompanied by gentle thigh patting. · For children: A game where children pretend to be buzzards circling a cloth 'carrion', listening for sideline thigh claps to freeze or hop.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform seated while extending arms wide like bird wings, shuffling feet forward and back on the floor, accompanied by gentle thigh patting. · For children: A game where children pretend to be buzzards circling a cloth 'carrion', listening for sideline thigh claps to freeze or hop. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: .
@@ -218,17 +208,17 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Integrate the signature shuffle step and hop while circling..
+NARRATION: You can now: the building the dance of Buzzard lope.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Unite body percussion accompaniment with comedic characterization. · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Buzzard lope · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Unite body percussion accompaniment with comedic characterization..
-NARRATION: Level: Level 3: Hokum and Percussion. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Buzzard lope.
+NARRATION: Level: advanced. Difficulty of the dance overall: beginner.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -249,14 +239,12 @@ NEEDS: tempo, meter
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Execute a low shuffle step moving along a circular path around the cloth.
 NARRATION: Step 2: Add a small hop into the shuffle while maintaining the arm extension and circular trajectory.
-NARRATION: Drill: Practice synchronized hand-clapping and thigh-patting on the sidelines.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Buzzard Wing Hop: Circling with fully extended arms while executing a shuffle step punctuated by a small hop around central carrion.
-NARRATION: Drill: Coordinate the dancer's hops to match sharp claps from the sideline.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -265,7 +253,6 @@ MUSIC: lesson_slow
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Incorporate the comic turkey buzzard characterization while maintaining rhythm.
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -273,9 +260,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid modern theatrical exaggeration that strips away the specific comic hokum sensibility or the grounding shuffle step.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform seated while extending arms wide like bird wings, shuffling feet forward and back on the floor, accompanied by gentle thigh patting. · For children: A game where children pretend to be buzzards circling a cloth 'carrion', listening for sideline thigh claps to freeze or hop.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform seated while extending arms wide like bird wings, shuffling feet forward and back on the floor, accompanied by gentle thigh patting. · For children: A game where children pretend to be buzzards circling a cloth 'carrion', listening for sideline thigh claps to freeze or hop. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: .
@@ -285,7 +270,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Unite body percussion accompaniment with comedic characterization..
+NARRATION: You can now: the dancing it fully of Buzzard lope.
 NARRATION: The Buzzard Lope shares theatrical lineage with the cakewalk and the juba dance, emerging from enslaved African American traditions adapted from West African antecedents.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

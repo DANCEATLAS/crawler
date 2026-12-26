@@ -91,10 +91,10 @@ NARRATION: Sources: 5 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Keep the downbeat with basic heel and toe strikes · 13 min
+## Chapter 1 · First steps — the first steps of Clogging · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Keep the downbeat with basic heel and toe strikes.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Clogging.
 NARRATION: Level: beginner. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
@@ -117,7 +117,6 @@ NEEDS: tempo, meter
 NARRATION: Step 1: Strike the heel against the floor on the downbeat
 NARRATION: Step 2: Execute shuffle movements with the feet
 NARRATION: Footwork from the sources: Striking the heel, the toe, or both against a floor or each other to create audible rhythms
-NARRATION: Drill: Practice dropping the heel to match the musical downbeat
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 8
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -125,7 +124,6 @@ COUNTS: 5-6-7-8 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Perform stomp steps to match musical rhythms
-NARRATION: Drill: Maintain a still upper body while moving the feet independently
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 5-6-7-8 · repetitions: 3
@@ -141,9 +139,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Teachers of this dance warn against: moving the feet behind the body instead of keeping them in front
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform heel taps and toe drops while seated upright in a sturdy chair. · For children: A rhythm-matching game where children mimic the caller's foot taps to a fiddle tune.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform heel taps and toe drops while seated upright in a sturdy chair. · For children: A rhythm-matching game where children mimic the caller's foot taps to a fiddle tune. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 5-6-7-8.
@@ -153,7 +149,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Keep the downbeat with basic heel and toe strikes.
+NARRATION: You can now: the first steps of Clogging.
 NARRATION: Clogging is performed at folk festivals, fairs, and community gatherings to bring people together for socialization.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
@@ -210,9 +206,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Teachers of this dance warn against: moving the feet behind the body instead of keeping them in front
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform heel taps and toe drops while seated upright in a sturdy chair. · For children: A rhythm-matching game where children mimic the caller's foot taps to a fiddle tune.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform heel taps and toe drops while seated upright in a sturdy chair. · For children: A rhythm-matching game where children mimic the caller's foot taps to a fiddle tune. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 5-6-7-8.
@@ -278,9 +272,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Teachers of this dance warn against: moving the feet behind the body instead of keeping them in front
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform heel taps and toe drops while seated upright in a sturdy chair. · For children: A rhythm-matching game where children mimic the caller's foot taps to a fiddle tune.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform heel taps and toe drops while seated upright in a sturdy chair. · For children: A rhythm-matching game where children mimic the caller's foot taps to a fiddle tune. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 5-6-7-8.

@@ -2,7 +2,7 @@
 
 *Status: withheld-chapters · built 2026-12-26 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): a verified recording to listen to; two or more connections
+**Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; two or more connections
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** none: the teaching of this dance is withheld
@@ -47,12 +47,13 @@ MUSIC: diegetic (the video's own sound), underscore under narration
 NARRATION: Traditional Garba music relies on a combination of percussive and melodic instrumentation.
 NARRATION: Central percussion is provided by the *dhol* and *dholak* (Indian double-headed drums), accompanied by metallic cymbals.
 NARRATION: Listen for the dhol, dholak, cymbals, shehnai.
-NARRATION: The pulse is 4/4 or 2/4 cyclic percussive meter at about 80 beats a minute.
+NARRATION: The pulse is 4/4 or 2/4 cyclic percussive meter.
 NARRATION: Garba music is defined by heavy percussive beats on the dhol and dholak, accompanied by high-pitched shehnai melody lines and clapped unison singing that steadily speeds up throughout the performance.
 ON SCREEN: Instrument names on screen as each is mentioned
 ON SCREEN: Verified recording — MISSING
 ON SCREEN: Waveform or rhythm-pattern graphic: Driving percussive dhol/dholak rhythm with metallic cymbal syncopation building in tempo.
 MUSIC: the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original
+NEEDS: tempo
 
 ### 6. The costume and the setting (60 s) · `costume`
 NARRATION: Women traditionally perform Garba wearing a *chaniya choli*, a colorful embroidered skirt and blouse ensemble.
@@ -92,9 +93,9 @@ MUSIC: theme (20 s)
 
 ## Music brief (original, copyright-free)
 
-Original instrumental composition in the musical world of Garba (India). Meter 4/4 or 2/4 cyclic percussive meter. Tempo about 80 bpm. Rhythm pattern: Driving percussive dhol/dholak rhythm with metallic cymbal syncopation building in tempo.. Instruments: dhol, dholak, cymbals, shehnai. Vocal style: Unison devotional singing of traditional Garba lyrics.. Form: Devotional verse-chorus structure accelerating continuously from slow introduction to fast climax.. Mood: devotional, festive, energetic, joyous, inclusive. It should sound like this: Garba music is defined by heavy percussive beats on the dhol and dholak, accompanied by high-pitched shehnai melody lines and clapped unison singing that steadily speeds up throughout the performance. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
+Original instrumental composition in the musical world of Garba (India). Meter 4/4 or 2/4 cyclic percussive meter. Rhythm pattern: Driving percussive dhol/dholak rhythm with metallic cymbal syncopation building in tempo.. Instruments: dhol, dholak, cymbals, shehnai. Vocal style: Unison devotional singing of traditional Garba lyrics.. Form: Devotional verse-chorus structure accelerating continuously from slow introduction to fast climax.. Mood: devotional, festive, energetic, joyous, inclusive. It should sound like this: Garba music is defined by heavy percussive beats on the dhol and dholak, accompanied by high-pitched shehnai melody lines and clapped unison singing that steadily speeds up throughout the performance. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
 
-Tracks: theme (cold open and closing, 30 s); underscore (narration bed, low dynamics, 180 s); lesson_slow (chapters: step practice, 240 s, 56 bpm); lesson_full (chapters: dance it to the music, 240 s, 80 bpm)
+Tracks: theme (cold open and closing, 30 s); underscore (narration bed, low dynamics, 180 s); lesson_slow (chapters: step practice, 240 s); lesson_full (chapters: dance it to the music, 240 s)
 
 Rules: Original composition only — no sampling, no melody of any existing recording, no lyrics from any song. Traditional public-domain tunes may be used only when the profile names them and a public-domain source is on file; otherwise compose new material in the idiom. Keep the proportions true: the meter, the tempo range and the instrument roles the sources describe. Label every generated track with the tool, the date and this brief, so provenance is always clear.
 

@@ -93,11 +93,11 @@ NARRATION: Sources: 2 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the 6/8 pulse · 13 min
+## Chapter 1 · First steps — the first steps of Bandari dance · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the 6/8 pulse.
-NARRATION: Level: 1. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Bandari dance.
+NARRATION: Level: beginner. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -121,7 +121,6 @@ NEEDS: tempo
 NARRATION: Step 1: Maintain a grounded, slightly knees-bent posture.
 NARRATION: Step 2: Step on the beat of the 6/8 rhythm, alternating feet.
 NARRATION: Footwork from the sources: Steady rhythmic stepping in place or small traveling steps following the 6/8 pulse.
-NARRATION: Drill: Clap the 6/8 rhythm (DUM-tak-tak-DUM-tak)
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -130,7 +129,6 @@ COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Initiate a rapid shimmy in the shoulders while keeping the arms relaxed.
 NARRATION: Step 4: Incorporate a rhythmic sway of the hips that follows the percussion.
-NARRATION: Drill: March in place to the beat
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
@@ -139,7 +137,6 @@ COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Shift weight side to side on the 1 and 4
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -148,9 +145,7 @@ MUSIC: lesson_slow then lesson_full
 NARRATION: Avoid stiff upper body movements; the dance requires a relaxed torso to achieve the shimmy.
 NARRATION: Teachers of this dance warn against: the teacher emphasizes that the hip movement is not just walking, but lifting the hip
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the shoulder shimmies and rhythmic hand clapping while seated. · For children: Mimic the waves of the sea with arms while doing the 6/8 step.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the shoulder shimmies and rhythmic hand clapping while seated. · For children: Mimic the waves of the sea with arms while doing the 6/8 step. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4-5-6-7-8.
@@ -160,18 +155,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the 6/8 pulse.
+NARRATION: You can now: the first steps of Bandari dance.
 NARRATION: Bandari is a dance of celebration and social cohesion.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Isolate the shoulders · 13 min
+## Chapter 2 · Building the dance — the building the dance of Bandari dance · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Isolate the shoulders.
-NARRATION: Level: 2. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Bandari dance.
+NARRATION: Level: intermediate. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -193,7 +188,6 @@ NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Add rhythmic hand clapping on the 'and' beats of the 6/8 meter.
-NARRATION: Drill: Slow shoulder rolls to the beat
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -202,7 +196,6 @@ COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Shoulder Shimmy: Rapid alternating forward and back movements of the shoulders.
 NARRATION: Hair Toss: Rhythmic swinging of the head to throw the hair from side to side.
-NARRATION: Drill: Double-time shoulder shimmies
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -212,7 +205,6 @@ COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Combining shimmies with the 6/8 step
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -221,9 +213,7 @@ MUSIC: lesson_slow then lesson_full
 NARRATION: Avoid stiff upper body movements; the dance requires a relaxed torso to achieve the shimmy.
 NARRATION: Teachers of this dance warn against: the teacher emphasizes that the hip movement is not just walking, but lifting the hip
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the shoulder shimmies and rhythmic hand clapping while seated. · For children: Mimic the waves of the sea with arms while doing the 6/8 step.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the shoulder shimmies and rhythmic hand clapping while seated. · For children: Mimic the waves of the sea with arms while doing the 6/8 step. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4-5-6-7-8.
@@ -233,18 +223,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Isolate the shoulders.
+NARRATION: You can now: the building the dance of Bandari dance.
 NARRATION: Key figures include Mahmoud Jahan, known as a major face of Bandari from inside Iran, and Mohsen Sharifian, a ney-anban master who leads the Lian Band.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Full Bandari flow · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Bandari dance · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Full Bandari flow.
-NARRATION: Level: 3. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Bandari dance.
+NARRATION: Level: advanced. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -267,7 +257,6 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Incorporate a rhythmic sway of the hips that follows the percussion.
 NARRATION: Step 2: Add rhythmic hand clapping on the 'and' beats of the 6/8 meter.
-NARRATION: Drill: Add hip swaying to the shimmy
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -276,7 +265,6 @@ COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Shoulder Shimmy: Rapid alternating forward and back movements of the shoulders.
 NARRATION: Hair Toss: Rhythmic swinging of the head to throw the hair from side to side.
-NARRATION: Drill: Incorporate head movements and hair tosses
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -286,7 +274,6 @@ COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Dance in a moving circle formation
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -295,9 +282,7 @@ MUSIC: lesson_slow then lesson_full
 NARRATION: Avoid stiff upper body movements; the dance requires a relaxed torso to achieve the shimmy.
 NARRATION: Teachers of this dance warn against: the teacher emphasizes that the hip movement is not just walking, but lifting the hip
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the shoulder shimmies and rhythmic hand clapping while seated. · For children: Mimic the waves of the sea with arms while doing the 6/8 step.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the shoulder shimmies and rhythmic hand clapping while seated. · For children: Mimic the waves of the sea with arms while doing the 6/8 step. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4-5-6-7-8.
@@ -307,7 +292,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Full Bandari flow.
+NARRATION: You can now: the dancing it fully of Bandari dance.
 NARRATION: The dance shares a lineage with other Persian Gulf traditions such as Khaleeji dance and the ritualistic Zar movements, influenced by the African diaspora in the region.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

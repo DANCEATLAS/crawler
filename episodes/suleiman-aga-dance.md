@@ -87,11 +87,11 @@ NARRATION: Sources: 2 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the basic 9/8 metric counting · 13 min
+## Chapter 1 · First steps — the first steps of Suleiman Aga (dance) · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the basic 9/8 metric counting.
-NARRATION: Level: Beginner. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Suleiman Aga (dance).
+NARRATION: Level: beginner. Difficulty of the dance overall: beginner.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -112,14 +112,12 @@ NEEDS: tempo
 NARRATION: Step 1: Face your partner directly
 NARRATION: Step 2: Take four small steps following the 9/8 count structure
 NARRATION: Footwork from the sources: Four small steps per metric bar following the 9/8 duration counts
-NARRATION: Drill: Clap the 9/8 pattern (2+2+2+3)
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: count the 9/8 bar out loud, then in pairs of bars · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Drill: Step in place to four small counts
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: count the 9/8 bar out loud, then in pairs of bars · repetitions: 3
@@ -136,9 +134,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: avoiding eye contact with partner
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform four small foot taps in place while seated facing a partner to a 9/8 count. · For children: Partner mirror game: match your partner's small steps to the 9/8 counting beat.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform four small foot taps in place while seated facing a partner to a 9/8 count. · For children: Partner mirror game: match your partner's small steps to the 9/8 counting beat. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: count the 9/8 bar out loud, then in pairs of bars.
@@ -148,7 +144,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the basic 9/8 metric counting.
+NARRATION: You can now: the first steps of Suleiman Aga (dance).
 NARRATION: The overarching theme of the dance reflects greeting and welcoming, encoded in the Turkish word 'karşılama' meaning encounter or face-to-face alignment.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
@@ -201,9 +197,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: avoiding eye contact with partner
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform four small foot taps in place while seated facing a partner to a 9/8 count. · For children: Partner mirror game: match your partner's small steps to the 9/8 counting beat.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform four small foot taps in place while seated facing a partner to a 9/8 count. · For children: Partner mirror game: match your partner's small steps to the 9/8 counting beat. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: count the 9/8 bar out loud, then in pairs of bars.
@@ -265,9 +259,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: avoiding eye contact with partner
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform four small foot taps in place while seated facing a partner to a 9/8 count. · For children: Partner mirror game: match your partner's small steps to the 9/8 counting beat.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform four small foot taps in place while seated facing a partner to a 9/8 count. · For children: Partner mirror game: match your partner's small steps to the 9/8 counting beat. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: count the 9/8 bar out loud, then in pairs of bars.

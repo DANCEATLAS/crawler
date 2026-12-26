@@ -315,42 +315,14 @@
     "The 'Colla' competition: Precision jumping and synchronized movement.",
     "The open circle: A stranger drops their bag and joins the hands of a local."
    ],
-   "lesson_ladder": [
-    {
-     "level": "1",
-     "goal": "Master the Curts",
-     "drills": [
-      "Holding hands at hip level",
-      "The point-step-step-cross sequence",
-      "Alternating directions every two measures"
-     ]
-    },
-    {
-     "level": "2",
-     "goal": "Transition to Llargs",
-     "drills": [
-      "Raising arms to shoulder height on the musical cue",
-      "The four-measure dactyl step",
-      "Adding the slight jump on the beat"
-     ]
-    },
-    {
-     "level": "3",
-     "goal": "The Final Beat",
-     "drills": [
-      "Counting the measures (tiratge)",
-      "Executing the contrapunt pause",
-      "The synchronized cop final arm thrust"
-     ]
-    }
-   ],
+   "lesson_ladder": [],
    "visual_motifs": [
     "A pile of bags and coats in the center of a sunlit square",
     "The intricate lacing of espardenyes",
     "The unique double-reed mouthpiece of the tenora",
     "Hands clasped tight against a backdrop of Gothic architecture"
    ],
-   "instructor_persona": "A seasoned 'sardanista' from a local colla, emphasizing precision, history, and the 'spirit of brotherhood'.",
+   "instructor_persona": "",
    "music_cue": "The opening flabiol introit followed by the bright, brassy entrance of the full cobla."
   },
   "connections": [
@@ -367,27 +339,7 @@
   ],
   "tradition_status": "living",
   "adaptations": {
-   "seniors": {
-    "seated_version": "Perform the arm movements (lowered for curts, raised for llargs) while seated, tapping feet to the 6/8 rhythm.",
-    "standing_version": "Dance with hands on the back of a chair for balance instead of holding other dancers; eliminate the jumps in the llargs.",
-    "tempo_and_range": "Reduce the lateral travel of the steps; maintain a steady walk rather than a point-step.",
-    "counts": "Focus on the 2-measure and 4-measure phrasing without the complex 'tirage' counting.",
-    "avoid": [
-     "Jumps",
-     "Rapid sideways crossing",
-     "Extended periods with arms raised if shoulder mobility is limited"
-    ]
-   },
-   "children": {
-    "game_version": "The 'Bag in the Middle' game: children must place an object in the center and join the circle without breaking the rhythm.",
-    "duration_minutes": "3",
-    "counts": "Simple 1-2 (curts) and 1-2-3-4 (llargs) counts.",
-    "avoid": [
-     "Complex tirage calculations",
-     "Heavy brass instruments (use a recording)",
-     "Strict gender alternating if group is uneven"
-    ]
-   },
+   "withheld": "not written: nothing in the sources teaches it",
    "derived": true
   },
   "confidence": 1.0,
@@ -501,5 +453,13 @@
  "unesco_ref": null,
  "unesco_related": null,
  "coords": null,
- "llm_calls": 65
+ "llm_calls": 65,
+ "tempo_check": {
+  "on": "2026-12-26",
+  "stands_in_the_sources": true,
+  "where": {
+   "in": "https://en.wikipedia.org/wiki/Sardana",
+   "words": "wever the tempo is typically slower than the curts, about =100 to 108, with long lyrical tunes accompanied by variants of"
+  }
+ }
 }

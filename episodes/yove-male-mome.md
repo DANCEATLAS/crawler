@@ -93,11 +93,11 @@ NARRATION: Sources: 2 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Internalise the 18/16 compound meter rhythmically · 13 min
+## Chapter 1 · First steps — the first steps of Yove male mome · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Internalise the 18/16 compound meter rhythmically.
-NARRATION: Level: Level 1: Meter and Rhythm. Difficulty of the dance overall: advanced.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Yove male mome.
+NARRATION: Level: beginner. Difficulty of the dance overall: advanced.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -119,7 +119,6 @@ NEEDS: tempo
 NARRATION: Step 1: Grasp neighbouring dancers firmly by the belt or link hands if belts are not available.
 NARRATION: Step 2: Stand in an open circle or curved line facing slightly along the line of direction.
 NARRATION: Footwork from the sources: Complicated fast footwork moving along a curved line or open circle, organized into seven patterns of four bars each matching 3-2-2, 2-2-3-2-2 counts.
-NARRATION: Drill: Clap the 7/16 subdivision using slow-quick-quick (3-2-2).
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -128,7 +127,6 @@ COUNTS: count the 18/16 (7/16 + 11/16) bar out loud, then in pairs of bars · re
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Execute the 7/16 sub-bar with a slow step on count 1 (three pulses) followed by two quick steps on counts 2 and 3 (two pulses each).
 NARRATION: Step 4: Execute the 11/16 sub-bar with two quick steps on counts 1 and 2 (two pulses each), one slow step on count 3 (three pulses), and two quick steps on counts 4 and 5 (two pulses each).
-NARRATION: Drill: Clap the 11/16 subdivision using quick-quick-slow-quick-quick (2-2-3-2-2).
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: count the 18/16 (7/16 + 11/16) bar out loud, then in pairs of bars · repetitions: 3
@@ -137,7 +135,6 @@ COUNTS: count the 18/16 (7/16 + 11/16) bar out loud, then in pairs of bars · re
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Speak and vocalise the full phrase SQQ-QQSQQ continuously.
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -145,9 +142,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Breaking the belt hold or losing the asymmetric SQQ-QQSQQ rhythmic cadence.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the 3-2-2, 2-2-3-2-2 meter by tapping alternating feet on the floor while seated securely in a sturdy chair, holding hands with neighbours to maintain communal connection. · For children: Follow the Horse Leader: dancers hold hands in a snake line pretending to lead horses to water as in the folk song lyrics, matching foot stamps to the slow and quick counts.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the 3-2-2, 2-2-3-2-2 meter by tapping alternating feet on the floor while seated securely in a sturdy chair, holding hands with neighbours to maintain communal connection. · For children: Follow the Horse Leader: dancers hold hands in a snake line pretending to lead horses to water as in the folk song lyrics, matching foot stamps to the slow and quick counts. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: count the 18/16 (7/16 + 11/16) bar out loud, then in pairs of bars.
@@ -157,18 +152,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Internalise the 18/16 compound meter rhythmically.
+NARRATION: You can now: the first steps of Yove male mome.
 NARRATION: Traditionally danced to communal folk songs in the Shopluk region, the dance is tied to the lyrical narrative of Yova watering horses—giving clear water to her beloved's horse and murky water to her brother's horse.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Coordinate stepping with neighbours using belt or hand hold · 13 min
+## Chapter 2 · Building the dance — the building the dance of Yove male mome · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Coordinate stepping with neighbours using belt or hand hold.
-NARRATION: Level: Level 2: The Belt Hold and Step Mechanics. Difficulty of the dance overall: advanced.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Yove male mome.
+NARRATION: Level: intermediate. Difficulty of the dance overall: advanced.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -188,7 +183,6 @@ NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Progress through the seven choreographic patterns of four bars each while maintaining the line curvature.
-NARRATION: Drill: Adopt the belt hold in an open line with neutral weight.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -197,7 +191,6 @@ COUNTS: count the 18/16 (7/16 + 11/16) bar out loud, then in pairs of bars · re
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Belt-hold line travel: Fast collective progression through a curved line with dancers holding adjacent belts.
 NARRATION: Seven-pattern sequence: A choreographic structure consisting of seven distinct movement patterns of four bars each.
-NARRATION: Drill: Step in place matching foot strikes to the SQQ-QQSQQ pattern.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -207,7 +200,6 @@ COUNTS: count the 18/16 (7/16 + 11/16) bar out loud, then in pairs of bars · re
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Travel slowly in line of direction along a curved pathway.
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -215,9 +207,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Breaking the belt hold or losing the asymmetric SQQ-QQSQQ rhythmic cadence.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the 3-2-2, 2-2-3-2-2 meter by tapping alternating feet on the floor while seated securely in a sturdy chair, holding hands with neighbours to maintain communal connection. · For children: Follow the Horse Leader: dancers hold hands in a snake line pretending to lead horses to water as in the folk song lyrics, matching foot stamps to the slow and quick counts.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the 3-2-2, 2-2-3-2-2 meter by tapping alternating feet on the floor while seated securely in a sturdy chair, holding hands with neighbours to maintain communal connection. · For children: Follow the Horse Leader: dancers hold hands in a snake line pretending to lead horses to water as in the folk song lyrics, matching foot stamps to the slow and quick counts. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: count the 18/16 (7/16 + 11/16) bar out loud, then in pairs of bars.
@@ -227,18 +217,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Coordinate stepping with neighbours using belt or hand hold.
+NARRATION: You can now: the building the dance of Yove male mome.
 NARRATION: US folk dance instructor Dennis Boxell played a pivotal role in disseminating the dance by introducing its choreography outside Bulgaria in Stockton, California, in 1966.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Execute the dance at full speed through all variations · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Yove male mome · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Execute the dance at full speed through all variations.
-NARRATION: Level: Level 3: Full Seven-Pattern Sequence. Difficulty of the dance overall: advanced.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Yove male mome.
+NARRATION: Level: advanced. Difficulty of the dance overall: advanced.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -259,7 +249,6 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Execute the 11/16 sub-bar with two quick steps on counts 1 and 2 (two pulses each), one slow step on count 3 (three pulses), and two quick steps on counts 4 and 5 (two pulses each).
 NARRATION: Step 2: Progress through the seven choreographic patterns of four bars each while maintaining the line curvature.
-NARRATION: Drill: Rehearse pattern one and two transitions across four-bar cycles.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -268,7 +257,6 @@ COUNTS: count the 18/16 (7/16 + 11/16) bar out loud, then in pairs of bars · re
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Belt-hold line travel: Fast collective progression through a curved line with dancers holding adjacent belts.
 NARRATION: Seven-pattern sequence: A choreographic structure consisting of seven distinct movement patterns of four bars each.
-NARRATION: Drill: Build endurance through patterns three to five maintaining line shape.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -278,7 +266,6 @@ COUNTS: count the 18/16 (7/16 + 11/16) bar out loud, then in pairs of bars · re
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Perform all seven patterns continuously to live or recorded gaida music.
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -286,9 +273,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Breaking the belt hold or losing the asymmetric SQQ-QQSQQ rhythmic cadence.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the 3-2-2, 2-2-3-2-2 meter by tapping alternating feet on the floor while seated securely in a sturdy chair, holding hands with neighbours to maintain communal connection. · For children: Follow the Horse Leader: dancers hold hands in a snake line pretending to lead horses to water as in the folk song lyrics, matching foot stamps to the slow and quick counts.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the 3-2-2, 2-2-3-2-2 meter by tapping alternating feet on the floor while seated securely in a sturdy chair, holding hands with neighbours to maintain communal connection. · For children: Follow the Horse Leader: dancers hold hands in a snake line pretending to lead horses to water as in the folk song lyrics, matching foot stamps to the slow and quick counts. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: count the 18/16 (7/16 + 11/16) bar out loud, then in pairs of bars.
@@ -298,7 +283,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Execute the dance at full speed through all variations.
+NARRATION: You can now: the dancing it fully of Yove male mome.
 NARRATION: Yove male mome derives directly from the regional Shopluk dance Jove.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

@@ -83,11 +83,11 @@ NARRATION: Sources: 2 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Establish group alignment in a slow line or circle · 13 min
+## Chapter 1 · First steps — the first steps of Syabru dance · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Establish group alignment in a slow line or circle.
-NARRATION: Level: Level 1: Formation and Path. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Syabru dance.
+NARRATION: Level: beginner. Difficulty of the dance overall: beginner.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -109,14 +109,12 @@ NEEDS: tempo, meter
 NARRATION: Step 1: Gather in a communal line or circular formation alongside other participants
 NARRATION: Step 2: Engage in traditional folk singing while maintaining position in the group
 NARRATION: Footwork from the sources: Slow progression moving in a line or circle (circulus)
-NARRATION: Drill: Assemble into a continuous circular formation with balanced spacing
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Step slowly along the line or circulus in coordination with the vocal song and dramnyen accompaniment
-NARRATION: Drill: Maintain uniform spacing while initiating a steady, slow forward walking pace
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 
@@ -124,16 +122,13 @@ MUSIC: lesson_slow
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Transition fluidly between an open line and a closed circle as a group
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 ON SCREEN: Correction withheld until evidence is available
-ON SCREEN: Options card: Seated or supported option: Performers sit in a circle, singing the folk melodies and gently tapping their feet or swaying the upper body in time with the dramnyen strumming. · For children: A follow-the-leader circle game where children practice matching steps along a round pathway while repeating call-and-response vocal verses.
 MUSIC: silence
-OPTIONS: Seated or supported option: Performers sit in a circle, singing the folk melodies and gently tapping their feet or swaying the upper body in time with the dramnyen strumming. · For children: A follow-the-leader circle game where children practice matching steps along a round pathway while repeating call-and-response vocal verses. (options are derived teaching suggestions, not facts from the sources)
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
@@ -144,18 +139,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Establish group alignment in a slow line or circle.
+NARRATION: You can now: the first steps of Syabru dance.
 NARRATION: Syabru is performed at gatherings, festivals, and various auspicious events.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Coordinate stepping with communal folk singing · 13 min
+## Chapter 2 · Building the dance — the building the dance of Syabru dance · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Coordinate stepping with communal folk singing.
-NARRATION: Level: Level 2: Vocal Synchronization. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Syabru dance.
+NARRATION: Level: intermediate. Difficulty of the dance overall: beginner.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -176,14 +171,12 @@ NEEDS: tempo, meter
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Gather in a communal line or circular formation alongside other participants
 NARRATION: Step 2: Engage in traditional folk singing while maintaining position in the group
-NARRATION: Drill: Listen to and repeat simple traditional vocal phrases while standing in place
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Step slowly along the line or circulus in coordination with the vocal song and dramnyen accompaniment
-NARRATION: Drill: Match the slow footstep to the downbeat of the vocal phrase
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 
@@ -191,16 +184,13 @@ MUSIC: lesson_slow
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Sing in chorus while executing slow, steady walking steps along the circle
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 ON SCREEN: Correction withheld until evidence is available
-ON SCREEN: Options card: Seated or supported option: Performers sit in a circle, singing the folk melodies and gently tapping their feet or swaying the upper body in time with the dramnyen strumming. · For children: A follow-the-leader circle game where children practice matching steps along a round pathway while repeating call-and-response vocal verses.
 MUSIC: silence
-OPTIONS: Seated or supported option: Performers sit in a circle, singing the folk melodies and gently tapping their feet or swaying the upper body in time with the dramnyen strumming. · For children: A follow-the-leader circle game where children practice matching steps along a round pathway while repeating call-and-response vocal verses. (options are derived teaching suggestions, not facts from the sources)
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
@@ -211,17 +201,17 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Coordinate stepping with communal folk singing.
+NARRATION: You can now: the building the dance of Syabru dance.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Unify movement and song to the dramnyen accompaniment · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Syabru dance · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Unify movement and song to the dramnyen accompaniment.
-NARRATION: Level: Level 3: Instrumental Timing. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Syabru dance.
+NARRATION: Level: advanced. Difficulty of the dance overall: beginner.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -242,13 +232,11 @@ NEEDS: tempo, meter
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Engage in traditional folk singing while maintaining position in the group
 NARRATION: Step 2: Step slowly along the line or circulus in coordination with the vocal song and dramnyen accompaniment
-NARRATION: Drill: Identify the plucked strumming pattern of the dramnyen
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 
 ### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Drill: Synchronize the group's slow stepping cadence precisely with the dramnyen meter
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 NEEDS: signature moves
@@ -257,16 +245,13 @@ NEEDS: signature moves
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Execute a complete communal progression incorporating singing, dramnyen pacing, and circular pathway
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 ON SCREEN: Correction withheld until evidence is available
-ON SCREEN: Options card: Seated or supported option: Performers sit in a circle, singing the folk melodies and gently tapping their feet or swaying the upper body in time with the dramnyen strumming. · For children: A follow-the-leader circle game where children practice matching steps along a round pathway while repeating call-and-response vocal verses.
 MUSIC: silence
-OPTIONS: Seated or supported option: Performers sit in a circle, singing the folk melodies and gently tapping their feet or swaying the upper body in time with the dramnyen strumming. · For children: A follow-the-leader circle game where children practice matching steps along a round pathway while repeating call-and-response vocal verses. (options are derived teaching suggestions, not facts from the sources)
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
@@ -277,7 +262,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Unify movement and song to the dramnyen accompaniment.
+NARRATION: You can now: the dancing it fully of Syabru dance.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card

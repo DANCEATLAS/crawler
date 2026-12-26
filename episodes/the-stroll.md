@@ -2,7 +2,7 @@
 
 *Status: draft · built 2026-12-26 · judge 10.0 · 8/8 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): licensed images (3 needed)
+**Gaps** (handed to the research queue): tempo (bpm); licensed images (3 needed)
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)
@@ -47,12 +47,13 @@ MUSIC: diegetic (the video's own sound), underscore under narration
 NARRATION: The dance is performed to slow rock 'n' roll and rhythm and blues.
 NARRATION: Key instruments include the electric guitar, saxophone, and drums, often featuring a heavy, slow backbeat.
 NARRATION: Listen for the Electric guitar, Saxophone, Drums, Piano.
-NARRATION: The pulse is 4/4 at about 90 beats a minute.
+NARRATION: The pulse is 4/4.
 NARRATION: A mid-tempo rock 'n' roll sound characterized by a walking bassline and a prominent, echoing snare. The music feels 'heavy' and deliberate, inviting a slow, swaying motion rather than fast footwork.
 ON SCREEN: Instrument names on screen as each is mentioned
 ON SCREEN: Listen later: The Stroll — The Diamonds; C. C. Rider — Chuck Willis; Rumble — Link Wray
 ON SCREEN: Waveform or rhythm-pattern graphic: Slow, steady backbeat with a heavy emphasis on beats 2 and 4
 MUSIC: the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original
+NEEDS: tempo
 
 ### 6. The costume and the setting (60 s) · `costume`
 NARRATION: Originally performed in 1950s social settings such as high school gymnasiums, record hops, and television studios.
@@ -92,11 +93,11 @@ NARRATION: Sources: 2 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the in-place rhythm · 13 min
+## Chapter 1 · First steps — the first steps of The Stroll · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the in-place rhythm.
-NARRATION: Level: The Line. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 1 — First steps. Today: the first steps of The Stroll.
+NARRATION: Level: beginner. Difficulty of the dance overall: beginner.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -112,14 +113,14 @@ NARRATION: Count: side-tap-tap-tap-side-cross. The meter is 4/4.
 NARRATION: Rhythm pattern: Slow, steady backbeat with a heavy emphasis on beats 2 and 4.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 62 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Form two lines facing each other (men on one side, women on the other)
 NARRATION: Step 2: Step-touch or sway in place to the slow beat
 NARRATION: Footwork from the sources: In the lines: side-to-side step-touches. In the center: stylized walking, often with a 'drag' or 'slide' feel.
-NARRATION: Drill: Step-touch to the left on counts 1-2
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -128,7 +129,6 @@ COUNTS: side-tap-tap-tap-side-cross · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: The lead couple meets in the center at the top of the line
 NARRATION: Step 4: The couple travels down the center aisle with stylized walking or 'elaborate' steps
-NARRATION: Drill: Step-touch to the right on counts 3-4
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: side-tap-tap-tap-side-cross · repetitions: 3
@@ -137,7 +137,6 @@ COUNTS: side-tap-tap-tap-side-cross · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Add a finger snap on the touch
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -145,30 +144,28 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid rushing the tempo; the dance relies on the 'slow' feel of the rock 'n' roll beat.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the step-touch rhythm with feet while seated; use arms to mimic the promenade motion. · For children: A 'follow the leader' style where the center couple chooses a funny walk that everyone must copy.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the step-touch rhythm with feet while seated; use arms to mimic the promenade motion. · For children: A 'follow the leader' style where the center couple chooses a funny walk that everyone must copy. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: side-tap-tap-tap-side-cross.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 90 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the in-place rhythm.
+NARRATION: You can now: the first steps of The Stroll.
 NARRATION: The Stroll served as a social mixer, allowing for individual couple display within a group setting.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Transitioning from the line to the center · 13 min
+## Chapter 2 · Building the dance — the building the dance of The Stroll · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Transitioning from the line to the center.
-NARRATION: Level: The Entry. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of The Stroll.
+NARRATION: Level: intermediate. Difficulty of the dance overall: beginner.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -184,12 +181,12 @@ NARRATION: Count: side-tap-tap-tap-side-cross. The meter is 4/4.
 NARRATION: Rhythm pattern: Slow, steady backbeat with a heavy emphasis on beats 2 and 4.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 62 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: The couple splits at the end of the line to rejoin their respective sides
-NARRATION: Drill: Top couple meets in the middle on count 1
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -197,7 +194,6 @@ COUNTS: side-tap-tap-tap-side-cross · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: The Promenade: Walking down the center aisle with stylized, rhythmic steps while the group watches.
-NARRATION: Drill: Join inside hands
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -207,7 +203,6 @@ COUNTS: side-tap-tap-tap-side-cross · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Establish a synchronized walking pace
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -215,30 +210,28 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid rushing the tempo; the dance relies on the 'slow' feel of the rock 'n' roll beat.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the step-touch rhythm with feet while seated; use arms to mimic the promenade motion. · For children: A 'follow the leader' style where the center couple chooses a funny walk that everyone must copy.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the step-touch rhythm with feet while seated; use arms to mimic the promenade motion. · For children: A 'follow the leader' style where the center couple chooses a funny walk that everyone must copy. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: side-tap-tap-tap-side-cross.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Two parallel lines creating a central corridor or 'aisle'.
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 90 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Transitioning from the line to the center.
+NARRATION: You can now: the building the dance of The Stroll.
 NARRATION: Dick Clark is credited with popularizing the dance on American Bandstand.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Stylizing the promenade · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of The Stroll · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Stylizing the promenade.
-NARRATION: Level: The Swagger. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of The Stroll.
+NARRATION: Level: advanced. Difficulty of the dance overall: beginner.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -254,13 +247,13 @@ NARRATION: Count: side-tap-tap-tap-side-cross. The meter is 4/4.
 NARRATION: Rhythm pattern: Slow, steady backbeat with a heavy emphasis on beats 2 and 4.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 62 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: The couple travels down the center aisle with stylized walking or 'elaborate' steps
 NARRATION: Step 2: The couple splits at the end of the line to rejoin their respective sides
-NARRATION: Drill: Add a 'drag' to the trailing foot during the walk
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -268,7 +261,6 @@ COUNTS: side-tap-tap-tap-side-cross · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: The Promenade: Walking down the center aisle with stylized, rhythmic steps while the group watches.
-NARRATION: Drill: Incorporate a shoulder shimmy
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -278,7 +270,6 @@ COUNTS: side-tap-tap-tap-side-cross · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Practice the split and return to the end of the line
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -286,19 +277,17 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid rushing the tempo; the dance relies on the 'slow' feel of the rock 'n' roll beat.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the step-touch rhythm with feet while seated; use arms to mimic the promenade motion. · For children: A 'follow the leader' style where the center couple chooses a funny walk that everyone must copy.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the step-touch rhythm with feet while seated; use arms to mimic the promenade motion. · For children: A 'follow the leader' style where the center couple chooses a funny walk that everyone must copy. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: side-tap-tap-tap-side-cross.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Two parallel lines creating a central corridor or 'aisle'.
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 90 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Stylizing the promenade.
+NARRATION: You can now: the dancing it fully of The Stroll.
 NARRATION: The dance is structurally descended from the Virginia Reel.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts
@@ -307,9 +296,9 @@ MUSIC: theme (10 s)
 
 ## Music brief (original, copyright-free)
 
-Original instrumental composition in the musical world of The Stroll (United States). Meter 4/4. Tempo about 90 bpm. Rhythm pattern: Slow, steady backbeat with a heavy emphasis on beats 2 and 4. Instruments: Electric guitar, Saxophone, Drums, Piano, Double bass. Vocal style: 1950s doo-wop or rhythm and blues crooning. Form: Standard 12-bar blues or AABA pop structure. Mood: cool, slow, rhythmic, nostalgic, swagger. It should sound like this: A mid-tempo rock 'n' roll sound characterized by a walking bassline and a prominent, echoing snare. The music feels 'heavy' and deliberate, inviting a slow, swaying motion rather than fast footwork. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
+Original instrumental composition in the musical world of The Stroll (United States). Meter 4/4. Rhythm pattern: Slow, steady backbeat with a heavy emphasis on beats 2 and 4. Instruments: Electric guitar, Saxophone, Drums, Piano, Double bass. Vocal style: 1950s doo-wop or rhythm and blues crooning. Form: Standard 12-bar blues or AABA pop structure. Mood: cool, slow, rhythmic, nostalgic, swagger. It should sound like this: A mid-tempo rock 'n' roll sound characterized by a walking bassline and a prominent, echoing snare. The music feels 'heavy' and deliberate, inviting a slow, swaying motion rather than fast footwork. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
 
-Tracks: theme (cold open and closing, 30 s); underscore (narration bed, low dynamics, 180 s); lesson_slow (chapters: step practice, 240 s, 62 bpm); lesson_full (chapters: dance it to the music, 240 s, 90 bpm)
+Tracks: theme (cold open and closing, 30 s); underscore (narration bed, low dynamics, 180 s); lesson_slow (chapters: step practice, 240 s); lesson_full (chapters: dance it to the music, 240 s)
 
 Listen before composing (never copy): The Stroll — The Diamonds; C. C. Rider — Chuck Willis; Rumble — Link Wray; The Stroll — The Diamonds (2011)
 

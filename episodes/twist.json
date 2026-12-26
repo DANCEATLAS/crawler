@@ -2,7 +2,7 @@
  "slug": "twist",
  "name": "Twist",
  "pack_version": "e2",
- "built_at": "2026-12-26T03:48:19Z",
+ "built_at": "2026-12-26T07:57:21Z",
  "researched_at": "2026-11-13T17:52:36Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -122,7 +122,7 @@
      "The dance is set to rock and roll music, typically in 4/4 time.",
      "Key instruments include electric guitar, drums, bass, and saxophone.",
      "Listen for the Electric guitar, Drums, Bass, Saxophone.",
-     "The pulse is 4/4 at about 120 beats a minute.",
+     "The pulse is 4/4.",
      "A high-energy, guitar-driven sound with a prominent, steady drum beat that encourages rhythmic hip movement."
     ],
     "on_screen": [
@@ -130,7 +130,10 @@
      "Listen later: The Twist — Chubby Checker; Peppermint Twist (Part 1) — Joey Dee and the Starliters; The Twist — Chubby Checker (1999)",
      "Waveform or rhythm-pattern graphic: Driving backbeat typical of rock and roll."
     ],
-    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original"
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "tempo"
+    ]
    },
    {
     "code": "costume",
@@ -213,16 +216,16 @@
   {
    "chapter": 1,
    "title": "First steps",
-   "goal": "Master the basic hip rotation.",
-   "level": "Beginner",
+   "goal": "the first steps of Twist",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 1 — First steps. Today: Master the basic hip rotation..",
-      "Level: Beginner. Difficulty of the dance overall: beginner."
+      "Chapter 1 — First steps. Today: the first steps of Twist.",
+      "Level: beginner. Difficulty of the dance overall: beginner."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -254,9 +257,12 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 84 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
@@ -265,8 +271,7 @@
      "narration": [
       "Step 1: Stand with feet shoulder-width apart.",
       "Step 2: Bend knees slightly.",
-      "Footwork from the sources: Grinding the balls of the feet against the floor.",
-      "Drill: Practice hip swivels while standing still."
+      "Footwork from the sources: Grinding the balls of the feet against the floor."
      ],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); three repetitions",
@@ -282,8 +287,7 @@
      "duration_s": 150,
      "narration": [
       "Step 3: Rotate hips and torso as a single unit.",
-      "Step 4: Grind the balls of the feet against the floor as if putting out a cigarette.",
-      "Drill: Add arm movement to the hip swivel."
+      "Step 4: Grind the balls of the feet against the floor as if putting out a cigarette."
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo"
@@ -299,8 +303,7 @@
      "narration": [
       "Step A, then Step B, without stopping. Slow first.",
       "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: Coordinate the feet with the hip rotation."
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
      ],
      "on_screen": [
       "Split screen: front view / back view",
@@ -316,14 +319,10 @@
       "Avoid excessive vertical bouncing or high-impact jumps."
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Perform the hip and torso rotation while seated in a sturdy chair. · For children: Twist 'Freeze' game where children dance until the music stops."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Perform the hip and torso rotation while seated in a sturdy chair.",
-      "For children: Twist 'Freeze' game where children dance until the music stops."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -336,7 +335,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 120 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -345,7 +344,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Master the basic hip rotation..",
+      "You can now: the first steps of Twist.",
       "Originally a teenage fad, it became a social dance for all ages.",
       "Next: Chapter 2."
      ],
@@ -401,9 +400,12 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 84 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
@@ -461,14 +463,10 @@
       "Avoid excessive vertical bouncing or high-impact jumps."
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Perform the hip and torso rotation while seated in a sturdy chair. · For children: Twist 'Freeze' game where children dance until the music stops."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Perform the hip and torso rotation while seated in a sturdy chair.",
-      "For children: Twist 'Freeze' game where children dance until the music stops."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -481,7 +479,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 120 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -546,9 +544,12 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 84 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
@@ -604,14 +605,10 @@
       "Avoid excessive vertical bouncing or high-impact jumps."
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Perform the hip and torso rotation while seated in a sturdy chair. · For children: Twist 'Freeze' game where children dance until the music stops."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Perform the hip and torso rotation while seated in a sturdy chair.",
-      "For children: Twist 'Freeze' game where children dance until the music stops."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -624,7 +621,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 120 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -650,7 +647,7 @@
   "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
   "rights_status": "not_assessed",
   "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
-  "tempo_bpm": 120,
+  "tempo_bpm": null,
   "meter": "4/4",
   "rhythm_pattern": "Driving backbeat typical of rock and roll.",
   "instruments": [
@@ -673,7 +670,7 @@
    "The Twist — Chubby Checker (1999)",
    "Bo Diddley's a Twister — Bo Diddley (1962)"
   ],
-  "prompt": "Original instrumental composition in the musical world of Twist (United States). Meter 4/4. Tempo about 120 bpm. Rhythm pattern: Driving backbeat typical of rock and roll.. Instruments: Electric guitar, Drums, Bass, Saxophone. Vocal style: Energetic, rhythmic, often call-and-response.. Form: Verse-chorus structure.. Mood: Energetic, Festive, Upbeat. It should sound like this: A high-energy, guitar-driven sound with a prominent, steady drum beat that encourages rhythmic hip movement. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "prompt": "Original instrumental composition in the musical world of Twist (United States). Meter 4/4. Rhythm pattern: Driving backbeat typical of rock and roll.. Instruments: Electric guitar, Drums, Bass, Saxophone. Vocal style: Energetic, rhythmic, often call-and-response.. Form: Verse-chorus structure.. Mood: Energetic, Festive, Upbeat. It should sound like this: A high-energy, guitar-driven sound with a prominent, steady drum beat that encourages rhythmic hip movement. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
   "tracks": [
    {
     "id": "theme",
@@ -689,13 +686,13 @@
     "id": "lesson_slow",
     "use": "chapters: step practice",
     "length_s": 240,
-    "tempo_bpm": 84
+    "tempo_bpm": null
    },
    {
     "id": "lesson_full",
     "use": "chapters: dance it to the music",
     "length_s": 240,
-    "tempo_bpm": 120
+    "tempo_bpm": null
    }
   ],
   "rules": [
@@ -847,6 +844,7 @@
   ]
  },
  "gaps": [
+  "tempo (bpm)",
   "licensed images (3 needed)"
  ],
  "sources": [
@@ -859,6 +857,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "44c39116b664dd55fdc7812495aa7c87be8e9d5cc97c30297c4cc296af20ac14",
+ "input_fingerprint": "7520534286e15dae566856c89fc655201b3d2091436482a82148669ea7094894",
  "hero_checked": "pass"
 }

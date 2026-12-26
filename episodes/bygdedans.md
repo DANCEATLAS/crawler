@@ -91,10 +91,10 @@ NARRATION: Sources: 2 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the basic Gangar walk · 13 min
+## Chapter 1 · First steps — the first steps of Bygdedans · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the basic Gangar walk.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Bygdedans.
 NARRATION: Level: beginner. Difficulty of the dance overall: advanced.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
@@ -117,7 +117,6 @@ NEEDS: tempo
 NARRATION: Step 1: Walk in a 2/4 or 3/8 rhythm for the Gangar
 NARRATION: Step 2: Execute the figuring sequence with a partner
 NARRATION: Footwork from the sources: Walking steps for gangar; running steps for springar; regional variations in step duration.
-NARRATION: Drill: Walk to a 2/4 beat with a heavy downbeat
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -126,7 +125,6 @@ COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Transition into free dancing (lausdans) where partners may separate
 NARRATION: Step 4: Enter the closed hold (samdans) for the final sequence
-NARRATION: Drill: Practice the walking step in a circle
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
@@ -135,7 +133,6 @@ COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Maintain a steady pace without partner contact
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -143,9 +140,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid applying a standard, even 3/4 waltz beat to the asymmetrical Springar rhythms.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Focus on the rhythmic hand-clapping of the asymmetrical 3/4 pulses (Telemark vs Valdres styles). · For children: A 'follow the leader' game for the figuring part, transitioning to 'freeze dance' during the lausdans.
 MUSIC: silence
-OPTIONS: Seated or supported option: Focus on the rhythmic hand-clapping of the asymmetrical 3/4 pulses (Telemark vs Valdres styles). · For children: A 'follow the leader' game for the figuring part, transitioning to 'freeze dance' during the lausdans. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).
@@ -155,17 +150,17 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the basic Gangar walk.
+NARRATION: You can now: the first steps of Bygdedans.
 NARRATION: Bygdedans serves as a regional marker of identity.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Understand regional Springar pulses · 13 min
+## Chapter 2 · Building the dance — the building the dance of Bygdedans · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Understand regional Springar pulses.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Bygdedans.
 NARRATION: Level: intermediate. Difficulty of the dance overall: advanced.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
@@ -186,7 +181,6 @@ NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Adjust step duration to match regional fiddle pulses (e.g., long-long-short)
-NARRATION: Drill: Clap the Telemark 'longer-long-short' rhythm
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -195,7 +189,6 @@ COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Lausdans: A free dancing part of the sequence where dancers perform independently.
 NARRATION: Samdans: The final part of the dance performed in a closed partner hold.
-NARRATION: Drill: Shift weight according to the asymmetrical 3/4 pulse
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -205,7 +198,6 @@ COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Practice the transition from figuring to closed hold
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -213,9 +205,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid applying a standard, even 3/4 waltz beat to the asymmetrical Springar rhythms.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Focus on the rhythmic hand-clapping of the asymmetrical 3/4 pulses (Telemark vs Valdres styles). · For children: A 'follow the leader' game for the figuring part, transitioning to 'freeze dance' during the lausdans.
 MUSIC: silence
-OPTIONS: Seated or supported option: Focus on the rhythmic hand-clapping of the asymmetrical 3/4 pulses (Telemark vs Valdres styles). · For children: A 'follow the leader' game for the figuring part, transitioning to 'freeze dance' during the lausdans. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).
@@ -225,16 +215,16 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Understand regional Springar pulses.
+NARRATION: You can now: the building the dance of Bygdedans.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Execute the full Bygdedans sequence · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Bygdedans · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Execute the full Bygdedans sequence.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Bygdedans.
 NARRATION: Level: advanced. Difficulty of the dance overall: advanced.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
@@ -256,7 +246,6 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Enter the closed hold (samdans) for the final sequence
 NARRATION: Step 2: Adjust step duration to match regional fiddle pulses (e.g., long-long-short)
-NARRATION: Drill: Perform the lausdans with individual flourishes
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -265,7 +254,6 @@ COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Lausdans: A free dancing part of the sequence where dancers perform independently.
 NARRATION: Samdans: The final part of the dance performed in a closed partner hold.
-NARRATION: Drill: Maintain the regional lilt during the samdans
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -275,7 +263,6 @@ COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Coordinate complex figuring patterns with a partner
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -283,9 +270,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid applying a standard, even 3/4 waltz beat to the asymmetrical Springar rhythms.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Focus on the rhythmic hand-clapping of the asymmetrical 3/4 pulses (Telemark vs Valdres styles). · For children: A 'follow the leader' game for the figuring part, transitioning to 'freeze dance' during the lausdans.
 MUSIC: silence
-OPTIONS: Seated or supported option: Focus on the rhythmic hand-clapping of the asymmetrical 3/4 pulses (Telemark vs Valdres styles). · For children: A 'follow the leader' game for the figuring part, transitioning to 'freeze dance' during the lausdans. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).
@@ -295,7 +280,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Execute the full Bygdedans sequence.
+NARRATION: You can now: the dancing it fully of Bygdedans.
 NARRATION: Bygdedans is the ancestor to or contemporary of several other Norwegian forms.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

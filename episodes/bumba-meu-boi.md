@@ -91,11 +91,11 @@ NARRATION: Sources: 7 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the rhythmic syncopation and basic matraca pulse. · 13 min
+## Chapter 1 · First steps — the first steps of Bumba-meu-boi · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the rhythmic syncopation and basic matraca pulse..
-NARRATION: Level: Level 1: The Pulse. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Bumba-meu-boi.
+NARRATION: Level: beginner. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -119,7 +119,6 @@ NEEDS: tempo, meter
 NARRATION: Step 1: Marching entrance: syncopated forward walking step keeping time with percussion rhythm
 NARRATION: Step 2: Vaqueiro bounce: low-to-the-ground springing step on alternating feet with torso tilted slightly forward
 NARRATION: Footwork from the sources: Syncopated marching, foot-stamping lundu tap steps, rapid sideways weight shifts, and bounding jumps.
-NARRATION: Drill: Matraca clap cadence drill
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 8
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -128,7 +127,6 @@ COUNTS: the teacher does not use a formal counting scheme, relying i · repetiti
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Ox charge (Miolo): bent-knee wide stance shifting weight rapidly from side to side while bobbing the frame
 NARRATION: Step 4: Circular celebration step: alternating side-steps moving counterclockwise around the resurrected ox
-NARRATION: Drill: Basic traveling march in tempo
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: the teacher does not use a formal counting scheme, relying i · repetitions: 3
@@ -137,7 +135,6 @@ COUNTS: the teacher does not use a formal counting scheme, relying i · repetiti
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Call-and-response vocal chant timing
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -145,9 +142,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Do not treat character costumes or the ox figure as simple carnival props; respect community leadership and specific regional sotaque conventions.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform rhythmic upper-body movements and call-and-response singing while clapping or striking handheld rhythm sticks from a sturdy chair. · For children: A dramatic tag and freeze game where children portray cowboys, healers, and the sleeping ox that leaps awake on a musical cue.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform rhythmic upper-body movements and call-and-response singing while clapping or striking handheld rhythm sticks from a sturdy chair. · For children: A dramatic tag and freeze game where children portray cowboys, healers, and the sleeping ox that leaps awake on a musical cue. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: the teacher does not use a formal counting scheme, relying i.
@@ -157,18 +152,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the rhythmic syncopation and basic matraca pulse..
+NARRATION: You can now: the first steps of Bumba-meu-boi.
 NARRATION: Performances occur primarily during the June Festas Juninas honoring Saint John (São João), Saint Peter (São Pedro, June 29), and Saint Marçal (June 30), as well as between Christmas and Epiphany (December 25 to January 6).
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Incorporate comedic theatrical physical comedy and bounding steps. · 13 min
+## Chapter 2 · Building the dance — the building the dance of Bumba-meu-boi · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Incorporate comedic theatrical physical comedy and bounding steps..
-NARRATION: Level: Level 2: The Vaqueiro Character. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Bumba-meu-boi.
+NARRATION: Level: intermediate. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -191,7 +186,6 @@ NEEDS: tempo, meter
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Marching entrance: syncopated forward walking step keeping time with percussion rhythm
 NARRATION: Step 2: Vaqueiro bounce: low-to-the-ground springing step on alternating feet with torso tilted slightly forward
-NARRATION: Drill: Low bouncing vaqueiro footwork
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 8
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -202,7 +196,6 @@ NARRATION: Step 3: Ox charge (Miolo): bent-knee wide stance shifting weight rapi
 NARRATION: Step 4: Circular celebration step: alternating side-steps moving counterclockwise around the resurrected ox
 NARRATION: Evolução do Boi: Spiraling charges, side-to-side swings, and low dips executed by the Miolo dancer inside the ox frame.
 NARRATION: Dança de Catirina: Comedic, frantic exaggerated samba footwork and hip movements designed to provoke audience laughter.
-NARRATION: Drill: Whip-cracking gestural timing
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -212,7 +205,6 @@ COUNTS: the teacher does not use a formal counting scheme, relying i · repetiti
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Comic partner reaction steps
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -220,9 +212,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Do not treat character costumes or the ox figure as simple carnival props; respect community leadership and specific regional sotaque conventions.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform rhythmic upper-body movements and call-and-response singing while clapping or striking handheld rhythm sticks from a sturdy chair. · For children: A dramatic tag and freeze game where children portray cowboys, healers, and the sleeping ox that leaps awake on a musical cue.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform rhythmic upper-body movements and call-and-response singing while clapping or striking handheld rhythm sticks from a sturdy chair. · For children: A dramatic tag and freeze game where children portray cowboys, healers, and the sleeping ox that leaps awake on a musical cue. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: the teacher does not use a formal counting scheme, relying i.
@@ -232,18 +222,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Incorporate comedic theatrical physical comedy and bounding steps..
+NARRATION: You can now: the building the dance of Bumba-meu-boi.
 NARRATION: Mestre Damasceno initiated the Búfalo-Bumbá tradition on Marajó Island in Salvaterra, Pará, founding his first troupe Estrela de Ouro in 1973.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Execute the footwork and weight shifts required to manipulate the ox frame. · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Bumba-meu-boi · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Execute the footwork and weight shifts required to manipulate the ox frame..
-NARRATION: Level: Level 3: Evoluções do Boi. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Bumba-meu-boi.
+NARRATION: Level: advanced. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -266,7 +256,6 @@ NEEDS: tempo, meter
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Ox charge (Miolo): bent-knee wide stance shifting weight rapidly from side to side while bobbing the frame
 NARRATION: Step 2: Circular celebration step: alternating side-steps moving counterclockwise around the resurrected ox
-NARRATION: Drill: Wide-stance lateral weight transfer
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 8
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -274,7 +263,6 @@ COUNTS: the teacher does not use a formal counting scheme, relying i · repetiti
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Toque de Matraca: Synchronized striking of two hardwood blocks above waist height while stepping in time with the ensemble.
-NARRATION: Drill: Spin and charge foot sequencing
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -284,7 +272,6 @@ COUNTS: the teacher does not use a formal counting scheme, relying i · repetiti
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Floor-level resurrection rise
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -292,9 +279,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Do not treat character costumes or the ox figure as simple carnival props; respect community leadership and specific regional sotaque conventions.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform rhythmic upper-body movements and call-and-response singing while clapping or striking handheld rhythm sticks from a sturdy chair. · For children: A dramatic tag and freeze game where children portray cowboys, healers, and the sleeping ox that leaps awake on a musical cue.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform rhythmic upper-body movements and call-and-response singing while clapping or striking handheld rhythm sticks from a sturdy chair. · For children: A dramatic tag and freeze game where children portray cowboys, healers, and the sleeping ox that leaps awake on a musical cue. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: the teacher does not use a formal counting scheme, relying i.
@@ -304,7 +289,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Execute the footwork and weight shifts required to manipulate the ox frame..
+NARRATION: You can now: the dancing it fully of Bumba-meu-boi.
 NARRATION: Bumba-meu-boi traces back to 18th-century colonial Brazil, emerging along the São Francisco River cattle routes from Bahia and Piauí into Maranhão.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

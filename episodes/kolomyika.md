@@ -94,11 +94,11 @@ NARRATION: Sources: 6 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the 14-syllable rhythm · 13 min
+## Chapter 1 · First steps — the first steps of Kolomyika · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the 14-syllable rhythm.
-NARRATION: Level: 1. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Kolomyika.
+NARRATION: Level: beginner. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -122,7 +122,6 @@ NEEDS: tempo
 NARRATION: Step 1: Form a communal circle with participants holding hands or shoulders
 NARRATION: Step 2: Execute rhythmic, syncopated walking or running steps in 2/4 time
 NARRATION: Footwork from the sources: Fast-paced syncopated steps; 'tricks' include high kicks and rapid spins
-NARRATION: Drill: Clap the 8+6 syllable pulse
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -131,7 +130,6 @@ COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Sing rhymed 14-syllable couplets while moving
 NARRATION: Step 4: Accelerate the tempo as the music increases in speed
-NARRATION: Drill: Walk in 2/4 time while chanting a simple couplet
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
@@ -140,7 +138,6 @@ COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Practice the basic syncopated side-step
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -148,9 +145,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid excessive individual 'showing off' in traditional village settings where the circle unity is paramount.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the 14-syllable rhyming chants while tapping the 2/4 rhythm on knees. · For children: A 'call and response' game where children invent their own humorous couplets in the center of the circle.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the 14-syllable rhyming chants while tapping the 2/4 rhythm on knees. · For children: A 'call and response' game where children invent their own humorous couplets in the center of the circle. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).
@@ -160,18 +155,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the 14-syllable rhythm.
+NARRATION: You can now: the first steps of Kolomyika.
 NARRATION: The kolomyika is a vehicle for social commentary.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Circle Dynamics · 13 min
+## Chapter 2 · Building the dance — the building the dance of Kolomyika · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Circle Dynamics.
-NARRATION: Level: 2. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Kolomyika.
+NARRATION: Level: intermediate. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -193,7 +188,6 @@ NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: In diaspora versions, take turns entering the center to perform individual 'tricks'
-NARRATION: Drill: Maintain circle formation while accelerating tempo
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -202,7 +196,6 @@ COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Tricks: Acrobatic displays including high kicks, spins, and lifts performed in the center of the circle
 NARRATION: Human Pyramids: Dancers building multi-level structures, typical of Canadian diaspora performances
-NARRATION: Drill: Practice the transition from singing to instrumental movement
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -212,7 +205,6 @@ COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Execute basic Hutsul-style kicks
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -220,9 +212,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid excessive individual 'showing off' in traditional village settings where the circle unity is paramount.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the 14-syllable rhyming chants while tapping the 2/4 rhythm on knees. · For children: A 'call and response' game where children invent their own humorous couplets in the center of the circle.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the 14-syllable rhyming chants while tapping the 2/4 rhythm on knees. · For children: A 'call and response' game where children invent their own humorous couplets in the center of the circle. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).
@@ -232,18 +222,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Circle Dynamics.
+NARRATION: You can now: the building the dance of Kolomyika.
 NARRATION: Folklorists such as Volodymyr Hnatiuk, Filaret Kolessa, and Ivan Franko were central to its study.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — The 'Trick' Showcase · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Kolomyika · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: The 'Trick' Showcase.
-NARRATION: Level: 3. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Kolomyika.
+NARRATION: Level: advanced. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -266,7 +256,6 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Accelerate the tempo as the music increases in speed
 NARRATION: Step 2: In diaspora versions, take turns entering the center to perform individual 'tricks'
-NARRATION: Drill: Enter the center for a 16-count solo
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -275,7 +264,6 @@ COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Tricks: Acrobatic displays including high kicks, spins, and lifts performed in the center of the circle
 NARRATION: Human Pyramids: Dancers building multi-level structures, typical of Canadian diaspora performances
-NARRATION: Drill: Practice a controlled high kick and spin
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -285,7 +273,6 @@ COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Coordinate a basic lift with a partner
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -293,9 +280,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid excessive individual 'showing off' in traditional village settings where the circle unity is paramount.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the 14-syllable rhyming chants while tapping the 2/4 rhythm on knees. · For children: A 'call and response' game where children invent their own humorous couplets in the center of the circle.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the 14-syllable rhyming chants while tapping the 2/4 rhythm on knees. · For children: A 'call and response' game where children invent their own humorous couplets in the center of the circle. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).
@@ -305,7 +290,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: The 'Trick' Showcase.
+NARRATION: You can now: the dancing it fully of Kolomyika.
 NARRATION: The kolomyika often serves as the first part of a dance suite, followed by the faster hutsulka or kozachok as a climax.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

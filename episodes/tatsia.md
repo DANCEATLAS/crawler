@@ -87,11 +87,11 @@ NARRATION: Sources: 2 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the correct sieve grip and basic armpit pass without props. · 13 min
+## Chapter 1 · First steps — the first steps of Tatsia · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the correct sieve grip and basic armpit pass without props..
-NARRATION: Level: Beginner. Difficulty of the dance overall: advanced.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Tatsia.
+NARRATION: Level: beginner. Difficulty of the dance overall: advanced.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -115,7 +115,6 @@ NEEDS: tempo, meter
 NARRATION: Step 1: Grip the top perimeter of the sieve with four fingers inside and the thumb on the outside.
 NARRATION: Step 2: Execute the Basic 8 by leaning forward, twisting the wrist inward to pass the sieve under the armpit, and extending upward into a high overhead arc.
 NARRATION: Footwork from the sources: Traditional Cypriot rhythmic footwork maintaining spatial orientation while supporting continuous arm rotations.
-NARRATION: Drill: Practice four-finger inside grip with thumb outside on an empty sieve frame.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -123,7 +122,6 @@ MUSIC: lesson_slow
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Execute the Reverse 8 by raising the arm in a broad lateral circle overhead, then folding the elbow inward to pass under the armpit.
 NARRATION: Step 4: Perform the Change by grabbing the sieve overhead with the opposite hand at the peak of the 8 arc, continuing directly into a Reverse 8.
-NARRATION: Drill: Execute slow-motion armpit passes while leaning the torso forward.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 
@@ -131,7 +129,6 @@ MUSIC: lesson_slow
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Trace overhead half-circles maintaining constant upward tilt of the sieve base.
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -139,9 +136,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid stopping arm movement suddenly, abrupt wrist jerks, or letting glasses touch the top rim of the sieve.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the arm trajectories and figure-eight loops while seated firmly in a chair without props or using a lightweight empty hoop. · For children: A skill challenge using a plastic hoop or paper plate balancing a small beanbag while navigating simple arm passes.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the arm trajectories and figure-eight loops while seated firmly in a chair without props or using a lightweight empty hoop. · For children: A skill challenge using a plastic hoop or paper plate balancing a small beanbag while navigating simple arm passes. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: .
@@ -151,18 +146,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the correct sieve grip and basic armpit pass without props..
+NARRATION: You can now: the first steps of Tatsia.
 NARRATION: Historically performed by men as a competitive exhibition or courtship display, Tatsia serves as a test of skill, balance, and poise.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Execute full figure-eight loops and overhead hand transfers. · 13 min
+## Chapter 2 · Building the dance — the building the dance of Tatsia · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Execute full figure-eight loops and overhead hand transfers..
-NARRATION: Level: Intermediate. Difficulty of the dance overall: advanced.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Tatsia.
+NARRATION: Level: intermediate. Difficulty of the dance overall: advanced.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -184,7 +179,6 @@ NEEDS: tempo, meter
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Perform the Reverse Change by sweeping the sieve behind the back during a torso spin and transferring hands behind the body.
-NARRATION: Drill: Connect the lower armpit loop continuously with the upper overhead arc in the Basic 8.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -192,7 +186,6 @@ MUSIC: lesson_slow
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: The 8: A figure-eight pattern sweeping under the armpit and forming a large arc over the head.
 NARRATION: The Reverse 8: A reverse figure-eight starting overhead and folding under the armpit.
-NARRATION: Drill: Practice the Change by transferring the prop hand-to-hand at the highest point of the overhead arc.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -201,7 +194,6 @@ MUSIC: lesson_slow
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Perform the Reverse 8 sequence smoothly without stopping momentum.
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -209,9 +201,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid stopping arm movement suddenly, abrupt wrist jerks, or letting glasses touch the top rim of the sieve.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the arm trajectories and figure-eight loops while seated firmly in a chair without props or using a lightweight empty hoop. · For children: A skill challenge using a plastic hoop or paper plate balancing a small beanbag while navigating simple arm passes.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the arm trajectories and figure-eight loops while seated firmly in a chair without props or using a lightweight empty hoop. · For children: A skill challenge using a plastic hoop or paper plate balancing a small beanbag while navigating simple arm passes. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: .
@@ -221,17 +211,17 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Execute full figure-eight loops and overhead hand transfers..
+NARRATION: You can now: the building the dance of Tatsia.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Perform complex combinations with a filled wine glass and kneeling variations. · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Tatsia · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Perform complex combinations with a filled wine glass and kneeling variations..
-NARRATION: Level: Advanced. Difficulty of the dance overall: advanced.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Tatsia.
+NARRATION: Level: advanced. Difficulty of the dance overall: advanced.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -254,7 +244,6 @@ NEEDS: tempo, meter
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Perform the Change by grabbing the sieve overhead with the opposite hand at the peak of the 8 arc, continuing directly into a Reverse 8.
 NARRATION: Step 2: Perform the Reverse Change by sweeping the sieve behind the back during a torso spin and transferring hands behind the body.
-NARRATION: Drill: Perform the Basic Rotation sequence (Basic 8 - Change - Reverse 8 - Reverse Change - Basic 8) with an empty glass.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -263,7 +252,6 @@ MUSIC: lesson_slow
 NARRATION: The Change: An overhead hand transfer executed at the apex of the Basic 8 movement.
 NARRATION: The Reverse Change: A behind-the-back hand transfer combined with a body spin during a Reverse 8.
 NARRATION: Windmill: A 270-degree arm extension followed by a tight wrist twist and immediate reversal.
-NARRATION: Drill: Add a half-filled water glass and execute full figure-eight patterns.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -272,7 +260,6 @@ MUSIC: lesson_slow
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Perform figure-eight variations while sitting on one knee.
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -280,9 +267,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid stopping arm movement suddenly, abrupt wrist jerks, or letting glasses touch the top rim of the sieve.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the arm trajectories and figure-eight loops while seated firmly in a chair without props or using a lightweight empty hoop. · For children: A skill challenge using a plastic hoop or paper plate balancing a small beanbag while navigating simple arm passes.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the arm trajectories and figure-eight loops while seated firmly in a chair without props or using a lightweight empty hoop. · For children: A skill challenge using a plastic hoop or paper plate balancing a small beanbag while navigating simple arm passes. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: .
@@ -292,7 +277,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Perform complex combinations with a filled wine glass and kneeling variations..
+NARRATION: You can now: the dancing it fully of Tatsia.
 NARRATION: Categorised as a Greek folk dance variant from the island of Cyprus, specifically defined as an object-balancing male solo challenge dance.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

@@ -92,11 +92,11 @@ NARRATION: Sources: 6 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the basic 8-count walking and weight-shifting pattern in place. · 13 min
+## Chapter 1 · First steps — the first steps of Charleston Stroll · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the basic 8-count walking and weight-shifting pattern in place..
-NARRATION: Level: Beginner. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Charleston Stroll.
+NARRATION: Level: beginner. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -120,7 +120,6 @@ NEEDS: tempo
 NARRATION: Step 1: Stand with knees slightly bent and feet turned slightly inward at ankles.
 NARRATION: Step 2: On counts 1-2, step or touch the left foot back without shifting full weight.
 NARRATION: Footwork from the sources: Alternating weight transfers, toe touches forward and back, inward (knock-kneed) and outward (bow-legged) ankle twists.
-NARRATION: Drill: Practice touch-step forward and back slowly without music.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -129,7 +128,6 @@ COUNTS: 5-6-7-8 · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: On counts 3-4, step onto the left foot, shifting full body weight onto it.
 NARRATION: Step 4: On counts 5-6, touch the right foot forward while swinging left arm forward with bent elbow.
-NARRATION: Drill: Add 90-degree elbow arm swings in opposition to leg movement.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 5-6-7-8 · repetitions: 3
@@ -147,9 +145,7 @@ NARRATION: Avoid stiff knees or rigid ankles; avoid locking joints during rapid 
 NARRATION: Teachers of this dance warn against: not maintaining a continuous forward body position
 NARRATION: Teachers of this dance warn against: jumping instead of bouncing
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the 8-count pattern seated in a sturdy chair, tapping toes back on counts 1-2, weight placing on 3-4, tapping forward on 5-6, and returning on 7-8 while swinging bent arms. · For children: Charleston Freeze Tag: Children dance the basic step in a circle and must freeze in a bow-legged or knock-kneed position when the music stops.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the 8-count pattern seated in a sturdy chair, tapping toes back on counts 1-2, weight placing on 3-4, tapping forward on 5-6, and returning on 7-8 while swinging bent arms. · For children: Charleston Freeze Tag: Children dance the basic step in a circle and must freeze in a bow-legged or knock-kneed position when the music stops. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 5-6-7-8.
@@ -159,18 +155,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the basic 8-count walking and weight-shifting pattern in place..
+NARRATION: You can now: the first steps of Charleston Stroll.
 NARRATION: Originally a casual social and challenge dance among African-American communities, the Charleston became an emblem of post-WWI liberation, youth culture, and defiance of alcohol prohibition in American speakeasies.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Incorporate foot twisting (inward/outward rotation) and increase tempo to 200 BPM. · 13 min
+## Chapter 2 · Building the dance — the building the dance of Charleston Stroll · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Incorporate foot twisting (inward/outward rotation) and increase tempo to 200 BPM..
-NARRATION: Level: Intermediate. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Charleston Stroll.
+NARRATION: Level: intermediate. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -192,7 +188,6 @@ NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: On counts 7-8, bring the right foot back into standing position, shifting weight to repeat.
-NARRATION: Drill: Alternate knock-kneed and bow-legged ankle twists on each count.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -201,7 +196,6 @@ COUNTS: 5-6-7-8 · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Basic 8-Count Step: Touch foot back on 1-2, step on 3-4, touch foot forward on 5-6, step back on 7-8 while swinging arms.
 NARRATION: Savoy Kicks: High forward and backward swinging kicks executed during 8-count footwork.
-NARRATION: Drill: Execute basic steps while traveling forward and backward.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -220,9 +214,7 @@ NARRATION: Avoid stiff knees or rigid ankles; avoid locking joints during rapid 
 NARRATION: Teachers of this dance warn against: not maintaining a continuous forward body position
 NARRATION: Teachers of this dance warn against: jumping instead of bouncing
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the 8-count pattern seated in a sturdy chair, tapping toes back on counts 1-2, weight placing on 3-4, tapping forward on 5-6, and returning on 7-8 while swinging bent arms. · For children: Charleston Freeze Tag: Children dance the basic step in a circle and must freeze in a bow-legged or knock-kneed position when the music stops.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the 8-count pattern seated in a sturdy chair, tapping toes back on counts 1-2, weight placing on 3-4, tapping forward on 5-6, and returning on 7-8 while swinging bent arms. · For children: Charleston Freeze Tag: Children dance the basic step in a circle and must freeze in a bow-legged or knock-kneed position when the music stops. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 5-6-7-8.
@@ -232,18 +224,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Incorporate foot twisting (inward/outward rotation) and increase tempo to 200 BPM..
+NARRATION: You can now: the building the dance of Charleston Stroll.
 NARRATION: Key historic figures include composer James P. Johnson, performer Elisabeth Welch, dancer Russell Brown, cabaret star Josephine Baker, film stars Bessie Love, Ann Pennington, Ginger Rogers, Joan Crawford, and dancers Santos Casani and Josie Lennard.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Perform high kicks, tandem partner turns, and solo jam circle improvisations. · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Charleston Stroll · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Perform high kicks, tandem partner turns, and solo jam circle improvisations..
-NARRATION: Level: Advanced. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Charleston Stroll.
+NARRATION: Level: advanced. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -266,7 +258,6 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: On counts 5-6, touch the right foot forward while swinging left arm forward with bent elbow.
 NARRATION: Step 2: On counts 7-8, bring the right foot back into standing position, shifting weight to repeat.
-NARRATION: Drill: Drill Savoy kicks on counts 5 and 6 at 250+ BPM.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -274,7 +265,6 @@ COUNTS: 5-6-7-8 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Johnny's Drop: A sudden knee drop or lowered accent performed during a freeze phrase.
-NARRATION: Drill: Transition fluidly between solo 20s Charleston and side-by-side partner holds.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -293,9 +283,7 @@ NARRATION: Avoid stiff knees or rigid ankles; avoid locking joints during rapid 
 NARRATION: Teachers of this dance warn against: not maintaining a continuous forward body position
 NARRATION: Teachers of this dance warn against: jumping instead of bouncing
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the 8-count pattern seated in a sturdy chair, tapping toes back on counts 1-2, weight placing on 3-4, tapping forward on 5-6, and returning on 7-8 while swinging bent arms. · For children: Charleston Freeze Tag: Children dance the basic step in a circle and must freeze in a bow-legged or knock-kneed position when the music stops.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the 8-count pattern seated in a sturdy chair, tapping toes back on counts 1-2, weight placing on 3-4, tapping forward on 5-6, and returning on 7-8 while swinging bent arms. · For children: Charleston Freeze Tag: Children dance the basic step in a circle and must freeze in a bow-legged or knock-kneed position when the music stops. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 5-6-7-8.
@@ -305,7 +293,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Perform high kicks, tandem partner turns, and solo jam circle improvisations..
+NARRATION: You can now: the dancing it fully of Charleston Stroll.
 NARRATION: Rooted in African-American Juba and dockworker rhythms, the Charleston evolved through 1920s stage revues into social partner and solo forms.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

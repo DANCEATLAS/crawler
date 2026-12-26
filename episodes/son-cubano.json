@@ -2,7 +2,7 @@
  "slug": "son-cubano",
  "name": "Son Cubano",
  "pack_version": "e2",
- "built_at": "2026-12-26T03:48:19Z",
+ "built_at": "2026-12-26T07:57:21Z",
  "researched_at": "2026-12-11T03:44:58Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -127,7 +127,7 @@
      "The music is built on the clave rhythm (3-2 or 2-3).",
      "Key instruments include the tres (a three-course guitar), bongo, maracas, claves, and double bass.",
      "Listen for the Tres, Bongo, Claves, Maracas.",
-     "The pulse is 4/4 at about 80 beats a minute.",
+     "The pulse is 4/4.",
      "A mid-tempo blend of plucked strings (tres) and sharp percussion (bongo/claves). It features a distinct 'tumbao' bass line that anticipates the downbeat and a call-and-response vocal section that builds energy."
     ],
     "on_screen": [
@@ -135,7 +135,10 @@
      "Listen later: Chan Chan — Buena Vista Social Club; Échale Salsita — Septeto Nacional; Son de la Loma — Trío Matamoros",
      "Waveform or rhythm-pattern graphic: Clave (3-2 or 2-3) with syncopated bass (tumbao)"
     ],
-    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original"
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "tempo"
+    ]
    },
    {
     "code": "costume",
@@ -217,16 +220,16 @@
   {
    "chapter": 1,
    "title": "First steps",
-   "goal": "Finding the Clave",
-   "level": "1",
+   "goal": "the first steps of Son Cubano",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 1 — First steps. Today: Finding the Clave.",
-      "Level: 1. Difficulty of the dance overall: intermediate."
+      "Chapter 1 — First steps. Today: the first steps of Son Cubano.",
+      "Level: beginner. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -258,9 +261,12 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 56 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
@@ -269,8 +275,7 @@
      "narration": [
       "Step 1: Wait for the first beat of the measure (the 'silent' beat 1)",
       "Step 2: Step on beat 2",
-      "Footwork from the sources: Steps are taken on beats 2, 3, and 4. The feet stay close to the floor, emphasizing a grounded connection.",
-      "Drill: Clapping the 3-2 clave rhythm"
+      "Footwork from the sources: Steps are taken on beats 2, 3, and 4. The feet stay close to the floor, emphasizing a grounded connection."
      ],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); three repetitions",
@@ -286,8 +291,7 @@
      "duration_s": 150,
      "narration": [
       "Step 3: Step on beat 3",
-      "Step 4: Step on beat 4",
-      "Drill: Walking to the beat while identifying the '1'"
+      "Step 4: Step on beat 4"
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo"
@@ -303,8 +307,7 @@
      "narration": [
       "Step A, then Step B, without stopping. Slow first.",
       "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: The 'Freeze on 1' drill"
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
      ],
      "on_screen": [
       "Split screen: front view / back view",
@@ -322,14 +325,10 @@
       "Teachers of this dance warn against: slacking in the upper body and head bounce"
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Perform the 2-3-4 foot taps while seated, focusing on the rhythmic 'pause' on 1. · For children: The 'Clave Clap' game: children must freeze like statues whenever the '1' beat occurs."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Perform the 2-3-4 foot taps while seated, focusing on the rhythmic 'pause' on 1.",
-      "For children: The 'Clave Clap' game: children must freeze like statues whenever the '1' beat occurs."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -342,7 +341,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 80 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -351,7 +350,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Finding the Clave.",
+      "You can now: the first steps of Son Cubano.",
       "Son is considered the 'mother of all rhythms' in Cuba and a symbol of national identity.",
       "Next: Chapter 2."
      ],
@@ -366,16 +365,16 @@
   {
    "chapter": 2,
    "title": "Building the dance",
-   "goal": "The Basic Step",
-   "level": "2",
+   "goal": "the building the dance of Son Cubano",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 2 — Building the dance. Today: The Basic Step.",
-      "Level: 2. Difficulty of the dance overall: intermediate."
+      "Chapter 2 — Building the dance. Today: the building the dance of Son Cubano.",
+      "Level: intermediate. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -407,17 +406,19 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 56 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
      "narration": [
-      "Step 1: Pause on the following beat 1",
-      "Drill: Stepping on 2-3-4 in place"
+      "Step 1: Pause on the following beat 1"
      ],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); three repetitions",
@@ -433,8 +434,7 @@
      "duration_s": 150,
      "narration": [
       "Contratiempo: The fundamental timing of stepping on 2-3-4 and pausing on 1.",
-      "Montuno section: The part of the dance where movements become more rhythmic and expressive as the music intensifies.",
-      "Drill: Side-to-side basic on 2-3-4"
+      "Montuno section: The part of the dance where movements become more rhythmic and expressive as the music intensifies."
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo",
@@ -451,8 +451,7 @@
      "narration": [
       "Step A, then Step B, without stopping. Slow first.",
       "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: Maintaining the frame with a partner"
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
      ],
      "on_screen": [
       "Split screen: front view / back view",
@@ -470,14 +469,10 @@
       "Teachers of this dance warn against: slacking in the upper body and head bounce"
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Perform the 2-3-4 foot taps while seated, focusing on the rhythmic 'pause' on 1. · For children: The 'Clave Clap' game: children must freeze like statues whenever the '1' beat occurs."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Perform the 2-3-4 foot taps while seated, focusing on the rhythmic 'pause' on 1.",
-      "For children: The 'Clave Clap' game: children must freeze like statues whenever the '1' beat occurs."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -490,7 +485,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 80 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -499,7 +494,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: The Basic Step.",
+      "You can now: the building the dance of Son Cubano.",
       "Key figures include Miguel Matamoros (Trío Matamoros), Ignacio Piñeiro (Septeto Nacional), Arsenio Rodríguez (who modernized the conjunto), and Beny Moré (the 'Bárbaro del Ritmo').",
       "Next: Chapter 3."
      ],
@@ -514,16 +509,16 @@
   {
    "chapter": 3,
    "title": "Dancing it fully",
-   "goal": "Cuban Motion",
-   "level": "3",
+   "goal": "the dancing it fully of Son Cubano",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 3 — Dancing it fully. Today: Cuban Motion.",
-      "Level: 3. Difficulty of the dance overall: intermediate."
+      "Chapter 3 — Dancing it fully. Today: the dancing it fully of Son Cubano.",
+      "Level: advanced. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -555,9 +550,12 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 56 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
@@ -565,8 +563,7 @@
      "duration_s": 150,
      "narration": [
       "Step 1: Step on beat 4",
-      "Step 2: Pause on the following beat 1",
-      "Drill: Isolating hip movement during the 2-3-4 steps"
+      "Step 2: Pause on the following beat 1"
      ],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); three repetitions",
@@ -582,8 +579,7 @@
      "duration_s": 150,
      "narration": [
       "Contratiempo: The fundamental timing of stepping on 2-3-4 and pausing on 1.",
-      "Montuno section: The part of the dance where movements become more rhythmic and expressive as the music intensifies.",
-      "Drill: Subtle torso leads in closed position"
+      "Montuno section: The part of the dance where movements become more rhythmic and expressive as the music intensifies."
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo",
@@ -600,8 +596,7 @@
      "narration": [
       "Step A, then Step B, without stopping. Slow first.",
       "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: Transitioning from the 'Largo' to the 'Montuno' energy"
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
      ],
      "on_screen": [
       "Split screen: front view / back view",
@@ -619,14 +614,10 @@
       "Teachers of this dance warn against: slacking in the upper body and head bounce"
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Perform the 2-3-4 foot taps while seated, focusing on the rhythmic 'pause' on 1. · For children: The 'Clave Clap' game: children must freeze like statues whenever the '1' beat occurs."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Perform the 2-3-4 foot taps while seated, focusing on the rhythmic 'pause' on 1.",
-      "For children: The 'Clave Clap' game: children must freeze like statues whenever the '1' beat occurs."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -639,7 +630,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 80 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -648,7 +639,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Cuban Motion.",
+      "You can now: the dancing it fully of Son Cubano.",
       "Son is the direct ancestor of Salsa, Mambo, and Cha-cha-cha.",
       "You know the dance. Go and dance it with people."
      ],
@@ -665,7 +656,7 @@
   "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
   "rights_status": "not_assessed",
   "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
-  "tempo_bpm": 80,
+  "tempo_bpm": null,
   "meter": "4/4",
   "rhythm_pattern": "Clave (3-2 or 2-3) with syncopated bass (tumbao)",
   "instruments": [
@@ -694,7 +685,7 @@
    "Buena Vista Social Club — Buena Vista Social Club (1997)",
    "Grandes Éxitos — Trío Matamoros (2013)"
   ],
-  "prompt": "Original instrumental composition in the musical world of Son Cubano (Cuba). Meter 4/4. Tempo about 80 bpm. Rhythm pattern: Clave (3-2 or 2-3) with syncopated bass (tumbao). Instruments: Tres, Bongo, Claves, Maracas, Double bass, Trumpet, Guitar. Vocal style: Call-and-response (coro-pregón) with improvisational 'sonear'. Form: Two-part structure: a narrative 'largo' followed by a repetitive 'montuno'. Mood: syncopated, elegant, rhythmic, nostalgic, sensual. It should sound like this: A mid-tempo blend of plucked strings (tres) and sharp percussion (bongo/claves). It features a distinct 'tumbao' bass line that anticipates the downbeat and a call-and-response vocal section that builds energy. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "prompt": "Original instrumental composition in the musical world of Son Cubano (Cuba). Meter 4/4. Rhythm pattern: Clave (3-2 or 2-3) with syncopated bass (tumbao). Instruments: Tres, Bongo, Claves, Maracas, Double bass, Trumpet, Guitar. Vocal style: Call-and-response (coro-pregón) with improvisational 'sonear'. Form: Two-part structure: a narrative 'largo' followed by a repetitive 'montuno'. Mood: syncopated, elegant, rhythmic, nostalgic, sensual. It should sound like this: A mid-tempo blend of plucked strings (tres) and sharp percussion (bongo/claves). It features a distinct 'tumbao' bass line that anticipates the downbeat and a call-and-response vocal section that builds energy. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
   "tracks": [
    {
     "id": "theme",
@@ -710,13 +701,13 @@
     "id": "lesson_slow",
     "use": "chapters: step practice",
     "length_s": 240,
-    "tempo_bpm": 56
+    "tempo_bpm": null
    },
    {
     "id": "lesson_full",
     "use": "chapters: dance it to the music",
     "length_s": 240,
-    "tempo_bpm": 80
+    "tempo_bpm": null
    }
   ],
   "rules": [
@@ -827,6 +818,7 @@
   ]
  },
  "gaps": [
+  "tempo (bpm)",
   "licensed reference footage"
  ],
  "sources": [
@@ -840,6 +832,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "985006ad3697f8d123d644378116de6426f01db745c546b7a1adfa2862d51bcf",
+ "input_fingerprint": "ddefa7278f1fdbe04492e1698ef7142f0faca9c5f4ca67c67383c76649b56ad3",
  "hero_checked": "pass"
 }

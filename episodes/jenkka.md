@@ -93,11 +93,11 @@ NARRATION: Sources: 4 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the 140 BPM staccato timing · 13 min
+## Chapter 1 · First steps — the first steps of Jenkka · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the 140 BPM staccato timing.
-NARRATION: Level: The Pulse. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Jenkka.
+NARRATION: Level: beginner. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -120,7 +120,6 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NARRATION: Step 1: Step forward on the left foot
 NARRATION: Step 2: Step forward on the right foot
 NARRATION: Footwork from the sources: Polka-style runs (step-step-step-hop) followed by pivot turns (step-step or step-hop).
-NARRATION: Drill: Clap the 4/4 beat with staccato emphasis
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -129,7 +128,6 @@ COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Step forward on the left foot
 NARRATION: Step 4: Hop on the left foot
-NARRATION: Drill: March in place to the rhythm
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
@@ -138,7 +136,6 @@ COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Practice the single-foot hop on beat 4
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -146,9 +143,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Starting the sequence mid-phrase; losing the staccato timing; leaning too far back during pivots.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the 'left-right-left-tap' with feet while seated, using hands on knees to mimic the hop rhythm. · For children: A 'follow the leader' chain where the leader chooses the direction of the runs.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the 'left-right-left-tap' with feet while seated, using hands on knees to mimic the hop rhythm. · For children: A 'follow the leader' chain where the leader chooses the direction of the runs. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).
@@ -158,18 +153,18 @@ ON SCREEN: Track: lesson_full at 140 bpm
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the 140 BPM staccato timing.
+NARRATION: You can now: the first steps of Jenkka.
 NARRATION: The Jenkka is a social partner dance used for celebration and community bonding.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Execute the forward progression · 13 min
+## Chapter 2 · Building the dance — the building the dance of Jenkka · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Execute the forward progression.
-NARRATION: Level: The Run. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Jenkka.
+NARRATION: Level: intermediate. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -191,7 +186,6 @@ MUSIC: lesson_slow (clicks only until the step lands)
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Repeat the sequence starting with the right foot
 NARRATION: Step 2: Assume closed position and perform pivot turns
-NARRATION: Drill: Left-right-left-hop sequence solo
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -200,7 +194,6 @@ COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Jenkka Run: A sequence of three steps and a hop used for forward progression.
 NARRATION: Pivot Turn: Rapid clockwise rotations performed in a closed partner hold.
-NARRATION: Drill: Right-left-right-hop sequence solo
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -210,7 +203,6 @@ COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Walking the line of dance with a partner in waist-hold
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -218,9 +210,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Starting the sequence mid-phrase; losing the staccato timing; leaning too far back during pivots.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the 'left-right-left-tap' with feet while seated, using hands on knees to mimic the hop rhythm. · For children: A 'follow the leader' chain where the leader chooses the direction of the runs.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the 'left-right-left-tap' with feet while seated, using hands on knees to mimic the hop rhythm. · For children: A 'follow the leader' chain where the leader chooses the direction of the runs. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).
@@ -230,18 +220,18 @@ ON SCREEN: Track: lesson_full at 140 bpm
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Execute the forward progression.
+NARRATION: You can now: the building the dance of Jenkka.
 NARRATION: Georg Malmstén (1902–1981) is the most significant figure in Jenkka history, having composed numerous popular melodies that kept the dance relevant in the 20th century.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Transition into the pivot turn · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Jenkka · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Transition into the pivot turn.
-NARRATION: Level: The Rotation. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Jenkka.
+NARRATION: Level: advanced. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -263,7 +253,6 @@ MUSIC: lesson_slow (clicks only until the step lands)
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Repeat the sequence starting with the right foot
 NARRATION: Step 2: Assume closed position and perform pivot turns
-NARRATION: Drill: Practice the 'left-hop-right-hop' turn solo
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -272,7 +261,6 @@ COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Jenkka Run: A sequence of three steps and a hop used for forward progression.
 NARRATION: Pivot Turn: Rapid clockwise rotations performed in a closed partner hold.
-NARRATION: Drill: Partner closed-hold rotation at half speed
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -282,7 +270,6 @@ COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Full sequence: two runs followed by four pivot steps
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -290,9 +277,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Starting the sequence mid-phrase; losing the staccato timing; leaning too far back during pivots.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the 'left-right-left-tap' with feet while seated, using hands on knees to mimic the hop rhythm. · For children: A 'follow the leader' chain where the leader chooses the direction of the runs.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the 'left-right-left-tap' with feet while seated, using hands on knees to mimic the hop rhythm. · For children: A 'follow the leader' chain where the leader chooses the direction of the runs. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).
@@ -302,7 +287,7 @@ ON SCREEN: Track: lesson_full at 140 bpm
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Transition into the pivot turn.
+NARRATION: You can now: the dancing it fully of Jenkka.
 NARRATION: The Jenkka is the Finnish descendant of the schottische (chotis).
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

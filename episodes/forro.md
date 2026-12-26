@@ -93,11 +93,11 @@ NARRATION: Sources: 3 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the close embrace and the basic left-left-right-right xote shuffle. · 13 min
+## Chapter 1 · First steps — the first steps of Forro · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the close embrace and the basic left-left-right-right xote shuffle..
-NARRATION: Level: Level 1: The Embrace and the Pulse. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Forro.
+NARRATION: Level: beginner. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -121,7 +121,6 @@ NEEDS: tempo
 NARRATION: Step 1: In close embrace, leader holds follower's right hand in left, right arm around follower's back, follower's left arm around leader's neck.
 NARRATION: Step 2: Execute the basic xote step: step left-left, followed by step right-right in a sideways shuffle.
 NARRATION: Footwork from the sources: Shuffling steps either sideways (left-left-right-right in basic xote) or forward and backward in universitário; rapid foot marking in arrasta-pé; legs inter-twined in traditional Nordestino style.
-NARRATION: Drill: Establish upper-body connection: hand-to-hand, arm on back, and arm on neck.
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -130,7 +129,6 @@ COUNTS: 1-2-3-and / 1-2-3-chika-1-2-3 · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: For universitário style, step linearly forward and backward, shifting weight on beats 1 and 2.
 NARRATION: Step 4: Execute the dobradiça by opening outward side-by-side while maintaining upper body contact or hand connection.
-NARRATION: Drill: Weight shift practice: pulse sideways on beats 1 and 2.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-2-3-and / 1-2-3-chika-1-2-3 · repetitions: 3
@@ -139,7 +137,6 @@ COUNTS: 1-2-3-and / 1-2-3-chika-1-2-3 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Drill the continuous sideways xote step: two steps left, two steps right.
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -147,9 +144,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid executing sprawling or complex turns in crowded dance halls where space is restricted.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the rhythmic footwork seated in a sturdy chair by tapping feet in left-left-right-right sequence matching the triangle's 4/4 meter, keeping upper body relaxed. · For children: Play 'Follow the Horse' (cavalguinho), where partners hold hands and alternate marching footsteps to the beat like trotting horses.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the rhythmic footwork seated in a sturdy chair by tapping feet in left-left-right-right sequence matching the triangle's 4/4 meter, keeping upper body relaxed. · For children: Play 'Follow the Horse' (cavalguinho), where partners hold hands and alternate marching footsteps to the beat like trotting horses. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-and / 1-2-3-chika-1-2-3.
@@ -159,18 +154,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the close embrace and the basic left-left-right-right xote shuffle..
+NARRATION: You can now: the first steps of Forro.
 NARRATION: Forró represents both a cultural cornerstone of the Brazilian Northeast and an expression of regional identity, homesickness (saudade), drought, migration, and romantic love.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Transition into universitário linear stepping and walking patterns. · 13 min
+## Chapter 2 · Building the dance — the building the dance of Forro · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Transition into universitário linear stepping and walking patterns..
-NARRATION: Level: Level 2: Linear Travel and Direction. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Forro.
+NARRATION: Level: intermediate. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -193,7 +188,6 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Execute the caminhada by walking together forward or backward in line.
 NARRATION: Step 2: Execute the comemoração balance step by placing the leader's leg between the follower's legs.
-NARRATION: Drill: Execute the forward-and-backward basic step in tandem.
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -202,7 +196,6 @@ COUNTS: 1-2-3-and / 1-2-3-chika-1-2-3 · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Dobradiça: The couple opens out laterally to the side while maintaining partner contact.
 NARRATION: Caminhada: A walking step where the couple moves smoothly together to the front or back.
-NARRATION: Drill: Practice the caminhada walking forward and backward across four measures.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -212,7 +205,6 @@ COUNTS: 1-2-3-and / 1-2-3-chika-1-2-3 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Introduce the dobradiça side-opening while sustaining connection.
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -220,9 +212,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid executing sprawling or complex turns in crowded dance halls where space is restricted.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the rhythmic footwork seated in a sturdy chair by tapping feet in left-left-right-right sequence matching the triangle's 4/4 meter, keeping upper body relaxed. · For children: Play 'Follow the Horse' (cavalguinho), where partners hold hands and alternate marching footsteps to the beat like trotting horses.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the rhythmic footwork seated in a sturdy chair by tapping feet in left-left-right-right sequence matching the triangle's 4/4 meter, keeping upper body relaxed. · For children: Play 'Follow the Horse' (cavalguinho), where partners hold hands and alternate marching footsteps to the beat like trotting horses. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-and / 1-2-3-chika-1-2-3.
@@ -232,18 +222,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Transition into universitário linear stepping and walking patterns..
+NARRATION: You can now: the building the dance of Forro.
 NARRATION: Luiz Gonzaga ('Rei do Baião') brought forró to nationwide prominence from the late 1940s and established the canonical trio instrumentation.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Incorporate partner turns (giros) and the comemoração balance. · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Forro · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Incorporate partner turns (giros) and the comemoração balance..
-NARRATION: Level: Level 3: Turns and Spatial Mastery. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Forro.
+NARRATION: Level: advanced. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -266,7 +256,6 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Execute the caminhada by walking together forward or backward in line.
 NARRATION: Step 2: Execute the comemoração balance step by placing the leader's leg between the follower's legs.
-NARRATION: Drill: Drill simple follower outside turns under the leader's raised left arm.
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -276,7 +265,6 @@ COUNTS: 1-2-3-and / 1-2-3-chika-1-2-3 · repetitions: 3
 NARRATION: Comemoração: A rhythmic balancing step where the leader places one leg between the follower's legs.
 NARRATION: Oito: A side-by-side progression where partners trace a figure-eight path around each other.
 NARRATION: Giros: Single or reciprocal turns performed by the follower or both partners.
-NARRATION: Drill: Perform the comemoração balancing step with intertwined leg placement.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -286,7 +274,6 @@ COUNTS: 1-2-3-and / 1-2-3-chika-1-2-3 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Combine caminhada, dobradiça, and giro into a smooth social sequence.
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -294,9 +281,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid executing sprawling or complex turns in crowded dance halls where space is restricted.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the rhythmic footwork seated in a sturdy chair by tapping feet in left-left-right-right sequence matching the triangle's 4/4 meter, keeping upper body relaxed. · For children: Play 'Follow the Horse' (cavalguinho), where partners hold hands and alternate marching footsteps to the beat like trotting horses.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the rhythmic footwork seated in a sturdy chair by tapping feet in left-left-right-right sequence matching the triangle's 4/4 meter, keeping upper body relaxed. · For children: Play 'Follow the Horse' (cavalguinho), where partners hold hands and alternate marching footsteps to the beat like trotting horses. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-and / 1-2-3-chika-1-2-3.
@@ -306,7 +291,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Incorporate partner turns (giros) and the comemoração balance..
+NARRATION: You can now: the dancing it fully of Forro.
 NARRATION: Derived musically and choreographically from rural northeastern traditions including baião, xote (originating from the schottische), xaxado, and arrasta-pé, forró also absorbed modern influences from Cuban salsa, samba de gafieira, zouk, and rock as it migrated into urban universities and international social dance hubs.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

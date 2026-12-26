@@ -84,11 +84,11 @@ NARRATION: Sources: 4 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the forward trotting step in a three-person line around a counterclockwise circle. · 13 min
+## Chapter 1 · First steps — the first steps of Troika (dance) · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the forward trotting step in a three-person line around a counterclockwise circle..
-NARRATION: Level: Level 1: The Promenade. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Troika (dance).
+NARRATION: Level: beginner. Difficulty of the dance overall: beginner.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -111,7 +111,6 @@ NEEDS: tempo, meter
 NARRATION: Step 1: Trotting run: Travel forward counterclockwise in a hand-held line of three.
 NARRATION: Step 2: Right-under arch: Center dancer raises left arm to guide the right partner underneath, then follows through.
 NARRATION: Footwork from the sources: Trotting steps travelling counterclockwise around the circle, turning steps during trio circles, and deliberate foot stamps on the final beats of the third phase.
-NARRATION: Drill: Individual light trotting steps in place with proud, upright posture.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -119,7 +118,6 @@ MUSIC: lesson_slow
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Left-under arch: Center dancer raises right arm to guide the left partner underneath, reforming the trio line.
 NARRATION: Step 4: Shoulder circle clockwise: Connect hands on shoulders and turn clockwise, finishing with two foot stamps on the last two beats.
-NARRATION: Drill: Walking and trotting in a trio line maintaining hand holds.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 
@@ -127,7 +125,6 @@ MUSIC: lesson_slow
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Navigating the communal circle at a steady group tempo.
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -135,9 +132,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid pulling too hard on partners' arms during the arch pass or losing spatial alignment in the communal ring.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the arm arches and shoulder holds while seated side-by-side in rows of three, tapping feet twice for the stamps and gesturing forward instead of traveling. · For children: Play 'Harness Horses' where children gallop gently in threes, duck under each other's arms, and send the center horse running ahead to join the next carriage.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the arm arches and shoulder holds while seated side-by-side in rows of three, tapping feet twice for the stamps and gesturing forward instead of traveling. · For children: Play 'Harness Horses' where children gallop gently in threes, duck under each other's arms, and send the center horse running ahead to join the next carriage. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: .
@@ -147,18 +142,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the forward trotting step in a three-person line around a counterclockwise circle..
+NARRATION: You can now: the first steps of Troika (dance).
 NARRATION: The choreography mimics the prancing and unified stride of three horses pulling a sled or carriage, a historic symbol of Russian travel and noble transport.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Coordinate the under-arm ducks and the shoulder-hold trio wheel. · 13 min
+## Chapter 2 · Building the dance — the building the dance of Troika (dance) · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Coordinate the under-arm ducks and the shoulder-hold trio wheel..
-NARRATION: Level: Level 2: Arches and Turns. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Troika (dance).
+NARRATION: Level: intermediate. Difficulty of the dance overall: beginner.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -179,7 +174,6 @@ NEEDS: tempo, meter
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Shoulder circle counterclockwise and release: Turn counterclockwise, then outer partners send the center dancer forward to the next pair.
-NARRATION: Drill: Slow walkthrough of the right-partner under-arm pass and center follow-through.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -187,7 +181,6 @@ MUSIC: lesson_slow
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Under-arm arch duck: Outer partners alternately duck beneath raised arms of the central dancer, who follows each partner through to reset the trio line.
 NARRATION: Shoulder circle and double stamp: The trio holds shoulders, circles clockwise, and executes two sharp foot stamps on the final beats.
-NARRATION: Drill: Left-partner under-arm pass walkthrough to reform the three-person line.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -196,7 +189,6 @@ MUSIC: lesson_slow
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Joining hands on shoulders to turn clockwise and stamping on the final two beats.
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -204,9 +196,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid pulling too hard on partners' arms during the arch pass or losing spatial alignment in the communal ring.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the arm arches and shoulder holds while seated side-by-side in rows of three, tapping feet twice for the stamps and gesturing forward instead of traveling. · For children: Play 'Harness Horses' where children gallop gently in threes, duck under each other's arms, and send the center horse running ahead to join the next carriage.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the arm arches and shoulder holds while seated side-by-side in rows of three, tapping feet twice for the stamps and gesturing forward instead of traveling. · For children: Play 'Harness Horses' where children gallop gently in threes, duck under each other's arms, and send the center horse running ahead to join the next carriage. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: .
@@ -216,18 +206,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Coordinate the under-arm ducks and the shoulder-hold trio wheel..
+NARRATION: You can now: the building the dance of Troika (dance).
 NARRATION: Choreographer Nadezhda Nadezhdina, who created the first concert version for the Beryozka folklore dance troupe in 1948.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Link all four phases and execute the forward partner exchange smoothly. · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Troika (dance) · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Link all four phases and execute the forward partner exchange smoothly..
-NARRATION: Level: Level 3: Full Cycle and Ejection. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Troika (dance).
+NARRATION: Level: advanced. Difficulty of the dance overall: beginner.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -249,14 +239,12 @@ NEEDS: tempo, meter
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Shoulder circle clockwise: Connect hands on shoulders and turn clockwise, finishing with two foot stamps on the last two beats.
 NARRATION: Step 2: Shoulder circle counterclockwise and release: Turn counterclockwise, then outer partners send the center dancer forward to the next pair.
-NARRATION: Drill: Counterclockwise shoulder turn leading directly into the forward push.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Center ejection: The two outer dancers propel the central dancer forward along the circle to join the trio ahead.
-NARRATION: Drill: Center dancer running ahead to take position between the oncoming duo.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -265,7 +253,6 @@ MUSIC: lesson_slow
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Full four-phase cycle repeated continuously with multiple trios.
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -273,9 +260,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid pulling too hard on partners' arms during the arch pass or losing spatial alignment in the communal ring.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the arm arches and shoulder holds while seated side-by-side in rows of three, tapping feet twice for the stamps and gesturing forward instead of traveling. · For children: Play 'Harness Horses' where children gallop gently in threes, duck under each other's arms, and send the center horse running ahead to join the next carriage.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the arm arches and shoulder holds while seated side-by-side in rows of three, tapping feet twice for the stamps and gesturing forward instead of traveling. · For children: Play 'Harness Horses' where children gallop gently in threes, duck under each other's arms, and send the center horse running ahead to join the next carriage. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: .
@@ -285,7 +270,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Link all four phases and execute the forward partner exchange smoothly..
+NARRATION: You can now: the dancing it fully of Troika (dance).
 NARRATION: Subclass of Russian concert folk dance, related structurally to the Polish Trojak and the German Triolet.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

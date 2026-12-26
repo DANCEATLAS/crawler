@@ -2,7 +2,7 @@
  "slug": "mento",
  "name": "Mento",
  "pack_version": "e2",
- "built_at": "2026-12-26T03:48:18Z",
+ "built_at": "2026-12-26T07:57:20Z",
  "researched_at": "2026-12-21T20:17:59Z",
  "qc_score": 9.25,
  "status": "draft",
@@ -123,7 +123,7 @@
      "Acoustic ensembles featuring banjo, guitar, hand drums, and the rhumba box (a bass mbira).",
      "Percussion often includes maracas and metal scrapers like the guayo.",
      "Listen for the Banjo, Acoustic guitar, Rhumba box (marímbula), Hand drums.",
-     "The pulse is 4/4 at about 110 beats a minute.",
+     "The pulse is 4/4.",
      "An acoustic, percussive sound dominated by the bright, metallic plucking of the banjo and the deep, resonant 'thump' of the rhumba box. The rhythm is highly syncopated, creating a 'loping' feel that invites movement."
     ],
     "on_screen": [
@@ -131,7 +131,10 @@
      "Listen later: Day-O (The Banana Boat Song) — Harry Belafonte; Blu-Lu-Lup — Lord Fly; Take Her to Jamaica — Lord Messam",
      "Waveform or rhythm-pattern graphic: "
     ],
-    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original"
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "tempo"
+    ]
    },
    {
     "code": "costume",
@@ -215,16 +218,16 @@
   {
    "chapter": 1,
    "title": "First steps",
-   "goal": "Master the 3-3-2 rhythm",
-   "level": "The Pulse",
+   "goal": "the first steps of Mento",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 1 — First steps. Today: Master the 3-3-2 rhythm.",
-      "Level: The Pulse. Difficulty of the dance overall: beginner."
+      "Chapter 1 — First steps. Today: the first steps of Mento.",
+      "Level: beginner. Difficulty of the dance overall: beginner."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -255,9 +258,12 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 77 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
@@ -266,8 +272,7 @@
      "narration": [
       "Step 1: Maintain a constant bent-knee posture (soft bounce).",
       "Step 2: Shift weight from side to side in a 3-3-2 rhythm.",
-      "Footwork from the sources: Small, rhythmic steps following the 3-3-2 pattern; described as a 'careful balancing act.'",
-      "Drill: Clap the 3-3-2 pattern: 1-2-3, 1-2-3, 1-2."
+      "Footwork from the sources: Small, rhythmic steps following the 3-3-2 pattern; described as a 'careful balancing act.'"
      ],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); three repetitions",
@@ -283,8 +288,7 @@
      "duration_s": 150,
      "narration": [
       "Step 3: Initiate a gentle pelvic circle or 'hip sway' on the syncopated beats.",
-      "Step 4: Perform small 'dips' or 'feints' with the feet, mimicking a balancing act.",
-      "Drill: March in place with bent knees on every beat."
+      "Step 4: Perform small 'dips' or 'feints' with the feet, mimicking a balancing act."
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo"
@@ -300,8 +304,7 @@
      "narration": [
       "Step A, then Step B, without stopping. Slow first.",
       "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: Accent the '1' of each group with a deeper knee bend."
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
      ],
      "on_screen": [
       "Split screen: front view / back view",
@@ -317,14 +320,10 @@
       "Avoid stiff legs or overly formal ballroom-style posture; the dance should feel 'country' and relaxed."
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Perform the 3-3-2 rhythm using hand claps and lap taps while seated. · For children: Musical statues using the 'feint' move when the music stops."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Perform the 3-3-2 rhythm using hand claps and lap taps while seated.",
-      "For children: Musical statues using the 'feint' move when the music stops."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -337,7 +336,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 110 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -346,7 +345,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Master the 3-3-2 rhythm.",
+      "You can now: the first steps of Mento.",
       "A secular music for entertainment and social commentary.",
       "Next: Chapter 2."
      ],
@@ -361,16 +360,16 @@
   {
    "chapter": 2,
    "title": "Building the dance",
-   "goal": "Integrate hip movement",
-   "level": "The Sway",
+   "goal": "the building the dance of Mento",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 2 — Building the dance. Today: Integrate hip movement.",
-      "Level: The Sway. Difficulty of the dance overall: beginner."
+      "Chapter 2 — Building the dance. Today: the building the dance of Mento.",
+      "Level: intermediate. Difficulty of the dance overall: beginner."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -401,17 +400,19 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 77 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
      "narration": [
-      "Step 1: Maintain loose contact with a partner while rotating slowly in space.",
-      "Drill: Isolate the hips in a circular motion while feet are stationary."
+      "Step 1: Maintain loose contact with a partner while rotating slowly in space."
      ],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); three repetitions",
@@ -427,8 +428,7 @@
      "duration_s": 150,
      "narration": [
       "Pelvic Circling: Rhythmic rotation of the hips following the bass line of the rhumba box.",
-      "The Feint: A subtle shift in weight or foot placement that mimics a loss of balance.",
-      "Drill: Combine the 3-3-2 footwork with a hip sway on the third beat."
+      "The Feint: A subtle shift in weight or foot placement that mimics a loss of balance."
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo",
@@ -445,8 +445,7 @@
      "narration": [
       "Step A, then Step B, without stopping. Slow first.",
       "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: Practice the 'feint'—a sudden weight shift to the side."
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
      ],
      "on_screen": [
       "Split screen: front view / back view",
@@ -462,14 +461,10 @@
       "Avoid stiff legs or overly formal ballroom-style posture; the dance should feel 'country' and relaxed."
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Perform the 3-3-2 rhythm using hand claps and lap taps while seated. · For children: Musical statues using the 'feint' move when the music stops."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Perform the 3-3-2 rhythm using hand claps and lap taps while seated.",
-      "For children: Musical statues using the 'feint' move when the music stops."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -482,7 +477,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 110 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -491,7 +486,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Integrate hip movement.",
+      "You can now: the building the dance of Mento.",
       "Major artists include Count Lasher, Lord Flea, Harold Richardson, Louise Bennett, and The Jolly Boys.",
       "Next: Chapter 3."
      ],
@@ -546,9 +541,12 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 77 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
@@ -605,14 +603,10 @@
       "Avoid stiff legs or overly formal ballroom-style posture; the dance should feel 'country' and relaxed."
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Perform the 3-3-2 rhythm using hand claps and lap taps while seated. · For children: Musical statues using the 'feint' move when the music stops."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Perform the 3-3-2 rhythm using hand claps and lap taps while seated.",
-      "For children: Musical statues using the 'feint' move when the music stops."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -625,7 +619,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 110 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -651,7 +645,7 @@
   "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
   "rights_status": "not_assessed",
   "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
-  "tempo_bpm": 110,
+  "tempo_bpm": null,
   "meter": "4/4",
   "rhythm_pattern": null,
   "instruments": [
@@ -678,7 +672,7 @@
    "Take Her to Jamaica — Lord Messam",
    "Calypso — Harry Belafonte (1956)"
   ],
-  "prompt": "Original instrumental composition in the musical world of Mento (Jamaica). Meter 4/4. Tempo about 110 bpm. Instruments: Banjo, Acoustic guitar, Rhumba box (marímbula), Hand drums, Bamboo saxophone, Guayo (metal scraper). Vocal style: Call-and-response, witty, social commentary. Form: Strophic with repeating choruses. Mood: humorous, upbeat, rural, witty, acoustic. It should sound like this: An acoustic, percussive sound dominated by the bright, metallic plucking of the banjo and the deep, resonant 'thump' of the rhumba box. The rhythm is highly syncopated, creating a 'loping' feel that invites movement. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "prompt": "Original instrumental composition in the musical world of Mento (Jamaica). Meter 4/4. Instruments: Banjo, Acoustic guitar, Rhumba box (marímbula), Hand drums, Bamboo saxophone, Guayo (metal scraper). Vocal style: Call-and-response, witty, social commentary. Form: Strophic with repeating choruses. Mood: humorous, upbeat, rural, witty, acoustic. It should sound like this: An acoustic, percussive sound dominated by the bright, metallic plucking of the banjo and the deep, resonant 'thump' of the rhumba box. The rhythm is highly syncopated, creating a 'loping' feel that invites movement. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
   "tracks": [
    {
     "id": "theme",
@@ -694,13 +688,13 @@
     "id": "lesson_slow",
     "use": "chapters: step practice",
     "length_s": 240,
-    "tempo_bpm": 77
+    "tempo_bpm": null
    },
    {
     "id": "lesson_full",
     "use": "chapters: dance it to the music",
     "length_s": 240,
-    "tempo_bpm": 110
+    "tempo_bpm": null
    }
   ],
   "rules": [
@@ -779,6 +773,7 @@
   "steps_as_taught": []
  },
  "gaps": [
+  "tempo (bpm)",
   "licensed images (3 needed)",
   "licensed reference footage"
  ],
@@ -793,6 +788,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "2e4e73041e248d83dfa8d1d0aa572b1d682110aca81a2ccb70306f8f2155cc9f",
+ "input_fingerprint": "dbcdce46a220993958359aa0705477cab91e5c5a45304ded0adcf7306f8c7de0",
  "hero_checked": "pass"
 }

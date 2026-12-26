@@ -88,11 +88,11 @@ NARRATION: Sources: 9 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the basic walk and embrace · 13 min
+## Chapter 1 · First steps — the first steps of Tango · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the basic walk and embrace.
-NARRATION: Level: Bronze. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Tango.
+NARRATION: Level: beginner. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -116,7 +116,6 @@ NEEDS: tempo
 NARRATION: Step 1: Four steps forward and back
 NARRATION: Step 2: Circling
 NARRATION: Footwork from the sources: Walking steps (caminata), syncopated rhythmic footwork, cuts and breaks
-NARRATION: Drill: Postural alignment in close embrace
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 2
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -125,7 +124,6 @@ COUNTS: 1-2-3-4-5-6-7-8 / quick-quick-slow · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: The grape vine
 NARRATION: Step 4: The draw
-NARRATION: Drill: Four steps forward and back
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4-5-6-7-8 / quick-quick-slow · repetitions: 3
@@ -134,7 +132,6 @@ COUNTS: 1-2-3-4-5-6-7-8 / quick-quick-slow · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Basic weight transfer
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -143,9 +140,7 @@ MUSIC: lesson_slow then lesson_full
 NARRATION: Immodest or ungraceful exaggerated gyrations when adhering to traditional salon norms
 NARRATION: Teachers of this dance warn against: taking a big step at the end of the giro/molinete, which can cause a collision
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Seated upper-body embrace and weight shift drills mirroring tango walking rhythms. · For children: A rhythm-matching mirroring game in pairs focusing on walking on the beat.
 MUSIC: silence
-OPTIONS: Seated or supported option: Seated upper-body embrace and weight shift drills mirroring tango walking rhythms. · For children: A rhythm-matching mirroring game in pairs focusing on walking on the beat. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4-5-6-7-8 / quick-quick-slow.
@@ -155,18 +150,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the basic walk and embrace.
+NARRATION: You can now: the first steps of Tango.
 NARRATION: Tango functions as a social gathering ritual, a competitive sport, and a theatrical art form.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Introduce musicality and simple figures · 13 min
+## Chapter 2 · Building the dance — the building the dance of Tango · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Introduce musicality and simple figures.
-NARRATION: Level: Silver. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Tango.
+NARRATION: Level: intermediate. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -188,7 +183,6 @@ NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: The Corté
-NARRATION: Drill: Walking on the beat and off-beat
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 2
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -197,7 +191,6 @@ COUNTS: 1-2-3-4-5-6-7-8 / quick-quick-slow · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Corté: A sudden pause or break in forward movement
 NARRATION: Quebrada: A bending or breaking movement of the body
-NARRATION: Drill: Executing the Corté
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -207,7 +200,6 @@ COUNTS: 1-2-3-4-5-6-7-8 / quick-quick-slow · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Basic turning figures
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -216,9 +208,7 @@ MUSIC: lesson_slow then lesson_full
 NARRATION: Immodest or ungraceful exaggerated gyrations when adhering to traditional salon norms
 NARRATION: Teachers of this dance warn against: taking a big step at the end of the giro/molinete, which can cause a collision
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Seated upper-body embrace and weight shift drills mirroring tango walking rhythms. · For children: A rhythm-matching mirroring game in pairs focusing on walking on the beat.
 MUSIC: silence
-OPTIONS: Seated or supported option: Seated upper-body embrace and weight shift drills mirroring tango walking rhythms. · For children: A rhythm-matching mirroring game in pairs focusing on walking on the beat. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4-5-6-7-8 / quick-quick-slow.
@@ -228,18 +218,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Introduce musicality and simple figures.
+NARRATION: You can now: the building the dance of Tango.
 NARRATION: Key historical figures include singers and composers such as Carlos Gardel, Astor Piazzolla, Aníbal Troilo, Mariano Mores, and Francisco Canaro, alongside legendary dancers like El Cachafaz, Juan Carlos Copes, María Nieves, and Carlos Gavito.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Improvisation and style variation · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Tango · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Improvisation and style variation.
-NARRATION: Level: Gold. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Tango.
+NARRATION: Level: advanced. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -262,7 +252,6 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: The draw
 NARRATION: Step 2: The Corté
-NARRATION: Drill: Open embrace transitions
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 2
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -271,7 +260,6 @@ COUNTS: 1-2-3-4-5-6-7-8 / quick-quick-slow · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Corté: A sudden pause or break in forward movement
 NARRATION: Quebrada: A bending or breaking movement of the body
-NARRATION: Drill: Body dissociation drills
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -281,7 +269,6 @@ COUNTS: 1-2-3-4-5-6-7-8 / quick-quick-slow · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Improvisational pauses and firuletes
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -290,9 +277,7 @@ MUSIC: lesson_slow then lesson_full
 NARRATION: Immodest or ungraceful exaggerated gyrations when adhering to traditional salon norms
 NARRATION: Teachers of this dance warn against: taking a big step at the end of the giro/molinete, which can cause a collision
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Seated upper-body embrace and weight shift drills mirroring tango walking rhythms. · For children: A rhythm-matching mirroring game in pairs focusing on walking on the beat.
 MUSIC: silence
-OPTIONS: Seated or supported option: Seated upper-body embrace and weight shift drills mirroring tango walking rhythms. · For children: A rhythm-matching mirroring game in pairs focusing on walking on the beat. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4-5-6-7-8 / quick-quick-slow.
@@ -302,7 +287,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Improvisation and style variation.
+NARRATION: You can now: the dancing it fully of Tango.
 NARRATION: Tango descends from African-rioplatense candombe ceremonies, Spanish-Cuban habanera, and rural Argentine milonga, later incorporating European salon dances like the polka, waltz, and mazurka.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

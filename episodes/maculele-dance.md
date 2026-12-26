@@ -2,7 +2,7 @@
 
 *Status: draft · built 2026-12-26 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): a verified recording to listen to; licensed images (3 needed); licensed reference footage
+**Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; licensed images (3 needed); licensed reference footage
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)
@@ -46,12 +46,13 @@ MUSIC: diegetic (the video's own sound), underscore under narration
 NARRATION: Music is driven by a percussion ensemble centered on three atabaque hand drums: the Rum (large, low-pitched drum providing base rhythm), the Rumpi (medium drum providing intermediate rhythm), and the Lê (small drum playing high-pitched improvisational accents).
 NARRATION: Handclaps, rhythmic stick strikes, and historical instruments like agogô iron bells and ganzá shakers also accompany the ensemble.
 NARRATION: Listen for the Atabaque (Rum), Atabaque (Rumpi), Atabaque (Lê), Agogô.
-NARRATION: The pulse is 4/4 at about 115 beats a minute.
+NARRATION: The pulse is 4/4.
 NARRATION: Resonant percussive hand-drumming from three tuned atabaque drums layered beneath wood-on-wood stick cracks, solo lead singing, chorused voice responses, and rhythmic handclapping.
 ON SCREEN: Instrument names on screen as each is mentioned
 ON SCREEN: Verified recording — MISSING
 ON SCREEN: Waveform or rhythm-pattern graphic: Three accent beats of self-striking sticks followed by a prominent fourth-beat partner stick strike over continuous atabaque drum pattern.
 MUSIC: the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original
+NEEDS: tempo
 
 ### 6. The costume and the setting (60 s) · `costume`
 NARRATION: Dancers traditionally wear dried grass or sisal skirts (saia de sisal), remain shirtless, and decorate their bodies and faces with paint, historically utilizing red and white markings.
@@ -90,11 +91,11 @@ NARRATION: Sources: 6 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master 4-beat solo stick-striking rhythm and footwork · 13 min
+## Chapter 1 · First steps — the first steps of Maculelê (dance) · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master 4-beat solo stick-striking rhythm and footwork.
-NARRATION: Level: Beginner. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Maculelê (dance).
+NARRATION: Level: beginner. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -110,14 +111,14 @@ NARRATION: Count: 1-2-3-4 then 5-6-7-8 (eight counts, two bars). The meter is 4/
 NARRATION: Rhythm pattern: Three accent beats of self-striking sticks followed by a prominent fourth-beat partner stick strike over continuous atabaque drum pattern..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 80 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Stand in open stance holding one grima stick in each hand.
 NARRATION: Step 2: Step laterally on beat 1 while striking your own sticks together in front of torso.
 NARRATION: Footwork from the sources: Dynamic lateral side-steps, backward steps, and athletic lunges similar to frevo and capoeira ginga movement.
-NARRATION: Drill: Tap feet to 4/4 atabaque beat.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -126,7 +127,6 @@ COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Step opposite laterally on beat 2 while striking your own sticks together.
 NARRATION: Step 4: Step back or drop low on beat 3 while striking your own sticks together.
-NARRATION: Drill: Strike grimas together on beats 1, 2, and 3 in solo stance.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
@@ -135,7 +135,6 @@ COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Perform 4-beat lateral footwork with self-strikes.
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -143,30 +142,28 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid striking partner's body or hands; control stick contact precisely on beat 4.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform seated in a chair holding light wooden dowels; tap dowels together on beats 1, 2, and 3, and reach gently toward a partner on beat 4. · For children: Rhythm game where children form a circle, tap foam sticks together on 1-2-3, and high-five a partner's stick on beat 4.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform seated in a chair holding light wooden dowels; tap dowels together on beats 1, 2, and 3, and reach gently toward a partner on beat 4. · For children: Rhythm game where children form a circle, tap foam sticks together on 1-2-3, and high-five a partner's stick on beat 4. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 115 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master 4-beat solo stick-striking rhythm and footwork.
+NARRATION: You can now: the first steps of Maculelê (dance).
 NARRATION: Maculelê historically served as a festive and cathartic expression for plantation workers, as well as a symbolic representation of heroic tribal combat and ancestral memory.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Execute pair grima combat on beat 4 · 13 min
+## Chapter 2 · Building the dance — the building the dance of Maculelê (dance) · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Execute pair grima combat on beat 4.
-NARRATION: Level: Intermediate. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Maculelê (dance).
+NARRATION: Level: intermediate. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -182,12 +179,12 @@ NARRATION: Count: 1-2-3-4 then 5-6-7-8 (eight counts, two bars). The meter is 4/
 NARRATION: Rhythm pattern: Three accent beats of self-striking sticks followed by a prominent fourth-beat partner stick strike over continuous atabaque drum pattern..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 80 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Lunge forward on beat 4, extending right hand to strike partner's right stick.
-NARRATION: Drill: Partner distance calibration and safety positioning.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -196,7 +193,6 @@ COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Batida de Grima: Striking one's own sticks on beats 1 to 3 and striking the partner's stick on beat 4.
 NARRATION: Jogo de Facões: Advanced paired combat execution utilizing heavy plantation machetes to strike sparks on beat 4.
-NARRATION: Drill: Execute beats 1-3 self-strikes and beat 4 right-stick partner clash.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -206,7 +202,6 @@ COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Incorporate low lunge on beat 4.
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -214,30 +209,28 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid striking partner's body or hands; control stick contact precisely on beat 4.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform seated in a chair holding light wooden dowels; tap dowels together on beats 1, 2, and 3, and reach gently toward a partner on beat 4. · For children: Rhythm game where children form a circle, tap foam sticks together on 1-2-3, and high-five a partner's stick on beat 4.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform seated in a chair holding light wooden dowels; tap dowels together on beats 1, 2, and 3, and reach gently toward a partner on beat 4. · For children: Rhythm game where children form a circle, tap foam sticks together on 1-2-3, and high-five a partner's stick on beat 4. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).
 NARRATION: Full tempo, the whole sequence, twice. Formation: Circular roda spatial arrangement; pair combat dancing in center circle.
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 115 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Execute pair grima combat on beat 4.
+NARRATION: You can now: the building the dance of Maculelê (dance).
 NARRATION: Key historic figures include Mestre Popó do Maculelê (Paulino Aluísio de Andrade), who resurrected the tradition in 1943; elder teachers João Oléa, Tia Jô, and Zé do Brinquinho; Emília Biancardi, founder of the Viva Bahia folk ensemble; and capoeira masters Mestre Bimba, Mestre Pastinha, and Mestre Canjiquinha, who integrated the dance into international capoeira culture.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Full speed roda athletic improvisation · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Maculelê (dance) · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Full speed roda athletic improvisation.
-NARRATION: Level: Advanced. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Maculelê (dance).
+NARRATION: Level: advanced. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -253,13 +246,13 @@ NARRATION: Count: 1-2-3-4 then 5-6-7-8 (eight counts, two bars). The meter is 4/
 NARRATION: Rhythm pattern: Three accent beats of self-striking sticks followed by a prominent fourth-beat partner stick strike over continuous atabaque drum pattern..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 80 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Step back or drop low on beat 3 while striking your own sticks together.
 NARRATION: Step 2: Lunge forward on beat 4, extending right hand to strike partner's right stick.
-NARRATION: Drill: Combine frevo-like footwork and dynamic combat maneuvers inside the circle.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -268,7 +261,6 @@ COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Batida de Grima: Striking one's own sticks on beats 1 to 3 and striking the partner's stick on beat 4.
 NARRATION: Jogo de Facões: Advanced paired combat execution utilizing heavy plantation machetes to strike sparks on beat 4.
-NARRATION: Drill: Call-and-response singing while playing.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -285,19 +277,17 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid striking partner's body or hands; control stick contact precisely on beat 4.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform seated in a chair holding light wooden dowels; tap dowels together on beats 1, 2, and 3, and reach gently toward a partner on beat 4. · For children: Rhythm game where children form a circle, tap foam sticks together on 1-2-3, and high-five a partner's stick on beat 4.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform seated in a chair holding light wooden dowels; tap dowels together on beats 1, 2, and 3, and reach gently toward a partner on beat 4. · For children: Rhythm game where children form a circle, tap foam sticks together on 1-2-3, and high-five a partner's stick on beat 4. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).
 NARRATION: Full tempo, the whole sequence, twice. Formation: Circular roda spatial arrangement; pair combat dancing in center circle.
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 115 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Full speed roda athletic improvisation.
+NARRATION: You can now: the dancing it fully of Maculelê (dance).
 NARRATION: Maculelê developed out of Afro-indigenous cultural synthesis on Bahian sugar plantations.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts
@@ -306,9 +296,9 @@ MUSIC: theme (10 s)
 
 ## Music brief (original, copyright-free)
 
-Original instrumental composition in the musical world of Maculelê (dance) (Brazil). Meter 4/4. Tempo about 115 bpm. Rhythm pattern: Three accent beats of self-striking sticks followed by a prominent fourth-beat partner stick strike over continuous atabaque drum pattern.. Instruments: Atabaque (Rum), Atabaque (Rumpi), Atabaque (Lê), Agogô, Ganzá. Vocal style: Solo call-and-response singing with group chorus response.. Form: Continuous cyclic call-and-response strophic songs anchored by constant rhythmic drum base.. Mood: energetic, combat, rhythmic, percussive, festive. It should sound like this: Resonant percussive hand-drumming from three tuned atabaque drums layered beneath wood-on-wood stick cracks, solo lead singing, chorused voice responses, and rhythmic handclapping. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
+Original instrumental composition in the musical world of Maculelê (dance) (Brazil). Meter 4/4. Rhythm pattern: Three accent beats of self-striking sticks followed by a prominent fourth-beat partner stick strike over continuous atabaque drum pattern.. Instruments: Atabaque (Rum), Atabaque (Rumpi), Atabaque (Lê), Agogô, Ganzá. Vocal style: Solo call-and-response singing with group chorus response.. Form: Continuous cyclic call-and-response strophic songs anchored by constant rhythmic drum base.. Mood: energetic, combat, rhythmic, percussive, festive. It should sound like this: Resonant percussive hand-drumming from three tuned atabaque drums layered beneath wood-on-wood stick cracks, solo lead singing, chorused voice responses, and rhythmic handclapping. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
 
-Tracks: theme (cold open and closing, 30 s); underscore (narration bed, low dynamics, 180 s); lesson_slow (chapters: step practice, 240 s, 80 bpm); lesson_full (chapters: dance it to the music, 240 s, 115 bpm)
+Tracks: theme (cold open and closing, 30 s); underscore (narration bed, low dynamics, 180 s); lesson_slow (chapters: step practice, 240 s); lesson_full (chapters: dance it to the music, 240 s)
 
 Rules: Original composition only — no sampling, no melody of any existing recording, no lyrics from any song. Traditional public-domain tunes may be used only when the profile names them and a public-domain source is on file; otherwise compose new material in the idiom. Keep the proportions true: the meter, the tempo range and the instrument roles the sources describe. Label every generated track with the tool, the date and this brief, so provenance is always clear.
 

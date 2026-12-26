@@ -2,7 +2,7 @@
  "slug": "hora-dance",
  "name": "Hora (dance)",
  "pack_version": "e2",
- "built_at": "2026-12-26T03:48:17Z",
+ "built_at": "2026-12-26T07:57:20Z",
  "researched_at": "2026-12-02T03:16:55Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -127,7 +127,7 @@
      "Traditional hora music spans diverse instrumental ensembles, meters, and tempos depending on the regional context.",
      "Romanian and Moldovan hore are accompanied by traditional folk instruments including the cymbalom, accordion, violin, viola, double bass, saxophone, trumpet, and pan pipes.",
      "Listen for the cymbalom, accordion, violin, viola.",
-     "The pulse is 2/4, 3/8, or complex Balkan additive meters at about 100 beats a minute.",
+     "The pulse is 2/4, 3/8, or complex Balkan additive meters.",
      "Bright accordion melodies supported by driving acoustic bass and cymbalom strums, accompanied by resonant brass, soaring pan pipes, or drums while dancers sing in unison."
     ],
     "on_screen": [
@@ -135,7 +135,10 @@
      "Listen later: Hora Unirii — Traditional Romanian Ensemble; Hava Nagila — Traditional Jewish Klezmer Ensemble; Hora — Avi Toledano",
      "Waveform or rhythm-pattern graphic: Three steps forward, one step back, or limping triple gait transitioning to brisk duple meter"
     ],
-    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original"
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "tempo"
+    ]
    },
    {
     "code": "costume",
@@ -218,16 +221,16 @@
   {
    "chapter": 1,
    "title": "First steps",
-   "goal": "Master the core step sequence",
-   "level": "Basic",
+   "goal": "the first steps of Hora (dance)",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 1 — First steps. Today: Master the core step sequence.",
-      "Level: Basic. Difficulty of the dance overall: beginner."
+      "Chapter 1 — First steps. Today: the first steps of Hora (dance).",
+      "Level: beginner. Difficulty of the dance overall: beginner."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -259,9 +262,12 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 70 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
@@ -270,8 +276,7 @@
      "narration": [
       "Step 1: Hold hands or interlock arms in a large circle formation",
       "Step 2: Step diagonally forward to the left with the right foot",
-      "Footwork from the sources: Three steps forward diagonally followed by one step back, or sequences ranging from 3-8 steps forward and 1-6 steps back",
-      "Drill: Practice holding hand-to-hand connections in a stationary line"
+      "Footwork from the sources: Three steps forward diagonally followed by one step back, or sequences ranging from 3-8 steps forward and 1-6 steps back"
      ],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); three repetitions",
@@ -287,8 +292,7 @@
      "duration_s": 150,
      "narration": [
       "Step 3: Follow with the left foot",
-      "Step 4: Step back with the right foot",
-      "Drill: Execute three steps forward diagonally to the left"
+      "Step 4: Step back with the right foot"
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo"
@@ -304,8 +308,7 @@
      "narration": [
       "Step A, then Step B, without stopping. Slow first.",
       "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: Execute one step back to reset weight"
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
      ],
      "on_screen": [
       "Split screen: front view / back view",
@@ -324,14 +327,10 @@
       "Teachers of this dance warn against: mixing up the irregular beats and directional changes"
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Perform the arm-holding connections and tap foot sequence (three steps forward tap, one step back tap) while seated in a supportive circle. · For children: Create a spinning spiral game where the lead dancer winds the group into a snail shape and unwinds them without breaking hands."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Perform the arm-holding connections and tap foot sequence (three steps forward tap, one step back tap) while seated in a supportive circle.",
-      "For children: Create a spinning spiral game where the lead dancer winds the group into a snail shape and unwinds them without breaking hands."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -344,7 +343,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 100 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -353,7 +352,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Master the core step sequence.",
+      "You can now: the first steps of Hora (dance).",
       "Across all regional traditions, the hora functions as an inclusive social ritual that unites entire communities.",
       "Next: Chapter 2."
      ],
@@ -368,16 +367,16 @@
   {
    "chapter": 2,
    "title": "Building the dance",
-   "goal": "Maintain group cadence in motion",
-   "level": "Intermediate",
+   "goal": "the building the dance of Hora (dance)",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 2 — Building the dance. Today: Maintain group cadence in motion.",
-      "Level: Intermediate. Difficulty of the dance overall: beginner."
+      "Chapter 2 — Building the dance. Today: the building the dance of Hora (dance).",
+      "Level: intermediate. Difficulty of the dance overall: beginner."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -409,17 +408,19 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 70 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
      "narration": [
-      "Step 1: Follow with the left foot to reset position while moving counterclockwise",
-      "Drill: Travel continuously counterclockwise in a tight circle"
+      "Step 1: Follow with the left foot to reset position while moving counterclockwise"
      ],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); three repetitions",
@@ -435,8 +436,7 @@
      "duration_s": 150,
      "narration": [
       "Hora Spiral: The leader pulls the open line into a winding concentric spiral that tightens before unwinding.",
-      "Chair Lift: In Jewish diaspora weddings, honorees sit on chairs lifted into the center of the spinning circle.",
-      "Drill: Transition smooth footwork as tempo gradually accelerates"
+      "Chair Lift: In Jewish diaspora weddings, honorees sit on chairs lifted into the center of the spinning circle."
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo",
@@ -472,14 +472,10 @@
       "Teachers of this dance warn against: mixing up the irregular beats and directional changes"
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Perform the arm-holding connections and tap foot sequence (three steps forward tap, one step back tap) while seated in a supportive circle. · For children: Create a spinning spiral game where the lead dancer winds the group into a snail shape and unwinds them without breaking hands."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Perform the arm-holding connections and tap foot sequence (three steps forward tap, one step back tap) while seated in a supportive circle.",
-      "For children: Create a spinning spiral game where the lead dancer winds the group into a snail shape and unwinds them without breaking hands."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -492,7 +488,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 100 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -501,7 +497,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Maintain group cadence in motion.",
+      "You can now: the building the dance of Hora (dance).",
       "Baruch Agadati, born in the Bessarabia Governorate, choreographed the Hora Agadati in 1924 based on Moldavian folk traditions.",
       "Next: Chapter 3."
      ],
@@ -516,16 +512,16 @@
   {
    "chapter": 3,
    "title": "Dancing it fully",
-   "goal": "Lead spiral formations and intricate step counts",
-   "level": "Advanced",
+   "goal": "the dancing it fully of Hora (dance)",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 3 — Dancing it fully. Today: Lead spiral formations and intricate step counts.",
-      "Level: Advanced. Difficulty of the dance overall: beginner."
+      "Chapter 3 — Dancing it fully. Today: the dancing it fully of Hora (dance).",
+      "Level: advanced. Difficulty of the dance overall: beginner."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -557,9 +553,12 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 70 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
@@ -567,8 +566,7 @@
      "duration_s": 150,
      "narration": [
       "Step 1: Step back with the right foot",
-      "Step 2: Follow with the left foot to reset position while moving counterclockwise",
-      "Drill: Lead an open line into an inward spiral and unwind it"
+      "Step 2: Follow with the left foot to reset position while moving counterclockwise"
      ],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); three repetitions",
@@ -584,8 +582,7 @@
      "duration_s": 150,
      "narration": [
       "Hora Spiral: The leader pulls the open line into a winding concentric spiral that tightens before unwinding.",
-      "Chair Lift: In Jewish diaspora weddings, honorees sit on chairs lifted into the center of the spinning circle.",
-      "Drill: Perform complex Bulgarian regional footwork counts (7 steps forward, 3 back)"
+      "Chair Lift: In Jewish diaspora weddings, honorees sit on chairs lifted into the center of the spinning circle."
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo",
@@ -621,14 +618,10 @@
       "Teachers of this dance warn against: mixing up the irregular beats and directional changes"
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Perform the arm-holding connections and tap foot sequence (three steps forward tap, one step back tap) while seated in a supportive circle. · For children: Create a spinning spiral game where the lead dancer winds the group into a snail shape and unwinds them without breaking hands."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Perform the arm-holding connections and tap foot sequence (three steps forward tap, one step back tap) while seated in a supportive circle.",
-      "For children: Create a spinning spiral game where the lead dancer winds the group into a snail shape and unwinds them without breaking hands."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -641,7 +634,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 100 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -650,7 +643,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Lead spiral formations and intricate step counts.",
+      "You can now: the dancing it fully of Hora (dance).",
       "The hora traces its linguistic and structural origins to the ancient Greek khoros circle dances.",
       "You know the dance. Go and dance it with people."
      ],
@@ -667,7 +660,7 @@
   "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
   "rights_status": "not_assessed",
   "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
-  "tempo_bpm": 100,
+  "tempo_bpm": null,
   "meter": "2/4, 3/8, or complex Balkan additive meters",
   "rhythm_pattern": "Three steps forward, one step back, or limping triple gait transitioning to brisk duple meter",
   "instruments": [
@@ -695,7 +688,7 @@
    "Hava Nagila — Traditional Jewish Klezmer Ensemble",
    "Hora — Avi Toledano"
   ],
-  "prompt": "Original instrumental composition in the musical world of Hora (dance) (Romania). Meter 2/4, 3/8, or complex Balkan additive meters. Tempo about 100 bpm. Rhythm pattern: Three steps forward, one step back, or limping triple gait transitioning to brisk duple meter. Instruments: cymbalom, accordion, violin, viola, double bass, saxophone, trumpet, pan pipes. Vocal style: Group unison singing by participants accompanying live instruments. Form: Continuous repeating melody loops accelerating over 10 to 15 minutes. Mood: joyful, celebratory, communal, spirited, festive. It should sound like this: Bright accordion melodies supported by driving acoustic bass and cymbalom strums, accompanied by resonant brass, soaring pan pipes, or drums while dancers sing in unison. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "prompt": "Original instrumental composition in the musical world of Hora (dance) (Romania). Meter 2/4, 3/8, or complex Balkan additive meters. Rhythm pattern: Three steps forward, one step back, or limping triple gait transitioning to brisk duple meter. Instruments: cymbalom, accordion, violin, viola, double bass, saxophone, trumpet, pan pipes. Vocal style: Group unison singing by participants accompanying live instruments. Form: Continuous repeating melody loops accelerating over 10 to 15 minutes. Mood: joyful, celebratory, communal, spirited, festive. It should sound like this: Bright accordion melodies supported by driving acoustic bass and cymbalom strums, accompanied by resonant brass, soaring pan pipes, or drums while dancers sing in unison. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
   "tracks": [
    {
     "id": "theme",
@@ -711,13 +704,13 @@
     "id": "lesson_slow",
     "use": "chapters: step practice",
     "length_s": 240,
-    "tempo_bpm": 70
+    "tempo_bpm": null
    },
    {
     "id": "lesson_full",
     "use": "chapters: dance it to the music",
     "length_s": 240,
-    "tempo_bpm": 100
+    "tempo_bpm": null
    }
   ],
   "rules": [
@@ -888,6 +881,7 @@
   ]
  },
  "gaps": [
+  "tempo (bpm)",
   "a verified recording to listen to"
  ],
  "sources": [
@@ -900,6 +894,6 @@
  "claims_verified": 8,
  "claims": 8,
  "polished": false,
- "input_fingerprint": "bd2a5485197c6a9786e338a719fdf8fb1da87d2053a069c72521aba33177b90a",
+ "input_fingerprint": "5d6eb0320b0c3ef060d4aa37d2d70139afde4dcb146014881ed42540414872f6",
  "hero_checked": "pass"
 }

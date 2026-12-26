@@ -2,7 +2,7 @@
 
 *Status: draft · built 2026-12-26 · judge 9.25 · 7/7 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): a verified recording to listen to; licensed images (3 needed)
+**Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; licensed images (3 needed)
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)
@@ -47,12 +47,13 @@ MUSIC: diegetic (the video's own sound), underscore under narration
 NARRATION: Gloving is performed to electronic dance music.
 NARRATION: The primary 'instruments' are specialized gloves equipped with LED microlights.
 NARRATION: Listen for the Synthesizers, Drum machines, Digital samplers.
-NARRATION: The pulse is 4/4 at about 135 beats a minute.
+NARRATION: The pulse is 4/4.
 NARRATION: The sound is characterized by the synthesized textures and heavy basslines of EDM. The dance responds to the 'drop'—a moment of high intensity—and the intricate percussive elements of the track.
 ON SCREEN: Instrument names on screen as each is mentioned
 ON SCREEN: Verified recording — MISSING
 ON SCREEN: Waveform or rhythm-pattern graphic: Steady four-on-the-floor beats with syncopated electronic textures.
 MUSIC: the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original
+NEEDS: tempo
 
 ### 6. The costume and the setting (60 s) · `costume`
 NARRATION: The essential costume consists of white or black gloves with LED lights at the fingertips.
@@ -94,11 +95,11 @@ NARRATION: Sources: 2 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the basic finger roll. · 13 min
+## Chapter 1 · First steps — the first steps of Gloving · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the basic finger roll..
-NARRATION: Level: The Wave. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Gloving.
+NARRATION: Level: beginner. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -114,14 +115,14 @@ NARRATION: Count: the teacher does not use a formal counting scheme, but inste. 
 NARRATION: Rhythm pattern: Steady four-on-the-floor beats with syncopated electronic textures..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 94 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Finger rolls: Sequentially curling and uncurling fingers to create a wave effect.
 NARRATION: Step 2: Liquid paths: Moving the hands in fluid, interconnected lines.
 NARRATION: Footwork from the sources: Minimal; the dancer typically remains stationary.
-NARRATION: Drill: Sequential finger curling (pinky to thumb).
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -130,7 +131,6 @@ COUNTS: the teacher does not use a formal counting scheme, but inste · repetiti
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Tutting boxes: Creating 90-degree angles with fingers and wrists.
 NARRATION: Step 4: Strobe hits: Timing a sharp movement or 'pop' with a musical beat or light flash.
-NARRATION: Drill: Reverse finger curling (thumb to pinky).
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: the teacher does not use a formal counting scheme, but inste · repetitions: 3
@@ -139,7 +139,6 @@ COUNTS: the teacher does not use a formal counting scheme, but inste · repetiti
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Connecting rolls between both hands.
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -150,30 +149,28 @@ NARRATION: Teachers of this dance warn against: not bending wrists back 90 degre
 NARRATION: Teachers of this dance warn against: having palms facing outward to the sides instead of directly toward the viewer receiving the light show
 NARRATION: Teachers of this dance warn against: rushing the finger rolls before building muscle memory
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: The dance is naturally performed seated, making it highly accessible. · For children: Follow-the-leader light patterns using colorful finger lights.
 MUSIC: silence
-OPTIONS: Seated or supported option: The dance is naturally performed seated, making it highly accessible. · For children: Follow-the-leader light patterns using colorful finger lights. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: the teacher does not use a formal counting scheme, but inste.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 135 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the basic finger roll..
+NARRATION: You can now: the first steps of Gloving.
 NARRATION: Originally a form of rave entertainment, gloving has evolved into a competitive hobby and a digital subculture.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Introduction to finger-tutting. · 13 min
+## Chapter 2 · Building the dance — the building the dance of Gloving · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Introduction to finger-tutting..
-NARRATION: Level: The Grid. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Gloving.
+NARRATION: Level: intermediate. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -189,13 +186,13 @@ NARRATION: Count: the teacher does not use a formal counting scheme, but inste. 
 NARRATION: Rhythm pattern: Steady four-on-the-floor beats with syncopated electronic textures..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 94 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Finger rolls: Sequentially curling and uncurling fingers to create a wave effect.
 NARRATION: Step 2: Liquid paths: Moving the hands in fluid, interconnected lines.
-NARRATION: Drill: Creating a four-finger square.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -206,7 +203,6 @@ NARRATION: Step 3: Tutting boxes: Creating 90-degree angles with fingers and wri
 NARRATION: Step 4: Strobe hits: Timing a sharp movement or 'pop' with a musical beat or light flash.
 NARRATION: Finger-tutting: Creating geometric shapes and right angles using the fingers.
 NARRATION: Liquiding: Fluid, wave-like movements of the hands and arms.
-NARRATION: Drill: Shifting the square across the horizontal axis.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -216,7 +212,6 @@ COUNTS: the teacher does not use a formal counting scheme, but inste · repetiti
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: 90-degree wrist pivots.
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -227,30 +222,28 @@ NARRATION: Teachers of this dance warn against: not bending wrists back 90 degre
 NARRATION: Teachers of this dance warn against: having palms facing outward to the sides instead of directly toward the viewer receiving the light show
 NARRATION: Teachers of this dance warn against: rushing the finger rolls before building muscle memory
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: The dance is naturally performed seated, making it highly accessible. · For children: Follow-the-leader light patterns using colorful finger lights.
 MUSIC: silence
-OPTIONS: Seated or supported option: The dance is naturally performed seated, making it highly accessible. · For children: Follow-the-leader light patterns using colorful finger lights. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: the teacher does not use a formal counting scheme, but inste.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Intimate, focused on the 'box' of space directly in front of the viewer.
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 135 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Introduction to finger-tutting..
+NARRATION: You can now: the building the dance of Gloving.
 NARRATION: The California-based company EmazingLights is a central entity in the gloving world, having appeared on Shark Tank and becoming a major manufacturer of the equipment.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Combining liquid and tutting. · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Gloving · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Combining liquid and tutting..
-NARRATION: Level: The Flow. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Gloving.
+NARRATION: Level: advanced. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -266,13 +259,13 @@ NARRATION: Count: the teacher does not use a formal counting scheme, but inste. 
 NARRATION: Rhythm pattern: Steady four-on-the-floor beats with syncopated electronic textures..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 94 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Tutting boxes: Creating 90-degree angles with fingers and wrists.
 NARRATION: Step 2: Strobe hits: Timing a sharp movement or 'pop' with a musical beat or light flash.
-NARRATION: Drill: Transitioning from a fluid wave into a static tut.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -281,7 +274,6 @@ COUNTS: the teacher does not use a formal counting scheme, but inste · repetiti
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Finger-tutting: Creating geometric shapes and right angles using the fingers.
 NARRATION: Liquiding: Fluid, wave-like movements of the hands and arms.
-NARRATION: Drill: Syncing movements to a 128 BPM metronome.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -291,7 +283,6 @@ COUNTS: the teacher does not use a formal counting scheme, but inste · repetiti
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Layering light patterns (strobing vs. solid).
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -302,19 +293,17 @@ NARRATION: Teachers of this dance warn against: not bending wrists back 90 degre
 NARRATION: Teachers of this dance warn against: having palms facing outward to the sides instead of directly toward the viewer receiving the light show
 NARRATION: Teachers of this dance warn against: rushing the finger rolls before building muscle memory
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: The dance is naturally performed seated, making it highly accessible. · For children: Follow-the-leader light patterns using colorful finger lights.
 MUSIC: silence
-OPTIONS: Seated or supported option: The dance is naturally performed seated, making it highly accessible. · For children: Follow-the-leader light patterns using colorful finger lights. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: the teacher does not use a formal counting scheme, but inste.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Intimate, focused on the 'box' of space directly in front of the viewer.
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 135 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Combining liquid and tutting..
+NARRATION: You can now: the dancing it fully of Gloving.
 NARRATION: Gloving is a subclass of modern dance and is influenced by hip-hop styles including liquiding, finger-tutting, and popping.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts
@@ -323,9 +312,9 @@ MUSIC: theme (10 s)
 
 ## Music brief (original, copyright-free)
 
-Original instrumental composition in the musical world of Gloving (United States). Meter 4/4. Tempo about 135 bpm. Rhythm pattern: Steady four-on-the-floor beats with syncopated electronic textures.. Instruments: Synthesizers, Drum machines, Digital samplers. Vocal style: Often instrumental or featuring processed vocal loops.. Form: Electronic dance music structures (intro, build-up, drop, breakdown).. Mood: Energetic, Atmospheric, Rhythmic, Electronic. It should sound like this: The sound is characterized by the synthesized textures and heavy basslines of EDM. The dance responds to the 'drop'—a moment of high intensity—and the intricate percussive elements of the track. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
+Original instrumental composition in the musical world of Gloving (United States). Meter 4/4. Rhythm pattern: Steady four-on-the-floor beats with syncopated electronic textures.. Instruments: Synthesizers, Drum machines, Digital samplers. Vocal style: Often instrumental or featuring processed vocal loops.. Form: Electronic dance music structures (intro, build-up, drop, breakdown).. Mood: Energetic, Atmospheric, Rhythmic, Electronic. It should sound like this: The sound is characterized by the synthesized textures and heavy basslines of EDM. The dance responds to the 'drop'—a moment of high intensity—and the intricate percussive elements of the track. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
 
-Tracks: theme (cold open and closing, 30 s); underscore (narration bed, low dynamics, 180 s); lesson_slow (chapters: step practice, 240 s, 94 bpm); lesson_full (chapters: dance it to the music, 240 s, 135 bpm)
+Tracks: theme (cold open and closing, 30 s); underscore (narration bed, low dynamics, 180 s); lesson_slow (chapters: step practice, 240 s); lesson_full (chapters: dance it to the music, 240 s)
 
 Rules: Original composition only — no sampling, no melody of any existing recording, no lyrics from any song. Traditional public-domain tunes may be used only when the profile names them and a public-domain source is on file; otherwise compose new material in the idiom. Keep the proportions true: the meter, the tempo range and the instrument roles the sources describe. Label every generated track with the tool, the date and this brief, so provenance is always clear.
 

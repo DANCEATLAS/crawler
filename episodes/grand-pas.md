@@ -87,11 +87,11 @@ NARRATION: Sources: 3 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Understanding the sequence · 13 min
+## Chapter 1 · First steps — the first steps of Grand pas · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Understanding the sequence.
-NARRATION: Level: Beginner. Difficulty of the dance overall: advanced.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Grand pas.
+NARRATION: Level: beginner. Difficulty of the dance overall: advanced.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -114,7 +114,6 @@ NEEDS: tempo, meter
 NARRATION: Step 1: Entrée: A formal entrance sequence for the ensemble or soloists.
 NARRATION: Step 2: Grand Adage: A slow, sustained sequence of movements performed by the lead dancers.
 NARRATION: Footwork from the sources: Classical ballet technique.
-NARRATION: Drill: Walking in a formal entrance (Entrée)
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -123,7 +122,6 @@ COUNTS: 5-6-7-8 · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Variations: Individual solo performances showcasing specific technical skills.
 NARRATION: Step 4: Coda: A final, high-energy concluding sequence.
-NARRATION: Drill: Basic sustained balance (Adage)
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 5-6-7-8 · repetitions: 3
@@ -132,7 +130,6 @@ COUNTS: 5-6-7-8 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Simple rhythmic steps (Coda)
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -140,9 +137,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Teachers of this dance warn against: going up and down instead of staying at the same level during transitions
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Seated port de bras exercises focusing on grace and arm lines. · For children: A sequence game where children perform an entrance, a slow pose, and a fast finish.
 MUSIC: silence
-OPTIONS: Seated or supported option: Seated port de bras exercises focusing on grace and arm lines. · For children: A sequence game where children perform an entrance, a slow pose, and a fast finish. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 5-6-7-8.
@@ -152,18 +147,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Understanding the sequence.
+NARRATION: You can now: the first steps of Grand pas.
 NARRATION: The Grand pas serves as a 'pièce de résistance' in a full-length ballet, intended to showcase the technical prowess of the performers.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Refining technical execution · 13 min
+## Chapter 2 · Building the dance — the building the dance of Grand pas · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Refining technical execution.
-NARRATION: Level: Intermediate. Difficulty of the dance overall: advanced.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Grand pas.
+NARRATION: Level: intermediate. Difficulty of the dance overall: advanced.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -185,7 +180,6 @@ NEEDS: tempo, meter
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Entrée: A formal entrance sequence for the ensemble or soloists.
 NARRATION: Step 2: Grand Adage: A slow, sustained sequence of movements performed by the lead dancers.
-NARRATION: Drill: Port de bras coordination
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -195,7 +189,6 @@ COUNTS: 5-6-7-8 · repetitions: 3
 NARRATION: Step 3: Variations: Individual solo performances showcasing specific technical skills.
 NARRATION: Step 4: Coda: A final, high-energy concluding sequence.
 NARRATION: Grand adage: A slow, sustained sequence of movements performed by the lead ballerina and her partner.
-NARRATION: Drill: Partnering stability
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -205,7 +198,6 @@ COUNTS: 5-6-7-8 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Variation phrasing
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -213,9 +205,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Teachers of this dance warn against: going up and down instead of staying at the same level during transitions
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Seated port de bras exercises focusing on grace and arm lines. · For children: A sequence game where children perform an entrance, a slow pose, and a fast finish.
 MUSIC: silence
-OPTIONS: Seated or supported option: Seated port de bras exercises focusing on grace and arm lines. · For children: A sequence game where children perform an entrance, a slow pose, and a fast finish. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 5-6-7-8.
@@ -225,18 +215,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Refining technical execution.
+NARRATION: You can now: the building the dance of Grand pas.
 NARRATION: Marius Petipa is the primary choreographer associated with the development and standardization of the Grand pas in the 19th century.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Mastering the suite · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Grand pas · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Mastering the suite.
-NARRATION: Level: Advanced. Difficulty of the dance overall: advanced.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Grand pas.
+NARRATION: Level: advanced. Difficulty of the dance overall: advanced.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -258,7 +248,6 @@ NEEDS: tempo, meter
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Variations: Individual solo performances showcasing specific technical skills.
 NARRATION: Step 2: Coda: A final, high-energy concluding sequence.
-NARRATION: Drill: Full Grand adage sequence
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -266,7 +255,6 @@ COUNTS: 5-6-7-8 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Grand adage: A slow, sustained sequence of movements performed by the lead ballerina and her partner.
-NARRATION: Drill: High-speed Coda footwork
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -276,7 +264,6 @@ COUNTS: 5-6-7-8 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Performance presence
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -284,9 +271,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Teachers of this dance warn against: going up and down instead of staying at the same level during transitions
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Seated port de bras exercises focusing on grace and arm lines. · For children: A sequence game where children perform an entrance, a slow pose, and a fast finish.
 MUSIC: silence
-OPTIONS: Seated or supported option: Seated port de bras exercises focusing on grace and arm lines. · For children: A sequence game where children perform an entrance, a slow pose, and a fast finish. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 5-6-7-8.
@@ -296,7 +281,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Mastering the suite.
+NARRATION: You can now: the dancing it fully of Grand pas.
 NARRATION: The Grand pas is a core component of classical ballet, evolving from 19th-century court and stage traditions.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

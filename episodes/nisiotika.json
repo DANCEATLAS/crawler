@@ -2,7 +2,7 @@
  "slug": "nisiotika",
  "name": "Nisiotika",
  "pack_version": "e2",
- "built_at": "2026-12-26T03:48:18Z",
+ "built_at": "2026-12-26T07:57:20Z",
  "researched_at": "2026-11-17T19:40:54Z",
  "qc_score": 9.25,
  "status": "draft",
@@ -125,7 +125,7 @@
      "The music is dominated by the lyre and violin, which are played microtonally using string bending to reach intervals in modes like Rast, Ussak, and Beyati.",
      "Accompanying instruments include the laouto, tsampouna (bagpipe), and souravli.",
      "Listen for the Lyre, Violin, Laouto, Tsampouna.",
-     "The pulse is Varies (2/4, 7/8, 8/8) at about 115 beats a minute.",
+     "The pulse is Varies (2/4, 7/8, 8/8).",
      "A bright, fluid sound dominated by microtonal violin or lyre melodies over the rhythmic, percussive strumming of the laouto. The use of modes like Rast and Beyati gives it a distinct Eastern Mediterranean character."
     ],
     "on_screen": [
@@ -133,7 +133,10 @@
      "Listen later: Nisiotika — Mariza Koch; Ta Nisiotika — Yiannis Parios",
      "Waveform or rhythm-pattern graphic: Syncopated island rhythms with strong accents on the first beat"
     ],
-    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original"
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "tempo"
+    ]
    },
    {
     "code": "costume",
@@ -219,16 +222,16 @@
   {
    "chapter": 1,
    "title": "First steps",
-   "goal": "Master the basic Syrtos rhythm",
-   "level": "1",
+   "goal": "the first steps of Nisiotika",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 1 — First steps. Today: Master the basic Syrtos rhythm.",
-      "Level: 1. Difficulty of the dance overall: beginner."
+      "Chapter 1 — First steps. Today: the first steps of Nisiotika.",
+      "Level: beginner. Difficulty of the dance overall: beginner."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -260,9 +263,12 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 80 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
@@ -271,8 +277,7 @@
      "narration": [
       "Step 1: Identify the specific island dance (e.g., Syrtos or Ballos)",
       "Step 2: Join the chain or line formation, typically holding hands",
-      "Footwork from the sources: Varies from gliding steps (Syrtos) to energetic hops (Pidikhtos)",
-      "Drill: Side-step right, cross left behind, side-step right, lift left"
+      "Footwork from the sources: Varies from gliding steps (Syrtos) to energetic hops (Pidikhtos)"
      ],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); three repetitions",
@@ -288,8 +293,7 @@
      "duration_s": 150,
      "narration": [
       "Step 3: Follow the lead dancer's rhythmic pattern, usually a three-step or four-step sequence",
-      "Step 4: In partner dances like Ballos, face the partner and mirror movements",
-      "Drill: Walking to the beat of the laouto"
+      "Step 4: In partner dances like Ballos, face the partner and mirror movements"
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo"
@@ -305,8 +309,7 @@
      "narration": [
       "Step A, then Step B, without stopping. Slow first.",
       "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: Maintaining the hand-hold tension in the circle"
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
      ],
      "on_screen": [
       "Split screen: front view / back view",
@@ -322,14 +325,10 @@
       "Heavy, stomping steps; the movement should feel 'floating' like a boat on water."
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Perform the rhythmic hand-clapping and arm-waving patterns of the Ballos while seated. · For children: The 'Follow the Captain' game where children mimic the lead dancer's improvisations in a Syrtos line."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Perform the rhythmic hand-clapping and arm-waving patterns of the Ballos while seated.",
-      "For children: The 'Follow the Captain' game where children mimic the lead dancer's improvisations in a Syrtos line."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -342,7 +341,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 115 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -351,7 +350,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Master the basic Syrtos rhythm.",
+      "You can now: the first steps of Nisiotika.",
       "Nisiotika are performed at weddings, religious festivals, and social gatherings.",
       "Next: Chapter 2."
      ],
@@ -366,16 +365,16 @@
   {
    "chapter": 2,
    "title": "Building the dance",
-   "goal": "Introduce island-specific styling",
-   "level": "2",
+   "goal": "the building the dance of Nisiotika",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 2 — Building the dance. Today: Introduce island-specific styling.",
-      "Level: 2. Difficulty of the dance overall: beginner."
+      "Chapter 2 — Building the dance. Today: the building the dance of Nisiotika.",
+      "Level: intermediate. Difficulty of the dance overall: beginner."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -407,17 +406,19 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 80 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
      "narration": [
-      "Step 1: Incorporate light, springing steps for 'Pidikhtos' style variants",
-      "Drill: Adding the 'island bounce' to the knees"
+      "Step 1: Incorporate light, springing steps for 'Pidikhtos' style variants"
      ],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); three repetitions",
@@ -432,8 +433,7 @@
      "title": "Step B — the next layer",
      "duration_s": 150,
      "narration": [
-      "Mihanikos step: A limping, stiff-legged movement mimicking a diver with decompression sickness",
-      "Drill: Practicing the micro-hops of the Pidikhtos"
+      "Mihanikos step: A limping, stiff-legged movement mimicking a diver with decompression sickness"
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo",
@@ -450,8 +450,7 @@
      "narration": [
       "Step A, then Step B, without stopping. Slow first.",
       "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: Coordinating head turns with the lead dancer"
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
      ],
      "on_screen": [
       "Split screen: front view / back view",
@@ -467,14 +466,10 @@
       "Heavy, stomping steps; the movement should feel 'floating' like a boat on water."
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Perform the rhythmic hand-clapping and arm-waving patterns of the Ballos while seated. · For children: The 'Follow the Captain' game where children mimic the lead dancer's improvisations in a Syrtos line."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Perform the rhythmic hand-clapping and arm-waving patterns of the Ballos while seated.",
-      "For children: The 'Follow the Captain' game where children mimic the lead dancer's improvisations in a Syrtos line."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -487,7 +482,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 115 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -496,7 +491,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Introduce island-specific styling.",
+      "You can now: the building the dance of Nisiotika.",
       "Key figures include Mariza Koch, credited with the 1970s revival, and the Konitopoulos family (Giorgos, Vangelis, Eirini, Nasia, and Stella).",
       "Next: Chapter 3."
      ],
@@ -511,16 +506,16 @@
   {
    "chapter": 3,
    "title": "Dancing it fully",
-   "goal": "Partner interaction in Ballos",
-   "level": "3",
+   "goal": "the dancing it fully of Nisiotika",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 3 — Dancing it fully. Today: Partner interaction in Ballos.",
-      "Level: 3. Difficulty of the dance overall: beginner."
+      "Chapter 3 — Dancing it fully. Today: the dancing it fully of Nisiotika.",
+      "Level: advanced. Difficulty of the dance overall: beginner."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -552,9 +547,12 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 80 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
@@ -562,8 +560,7 @@
      "duration_s": 150,
      "narration": [
       "Step 1: In partner dances like Ballos, face the partner and mirror movements",
-      "Step 2: Incorporate light, springing steps for 'Pidikhtos' style variants",
-      "Drill: The approach and retreat steps facing a partner"
+      "Step 2: Incorporate light, springing steps for 'Pidikhtos' style variants"
      ],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); three repetitions",
@@ -578,8 +575,7 @@
      "title": "Step B — the next layer",
      "duration_s": 150,
      "narration": [
-      "Mihanikos step: A limping, stiff-legged movement mimicking a diver with decompression sickness",
-      "Drill: The 'handkerchief turn' where partners rotate"
+      "Mihanikos step: A limping, stiff-legged movement mimicking a diver with decompression sickness"
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo",
@@ -596,8 +592,7 @@
      "narration": [
       "Step A, then Step B, without stopping. Slow first.",
       "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: Improvising small flourishes within the 2/4 meter"
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
      ],
      "on_screen": [
       "Split screen: front view / back view",
@@ -613,14 +608,10 @@
       "Heavy, stomping steps; the movement should feel 'floating' like a boat on water."
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Perform the rhythmic hand-clapping and arm-waving patterns of the Ballos while seated. · For children: The 'Follow the Captain' game where children mimic the lead dancer's improvisations in a Syrtos line."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Perform the rhythmic hand-clapping and arm-waving patterns of the Ballos while seated.",
-      "For children: The 'Follow the Captain' game where children mimic the lead dancer's improvisations in a Syrtos line."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -633,7 +624,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 115 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -642,7 +633,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Partner interaction in Ballos.",
+      "You can now: the dancing it fully of Nisiotika.",
       "Nisiotika is a subclass of Greek folk dance and Ionian Islands folk music.",
       "You know the dance. Go and dance it with people."
      ],
@@ -659,7 +650,7 @@
   "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
   "rights_status": "not_assessed",
   "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
-  "tempo_bpm": 115,
+  "tempo_bpm": null,
   "meter": "Varies (2/4, 7/8, 8/8)",
   "rhythm_pattern": "Syncopated island rhythms with strong accents on the first beat",
   "instruments": [
@@ -682,7 +673,7 @@
    "Nisiotika — Mariza Koch",
    "Ta Nisiotika — Yiannis Parios"
   ],
-  "prompt": "Original instrumental composition in the musical world of Nisiotika (Greece). Meter Varies (2/4, 7/8, 8/8). Tempo about 115 bpm. Rhythm pattern: Syncopated island rhythms with strong accents on the first beat. Instruments: Lyre, Violin, Laouto, Tsampouna, Souravli. Vocal style: Clear, high-pitched, often featuring melismatic ornamentation. Form: Strophic songs with instrumental interludes (taximia). Mood: joyful, maritime, nostalgic, energetic. It should sound like this: A bright, fluid sound dominated by microtonal violin or lyre melodies over the rhythmic, percussive strumming of the laouto. The use of modes like Rast and Beyati gives it a distinct Eastern Mediterranean character. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "prompt": "Original instrumental composition in the musical world of Nisiotika (Greece). Meter Varies (2/4, 7/8, 8/8). Rhythm pattern: Syncopated island rhythms with strong accents on the first beat. Instruments: Lyre, Violin, Laouto, Tsampouna, Souravli. Vocal style: Clear, high-pitched, often featuring melismatic ornamentation. Form: Strophic songs with instrumental interludes (taximia). Mood: joyful, maritime, nostalgic, energetic. It should sound like this: A bright, fluid sound dominated by microtonal violin or lyre melodies over the rhythmic, percussive strumming of the laouto. The use of modes like Rast and Beyati gives it a distinct Eastern Mediterranean character. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
   "tracks": [
    {
     "id": "theme",
@@ -698,13 +689,13 @@
     "id": "lesson_slow",
     "use": "chapters: step practice",
     "length_s": 240,
-    "tempo_bpm": 80
+    "tempo_bpm": null
    },
    {
     "id": "lesson_full",
     "use": "chapters: dance it to the music",
     "length_s": 240,
-    "tempo_bpm": 115
+    "tempo_bpm": null
    }
   ],
   "rules": [
@@ -775,6 +766,7 @@
   "steps_as_taught": []
  },
  "gaps": [
+  "tempo (bpm)",
   "a verified recording to listen to",
   "licensed images (3 needed)",
   "licensed reference footage"
@@ -786,6 +778,6 @@
  "claims_verified": 7,
  "claims": 7,
  "polished": false,
- "input_fingerprint": "bd4aebc6614fcbfac1190fb41523d2926d8f6f3877c1f9f209e3eadaadf72094",
+ "input_fingerprint": "4832ba5e8e7fcbb805f127f4a7caed87c39363e5d2ce763ead44a80126d29d87",
  "hero_checked": "pass"
 }

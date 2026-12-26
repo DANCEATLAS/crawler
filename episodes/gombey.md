@@ -93,11 +93,11 @@ NARRATION: Sources: 2 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the basic march to the Mother drum. · 13 min
+## Chapter 1 · First steps — the first steps of Gombey · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the basic march to the Mother drum..
-NARRATION: Level: The Pulse. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Gombey.
+NARRATION: Level: beginner. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -120,7 +120,6 @@ NEEDS: tempo, meter
 NARRATION: Step 1: Scouting: The Lead Indian moves ahead of the troupe with a bow and arrow to survey the path.
 NARRATION: Step 2: Warrior Walk: Dancers march with tomahawks resting on their shoulders.
 NARRATION: Footwork from the sources: Rhythmic steps driven by snare drum patterns and rimshots.
-NARRATION: Drill: Step in time with the bass pulse.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -128,7 +127,6 @@ MUSIC: lesson_slow
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Cockfight: Two warriors face each other in a ritualized competitive dance.
 NARRATION: Step 4: Rimshot Response: Dancers execute sharp footwork changes in direct response to snare drum rimshots.
-NARRATION: Drill: Maintain a steady processional pace.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 
@@ -136,7 +134,6 @@ MUSIC: lesson_slow
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Respond to the Captain's whistle for stops and starts.
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -144,9 +141,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid performing in the streets of Hamilton without a permit due to local laws.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Focus on upper body rhythmic movements and hand gestures using small props like a handheld fan to represent the bow. · For children: A 'Follow the Leader' game where children mimic the Captain's whistle commands and the Bowman's scouting moves.
 MUSIC: silence
-OPTIONS: Seated or supported option: Focus on upper body rhythmic movements and hand gestures using small props like a handheld fan to represent the bow. · For children: A 'Follow the Leader' game where children mimic the Captain's whistle commands and the Bowman's scouting moves. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: .
@@ -156,18 +151,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the basic march to the Mother drum..
+NARRATION: You can now: the first steps of Gombey.
 NARRATION: Originally a tool of resistance and a rare outlet for celebration under slavery, the Gombey is now performed at major national holidays and community events.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Coordinate footwork with snare rimshots. · 13 min
+## Chapter 2 · Building the dance — the building the dance of Gombey · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Coordinate footwork with snare rimshots..
-NARRATION: Level: The Warrior's Response. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Gombey.
+NARRATION: Level: intermediate. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -189,7 +184,6 @@ NEEDS: tempo, meter
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Scouting: The Lead Indian moves ahead of the troupe with a bow and arrow to survey the path.
 NARRATION: Step 2: Warrior Walk: Dancers march with tomahawks resting on their shoulders.
-NARRATION: Drill: Listen for the snare rimshot cue.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -199,7 +193,6 @@ NARRATION: Step 3: Cockfight: Two warriors face each other in a ritualized compe
 NARRATION: Step 4: Rimshot Response: Dancers execute sharp footwork changes in direct response to snare drum rimshots.
 NARRATION: Cockfight: A ritualized face-off where two warriors dance against each other.
 NARRATION: Scouting: The Lead Indian moves ahead of the group to scout the way.
-NARRATION: Drill: Execute a sharp foot change on the rimshot.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -208,7 +201,6 @@ MUSIC: lesson_slow
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Practice the 'Warrior Walk' with a prop on the shoulder.
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -216,9 +208,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid performing in the streets of Hamilton without a permit due to local laws.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Focus on upper body rhythmic movements and hand gestures using small props like a handheld fan to represent the bow. · For children: A 'Follow the Leader' game where children mimic the Captain's whistle commands and the Bowman's scouting moves.
 MUSIC: silence
-OPTIONS: Seated or supported option: Focus on upper body rhythmic movements and hand gestures using small props like a handheld fan to represent the bow. · For children: A 'Follow the Leader' game where children mimic the Captain's whistle commands and the Bowman's scouting moves. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: .
@@ -228,18 +218,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Coordinate footwork with snare rimshots..
+NARRATION: You can now: the building the dance of Gombey.
 NARRATION: The tradition is led by Captains who oversee individual troupes and determine their unique styles.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Engage in a basic cockfight sequence. · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Gombey · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Engage in a basic cockfight sequence..
-NARRATION: Level: The Face-Off. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Gombey.
+NARRATION: Level: advanced. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -261,7 +251,6 @@ NEEDS: tempo, meter
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Cockfight: Two warriors face each other in a ritualized competitive dance.
 NARRATION: Step 2: Rimshot Response: Dancers execute sharp footwork changes in direct response to snare drum rimshots.
-NARRATION: Drill: Mirror a partner's movements in a circle.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -269,7 +258,6 @@ MUSIC: lesson_slow
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Cockfight: A ritualized face-off where two warriors dance against each other.
 NARRATION: Scouting: The Lead Indian moves ahead of the group to scout the way.
-NARRATION: Drill: Incorporate tomahawk gestures (using safe props).
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -278,7 +266,6 @@ MUSIC: lesson_slow
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Maintain rhythm while performing high-energy face-off steps.
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -286,9 +273,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid performing in the streets of Hamilton without a permit due to local laws.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Focus on upper body rhythmic movements and hand gestures using small props like a handheld fan to represent the bow. · For children: A 'Follow the Leader' game where children mimic the Captain's whistle commands and the Bowman's scouting moves.
 MUSIC: silence
-OPTIONS: Seated or supported option: Focus on upper body rhythmic movements and hand gestures using small props like a handheld fan to represent the bow. · For children: A 'Follow the Leader' game where children mimic the Captain's whistle commands and the Bowman's scouting moves. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: .
@@ -298,7 +283,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Engage in a basic cockfight sequence..
+NARRATION: You can now: the dancing it fully of Gombey.
 NARRATION: The Gombey lineage includes African rhythmic traditions (specifically from the Angola-Mozambique corridor), Caribbean masquerade, and Indigenous North American war dances (Wampanoag and Pequot).
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

@@ -89,11 +89,11 @@ NARRATION: Sources: 5 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the bounce · 13 min
+## Chapter 1 · First steps — the first steps of Humppa · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the bounce.
-NARRATION: Level: Beginner. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Humppa.
+NARRATION: Level: beginner. Difficulty of the dance overall: beginner.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -116,7 +116,6 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NARRATION: Step 1: Step on the first beat (hump)
 NARRATION: Step 2: Step on the second beat (pa)
 NARRATION: Footwork from the sources: Step on every first beat for one-step; slow-slow-quick-quick for Nilkku
-NARRATION: Drill: Step in place to the beat
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -124,7 +123,6 @@ COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Maintain a consistent vertical bounce with the bass
-NARRATION: Drill: Add the vertical bounce
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
@@ -133,7 +131,6 @@ COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Move forward with the bounce
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -151,7 +148,7 @@ ON SCREEN: Track: lesson_full at 110 bpm
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the bounce.
+NARRATION: You can now: the first steps of Humppa.
 NARRATION: A staple of Finnish social dance, particularly popular in rural areas and among older generations.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts

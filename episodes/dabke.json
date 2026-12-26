@@ -2,7 +2,7 @@
  "slug": "dabke",
  "name": "Dabke",
  "pack_version": "e2",
- "built_at": "2026-12-26T03:48:17Z",
+ "built_at": "2026-12-26T07:57:19Z",
  "researched_at": "2026-12-04T19:00:50Z",
  "qc_score": 9.5,
  "status": "draft",
@@ -125,7 +125,7 @@
      "Traditional accompaniment includes the mijwiz (double-reed clarinet), tablah (hand drum), and oud.",
      "Songs are often in the maqam Bayati mode.",
      "Listen for the Mijwiz, Tablah, Oud, Daff.",
-     "The pulse is 4/4 or 2/4 at about 120 beats a minute.",
+     "The pulse is 4/4 or 2/4.",
      "A piercing, nasal melody from the mijwiz or arghul floats over a sharp, driving beat from the tablah. The sound is punctuated by rhythmic handclaps and vocal shouts."
     ],
     "on_screen": [
@@ -133,7 +133,10 @@
      "Listen later: Dal Ouna — Traditional",
      "Waveform or rhythm-pattern graphic: Driving, syncopated percussive beats with heavy emphasis on the 'one'."
     ],
-    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original"
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "tempo"
+    ]
    },
    {
     "code": "costume",
@@ -215,16 +218,16 @@
   {
    "chapter": 1,
    "title": "First steps",
-   "goal": "Master the basic 6-count step",
-   "level": "1",
+   "goal": "the first steps of Dabke",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 1 — First steps. Today: Master the basic 6-count step.",
-      "Level: 1. Difficulty of the dance overall: intermediate."
+      "Chapter 1 — First steps. Today: the first steps of Dabke.",
+      "Level: beginner. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -256,9 +259,12 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 84 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
@@ -267,8 +273,7 @@
      "narration": [
       "Step 1: Cross the left foot in front of the right foot.",
       "Step 2: Bring the right foot to the side of the left foot, slightly apart.",
-      "Footwork from the sources: A combination of crossing steps, side steps, and heavy stomps. The 'stomp' is the defining characteristic.",
-      "Drill: Side-step and cross-step in slow motion."
+      "Footwork from the sources: A combination of crossing steps, side steps, and heavy stomps. The 'stomp' is the defining characteristic."
      ],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 3",
@@ -284,8 +289,7 @@
      "duration_s": 150,
      "narration": [
       "Step 3: Repeat the cross-step with the left foot.",
-      "Step 4: Lift the left knee to a 90-degree angle (thigh and calf at a right angle).",
-      "Drill: Practice the knee lift and stomp on the 6th count."
+      "Step 4: Lift the left knee to a 90-degree angle (thigh and calf at a right angle)."
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo"
@@ -301,8 +305,7 @@
      "narration": [
       "Step A, then Step B, without stopping. Slow first.",
       "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: Maintain a steady rhythm without music."
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
      ],
      "on_screen": [
       "Split screen: front view / back view",
@@ -319,14 +322,10 @@
       "Teachers of this dance warn against: leaning forward or to the side while squatting"
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Perform the cross-steps and stomps while seated, focusing on the rhythmic movement of the feet and clapping. · For children: The 'Follow the Leader' game where children must mimic the lawweeh's silly movements or jumps."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Perform the cross-steps and stomps while seated, focusing on the rhythmic movement of the feet and clapping.",
-      "For children: The 'Follow the Leader' game where children must mimic the lawweeh's silly movements or jumps."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -339,7 +338,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 120 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -348,7 +347,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Master the basic 6-count step.",
+      "You can now: the first steps of Dabke.",
       "It is a staple of joyous occasions such as weddings, circumcisions, and the return of travelers.",
       "Next: Chapter 2."
      ],
@@ -363,16 +362,16 @@
   {
    "chapter": 2,
    "title": "Building the dance",
-   "goal": "Sync with the line",
-   "level": "2",
+   "goal": "the building the dance of Dabke",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 2 — Building the dance. Today: Sync with the line.",
-      "Level: 2. Difficulty of the dance overall: intermediate."
+      "Chapter 2 — Building the dance. Today: the building the dance of Dabke.",
+      "Level: intermediate. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -404,17 +403,19 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 84 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
      "narration": [
-      "Step 1: Stomp the left foot firmly on the ground.",
-      "Drill: Linking arms and moving laterally as a group."
+      "Step 1: Stomp the left foot firmly on the ground."
      ],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 3",
@@ -430,8 +431,7 @@
      "duration_s": 150,
      "narration": [
       "Lawweeh Solo: The leader breaks from the line to perform jumps, turns, and intricate footwork.",
-      "The Stomp: A heavy, synchronized strike of the foot on the ground to mark the rhythm.",
-      "Drill: Matching the stomp intensity of the leader."
+      "The Stomp: A heavy, synchronized strike of the foot on the ground to mark the rhythm."
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo",
@@ -448,8 +448,7 @@
      "narration": [
       "Step A, then Step B, without stopping. Slow first.",
       "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: Responding to the 'shout' cues."
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
      ],
      "on_screen": [
       "Split screen: front view / back view",
@@ -466,14 +465,10 @@
       "Teachers of this dance warn against: leaning forward or to the side while squatting"
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Perform the cross-steps and stomps while seated, focusing on the rhythmic movement of the feet and clapping. · For children: The 'Follow the Leader' game where children must mimic the lawweeh's silly movements or jumps."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Perform the cross-steps and stomps while seated, focusing on the rhythmic movement of the feet and clapping.",
-      "For children: The 'Follow the Leader' game where children must mimic the lawweeh's silly movements or jumps."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -486,7 +481,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 120 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -495,7 +490,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Sync with the line.",
+      "You can now: the building the dance of Dabke.",
       "The 'lawweeh' or 'ras' is the central figure, responsible for leading the rhythm and improvising.",
       "Next: Chapter 3."
      ],
@@ -510,16 +505,16 @@
   {
    "chapter": 3,
    "title": "Dancing it fully",
-   "goal": "Lawweeh basics",
-   "level": "3",
+   "goal": "the dancing it fully of Dabke",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 3 — Dancing it fully. Today: Lawweeh basics.",
-      "Level: 3. Difficulty of the dance overall: intermediate."
+      "Chapter 3 — Dancing it fully. Today: the dancing it fully of Dabke.",
+      "Level: advanced. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -551,9 +546,12 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 84 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
@@ -561,8 +559,7 @@
      "duration_s": 150,
      "narration": [
       "Step 1: Lift the left knee to a 90-degree angle (thigh and calf at a right angle).",
-      "Step 2: Stomp the left foot firmly on the ground.",
-      "Drill: Twirling a handkerchief while maintaining footwork."
+      "Step 2: Stomp the left foot firmly on the ground."
      ],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 3",
@@ -578,8 +575,7 @@
      "duration_s": 150,
      "narration": [
       "Lawweeh Solo: The leader breaks from the line to perform jumps, turns, and intricate footwork.",
-      "The Stomp: A heavy, synchronized strike of the foot on the ground to mark the rhythm.",
-      "Drill: Leading a transition from a slow to a fast tempo."
+      "The Stomp: A heavy, synchronized strike of the foot on the ground to mark the rhythm."
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo",
@@ -596,8 +592,7 @@
      "narration": [
       "Step A, then Step B, without stopping. Slow first.",
       "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: Performing a basic jump-turn while the line continues."
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
      ],
      "on_screen": [
       "Split screen: front view / back view",
@@ -614,14 +609,10 @@
       "Teachers of this dance warn against: leaning forward or to the side while squatting"
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Perform the cross-steps and stomps while seated, focusing on the rhythmic movement of the feet and clapping. · For children: The 'Follow the Leader' game where children must mimic the lawweeh's silly movements or jumps."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Perform the cross-steps and stomps while seated, focusing on the rhythmic movement of the feet and clapping.",
-      "For children: The 'Follow the Leader' game where children must mimic the lawweeh's silly movements or jumps."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -634,7 +625,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 120 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -643,7 +634,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Lawweeh basics.",
+      "You can now: the dancing it fully of Dabke.",
       "Dabke is related to other regional line dances such as the Turkish Halay, the Greek Sirtaki, and the Iraqi Chobi.",
       "You know the dance. Go and dance it with people."
      ],
@@ -660,7 +651,7 @@
   "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
   "rights_status": "not_assessed",
   "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
-  "tempo_bpm": 120,
+  "tempo_bpm": null,
   "meter": "4/4 or 2/4",
   "rhythm_pattern": "Driving, syncopated percussive beats with heavy emphasis on the 'one'.",
   "instruments": [
@@ -683,7 +674,7 @@
   "listen_before_composing": [
    "Dal Ouna — Traditional"
   ],
-  "prompt": "Original instrumental composition in the musical world of Dabke (Lebanon, Palestine, Jordan, Syria, Iraq). Meter 4/4 or 2/4. Tempo about 120 bpm. Rhythm pattern: Driving, syncopated percussive beats with heavy emphasis on the 'one'.. Instruments: Mijwiz, Tablah, Oud, Daff, Arghul, Shubabeh. Vocal style: High-energy sung poetry, often featuring call-and-response or long melodic 'Dal Ouna' refrains.. Form: Strophic folk songs in maqam Bayati mode.. Mood: energetic, celebratory, communal, rhythmic. It should sound like this: A piercing, nasal melody from the mijwiz or arghul floats over a sharp, driving beat from the tablah. The sound is punctuated by rhythmic handclaps and vocal shouts. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "prompt": "Original instrumental composition in the musical world of Dabke (Lebanon, Palestine, Jordan, Syria, Iraq). Meter 4/4 or 2/4. Rhythm pattern: Driving, syncopated percussive beats with heavy emphasis on the 'one'.. Instruments: Mijwiz, Tablah, Oud, Daff, Arghul, Shubabeh. Vocal style: High-energy sung poetry, often featuring call-and-response or long melodic 'Dal Ouna' refrains.. Form: Strophic folk songs in maqam Bayati mode.. Mood: energetic, celebratory, communal, rhythmic. It should sound like this: A piercing, nasal melody from the mijwiz or arghul floats over a sharp, driving beat from the tablah. The sound is punctuated by rhythmic handclaps and vocal shouts. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
   "tracks": [
    {
     "id": "theme",
@@ -699,13 +690,13 @@
     "id": "lesson_slow",
     "use": "chapters: step practice",
     "length_s": 240,
-    "tempo_bpm": 84
+    "tempo_bpm": null
    },
    {
     "id": "lesson_full",
     "use": "chapters: dance it to the music",
     "length_s": 240,
-    "tempo_bpm": 120
+    "tempo_bpm": null
    }
   ],
   "rules": [
@@ -914,6 +905,7 @@
   ]
  },
  "gaps": [
+  "tempo (bpm)",
   "a verified recording to listen to"
  ],
  "sources": [
@@ -927,6 +919,6 @@
  "claims_verified": 6,
  "claims": 7,
  "polished": false,
- "input_fingerprint": "bbfa3b58a19fe1284a14a8871bc30139623e14567b4bdde44ebe076bbef61f07",
+ "input_fingerprint": "ae11aa4c3ae5ee38be5e9ac94d39f82fb3aa0734ac2bd390fda837ec3f5ab1ee",
  "hero_checked": "pass"
 }

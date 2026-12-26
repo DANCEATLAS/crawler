@@ -2,7 +2,7 @@
  "slug": "south-galway-set",
  "name": "South Galway Set",
  "pack_version": "e2",
- "built_at": "2026-12-26T03:48:19Z",
+ "built_at": "2026-12-26T07:57:21Z",
  "researched_at": "2026-11-28T18:16:00Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -122,7 +122,7 @@
      "The set is danced to two primary musical forms: reels and jigs.",
      "Figures 1, 2, 3, and 5 are reels, while Figure 4 is a jig.",
      "Listen for the Fiddle, Button Accordion, Concertina, Uilleann Pipes.",
-     "The pulse is 4/4 and 6/8 at about 115 beats a minute.",
+     "The pulse is 4/4 and 6/8.",
      "The music consists of driving Irish reels and jigs. The reels provide a steady 4/4 pulse for four of the five figures, while the fourth figure shifts to a 6/8 jig rhythm. The sound is characterized by the melodic interplay of traditional Irish instruments over a consistent tempo suitable for set dancing."
     ],
     "on_screen": [
@@ -130,7 +130,10 @@
      "Listen later: The Magic of Irish Set Dancing Volume 2 — Connie Ryan (Instructional)",
      "Waveform or rhythm-pattern graphic: 1-2-123 for reels; rising jig step for jigs"
     ],
-    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original"
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "tempo"
+    ]
    },
    {
     "code": "costume",
@@ -217,16 +220,16 @@
   {
    "chapter": 1,
    "title": "First steps",
-   "goal": "Master the 1-2-123 step",
-   "level": "Basics",
+   "goal": "the first steps of South Galway Set",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 1 — First steps. Today: Master the 1-2-123 step.",
-      "Level: Basics. Difficulty of the dance overall: intermediate."
+      "Chapter 1 — First steps. Today: the first steps of South Galway Set.",
+      "Level: beginner. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -258,9 +261,12 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 80 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
@@ -269,8 +275,7 @@
      "narration": [
       "Step 1: Advance: Forward 1-2-123",
       "Step 2: Retire: Back 1-2-123",
-      "Footwork from the sources: Danced quite flat with some lift; little or no battering. Advance and retire: 1-2-123.",
-      "Drill: Walking the square formation"
+      "Footwork from the sources: Danced quite flat with some lift; little or no battering. Advance and retire: 1-2-123."
      ],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); three repetitions",
@@ -286,8 +291,7 @@
      "duration_s": 150,
      "narration": [
       "Step 3: Up jig step (Figure 4)",
-      "Step 4: Flat reel step with lift",
-      "Drill: Advance and retire on the spot"
+      "Step 4: Flat reel step with lift"
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo"
@@ -303,8 +307,7 @@
      "narration": [
       "Step A, then Step B, without stopping. Slow first.",
       "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: Coordinating the 1-2-123 with a partner"
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
      ],
      "on_screen": [
       "Split screen: front view / back view",
@@ -320,14 +323,10 @@
       "Avoid heavy battering; do not over-exaggerate the lift compared to the Clare style."
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Perform the 1-2-123 rhythm with feet while seated, mimicking the advance and retire with arm movements. · For children: A 'follow the leader' game where children mimic the 'Tops' and 'Sides' movements."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Perform the 1-2-123 rhythm with feet while seated, mimicking the advance and retire with arm movements.",
-      "For children: A 'follow the leader' game where children mimic the 'Tops' and 'Sides' movements."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -340,7 +339,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 115 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -349,7 +348,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Master the 1-2-123 step.",
+      "You can now: the first steps of South Galway Set.",
       "As a social set dance, it is performed at céilís, set dancing workshops, and traditional music festivals.",
       "Next: Chapter 2."
      ],
@@ -364,16 +363,16 @@
   {
    "chapter": 2,
    "title": "Building the dance",
-   "goal": "Differentiate Reel and Jig steps",
-   "level": "Rhythm",
+   "goal": "the building the dance of South Galway Set",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 2 — Building the dance. Today: Differentiate Reel and Jig steps.",
-      "Level: Rhythm. Difficulty of the dance overall: intermediate."
+      "Chapter 2 — Building the dance. Today: the building the dance of South Galway Set.",
+      "Level: intermediate. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -405,9 +404,12 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 80 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
@@ -415,8 +417,7 @@
      "duration_s": 150,
      "narration": [
       "Step 1: Advance: Forward 1-2-123",
-      "Step 2: Retire: Back 1-2-123",
-      "Drill: Reel step timing (4/4)"
+      "Step 2: Retire: Back 1-2-123"
      ],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); three repetitions",
@@ -434,8 +435,7 @@
       "Step 3: Up jig step (Figure 4)",
       "Step 4: Flat reel step with lift",
       "Up jig step: A rising step used specifically in the jig figure (Figure 4).",
-      "Advance and Retire: Moving forward and back using the 1-2-123 step pattern.",
-      "Drill: The 'up' jig step lift (6/8)"
+      "Advance and Retire: Moving forward and back using the 1-2-123 step pattern."
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo",
@@ -452,8 +452,7 @@
      "narration": [
       "Step A, then Step B, without stopping. Slow first.",
       "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: Switching between flat steps and rising steps"
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
      ],
      "on_screen": [
       "Split screen: front view / back view",
@@ -469,14 +468,10 @@
       "Avoid heavy battering; do not over-exaggerate the lift compared to the Clare style."
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Perform the 1-2-123 rhythm with feet while seated, mimicking the advance and retire with arm movements. · For children: A 'follow the leader' game where children mimic the 'Tops' and 'Sides' movements."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Perform the 1-2-123 rhythm with feet while seated, mimicking the advance and retire with arm movements.",
-      "For children: A 'follow the leader' game where children mimic the 'Tops' and 'Sides' movements."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -489,7 +484,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 115 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -498,7 +493,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Differentiate Reel and Jig steps.",
+      "You can now: the building the dance of South Galway Set.",
       "Connie Ryan is a central figure in the preservation of this set, having included it in his instructional video series.",
       "Next: Chapter 3."
      ],
@@ -554,9 +549,12 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 80 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
@@ -613,14 +611,10 @@
       "Avoid heavy battering; do not over-exaggerate the lift compared to the Clare style."
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Perform the 1-2-123 rhythm with feet while seated, mimicking the advance and retire with arm movements. · For children: A 'follow the leader' game where children mimic the 'Tops' and 'Sides' movements."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Perform the 1-2-123 rhythm with feet while seated, mimicking the advance and retire with arm movements.",
-      "For children: A 'follow the leader' game where children mimic the 'Tops' and 'Sides' movements."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -633,7 +627,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 115 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -659,7 +653,7 @@
   "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
   "rights_status": "not_assessed",
   "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
-  "tempo_bpm": 115,
+  "tempo_bpm": null,
   "meter": "4/4 and 6/8",
   "rhythm_pattern": "1-2-123 for reels; rising jig step for jigs",
   "instruments": [
@@ -680,7 +674,7 @@
   "listen_before_composing": [
    "The Magic of Irish Set Dancing Volume 2 — Connie Ryan (Instructional)"
   ],
-  "prompt": "Original instrumental composition in the musical world of South Galway Set (Ireland). Meter 4/4 and 6/8. Tempo about 115 bpm. Rhythm pattern: 1-2-123 for reels; rising jig step for jigs. Instruments: Fiddle, Button Accordion, Concertina, Uilleann Pipes. Form: AABB or multi-part reels and jigs. Mood: lively, social, rhythmic, steady. It should sound like this: The music consists of driving Irish reels and jigs. The reels provide a steady 4/4 pulse for four of the five figures, while the fourth figure shifts to a 6/8 jig rhythm. The sound is characterized by the melodic interplay of traditional Irish instruments over a consistent tempo suitable for set dancing. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "prompt": "Original instrumental composition in the musical world of South Galway Set (Ireland). Meter 4/4 and 6/8. Rhythm pattern: 1-2-123 for reels; rising jig step for jigs. Instruments: Fiddle, Button Accordion, Concertina, Uilleann Pipes. Form: AABB or multi-part reels and jigs. Mood: lively, social, rhythmic, steady. It should sound like this: The music consists of driving Irish reels and jigs. The reels provide a steady 4/4 pulse for four of the five figures, while the fourth figure shifts to a 6/8 jig rhythm. The sound is characterized by the melodic interplay of traditional Irish instruments over a consistent tempo suitable for set dancing. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
   "tracks": [
    {
     "id": "theme",
@@ -696,13 +690,13 @@
     "id": "lesson_slow",
     "use": "chapters: step practice",
     "length_s": 240,
-    "tempo_bpm": 80
+    "tempo_bpm": null
    },
    {
     "id": "lesson_full",
     "use": "chapters: dance it to the music",
     "length_s": 240,
-    "tempo_bpm": 115
+    "tempo_bpm": null
    }
   ],
   "rules": [
@@ -756,6 +750,7 @@
   "steps_as_taught": []
  },
  "gaps": [
+  "tempo (bpm)",
   "a verified recording to listen to",
   "a hero video",
   "licensed images (3 needed)",
@@ -769,6 +764,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "7c4107aedec05acf85cf9e9f3abdff6762206096cc2e7f327ba70ce010d74e85",
+ "input_fingerprint": "a6076db3f933ca57527f76284d65754c0d773978b4aeea1836da602ab10170ed",
  "hero_checked": null
 }

@@ -93,11 +93,11 @@ NARRATION: Sources: 5 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master basic side-to-side 8-count pattern and toe tap timing · 13 min
+## Chapter 1 · First steps — the first steps of Bachata (dance) · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master basic side-to-side 8-count pattern and toe tap timing.
-NARRATION: Level: Beginner. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Bachata (dance).
+NARRATION: Level: beginner. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -120,7 +120,6 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NARRATION: Step 1: Step left foot to the left side (count 1)
 NARRATION: Step 2: Step right foot next to left foot (count 2)
 NARRATION: Footwork from the sources: Side-to-side chassé steps or compact box steps, stepping on counts 1, 2, 3 with a toe tap or lift on 4; repeated in opposite direction on 5, 6, 7 with a tap on 8. May include syncopated double-steps.
-NARRATION: Drill: Practice solo lateral steps on counts 1-2-3 and 5-6-7 in front of a mirror.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -129,7 +128,6 @@ COUNTS: 5-6-7-8 / 1-2-3-4-5-6-7-8 · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Step left foot to the left side (count 3)
 NARRATION: Step 4: Tap right toe next to left foot with a hip check (count 4)
-NARRATION: Drill: Add foot tap and hip lift specifically on counts 4 and 8.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 5-6-7-8 / 1-2-3-4-5-6-7-8 · repetitions: 3
@@ -138,7 +136,6 @@ COUNTS: 5-6-7-8 / 1-2-3-4-5-6-7-8 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Partner up in open position to maintain steady frame and lateral spatial rhythm.
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -149,9 +146,7 @@ NARRATION: Teachers of this dance warn against: levantar demasiado las piernas e
 NARRATION: Teachers of this dance warn against: mover el torso en vez de solo la cadera
 NARRATION: Teachers of this dance warn against: having weight up instead of on the floor which restricts hip movement
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the basic 8-count timing seated upright in a stable chair, tapping feet side to side (1-2-3-tap) and lifting the hip gently off the seat cushion on counts 4 and 8. · For children: The 'Hip-Pop Freeze' game: Children dance the side-to-side 8-count pattern in pairs or lines, emphasizing a dramatic hip pop or foot freeze together on count 4 and count 8.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the basic 8-count timing seated upright in a stable chair, tapping feet side to side (1-2-3-tap) and lifting the hip gently off the seat cushion on counts 4 and 8. · For children: The 'Hip-Pop Freeze' game: Children dance the side-to-side 8-count pattern in pairs or lines, emphasizing a dramatic hip pop or foot freeze together on count 4 and count 8. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 5-6-7-8 / 1-2-3-4-5-6-7-8.
@@ -161,18 +156,18 @@ ON SCREEN: Track: lesson_full at 130 bpm
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master basic side-to-side 8-count pattern and toe tap timing.
+NARRATION: You can now: the first steps of Bachata (dance).
 NARRATION: In the Dominican Republic, bachata plays an important role in cultural life as a popular social dance at family celebrations and community events.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Incorporate soft knee bounce and simple partner turn patterns · 13 min
+## Chapter 2 · Building the dance — the building the dance of Bachata (dance) · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Incorporate soft knee bounce and simple partner turn patterns.
-NARRATION: Level: Intermediate. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Bachata (dance).
+NARRATION: Level: intermediate. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -194,7 +189,6 @@ MUSIC: lesson_slow (clicks only until the step lands)
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Step right foot to the right side (count 5)
 NARRATION: Step 2: Step left foot next to right foot (count 6)
-NARRATION: Drill: Execute basic steps while maintaining continuous Merengue-style knee flex.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -205,7 +199,6 @@ NARRATION: Step 3: Step right foot to the right side (count 7)
 NARRATION: Step 4: Tap left toe next to right foot with a hip check (count 8)
 NARRATION: Hip Check / Pop: A single-sided hip lift or pop executed on counts 4 and 8 alongside a toe tap.
 NARRATION: Box Step (Paso de Caja): Authentic Dominican basic step moving side, side, forward, tap, then side, side, back, tap.
-NARRATION: Drill: Lead and follow single right and left underarm partner turns on counts 1-3.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -215,7 +208,6 @@ COUNTS: 5-6-7-8 / 1-2-3-4-5-6-7-8 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Transition smoothly between open position and close embrace frame.
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -226,9 +218,7 @@ NARRATION: Teachers of this dance warn against: levantar demasiado las piernas e
 NARRATION: Teachers of this dance warn against: mover el torso en vez de solo la cadera
 NARRATION: Teachers of this dance warn against: having weight up instead of on the floor which restricts hip movement
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the basic 8-count timing seated upright in a stable chair, tapping feet side to side (1-2-3-tap) and lifting the hip gently off the seat cushion on counts 4 and 8. · For children: The 'Hip-Pop Freeze' game: Children dance the side-to-side 8-count pattern in pairs or lines, emphasizing a dramatic hip pop or foot freeze together on count 4 and count 8.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the basic 8-count timing seated upright in a stable chair, tapping feet side to side (1-2-3-tap) and lifting the hip gently off the seat cushion on counts 4 and 8. · For children: The 'Hip-Pop Freeze' game: Children dance the side-to-side 8-count pattern in pairs or lines, emphasizing a dramatic hip pop or foot freeze together on count 4 and count 8. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 5-6-7-8 / 1-2-3-4-5-6-7-8.
@@ -238,18 +228,18 @@ ON SCREEN: Track: lesson_full at 130 bpm
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Incorporate soft knee bounce and simple partner turn patterns.
+NARRATION: You can now: the building the dance of Bachata (dance).
 NARRATION: Key musical figures who shaped the dance's reach include Juan Luis Guerra, Anthony Santos, Frank Reyes, Luis Segura, Prince Royce, Romeo Santos, and the group Aventura.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Execute footwork syncopations, body waves, and dynamic musicality · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Bachata (dance) · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Execute footwork syncopations, body waves, and dynamic musicality.
-NARRATION: Level: Advanced. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Bachata (dance).
+NARRATION: Level: advanced. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -271,7 +261,6 @@ MUSIC: lesson_slow (clicks only until the step lands)
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Step right foot to the right side (count 7)
 NARRATION: Step 2: Tap left toe next to right foot with a hip check (count 8)
-NARRATION: Drill: Practice double-step syncopated footwork on guitar arpeggio accents.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -279,7 +268,6 @@ COUNTS: 5-6-7-8 / 1-2-3-4-5-6-7-8 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Body Wave: A fluid upper-torso oscillation moving through chest and hips, popular in Bachata Sensual.
-NARRATION: Drill: Isolate upper torso to lead or follow continuous Sensual body waves.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -289,7 +277,6 @@ COUNTS: 5-6-7-8 / 1-2-3-4-5-6-7-8 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Incorporate safe dips and level drops synchronized with song structural cues.
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -300,9 +287,7 @@ NARRATION: Teachers of this dance warn against: levantar demasiado las piernas e
 NARRATION: Teachers of this dance warn against: mover el torso en vez de solo la cadera
 NARRATION: Teachers of this dance warn against: having weight up instead of on the floor which restricts hip movement
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the basic 8-count timing seated upright in a stable chair, tapping feet side to side (1-2-3-tap) and lifting the hip gently off the seat cushion on counts 4 and 8. · For children: The 'Hip-Pop Freeze' game: Children dance the side-to-side 8-count pattern in pairs or lines, emphasizing a dramatic hip pop or foot freeze together on count 4 and count 8.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the basic 8-count timing seated upright in a stable chair, tapping feet side to side (1-2-3-tap) and lifting the hip gently off the seat cushion on counts 4 and 8. · For children: The 'Hip-Pop Freeze' game: Children dance the side-to-side 8-count pattern in pairs or lines, emphasizing a dramatic hip pop or foot freeze together on count 4 and count 8. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 5-6-7-8 / 1-2-3-4-5-6-7-8.
@@ -312,7 +297,7 @@ ON SCREEN: Track: lesson_full at 130 bpm
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Execute footwork syncopations, body waves, and dynamic musicality.
+NARRATION: You can now: the dancing it fully of Bachata (dance).
 NARRATION: Bachata descended from the Cuban and Caribbean bolero, absorbing influences from merengue, son, and cha-cha-cha.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

@@ -265,7 +265,7 @@
    "level_notes": "Beginners start with stick-based mock battles or simple solo footwork before attempting linked chain evolutions."
   },
   "music_profile": {
-   "tempo_bpm": "110",
+   "tempo_bpm": "not described in sources",
    "meter": "4/4 or 6/8",
    "rhythm_pattern": "Steady rhythmic pulse synchronized with footfalls; clashing metal often provides secondary percussion.",
    "instruments": [
@@ -348,42 +348,14 @@
     "Ritual: The Choliya dancers of India using blades to clear the air of evil spirits at a wedding.",
     "Climax: The high-speed 'Rapper' dance of Northern England, where the steel bends into circles."
    ],
-   "lesson_ladder": [
-    {
-     "level": "1",
-     "goal": "Master the jog-trot",
-     "drills": [
-      "Marching in time to a 4/4 beat",
-      "Synchronizing footfalls with a partner",
-      "Maintaining an upright, martial posture"
-     ]
-    },
-    {
-     "level": "2",
-     "goal": "Solo blade work",
-     "drills": [
-      "The pa de basque over a chalk line",
-      "The four-count shuffle",
-      "Balancing a practice dowel on the head"
-     ]
-    },
-    {
-     "level": "3",
-     "goal": "The Chain",
-     "drills": [
-      "Holding hilt-and-point in a circle of three",
-      "Moving through a basic 'under-the-arch' evolution",
-      "Forming a three-sword lock"
-     ]
-    }
-   ],
+   "lesson_ladder": [],
    "visual_motifs": [
     "The six-pointed sword star",
     "Sparks from clashing blades",
     "Blackened faces of historical English teams",
     "The reflection of light on a balanced saber"
    ],
-   "instructor_persona": "A veteran 'Captain' of a longsword team, blending dry wit with strict rhythmic discipline.",
+   "instructor_persona": "",
    "music_cue": "A solo fiddle starts a slow jig, joined by the rhythmic 'clack' of wooden practice swords."
   },
   "connections": [
@@ -400,27 +372,7 @@
   ],
   "tradition_status": "living",
   "adaptations": {
-   "seniors": {
-    "seated_version": "Perform arm movements and sword 'weaving' using light ribbons or short sticks while seated.",
-    "standing_version": "Slow-motion mock battle movements focusing on balance and upper body reach.",
-    "tempo_and_range": "Reduce tempo by 50%; focus on wrist flexibility rather than footwork.",
-    "counts": "Simple 1-2-3-4 marching counts.",
-    "avoid": [
-     "Jumping over blades",
-     "Rapid head movements",
-     "Deep lunges"
-    ]
-   },
-   "children": {
-    "game_version": "Use foam pool noodles to practice the 'lock' formation and weaving through arches.",
-    "duration_minutes": "15",
-    "counts": "Emphasis on the '1-2' trot rhythm.",
-    "avoid": [
-     "Metal weapons",
-     "High-speed chain evolutions",
-     "Over-head balancing"
-    ]
-   },
+   "withheld": "not written: nothing in the sources teaches it",
    "derived": true
   },
   "confidence": 1.0,
@@ -590,5 +542,10 @@
  "unesco_ref": null,
  "unesco_related": null,
  "coords": null,
- "llm_calls": 264
+ "llm_calls": 264,
+ "tempo_check": {
+  "on": "2026-12-26",
+  "stands_in_the_sources": false,
+  "was": "110"
+ }
 }

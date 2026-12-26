@@ -91,11 +91,11 @@ NARRATION: Sources: 4 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Learn the circle formation and basic partner hold. · 13 min
+## Chapter 1 · First steps — the first steps of Corridinho · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Learn the circle formation and basic partner hold..
-NARRATION: Level: Beginner. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Corridinho.
+NARRATION: Level: beginner. Difficulty of the dance overall: beginner.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -117,7 +117,6 @@ NEEDS: tempo, meter
 NARRATION: Step 1: Form a circle in pairs with partners holding each other
 NARRATION: Step 2: Run or spin together side by side as the circle rotates
 NARRATION: Footwork from the sources: Running steps, foot striking (batem no chão com mais vigor) when music repica, and spinning steps
-NARRATION: Drill: Partner pairing and circle alignment
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -126,7 +125,6 @@ COUNTS: 8 steps in a circle · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Strike the ground vigorously with the feet when the music repica
 NARRATION: Step 4: Execute the escovinha by spinning together in the same place
-NARRATION: Drill: Side-by-side walking in time with the accordion
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 8 steps in a circle · repetitions: 3
@@ -135,7 +133,6 @@ COUNTS: 8 steps in a circle · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Basic spatial awareness in the roda
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -144,9 +141,7 @@ MUSIC: lesson_slow then lesson_full
 NARRATION: Teachers of this dance warn against: anticipating and backleading
 NARRATION: Teachers of this dance warn against: crushing anybody's tutties
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Seated upper-body arm circles and foot taps replacing the running circle. · For children: A playful group circle game following accordion cues to run and freeze.
 MUSIC: silence
-OPTIONS: Seated or supported option: Seated upper-body arm circles and foot taps replacing the running circle. · For children: A playful group circle game following accordion cues to run and freeze. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 8 steps in a circle.
@@ -156,18 +151,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Learn the circle formation and basic partner hold..
+NARRATION: You can now: the first steps of Corridinho.
 NARRATION: The corridinho is considered a product of history and performance that represent Algarvian contexts, depicting Algarve life in plain sound.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Master the three-part structure including the run and rotation. · 13 min
+## Chapter 2 · Building the dance — the building the dance of Corridinho · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Master the three-part structure including the run and rotation..
-NARRATION: Level: Intermediate. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Corridinho.
+NARRATION: Level: intermediate. Difficulty of the dance overall: beginner.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -188,7 +183,6 @@ NEEDS: tempo, meter
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Form a circle in pairs with partners holding each other
 NARRATION: Step 2: Run or spin together side by side as the circle rotates
-NARRATION: Drill: Executing o corrido running steps
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -199,7 +193,6 @@ NARRATION: Step 3: Strike the ground vigorously with the feet when the music rep
 NARRATION: Step 4: Execute the escovinha by spinning together in the same place
 NARRATION: O corrido (The run): Initial running and spinning movement in a circle formation.
 NARRATION: O rodado (The rotation): Fast-paced waltz rotation when the music becomes more lively.
-NARRATION: Drill: Transitioning smoothly into the fast-paced waltz rotation
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -209,7 +202,6 @@ COUNTS: 8 steps in a circle · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Responding to the musical cue to stop and strike the ground
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -218,9 +210,7 @@ MUSIC: lesson_slow then lesson_full
 NARRATION: Teachers of this dance warn against: anticipating and backleading
 NARRATION: Teachers of this dance warn against: crushing anybody's tutties
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Seated upper-body arm circles and foot taps replacing the running circle. · For children: A playful group circle game following accordion cues to run and freeze.
 MUSIC: silence
-OPTIONS: Seated or supported option: Seated upper-body arm circles and foot taps replacing the running circle. · For children: A playful group circle game following accordion cues to run and freeze. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 8 steps in a circle.
@@ -230,17 +220,17 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the three-part structure including the run and rotation..
+NARRATION: You can now: the building the dance of Corridinho.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Refine the escovinha and maintain fitness during high-tempo sections. · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Corridinho · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Refine the escovinha and maintain fitness during high-tempo sections..
-NARRATION: Level: Advanced. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Corridinho.
+NARRATION: Level: advanced. Difficulty of the dance overall: beginner.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -261,7 +251,6 @@ NEEDS: tempo, meter
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Strike the ground vigorously with the feet when the music repica
 NARRATION: Step 2: Execute the escovinha by spinning together in the same place
-NARRATION: Drill: In-place spinning with partner (escovinha)
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -269,7 +258,6 @@ COUNTS: 8 steps in a circle · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: A escovinha (The cropped step): Pairs turning in the same place before the circle resumes its evolution.
-NARRATION: Drill: Vorous foot striking without losing balance
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -279,7 +267,6 @@ COUNTS: 8 steps in a circle · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Sustained group rotation to the right
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -288,9 +275,7 @@ MUSIC: lesson_slow then lesson_full
 NARRATION: Teachers of this dance warn against: anticipating and backleading
 NARRATION: Teachers of this dance warn against: crushing anybody's tutties
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Seated upper-body arm circles and foot taps replacing the running circle. · For children: A playful group circle game following accordion cues to run and freeze.
 MUSIC: silence
-OPTIONS: Seated or supported option: Seated upper-body arm circles and foot taps replacing the running circle. · For children: A playful group circle game following accordion cues to run and freeze. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 8 steps in a circle.
@@ -300,7 +285,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Refine the escovinha and maintain fitness during high-tempo sections..
+NARRATION: You can now: the dancing it fully of Corridinho.
 NARRATION: Bears resemblance to the polka and mazurka.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

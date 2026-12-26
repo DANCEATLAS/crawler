@@ -2,7 +2,7 @@
 
 *Status: draft · built 2026-12-26 · judge 10.0 · 8/8 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): licensed images (3 needed); licensed reference footage
+**Gaps** (handed to the research queue): tempo (bpm); licensed images (3 needed); licensed reference footage
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)
@@ -46,12 +46,13 @@ MUSIC: diegetic (the video's own sound), underscore under narration
 NARRATION: Music is generally in slow duple metre (2/2 or 4/4), though early versions were faster.
 NARRATION: It typically follows an A–A'–B–B'–C–C' form.
 NARRATION: Listen for the Hautbois, Sackbut, Lute, Tabor.
-NARRATION: The pulse is 2/2 or 4/4 at about 70 beats a minute.
+NARRATION: The pulse is 2/2 or 4/4.
 NARRATION: A slow, steady duple pulse often marked by a dry drum beat. The melody is typically noble and lacks florid passages, supported by homophonic or simple contrapuntal textures.
 ON SCREEN: Instrument names on screen as each is mentioned
 ON SCREEN: Listen later: Belle qui tiens ma vie — Anonymous (from Arbeau's Orchésographie); Pavane pour une infante défunte — Maurice Ravel; Orchesographie, 1589 (Florilegio Ensemble feat. director: Marcello Serafini) — Thoinot Arbeau (2004)
 ON SCREEN: Waveform or rhythm-pattern graphic: 1/2 - 1/4 - 1/4 (minim-crotchet-crotchet)
 MUSIC: the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original
+NEEDS: tempo
 
 ### 6. The costume and the setting (60 s) · `costume`
 NARRATION: Performed in grand ceremonial halls, the dance was a vehicle for displaying 'robes de parade.' Gentlemen danced in capes and with swords, sometimes rounding their arms under their capes to mimic a peacock's tail.
@@ -92,11 +93,11 @@ NARRATION: Sources: 9 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the gliding step and heel rise. · 13 min
+## Chapter 1 · First steps — the first steps of Pavane · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the gliding step and heel rise..
-NARRATION: Level: The Noble Walk. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Pavane.
+NARRATION: Level: beginner. Difficulty of the dance overall: beginner.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -112,14 +113,14 @@ NARRATION: Count: left up down / right up down. The meter is 2/2 or 4/4.
 NARRATION: Rhythm pattern: 1/2 - 1/4 - 1/4 (minim-crotchet-crotchet).
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 49 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Reverence: A formal bow or curtsy to the partner and the authorities.
 NARRATION: Step 2: Simple Left: Step forward with the left foot, bring the right foot beside it, and rise slightly on the heels.
 NARRATION: Footwork from the sources: Gliding steps (pas glissés) performed 'terre à terre' (close to the ground). Each step is followed by a gentle rise and fall of the heels on the final beat of the measure.
-NARRATION: Drill: Practice walking forward, bringing feet together on count 2.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -128,7 +129,6 @@ COUNTS: left up down / right up down · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Simple Right: Step forward with the right foot, bring the left foot beside it, and rise slightly on the heels.
 NARRATION: Step 4: Double Left: Three steps forward (Left, Right, Left) followed by a rise and fall on the heels.
-NARRATION: Drill: Add the heel rise and fall on the final beat of the bar.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: left up down / right up down · repetitions: 3
@@ -137,7 +137,6 @@ COUNTS: left up down / right up down · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Maintain a steady head height while rising on the toes.
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -146,30 +145,28 @@ MUSIC: lesson_slow then lesson_full
 NARRATION: Avoid high steps or bouncy movements; do not rush the tempo; avoid looking at the feet.
 NARRATION: Teachers of this dance warn against: putting your weight on the right foot too early
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the 'simple' and 'double' steps with the feet while seated, focusing on the rhythmic heel rise and the elegant arm gestures. · For children: The 'Peacock Game': Children wear 'tails' (scarves) and must dance with enough gravity to keep the tail flat on the floor.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the 'simple' and 'double' steps with the feet while seated, focusing on the rhythmic heel rise and the elegant arm gestures. · For children: The 'Peacock Game': Children wear 'tails' (scarves) and must dance with enough gravity to keep the tail flat on the floor. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: left up down / right up down.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 70 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the gliding step and heel rise..
+NARRATION: You can now: the first steps of Pavane.
 NARRATION: The Pavane was used to open grand feasts and weddings, serving as a formal entrance for kings, princes, and brides.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Execute the standard Pavane sequence. · 13 min
+## Chapter 2 · Building the dance — the building the dance of Pavane · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Execute the standard Pavane sequence..
-NARRATION: Level: The Simple and Double. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Pavane.
+NARRATION: Level: intermediate. Difficulty of the dance overall: beginner.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -185,12 +182,12 @@ NARRATION: Count: left up down / right up down. The meter is 2/2 or 4/4.
 NARRATION: Rhythm pattern: 1/2 - 1/4 - 1/4 (minim-crotchet-crotchet).
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 49 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Conversion: The gentleman leads the lady in a 180-degree turn to change direction.
-NARRATION: Drill: Two simples (Left, then Right) followed by a double.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -199,7 +196,6 @@ COUNTS: left up down / right up down · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Se pavaner: Strutting like a peacock with affected gravity and slow, deliberate steps.
 NARRATION: Conversion: A 180-degree turn where the gentleman dances backward in a circle while leading the lady forward.
-NARRATION: Drill: Practice the sequence moving backward (démarche).
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -209,7 +205,6 @@ COUNTS: left up down / right up down · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Coordinate the steps with a partner holding hands.
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -218,30 +213,28 @@ MUSIC: lesson_slow then lesson_full
 NARRATION: Avoid high steps or bouncy movements; do not rush the tempo; avoid looking at the feet.
 NARRATION: Teachers of this dance warn against: putting your weight on the right foot too early
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the 'simple' and 'double' steps with the feet while seated, focusing on the rhythmic heel rise and the elegant arm gestures. · For children: The 'Peacock Game': Children wear 'tails' (scarves) and must dance with enough gravity to keep the tail flat on the floor.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the 'simple' and 'double' steps with the feet while seated, focusing on the rhythmic heel rise and the elegant arm gestures. · For children: The 'Peacock Game': Children wear 'tails' (scarves) and must dance with enough gravity to keep the tail flat on the floor. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: left up down / right up down.
 NARRATION: Full tempo, the whole sequence, twice. Formation: A processional 'cortège' of couples circling the room or moving in 'marches and démarches' (advancing and retreating).
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 70 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Execute the standard Pavane sequence..
+NARRATION: You can now: the building the dance of Pavane.
 NARRATION: Joan Ambrosio Dalza published the first known pavanes in 1508.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Perform a full circuit with courtly etiquette. · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Pavane · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Perform a full circuit with courtly etiquette..
-NARRATION: Level: The Grand Procession. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Pavane.
+NARRATION: Level: advanced. Difficulty of the dance overall: beginner.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -257,13 +250,13 @@ NARRATION: Count: left up down / right up down. The meter is 2/2 or 4/4.
 NARRATION: Rhythm pattern: 1/2 - 1/4 - 1/4 (minim-crotchet-crotchet).
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 49 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Double Left: Three steps forward (Left, Right, Left) followed by a rise and fall on the heels.
 NARRATION: Step 2: Conversion: The gentleman leads the lady in a 180-degree turn to change direction.
-NARRATION: Drill: Perform the opening Reverence.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -272,7 +265,6 @@ COUNTS: left up down / right up down · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Se pavaner: Strutting like a peacock with affected gravity and slow, deliberate steps.
 NARRATION: Conversion: A 180-degree turn where the gentleman dances backward in a circle while leading the lady forward.
-NARRATION: Drill: Execute a 'Conversion' turn to change direction.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -282,7 +274,6 @@ COUNTS: left up down / right up down · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Walk with 'gravity,' keeping eyes at a modest level.
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -291,19 +282,17 @@ MUSIC: lesson_slow then lesson_full
 NARRATION: Avoid high steps or bouncy movements; do not rush the tempo; avoid looking at the feet.
 NARRATION: Teachers of this dance warn against: putting your weight on the right foot too early
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the 'simple' and 'double' steps with the feet while seated, focusing on the rhythmic heel rise and the elegant arm gestures. · For children: The 'Peacock Game': Children wear 'tails' (scarves) and must dance with enough gravity to keep the tail flat on the floor.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the 'simple' and 'double' steps with the feet while seated, focusing on the rhythmic heel rise and the elegant arm gestures. · For children: The 'Peacock Game': Children wear 'tails' (scarves) and must dance with enough gravity to keep the tail flat on the floor. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: left up down / right up down.
 NARRATION: Full tempo, the whole sequence, twice. Formation: A processional 'cortège' of couples circling the room or moving in 'marches and démarches' (advancing and retreating).
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 70 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Perform a full circuit with courtly etiquette..
+NARRATION: You can now: the dancing it fully of Pavane.
 NARRATION: The Pavane evolved from the 15th-century basse danse.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts
@@ -312,9 +301,9 @@ MUSIC: theme (10 s)
 
 ## Music brief (original, copyright-free)
 
-Original instrumental composition in the musical world of Pavane (Italy). Meter 2/2 or 4/4. Tempo about 70 bpm. Rhythm pattern: 1/2 - 1/4 - 1/4 (minim-crotchet-crotchet). Instruments: Hautbois, Sackbut, Lute, Tabor, Violin, Spinet. Vocal style: Homophonic or four-part choral (e.g., 'Belle qui tiens ma vie'). Mood: stately, grave, ceremonial, dignified, archaic. It should sound like this: A slow, steady duple pulse often marked by a dry drum beat. The melody is typically noble and lacks florid passages, supported by homophonic or simple contrapuntal textures. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
+Original instrumental composition in the musical world of Pavane (Italy). Meter 2/2 or 4/4. Rhythm pattern: 1/2 - 1/4 - 1/4 (minim-crotchet-crotchet). Instruments: Hautbois, Sackbut, Lute, Tabor, Violin, Spinet. Vocal style: Homophonic or four-part choral (e.g., 'Belle qui tiens ma vie'). Mood: stately, grave, ceremonial, dignified, archaic. It should sound like this: A slow, steady duple pulse often marked by a dry drum beat. The melody is typically noble and lacks florid passages, supported by homophonic or simple contrapuntal textures. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
 
-Tracks: theme (cold open and closing, 30 s); underscore (narration bed, low dynamics, 180 s); lesson_slow (chapters: step practice, 240 s, 49 bpm); lesson_full (chapters: dance it to the music, 240 s, 70 bpm)
+Tracks: theme (cold open and closing, 30 s); underscore (narration bed, low dynamics, 180 s); lesson_slow (chapters: step practice, 240 s); lesson_full (chapters: dance it to the music, 240 s)
 
 Listen before composing (never copy): Belle qui tiens ma vie — Anonymous (from Arbeau's Orchésographie); Pavane pour une infante défunte — Maurice Ravel; Orchesographie, 1589 (Florilegio Ensemble feat. director: Marcello Serafini) — Thoinot Arbeau (2004)
 

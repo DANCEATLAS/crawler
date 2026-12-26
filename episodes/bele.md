@@ -95,11 +95,11 @@ NARRATION: Sources: 3 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the Ti-Bwa rhythm · 13 min
+## Chapter 1 · First steps — the first steps of Bèlè · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the Ti-Bwa rhythm.
-NARRATION: Level: 1. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Bèlè.
+NARRATION: Level: beginner. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -123,7 +123,6 @@ NEEDS: tempo
 NARRATION: Step 1: Grand entrance: The Cavalier and Dam enter the space with ceremonious bows to the musicians and audience.
 NARRATION: Step 2: Cavalier's Solo: The male dancer performs vigorous, rhythmic steps to demonstrate strength and prowess.
 NARRATION: Footwork from the sources: A mix of graceful gliding steps (influenced by French court dance) and grounded, rhythmic African-style stepping.
-NARRATION: Drill: Clapping the basic 4/4 syncopated pattern
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -132,7 +131,6 @@ COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Dam's Response: The female dancer reacts with graceful, gliding steps and sweeping skirt movements.
 NARRATION: Step 4: Dialogue: The couple dances toward and away from each other, mimicking a courtship ritual.
-NARRATION: Drill: Walking in time with the 'ti-bwa' pulse
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
@@ -141,7 +139,6 @@ COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Basic 'Dam' gliding step
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -150,9 +147,7 @@ MUSIC: lesson_slow then lesson_full
 NARRATION: Avoid stiff movements; the dance requires a 'dialogue' with the drum, not just following a fixed count.
 NARRATION: Teachers of this dance warn against: keeping knees straight limits hip movement
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the 'lavwa' call-and-response and use hand percussion (maracas) while seated; upper body swaying to the ti-bwa rhythm. · For children: A 'follow the leader' game where children mimic the Cavalier's prowess and the Dam's grace in a circle.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the 'lavwa' call-and-response and use hand percussion (maracas) while seated; upper body swaying to the ti-bwa rhythm. · For children: A 'follow the leader' game where children mimic the Cavalier's prowess and the Dam's grace in a circle. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4-5-6-7-8.
@@ -162,18 +157,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the Ti-Bwa rhythm.
+NARRATION: You can now: the first steps of Bèlè.
 NARRATION: Bèlè is performed for diverse life events, including holidays (Easter, Christmas), Independence Day, and funerals.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — The Courtship Dialogue · 13 min
+## Chapter 2 · Building the dance — the building the dance of Bèlè · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: The Courtship Dialogue.
-NARRATION: Level: 2. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Bèlè.
+NARRATION: Level: intermediate. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -195,7 +190,6 @@ NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: The Wildest Part: A high-tempo finale where both dancers perform intense, synchronized rhythmic movements.
-NARRATION: Drill: Practicing the ceremonious bow
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -204,7 +198,6 @@ COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Cavalier's Prowess: A solo display of strength and rhythmic complexity by the male dancer.
 NARRATION: The Dialogue: A back-and-forth sequence where dancers mimic mating and courtship.
-NARRATION: Drill: The 'call and response' movement between partners
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -214,7 +207,6 @@ COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Coordinating skirt movements with footwork
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -223,9 +215,7 @@ MUSIC: lesson_slow then lesson_full
 NARRATION: Avoid stiff movements; the dance requires a 'dialogue' with the drum, not just following a fixed count.
 NARRATION: Teachers of this dance warn against: keeping knees straight limits hip movement
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the 'lavwa' call-and-response and use hand percussion (maracas) while seated; upper body swaying to the ti-bwa rhythm. · For children: A 'follow the leader' game where children mimic the Cavalier's prowess and the Dam's grace in a circle.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the 'lavwa' call-and-response and use hand percussion (maracas) while seated; upper body swaying to the ti-bwa rhythm. · For children: A 'follow the leader' game where children mimic the Cavalier's prowess and the Dam's grace in a circle. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4-5-6-7-8.
@@ -235,18 +225,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: The Courtship Dialogue.
+NARRATION: You can now: the building the dance of Bèlè.
 NARRATION: The sources name Dartagnan Laport and Sully Cally as the most recognized master makers of the bèlè drum.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — The High-Intensity Finale · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Bèlè · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: The High-Intensity Finale.
-NARRATION: Level: 3. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Bèlè.
+NARRATION: Level: advanced. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -269,7 +259,6 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Dialogue: The couple dances toward and away from each other, mimicking a courtship ritual.
 NARRATION: Step 2: The Wildest Part: A high-tempo finale where both dancers perform intense, synchronized rhythmic movements.
-NARRATION: Drill: Increasing tempo while maintaining grounded steps
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -278,7 +267,6 @@ COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Cavalier's Prowess: A solo display of strength and rhythmic complexity by the male dancer.
 NARRATION: The Dialogue: A back-and-forth sequence where dancers mimic mating and courtship.
-NARRATION: Drill: Responding to the drum's improvisational highlights
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -288,7 +276,6 @@ COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: The 'wild' synchronized finish
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -297,9 +284,7 @@ MUSIC: lesson_slow then lesson_full
 NARRATION: Avoid stiff movements; the dance requires a 'dialogue' with the drum, not just following a fixed count.
 NARRATION: Teachers of this dance warn against: keeping knees straight limits hip movement
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the 'lavwa' call-and-response and use hand percussion (maracas) while seated; upper body swaying to the ti-bwa rhythm. · For children: A 'follow the leader' game where children mimic the Cavalier's prowess and the Dam's grace in a circle.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the 'lavwa' call-and-response and use hand percussion (maracas) while seated; upper body swaying to the ti-bwa rhythm. · For children: A 'follow the leader' game where children mimic the Cavalier's prowess and the Dam's grace in a circle. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4-5-6-7-8.
@@ -309,7 +294,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: The High-Intensity Finale.
+NARRATION: You can now: the dancing it fully of Bèlè.
 NARRATION: Bèlè is the ancestor of several Martiniquan styles, including 'chouval bwa' and 'biguine', and has significantly influenced the development of modern 'zouk'.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

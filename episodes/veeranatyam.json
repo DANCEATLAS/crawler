@@ -2,7 +2,7 @@
  "slug": "veeranatyam",
  "name": "Veeranatyam",
  "pack_version": "e2",
- "built_at": "2026-12-26T03:48:19Z",
+ "built_at": "2026-12-26T07:57:21Z",
  "researched_at": "2026-11-22T19:06:51Z",
  "qc_score": 10.0,
  "status": "withheld-chapters",
@@ -123,7 +123,6 @@
      "The primary instrument is the 'Veeranam,' a traditional war-drum that provides a loud, driving rhythmic foundation.",
      "Other percussion instruments accompany the Veeranam to create a high-tempo environment.",
      "Listen for the Veeranam (war-drum), Percussion instruments, Bells (attached to the pole).",
-     "The tempo sits around 140 beats a minute.",
      "The sound is dominated by the thunderous, resonant boom of the Veeranam war-drum. It is a dense percussive landscape punctuated by the rhythmic clanging of bells from the sacred pole and the vocal intensity of the Khadgalu sword recitals."
     ],
     "on_screen": [
@@ -133,6 +132,7 @@
     ],
     "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
     "needs": [
+     "tempo",
      "meter"
     ]
    },
@@ -217,7 +217,7 @@
   "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
   "rights_status": "not_assessed",
   "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
-  "tempo_bpm": 140,
+  "tempo_bpm": null,
   "meter": null,
   "rhythm_pattern": "Relentless, driving war-drum patterns",
   "instruments": [
@@ -235,7 +235,7 @@
   ],
   "sound_description": "The sound is dominated by the thunderous, resonant boom of the Veeranam war-drum. It is a dense percussive landscape punctuated by the rhythmic clanging of bells from the sacred pole and the vocal intensity of the Khadgalu sword recitals.",
   "listen_before_composing": [],
-  "prompt": "Original instrumental composition in the musical world of Veeranatyam (India). Tempo about 140 bpm. Rhythm pattern: Relentless, driving war-drum patterns. Instruments: Veeranam (war-drum), Percussion instruments, Bells (attached to the pole). Vocal style: Khadgalu recital (spoken or chanted invocations). Form: Escalating intensity following the three stages of the ritual. Mood: fierce, devotional, martial, intense. It should sound like this: The sound is dominated by the thunderous, resonant boom of the Veeranam war-drum. It is a dense percussive landscape punctuated by the rhythmic clanging of bells from the sacred pole and the vocal intensity of the Khadgalu sword recitals. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "prompt": "Original instrumental composition in the musical world of Veeranatyam (India). Rhythm pattern: Relentless, driving war-drum patterns. Instruments: Veeranam (war-drum), Percussion instruments, Bells (attached to the pole). Vocal style: Khadgalu recital (spoken or chanted invocations). Form: Escalating intensity following the three stages of the ritual. Mood: fierce, devotional, martial, intense. It should sound like this: The sound is dominated by the thunderous, resonant boom of the Veeranam war-drum. It is a dense percussive landscape punctuated by the rhythmic clanging of bells from the sacred pole and the vocal intensity of the Khadgalu sword recitals. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
   "tracks": [
    {
     "id": "theme",
@@ -251,13 +251,13 @@
     "id": "lesson_slow",
     "use": "chapters: step practice",
     "length_s": 240,
-    "tempo_bpm": 98
+    "tempo_bpm": null
    },
    {
     "id": "lesson_full",
     "use": "chapters: dance it to the music",
     "length_s": 240,
-    "tempo_bpm": 140
+    "tempo_bpm": null
    }
   ],
   "rules": [
@@ -320,6 +320,7 @@
  },
  "teaching_formula": null,
  "gaps": [
+  "tempo (bpm)",
   "meter",
   "a verified recording to listen to",
   "licensed images (3 needed)",
@@ -333,6 +334,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "bb8afa7c8ec4e7d694b94200799ff7675cbc624c82703b6c1e0f583ac3a38fcd",
+ "input_fingerprint": "8c384c6e5c9d6582f60060497ec97490a3e9dfe389dbec3d31c3c5e875c732c9",
  "hero_checked": "pass"
 }

@@ -93,11 +93,11 @@ NARRATION: Sources: 5 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master handclapping rhythm and initial entrance curtseys/kneels · 13 min
+## Chapter 1 · First steps — the first steps of Tamborito · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master handclapping rhythm and initial entrance curtseys/kneels.
-NARRATION: Level: Beginner. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Tamborito.
+NARRATION: Level: beginner. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -121,7 +121,6 @@ NEEDS: tempo
 NARRATION: Step 1: Listen for the repicador drum to sound three knocks to enter the circle
 NARRATION: Step 2: Woman performs three curtseys (quiebres) ending in a torso twirl
 NARRATION: Footwork from the sources: Shuffling steps across the floor inside the performance circle.
-NARRATION: Drill: Practice clapping twice per measure in cadence with a 2/4 drum beat.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -130,7 +129,6 @@ COUNTS: 1-2-3-4 · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Man performs three kneels (golpes magistrales) facing his partner
 NARRATION: Step 4: Execute continuous shuffling steps in a circular courtship path
-NARRATION: Drill: Perform three crisp curtseys (quiebres) ending in a tight spin.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4 · repetitions: 3
@@ -139,7 +137,6 @@ COUNTS: 1-2-3-4 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Perform three controlled single-knee drops (golpes magistrales).
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -147,9 +144,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid overt physical contact during courtship maneuvering; maintain traditional posture and alignment with the drum signals.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform double handclaps to the measure while seated; execute small upper-body twists and graceful arm/skirt sweeps without kneeling. · For children: Circle Game: Children form a ring, clapping twice per measure, while one couple enters when the 'drummer' signals 3 claps.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform double handclaps to the measure while seated; execute small upper-body twists and graceful arm/skirt sweeps without kneeling. · For children: Circle Game: Children form a ring, clapping twice per measure, while one couple enters when the 'drummer' signals 3 claps. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4.
@@ -159,18 +154,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master handclapping rhythm and initial entrance curtseys/kneels.
+NARRATION: You can now: the first steps of Tamborito.
 NARRATION: As the national song and dance of Panama, the tamborito represents both historical cultural synthesis and contemporary national identity.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Coordinate shuffling steps with traditional arm/skirt styling · 13 min
+## Chapter 2 · Building the dance — the building the dance of Tamborito · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Coordinate shuffling steps with traditional arm/skirt styling.
-NARRATION: Level: Intermediate. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Tamborito.
+NARRATION: Level: intermediate. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -192,7 +187,6 @@ NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Woman holds and maneuvers pollera skirt ruffles; man holds arms in protective positions
-NARRATION: Drill: Practice steady foot shuffling while keeping torso upright.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -201,7 +195,6 @@ COUNTS: 1-2-3-4 · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: quiebres: Three curtseys performed by the female dancer upon hearing three drum knocks, ending in a body twirl.
 NARRATION: golpes magistrales: Three kneeling gestures performed by the male dancer in response to initial drum knocks.
-NARRATION: Drill: Skirt manipulation drill: sweeping pollera ruffles rhythmically while moving.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -211,7 +204,6 @@ COUNTS: 1-2-3-4 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Partner spatial awareness: maintaining framing distance while maneuvering.
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -219,9 +211,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid overt physical contact during courtship maneuvering; maintain traditional posture and alignment with the drum signals.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform double handclaps to the measure while seated; execute small upper-body twists and graceful arm/skirt sweeps without kneeling. · For children: Circle Game: Children form a ring, clapping twice per measure, while one couple enters when the 'drummer' signals 3 claps.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform double handclaps to the measure while seated; execute small upper-body twists and graceful arm/skirt sweeps without kneeling. · For children: Circle Game: Children form a ring, clapping twice per measure, while one couple enters when the 'drummer' signals 3 claps. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4.
@@ -231,18 +221,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Coordinate shuffling steps with traditional arm/skirt styling.
+NARRATION: You can now: the building the dance of Tamborito.
 NARRATION: Juan Pastor Paredes (wrote lyrics for 'El tambor de la alegría' in 1918), Carmen Lagnon (composed music for 'El tambor de la alegría'), Samy and Sandra Sandoval (contemporary Panamanian musical artists).
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Full circle performance responding directly to live drum signals · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Tamborito · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Full circle performance responding directly to live drum signals.
-NARRATION: Level: Advanced. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Tamborito.
+NARRATION: Level: advanced. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -265,7 +255,6 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Execute continuous shuffling steps in a circular courtship path
 NARRATION: Step 2: Woman holds and maneuvers pollera skirt ruffles; man holds arms in protective positions
-NARRATION: Drill: React to repicador three-knock cues for immediate entrance and exit signals.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -274,7 +263,6 @@ COUNTS: 1-2-3-4 · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: quiebres: Three curtseys performed by the female dancer upon hearing three drum knocks, ending in a body twirl.
 NARRATION: golpes magistrales: Three kneeling gestures performed by the male dancer in response to initial drum knocks.
-NARRATION: Drill: Improvise spatial courtship path within a compact crowd circle.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -291,9 +279,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid overt physical contact during courtship maneuvering; maintain traditional posture and alignment with the drum signals.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform double handclaps to the measure while seated; execute small upper-body twists and graceful arm/skirt sweeps without kneeling. · For children: Circle Game: Children form a ring, clapping twice per measure, while one couple enters when the 'drummer' signals 3 claps.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform double handclaps to the measure while seated; execute small upper-body twists and graceful arm/skirt sweeps without kneeling. · For children: Circle Game: Children form a ring, clapping twice per measure, while one couple enters when the 'drummer' signals 3 claps. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4.
@@ -303,7 +289,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Full circle performance responding directly to live drum signals.
+NARRATION: You can now: the dancing it fully of Tamborito.
 NARRATION: Derived from colonial mestizo and Afro-diasporic drum dances (such as Congos), incorporating West African polyrhythmic percussion and call-and-response structures alongside Spanish copla poetry and courtly/folk courtship postures.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

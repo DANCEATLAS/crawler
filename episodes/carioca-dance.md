@@ -87,11 +87,11 @@ NARRATION: Sources: 6 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master partner alignment and forehead touch · 13 min
+## Chapter 1 · First steps — the first steps of Carioca (dance) · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master partner alignment and forehead touch.
-NARRATION: Level: Beginner. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Carioca (dance).
+NARRATION: Level: beginner. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -115,7 +115,6 @@ NEEDS: tempo
 NARRATION: Step 1: Position partners face-to-face in close posture
 NARRATION: Step 2: Lean forward gently until foreheads are touching
 NARRATION: Footwork from the sources: A combination of samba foot pulses, maxixe gliding steps, and foxtrot walks.
-NARRATION: Drill: Practice standing partner balance with foreheads connected
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -124,7 +123,6 @@ COUNTS: a-1-a-2 / n-1-n-2 · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Execute syncopated side-to-side steps merging samba bounce and foxtrot gliding
 NARRATION: Step 4: Maintain continuous forehead contact during turns and directional changes
-NARRATION: Drill: Basic side-to-side syncopated step drills maintaining contact
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: a-1-a-2 / n-1-n-2 · repetitions: 3
@@ -140,9 +138,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid losing partner spatial awareness or breaking forehead contact during step turns.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform upper-body frame adjustments and rhythm side taps from a seated position, mimicking partner mirroring without forehead contact. · For children: The Forehead Balance Game: Partners hold a soft foam ball or paper between foreheads while taking syncopated steps without dropping it.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform upper-body frame adjustments and rhythm side taps from a seated position, mimicking partner mirroring without forehead contact. · For children: The Forehead Balance Game: Partners hold a soft foam ball or paper between foreheads while taking syncopated steps without dropping it. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: a-1-a-2 / n-1-n-2.
@@ -152,18 +148,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master partner alignment and forehead touch.
+NARRATION: You can now: the first steps of Carioca (dance).
 NARRATION: Created as a cinematic spectacle, RKO attempted to promote the dance as a mainstream ballroom craze.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Integrate samba-foxtrot hybrid footwork · 13 min
+## Chapter 2 · Building the dance — the building the dance of Carioca (dance) · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Integrate samba-foxtrot hybrid footwork.
-NARRATION: Level: Intermediate. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Carioca (dance).
+NARRATION: Level: intermediate. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -186,7 +182,6 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Position partners face-to-face in close posture
 NARRATION: Step 2: Lean forward gently until foreheads are touching
-NARRATION: Drill: Practice walking turns while keeping foreheads pressed
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -196,7 +191,6 @@ COUNTS: a-1-a-2 / n-1-n-2 · repetitions: 3
 NARRATION: Step 3: Execute syncopated side-to-side steps merging samba bounce and foxtrot gliding
 NARRATION: Step 4: Maintain continuous forehead contact during turns and directional changes
 NARRATION: Forehead Contact Walk: Partners step in syncopated rhythm across the floor while keeping foreheads pressed together.
-NARRATION: Drill: Combine rumba hip movement with upper-body stability
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -213,9 +207,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid losing partner spatial awareness or breaking forehead contact during step turns.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform upper-body frame adjustments and rhythm side taps from a seated position, mimicking partner mirroring without forehead contact. · For children: The Forehead Balance Game: Partners hold a soft foam ball or paper between foreheads while taking syncopated steps without dropping it.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform upper-body frame adjustments and rhythm side taps from a seated position, mimicking partner mirroring without forehead contact. · For children: The Forehead Balance Game: Partners hold a soft foam ball or paper between foreheads while taking syncopated steps without dropping it. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: a-1-a-2 / n-1-n-2.
@@ -225,7 +217,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Integrate samba-foxtrot hybrid footwork.
+NARRATION: You can now: the building the dance of Carioca (dance).
 NARRATION: Choreographer Dave Gould, assistant Hermes Pan, composer Vincent Youmans, lyricists Edward Eliscu and Gus Kahn, and legendary lead dancers Fred Astaire and Ginger Rogers.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
@@ -282,9 +274,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid losing partner spatial awareness or breaking forehead contact during step turns.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform upper-body frame adjustments and rhythm side taps from a seated position, mimicking partner mirroring without forehead contact. · For children: The Forehead Balance Game: Partners hold a soft foam ball or paper between foreheads while taking syncopated steps without dropping it.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform upper-body frame adjustments and rhythm side taps from a seated position, mimicking partner mirroring without forehead contact. · For children: The Forehead Balance Game: Partners hold a soft foam ball or paper between foreheads while taking syncopated steps without dropping it. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: a-1-a-2 / n-1-n-2.

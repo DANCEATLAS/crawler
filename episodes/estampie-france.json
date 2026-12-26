@@ -2,7 +2,7 @@
  "slug": "estampie-france",
  "name": "Estampie",
  "pack_version": "e2",
- "built_at": "2026-12-26T03:48:17Z",
+ "built_at": "2026-12-26T07:57:19Z",
  "researched_at": "2026-12-18T17:18:42Z",
  "qc_score": 9.1,
  "status": "draft",
@@ -126,7 +126,7 @@
      "The music consists of repeated sections called puncta (usually 4 to 7) with open (apertum) and closed (clausum) endings.",
      "The vielle was considered the supreme instrument for the estampie, though it was also performed on the organ, flutes, and cittern.",
      "Listen for the Vielle, Organ, Flute, Cittern.",
-     "The pulse is 3/4 or 6/8 at about 120 beats a minute.",
+     "The pulse is 3/4 or 6/8.",
      "A monophonic or two-voice melody characterized by repeated sections. Each section (punctum) ends twice: first with an unresolved 'open' cadence and then with a 'closed' resolution. The sound is often dominated by the bowed strings of the vielle or the sharp tones of a medieval organ."
     ],
     "on_screen": [
@@ -134,7 +134,10 @@
      "Listen later: Istampitta: Musiques de fête à la cour des Visconti — Alla Francesca",
      "Waveform or rhythm-pattern graphic: Succession of repeated notes with varying puncta lengths"
     ],
-    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original"
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "tempo"
+    ]
    },
    {
     "code": "costume",
@@ -219,16 +222,16 @@
   {
    "chapter": 1,
    "title": "First steps",
-   "goal": "Master the Punctum Rhythm",
-   "level": "Beginner",
+   "goal": "the first steps of Estampie",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 1 — First steps. Today: Master the Punctum Rhythm.",
-      "Level: Beginner. Difficulty of the dance overall: intermediate."
+      "Chapter 1 — First steps. Today: the first steps of Estampie.",
+      "Level: beginner. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -258,9 +261,12 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 84 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
@@ -269,8 +275,7 @@
      "narration": [
       "Step 1: Maintain a courtly, upright posture",
       "Step 2: Execute rhythmic stamping (stampen) in time with the triple meter",
-      "Footwork from the sources: Involves stamping (stampen) and potentially one foot remaining stationary (stantipes).",
-      "Drill: Step in a steady triple meter (1-2-3)"
+      "Footwork from the sources: Involves stamping (stampen) and potentially one foot remaining stationary (stantipes)."
      ],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); three repetitions",
@@ -286,8 +291,7 @@
      "duration_s": 150,
      "narration": [
       "Step 3: Alternate between moving and stationary (stantipes) footwork",
-      "Step 4: Repeat movements for each punctum, following the open/closed melodic cues",
-      "Drill: Identify the 'open' vs 'closed' musical endings by ear"
+      "Step 4: Repeat movements for each punctum, following the open/closed melodic cues"
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo"
@@ -303,8 +307,7 @@
      "narration": [
       "Step A, then Step B, without stopping. Slow first.",
       "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: Practice a simple stamp on the first beat of every bar"
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
      ],
      "on_screen": [
       "Split screen: front view / back view",
@@ -320,14 +323,10 @@
       "Avoid overly modern or fluid movements; the dance should feel rhythmic and structured by the puncta."
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Focus on rhythmic hand-clapping or foot-tapping to the triple meter while seated. · For children: A 'Musical Statues' variant where children must freeze on the 'clos' ending and hop on the 'ouvert' ending."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Focus on rhythmic hand-clapping or foot-tapping to the triple meter while seated.",
-      "For children: A 'Musical Statues' variant where children must freeze on the 'clos' ending and hop on the 'ouvert' ending."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -340,7 +339,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 120 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -349,7 +348,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Master the Punctum Rhythm.",
+      "You can now: the first steps of Estampie.",
       "The dance was associated with courtly courtesy and propriety.",
       "Next: Chapter 2."
      ],
@@ -364,16 +363,16 @@
   {
    "chapter": 2,
    "title": "Building the dance",
-   "goal": "The Stantipes Balance",
-   "level": "Intermediate",
+   "goal": "the building the dance of Estampie",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 2 — Building the dance. Today: The Stantipes Balance.",
-      "Level: Intermediate. Difficulty of the dance overall: intermediate."
+      "Chapter 2 — Building the dance. Today: the building the dance of Estampie.",
+      "Level: intermediate. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -403,17 +402,19 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 84 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
      "narration": [
-      "Step 1: Incorporate small leaps as suggested by period miniatures",
-      "Drill: Practice moving one foot while keeping the other stationary"
+      "Step 1: Incorporate small leaps as suggested by period miniatures"
      ],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); three repetitions",
@@ -428,8 +429,7 @@
      "title": "Step B — the next layer",
      "duration_s": 150,
      "narration": [
-      "Stamping: Rhythmic striking of the floor, derived from the etymology 'stampen'.",
-      "Drill: Execute a small leap on the 'ouvert' ending to signal a repeat"
+      "Stamping: Rhythmic striking of the floor, derived from the etymology 'stampen'."
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo",
@@ -446,8 +446,7 @@
      "narration": [
       "Step A, then Step B, without stopping. Slow first.",
       "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: Coordinate steps with the irregular phrase lengths of a 13th-century punctum"
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
      ],
      "on_screen": [
       "Split screen: front view / back view",
@@ -463,14 +462,10 @@
       "Avoid overly modern or fluid movements; the dance should feel rhythmic and structured by the puncta."
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Focus on rhythmic hand-clapping or foot-tapping to the triple meter while seated. · For children: A 'Musical Statues' variant where children must freeze on the 'clos' ending and hop on the 'ouvert' ending."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Focus on rhythmic hand-clapping or foot-tapping to the triple meter while seated.",
-      "For children: A 'Musical Statues' variant where children must freeze on the 'clos' ending and hop on the 'ouvert' ending."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -483,7 +478,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 120 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -492,7 +487,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: The Stantipes Balance.",
+      "You can now: the building the dance of Estampie.",
       "Raimbaut de Vaqueiras is the most prominent figure associated with the early vocal form.",
       "Next: Chapter 3."
      ],
@@ -546,9 +541,12 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 84 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
@@ -604,14 +602,10 @@
       "Avoid overly modern or fluid movements; the dance should feel rhythmic and structured by the puncta."
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Focus on rhythmic hand-clapping or foot-tapping to the triple meter while seated. · For children: A 'Musical Statues' variant where children must freeze on the 'clos' ending and hop on the 'ouvert' ending."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Focus on rhythmic hand-clapping or foot-tapping to the triple meter while seated.",
-      "For children: A 'Musical Statues' variant where children must freeze on the 'clos' ending and hop on the 'ouvert' ending."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -624,7 +618,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 120 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -650,7 +644,7 @@
   "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
   "rights_status": "not_assessed",
   "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
-  "tempo_bpm": 120,
+  "tempo_bpm": null,
   "meter": "3/4 or 6/8",
   "rhythm_pattern": "Succession of repeated notes with varying puncta lengths",
   "instruments": [
@@ -671,7 +665,7 @@
   "listen_before_composing": [
    "Istampitta: Musiques de fête à la cour des Visconti — Alla Francesca"
   ],
-  "prompt": "Original instrumental composition in the musical world of Estampie (France). Meter 3/4 or 6/8. Tempo about 120 bpm. Rhythm pattern: Succession of repeated notes with varying puncta lengths. Instruments: Vielle, Organ, Flute, Cittern. Vocal style: Monophonic or polyphonic, sometimes with a refrain (in vocal versions). Form: Succession of repeated puncta with ouvert and clos endings (aa, bb, cc...). Mood: lively, virtuosic, courtly, complex. It should sound like this: A monophonic or two-voice melody characterized by repeated sections. Each section (punctum) ends twice: first with an unresolved 'open' cadence and then with a 'closed' resolution. The sound is often dominated by the bowed strings of the vielle or the sharp tones of a medieval organ. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "prompt": "Original instrumental composition in the musical world of Estampie (France). Meter 3/4 or 6/8. Rhythm pattern: Succession of repeated notes with varying puncta lengths. Instruments: Vielle, Organ, Flute, Cittern. Vocal style: Monophonic or polyphonic, sometimes with a refrain (in vocal versions). Form: Succession of repeated puncta with ouvert and clos endings (aa, bb, cc...). Mood: lively, virtuosic, courtly, complex. It should sound like this: A monophonic or two-voice melody characterized by repeated sections. Each section (punctum) ends twice: first with an unresolved 'open' cadence and then with a 'closed' resolution. The sound is often dominated by the bowed strings of the vielle or the sharp tones of a medieval organ. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
   "tracks": [
    {
     "id": "theme",
@@ -687,13 +681,13 @@
     "id": "lesson_slow",
     "use": "chapters: step practice",
     "length_s": 240,
-    "tempo_bpm": 84
+    "tempo_bpm": null
    },
    {
     "id": "lesson_full",
     "use": "chapters: dance it to the music",
     "length_s": 240,
-    "tempo_bpm": 120
+    "tempo_bpm": null
    }
   ],
   "rules": [
@@ -752,6 +746,7 @@
   "steps_as_taught": []
  },
  "gaps": [
+  "tempo (bpm)",
   "a verified recording to listen to",
   "the hero video's vision check",
   "licensed images (3 needed)",
@@ -768,6 +763,6 @@
  "claims_verified": 7,
  "claims": 7,
  "polished": false,
- "input_fingerprint": "f1da6dcc69b7bbd59a3231da9657e070f25ac8203798c599ec94a5da2fa6d680",
+ "input_fingerprint": "58b706de0f82a2de818c438ab1525911816bd0537f71e26dd610f9ecd6940086",
  "hero_checked": "fail"
 }

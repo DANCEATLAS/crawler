@@ -88,10 +88,10 @@ NARRATION: Sources: 2 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the flat-palm balance · 13 min
+## Chapter 1 · First steps — the first steps of Lilin dance · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the flat-palm balance.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Lilin dance.
 NARRATION: Level: beginner. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
@@ -116,7 +116,6 @@ NEEDS: tempo, meter
 NARRATION: Step 1: Balance a small plate in each palm with a lit candle
 NARRATION: Step 2: Maintain a horizontal plane for the plates at all times
 NARRATION: Footwork from the sources: Twisting and turning steps, often involving rushing across the floor in a controlled manner.
-NARRATION: Drill: Walking with flat palms facing the ceiling
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -125,7 +124,6 @@ COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Execute slow rotations of the wrists to keep plates steady during movement
 NARRATION: Step 4: Perform deep knee bends and torso twists while keeping the upper body stable
-NARRATION: Drill: Balancing an unlit candle on a plate while stationary
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
@@ -134,7 +132,6 @@ COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Slowly extending and retracting arms while keeping the plate level
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -142,9 +139,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Tilting the plates, which would cause the candle to fall or the wax to spill.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the arm and wrist rotations while seated, focusing on upper body flexibility and hand-eye coordination. · For children: The 'Lost Ring' game: children move through an 'obstacle yard' while balancing a beanbag on a plate.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the arm and wrist rotations while seated, focusing on upper body flexibility and hand-eye coordination. · For children: The 'Lost Ring' game: children move through an 'obstacle yard' while balancing a beanbag on a plate. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4-5-6-7-8.
@@ -154,17 +149,17 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the flat-palm balance.
+NARRATION: You can now: the first steps of Lilin dance.
 NARRATION: Originally a harvest ritual to thank God and the community's deity for prosperity, it now serves as entertainment.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Introduce rotation and levels · 13 min
+## Chapter 2 · Building the dance — the building the dance of Lilin dance · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Introduce rotation and levels.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Lilin dance.
 NARRATION: Level: intermediate. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
@@ -187,7 +182,6 @@ NEEDS: tempo, meter
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Move in a group formation, often rotating or circling
-NARRATION: Drill: Performing a 360-degree wrist rotation without tilting the plate
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -195,7 +189,6 @@ COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Plate Rotation: Rotating the plates on a horizontal plane using wrist and arm movements to keep the candle upright.
-NARRATION: Drill: Lowering the body into a squat while maintaining the horizontal plane
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -205,7 +198,6 @@ COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Walking in a circle while rotating the plates
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -213,9 +205,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Tilting the plates, which would cause the candle to fall or the wax to spill.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the arm and wrist rotations while seated, focusing on upper body flexibility and hand-eye coordination. · For children: The 'Lost Ring' game: children move through an 'obstacle yard' while balancing a beanbag on a plate.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the arm and wrist rotations while seated, focusing on upper body flexibility and hand-eye coordination. · For children: The 'Lost Ring' game: children move through an 'obstacle yard' while balancing a beanbag on a plate. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4-5-6-7-8.
@@ -225,16 +215,16 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Introduce rotation and levels.
+NARRATION: You can now: the building the dance of Lilin dance.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Performance with live flame · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Lilin dance · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Performance with live flame.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Lilin dance.
 NARRATION: Level: advanced. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
@@ -258,7 +248,6 @@ NEEDS: tempo, meter
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Perform deep knee bends and torso twists while keeping the upper body stable
 NARRATION: Step 2: Move in a group formation, often rotating or circling
-NARRATION: Drill: Coordinating movements with a partner in a mirrored pattern
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -266,7 +255,6 @@ COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Plate Rotation: Rotating the plates on a horizontal plane using wrist and arm movements to keep the candle upright.
-NARRATION: Drill: Executing rapid turns while keeping the candle flame steady
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -276,7 +264,6 @@ COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Full choreography with live candles and traditional music cues
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -284,9 +271,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Tilting the plates, which would cause the candle to fall or the wax to spill.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the arm and wrist rotations while seated, focusing on upper body flexibility and hand-eye coordination. · For children: The 'Lost Ring' game: children move through an 'obstacle yard' while balancing a beanbag on a plate.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the arm and wrist rotations while seated, focusing on upper body flexibility and hand-eye coordination. · For children: The 'Lost Ring' game: children move through an 'obstacle yard' while balancing a beanbag on a plate. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4-5-6-7-8.
@@ -296,7 +281,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Performance with live flame.
+NARRATION: You can now: the dancing it fully of Lilin dance.
 NARRATION: The dance is a traditional Minangkabau folk dance and shares technical similarities with the Tari Piring (Plate Dance) and the Pandanggo of the Philippines.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

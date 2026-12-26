@@ -94,11 +94,11 @@ NARRATION: Sources: 5 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the shoulder-lock and hand-hold · 13 min
+## Chapter 1 · First steps — the first steps of Chobi · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the shoulder-lock and hand-hold.
-NARRATION: Level: The Grip. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Chobi.
+NARRATION: Level: beginner. Difficulty of the dance overall: beginner.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -122,7 +122,6 @@ NEEDS: tempo
 NARRATION: Step 1: Join the line by locking shoulders or holding hands with neighbors
 NARRATION: Step 2: Follow the lead dancer at the right of the line
 NARRATION: Footwork from the sources: Rhythmic stepping and occasional stamps, synchronized across the entire line
-NARRATION: Drill: Practice standing in a line without breaking contact
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -131,7 +130,6 @@ COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Step in synchronization with the heavy beat of the tabl drum
 NARRATION: Step 4: Maintain the semi-circle formation while moving laterally
-NARRATION: Drill: Swaying in unison to the tabl beat
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
@@ -147,9 +145,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Breaking the line or losing the synchronized step, which disrupts the communal flow
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Participants sit in a circle, holding hands and performing the rhythmic foot taps and shoulder sways while seated. · For children: A 'follow the leader' game where children mimic the handkerchief signals of the head dancer.
 MUSIC: silence
-OPTIONS: Seated or supported option: Participants sit in a circle, holding hands and performing the rhythmic foot taps and shoulder sways while seated. · For children: A 'follow the leader' game where children mimic the handkerchief signals of the head dancer. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).
@@ -159,18 +155,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the shoulder-lock and hand-hold.
+NARRATION: You can now: the first steps of Chobi.
 NARRATION: The dance is a symbol of joy, unity, and Iraqi national identity.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Synchronize the basic lateral step · 13 min
+## Chapter 2 · Building the dance — the building the dance of Chobi · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Synchronize the basic lateral step.
-NARRATION: Level: The Pulse. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Chobi.
+NARRATION: Level: intermediate. Difficulty of the dance overall: beginner.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -192,7 +188,6 @@ NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Watch the leader's handkerchief for tempo changes
-NARRATION: Drill: Step-touch movements to a 4/4 count
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -200,7 +195,6 @@ COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Handkerchief Wave: The leader twirls a cloth to signal rhythm and energy levels
-NARRATION: Drill: Matching the footfalls to the mizmar's melody
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -217,9 +211,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Breaking the line or losing the synchronized step, which disrupts the communal flow
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Participants sit in a circle, holding hands and performing the rhythmic foot taps and shoulder sways while seated. · For children: A 'follow the leader' game where children mimic the handkerchief signals of the head dancer.
 MUSIC: silence
-OPTIONS: Seated or supported option: Participants sit in a circle, holding hands and performing the rhythmic foot taps and shoulder sways while seated. · For children: A 'follow the leader' game where children mimic the handkerchief signals of the head dancer. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).
@@ -229,18 +221,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Synchronize the basic lateral step.
+NARRATION: You can now: the building the dance of Chobi.
 NARRATION: While Chobi is a communal folk dance rather than a choreographed stage art, it is championed by Iraqi folk ensembles and popular singers who specialize in the 'Choubi' rhythm.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Understand the leader's signals · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Chobi · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Understand the leader's signals.
-NARRATION: Level: The Lead. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Chobi.
+NARRATION: Level: advanced. Difficulty of the dance overall: beginner.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -263,7 +255,6 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Maintain the semi-circle formation while moving laterally
 NARRATION: Step 2: Watch the leader's handkerchief for tempo changes
-NARRATION: Drill: Following a handkerchief cue for a tempo increase
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -271,7 +262,6 @@ COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Handkerchief Wave: The leader twirls a cloth to signal rhythm and energy levels
-NARRATION: Drill: Executing a group stamp on the downbeat
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -288,9 +278,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Breaking the line or losing the synchronized step, which disrupts the communal flow
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Participants sit in a circle, holding hands and performing the rhythmic foot taps and shoulder sways while seated. · For children: A 'follow the leader' game where children mimic the handkerchief signals of the head dancer.
 MUSIC: silence
-OPTIONS: Seated or supported option: Participants sit in a circle, holding hands and performing the rhythmic foot taps and shoulder sways while seated. · For children: A 'follow the leader' game where children mimic the handkerchief signals of the head dancer. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).
@@ -300,7 +288,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Understand the leader's signals.
+NARRATION: You can now: the dancing it fully of Chobi.
 NARRATION: Chobi belongs to the ancient family of Near Eastern line dances.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

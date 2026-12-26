@@ -2,7 +2,7 @@
  "slug": "waacking",
  "name": "Waacking",
  "pack_version": "e2",
- "built_at": "2026-12-26T03:48:19Z",
+ "built_at": "2026-12-26T07:57:21Z",
  "researched_at": "2026-11-07T16:11:11Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -126,7 +126,7 @@
      "Waacking was founded on 1970s disco and funk, specifically underground and imported disco records that were often sped up on club turntables to increase dance floor energy.",
      "Over subsequent decades, the dance adapted to 1980s post-disco, electro sounds, and modern music varieties, though disco remains its historical and primary sonic foundation.",
      "Listen for the Drum kit, Electric bass, Rhythm guitar, String section.",
-     "The pulse is 4/4 at about 127 beats a minute.",
+     "The pulse is 4/4.",
      "High-octane 1970s disco and post-disco characterized by a relentless four-on-the-floor beat, syncopated basslines, and soaring orchestral strings. The music delivers dramatic brass accents and vocal peaks that cue sharp, sudden arm hits and frozen poses."
     ],
     "on_screen": [
@@ -134,7 +134,10 @@
      "Listen later: Apeshit — The Carters (Beyoncé and Jay-Z)",
      "Waveform or rhythm-pattern graphic: Driving four-on-the-floor kick with upbeat open hi-hats and accented syncopated brass and string stabs"
     ],
-    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original"
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "tempo"
+    ]
    },
    {
     "code": "costume",
@@ -217,16 +220,16 @@
   {
    "chapter": 1,
    "title": "First steps",
-   "goal": "Master the basic arm roll and overhead whack on half-time counts",
-   "level": "Level 1: Foundations",
+   "goal": "the first steps of Waacking",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 1 — First steps. Today: Master the basic arm roll and overhead whack on half-time counts.",
-      "Level: Level 1: Foundations. Difficulty of the dance overall: intermediate."
+      "Chapter 1 — First steps. Today: the first steps of Waacking.",
+      "Level: beginner. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -258,9 +261,12 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 88 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
@@ -269,8 +275,7 @@
      "narration": [
       "Step 1: Arm Whack: rhythmic strike bringing forearm and hand sharply over the head",
       "Step 2: Rotational Overhead Sweep: continuous circular winding of arms around the crown and neck",
-      "Footwork from the sources: Rhythmic stepping and weight shifts supporting torso orientation, influenced by jazz and club social steps",
-      "Drill: Single-arm wrist circle over the crown on beats 1 and 3"
+      "Footwork from the sources: Rhythmic stepping and weight shifts supporting torso orientation, influenced by jazz and club social steps"
      ],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
@@ -286,8 +291,7 @@
      "duration_s": 150,
      "narration": [
       "Step 3: Hollywood Diva Pose: sudden frozen stylized silhouette imitating classic film screen actors",
-      "Step 4: Rhythmic Extension: extending arms explosively outward to music accents before returning to overhead rotation",
-      "Drill: Alternating two-arm overhead pass with locked core"
+      "Step 4: Rhythmic Extension: extending arms explosively outward to music accents before returning to overhead rotation"
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo"
@@ -303,8 +307,7 @@
      "narration": [
       "Step A, then Step B, without stopping. Slow first.",
       "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: Half-tempo strike and freeze to develop control"
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
      ],
      "on_screen": [
       "Split screen: front view / back view",
@@ -321,14 +324,10 @@
       "Teachers of this dance warn against: going outwards instead of staying close to the ears"
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Perform arm circles, wrist rolls, and dramatic diva head-and-hand poses from a stable upright chair. · For children: Freeze Fame: kids perform continuous arm rolls to disco music and freeze instantly into movie superhero or star poses when the track stops."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Perform arm circles, wrist rolls, and dramatic diva head-and-hand poses from a stable upright chair.",
-      "For children: Freeze Fame: kids perform continuous arm rolls to disco music and freeze instantly into movie superhero or star poses when the track stops."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -341,7 +340,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 127 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -350,7 +349,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Master the basic arm roll and overhead whack on half-time counts.",
+      "You can now: the first steps of Waacking.",
       "In its original gay club context, punking and waacking served as an outlet of creative liberation, sensual expression, and self-definition for marginalized queer, Black, and Latino dancers facing social hostility.",
       "Next: Chapter 2."
      ],
@@ -365,16 +364,16 @@
   {
    "chapter": 2,
    "title": "Building the dance",
-   "goal": "Connect arm rotations with rhythmic foot stepping at disco tempo (120 BPM)",
-   "level": "Level 2: Transitions & Speed",
+   "goal": "the building the dance of Waacking",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 2 — Building the dance. Today: Connect arm rotations with rhythmic foot stepping at disco tempo (120 BPM).",
-      "Level: Level 2: Transitions & Speed. Difficulty of the dance overall: intermediate."
+      "Chapter 2 — Building the dance. Today: the building the dance of Waacking.",
+      "Level: intermediate. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -406,9 +405,12 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 88 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
@@ -416,8 +418,7 @@
      "duration_s": 150,
      "narration": [
       "Step 1: Arm Whack: rhythmic strike bringing forearm and hand sharply over the head",
-      "Step 2: Rotational Overhead Sweep: continuous circular winding of arms around the crown and neck",
-      "Drill: Continuous forward-and-back arm wrapping while stepping side-to-side"
+      "Step 2: Rotational Overhead Sweep: continuous circular winding of arms around the crown and neck"
      ],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
@@ -435,8 +436,7 @@
       "Step 3: Hollywood Diva Pose: sudden frozen stylized silhouette imitating classic film screen actors",
       "Step 4: Rhythmic Extension: extending arms explosively outward to music accents before returning to overhead rotation",
       "The Whack: An explosive movement of the forearm and hand driving up and over the head in strict musical rhythm",
-      "Posing: Dramatic, frozen attitudes channeling vintage Hollywood film stars with stylized hand and head placement",
-      "Drill: Double-time arm rotation into a 1-beat freeze pose"
+      "Posing: Dramatic, frozen attitudes channeling vintage Hollywood film stars with stylized hand and head placement"
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo",
@@ -453,8 +453,7 @@
      "narration": [
       "Step A, then Step B, without stopping. Slow first.",
       "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: Directional level changes: drop to lunge while sustaining overhead rolls"
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
      ],
      "on_screen": [
       "Split screen: front view / back view",
@@ -471,14 +470,10 @@
       "Teachers of this dance warn against: going outwards instead of staying close to the ears"
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Perform arm circles, wrist rolls, and dramatic diva head-and-hand poses from a stable upright chair. · For children: Freeze Fame: kids perform continuous arm rolls to disco music and freeze instantly into movie superhero or star poses when the track stops."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Perform arm circles, wrist rolls, and dramatic diva head-and-hand poses from a stable upright chair.",
-      "For children: Freeze Fame: kids perform continuous arm rolls to disco music and freeze instantly into movie superhero or star poses when the track stops."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -491,7 +486,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 127 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -500,7 +495,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Connect arm rotations with rhythmic foot stepping at disco tempo (120 BPM).",
+      "You can now: the building the dance of Waacking.",
       "Key historical and contemporary figures include Jeffrey Daniel, who added the 'g' to the name; Tyrone Proctor (1953–2020), a pioneering Los Angeles creator and Soul Train dancer; Brian 'Footwork' Green, who initiated the 2003 global revival through workshops; Kumari Suraj, who choreographed a milestone 2011 routine on So You Think You Can Dance; and French waacker Josépha Madoki, who danced in the 2018 'Apeshit' music video by Beyoncé and Jay-Z. Other notable practitioners named in sources include Bruno Marignan, Sandrine Sainte Croix, Lil Kiss, Princess Lockeroo, Mariana Benenge, Mounia Nassangar, Habibitch, Boubou, choreographer Axelle Munezero, and Olympic champions Gabriella Papadakis and Guillaume Cizeron.",
       "Next: Chapter 3."
      ],
@@ -515,16 +510,16 @@
   {
    "chapter": 3,
    "title": "Dancing it fully",
-   "goal": "Express theatrical Hollywood drama through spontaneous cypher battles",
-   "level": "Level 3: Narrative & Freestyle",
+   "goal": "the dancing it fully of Waacking",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 3 — Dancing it fully. Today: Express theatrical Hollywood drama through spontaneous cypher battles.",
-      "Level: Level 3: Narrative & Freestyle. Difficulty of the dance overall: intermediate."
+      "Chapter 3 — Dancing it fully. Today: the dancing it fully of Waacking.",
+      "Level: advanced. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -556,9 +551,12 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 88 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
@@ -566,8 +564,7 @@
      "duration_s": 150,
      "narration": [
       "Step 1: Hollywood Diva Pose: sudden frozen stylized silhouette imitating classic film screen actors",
-      "Step 2: Rhythmic Extension: extending arms explosively outward to music accents before returning to overhead rotation",
-      "Drill: 3-pose character sequence interpreting an emotional song lyric"
+      "Step 2: Rhythmic Extension: extending arms explosively outward to music accents before returning to overhead rotation"
      ],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
@@ -582,8 +579,7 @@
      "title": "Step B — the next layer",
      "duration_s": 150,
      "narration": [
-      "Rotational Arm Rolls: Continuous circular loops of the forearms around the head, shoulders, and chest without breaking tempo",
-      "Drill: Continuous battle entry: 8-count travel, 8-count rapid whacks, dramatic exit freeze"
+      "Rotational Arm Rolls: Continuous circular loops of the forearms around the head, shoulders, and chest without breaking tempo"
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo",
@@ -600,8 +596,7 @@
      "narration": [
       "Step A, then Step B, without stopping. Slow first.",
       "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: Rhythmic syncopation challenge over unexpected disco breaks"
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
      ],
      "on_screen": [
       "Split screen: front view / back view",
@@ -618,14 +613,10 @@
       "Teachers of this dance warn against: going outwards instead of staying close to the ears"
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Perform arm circles, wrist rolls, and dramatic diva head-and-hand poses from a stable upright chair. · For children: Freeze Fame: kids perform continuous arm rolls to disco music and freeze instantly into movie superhero or star poses when the track stops."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Perform arm circles, wrist rolls, and dramatic diva head-and-hand poses from a stable upright chair.",
-      "For children: Freeze Fame: kids perform continuous arm rolls to disco music and freeze instantly into movie superhero or star poses when the track stops."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -638,7 +629,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 127 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -647,7 +638,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Express theatrical Hollywood drama through spontaneous cypher battles.",
+      "You can now: the dancing it fully of Waacking.",
       "Waacking evolved directly out of punking in 1970s Los Angeles gay clubs, absorbing stylistic and physical principles from jazz dance, gymnastics, martial arts, and Hollywood screen performance.",
       "You know the dance. Go and dance it with people."
      ],
@@ -664,7 +655,7 @@
   "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
   "rights_status": "not_assessed",
   "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
-  "tempo_bpm": 127,
+  "tempo_bpm": null,
   "meter": "4/4",
   "rhythm_pattern": "Driving four-on-the-floor kick with upbeat open hi-hats and accented syncopated brass and string stabs",
   "instruments": [
@@ -688,7 +679,7 @@
   "listen_before_composing": [
    "Apeshit — The Carters (Beyoncé and Jay-Z)"
   ],
-  "prompt": "Original instrumental composition in the musical world of Waacking (United States). Meter 4/4. Tempo about 127 bpm. Rhythm pattern: Driving four-on-the-floor kick with upbeat open hi-hats and accented syncopated brass and string stabs. Instruments: Drum kit, Electric bass, Rhythm guitar, String section, Horns, Synthesizer. Vocal style: Dramatic, soulful disco vocals and diva hooks, expressive and high-energy. Form: Verse-chorus structure with extended instrumental dance breaks and dynamic percussion builds. Mood: electric, glamorous, driving, theatrical, euphoric. It should sound like this: High-octane 1970s disco and post-disco characterized by a relentless four-on-the-floor beat, syncopated basslines, and soaring orchestral strings. The music delivers dramatic brass accents and vocal peaks that cue sharp, sudden arm hits and frozen poses. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "prompt": "Original instrumental composition in the musical world of Waacking (United States). Meter 4/4. Rhythm pattern: Driving four-on-the-floor kick with upbeat open hi-hats and accented syncopated brass and string stabs. Instruments: Drum kit, Electric bass, Rhythm guitar, String section, Horns, Synthesizer. Vocal style: Dramatic, soulful disco vocals and diva hooks, expressive and high-energy. Form: Verse-chorus structure with extended instrumental dance breaks and dynamic percussion builds. Mood: electric, glamorous, driving, theatrical, euphoric. It should sound like this: High-octane 1970s disco and post-disco characterized by a relentless four-on-the-floor beat, syncopated basslines, and soaring orchestral strings. The music delivers dramatic brass accents and vocal peaks that cue sharp, sudden arm hits and frozen poses. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
   "tracks": [
    {
     "id": "theme",
@@ -704,13 +695,13 @@
     "id": "lesson_slow",
     "use": "chapters: step practice",
     "length_s": 240,
-    "tempo_bpm": 88
+    "tempo_bpm": null
    },
    {
     "id": "lesson_full",
     "use": "chapters: dance it to the music",
     "length_s": 240,
-    "tempo_bpm": 127
+    "tempo_bpm": null
    }
   ],
   "rules": [
@@ -857,6 +848,7 @@
   ]
  },
  "gaps": [
+  "tempo (bpm)",
   "a verified recording to listen to",
   "licensed images (3 needed)"
  ],
@@ -870,6 +862,6 @@
  "claims_verified": 8,
  "claims": 8,
  "polished": false,
- "input_fingerprint": "9be68788f2586707ad30a035ae6a88133b7634670d3b35ecc8a2fbc432bd2f82",
+ "input_fingerprint": "920a9c789effaeb105601b3484dd81e96926553a3bf9fc0a123e52d6b2dd9556",
  "hero_checked": "pass"
 }

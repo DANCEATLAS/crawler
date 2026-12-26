@@ -2,7 +2,7 @@
 
 *Status: draft · built 2026-12-26 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): a verified recording to listen to
+**Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)
@@ -47,12 +47,13 @@ MUSIC: diegetic (the video's own sound), underscore under narration
 NARRATION: Music for Molly dance was typically provided by a hired musician rather than an agricultural worker.
 NARRATION: Fiddlers provided the standard accompaniment until the late nineteenth century, when concertinas and accordions became popular choices.
 NARRATION: Listen for the Fiddle, Concertina, Accordion, Percussion.
-NARRATION: The pulse is 2/4 or 6/8 at about 110 beats a minute.
+NARRATION: The pulse is 2/4 or 6/8.
 NARRATION: A rhythmic, rustic winter sound driven by accordion, concertina, or fiddle playing popular tunes, sometimes supported by basic percussion.
 ON SCREEN: Instrument names on screen as each is mentioned
 ON SCREEN: Listen later: Rattlebone and Ploughjack — Ashley Hutchings
 ON SCREEN: Waveform or rhythm-pattern graphic: Straight marching or social dance pulse
 MUSIC: the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original
+NEEDS: tempo
 
 ### 6. The costume and the setting (60 s) · `costume`
 NARRATION: The traditional attire of Molly dancers consisted of ordinary working clothes decorated with rosettes and bright ribbons, topped with top hats or frock coats.
@@ -92,11 +93,11 @@ NARRATION: Sources: 2 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the grounded heavy step in longways formation · 13 min
+## Chapter 1 · First steps — the first steps of Molly dance · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the grounded heavy step in longways formation.
-NARRATION: Level: Basic. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Molly dance.
+NARRATION: Level: beginner. Difficulty of the dance overall: beginner.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -112,14 +113,14 @@ NARRATION: Count: 1-2, 1-2 (two beats a bar; practice pulse only). The meter is 
 NARRATION: Rhythm pattern: Straight marching or social dance pulse.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 77 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Heavy forward stepping in longways set formation
 NARRATION: Step 2: Simple social dance turns and figure shifts
 NARRATION: Footwork from the sources: Heavy stepping rather than light leaps
-NARRATION: Drill: Marching on the spot with heavy footfalls
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -127,7 +128,6 @@ COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Sweeper clearance movements with a broom
-NARRATION: Drill: Line formation spacing and forward-back travel
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
@@ -143,19 +143,17 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid delicate Cotswold-style handkerchief flicks, ankle bells, or light high hops
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform arm patterns and upper body set steps while seated in facing rows. · For children: Roleplay winter sweeper clearing the snow while marching in pairs.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform arm patterns and upper body set steps while seated in facing rows. · For children: Roleplay winter sweeper clearing the snow while marching in pairs. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 110 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the grounded heavy step in longways formation.
+NARRATION: You can now: the first steps of Molly dance.
 NARRATION: Molly dance was tied directly to the midwinter calendar, specifically Boxing Day (26 December) and Plough Monday (the first Monday after Epiphany).
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
@@ -182,8 +180,9 @@ NARRATION: Count: 1-2, 1-2 (two beats a bar; practice pulse only). The meter is 
 NARRATION: Rhythm pattern: Straight marching or social dance pulse.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 77 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Heavy forward stepping in longways set formation
@@ -213,15 +212,13 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid delicate Cotswold-style handkerchief flicks, ankle bells, or light high hops
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform arm patterns and upper body set steps while seated in facing rows. · For children: Roleplay winter sweeper clearing the snow while marching in pairs.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform arm patterns and upper body set steps while seated in facing rows. · For children: Roleplay winter sweeper clearing the snow while marching in pairs. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).
 NARRATION: Full tempo, the whole sequence, twice. Formation: Longways sets moving along street paths or open outdoor spaces
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 110 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
@@ -252,8 +249,9 @@ NARRATION: Count: 1-2, 1-2 (two beats a bar; practice pulse only). The meter is 
 NARRATION: Rhythm pattern: Straight marching or social dance pulse.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 77 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Simple social dance turns and figure shifts
@@ -282,15 +280,13 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid delicate Cotswold-style handkerchief flicks, ankle bells, or light high hops
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform arm patterns and upper body set steps while seated in facing rows. · For children: Roleplay winter sweeper clearing the snow while marching in pairs.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform arm patterns and upper body set steps while seated in facing rows. · For children: Roleplay winter sweeper clearing the snow while marching in pairs. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).
 NARRATION: Full tempo, the whole sequence, twice. Formation: Longways sets moving along street paths or open outdoor spaces
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 110 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
@@ -303,9 +299,9 @@ MUSIC: theme (10 s)
 
 ## Music brief (original, copyright-free)
 
-Original instrumental composition in the musical world of Molly dance (United Kingdom). Meter 2/4 or 6/8. Tempo about 110 bpm. Rhythm pattern: Straight marching or social dance pulse. Instruments: Fiddle, Concertina, Accordion, Percussion. Vocal style: Instrumental dance accompaniment. Form: Strophic popular social tunes. Mood: Rhythmic, Rustic, Lively, Winter. It should sound like this: A rhythmic, rustic winter sound driven by accordion, concertina, or fiddle playing popular tunes, sometimes supported by basic percussion. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
+Original instrumental composition in the musical world of Molly dance (United Kingdom). Meter 2/4 or 6/8. Rhythm pattern: Straight marching or social dance pulse. Instruments: Fiddle, Concertina, Accordion, Percussion. Vocal style: Instrumental dance accompaniment. Form: Strophic popular social tunes. Mood: Rhythmic, Rustic, Lively, Winter. It should sound like this: A rhythmic, rustic winter sound driven by accordion, concertina, or fiddle playing popular tunes, sometimes supported by basic percussion. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
 
-Tracks: theme (cold open and closing, 30 s); underscore (narration bed, low dynamics, 180 s); lesson_slow (chapters: step practice, 240 s, 77 bpm); lesson_full (chapters: dance it to the music, 240 s, 110 bpm)
+Tracks: theme (cold open and closing, 30 s); underscore (narration bed, low dynamics, 180 s); lesson_slow (chapters: step practice, 240 s); lesson_full (chapters: dance it to the music, 240 s)
 
 Listen before composing (never copy): Rattlebone and Ploughjack — Ashley Hutchings
 

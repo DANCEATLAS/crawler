@@ -2,7 +2,7 @@
  "slug": "kolomyika-ukraine",
  "name": "Kolomyika",
  "pack_version": "e2",
- "built_at": "2026-12-26T03:48:18Z",
+ "built_at": "2026-12-26T07:57:20Z",
  "researched_at": "2026-12-18T17:02:49Z",
  "qc_score": 9.65,
  "status": "draft",
@@ -125,7 +125,7 @@
      "Musically, the kolomyika is structured around a fast, driving 2/4 meter characterized by syncopated melodic patterns.",
      "The performance alternates between or combines sung rhymed couplets and purely instrumental sections.",
      "Listen for the Violin, Tsymbaly, Sopilka, Accordion.",
-     "The pulse is 2/4 at about 140 beats a minute.",
+     "The pulse is 2/4.",
      "A rapid, driving 2/4 rhythm led by bright violin fiddling, wooden sopilka flutes, and shimmering tsymbaly dulcimer strikes, punctuated by cheerful, rhythmic 14-syllable sung rhymed couplets."
     ],
     "on_screen": [
@@ -133,7 +133,10 @@
      "Listen later: Example by Stepan Hrytsai — Stepan Hrytsai; Example by Merry Fellows — Veseli Vujki",
      "Waveform or rhythm-pattern graphic: Fast 2/4 pulse with melodic syncopation and two-measure scalar structures."
     ],
-    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original"
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "tempo"
+    ]
    },
    {
     "code": "costume",
@@ -219,16 +222,16 @@
   {
    "chapter": 1,
    "title": "First steps",
-   "goal": "Master the basic 2/4 circular travelling step.",
-   "level": "Beginner",
+   "goal": "the first steps of Kolomyika",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 1 — First steps. Today: Master the basic 2/4 circular travelling step..",
-      "Level: Beginner. Difficulty of the dance overall: intermediate."
+      "Chapter 1 — First steps. Today: the first steps of Kolomyika.",
+      "Level: beginner. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -260,9 +263,12 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 98 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
@@ -271,8 +277,7 @@
      "narration": [
       "Step 1: Form an open or closed circle with dancers holding hands or shoulders.",
       "Step 2: Step rhythmically in 2/4 time along the perimeter of the circle.",
-      "Footwork from the sources: Fast travelling footwork in a circle, stepping into center solo displays with rapid stamps, kicks, and turns.",
-      "Drill: Practice stepping side-to-side in 2/4 time to violin tempo."
+      "Footwork from the sources: Fast travelling footwork in a circle, stepping into center solo displays with rapid stamps, kicks, and turns."
      ],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); three repetitions",
@@ -288,8 +293,7 @@
      "duration_s": 150,
      "narration": [
       "Step 3: Accelerate step tempo as the instrumental music builds speed.",
-      "Step 4: Enter the center of the ring individually or in pairs to perform solo steps, spins, or high kicks.",
-      "Drill: Hold hands in a circle and step uniformly in a clock-wise direction."
+      "Step 4: Enter the center of the ring individually or in pairs to perform solo steps, spins, or high kicks."
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo"
@@ -321,14 +325,10 @@
       "Avoid rigid upper body posture; ensure adequate space and preparation before attempting advanced acrobatic tricks or lifts."
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Perform rhythmic 2/4 foot taps and gentle side steps while seated, clapping to the syllabic meter of the couplets. · For children: Form a circle where children take turns jumping into the center to perform their favorite fun step when their name is called in a rhymed couplet."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Perform rhythmic 2/4 foot taps and gentle side steps while seated, clapping to the syllabic meter of the couplets.",
-      "For children: Form a circle where children take turns jumping into the center to perform their favorite fun step when their name is called in a rhymed couplet."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -341,7 +341,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 140 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -350,7 +350,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Master the basic 2/4 circular travelling step..",
+      "You can now: the first steps of Kolomyika.",
       "Historically serving both as a lyric song and a dance accompaniment, the kolomyika covers a vast range of social expression.",
       "Next: Chapter 2."
      ],
@@ -365,16 +365,16 @@
   {
    "chapter": 2,
    "title": "Building the dance",
-   "goal": "Learn center entry timing and vocal verse integration.",
-   "level": "Intermediate",
+   "goal": "the building the dance of Kolomyika",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 2 — Building the dance. Today: Learn center entry timing and vocal verse integration..",
-      "Level: Intermediate. Difficulty of the dance overall: intermediate."
+      "Chapter 2 — Building the dance. Today: the building the dance of Kolomyika.",
+      "Level: intermediate. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -406,9 +406,12 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 98 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
@@ -416,8 +419,7 @@
      "duration_s": 150,
      "narration": [
       "Step 1: Form an open or closed circle with dancers holding hands or shoulders.",
-      "Step 2: Step rhythmically in 2/4 time along the perimeter of the circle.",
-      "Drill: Practice stepping into the center ring on melodic cues."
+      "Step 2: Step rhythmically in 2/4 time along the perimeter of the circle."
      ],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); three repetitions",
@@ -435,8 +437,7 @@
       "Step 3: Accelerate step tempo as the instrumental music builds speed.",
       "Step 4: Enter the center of the ring individually or in pairs to perform solo steps, spins, or high kicks.",
       "Center Soloing: Dancers step out of the surrounding ring into the center to demonstrate fast footwork, spins, or kicks.",
-      "Diaspora Acrobatics: Acrobatic showpiece moves including high kicks, lifts, spins, and human pyramids featured in North American diaspora tradition.",
-      "Drill: Coordinate basic turn-and-stamp sequences with 14-syllable verse cadence."
+      "Diaspora Acrobatics: Acrobatic showpiece moves including high kicks, lifts, spins, and human pyramids featured in North American diaspora tradition."
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo",
@@ -469,14 +470,10 @@
       "Avoid rigid upper body posture; ensure adequate space and preparation before attempting advanced acrobatic tricks or lifts."
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Perform rhythmic 2/4 foot taps and gentle side steps while seated, clapping to the syllabic meter of the couplets. · For children: Form a circle where children take turns jumping into the center to perform their favorite fun step when their name is called in a rhymed couplet."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Perform rhythmic 2/4 foot taps and gentle side steps while seated, clapping to the syllabic meter of the couplets.",
-      "For children: Form a circle where children take turns jumping into the center to perform their favorite fun step when their name is called in a rhymed couplet."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -489,7 +486,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 140 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -498,7 +495,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Learn center entry timing and vocal verse integration..",
+      "You can now: the building the dance of Kolomyika.",
       "Folklorist Volodymyr Shukhevych made a monumental contribution to documenting the tradition in 1905 by publishing a collection containing over 8,000 kolomyika verses.",
       "Next: Chapter 3."
      ],
@@ -513,16 +510,16 @@
   {
    "chapter": 3,
    "title": "Dancing it fully",
-   "goal": "Execute diaspora-style center solo tricks and turns.",
-   "level": "Advanced",
+   "goal": "the dancing it fully of Kolomyika",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 3 — Dancing it fully. Today: Execute diaspora-style center solo tricks and turns..",
-      "Level: Advanced. Difficulty of the dance overall: intermediate."
+      "Chapter 3 — Dancing it fully. Today: the dancing it fully of Kolomyika.",
+      "Level: advanced. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -554,9 +551,12 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 98 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
@@ -564,8 +564,7 @@
      "duration_s": 150,
      "narration": [
       "Step 1: Accelerate step tempo as the instrumental music builds speed.",
-      "Step 2: Enter the center of the ring individually or in pairs to perform solo steps, spins, or high kicks.",
-      "Drill: Perform rapid high kicks while maintaining posture."
+      "Step 2: Enter the center of the ring individually or in pairs to perform solo steps, spins, or high kicks."
      ],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); three repetitions",
@@ -581,8 +580,7 @@
      "duration_s": 150,
      "narration": [
       "Center Soloing: Dancers step out of the surrounding ring into the center to demonstrate fast footwork, spins, or kicks.",
-      "Diaspora Acrobatics: Acrobatic showpiece moves including high kicks, lifts, spins, and human pyramids featured in North American diaspora tradition.",
-      "Drill: Execute dynamic solo spins and land cleanly on the beat climax."
+      "Diaspora Acrobatics: Acrobatic showpiece moves including high kicks, lifts, spins, and human pyramids featured in North American diaspora tradition."
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo",
@@ -615,14 +613,10 @@
       "Avoid rigid upper body posture; ensure adequate space and preparation before attempting advanced acrobatic tricks or lifts."
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Perform rhythmic 2/4 foot taps and gentle side steps while seated, clapping to the syllabic meter of the couplets. · For children: Form a circle where children take turns jumping into the center to perform their favorite fun step when their name is called in a rhymed couplet."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Perform rhythmic 2/4 foot taps and gentle side steps while seated, clapping to the syllabic meter of the couplets.",
-      "For children: Form a circle where children take turns jumping into the center to perform their favorite fun step when their name is called in a rhymed couplet."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -635,7 +629,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 140 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -644,7 +638,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Execute diaspora-style center solo tricks and turns..",
+      "You can now: the dancing it fully of Kolomyika.",
       "The kolomyika stands as a foundational genre within Ukrainian folk dance and music.",
       "You know the dance. Go and dance it with people."
      ],
@@ -661,7 +655,7 @@
   "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
   "rights_status": "not_assessed",
   "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
-  "tempo_bpm": 140,
+  "tempo_bpm": null,
   "meter": "2/4",
   "rhythm_pattern": "Fast 2/4 pulse with melodic syncopation and two-measure scalar structures.",
   "instruments": [
@@ -685,7 +679,7 @@
    "Example by Stepan Hrytsai — Stepan Hrytsai",
    "Example by Merry Fellows — Veseli Vujki"
   ],
-  "prompt": "Original instrumental composition in the musical world of Kolomyika (Ukraine). Meter 2/4. Tempo about 140 bpm. Rhythm pattern: Fast 2/4 pulse with melodic syncopation and two-measure scalar structures.. Instruments: Violin, Tsymbaly, Sopilka, Accordion, Bandura. Vocal style: Syllabic rhymed couplets (14 syllables per line) sung with a light, humorous, or satirical tone.. Form: Alternating vocal stanzas and fast instrumental melodies, building in tempo toward a climax.. Mood: lively, energetic, humorous, satirical, driving. It should sound like this: A rapid, driving 2/4 rhythm led by bright violin fiddling, wooden sopilka flutes, and shimmering tsymbaly dulcimer strikes, punctuated by cheerful, rhythmic 14-syllable sung rhymed couplets. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "prompt": "Original instrumental composition in the musical world of Kolomyika (Ukraine). Meter 2/4. Rhythm pattern: Fast 2/4 pulse with melodic syncopation and two-measure scalar structures.. Instruments: Violin, Tsymbaly, Sopilka, Accordion, Bandura. Vocal style: Syllabic rhymed couplets (14 syllables per line) sung with a light, humorous, or satirical tone.. Form: Alternating vocal stanzas and fast instrumental melodies, building in tempo toward a climax.. Mood: lively, energetic, humorous, satirical, driving. It should sound like this: A rapid, driving 2/4 rhythm led by bright violin fiddling, wooden sopilka flutes, and shimmering tsymbaly dulcimer strikes, punctuated by cheerful, rhythmic 14-syllable sung rhymed couplets. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
   "tracks": [
    {
     "id": "theme",
@@ -701,13 +695,13 @@
     "id": "lesson_slow",
     "use": "chapters: step practice",
     "length_s": 240,
-    "tempo_bpm": 98
+    "tempo_bpm": null
    },
    {
     "id": "lesson_full",
     "use": "chapters: dance it to the music",
     "length_s": 240,
-    "tempo_bpm": 140
+    "tempo_bpm": null
    }
   ],
   "rules": [
@@ -776,6 +770,7 @@
   "steps_as_taught": []
  },
  "gaps": [
+  "tempo (bpm)",
   "a verified recording to listen to",
   "licensed images (3 needed)",
   "licensed reference footage"
@@ -791,6 +786,6 @@
  "claims_verified": 7,
  "claims": 7,
  "polished": false,
- "input_fingerprint": "2f67d962ddc24b61dd6b02e135584078cb86fda884dc5b20d4d8ecb3ba864435",
+ "input_fingerprint": "83cb88968767b748e7824e3d97b91a96c2b3b853ec364e40d1a8fe35b0afc303",
  "hero_checked": "pass"
 }

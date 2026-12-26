@@ -89,11 +89,11 @@ NARRATION: Sources: 2 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master stationary four-beat stick striking · 13 min
+## Chapter 1 · First steps — the first steps of soke · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master stationary four-beat stick striking.
-NARRATION: Level: Beginner. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 1 — First steps. Today: the first steps of soke.
+NARRATION: Level: beginner. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -117,7 +117,6 @@ NEEDS: tempo
 NARRATION: Step 1: Form a four-person vaka with two men facing two women.
 NARRATION: Step 2: Stand stationary during the recited vocal stanzas.
 NARRATION: Footwork from the sources: Transitions and turns performed on the 4th beat of each stick-striking phrase.
-NARRATION: Drill: Practice top-bottom-top stick hits on counts 1-2-3.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -126,7 +125,6 @@ COUNTS: 5-6-7-8 · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: On count 1 of refrain, women strike right stick to the top of the man's long stick.
 NARRATION: Step 4: On count 2, women strike left stick to the bottom of the man's long stick.
-NARRATION: Drill: Practice turning on count 4 to reset position.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 5-6-7-8 · repetitions: 3
@@ -143,9 +141,7 @@ MUSIC: lesson_slow then lesson_full
 NARRATION: Avoid misaligned stick strikes to ensure safety during rapid four-beat contact patterns.
 NARRATION: Teachers of this dance warn against: the group is doing three rotations instead of two
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Performers sit in facing pairs, using shortened sticks to tap counts 1-3 on partner's stick and resting on count 4. · For children: Play 'Boat Captain' where four-child vaka teams try to complete 4 consecutive striking rounds without dropping rhythm.
 MUSIC: silence
-OPTIONS: Seated or supported option: Performers sit in facing pairs, using shortened sticks to tap counts 1-3 on partner's stick and resting on count 4. · For children: Play 'Boat Captain' where four-child vaka teams try to complete 4 consecutive striking rounds without dropping rhythm. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 5-6-7-8.
@@ -155,18 +151,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master stationary four-beat stick striking.
+NARRATION: You can now: the first steps of soke.
 NARRATION: Performed to dazzle spectators and please community chiefs.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Execute four-person vaka spatial transitions · 13 min
+## Chapter 2 · Building the dance — the building the dance of soke · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Execute four-person vaka spatial transitions.
-NARRATION: Level: Intermediate. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of soke.
+NARRATION: Level: intermediate. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -189,7 +185,6 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: On count 3, women strike right stick back to the top of the man's long stick.
 NARRATION: Step 2: On count 4, execute a quarter turn to transition to the next stick interaction.
-NARRATION: Drill: Perform diagonal stick strikes across the vaka.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -198,7 +193,6 @@ COUNTS: 5-6-7-8 · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Eke nou: Short stick dance where each four-person vaka interacts strictly within its own group.
 NARRATION: Eke loa: Long stick dance where four-person boats exchange row positions across the floor.
-NARRATION: Drill: Coordinate male shield holds with female double-stick hits.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -216,9 +210,7 @@ MUSIC: lesson_slow then lesson_full
 NARRATION: Avoid misaligned stick strikes to ensure safety during rapid four-beat contact patterns.
 NARRATION: Teachers of this dance warn against: the group is doing three rotations instead of two
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Performers sit in facing pairs, using shortened sticks to tap counts 1-3 on partner's stick and resting on count 4. · For children: Play 'Boat Captain' where four-child vaka teams try to complete 4 consecutive striking rounds without dropping rhythm.
 MUSIC: silence
-OPTIONS: Seated or supported option: Performers sit in facing pairs, using shortened sticks to tap counts 1-3 on partner's stick and resting on count 4. · For children: Play 'Boat Captain' where four-child vaka teams try to complete 4 consecutive striking rounds without dropping rhythm. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 5-6-7-8.
@@ -228,18 +220,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Execute four-person vaka spatial transitions.
+NARRATION: You can now: the building the dance of soke.
 NARRATION: Historian Edwin Burrows, anthropologist Harley Harris Bartlett, Saint Peter Chanel, Father Pierre Bataillon, Marie Nizier, and King Lavelua.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Perform Eke loa line exchanges · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of soke · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Perform Eke loa line exchanges.
-NARRATION: Level: Advanced. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of soke.
+NARRATION: Level: advanced. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -262,7 +254,6 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: On count 3, women strike right stick back to the top of the man's long stick.
 NARRATION: Step 2: On count 4, execute a quarter turn to transition to the next stick interaction.
-NARRATION: Drill: Execute front-to-back row shifts on beat 4 during continuous chanting.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -288,9 +279,7 @@ MUSIC: lesson_slow then lesson_full
 NARRATION: Avoid misaligned stick strikes to ensure safety during rapid four-beat contact patterns.
 NARRATION: Teachers of this dance warn against: the group is doing three rotations instead of two
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Performers sit in facing pairs, using shortened sticks to tap counts 1-3 on partner's stick and resting on count 4. · For children: Play 'Boat Captain' where four-child vaka teams try to complete 4 consecutive striking rounds without dropping rhythm.
 MUSIC: silence
-OPTIONS: Seated or supported option: Performers sit in facing pairs, using shortened sticks to tap counts 1-3 on partner's stick and resting on count 4. · For children: Play 'Boat Captain' where four-child vaka teams try to complete 4 consecutive striking rounds without dropping rhythm. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 5-6-7-8.
@@ -300,7 +289,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Perform Eke loa line exchanges.
+NARRATION: You can now: the dancing it fully of soke.
 NARRATION: Developed independently in the Pacific, though sharing structural stick-striking features with English Morris dance.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

@@ -2,7 +2,7 @@
  "slug": "plena-puerto-rico",
  "name": "Plena",
  "pack_version": "e2",
- "built_at": "2026-12-26T03:48:18Z",
+ "built_at": "2026-12-26T07:57:20Z",
  "researched_at": "2026-12-17T16:18:27Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -125,7 +125,7 @@
      "Plena music relies on a distinct rhythmic foundation set in 2/4 meter.",
      "The primary instruments are a set of three handheld frame drums called panderetas or panderos, which lack metal jingles and feature stretched hides (traditionally goatskin) over round wooden frames.",
      "Listen for the Panderetas (seguidora, punteador, requinto), Güiro, Cuatro, Guitar.",
-     "The pulse is 2/4 at about 100 beats a minute.",
+     "The pulse is 2/4.",
      "A crisp, portable percussion texture defined by three jingle-less handheld frame drums (panderetas) playing layered low, medium, and high rhythms alongside a dry, scraping güiro pattern, punctuated by call-and-response vocal harmonies."
     ],
     "on_screen": [
@@ -133,7 +133,10 @@
      "Listen later: El Bombón de Elena — Ismael Rivera and Rafael Cortijo; Para Todos Ustedes — Los Pleneros de la 21; Para todos ustedes — Los Pleneros de la 21 (2005)",
      "Waveform or rhythm-pattern graphic: Continuous 2/4 pulse marked by seguidora frame drum and güiro rasp, topped by syncopated requinto improvisations."
     ],
-    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original"
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "tempo"
+    ]
    },
    {
     "code": "costume",
@@ -220,16 +223,16 @@
   {
    "chapter": 1,
    "title": "First steps",
-   "goal": "Master the 2/4 rhythmic pulse",
-   "level": "Basic",
+   "goal": "the first steps of Plena",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 1 — First steps. Today: Master the 2/4 rhythmic pulse.",
-      "Level: Basic. Difficulty of the dance overall: beginner."
+      "Chapter 1 — First steps. Today: the first steps of Plena.",
+      "Level: beginner. Difficulty of the dance overall: beginner."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -261,9 +264,12 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 70 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
@@ -272,8 +278,7 @@
      "narration": [
       "Step 1: Step right foot to side on count 1",
       "Step 2: Close left foot to right on count 2",
-      "Footwork from the sources: Rhythmic side-to-side side steps matching the 2/4 pulse.",
-      "Drill: Clap along to the güiro rasp pattern in 2/4 time"
+      "Footwork from the sources: Rhythmic side-to-side side steps matching the 2/4 pulse."
      ],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); three repetitions",
@@ -289,8 +294,7 @@
      "duration_s": 150,
      "narration": [
       "Step 3: Step left foot to side on count 1",
-      "Step 4: Close right foot to left on count 2",
-      "Drill: Practice side-to-side weight transfer steps on counts 1 and 2"
+      "Step 4: Close right foot to left on count 2"
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo"
@@ -322,14 +326,10 @@
       "Do not attempt drumming-dancer solo dialogues like in Bomba; plena is a communal partner step."
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Perform side-to-side step taps while seated in a chair, keeping time to 2/4 frame drum pulse. · For children: 'Musical Newspaper': Children form a circle, side-stepping to the 2/4 rhythm, and freeze to act out news headlines when the requinto drum solos."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Perform side-to-side step taps while seated in a chair, keeping time to 2/4 frame drum pulse.",
-      "For children: 'Musical Newspaper': Children form a circle, side-stepping to the 2/4 rhythm, and freeze to act out news headlines when the requinto drum solos."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -342,7 +342,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 100 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -351,7 +351,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Master the 2/4 rhythmic pulse.",
+      "You can now: the first steps of Plena.",
       "Historically a vital channel for working-class empowerment and political parody, plena serves both as social commentary and public celebration.",
       "Next: Chapter 2."
      ],
@@ -407,9 +407,12 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 70 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
@@ -467,14 +470,10 @@
       "Do not attempt drumming-dancer solo dialogues like in Bomba; plena is a communal partner step."
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Perform side-to-side step taps while seated in a chair, keeping time to 2/4 frame drum pulse. · For children: 'Musical Newspaper': Children form a circle, side-stepping to the 2/4 rhythm, and freeze to act out news headlines when the requinto drum solos."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Perform side-to-side step taps while seated in a chair, keeping time to 2/4 frame drum pulse.",
-      "For children: 'Musical Newspaper': Children form a circle, side-stepping to the 2/4 rhythm, and freeze to act out news headlines when the requinto drum solos."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -487,7 +486,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 100 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -552,9 +551,12 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 70 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
@@ -610,14 +612,10 @@
       "Do not attempt drumming-dancer solo dialogues like in Bomba; plena is a communal partner step."
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Perform side-to-side step taps while seated in a chair, keeping time to 2/4 frame drum pulse. · For children: 'Musical Newspaper': Children form a circle, side-stepping to the 2/4 rhythm, and freeze to act out news headlines when the requinto drum solos."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Perform side-to-side step taps while seated in a chair, keeping time to 2/4 frame drum pulse.",
-      "For children: 'Musical Newspaper': Children form a circle, side-stepping to the 2/4 rhythm, and freeze to act out news headlines when the requinto drum solos."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -630,7 +628,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 100 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -656,7 +654,7 @@
   "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
   "rights_status": "not_assessed",
   "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
-  "tempo_bpm": 100,
+  "tempo_bpm": null,
   "meter": "2/4",
   "rhythm_pattern": "Continuous 2/4 pulse marked by seguidora frame drum and güiro rasp, topped by syncopated requinto improvisations.",
   "instruments": [
@@ -682,7 +680,7 @@
    "Para todos ustedes — Los Pleneros de la 21 (2005)",
    "DeBÍ TiRAR MáS FOToS — Bad Bunny (2025)"
   ],
-  "prompt": "Original instrumental composition in the musical world of Plena (Puerto Rico). Meter 2/4. Tempo about 100 bpm. Rhythm pattern: Continuous 2/4 pulse marked by seguidora frame drum and güiro rasp, topped by syncopated requinto improvisations.. Instruments: Panderetas (seguidora, punteador, requinto), Güiro, Cuatro, Guitar, Accordion, Maracas. Vocal style: Antiphonal call-and-response lead soloist with chorus in octosyllabic verse.. Form: Verse-chorus call and response (soloist leads, chorus responds).. Mood: festive, satirical, rhythmic, communal. It should sound like this: A crisp, portable percussion texture defined by three jingle-less handheld frame drums (panderetas) playing layered low, medium, and high rhythms alongside a dry, scraping güiro pattern, punctuated by call-and-response vocal harmonies. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "prompt": "Original instrumental composition in the musical world of Plena (Puerto Rico). Meter 2/4. Rhythm pattern: Continuous 2/4 pulse marked by seguidora frame drum and güiro rasp, topped by syncopated requinto improvisations.. Instruments: Panderetas (seguidora, punteador, requinto), Güiro, Cuatro, Guitar, Accordion, Maracas. Vocal style: Antiphonal call-and-response lead soloist with chorus in octosyllabic verse.. Form: Verse-chorus call and response (soloist leads, chorus responds).. Mood: festive, satirical, rhythmic, communal. It should sound like this: A crisp, portable percussion texture defined by three jingle-less handheld frame drums (panderetas) playing layered low, medium, and high rhythms alongside a dry, scraping güiro pattern, punctuated by call-and-response vocal harmonies. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
   "tracks": [
    {
     "id": "theme",
@@ -698,13 +696,13 @@
     "id": "lesson_slow",
     "use": "chapters: step practice",
     "length_s": 240,
-    "tempo_bpm": 70
+    "tempo_bpm": null
    },
    {
     "id": "lesson_full",
     "use": "chapters: dance it to the music",
     "length_s": 240,
-    "tempo_bpm": 100
+    "tempo_bpm": null
    }
   ],
   "rules": [
@@ -790,6 +788,7 @@
   "steps_as_taught": []
  },
  "gaps": [
+  "tempo (bpm)",
   "licensed images (3 needed)",
   "two or more connections"
  ],
@@ -804,6 +803,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "09a20149f2a912df13953c5ea837b4c1889fac2b7d6ccc65255a4f5688f9ee18",
+ "input_fingerprint": "4610b8c5c063f13907d3e53262244116eeff1efe9256d49f440daabddafbb127",
  "hero_checked": "pass"
 }

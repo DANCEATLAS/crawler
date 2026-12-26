@@ -91,10 +91,10 @@ NARRATION: Sources: 5 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Learn basic boot slaps and stomps · 13 min
+## Chapter 1 · First steps — the first steps of Gumboot dance · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Learn basic boot slaps and stomps.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Gumboot dance.
 NARRATION: Level: beginner. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
@@ -118,7 +118,6 @@ NEEDS: tempo, meter
 NARRATION: Step 1: Stamping firmly on the ground with Wellington boots
 NARRATION: Step 2: Slapping the outer side of the boot with an open hand
 NARRATION: Footwork from the sources: Stamping in Wellington boots, striking boot surfaces
-NARRATION: Drill: Practice hand placement on the boot
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -126,7 +125,6 @@ MUSIC: lesson_slow
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Clapping hands in steady polyrhythmic patterns
 NARRATION: Step 4: Rattling bottle caps or bells attached to the boots
-NARRATION: Drill: Basic steady-beat stamping
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 
@@ -134,16 +132,13 @@ MUSIC: lesson_slow
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Simple polyrhythmic clapping
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 ON SCREEN: Correction withheld until evidence is available
-ON SCREEN: Options card: Seated or supported option: Seated boot taps and thigh slaps · For children: Call-and-response rhythm game using foot stamps and claps
 MUSIC: silence
-OPTIONS: Seated or supported option: Seated boot taps and thigh slaps · For children: Call-and-response rhythm game using foot stamps and claps (options are derived teaching suggestions, not facts from the sources)
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
@@ -154,7 +149,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Learn basic boot slaps and stomps.
+NARRATION: You can now: the first steps of Gumboot dance.
 NARRATION: Initially served as a survival tool for communication, a release for homesickness, and a covert form of protest against harsh working conditions and abusive overseers.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
@@ -209,9 +204,7 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 ON SCREEN: Correction withheld until evidence is available
-ON SCREEN: Options card: Seated or supported option: Seated boot taps and thigh slaps · For children: Call-and-response rhythm game using foot stamps and claps
 MUSIC: silence
-OPTIONS: Seated or supported option: Seated boot taps and thigh slaps · For children: Call-and-response rhythm game using foot stamps and claps (options are derived teaching suggestions, not facts from the sources)
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
@@ -275,9 +268,7 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 ON SCREEN: Correction withheld until evidence is available
-ON SCREEN: Options card: Seated or supported option: Seated boot taps and thigh slaps · For children: Call-and-response rhythm game using foot stamps and claps
 MUSIC: silence
-OPTIONS: Seated or supported option: Seated boot taps and thigh slaps · For children: Call-and-response rhythm game using foot stamps and claps (options are derived teaching suggestions, not facts from the sources)
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`

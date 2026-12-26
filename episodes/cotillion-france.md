@@ -89,11 +89,11 @@ NARRATION: Sources: 9 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the Great Ring · 13 min
+## Chapter 1 · First steps — the first steps of Cotillion · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the Great Ring.
-NARRATION: Level: Beginner. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Cotillion.
+NARRATION: Level: beginner. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -117,7 +117,6 @@ NEEDS: tempo
 NARRATION: Step 1: Great Ring: A simple circle formation involving all participants.
 NARRATION: Step 2: Moulinet: A star-like formation where dancers hold hands in the center.
 NARRATION: Footwork from the sources: Walking steps, with some dancers incorporating gavotte or minuet steps.
-NARRATION: Drill: Walking in a circle
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 2
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -126,7 +125,6 @@ COUNTS: 1-2-3 · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Allemande: A turn or promenade involving arm holds.
 NARRATION: Step 4: Ladies' and Gentlemen's rings: Smaller circular movements within the square.
-NARRATION: Drill: Joining hands
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-2-3 · repetitions: 3
@@ -135,16 +133,13 @@ COUNTS: 1-2-3 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Maintaining rhythm
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 ON SCREEN: Correction withheld until evidence is available
-ON SCREEN: Options card: Seated or supported option: Focus on arm gestures and upper body movement in a circle. · For children: Simplified circle dance focusing on following a leader.
 MUSIC: silence
-OPTIONS: Seated or supported option: Focus on arm gestures and upper body movement in a circle. · For children: Simplified circle dance focusing on following a leader. (options are derived teaching suggestions, not facts from the sources)
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
@@ -155,18 +150,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the Great Ring.
+NARRATION: You can now: the first steps of Cotillion.
 NARRATION: The cotillion served as an ideal finale to balls and a venue for social courtship.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Execute the Moulinet · 13 min
+## Chapter 2 · Building the dance — the building the dance of Cotillion · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Execute the Moulinet.
-NARRATION: Level: Intermediate. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Cotillion.
+NARRATION: Level: intermediate. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -189,7 +184,6 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Great Ring: A simple circle formation involving all participants.
 NARRATION: Step 2: Moulinet: A star-like formation where dancers hold hands in the center.
-NARRATION: Drill: Forming a star
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 2
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -200,7 +194,6 @@ NARRATION: Step 3: Allemande: A turn or promenade involving arm holds.
 NARRATION: Step 4: Ladies' and Gentlemen's rings: Smaller circular movements within the square.
 NARRATION: Great Ring: A large circle involving all participants.
 NARRATION: Moulinet: A star formation where dancers join hands in the center.
-NARRATION: Drill: Rotating as a group
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -210,16 +203,13 @@ COUNTS: 1-2-3 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Returning to the square
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 ON SCREEN: Correction withheld until evidence is available
-ON SCREEN: Options card: Seated or supported option: Focus on arm gestures and upper body movement in a circle. · For children: Simplified circle dance focusing on following a leader.
 MUSIC: silence
-OPTIONS: Seated or supported option: Focus on arm gestures and upper body movement in a circle. · For children: Simplified circle dance focusing on following a leader. (options are derived teaching suggestions, not facts from the sources)
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
@@ -230,7 +220,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Execute the Moulinet.
+NARRATION: You can now: the building the dance of Cotillion.
 NARRATION: Pierre de La Cuisse, Raoul Auger Feuillet, Jacques Dezais, and Lady Jersey (who introduced the quadrille, which eventually eclipsed the cotillion).
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
@@ -287,9 +277,7 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 ON SCREEN: Correction withheld until evidence is available
-ON SCREEN: Options card: Seated or supported option: Focus on arm gestures and upper body movement in a circle. · For children: Simplified circle dance focusing on following a leader.
 MUSIC: silence
-OPTIONS: Seated or supported option: Focus on arm gestures and upper body movement in a circle. · For children: Simplified circle dance focusing on following a leader. (options are derived teaching suggestions, not facts from the sources)
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`

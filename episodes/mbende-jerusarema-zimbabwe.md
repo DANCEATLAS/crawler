@@ -91,11 +91,11 @@ NARRATION: Sources: 4 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the woodblock rhythm and basic low athletic crouch stance. · 13 min
+## Chapter 1 · First steps — the first steps of Mbende Jerusarema · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the woodblock rhythm and basic low athletic crouch stance..
-NARRATION: Level: Beginner. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Mbende Jerusarema.
+NARRATION: Level: beginner. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -119,7 +119,6 @@ NEEDS: tempo
 NARRATION: Step 1: Low crouch posture with torso leaned forward.
 NARRATION: Step 2: Vigorous arm jerking paired with right-leg ground kick.
 NARRATION: Footwork from the sources: Vigorous right-leg ground kicks imitating a burrowing mole; rapid darting steps without heavy foot stamping.
-NARRATION: Drill: Practice holding a steady 4-beat rhythm with hand-clapping.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -128,7 +127,6 @@ COUNTS: count the Polyrhythmic bar out loud, then in pairs of bars · repetition
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Acrobatic waist-shaking and rapid hip rotation for women.
 NARRATION: Step 4: Synchronized pairing turn and forward pelvic thrust.
-NARRATION: Drill: Hold a wide low crouch for 30 seconds while keeping balance.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: count the Polyrhythmic bar out loud, then in pairs of bars · repetitions: 3
@@ -144,9 +142,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Do not stamp heavy feet or use flat static postures.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform arm-jerking motions and hand-clapping while seated in a sturdy chair, gently tapping the right heel. · For children: The Mole Digging Game: Children pretend to be darting moles, kicking up soil when the drum plays fast and freezing when the whistle blows.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform arm-jerking motions and hand-clapping while seated in a sturdy chair, gently tapping the right heel. · For children: The Mole Digging Game: Children pretend to be darting moles, kicking up soil when the drum plays fast and freezing when the whistle blows. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: count the Polyrhythmic bar out loud, then in pairs of bars.
@@ -156,18 +152,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the woodblock rhythm and basic low athletic crouch stance..
+NARRATION: You can now: the first steps of Mbende Jerusarema.
 NARRATION: Mbende Jerusarema is performed at weddings, memorial services, funerals, festive celebrations, recreational dance competitions, and political rallies.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Execute the right-leg mole kick and arm jerking motion. · 13 min
+## Chapter 2 · Building the dance — the building the dance of Mbende Jerusarema · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Execute the right-leg mole kick and arm jerking motion..
-NARRATION: Level: Intermediate. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Mbende Jerusarema.
+NARRATION: Level: intermediate. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -190,7 +186,6 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Low crouch posture with torso leaned forward.
 NARRATION: Step 2: Vigorous arm jerking paired with right-leg ground kick.
-NARRATION: Drill: Combine low stance with right leg backward soil kick.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -201,7 +196,6 @@ NARRATION: Step 3: Acrobatic waist-shaking and rapid hip rotation for women.
 NARRATION: Step 4: Synchronized pairing turn and forward pelvic thrust.
 NARRATION: Mole Kick: Deep crouch while jerking both arms and forcefully kicking the ground with the right leg.
 NARRATION: Acromatic Waist-Shake: Rapid sensual hip rotation and waist-shaking performed by female dancers.
-NARRATION: Drill: Synchronize arm jerks with right foot contact on the ground.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -218,9 +212,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Do not stamp heavy feet or use flat static postures.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform arm-jerking motions and hand-clapping while seated in a sturdy chair, gently tapping the right heel. · For children: The Mole Digging Game: Children pretend to be darting moles, kicking up soil when the drum plays fast and freezing when the whistle blows.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform arm-jerking motions and hand-clapping while seated in a sturdy chair, gently tapping the right heel. · For children: The Mole Digging Game: Children pretend to be darting moles, kicking up soil when the drum plays fast and freezing when the whistle blows. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: count the Polyrhythmic bar out loud, then in pairs of bars.
@@ -230,18 +222,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Execute the right-leg mole kick and arm jerking motion..
+NARRATION: You can now: the building the dance of Mbende Jerusarema.
 NARRATION: Douglas Vembe is recognized as a master drum maker and lead percussionist whose contributions supported the dance's inscription onto the UNESCO Intangible Cultural Heritage list.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Perform synchronized couple hip isolations and final pelvic thrust. · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Mbende Jerusarema · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Perform synchronized couple hip isolations and final pelvic thrust..
-NARRATION: Level: Advanced. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Mbende Jerusarema.
+NARRATION: Level: advanced. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -264,7 +256,6 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Acrobatic waist-shaking and rapid hip rotation for women.
 NARRATION: Step 2: Synchronized pairing turn and forward pelvic thrust.
-NARRATION: Drill: Isolate waist shaking while maintaining steady forward steps.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -273,7 +264,6 @@ COUNTS: count the Polyrhythmic bar out loud, then in pairs of bars · repetition
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Mole Kick: Deep crouch while jerking both arms and forcefully kicking the ground with the right leg.
 NARRATION: Acromatic Waist-Shake: Rapid sensual hip rotation and waist-shaking performed by female dancers.
-NARRATION: Drill: Partner timing drill closing distance into synchronized pelvic thrust.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -290,9 +280,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Do not stamp heavy feet or use flat static postures.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform arm-jerking motions and hand-clapping while seated in a sturdy chair, gently tapping the right heel. · For children: The Mole Digging Game: Children pretend to be darting moles, kicking up soil when the drum plays fast and freezing when the whistle blows.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform arm-jerking motions and hand-clapping while seated in a sturdy chair, gently tapping the right heel. · For children: The Mole Digging Game: Children pretend to be darting moles, kicking up soil when the drum plays fast and freezing when the whistle blows. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: count the Polyrhythmic bar out loud, then in pairs of bars.
@@ -302,7 +290,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Perform synchronized couple hip isolations and final pelvic thrust..
+NARRATION: You can now: the dancing it fully of Mbende Jerusarema.
 NARRATION: Originating among the Zezuru Shona as an ancient pre-colonial ritual dance (Mbende), it evolved through colonial-era suppression into a sacred-syncretic form (Jerusarema) and is maintained today by regional dance clubs and community elders.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

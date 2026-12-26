@@ -2,7 +2,7 @@
 
 *Status: withheld-chapters · built 2026-12-26 · judge 10.0 · 5/6 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): a verified recording to listen to
+**Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** none: the teaching of this dance is withheld
@@ -45,12 +45,13 @@ MUSIC: diegetic (the video's own sound), underscore under narration
 NARRATION: Accompanied by Hindustani classical music.
 NARRATION: Key instruments include the tabla (drums), pakhawaj, sarangi (bowed lute), sitar, and harmonium.
 NARRATION: Listen for the Tabla, Pakhawaj, Sarangi, Sitar.
-NARRATION: The pulse is Various talas (e.g., Teental of 16 beats) at about 150 beats a minute.
+NARRATION: The pulse is Various talas (e.g., Teental of 16 beats).
 NARRATION: A dialogue between the percussive strikes of the dancer's ankle bells and the tabla, supported by the melodic drone of the sarangi or harmonium.
 ON SCREEN: Instrument names on screen as each is mentioned
 ON SCREEN: Listen later: Thumri in Kathak — Various Artists
 ON SCREEN: Waveform or rhythm-pattern graphic: Complex subdivisions including triplets and quintuplets against a steady cycle.
 MUSIC: the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original
+NEEDS: tempo
 
 ### 6. The costume and the setting (60 s) · `costume`
 NARRATION: Female dancers wear either a sari or a long flared dress (anarkali style) with a churidar (tight trousers) to allow for spins.
@@ -89,9 +90,9 @@ MUSIC: theme (20 s)
 
 ## Music brief (original, copyright-free)
 
-Original instrumental composition in the musical world of Kathak (India). Meter Various talas (e.g., Teental of 16 beats). Tempo about 150 bpm. Rhythm pattern: Complex subdivisions including triplets and quintuplets against a steady cycle.. Instruments: Tabla, Pakhawaj, Sarangi, Sitar, Harmonium, Bansuri. Vocal style: Hindustani classical; includes Thumri, Bhajan, and Ghazal.. Form: Starts with an invocation, followed by rhythmic cycles that increase in speed.. Mood: devotional, virtuosic, rhythmic, elegant. It should sound like this: A dialogue between the percussive strikes of the dancer's ankle bells and the tabla, supported by the melodic drone of the sarangi or harmonium. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
+Original instrumental composition in the musical world of Kathak (India). Meter Various talas (e.g., Teental of 16 beats). Rhythm pattern: Complex subdivisions including triplets and quintuplets against a steady cycle.. Instruments: Tabla, Pakhawaj, Sarangi, Sitar, Harmonium, Bansuri. Vocal style: Hindustani classical; includes Thumri, Bhajan, and Ghazal.. Form: Starts with an invocation, followed by rhythmic cycles that increase in speed.. Mood: devotional, virtuosic, rhythmic, elegant. It should sound like this: A dialogue between the percussive strikes of the dancer's ankle bells and the tabla, supported by the melodic drone of the sarangi or harmonium. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
 
-Tracks: theme (cold open and closing, 30 s); underscore (narration bed, low dynamics, 180 s); lesson_slow (chapters: step practice, 240 s, 105 bpm); lesson_full (chapters: dance it to the music, 240 s, 150 bpm)
+Tracks: theme (cold open and closing, 30 s); underscore (narration bed, low dynamics, 180 s); lesson_slow (chapters: step practice, 240 s); lesson_full (chapters: dance it to the music, 240 s)
 
 Listen before composing (never copy): Thumri in Kathak — Various Artists
 

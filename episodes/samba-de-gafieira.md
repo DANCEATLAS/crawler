@@ -87,11 +87,11 @@ NARRATION: Sources: 5 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the Passo Básico · 13 min
+## Chapter 1 · First steps — the first steps of Samba de Gafieira · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the Passo Básico.
-NARRATION: Level: Bronze. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Samba de Gafieira.
+NARRATION: Level: beginner. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -114,7 +114,6 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NARRATION: Step 1: Passo Básico
 NARRATION: Step 2: Saída Lateral
 NARRATION: Footwork from the sources: Passo basico involves lateral movements that are almost in place; Saída Lateral involves a cross-body lead.
-NARRATION: Drill: Weight transfer
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -123,7 +122,6 @@ COUNTS: 1-2-3 / 4-5-6-7-8 · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Tirada ao lado
 NARRATION: Step 4: Caminhada
-NARRATION: Drill: Rhythm counting
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-2-3 / 4-5-6-7-8 · repetitions: 3
@@ -132,7 +130,6 @@ COUNTS: 1-2-3 / 4-5-6-7-8 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Partner connection
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -151,18 +148,18 @@ ON SCREEN: Track: lesson_full at 90 bpm
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the Passo Básico.
+NARRATION: You can now: the first steps of Samba de Gafieira.
 NARRATION: The dance is a social activity performed in dance halls, with a strong emphasis on the leader's role in protecting the partner and interpreting the music.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Execute the Saída Lateral · 13 min
+## Chapter 2 · Building the dance — the building the dance of Samba de Gafieira · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Execute the Saída Lateral.
-NARRATION: Level: Silver. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Samba de Gafieira.
+NARRATION: Level: intermediate. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -184,7 +181,6 @@ MUSIC: lesson_slow (clicks only until the step lands)
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Giro da Dama
 NARRATION: Step 2: Puladinho
-NARRATION: Drill: Cross-body lead
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -193,7 +189,6 @@ COUNTS: 1-2-3 / 4-5-6-7-8 · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Passo Básico: A basic step with a quick-quick-slow rhythm.
 NARRATION: Saída Lateral: A lateral exit or cross-body lead used to enter or exit patterns.
-NARRATION: Drill: Foot placement
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -203,7 +198,6 @@ COUNTS: 1-2-3 / 4-5-6-7-8 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Leading/following cues
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -222,18 +216,18 @@ ON SCREEN: Track: lesson_full at 90 bpm
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Execute the Saída Lateral.
+NARRATION: You can now: the building the dance of Samba de Gafieira.
 NARRATION: Key figures include Jaime Aroxa, Maria Antonieta, Carlinhos de Jesus, João Carlos Ramos, Jimmy de Oliveira, Marcello Chocolate, and Sheila Aquino.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Advanced flow and musicality · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Samba de Gafieira · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Advanced flow and musicality.
-NARRATION: Level: Gold. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Samba de Gafieira.
+NARRATION: Level: advanced. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -255,7 +249,6 @@ MUSIC: lesson_slow (clicks only until the step lands)
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Giro da Dama
 NARRATION: Step 2: Puladinho
-NARRATION: Drill: Dissociation exercises
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -263,7 +256,6 @@ COUNTS: 1-2-3 / 4-5-6-7-8 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Gancho: A hook step.
-NARRATION: Drill: Complex turns
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -273,7 +265,6 @@ COUNTS: 1-2-3 / 4-5-6-7-8 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Rhythmic interpretation
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -292,7 +283,7 @@ ON SCREEN: Track: lesson_full at 90 bpm
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Advanced flow and musicality.
+NARRATION: You can now: the dancing it fully of Samba de Gafieira.
 NARRATION: The dance is a descendant of the maxixe and has been influenced by Argentine tango, lundu, polka, and xótis.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

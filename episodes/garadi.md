@@ -90,11 +90,11 @@ NARRATION: Sources: 2 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Understanding the weight · 13 min
+## Chapter 1 · First steps — the first steps of Garadi · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Understanding the weight.
-NARRATION: Level: 1. Difficulty of the dance overall: advanced.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Garadi.
+NARRATION: Level: beginner. Difficulty of the dance overall: advanced.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -116,14 +116,12 @@ NEEDS: tempo, meter
 NARRATION: Step 1: Step firmly to engage the iron rings (anjali) on the lower legs
 NARRATION: Step 2: Execute rhythmic footwork to create a metallic clanging sound
 NARRATION: Footwork from the sources: Intricate movements designed to sound the iron rings
-NARRATION: Drill: Walking with weighted ankles to simulate the anjali rings
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Maintain a steady pace suitable for a multi-hour performance
-NARRATION: Drill: Basic rhythmic stomping to find a consistent beat
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 
@@ -138,9 +136,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid exhaustion; the dance requires pacing for 5-8 hour durations.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform rhythmic foot tapping while seated to sound the rings without the strain of standing for hours. · For children: The 'Vanara Army' game: children pretend to be the monkey army celebrating a victory.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform rhythmic foot tapping while seated to sound the rings without the strain of standing for hours. · For children: The 'Vanara Army' game: children pretend to be the monkey army celebrating a victory. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: .
@@ -150,18 +146,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Understanding the weight.
+NARRATION: You can now: the first steps of Garadi.
 NARRATION: Garadi is a ceremonial dance performed to celebrate divine victory.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Rhythmic clarity · 13 min
+## Chapter 2 · Building the dance — the building the dance of Garadi · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Rhythmic clarity.
-NARRATION: Level: 2. Difficulty of the dance overall: advanced.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Garadi.
+NARRATION: Level: intermediate. Difficulty of the dance overall: advanced.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -182,7 +178,6 @@ NEEDS: tempo, meter
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Step firmly to engage the iron rings (anjali) on the lower legs
 NARRATION: Step 2: Execute rhythmic footwork to create a metallic clanging sound
-NARRATION: Drill: Executing double-taps with the feet to create distinct metallic sounds
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -190,7 +185,6 @@ MUSIC: lesson_slow
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Maintain a steady pace suitable for a multi-hour performance
 NARRATION: Anjali striking: Rhythmic leg movements designed to make the ten iron rings on each leg collide
-NARRATION: Drill: Coordinating leg lifts with drum beats
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -206,9 +200,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid exhaustion; the dance requires pacing for 5-8 hour durations.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform rhythmic foot tapping while seated to sound the rings without the strain of standing for hours. · For children: The 'Vanara Army' game: children pretend to be the monkey army celebrating a victory.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform rhythmic foot tapping while seated to sound the rings without the strain of standing for hours. · For children: The 'Vanara Army' game: children pretend to be the monkey army celebrating a victory. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: .
@@ -218,18 +210,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Rhythmic clarity.
+NARRATION: You can now: the building the dance of Garadi.
 NARRATION: The sources do not name specific contemporary individual dancers or choreographers, focusing instead on the collective tradition of the community.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Endurance training · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Garadi · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Endurance training.
-NARRATION: Level: 3. Difficulty of the dance overall: advanced.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Garadi.
+NARRATION: Level: advanced. Difficulty of the dance overall: advanced.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -250,14 +242,12 @@ NEEDS: tempo, meter
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Execute rhythmic footwork to create a metallic clanging sound
 NARRATION: Step 2: Maintain a steady pace suitable for a multi-hour performance
-NARRATION: Drill: Sustaining a basic step pattern for 15 minutes without stopping
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Anjali striking: Rhythmic leg movements designed to make the ten iron rings on each leg collide
-NARRATION: Drill: Practicing the 'intricate movements' mentioned in sources while maintaining ring sound
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -273,9 +263,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid exhaustion; the dance requires pacing for 5-8 hour durations.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform rhythmic foot tapping while seated to sound the rings without the strain of standing for hours. · For children: The 'Vanara Army' game: children pretend to be the monkey army celebrating a victory.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform rhythmic foot tapping while seated to sound the rings without the strain of standing for hours. · For children: The 'Vanara Army' game: children pretend to be the monkey army celebrating a victory. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: .
@@ -285,7 +273,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Endurance training.
+NARRATION: You can now: the dancing it fully of Garadi.
 NARRATION: The dance claims a mythological lineage from the Vanara army of the Ramayana.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

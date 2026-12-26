@@ -2,7 +2,7 @@
  "slug": "kullawada",
  "name": "Kullawada",
  "pack_version": "e2",
- "built_at": "2026-12-26T03:48:18Z",
+ "built_at": "2026-12-26T07:57:20Z",
  "researched_at": "2026-12-23T17:34:30Z",
  "qc_score": 9.5,
  "status": "draft",
@@ -126,7 +126,7 @@
      "The dance is typically accompanied by large brass bands (bandas de bronce) common in Andean carnivals.",
      "The music is festive and rhythmic, usually in a 2/4 or 6/8 meter, providing a steady pulse for the processional walking steps and shoulder movements.",
      "Listen for the Trumpets, Trombones, Tubas, Bombo (bass drum).",
-     "The pulse is 2/4 or 6/8 at about 100 beats a minute.",
+     "The pulse is 2/4 or 6/8.",
      "A powerful, brass-heavy sound with a dominant bass drum pulse. The melodies are often pentatonic or minor-key but played with high energy and bright timbres."
     ],
     "on_screen": [
@@ -134,7 +134,10 @@
      "Listen later: Kullawada Tradicional — Banda Intercontinental Poopó",
      "Waveform or rhythm-pattern graphic: Constant, driving eighth-note pulse typical of Andean brass bands"
     ],
-    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original"
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "tempo"
+    ]
    },
    {
     "code": "costume",
@@ -219,16 +222,16 @@
   {
    "chapter": 1,
    "title": "First steps",
-   "goal": "Master the basic processional walk",
-   "level": "The Pulse",
+   "goal": "the first steps of Kullawada",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 1 — First steps. Today: Master the basic processional walk.",
-      "Level: The Pulse. Difficulty of the dance overall: intermediate."
+      "Chapter 1 — First steps. Today: the first steps of Kullawada.",
+      "Level: beginner. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -260,9 +263,12 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 70 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
@@ -271,8 +277,7 @@
      "narration": [
       "Step 1: Processional walking step in time with the brass band",
       "Step 2: Rhythmic shoulder shimmy (moving shoulders forward and back)",
-      "Footwork from the sources: Rhythmic marching steps, often with a slight bounce or lift on the beat.",
-      "Drill: Marching in place to a 2/4 beat"
+      "Footwork from the sources: Rhythmic marching steps, often with a slight bounce or lift on the beat."
      ],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); three repetitions",
@@ -288,8 +293,7 @@
      "duration_s": 150,
      "narration": [
       "Step 3: Spinning motion with the kapu (distaff) held in the hands",
-      "Step 4: Side-to-side swaying while maintaining the block formation",
-      "Drill: Walking forward with a slight lift on the 'and' count"
+      "Step 4: Side-to-side swaying while maintaining the block formation"
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo"
@@ -305,8 +309,7 @@
      "narration": [
       "Step A, then Step B, without stopping. Slow first.",
       "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: Maintaining a straight spine while walking"
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
      ],
      "on_screen": [
       "Split screen: front view / back view",
@@ -322,14 +325,10 @@
       "Avoid leaning forward; the rectangular hat must remain level. Do not drop the kapu."
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Perform the 'Hilado' hand motions and 'Hombreo' shoulder shimmies while seated, focusing on upper body rhythm. · For children: A 'weaving' relay where children must mimic the spinning motion while walking to a finish line."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Perform the 'Hilado' hand motions and 'Hombreo' shoulder shimmies while seated, focusing on upper body rhythm.",
-      "For children: A 'weaving' relay where children must mimic the spinning motion while walking to a finish line."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -342,7 +341,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 100 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -351,7 +350,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Master the basic processional walk.",
+      "You can now: the first steps of Kullawada.",
       "It is performed during major Catholic-Andean syncretic festivals such as the Carnival of Oruro, Fiesta del Gran Poder (La Paz), and the Feast of the Virgin of Candelaria (Puno).",
       "Next: Chapter 2."
      ],
@@ -366,16 +365,16 @@
   {
    "chapter": 2,
    "title": "Building the dance",
-   "goal": "Incorporate the spinning gestures",
-   "level": "The Loom",
+   "goal": "the building the dance of Kullawada",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 2 — Building the dance. Today: Incorporate the spinning gestures.",
-      "Level: The Loom. Difficulty of the dance overall: intermediate."
+      "Chapter 2 — Building the dance. Today: the building the dance of Kullawada.",
+      "Level: intermediate. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -407,9 +406,12 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 70 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
@@ -417,8 +419,7 @@
      "duration_s": 150,
      "narration": [
       "Step 1: Processional walking step in time with the brass band",
-      "Step 2: Rhythmic shoulder shimmy (moving shoulders forward and back)",
-      "Drill: Holding an imaginary distaff at chest height"
+      "Step 2: Rhythmic shoulder shimmy (moving shoulders forward and back)"
      ],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); three repetitions",
@@ -436,8 +437,7 @@
       "Step 3: Spinning motion with the kapu (distaff) held in the hands",
       "Step 4: Side-to-side swaying while maintaining the block formation",
       "El Hilado: The circular motion of the hands mimicking the twisting of wool onto a spindle.",
-      "Hombreo: The rapid, rhythmic forward-and-back movement of the shoulders.",
-      "Drill: Circular hand rotations in time with the feet"
+      "Hombreo: The rapid, rhythmic forward-and-back movement of the shoulders."
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo",
@@ -454,8 +454,7 @@
      "narration": [
       "Step A, then Step B, without stopping. Slow first.",
       "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: Synchronizing the 'pulling' motion of the wool with the step"
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
      ],
      "on_screen": [
       "Split screen: front view / back view",
@@ -471,14 +470,10 @@
       "Avoid leaning forward; the rectangular hat must remain level. Do not drop the kapu."
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Perform the 'Hilado' hand motions and 'Hombreo' shoulder shimmies while seated, focusing on upper body rhythm. · For children: A 'weaving' relay where children must mimic the spinning motion while walking to a finish line."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Perform the 'Hilado' hand motions and 'Hombreo' shoulder shimmies while seated, focusing on upper body rhythm.",
-      "For children: A 'weaving' relay where children must mimic the spinning motion while walking to a finish line."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -491,7 +486,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 100 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -500,7 +495,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Incorporate the spinning gestures.",
+      "You can now: the building the dance of Kullawada.",
       "The 'Waphuri' is the lead character, traditionally a satirical take on a Spanish man with a long-nosed mask.",
       "Next: Chapter 3."
      ],
@@ -515,16 +510,16 @@
   {
    "chapter": 3,
    "title": "Dancing it fully",
-   "goal": "Add the signature shoulder movement",
-   "level": "The Shimmy",
+   "goal": "the dancing it fully of Kullawada",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 3 — Dancing it fully. Today: Add the signature shoulder movement.",
-      "Level: The Shimmy. Difficulty of the dance overall: intermediate."
+      "Chapter 3 — Dancing it fully. Today: the dancing it fully of Kullawada.",
+      "Level: advanced. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -556,9 +551,12 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 70 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
@@ -566,8 +564,7 @@
      "duration_s": 150,
      "narration": [
       "Step 1: Spinning motion with the kapu (distaff) held in the hands",
-      "Step 2: Side-to-side swaying while maintaining the block formation",
-      "Drill: Isolating the shoulders for forward/back movement"
+      "Step 2: Side-to-side swaying while maintaining the block formation"
      ],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); three repetitions",
@@ -583,8 +580,7 @@
      "duration_s": 150,
      "narration": [
       "El Hilado: The circular motion of the hands mimicking the twisting of wool onto a spindle.",
-      "Hombreo: The rapid, rhythmic forward-and-back movement of the shoulders.",
-      "Drill: Double-time shoulder shimmies over a slow walk"
+      "Hombreo: The rapid, rhythmic forward-and-back movement of the shoulders."
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo",
@@ -601,8 +597,7 @@
      "narration": [
       "Step A, then Step B, without stopping. Slow first.",
       "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: Combining the kapu motion with the shoulder shimmy"
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
      ],
      "on_screen": [
       "Split screen: front view / back view",
@@ -618,14 +613,10 @@
       "Avoid leaning forward; the rectangular hat must remain level. Do not drop the kapu."
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Perform the 'Hilado' hand motions and 'Hombreo' shoulder shimmies while seated, focusing on upper body rhythm. · For children: A 'weaving' relay where children must mimic the spinning motion while walking to a finish line."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Perform the 'Hilado' hand motions and 'Hombreo' shoulder shimmies while seated, focusing on upper body rhythm.",
-      "For children: A 'weaving' relay where children must mimic the spinning motion while walking to a finish line."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -638,7 +629,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 100 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -647,7 +638,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Add the signature shoulder movement.",
+      "You can now: the dancing it fully of Kullawada.",
       "The dance descends from Pre-Hispanic Aymara textile rituals.",
       "You know the dance. Go and dance it with people."
      ],
@@ -664,7 +655,7 @@
   "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
   "rights_status": "not_assessed",
   "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
-  "tempo_bpm": 100,
+  "tempo_bpm": null,
   "meter": "2/4 or 6/8",
   "rhythm_pattern": "Constant, driving eighth-note pulse typical of Andean brass bands",
   "instruments": [
@@ -687,7 +678,7 @@
   "listen_before_composing": [
    "Kullawada Tradicional — Banda Intercontinental Poopó"
   ],
-  "prompt": "Original instrumental composition in the musical world of Kullawada (Bolivia). Meter 2/4 or 6/8. Tempo about 100 bpm. Rhythm pattern: Constant, driving eighth-note pulse typical of Andean brass bands. Instruments: Trumpets, Trombones, Tubas, Bombo (bass drum), Snare drum, Cymbals. Vocal style: Instrumental-focused; occasional group shouts or chants. Form: Binary or Ternary repetitive sections for long-distance procession. Mood: festive, stately, rhythmic, triumphant. It should sound like this: A powerful, brass-heavy sound with a dominant bass drum pulse. The melodies are often pentatonic or minor-key but played with high energy and bright timbres. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "prompt": "Original instrumental composition in the musical world of Kullawada (Bolivia). Meter 2/4 or 6/8. Rhythm pattern: Constant, driving eighth-note pulse typical of Andean brass bands. Instruments: Trumpets, Trombones, Tubas, Bombo (bass drum), Snare drum, Cymbals. Vocal style: Instrumental-focused; occasional group shouts or chants. Form: Binary or Ternary repetitive sections for long-distance procession. Mood: festive, stately, rhythmic, triumphant. It should sound like this: A powerful, brass-heavy sound with a dominant bass drum pulse. The melodies are often pentatonic or minor-key but played with high energy and bright timbres. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
   "tracks": [
    {
     "id": "theme",
@@ -703,13 +694,13 @@
     "id": "lesson_slow",
     "use": "chapters: step practice",
     "length_s": 240,
-    "tempo_bpm": 70
+    "tempo_bpm": null
    },
    {
     "id": "lesson_full",
     "use": "chapters: dance it to the music",
     "length_s": 240,
-    "tempo_bpm": 100
+    "tempo_bpm": null
    }
   ],
   "rules": [
@@ -821,6 +812,7 @@
   ]
  },
  "gaps": [
+  "tempo (bpm)",
   "a verified recording to listen to",
   "licensed images (3 needed)",
   "licensed reference footage"
@@ -834,6 +826,6 @@
  "claims_verified": 7,
  "claims": 7,
  "polished": false,
- "input_fingerprint": "c61695b952ba049bc9f328d95e2f14f23a5bad398c503bd6f4a9bd9e6516a973",
+ "input_fingerprint": "d037ffb4a581b34b1e58a94d3d931628fb2dd451d64691dead32ffeaba72602c",
  "hero_checked": "pass"
 }

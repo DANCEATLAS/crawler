@@ -92,11 +92,11 @@ NARRATION: Sources: 3 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the syncopated knee bounce and upright posture matching the dhol beat. · 13 min
+## Chapter 1 · First steps — the first steps of Bhangra · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the syncopated knee bounce and upright posture matching the dhol beat..
-NARRATION: Level: Level 1: The Pulse. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Bhangra.
+NARRATION: Level: beginner. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -119,7 +119,6 @@ NEEDS: tempo, meter
 NARRATION: Step 1: Gather in an open circular formation facing the central dhol player.
 NARRATION: Step 2: Execute rhythmic vertical body bends coordinated with the syncopated swinging beats of the drum.
 NARRATION: Footwork from the sources: Vigorous alternating kicks, expansive leaps, and dynamic stepping patterns that shift with every vocal couplet.
-NARRATION: Drill: Stand with feet shoulder-width apart and practice deep rhythmic knee bends on weak-beat accents.
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 8
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -128,7 +127,6 @@ COUNTS: 5-6-7-8 · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Raise arms overhead with outward thrusting shoulder and arm movements.
 NARRATION: Step 4: Perform high alternating kicks and leaps while progressing around the circle.
-NARRATION: Drill: Add continuous alternating shoulder shrugs in time with the percussion.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 5-6-7-8 · repetitions: 3
@@ -137,7 +135,6 @@ COUNTS: 5-6-7-8 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Coordinate the bounce with an open circular travel path.
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -147,9 +144,7 @@ NARRATION: Avoid dancing with a rigid upper torso or disconnected shoulders; pro
 NARRATION: Teachers of this dance warn against: slams foot down with the entire foot, which can hurt the shin
 NARRATION: Teachers of this dance warn against: leaving too much space in between feet during the dhamaal step
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform rhythmic upper-body bends and alternating shoulder lifts while seated, raising hands overhead on vocal accents without kicking. · For children: Circle around a leader mimicking the dhol; when the leader shouts 'Bale-Bale', freeze in an overhead leaping pose.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform rhythmic upper-body bends and alternating shoulder lifts while seated, raising hands overhead on vocal accents without kicking. · For children: Circle around a leader mimicking the dhol; when the leader shouts 'Bale-Bale', freeze in an overhead leaping pose. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 5-6-7-8.
@@ -159,18 +154,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the syncopated knee bounce and upright posture matching the dhol beat..
+NARRATION: You can now: the first steps of Bhangra.
 NARRATION: Historically tied to wheat cultivation, bhangra was performed during the spring Vaisakhi harvest season between April and early May, as well as on full moon nights after wheat seeds were planted.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Integrate thrusting overhead arms and basic forward kicks. · 13 min
+## Chapter 2 · Building the dance — the building the dance of Bhangra · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Integrate thrusting overhead arms and basic forward kicks..
-NARRATION: Level: Level 2: Arms and Elevation. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Bhangra.
+NARRATION: Level: intermediate. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -191,7 +186,6 @@ NEEDS: tempo, meter
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Shift stepping sequence when the vocalists finish a boli couplet, shouting refrains such as 'Bale-Bale' and 'Oai-Oai'.
-NARRATION: Drill: Raise both arms overhead with elbows slightly bent, pulsing wrists on drum accents.
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 8
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -200,7 +194,6 @@ COUNTS: 5-6-7-8 · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Khuṇḍā manipulation: Rhythmic wielding and brandishing of a long wooden crook staff derived from traditional martial dances.
 NARRATION: Boli step transition: An abrupt shift in footwork and stepping executed immediately following the singing of a poetic couplet.
-NARRATION: Drill: Execute low alternating kicks forward while maintaining the bounce.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -210,7 +203,6 @@ COUNTS: 5-6-7-8 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Combine kicks and raised arm thrusts while vocalizing refrains like 'Bale-Bale'.
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -220,9 +212,7 @@ NARRATION: Avoid dancing with a rigid upper torso or disconnected shoulders; pro
 NARRATION: Teachers of this dance warn against: slams foot down with the entire foot, which can hurt the shin
 NARRATION: Teachers of this dance warn against: leaving too much space in between feet during the dhamaal step
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform rhythmic upper-body bends and alternating shoulder lifts while seated, raising hands overhead on vocal accents without kicking. · For children: Circle around a leader mimicking the dhol; when the leader shouts 'Bale-Bale', freeze in an overhead leaping pose.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform rhythmic upper-body bends and alternating shoulder lifts while seated, raising hands overhead on vocal accents without kicking. · For children: Circle around a leader mimicking the dhol; when the leader shouts 'Bale-Bale', freeze in an overhead leaping pose. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 5-6-7-8.
@@ -232,18 +222,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Integrate thrusting overhead arms and basic forward kicks..
+NARRATION: You can now: the building the dance of Bhangra.
 NARRATION: Key figures in the codification of staged bhangra include the Deepak brothers of Sunam (Manohar, Avtar, and Gurbachan) and master dhol drummer Bhana Ram Sunami, who developed the style patronized by the Maharaja of Patiala in 1953.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Execute explosive leaps and respond to boli phrase changes. · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Bhangra · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Execute explosive leaps and respond to boli phrase changes..
-NARRATION: Level: Level 3: Leaps and Transitions. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Bhangra.
+NARRATION: Level: advanced. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -265,7 +255,6 @@ NEEDS: tempo, meter
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Perform high alternating kicks and leaps while progressing around the circle.
 NARRATION: Step 2: Shift stepping sequence when the vocalists finish a boli couplet, shouting refrains such as 'Bale-Bale' and 'Oai-Oai'.
-NARRATION: Drill: Practice explosive vertical jumps landing softly on the balls of both feet.
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 8
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -273,7 +262,6 @@ COUNTS: 5-6-7-8 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Acrobatic leaps: High vertical leaps and acrobatic feats integrated into the circular dance pattern.
-NARRATION: Drill: Perform a four-count stepping pattern and abruptly change footwork on a vocal call.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -283,7 +271,6 @@ COUNTS: 5-6-7-8 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Rehearse holding and raising the khuṇḍā staff during dynamic travel.
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -293,9 +280,7 @@ NARRATION: Avoid dancing with a rigid upper torso or disconnected shoulders; pro
 NARRATION: Teachers of this dance warn against: slams foot down with the entire foot, which can hurt the shin
 NARRATION: Teachers of this dance warn against: leaving too much space in between feet during the dhamaal step
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform rhythmic upper-body bends and alternating shoulder lifts while seated, raising hands overhead on vocal accents without kicking. · For children: Circle around a leader mimicking the dhol; when the leader shouts 'Bale-Bale', freeze in an overhead leaping pose.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform rhythmic upper-body bends and alternating shoulder lifts while seated, raising hands overhead on vocal accents without kicking. · For children: Circle around a leader mimicking the dhol; when the leader shouts 'Bale-Bale', freeze in an overhead leaping pose. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 5-6-7-8.
@@ -305,7 +290,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Execute explosive leaps and respond to boli phrase changes..
+NARRATION: You can now: the dancing it fully of Bhangra.
 NARRATION: Bhangra traces kinetic roots to martial dances like the bagha through its use of the khuṇḍā staff.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

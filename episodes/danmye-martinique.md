@@ -90,11 +90,11 @@ NARRATION: Sources: 3 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master ceremonial entrance and basic stance changes. · 13 min
+## Chapter 1 · First steps — the first steps of Danmye · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master ceremonial entrance and basic stance changes..
-NARRATION: Level: Beginner. Difficulty of the dance overall: advanced.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Danmye.
+NARRATION: Level: beginner. Difficulty of the dance overall: advanced.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -118,7 +118,6 @@ NEEDS: tempo, meter
 NARRATION: Step 1: alélawonn (circling the space in cadence)
 NARRATION: Step 2: monté matjé tanbou-a (approaching the drum to build focus and energy)
 NARRATION: Footwork from the sources: Circling walks, leaps, sweep kicks (balé), circular inverted kicks (wolo), and rapid crouches.
-NARRATION: Drill: Practice alélawonn cadence walking around a circle.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -126,7 +125,6 @@ MUSIC: lesson_slow
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: lonè-respé (formal bow to the drum, referee, partner, and lawonn)
 NARRATION: Step 4: pozisyon kò doubout (entering the upright combat posture)
-NARRATION: Drill: Perform lonè-respé formal bow to the drum.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 
@@ -134,7 +132,6 @@ MUSIC: lesson_slow
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Shift between upright stance (pozisyon kò doubout) and low stance (pozisyon kò ba).
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -142,9 +139,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Striking with full uncalibrated force; direct forceful contact is restricted in modern practice to prevent injury.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform arm strikes (kou épi lanmen) and defensive dodges (eskiv) while seated, maintaining chest upright. · For children: Play 'Follow the Tambou': children circle in alélawonn, freeze in a low posture when drumming stops, and perform non-contact high-fives as dodge drills.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform arm strikes (kou épi lanmen) and defensive dodges (eskiv) while seated, maintaining chest upright. · For children: Play 'Follow the Tambou': children circle in alélawonn, freeze in a low posture when drumming stops, and perform non-contact high-fives as dodge drills. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: .
@@ -154,17 +149,17 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master ceremonial entrance and basic stance changes..
+NARRATION: You can now: the first steps of Danmye.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Execute core defense and non-contact footwork. · 13 min
+## Chapter 2 · Building the dance — the building the dance of Danmye · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Execute core defense and non-contact footwork..
-NARRATION: Level: Intermediate. Difficulty of the dance overall: advanced.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Danmye.
+NARRATION: Level: intermediate. Difficulty of the dance overall: advanced.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -187,7 +182,6 @@ NEEDS: tempo, meter
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: pozisyon kò ba (dropping to a low combat posture)
 NARRATION: Step 2: eskiv (evading an incoming strike)
-NARRATION: Drill: Practice defensive dodging (eskiv) against timed cues.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -195,7 +189,6 @@ MUSIC: lesson_slow
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: alélawonn: Circling run, walk, or leap in cadence around the combat ring before fighting.
 NARRATION: wolo: Inverted circular kick executed while shifting balance to the ground or hands.
-NARRATION: Drill: Perform controlled non-contact kicks (alawonn, balé).
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -204,7 +197,6 @@ MUSIC: lesson_slow
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Execute fluid transitions down to very low posture (pozisyon kò ba atè).
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -212,9 +204,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Striking with full uncalibrated force; direct forceful contact is restricted in modern practice to prevent injury.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform arm strikes (kou épi lanmen) and defensive dodges (eskiv) while seated, maintaining chest upright. · For children: Play 'Follow the Tambou': children circle in alélawonn, freeze in a low posture when drumming stops, and perform non-contact high-fives as dodge drills.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform arm strikes (kou épi lanmen) and defensive dodges (eskiv) while seated, maintaining chest upright. · For children: Play 'Follow the Tambou': children circle in alélawonn, freeze in a low posture when drumming stops, and perform non-contact high-fives as dodge drills. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: .
@@ -224,18 +214,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Execute core defense and non-contact footwork..
+NARRATION: You can now: the building the dance of Danmye.
 NARRATION: Historically, elite fighters were honored with the title 'majò'.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Combine strikes, circular kicks, and drumming cues in live circle practice. · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Danmye · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Combine strikes, circular kicks, and drumming cues in live circle practice..
-NARRATION: Level: Advanced. Difficulty of the dance overall: advanced.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Danmye.
+NARRATION: Level: advanced. Difficulty of the dance overall: advanced.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -258,14 +248,12 @@ NEEDS: tempo, meter
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: pozisyon kò ba (dropping to a low combat posture)
 NARRATION: Step 2: eskiv (evading an incoming strike)
-NARRATION: Drill: Drill inverted circular kicks (wolo) returning smoothly to base posture.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: eskiv: Fluid defensive dodge to evade incoming strikes.
-NARRATION: Drill: Practice lité an déviyasyon grappling entry using opponent momentum.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -274,7 +262,6 @@ MUSIC: lesson_slow
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Engage in rhythmic combat flow matching tambou tempo shifts.
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -282,9 +269,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Striking with full uncalibrated force; direct forceful contact is restricted in modern practice to prevent injury.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform arm strikes (kou épi lanmen) and defensive dodges (eskiv) while seated, maintaining chest upright. · For children: Play 'Follow the Tambou': children circle in alélawonn, freeze in a low posture when drumming stops, and perform non-contact high-fives as dodge drills.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform arm strikes (kou épi lanmen) and defensive dodges (eskiv) while seated, maintaining chest upright. · For children: Play 'Follow the Tambou': children circle in alélawonn, freeze in a low posture when drumming stops, and perform non-contact high-fives as dodge drills. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: .
@@ -294,7 +279,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Combine strikes, circular kicks, and drumming cues in live circle practice..
+NARRATION: You can now: the dancing it fully of Danmye.
 NARRATION: Derived from West and Central African martial arts (including Bantu engolo and West African wrestling traditions) brought to Martinique by enslaved Africans.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

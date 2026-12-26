@@ -2,7 +2,7 @@
 
 *Status: draft · built 2026-12-26 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): a verified recording to listen to; licensed images (3 needed)
+**Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; licensed images (3 needed)
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)
@@ -47,12 +47,13 @@ MUSIC: diegetic (the video's own sound), underscore under narration
 NARRATION: Huayno is played in 2/4 time with a stressed first beat followed by two short beats.
 NARRATION: Melodies are traditionally pentatonic, though Spanish influence introduced diatonic scales.
 NARRATION: Listen for the quena, siku, charango, harp.
-NARRATION: The pulse is 2/4 at about 100 beats a minute.
+NARRATION: The pulse is 2/4.
 NARRATION: A bright, driving sound characterized by the sharp attack of the charango and the breathy tones of the quena, underpinned by a constant, galloping 2/4 rhythm.
 ON SCREEN: Instrument names on screen as each is mentioned
 ON SCREEN: Listen later: Valicha — Miguel Angel Hurtado; Adiós pueblo de Ayacucho — Estanislao Medina
 ON SCREEN: Waveform or rhythm-pattern graphic: One stressed beat followed by two short beats (quarter note, two eighth notes).
 MUSIC: the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original
+NEEDS: tempo
 
 ### 6. The costume and the setting (60 s) · `costume`
 NARRATION: While specific costumes vary by region, the dance is frequently associated with the 'pollera' (layered skirts) worn by women.
@@ -93,11 +94,11 @@ NARRATION: Sources: 6 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the 2/4 Huayno pulse · 13 min
+## Chapter 1 · First steps — the first steps of Huayno · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the 2/4 Huayno pulse.
-NARRATION: Level: 1. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Huayno.
+NARRATION: Level: beginner. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -113,14 +114,14 @@ NARRATION: Count: 1-2-3-4-5-hey. The meter is 2/4.
 NARRATION: Rhythm pattern: One stressed beat followed by two short beats (quarter note, two eighth notes)..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 70 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Wayñukuy: The man offers his right arm or places a handkerchief on the woman's shoulder to invite her.
 NARRATION: Step 2: Paseo: The couple walks together around the dance area to establish the space.
 NARRATION: Footwork from the sources: Agile and vigorous stamping (zapateo) following the 2/4 beat.
-NARRATION: Drill: Clap the long-short-short rhythm
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -129,7 +130,6 @@ COUNTS: 1-2-3-4-5-hey · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Zapateo: Agile and vigorous stamping of the feet in time with the 2/4 rhythm.
 NARRATION: Step 4: Shoulder Brush: Partners face each other and turn, lightly touching shoulders as they rotate.
-NARRATION: Drill: March in place to the stressed first beat
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4-5-hey · repetitions: 3
@@ -138,7 +138,6 @@ COUNTS: 1-2-3-4-5-hey · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Practice the 'paseo' walk with a partner
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -146,30 +145,28 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid excessive body contact; the interaction should be playful and roguish rather than intimate.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the 2/4 rhythm using hand-clapping on the lap and gentle heel-tapping. · For children: A 'follow the leader' game using the handkerchief invitation and the 'paseo' walk.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the 2/4 rhythm using hand-clapping on the lap and gentle heel-tapping. · For children: A 'follow the leader' game using the handkerchief invitation and the 'paseo' walk. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4-5-hey.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 100 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the 2/4 Huayno pulse.
+NARRATION: You can now: the first steps of Huayno.
 NARRATION: The Huayno is a social dance used for courtship and celebration.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Basic Zapateo and Invitation · 13 min
+## Chapter 2 · Building the dance — the building the dance of Huayno · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Basic Zapateo and Invitation.
-NARRATION: Level: 2. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Huayno.
+NARRATION: Level: intermediate. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -185,12 +182,12 @@ NARRATION: Count: 1-2-3-4-5-hey. The meter is 2/4.
 NARRATION: Rhythm pattern: One stressed beat followed by two short beats (quarter note, two eighth notes)..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 70 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Fuga: An accelerated final section with intensified footwork and rhythmic energy.
-NARRATION: Drill: Perform the wayñukuy arm offer
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -199,7 +196,6 @@ COUNTS: 1-2-3-4-5-hey · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Zapateo: Vigorous rhythmic stamping of the feet against the ground.
 NARRATION: Wayñukuy: The formal invitation gesture using the arm or a handkerchief.
-NARRATION: Drill: Execute low-impact rhythmic stamping
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -209,7 +205,6 @@ COUNTS: 1-2-3-4-5-hey · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Coordinate the shoulder-to-shoulder turn
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -217,30 +212,28 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid excessive body contact; the interaction should be playful and roguish rather than intimate.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the 2/4 rhythm using hand-clapping on the lap and gentle heel-tapping. · For children: A 'follow the leader' game using the handkerchief invitation and the 'paseo' walk.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the 2/4 rhythm using hand-clapping on the lap and gentle heel-tapping. · For children: A 'follow the leader' game using the handkerchief invitation and the 'paseo' walk. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4-5-hey.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Independent couples; often involves a promenade (paseo) followed by dancing in place or in a circle.
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 100 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Basic Zapateo and Invitation.
+NARRATION: You can now: the building the dance of Huayno.
 NARRATION: Key figures include composers like Miguel Angel Hurtado ('Valicha') and Daniel Alomía Robles ('El Cóndor Pasa').
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — The Fuga and Performance · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Huayno · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: The Fuga and Performance.
-NARRATION: Level: 3. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Huayno.
+NARRATION: Level: advanced. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -256,13 +249,13 @@ NARRATION: Count: 1-2-3-4-5-hey. The meter is 2/4.
 NARRATION: Rhythm pattern: One stressed beat followed by two short beats (quarter note, two eighth notes)..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 70 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Shoulder Brush: Partners face each other and turn, lightly touching shoulders as they rotate.
 NARRATION: Step 2: Fuga: An accelerated final section with intensified footwork and rhythmic energy.
-NARRATION: Drill: Increase stamping speed for the fuga section
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -271,7 +264,6 @@ COUNTS: 1-2-3-4-5-hey · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Zapateo: Vigorous rhythmic stamping of the feet against the ground.
 NARRATION: Wayñukuy: The formal invitation gesture using the arm or a handkerchief.
-NARRATION: Drill: Maintain roguish facial expressions while dancing
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -281,7 +273,6 @@ COUNTS: 1-2-3-4-5-hey · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Combine all steps into a continuous social sequence
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -289,19 +280,17 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid excessive body contact; the interaction should be playful and roguish rather than intimate.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the 2/4 rhythm using hand-clapping on the lap and gentle heel-tapping. · For children: A 'follow the leader' game using the handkerchief invitation and the 'paseo' walk.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the 2/4 rhythm using hand-clapping on the lap and gentle heel-tapping. · For children: A 'follow the leader' game using the handkerchief invitation and the 'paseo' walk. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4-5-hey.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Independent couples; often involves a promenade (paseo) followed by dancing in place or in a circle.
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 100 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: The Fuga and Performance.
+NARRATION: You can now: the dancing it fully of Huayno.
 NARRATION: The Huayno is considered a descendant of the Inca 'Cachua' dance.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts
@@ -310,9 +299,9 @@ MUSIC: theme (10 s)
 
 ## Music brief (original, copyright-free)
 
-Original instrumental composition in the musical world of Huayno (Peru). Meter 2/4. Tempo about 100 bpm. Rhythm pattern: One stressed beat followed by two short beats (quarter note, two eighth notes).. Instruments: quena, siku, charango, harp, violin, guitar, saxophone, accordion. Vocal style: High-pitched vocals, often sung in Quechua or Aymara, using verse pairs with slight variations.. Form: Two-part structure: a calm introductory movement followed by a faster instrumental section.. Mood: joyful, roguish, nostalgic, energetic. It should sound like this: A bright, driving sound characterized by the sharp attack of the charango and the breathy tones of the quena, underpinned by a constant, galloping 2/4 rhythm. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
+Original instrumental composition in the musical world of Huayno (Peru). Meter 2/4. Rhythm pattern: One stressed beat followed by two short beats (quarter note, two eighth notes).. Instruments: quena, siku, charango, harp, violin, guitar, saxophone, accordion. Vocal style: High-pitched vocals, often sung in Quechua or Aymara, using verse pairs with slight variations.. Form: Two-part structure: a calm introductory movement followed by a faster instrumental section.. Mood: joyful, roguish, nostalgic, energetic. It should sound like this: A bright, driving sound characterized by the sharp attack of the charango and the breathy tones of the quena, underpinned by a constant, galloping 2/4 rhythm. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
 
-Tracks: theme (cold open and closing, 30 s); underscore (narration bed, low dynamics, 180 s); lesson_slow (chapters: step practice, 240 s, 70 bpm); lesson_full (chapters: dance it to the music, 240 s, 100 bpm)
+Tracks: theme (cold open and closing, 30 s); underscore (narration bed, low dynamics, 180 s); lesson_slow (chapters: step practice, 240 s); lesson_full (chapters: dance it to the music, 240 s)
 
 Listen before composing (never copy): Valicha — Miguel Angel Hurtado; Adiós pueblo de Ayacucho — Estanislao Medina
 

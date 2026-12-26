@@ -84,11 +84,11 @@ NARRATION: Sources: 2 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master fast upper-body directional pointing to percussive timing · 13 min
+## Chapter 1 · First steps — the first steps of Mako (dance) · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master fast upper-body directional pointing to percussive timing.
-NARRATION: Level: Beginner. Difficulty of the dance overall: advanced.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Mako (dance).
+NARRATION: Level: beginner. Difficulty of the dance overall: advanced.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -112,7 +112,6 @@ NEEDS: tempo, meter
 NARRATION: Step 1: Point rapidly in designated directions
 NARRATION: Step 2: Run in quick dynamic paths
 NARRATION: Footwork from the sources: Fast running and rapid re-orientation on the feet
-NARRATION: Drill: Practice rapid directional hand points on fast drum beats
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -133,9 +132,7 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 ON SCREEN: Correction withheld until evidence is available
-ON SCREEN: Options card: Seated or supported option: Execute fast arm-pointing gestures in various directions while seated comfortably. · For children: A fast-paced movement game where children react to drum beats by pointing in target directions or freezing in a sit.
 MUSIC: silence
-OPTIONS: Seated or supported option: Execute fast arm-pointing gestures in various directions while seated comfortably. · For children: A fast-paced movement game where children react to drum beats by pointing in target directions or freezing in a sit. (options are derived teaching suggestions, not facts from the sources)
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
@@ -146,18 +143,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master fast upper-body directional pointing to percussive timing.
+NARRATION: You can now: the first steps of Mako (dance).
 NARRATION: The songs reflect themes of daily life, nature, and the Bible.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Execute controlled transitions from standing to sitting and rolling · 13 min
+## Chapter 2 · Building the dance — the building the dance of Mako (dance) · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Execute controlled transitions from standing to sitting and rolling.
-NARRATION: Level: Intermediate. Difficulty of the dance overall: advanced.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Mako (dance).
+NARRATION: Level: intermediate. Difficulty of the dance overall: advanced.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -179,7 +176,6 @@ NEEDS: tempo, meter
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Lie down flat and recover quickly to standing
-NARRATION: Drill: Practice dropping into a seated roll and returning upright
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -201,9 +197,7 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 ON SCREEN: Correction withheld until evidence is available
-ON SCREEN: Options card: Seated or supported option: Execute fast arm-pointing gestures in various directions while seated comfortably. · For children: A fast-paced movement game where children react to drum beats by pointing in target directions or freezing in a sit.
 MUSIC: silence
-OPTIONS: Seated or supported option: Execute fast arm-pointing gestures in various directions while seated comfortably. · For children: A fast-paced movement game where children react to drum beats by pointing in target directions or freezing in a sit. (options are derived teaching suggestions, not facts from the sources)
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
@@ -214,18 +208,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Execute controlled transitions from standing to sitting and rolling.
+NARRATION: You can now: the building the dance of Mako (dance).
 NARRATION: ʻI.F. Helu is cited in scholarly documentation surrounding the dance.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Perform the complete rapid succession of running, pointing, rolling, and lying down · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Mako (dance) · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Perform the complete rapid succession of running, pointing, rolling, and lying down.
-NARRATION: Level: Advanced. Difficulty of the dance overall: advanced.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Mako (dance).
+NARRATION: Level: advanced. Difficulty of the dance overall: advanced.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -248,7 +242,6 @@ NEEDS: tempo, meter
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Roll along the floor
 NARRATION: Step 2: Lie down flat and recover quickly to standing
-NARRATION: Drill: Execute full dynamic sequence at maximum percussive tempo
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -270,9 +263,7 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 ON SCREEN: Correction withheld until evidence is available
-ON SCREEN: Options card: Seated or supported option: Execute fast arm-pointing gestures in various directions while seated comfortably. · For children: A fast-paced movement game where children react to drum beats by pointing in target directions or freezing in a sit.
 MUSIC: silence
-OPTIONS: Seated or supported option: Execute fast arm-pointing gestures in various directions while seated comfortably. · For children: A fast-paced movement game where children react to drum beats by pointing in target directions or freezing in a sit. (options are derived teaching suggestions, not facts from the sources)
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
@@ -283,7 +274,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Perform the complete rapid succession of running, pointing, rolling, and lying down.
+NARRATION: You can now: the dancing it fully of Mako (dance).
 NARRATION: Categorised as a subclass of Tongan dance originating in ʻUvea.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

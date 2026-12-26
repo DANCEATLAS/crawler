@@ -92,11 +92,11 @@ NARRATION: Sources: 3 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master finger, wrist, and elbow isolations · 13 min
+## Chapter 1 · First steps — the first steps of Lazgi (Khorezm Dance) · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master finger, wrist, and elbow isolations.
-NARRATION: Level: Beginner. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Lazgi (Khorezm Dance).
+NARRATION: Level: beginner. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -120,7 +120,6 @@ NEEDS: tempo
 NARRATION: Step 1: Awaken fingers, wrists, and elbows while keeping knees slightly bent
 NARRATION: Step 2: Isolate shoulder shakes in sync with the 6/8 pulse
 NARRATION: Footwork from the sources: Complex step combinations performed on bent legs
-NARRATION: Drill: Practice wrist rotations in slow 6/8 count
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -129,7 +128,6 @@ COUNTS: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only) · r
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Step on bent knees while executing rapid hand flutter
 NARRATION: Step 4: Accelerate footwork and body turns as tempo increases
-NARRATION: Drill: Isolate individual finger flexes keeping arms relaxed
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only) · repetitions: 3
@@ -138,7 +136,6 @@ COUNTS: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only) · r
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Combine wrist turns with slight knee bends
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -146,9 +143,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid starting at maximum speed; the dance must build gradually from fingers to full body.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform finger, wrist, elbow, and shoulder isolations from a secure chair, following the 6/8 musical rhythm without stepping. · For children: Play 'Soul Awakening', starting frozen like clay statues and reviving one body part at a time as the music speeds up.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform finger, wrist, elbow, and shoulder isolations from a secure chair, following the 6/8 musical rhythm without stepping. · For children: Play 'Soul Awakening', starting frozen like clay statues and reviving one body part at a time as the music speeds up. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only).
@@ -158,18 +153,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master finger, wrist, and elbow isolations.
+NARRATION: You can now: the first steps of Lazgi (Khorezm Dance).
 NARRATION: Lazgi symbolizes the soul animating the human body and warming the spirit.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Integrate shoulder shaking and footwork on bent knees · 13 min
+## Chapter 2 · Building the dance — the building the dance of Lazgi (Khorezm Dance) · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Integrate shoulder shaking and footwork on bent knees.
-NARRATION: Level: Intermediate. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Lazgi (Khorezm Dance).
+NARRATION: Level: intermediate. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -191,7 +186,6 @@ NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Execute final energetic full-body sequence and freeze abruptly on the closing beat
-NARRATION: Drill: Maintain bent-knee stance while stepping to a 6/8 meter
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -200,7 +194,6 @@ COUNTS: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only) · r
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Finger and Wrist Awakening: Initial slow isolation starting from fingers, wrists, and elbows
 NARRATION: Shoulder Shaking: Rapid tremolo of the shoulders on bent legs
-NARRATION: Drill: Execute rapid shoulder shivers during stepping patterns
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -210,7 +203,6 @@ COUNTS: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only) · r
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Attach hand bells to practice steady rhythmic shaking
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -218,9 +210,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid starting at maximum speed; the dance must build gradually from fingers to full body.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform finger, wrist, elbow, and shoulder isolations from a secure chair, following the 6/8 musical rhythm without stepping. · For children: Play 'Soul Awakening', starting frozen like clay statues and reviving one body part at a time as the music speeds up.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform finger, wrist, elbow, and shoulder isolations from a secure chair, following the 6/8 musical rhythm without stepping. · For children: Play 'Soul Awakening', starting frozen like clay statues and reviving one body part at a time as the music speeds up. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only).
@@ -230,18 +220,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Integrate shoulder shaking and footwork on bent knees.
+NARRATION: You can now: the building the dance of Lazgi (Khorezm Dance).
 NARRATION: Dancers Tamara Khanum, Mukarrama Turgunbayeva, and Gavhar Matyakubova brought the dance to world stages.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Perform full structural acceleration with sudden stop · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Lazgi (Khorezm Dance) · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Perform full structural acceleration with sudden stop.
-NARRATION: Level: Advanced. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Lazgi (Khorezm Dance).
+NARRATION: Level: advanced. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -264,7 +254,6 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Accelerate footwork and body turns as tempo increases
 NARRATION: Step 2: Execute final energetic full-body sequence and freeze abruptly on the closing beat
-NARRATION: Drill: Drill section transitions from slow to medium to maximum tempo
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -273,7 +262,6 @@ COUNTS: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only) · r
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Finger and Wrist Awakening: Initial slow isolation starting from fingers, wrists, and elbows
 NARRATION: Shoulder Shaking: Rapid tremolo of the shoulders on bent legs
-NARRATION: Drill: Execute male heroic or female lyrical stylizations
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -283,7 +271,6 @@ COUNTS: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only) · r
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Practice sudden, precise stopping on the final beat
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -291,9 +278,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid starting at maximum speed; the dance must build gradually from fingers to full body.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform finger, wrist, elbow, and shoulder isolations from a secure chair, following the 6/8 musical rhythm without stepping. · For children: Play 'Soul Awakening', starting frozen like clay statues and reviving one body part at a time as the music speeds up.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform finger, wrist, elbow, and shoulder isolations from a secure chair, following the 6/8 musical rhythm without stepping. · For children: Play 'Soul Awakening', starting frozen like clay statues and reviving one body part at a time as the music speeds up. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only).
@@ -303,7 +288,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Perform full structural acceleration with sudden stop.
+NARRATION: You can now: the dancing it fully of Lazgi (Khorezm Dance).
 NARRATION: Originating in Khorezm folk heritage, Lazgi has evolved into structured instrumental genres, lyrical yalla songs, classical suite adaptations, and contemporary ballet staged worldwide.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

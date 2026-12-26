@@ -93,11 +93,11 @@ NARRATION: Sources: 5 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the basic rhythmic bounce · 13 min
+## Chapter 1 · First steps — the first steps of Talchum · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the basic rhythmic bounce.
-NARRATION: Level: 1. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Talchum.
+NARRATION: Level: beginner. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -121,7 +121,6 @@ NEEDS: tempo
 NARRATION: Step 1: Purification walk (Sang-jwa entrance)
 NARRATION: Step 2: Hansam snapping (flicking the long sleeves)
 NARRATION: Footwork from the sources: High knee lifts and flat-footed landings that emphasize a connection to the earth.
-NARRATION: Drill: Knee-bending in 12/8 time
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -130,7 +129,6 @@ COUNTS: count the Compound meters (typically 12/8 or 6/8) bar out loud, then in 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: High-knee rhythmic stepping
 NARRATION: Step 4: Mime gestures (e.g., weeping, eating, or mocking)
-NARRATION: Drill: Flat-footed rhythmic walking
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: count the Compound meters (typically 12/8 or 6/8) bar out loud, then in pairs of bars · repetitions: 3
@@ -139,7 +137,6 @@ COUNTS: count the Compound meters (typically 12/8 or 6/8) bar out loud, then in 
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Basic arm extensions
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -147,9 +144,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid stiff, balletic movements; the dance must remain grounded and the 'hansam' snaps must be timed precisely with the drum beats.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Focus on the 'hansam' sleeve movements and upper body rhythmic swaying while seated. · For children: A 'follow the leader' game where children mimic the animal characters like the lion or the monkey.
 MUSIC: silence
-OPTIONS: Seated or supported option: Focus on the 'hansam' sleeve movements and upper body rhythmic swaying while seated. · For children: A 'follow the leader' game where children mimic the animal characters like the lion or the monkey. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: count the Compound meters (typically 12/8 or 6/8) bar out loud, then in pairs of bars.
@@ -159,18 +154,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the basic rhythmic bounce.
+NARRATION: You can now: the first steps of Talchum.
 NARRATION: Traditionally performed on the First Full Moon, Buddha's Birthday, Dano, and Chuseok.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Hansam sleeve technique · 13 min
+## Chapter 2 · Building the dance — the building the dance of Talchum · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Hansam sleeve technique.
-NARRATION: Level: 2. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Talchum.
+NARRATION: Level: intermediate. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -192,7 +187,6 @@ NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Collective circle dance
-NARRATION: Drill: The 'snap' release of the sleeve
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -201,7 +195,6 @@ COUNTS: count the Compound meters (typically 12/8 or 6/8) bar out loud, then in 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Hansam-ppurigi: The vigorous snapping or throwing of the long white sleeve extensions.
 NARRATION: Saja-chum: The lion dance involving two performers mimicking the movements of a beast.
-NARRATION: Drill: Circular arm paths with fabric
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -211,7 +204,6 @@ COUNTS: count the Compound meters (typically 12/8 or 6/8) bar out loud, then in 
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Coordinating sleeve snaps with foot strikes
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -219,9 +211,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid stiff, balletic movements; the dance must remain grounded and the 'hansam' snaps must be timed precisely with the drum beats.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Focus on the 'hansam' sleeve movements and upper body rhythmic swaying while seated. · For children: A 'follow the leader' game where children mimic the animal characters like the lion or the monkey.
 MUSIC: silence
-OPTIONS: Seated or supported option: Focus on the 'hansam' sleeve movements and upper body rhythmic swaying while seated. · For children: A 'follow the leader' game where children mimic the animal characters like the lion or the monkey. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: count the Compound meters (typically 12/8 or 6/8) bar out loud, then in pairs of bars.
@@ -231,18 +221,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Hansam sleeve technique.
+NARRATION: You can now: the building the dance of Talchum.
 NARRATION: While individual historical performers are rarely named in general sources, the 'Malttugi' (servant) and 'Nojang' (old monk) are the most iconic character archetypes.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Characterization · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Talchum · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Characterization.
-NARRATION: Level: 3. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Talchum.
+NARRATION: Level: advanced. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -265,7 +255,6 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Mime gestures (e.g., weeping, eating, or mocking)
 NARRATION: Step 2: Collective circle dance
-NARRATION: Drill: The bumbling walk of the Yangban
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -274,7 +263,6 @@ COUNTS: count the Compound meters (typically 12/8 or 6/8) bar out loud, then in 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Hansam-ppurigi: The vigorous snapping or throwing of the long white sleeve extensions.
 NARRATION: Saja-chum: The lion dance involving two performers mimicking the movements of a beast.
-NARRATION: Drill: The agile, mocking gestures of Malttugi
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -284,7 +272,6 @@ COUNTS: count the Compound meters (typically 12/8 or 6/8) bar out loud, then in 
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Integrating dialogue with movement
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -292,9 +279,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid stiff, balletic movements; the dance must remain grounded and the 'hansam' snaps must be timed precisely with the drum beats.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Focus on the 'hansam' sleeve movements and upper body rhythmic swaying while seated. · For children: A 'follow the leader' game where children mimic the animal characters like the lion or the monkey.
 MUSIC: silence
-OPTIONS: Seated or supported option: Focus on the 'hansam' sleeve movements and upper body rhythmic swaying while seated. · For children: A 'follow the leader' game where children mimic the animal characters like the lion or the monkey. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: count the Compound meters (typically 12/8 or 6/8) bar out loud, then in pairs of bars.
@@ -304,7 +289,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Characterization.
+NARRATION: You can now: the dancing it fully of Talchum.
 NARRATION: Talchum is a subclass of Korean mask dance drama.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

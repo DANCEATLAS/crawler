@@ -2,7 +2,7 @@
  "slug": "moribayasa",
  "name": "Moribayasa",
  "pack_version": "e2",
- "built_at": "2026-12-26T03:48:18Z",
+ "built_at": "2026-12-26T07:57:20Z",
  "researched_at": "2026-12-21T20:14:49Z",
  "qc_score": 9.1,
  "status": "withheld-chapters",
@@ -123,7 +123,7 @@
      "The djembe is the primary instrument, providing a brisk and rhythmic foundation.",
      "It is supported by the bell, which adds a contrasting rhythmic layer, and often the balafon or kora.",
      "Listen for the Djembe, Dunun, Bell, Balafon.",
-     "The pulse is 4/4 or 12/8 depending on the specific djembe phrasing at about 140 beats a minute.",
+     "The pulse is 4/4 or 12/8 depending on the specific djembe phrasing.",
      "The sound is dominated by the sharp, percussive crack of the djembe and the deep resonance of the dunun. A constant metal bell provides a steady pulse against which the drummers play complex, accelerating polyrhythms."
     ],
     "on_screen": [
@@ -131,7 +131,10 @@
      "Verified recording — MISSING",
      "Waveform or rhythm-pattern graphic: A brisk, driving djembe rhythm supported by a contrasting metal bell pattern"
     ],
-    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original"
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "tempo"
+    ]
    },
    {
     "code": "costume",
@@ -212,7 +215,7 @@
   "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
   "rights_status": "not_assessed",
   "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
-  "tempo_bpm": 140,
+  "tempo_bpm": null,
   "meter": "4/4 or 12/8 depending on the specific djembe phrasing",
   "rhythm_pattern": "A brisk, driving djembe rhythm supported by a contrasting metal bell pattern",
   "instruments": [
@@ -233,7 +236,7 @@
   ],
   "sound_description": "The sound is dominated by the sharp, percussive crack of the djembe and the deep resonance of the dunun. A constant metal bell provides a steady pulse against which the drummers play complex, accelerating polyrhythms.",
   "listen_before_composing": [],
-  "prompt": "Original instrumental composition in the musical world of Moribayasa (Guinea). Meter 4/4 or 12/8 depending on the specific djembe phrasing. Tempo about 140 bpm. Rhythm pattern: A brisk, driving djembe rhythm supported by a contrasting metal bell pattern. Instruments: Djembe, Dunun, Bell, Balafon, Kora. Vocal style: Call and response chanting with high-pitched ululations. Form: Accelerando; starts with a slow introduction and builds to a frantic climax. Mood: energetic, cathartic, spiritual, intense, celebratory. It should sound like this: The sound is dominated by the sharp, percussive crack of the djembe and the deep resonance of the dunun. A constant metal bell provides a steady pulse against which the drummers play complex, accelerating polyrhythms. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "prompt": "Original instrumental composition in the musical world of Moribayasa (Guinea). Meter 4/4 or 12/8 depending on the specific djembe phrasing. Rhythm pattern: A brisk, driving djembe rhythm supported by a contrasting metal bell pattern. Instruments: Djembe, Dunun, Bell, Balafon, Kora. Vocal style: Call and response chanting with high-pitched ululations. Form: Accelerando; starts with a slow introduction and builds to a frantic climax. Mood: energetic, cathartic, spiritual, intense, celebratory. It should sound like this: The sound is dominated by the sharp, percussive crack of the djembe and the deep resonance of the dunun. A constant metal bell provides a steady pulse against which the drummers play complex, accelerating polyrhythms. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
   "tracks": [
    {
     "id": "theme",
@@ -249,13 +252,13 @@
     "id": "lesson_slow",
     "use": "chapters: step practice",
     "length_s": 240,
-    "tempo_bpm": 98
+    "tempo_bpm": null
    },
    {
     "id": "lesson_full",
     "use": "chapters: dance it to the music",
     "length_s": 240,
-    "tempo_bpm": 140
+    "tempo_bpm": null
    }
   ],
   "rules": [
@@ -307,6 +310,7 @@
  },
  "teaching_formula": null,
  "gaps": [
+  "tempo (bpm)",
   "a verified recording to listen to",
   "licensed images (3 needed)",
   "licensed reference footage"
@@ -319,6 +323,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "e2e9d0be189625ed971eff593d0bff89abfee6820ba8444aa5b0c9d59c3f5b65",
+ "input_fingerprint": "ce9c738de7e0fd6972fc6f7a6ca37ea833a736a417b8fa8618b5a7da35c67ad8",
  "hero_checked": "pass"
 }

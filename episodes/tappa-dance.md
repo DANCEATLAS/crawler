@@ -2,7 +2,7 @@
 
 *Status: draft · built 2026-12-26 · judge 8.7 · 6/6 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): meter; a verified recording to listen to; licensed images (3 needed); licensed reference footage; posture, arms and hands; the costume & setting section; notable figures; two or more connections
+**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed images (3 needed); licensed reference footage; posture, arms and hands; the costume & setting section; notable figures; two or more connections
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)
@@ -45,13 +45,12 @@ MUSIC: diegetic (the video's own sound), underscore under narration
 NARRATION: The primary instrument is the pappa, a local hand drum.
 NARRATION: The rhythm of this drum drives the entire performance and is the source of the dance's name, Tappa.
 NARRATION: Listen for the pappa (hand drum).
-NARRATION: The tempo sits around 70 beats a minute.
 NARRATION: The sound is dominated by the percussive strikes of the pappa hand drum. It begins with spaced, resonant beats that gradually compress into a rapid, driving pulse as the performance reaches its conclusion.
 ON SCREEN: Instrument names on screen as each is mentioned
 ON SCREEN: Verified recording — MISSING
 ON SCREEN: Waveform or rhythm-pattern graphic: Driven by the pappa hand drum beats with a constant accelerando
 MUSIC: the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original
-NEEDS: meter
+NEEDS: tempo, meter
 
 ### 6. The costume and the setting (60 s) · `costume`
 ON SCREEN: Images — MISSING
@@ -88,11 +87,11 @@ NARRATION: Sources: 2 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the slow tempo · 13 min
+## Chapter 1 · First steps — the first steps of Tappa dance · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the slow tempo.
-NARRATION: Level: 1. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Tappa dance.
+NARRATION: Level: beginner. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -106,15 +105,14 @@ NARRATION: Count: .
 NARRATION: Rhythm pattern: Driven by the pappa hand drum beats with a constant accelerando.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 49 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
-NEEDS: meter
+NEEDS: tempo, meter
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Begin with slow, measured steps in time with the initial pappa drum beats
 NARRATION: Step 2: Maintain a steady pulse as the drummer begins the first gradual increase in speed
 NARRATION: Footwork from the sources: The footwork mirrors the drum tempo, moving from slow steps to rapid, high-frequency movements.
-NARRATION: Drill: Step in time with a slow, 60 BPM pappa beat
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -122,7 +120,6 @@ MUSIC: lesson_slow
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Transition to faster footwork as the pappa tempo accelerates
 NARRATION: Step 4: Execute rapid movements during the high-speed finale
-NARRATION: Drill: Maintain balance during long intervals between beats
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 
@@ -137,30 +134,28 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid starting too fast, as the dance requires a gradual build-up to the finale.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform rhythmic hand clapping or lap tapping to mirror the pappa drum's acceleration while seated. · For children: A 'follow the leader' game where children must match the speed of a drum, freezing if the drum stops.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform rhythmic hand clapping or lap tapping to mirror the pappa drum's acceleration while seated. · For children: A 'follow the leader' game where children must match the speed of a drum, freezing if the drum stops. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: .
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 70 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the slow tempo.
+NARRATION: You can now: the first steps of Tappa dance.
 NARRATION: The dance is a traditional expression of the Magar community.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Manage the transition · 13 min
+## Chapter 2 · Building the dance — the building the dance of Tappa dance · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Manage the transition.
-NARRATION: Level: 2. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Tappa dance.
+NARRATION: Level: intermediate. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -174,14 +169,13 @@ NARRATION: Count: .
 NARRATION: Rhythm pattern: Driven by the pappa hand drum beats with a constant accelerando.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 49 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
-NEEDS: meter
+NEEDS: tempo, meter
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Begin with slow, measured steps in time with the initial pappa drum beats
 NARRATION: Step 2: Maintain a steady pulse as the drummer begins the first gradual increase in speed
-NARRATION: Drill: Practice increasing step speed every 4 bars
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -190,7 +184,6 @@ MUSIC: lesson_slow
 NARRATION: Step 3: Transition to faster footwork as the pappa tempo accelerates
 NARRATION: Step 4: Execute rapid movements during the high-speed finale
 NARRATION: Pappa synchronization: The fundamental technique of matching every movement to the increasing speed of the hand drum.
-NARRATION: Drill: Listen for the drummer's cues to accelerate
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -206,29 +199,27 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid starting too fast, as the dance requires a gradual build-up to the finale.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform rhythmic hand clapping or lap tapping to mirror the pappa drum's acceleration while seated. · For children: A 'follow the leader' game where children must match the speed of a drum, freezing if the drum stops.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform rhythmic hand clapping or lap tapping to mirror the pappa drum's acceleration while seated. · For children: A 'follow the leader' game where children must match the speed of a drum, freezing if the drum stops. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: .
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 70 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Manage the transition.
+NARRATION: You can now: the building the dance of Tappa dance.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — The high-speed finale · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Tappa dance · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: The high-speed finale.
-NARRATION: Level: 3. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Tappa dance.
+NARRATION: Level: advanced. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -242,21 +233,19 @@ NARRATION: Count: .
 NARRATION: Rhythm pattern: Driven by the pappa hand drum beats with a constant accelerando.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 49 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
-NEEDS: meter
+NEEDS: tempo, meter
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Transition to faster footwork as the pappa tempo accelerates
 NARRATION: Step 2: Execute rapid movements during the high-speed finale
-NARRATION: Drill: Execute rapid footwork at double the starting tempo
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Pappa synchronization: The fundamental technique of matching every movement to the increasing speed of the hand drum.
-NARRATION: Drill: Maintain rhythmic precision during the fastest phase of the pappa beats
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -272,19 +261,17 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid starting too fast, as the dance requires a gradual build-up to the finale.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform rhythmic hand clapping or lap tapping to mirror the pappa drum's acceleration while seated. · For children: A 'follow the leader' game where children must match the speed of a drum, freezing if the drum stops.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform rhythmic hand clapping or lap tapping to mirror the pappa drum's acceleration while seated. · For children: A 'follow the leader' game where children must match the speed of a drum, freezing if the drum stops. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: .
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 70 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: The high-speed finale.
+NARRATION: You can now: the dancing it fully of Tappa dance.
 NARRATION: The dance is a folk tradition of the Magar people of Nepal.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts
@@ -293,9 +280,9 @@ MUSIC: theme (10 s)
 
 ## Music brief (original, copyright-free)
 
-Original instrumental composition in the musical world of Tappa dance (Nepal). Tempo about 70 bpm. Rhythm pattern: Driven by the pappa hand drum beats with a constant accelerando. Instruments: pappa (hand drum). Form: Linear acceleration from start to finish. Mood: rhythmic, energetic, progressive, traditional. It should sound like this: The sound is dominated by the percussive strikes of the pappa hand drum. It begins with spaced, resonant beats that gradually compress into a rapid, driving pulse as the performance reaches its conclusion. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
+Original instrumental composition in the musical world of Tappa dance (Nepal). Rhythm pattern: Driven by the pappa hand drum beats with a constant accelerando. Instruments: pappa (hand drum). Form: Linear acceleration from start to finish. Mood: rhythmic, energetic, progressive, traditional. It should sound like this: The sound is dominated by the percussive strikes of the pappa hand drum. It begins with spaced, resonant beats that gradually compress into a rapid, driving pulse as the performance reaches its conclusion. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
 
-Tracks: theme (cold open and closing, 30 s); underscore (narration bed, low dynamics, 180 s); lesson_slow (chapters: step practice, 240 s, 49 bpm); lesson_full (chapters: dance it to the music, 240 s, 70 bpm)
+Tracks: theme (cold open and closing, 30 s); underscore (narration bed, low dynamics, 180 s); lesson_slow (chapters: step practice, 240 s); lesson_full (chapters: dance it to the music, 240 s)
 
 Rules: Original composition only — no sampling, no melody of any existing recording, no lyrics from any song. Traditional public-domain tunes may be used only when the profile names them and a public-domain source is on file; otherwise compose new material in the idiom. Keep the proportions true: the meter, the tempo range and the instrument roles the sources describe. Label every generated track with the tool, the date and this brief, so provenance is always clear.
 

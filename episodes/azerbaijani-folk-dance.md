@@ -90,11 +90,11 @@ NARRATION: Sources: 6 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the basic Yally circle formation step and grip · 13 min
+## Chapter 1 · First steps — the first steps of Azerbaijani folk dance · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the basic Yally circle formation step and grip.
-NARRATION: Level: Beginner. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Azerbaijani folk dance.
+NARRATION: Level: beginner. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -117,7 +117,6 @@ NEEDS: tempo
 NARRATION: Step 1: Synchronous step-touch and walking steps in circle formations
 NARRATION: Step 2: Upright stepping with arm extensions
 NARRATION: Footwork from the sources: Men's footwork features rising onto the toes and dropping to the knees; group circle steps involve synchronized walking and running
-NARRATION: Drill: Hand-in-hand posture and alignment check
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -126,7 +125,6 @@ COUNTS: 1-2-3-4 · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Toe-raises and knee-drops for male physical displays
 NARRATION: Step 4: Hand articulation and wrist rotations for female upper body expression
-NARRATION: Drill: Basic side-step in 6/8 meter
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4 · repetitions: 3
@@ -135,7 +133,6 @@ COUNTS: 1-2-3-4 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Synchronized arm raise and lower drill
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -143,9 +140,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Teachers of this dance warn against: make sure your right hand is resting against your face, as if you are sulking
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform hand and arm articulation exercises, wrist rotations, and upper body framing while seated. · For children: A community circle game mimicking animal movements like gazelles or growing violet flowers in rhythm with music.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform hand and arm articulation exercises, wrist rotations, and upper body framing while seated. · For children: A community circle game mimicking animal movements like gazelles or growing violet flowers in rhythm with music. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4.
@@ -155,18 +150,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the basic Yally circle formation step and grip.
+NARRATION: You can now: the first steps of Azerbaijani folk dance.
 NARRATION: Dances mark life events, particularly weddings (such as bride processions and celebrations) and Nowruz spring festivals celebrating fertility and renewal.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Execute female wrist articulation and male upright posture · 13 min
+## Chapter 2 · Building the dance — the building the dance of Azerbaijani folk dance · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Execute female wrist articulation and male upright posture.
-NARRATION: Level: Intermediate. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Azerbaijani folk dance.
+NARRATION: Level: intermediate. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -188,7 +183,6 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Synchronous step-touch and walking steps in circle formations
 NARRATION: Step 2: Upright stepping with arm extensions
-NARRATION: Drill: Wrist rotation and finger articulation exercises
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -199,7 +193,6 @@ NARRATION: Step 3: Toe-raises and knee-drops for male physical displays
 NARRATION: Step 4: Hand articulation and wrist rotations for female upper body expression
 NARRATION: Yally circle hold: Participants hold hands or shoulders in a large ring, synchronously raising and lowering arms while stepping.
 NARRATION: Toe and knee drop: Male dancers rise onto their toes with agility and swiftly drop down to their knees.
-NARRATION: Drill: Controlled posture walking with head held high
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -209,7 +202,6 @@ COUNTS: 1-2-3-4 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Gradual tempo acceleration drill
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -217,9 +209,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Teachers of this dance warn against: make sure your right hand is resting against your face, as if you are sulking
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform hand and arm articulation exercises, wrist rotations, and upper body framing while seated. · For children: A community circle game mimicking animal movements like gazelles or growing violet flowers in rhythm with music.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform hand and arm articulation exercises, wrist rotations, and upper body framing while seated. · For children: A community circle game mimicking animal movements like gazelles or growing violet flowers in rhythm with music. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4.
@@ -229,18 +219,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Execute female wrist articulation and male upright posture.
+NARRATION: You can now: the building the dance of Azerbaijani folk dance.
 NARRATION: Key figures include choreographers and dancers Alibaba Abdullayev, Amina Dilbazi, Rosa Jalilova, Afaq Melikova, and composer Uzeyir Hajibeyov, who systematically processed traditional dance melodies.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Combine spatial geometric patterns with rapid footwork · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Azerbaijani folk dance · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Combine spatial geometric patterns with rapid footwork.
-NARRATION: Level: Advanced. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Azerbaijani folk dance.
+NARRATION: Level: advanced. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -262,7 +252,6 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Toe-raises and knee-drops for male physical displays
 NARRATION: Step 2: Hand articulation and wrist rotations for female upper body expression
-NARRATION: Drill: Triangle and circle transition footwork
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -271,7 +260,6 @@ COUNTS: 1-2-3-4 · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Yally circle hold: Participants hold hands or shoulders in a large ring, synchronously raising and lowering arms while stepping.
 NARRATION: Toe and knee drop: Male dancers rise onto their toes with agility and swiftly drop down to their knees.
-NARRATION: Drill: Stamina building for accelerating Lezginka rhythms
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -281,7 +269,6 @@ COUNTS: 1-2-3-4 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Expressive facial framing during partnered interaction
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -289,9 +276,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Teachers of this dance warn against: make sure your right hand is resting against your face, as if you are sulking
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform hand and arm articulation exercises, wrist rotations, and upper body framing while seated. · For children: A community circle game mimicking animal movements like gazelles or growing violet flowers in rhythm with music.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform hand and arm articulation exercises, wrist rotations, and upper body framing while seated. · For children: A community circle game mimicking animal movements like gazelles or growing violet flowers in rhythm with music. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4.
@@ -301,7 +286,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Combine spatial geometric patterns with rapid footwork.
+NARRATION: You can now: the dancing it fully of Azerbaijani folk dance.
 NARRATION: Rooted in ancient Caucasian folk traditions and ritual celebrations, developing through court ensembles into contemporary stage and community practices.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

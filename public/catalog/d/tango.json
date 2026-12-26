@@ -275,13 +275,13 @@
  "profile": {
   "sections": {
    "origins_and_history": "Tango originated in the 1880s in the impoverished port areas of Buenos Aires and Montevideo from a fusion of Argentine milonga, Spanish-Cuban habanera, and Uruguayan candombe celebrations. Early gatherings were documented by colonial authorities attempting to ban slave dances as early as 1789. By the early 20th century, dancers and orchestras traveled to Europe, sparking a major tango craze in Paris, London, and New York. Political turmoil and military dictatorships in Argentina led to temporary declines and restrictions on public gatherings, but international stage productions like Tango Argentino in 1983 revived global popularity.",
-   "how_it_is_danced": "The tango is an improvised partner dance built upon a close or open embrace, the walking step (caminata), the cut (corte), the break (quebrada), and decorative flourishes (firuletes). Dancers move together along a line of dance, sharing an axis in close embrace styles or opening the frame briefly for complex footwork.",
    "music_and_instruments": "Traditional tango music is performed by an orquesta típica comprising a section of bandoneons, a string section of violins, and a rhythm section featuring a piano and double bass. Tempo and meter vary, typically structured in 2/4 or 4/4 time, incorporating syncopated rhythms derived from the habanera and milonga.",
    "costume_and_setting": "Tango is traditionally danced in milongas (dance halls), social clubs, and traditional cafes, as well as international competition venues and theatrical stages. Attire ranges from relaxed practice wear to elegant evening dress designed to accommodate fluid movement and close embraces.",
    "occasions_and_meaning": "Tango functions as a social gathering ritual, a competitive sport, and a theatrical art form. In 2009, UNESCO inscribed tango on the Intangible Cultural Heritage list, recognizing its role as a recognized embodiment of Río de la Plata identity that encourages diversity and cultural dialogue.",
    "notable_figures": "Key historical figures include singers and composers such as Carlos Gardel, Astor Piazzolla, Aníbal Troilo, Mariano Mores, and Francisco Canaro, alongside legendary dancers like El Cachafaz, Juan Carlos Copes, María Nieves, and Carlos Gavito.",
    "regional_variants": "Tango encompasses numerous styles and regional variants, including tango argentino, tango canyengue, tango salon, tango milonguero (apilado), tango nuevo, ballroom tango (International and American styles), Finnish tango, and Uruguayan tango.",
-   "lineage": "Tango descends from African-rioplatense candombe ceremonies, Spanish-Cuban habanera, and rural Argentine milonga, later incorporating European salon dances like the polka, waltz, and mazurka."
+   "lineage": "Tango descends from African-rioplatense candombe ceremonies, Spanish-Cuban habanera, and rural Argentine milonga, later incorporating European salon dances like the polka, waltz, and mazurka.",
+   "how_it_is_danced": "The tango is an improvised partner dance built upon a close or open embrace, the walking step (caminata), the cut (corte), the break (quebrada), and decorative flourishes (firuletes). Dancers move together along a line of dance, sharing an axis in close embrace styles or opening the frame briefly for complex footwork."
   },
   "teaching": {
    "basic_steps": [
@@ -498,41 +498,11 @@
     "The golden eras of the 1920s and 1940s, and the rise of tango nuevo with Astor Piazzolla.",
     "The 2009 UNESCO joint inscription by Argentina and Uruguay."
    ],
-   "lesson_ladder": [
-    {
-     "level": "Bronze",
-     "goal": "Master the basic walk and embrace",
-     "drills": [
-      "Postural alignment in close embrace",
-      "Four steps forward and back",
-      "Basic weight transfer"
-     ]
-    },
-    {
-     "level": "Silver",
-     "goal": "Introduce musicality and simple figures",
-     "drills": [
-      "Walking on the beat and off-beat",
-      "Executing the Corté",
-      "Basic turning figures"
-     ]
-    },
-    {
-     "level": "Gold",
-     "goal": "Improvisation and style variation",
-     "drills": [
-      "Open embrace transitions",
-      "Body dissociation drills",
-      "Improvisational pauses and firuletes"
-     ]
-    }
-   ],
    "visual_motifs": [
     "A bandoneón resting on a wooden chair",
     "Dancers connected in a close chest-to-chest embrace under dim milonga lights",
     "Archival black-and-white photographs of early 20th-century Buenos Aires ports"
    ],
-   "instructor_persona": "A knowledgeable Río de la Plata native instructor emphasizing listening, connection, and floorcraft.",
    "music_cue": "A traditional orquesta típica track featuring prominent bandoneón swells and syncopated double-bass rhythms."
   },
   "connections": [
@@ -550,30 +520,6 @@
   "movie_ready": true,
   "schema": 5,
   "tradition_status": "living",
-  "adaptations": {
-   "seniors": {
-    "seated_version": "Seated upper-body embrace and weight shift drills mirroring tango walking rhythms.",
-    "standing_version": "Supported wall-side walking steps focusing on posture without close-embrace strain.",
-    "tempo_and_range": "Reduced tempo and shortened step range.",
-    "counts": "Slow 4/4 walking counts.",
-    "avoid": [
-     "balance",
-     "knees",
-     "spine",
-     "jumps"
-    ]
-   },
-   "children": {
-    "game_version": "A rhythm-matching mirroring game in pairs focusing on walking on the beat.",
-    "duration_minutes": "15",
-    "counts": "Basic 4-beat walking count.",
-    "avoid": [
-     "close chest-to-chest embrace strain",
-     "complex body dissociation"
-    ]
-   },
-   "derived": true
-  },
   "footage": [
    {
     "title": "File:Tango Dancing at the Ambassadors Reception.webm",
@@ -605,6 +551,7 @@
   "of": 15,
   "via": {
    "footwork_counts": "lesson",
+   "lesson_plan": "lesson",
    "study_video": "lesson"
   },
   "ritual_context": true
@@ -941,6 +888,6 @@
   "polished": false,
   "file": "episodes/tango.json"
  },
- "fingerprint": "ce5722bda17ad951",
- "updated": "2026-12-22"
+ "fingerprint": "ae53ade1239b59be",
+ "updated": "2026-12-26"
 }

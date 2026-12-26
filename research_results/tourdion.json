@@ -138,7 +138,7 @@
    "level_notes": "Requires agility and coordination of small hops, but lacks the high-impact jumps of the galliard."
   },
   "music_profile": {
-   "tempo_bpm": "120",
+   "tempo_bpm": "not described in sources",
    "meter": "3/4 or 6/8",
    "rhythm_pattern": "Half note followed by a quarter note (2+1 pulse)",
    "instruments": [
@@ -250,41 +250,13 @@
     "The 1949 transformation: showing the sheet music for 'La Magdalena' becoming a tavern song.",
     "Final wide shot of a circle of couples dancing the tourdion at a modern festival."
    ],
-   "lesson_ladder": [
-    {
-     "level": "The Stance",
-     "goal": "Master the starting postures",
-     "drills": [
-      "Practice Posture Droit (right foot forward)",
-      "Practice Posture Gauche (left foot forward)",
-      "Shift weight evenly between both feet"
-     ]
-    },
-    {
-     "level": "The Kicks",
-     "goal": "Execute the pied en l'air with a petit saut",
-     "drills": [
-      "Small kick with the right foot while hopping on the left",
-      "Small kick with the left foot while hopping on the right",
-      "Keep kicks low and rhythmic to a 120 BPM count"
-     ]
-    },
-    {
-     "level": "The Cadence",
-     "goal": "Complete the five-step sequence",
-     "drills": [
-      "Four alternating kicks followed by a small jump (saut moyen)",
-      "Land in the opposite posture from the start",
-      "Repeat the full 6-beat cycle mirrored"
-     ]
-    }
-   ],
+   "lesson_ladder": [],
    "visual_motifs": [
     "Dust rising slightly from the floor during the petit saut",
     "The 'twist' of the feet during the cadence",
     "The contrast between heavy court velvet and light, rapid footwork"
    ],
-   "instructor_persona": "A meticulous Renaissance dancing master who emphasizes grace over height.",
+   "instructor_persona": "",
    "music_cue": "The opening bars of Attaingnant's 'La Magdalena' played on a recorder and tabor."
   },
   "connections": [
@@ -301,26 +273,7 @@
   ],
   "tradition_status": "revived",
   "adaptations": {
-   "seniors": {
-    "seated_version": "Perform the 'pied en l'air' as small toe-taps forward while seated, alternating feet to the rhythm.",
-    "standing_version": "Replace hops with small weight shifts; eliminate the jump (saut moyen) in favor of a simple step-together.",
-    "tempo_and_range": "Reduce tempo to 90 BPM; keep all movements within a narrow footprint.",
-    "counts": "1-2-3-4-5-6 (tap-tap-tap-tap-step-hold)",
-    "avoid": [
-     "Jumps",
-     "Hops on one leg",
-     "Rapid weight changes"
-    ]
-   },
-   "children": {
-    "game_version": "A 'follow the leader' game where children must keep their feet 'glued' to the floor while kicking.",
-    "duration_minutes": "2",
-    "counts": "1-2-3-4-Jump-Land",
-    "avoid": [
-     "Complex posture names",
-     "Long sequences"
-    ]
-   },
+   "withheld": "not written: nothing in the sources teaches it",
    "derived": true
   },
   "confidence": 1.0,
@@ -460,5 +413,10 @@
  "unesco_ref": null,
  "unesco_related": null,
  "coords": null,
- "llm_calls": 71
+ "llm_calls": 71,
+ "tempo_check": {
+  "on": "2026-12-26",
+  "stands_in_the_sources": false,
+  "was": "120"
+ }
 }

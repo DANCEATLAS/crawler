@@ -89,11 +89,11 @@ NARRATION: Sources: 3 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the 2/4 walking rhythm · 13 min
+## Chapter 1 · First steps — the first steps of Jeni Jol · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the 2/4 walking rhythm.
-NARRATION: Level: The Foundation. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Jeni Jol.
+NARRATION: Level: beginner. Difficulty of the dance overall: beginner.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -117,7 +117,6 @@ NEEDS: tempo
 NARRATION: Step 1: Form a curved line holding hands with neighbors
 NARRATION: Step 2: Begin a slow walking step moving toward the right
 NARRATION: Footwork from the sources: Walking steps in a 6-measure pattern
-NARRATION: Drill: Walk in place to a slow 2/4 beat
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -126,7 +125,6 @@ COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Incorporate a rhythmic tilt of the hips with each step
 NARRATION: Step 4: Complete the six-measure step pattern before repeating
-NARRATION: Drill: Walk in a circle moving right
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
@@ -135,7 +133,6 @@ COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Maintain handhold tension with imaginary partners
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -143,9 +140,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid stiffening the torso; the dance requires fluid hip movement.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the hip tilts and arm movements while seated, using the feet to tap the 2/4 rhythm. · For children: Follow the leader in a 'New Road' parade, focusing on the 'wiggle' (hip tilt).
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the hip tilts and arm movements while seated, using the feet to tap the 2/4 rhythm. · For children: Follow the leader in a 'New Road' parade, focusing on the 'wiggle' (hip tilt). (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).
@@ -155,18 +150,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the 2/4 walking rhythm.
+NARRATION: You can now: the first steps of Jeni Jol.
 NARRATION: The name 'New Road' suggests a celebratory or transitional meaning.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Integrate the hip tilts · 13 min
+## Chapter 2 · Building the dance — the building the dance of Jeni Jol · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Integrate the hip tilts.
-NARRATION: Level: The Sway. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Jeni Jol.
+NARRATION: Level: intermediate. Difficulty of the dance overall: beginner.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -189,7 +184,6 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Form a curved line holding hands with neighbors
 NARRATION: Step 2: Begin a slow walking step moving toward the right
-NARRATION: Drill: Isolate hip tilts while standing still
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -199,7 +193,6 @@ COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
 NARRATION: Step 3: Incorporate a rhythmic tilt of the hips with each step
 NARRATION: Step 4: Complete the six-measure step pattern before repeating
 NARRATION: Hip Tilt: A rhythmic, sensuous inclination of the hips performed while walking
-NARRATION: Drill: Step and tilt on the downbeat
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -209,7 +202,6 @@ COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Combine the 6-measure pattern with continuous hip movement
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -217,9 +209,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid stiffening the torso; the dance requires fluid hip movement.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the hip tilts and arm movements while seated, using the feet to tap the 2/4 rhythm. · For children: Follow the leader in a 'New Road' parade, focusing on the 'wiggle' (hip tilt).
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the hip tilts and arm movements while seated, using the feet to tap the 2/4 rhythm. · For children: Follow the leader in a 'New Road' parade, focusing on the 'wiggle' (hip tilt). (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).
@@ -229,7 +219,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Integrate the hip tilts.
+NARRATION: You can now: the building the dance of Jeni Jol.
 NARRATION: Mihailo Dimovski is the primary folklorist credited with documenting the dance in his 1977 work 'Macedonian Folk Dances.'
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
@@ -286,9 +276,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid stiffening the torso; the dance requires fluid hip movement.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the hip tilts and arm movements while seated, using the feet to tap the 2/4 rhythm. · For children: Follow the leader in a 'New Road' parade, focusing on the 'wiggle' (hip tilt).
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the hip tilts and arm movements while seated, using the feet to tap the 2/4 rhythm. · For children: Follow the leader in a 'New Road' parade, focusing on the 'wiggle' (hip tilt). (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).

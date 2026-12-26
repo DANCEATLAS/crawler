@@ -89,11 +89,11 @@ NARRATION: Sources: 7 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the basic walking step and closed couple hold. · 13 min
+## Chapter 1 · First steps — the first steps of One-Step · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the basic walking step and closed couple hold..
-NARRATION: Level: Beginner. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 1 — First steps. Today: the first steps of One-Step.
+NARRATION: Level: beginner. Difficulty of the dance overall: beginner.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -115,7 +115,6 @@ NEEDS: tempo
 NARRATION: Step 1: Square step: From posterior third position, step right foot to anterior fourth position.
 NARRATION: Step 2: Glide left foot to second position.
 NARRATION: Footwork from the sources: Walking steps, pivoting on one foot, gliding into first, second, third, and fourth positions
-NARRATION: Drill: Practice posture and frame in closed position
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -124,7 +123,6 @@ COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Glide right foot into first position.
 NARRATION: Step 4: Step left foot back to posterior fourth position.
-NARRATION: Drill: Walk forward and backward on the 2/4 beat
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
@@ -133,7 +131,6 @@ COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Practice leader-follower communication
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -141,9 +138,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: rough romping or violent movement that deviates from standard ballroom politeness
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Seated upper-body frame and foot-tapping or weight shifts mirroring the walking rhythm. · For children: A structured partner-walking game following ragtime music cues with simplified counts.
 MUSIC: silence
-OPTIONS: Seated or supported option: Seated upper-body frame and foot-tapping or weight shifts mirroring the walking rhythm. · For children: A structured partner-walking game following ragtime music cues with simplified counts. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).
@@ -153,18 +148,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the basic walking step and closed couple hold..
+NARRATION: You can now: the first steps of One-Step.
 NARRATION: Served as a primary social dance for public gatherings, hotel teas, and ballroom exhibitions, symbolizing modern urban sophistication and shedding the crude connotations of its predecessor.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Execute the Turn and the Square figure cleanly. · 13 min
+## Chapter 2 · Building the dance — the building the dance of One-Step · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Execute the Turn and the Square figure cleanly..
-NARRATION: Level: Intermediate. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of One-Step.
+NARRATION: Level: intermediate. Difficulty of the dance overall: beginner.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -184,7 +179,6 @@ NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Step right foot to anterior third position.
-NARRATION: Drill: Pivot turn drill with light knee contact
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -193,7 +187,6 @@ COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Castle Walk: Walking step variant introduced by Vernon and Irene Castle
 NARRATION: The Turn: Walking step pivoting on one foot to change direction with light knee contact
-NARRATION: Drill: Five-count Square footwork pattern in half-time
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -203,7 +196,6 @@ COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Seamless transition from walking to turning
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -211,9 +203,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: rough romping or violent movement that deviates from standard ballroom politeness
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Seated upper-body frame and foot-tapping or weight shifts mirroring the walking rhythm. · For children: A structured partner-walking game following ragtime music cues with simplified counts.
 MUSIC: silence
-OPTIONS: Seated or supported option: Seated upper-body frame and foot-tapping or weight shifts mirroring the walking rhythm. · For children: A structured partner-walking game following ragtime music cues with simplified counts. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).
@@ -223,18 +213,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Execute the Turn and the Square figure cleanly..
+NARRATION: You can now: the building the dance of One-Step.
 NARRATION: Mr. and Mrs. Vernon Castle (inventors and introducers of the Castle Walk), Troy Kinney (dance historian who documented its origins), and James M. Gallatly (composer).
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Incorporate the Dip and travel fluidly around the room. · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of One-Step · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Incorporate the Dip and travel fluidly around the room..
-NARRATION: Level: Advanced. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of One-Step.
+NARRATION: Level: advanced. Difficulty of the dance overall: beginner.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -255,7 +245,6 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Step left foot back to posterior fourth position.
 NARRATION: Step 2: Step right foot to anterior third position.
-NARRATION: Drill: Two-beat sink and rise weight transfer drill
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -264,7 +253,6 @@ COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: The Dip: Sinking on beat one and rising on beat two while transferring weight
 NARRATION: The Square: Five-count weight transfer pattern across two measures originating from the tango
-NARRATION: Drill: Continuous linking of turns into dips
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -274,7 +262,6 @@ COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Floorcraft navigation in a crowded room
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -282,9 +269,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: rough romping or violent movement that deviates from standard ballroom politeness
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Seated upper-body frame and foot-tapping or weight shifts mirroring the walking rhythm. · For children: A structured partner-walking game following ragtime music cues with simplified counts.
 MUSIC: silence
-OPTIONS: Seated or supported option: Seated upper-body frame and foot-tapping or weight shifts mirroring the walking rhythm. · For children: A structured partner-walking game following ragtime music cues with simplified counts. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).
@@ -294,7 +279,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Incorporate the Dip and travel fluidly around the room..
+NARRATION: You can now: the dancing it fully of One-Step.
 NARRATION: Directly descended from the Turkey Trot; closely related to and sharing figures with the Foxtrot, Quickstep, Tango, Boston Waltz, and Brazilian Maxixe.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

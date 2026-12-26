@@ -89,11 +89,11 @@ NARRATION: Sources: 5 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Understand the 12-beat rhythm · 13 min
+## Chapter 1 · First steps — the first steps of Alegrías · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Understand the 12-beat rhythm.
-NARRATION: Level: Beginner. Difficulty of the dance overall: advanced.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Alegrías.
+NARRATION: Level: beginner. Difficulty of the dance overall: advanced.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -115,7 +115,6 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NARRATION: Step 1: Salida (entrance)
 NARRATION: Step 2: Paseo (walkaround)
 NARRATION: Footwork from the sources: Soft footwork and intricate zapateado (tap)
-NARRATION: Drill: Clapping the 12-beat cycle
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -124,7 +123,6 @@ COUNTS: 12-1-2-3-4-5-6-7-8-9-10 · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Silencio (adagio section)
 NARRATION: Step 4: Castellana (upbeat section)
-NARRATION: Drill: Walking to the beat
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 12-1-2-3-4-5-6-7-8-9-10 · repetitions: 3
@@ -141,9 +139,7 @@ MUSIC: lesson_slow then lesson_full
 NARRATION: Teachers of this dance warn against: letting the skirt drop or holding it incorrectly
 NARRATION: Teachers of this dance warn against: el codo hacia dentro que no se nos quede aquí atrás
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Arm and hand movements performed while seated · For children: Rhythmic clapping game based on the 12-beat cycle
 MUSIC: silence
-OPTIONS: Seated or supported option: Arm and hand movements performed while seated · For children: Rhythmic clapping game based on the 12-beat cycle (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 12-1-2-3-4-5-6-7-8-9-10.
@@ -153,18 +149,18 @@ ON SCREEN: Track: lesson_full at 145 bpm
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Understand the 12-beat rhythm.
+NARRATION: You can now: the first steps of Alegrías.
 NARRATION: Traditionally a festive dance, it is now performed in professional settings and at the annual National Competition of Alegrías in Cádiz.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Master the paseo and arm carriage · 13 min
+## Chapter 2 · Building the dance — the building the dance of Alegrías · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Master the paseo and arm carriage.
-NARRATION: Level: Intermediate. Difficulty of the dance overall: advanced.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Alegrías.
+NARRATION: Level: intermediate. Difficulty of the dance overall: advanced.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -185,7 +181,6 @@ MUSIC: lesson_slow (clicks only until the step lands)
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Zapateado (footwork)
 NARRATION: Step 2: Bulerías (concluding section)
-NARRATION: Drill: Coordinating arms with the walk
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -194,7 +189,6 @@ COUNTS: 12-1-2-3-4-5-6-7-8-9-10 · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Zapateado: Intricate, rhythmic foot tapping
 NARRATION: Silencio: A slow, adagio-like movement section
-NARRATION: Drill: Practicing the paseo sequence
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -212,9 +206,7 @@ MUSIC: lesson_slow then lesson_full
 NARRATION: Teachers of this dance warn against: letting the skirt drop or holding it incorrectly
 NARRATION: Teachers of this dance warn against: el codo hacia dentro que no se nos quede aquí atrás
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Arm and hand movements performed while seated · For children: Rhythmic clapping game based on the 12-beat cycle
 MUSIC: silence
-OPTIONS: Seated or supported option: Arm and hand movements performed while seated · For children: Rhythmic clapping game based on the 12-beat cycle (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 12-1-2-3-4-5-6-7-8-9-10.
@@ -224,18 +216,18 @@ ON SCREEN: Track: lesson_full at 145 bpm
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the paseo and arm carriage.
+NARRATION: You can now: the building the dance of Alegrías.
 NARRATION: Enrique el Mellizo, La Perla de Cádiz, Chano Lobato, Aurelio Sellés, and Enrique Butrón.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Execute the zapateado · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Alegrías · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Execute the zapateado.
-NARRATION: Level: Advanced. Difficulty of the dance overall: advanced.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Alegrías.
+NARRATION: Level: advanced. Difficulty of the dance overall: advanced.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -256,7 +248,6 @@ MUSIC: lesson_slow (clicks only until the step lands)
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Zapateado (footwork)
 NARRATION: Step 2: Bulerías (concluding section)
-NARRATION: Drill: Basic tap patterns
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -265,7 +256,6 @@ COUNTS: 12-1-2-3-4-5-6-7-8-9-10 · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Zapateado: Intricate, rhythmic foot tapping
 NARRATION: Silencio: A slow, adagio-like movement section
-NARRATION: Drill: Syncing footwork to the 12-beat cycle
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -283,9 +273,7 @@ MUSIC: lesson_slow then lesson_full
 NARRATION: Teachers of this dance warn against: letting the skirt drop or holding it incorrectly
 NARRATION: Teachers of this dance warn against: el codo hacia dentro que no se nos quede aquí atrás
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Arm and hand movements performed while seated · For children: Rhythmic clapping game based on the 12-beat cycle
 MUSIC: silence
-OPTIONS: Seated or supported option: Arm and hand movements performed while seated · For children: Rhythmic clapping game based on the 12-beat cycle (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 12-1-2-3-4-5-6-7-8-9-10.
@@ -295,7 +283,7 @@ ON SCREEN: Track: lesson_full at 145 bpm
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Execute the zapateado.
+NARRATION: You can now: the dancing it fully of Alegrías.
 NARRATION: Part of the cantiñas family of flamenco, sharing rhythmic roots with the soleá.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

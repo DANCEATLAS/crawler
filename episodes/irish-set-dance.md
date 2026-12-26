@@ -87,11 +87,11 @@ NARRATION: Sources: 2 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Understand the square formation and positioning. · 13 min
+## Chapter 1 · First steps — the first steps of Irish set dance · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Understand the square formation and positioning..
-NARRATION: Level: Beginner. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Irish set dance.
+NARRATION: Level: beginner. Difficulty of the dance overall: beginner.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -112,14 +112,12 @@ NEEDS: tempo, meter
 NARRATION: Step 1: Arrange four couples in a square formation.
 NARRATION: Step 2: Identify the First Tops, Second Tops, First Sides, and Second Sides.
 NARRATION: Footwork from the sources: Clare region sets involve footwork similar to Irish traditional Stepdance or traditional freeform Sean-nós dance, which emphasizes a 'battering' step.
-NARRATION: Drill: Identify the First Tops and Second Tops.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Execute the predefined sequence of figures for the specific set.
-NARRATION: Drill: Practice standing in the Second Sides position.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 
@@ -127,7 +125,6 @@ MUSIC: lesson_slow
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Observe a demonstration of a basic figure.
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -145,7 +142,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Understand the square formation and positioning..
+NARRATION: You can now: the first steps of Irish set dance.
 NARRATION: Performed at céilithe and in competitions.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts

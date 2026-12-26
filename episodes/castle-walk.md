@@ -89,11 +89,11 @@ NARRATION: Sources: 3 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the forward toe-first walk in partner hold · 13 min
+## Chapter 1 · First steps — the first steps of Castle Walk · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the forward toe-first walk in partner hold.
-NARRATION: Level: Basic. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Castle Walk.
+NARRATION: Level: beginner. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -117,7 +117,6 @@ NEEDS: tempo
 NARRATION: Step 1: Leader steps forward with left foot, landing on the ball of foot in fourth position with knee straight and toe down.
 NARRATION: Step 2: Follower steps backward with right foot on toes, matching the leader's direct step.
 NARRATION: Footwork from the sources: Leader advances forward planting foot in fourth position, toe down so the ball of the foot strikes first; follower steps backward on toes. Pivoting on supporting foot creates a sharp twist per step.
-NARRATION: Drill: Practice forward steps landing on the ball of foot with straight knees.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -126,7 +125,6 @@ COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Pivot on supporting foot to create a sharp twist at each step while keeping shoulders level.
 NARRATION: Step 4: Describe a large floor circle that gradually spirals smaller.
-NARRATION: Drill: Add the pivot twist on the supporting foot.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
@@ -135,7 +133,6 @@ COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Connect in closed position with high hand hold.
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -143,9 +140,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid moving shoulders or swinging hips; avoid letting heels strike first when advancing.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform rhythmic upper-body frame holds and tap toes in a straight-knee forward projection on alternating counts. · For children: Follow-the-leader spiraling walk game where dancers shrink the circle until performing a dramatic group freeze-dip.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform rhythmic upper-body frame holds and tap toes in a straight-knee forward projection on alternating counts. · For children: Follow-the-leader spiraling walk game where dancers shrink the circle until performing a dramatic group freeze-dip. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4-5-6-7-8.
@@ -155,18 +150,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the forward toe-first walk in partner hold.
+NARRATION: You can now: the first steps of Castle Walk.
 NARRATION: Though Caroline Walker observed in 1914 that the dance appeared "very foolish" to onlookers, she emphasized that it provided "great fun for those doing it." It functioned as a highlight of social dance programs and exhibition routines, reflecting the shift away from older formal dances toward dynamic, syncopated partner dances.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Navigate spatial figures with the partner · 13 min
+## Chapter 2 · Building the dance — the building the dance of Castle Walk · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Navigate spatial figures with the partner.
-NARRATION: Level: Intermediate. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Castle Walk.
+NARRATION: Level: intermediate. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -188,7 +183,6 @@ NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Perform three rapid whirls (one complete revolution per musical beat) and conclude with a dip.
-NARRATION: Drill: Walk in direct lines down the room.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -197,7 +191,6 @@ COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Tightening Circle and Three Whirls: Couples trace a spiraling circle that gradually shrinks, ending in three rapid 360-degree spins executed at one revolution per musical beat.
 NARRATION: Castle Walk Strut: Forward toe-first walking step with straight knees and a subtle supporting-foot pivot twist.
-NARRATION: Drill: Trace figure-eight patterns.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -207,7 +200,6 @@ COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Execute the tightening spiral circle.
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -215,9 +207,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid moving shoulders or swinging hips; avoid letting heels strike first when advancing.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform rhythmic upper-body frame holds and tap toes in a straight-knee forward projection on alternating counts. · For children: Follow-the-leader spiraling walk game where dancers shrink the circle until performing a dramatic group freeze-dip.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform rhythmic upper-body frame holds and tap toes in a straight-knee forward projection on alternating counts. · For children: Follow-the-leader spiraling walk game where dancers shrink the circle until performing a dramatic group freeze-dip. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4-5-6-7-8.
@@ -227,18 +217,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Navigate spatial figures with the partner.
+NARRATION: You can now: the building the dance of Castle Walk.
 NARRATION: Vernon and Irene Castle are the central originators who brought the dance to public prominence.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Execute the high-speed whirls and dip · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Castle Walk · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Execute the high-speed whirls and dip.
-NARRATION: Level: Advanced. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Castle Walk.
+NARRATION: Level: advanced. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -261,7 +251,6 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Describe a large floor circle that gradually spirals smaller.
 NARRATION: Step 2: Perform three rapid whirls (one complete revolution per musical beat) and conclude with a dip.
-NARRATION: Drill: Practice single-beat full revolutions.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -270,7 +259,6 @@ COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Tightening Circle and Three Whirls: Couples trace a spiraling circle that gradually shrinks, ending in three rapid 360-degree spins executed at one revolution per musical beat.
 NARRATION: Castle Walk Strut: Forward toe-first walking step with straight knees and a subtle supporting-foot pivot twist.
-NARRATION: Drill: Chain three rapid whirls continuously.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -280,7 +268,6 @@ COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Transition smoothly into the final dip.
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -288,9 +275,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid moving shoulders or swinging hips; avoid letting heels strike first when advancing.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform rhythmic upper-body frame holds and tap toes in a straight-knee forward projection on alternating counts. · For children: Follow-the-leader spiraling walk game where dancers shrink the circle until performing a dramatic group freeze-dip.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform rhythmic upper-body frame holds and tap toes in a straight-knee forward projection on alternating counts. · For children: Follow-the-leader spiraling walk game where dancers shrink the circle until performing a dramatic group freeze-dip. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4-5-6-7-8.
@@ -300,7 +285,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Execute the high-speed whirls and dip.
+NARRATION: You can now: the dancing it fully of Castle Walk.
 NARRATION: The Castle Walk developed as a stylized variation within the One-Step family and was frequently introduced into figures of the Tango.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

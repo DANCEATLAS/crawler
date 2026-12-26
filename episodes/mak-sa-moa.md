@@ -82,11 +82,11 @@ NARRATION: Sources: 3 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master foot shuffling and twisting in place. · 13 min
+## Chapter 1 · First steps — the first steps of Mak Sa'moa · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master foot shuffling and twisting in place..
-NARRATION: Level: Beginner. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Mak Sa'moa.
+NARRATION: Level: beginner. Difficulty of the dance overall: beginner.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -107,7 +107,6 @@ NEEDS: tempo, meter
 NARRATION: Step 1: Twist and shuffle feet inward and outward in a steady, measured tempo.
 NARRATION: Step 2: Execute hand gestures interactively between male and female dancers.
 NARRATION: Footwork from the sources: Shuffling and twisting of the feet inward and outward.
-NARRATION: Drill: Practice twisting feet inward and outward to a slow tempo.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -128,9 +127,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid rushing the tempo or performing high-impact rapid movements, as the dance is grounded in a slower, deliberate pace.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the interactive hand movements and inward-outward twisting of the feet from a comfortable seated position. · For children: Twist-and-shuffle circle game matching hand patterns with a partner.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the interactive hand movements and inward-outward twisting of the feet from a comfortable seated position. · For children: Twist-and-shuffle circle game matching hand patterns with a partner. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: .
@@ -140,7 +137,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master foot shuffling and twisting in place..
+NARRATION: You can now: the first steps of Mak Sa'moa.
 NARRATION: Mak Sa'moa is commonly performed during the av' mane'a season as part of the Rotuman fara festivities.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
@@ -192,9 +189,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid rushing the tempo or performing high-impact rapid movements, as the dance is grounded in a slower, deliberate pace.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the interactive hand movements and inward-outward twisting of the feet from a comfortable seated position. · For children: Twist-and-shuffle circle game matching hand patterns with a partner.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the interactive hand movements and inward-outward twisting of the feet from a comfortable seated position. · For children: Twist-and-shuffle circle game matching hand patterns with a partner. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: .
@@ -256,9 +251,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid rushing the tempo or performing high-impact rapid movements, as the dance is grounded in a slower, deliberate pace.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the interactive hand movements and inward-outward twisting of the feet from a comfortable seated position. · For children: Twist-and-shuffle circle game matching hand patterns with a partner.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the interactive hand movements and inward-outward twisting of the feet from a comfortable seated position. · For children: Twist-and-shuffle circle game matching hand patterns with a partner. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: .

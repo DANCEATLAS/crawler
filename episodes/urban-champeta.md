@@ -91,11 +91,11 @@ NARRATION: Sources: 2 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the grounded foot contact and weight transfer · 13 min
+## Chapter 1 · First steps — the first steps of urban champeta · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the grounded foot contact and weight transfer.
-NARRATION: Level: Beginner. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 1 — First steps. Today: the first steps of urban champeta.
+NARRATION: Level: beginner. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -118,14 +118,12 @@ NEEDS: tempo, meter
 NARRATION: Step 1: Stand close facing partner
 NARRATION: Step 2: Intertwine and cross legs with partner's legs
 NARRATION: Footwork from the sources: Gliding or sliding footwork maintaining continuous contact with the ground without lifting feet
-NARRATION: Drill: Practice sliding weight from side to side without lifting soles from the floor
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Shift body weight rhythmically without lifting feet off the ground
-NARRATION: Drill: Isolate hip movements while maintaining solid floor contact
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 
@@ -140,9 +138,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Do not lift the feet off the floor during the movement.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Sit upright in a firm chair, intertwine lower legs gently with a partner, and slide feet along the floor in rhythm without lifting soles. · For children: The 'Sticky Feet' Game: Dancers partner up and must move their bodies to the music while keeping their shoes glued to the floor at all times.
 MUSIC: silence
-OPTIONS: Seated or supported option: Sit upright in a firm chair, intertwine lower legs gently with a partner, and slide feet along the floor in rhythm without lifting soles. · For children: The 'Sticky Feet' Game: Dancers partner up and must move their bodies to the music while keeping their shoes glued to the floor at all times. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: .
@@ -152,18 +148,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the grounded foot contact and weight transfer.
+NARRATION: You can now: the first steps of urban champeta.
 NARRATION: The term 'champeta' originally referred to a large knife, and 'champetúo' was a derogatory label used by wealthy social classes against low-income Afro-descendant communities in Cartagena.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Partner positioning and leg crossing · 13 min
+## Chapter 2 · Building the dance — the building the dance of urban champeta · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Partner positioning and leg crossing.
-NARRATION: Level: Intermediate. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of urban champeta.
+NARRATION: Level: intermediate. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -185,7 +181,6 @@ NEEDS: tempo, meter
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Stand close facing partner
 NARRATION: Step 2: Intertwine and cross legs with partner's legs
-NARRATION: Drill: Step into close partner stance
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -193,7 +188,6 @@ MUSIC: lesson_slow
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Shift body weight rhythmically without lifting feet off the ground
 NARRATION: Intertwined leg shuffle: Sensual weight shifting with legs crossed with partner's legs while keeping feet firmly on the floor
-NARRATION: Drill: Intertwine legs gently while maintaining independent balance and continuous ground contact
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -209,9 +203,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Do not lift the feet off the floor during the movement.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Sit upright in a firm chair, intertwine lower legs gently with a partner, and slide feet along the floor in rhythm without lifting soles. · For children: The 'Sticky Feet' Game: Dancers partner up and must move their bodies to the music while keeping their shoes glued to the floor at all times.
 MUSIC: silence
-OPTIONS: Seated or supported option: Sit upright in a firm chair, intertwine lower legs gently with a partner, and slide feet along the floor in rhythm without lifting soles. · For children: The 'Sticky Feet' Game: Dancers partner up and must move their bodies to the music while keeping their shoes glued to the floor at all times. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: .
@@ -221,18 +213,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Partner positioning and leg crossing.
+NARRATION: You can now: the building the dance of urban champeta.
 NARRATION: Key figures include pioneers Charles King and Viviano Torres (founder of Anne Swing); early groups Son Palenque; turn-of-the-millennium urban champeta stars El Sayayín (Jhon Jairo Sayas), El Afinaito (Sergio Liñan), Mr. Black (Edwin Antequera), Álvaro El Bárbaro (Álvaro Zapata), Elio Boom (Francisco Corrales), El Intelectual (Kevin Florez), Twister El Rey, El Jhonky el profeta (Jhon Einster Gutíerrez Cassianis), El Michel, Hernan Hernandez, Leo Fenix, Karly Way, and El Oveja.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Full partner movement to urban champeta sample tracks · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of urban champeta · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Full partner movement to urban champeta sample tracks.
-NARRATION: Level: Advanced. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of urban champeta.
+NARRATION: Level: advanced. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -254,7 +246,6 @@ NEEDS: tempo, meter
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Intertwine and cross legs with partner's legs
 NARRATION: Step 2: Shift body weight rhythmically without lifting feet off the ground
-NARRATION: Drill: Execute fluid body waves with partner while keeping feet strictly planted to urban champeta audio tracks
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -276,9 +267,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Do not lift the feet off the floor during the movement.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Sit upright in a firm chair, intertwine lower legs gently with a partner, and slide feet along the floor in rhythm without lifting soles. · For children: The 'Sticky Feet' Game: Dancers partner up and must move their bodies to the music while keeping their shoes glued to the floor at all times.
 MUSIC: silence
-OPTIONS: Seated or supported option: Sit upright in a firm chair, intertwine lower legs gently with a partner, and slide feet along the floor in rhythm without lifting soles. · For children: The 'Sticky Feet' Game: Dancers partner up and must move their bodies to the music while keeping their shoes glued to the floor at all times. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: .
@@ -288,7 +277,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Full partner movement to urban champeta sample tracks.
+NARRATION: You can now: the dancing it fully of urban champeta.
 NARRATION: Urban champeta evolved from 1970s Colombian champeta folk traditions, which were shaped by African soukous, highlife, mbguanga, zouk, and soca, subsequently incorporating 2000s electronic synths, samples, reggae, hip hop, and dancehall elements.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

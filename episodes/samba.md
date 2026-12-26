@@ -89,11 +89,11 @@ NARRATION: Sources: 8 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the foundational 2/4 weight shift and basic posture · 13 min
+## Chapter 1 · First steps — the first steps of Samba · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the foundational 2/4 weight shift and basic posture.
-NARRATION: Level: Beginner. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Samba.
+NARRATION: Level: beginner. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -141,9 +141,7 @@ NARRATION: Stiff locking of the knees or rigid torso posture that prevents natur
 NARRATION: Teachers of this dance warn against: getting confused with the coordination of the arms
 NARRATION: Teachers of this dance warn against: letting the heel drop down instead of staying up on the ball of the foot in the back
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Seated rhythmic weight-shifting and upper body clapping to the 2/4 meter · For children: Call-and-response circle game mimicking leader movements in a mini-roda
 MUSIC: silence
-OPTIONS: Seated or supported option: Seated rhythmic weight-shifting and upper body clapping to the 2/4 meter · For children: Call-and-response circle game mimicking leader movements in a mini-roda (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-and-2-3.
@@ -153,18 +151,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the foundational 2/4 weight shift and basic posture.
+NARRATION: You can now: the first steps of Samba.
 NARRATION: The dance and music are performed during popular Catholic festivities, Afro-Brazilian religious ceremonies, neighborhood pagode gatherings, and massive Carnival parades, serving as a primary symbol of Brazilian national identity.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Introduce basic foot agility and hip coordination to the batucada pulse · 13 min
+## Chapter 2 · Building the dance — the building the dance of Samba · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Introduce basic foot agility and hip coordination to the batucada pulse.
-NARRATION: Level: Intermediate. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Samba.
+NARRATION: Level: intermediate. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -214,9 +212,7 @@ NARRATION: Stiff locking of the knees or rigid torso posture that prevents natur
 NARRATION: Teachers of this dance warn against: getting confused with the coordination of the arms
 NARRATION: Teachers of this dance warn against: letting the heel drop down instead of staying up on the ball of the foot in the back
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Seated rhythmic weight-shifting and upper body clapping to the 2/4 meter · For children: Call-and-response circle game mimicking leader movements in a mini-roda
 MUSIC: silence
-OPTIONS: Seated or supported option: Seated rhythmic weight-shifting and upper body clapping to the 2/4 meter · For children: Call-and-response circle game mimicking leader movements in a mini-roda (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-and-2-3.
@@ -226,18 +222,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Introduce basic foot agility and hip coordination to the batucada pulse.
+NARRATION: You can now: the building the dance of Samba.
 NARRATION: Key figures in the development of samba include pioneering composers and musicians such as Donga, Ismael Silva, Heitor dos Prazeres, Pixinguinha, Ary Barroso, Cartola, and the influential matriarch Tia Ciata.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Execute rapid footwork patterns like miudinho and improvisational circle movements · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Samba · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Execute rapid footwork patterns like miudinho and improvisational circle movements.
-NARRATION: Level: Advanced. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Samba.
+NARRATION: Level: advanced. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -285,9 +281,7 @@ NARRATION: Stiff locking of the knees or rigid torso posture that prevents natur
 NARRATION: Teachers of this dance warn against: getting confused with the coordination of the arms
 NARRATION: Teachers of this dance warn against: letting the heel drop down instead of staying up on the ball of the foot in the back
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Seated rhythmic weight-shifting and upper body clapping to the 2/4 meter · For children: Call-and-response circle game mimicking leader movements in a mini-roda
 MUSIC: silence
-OPTIONS: Seated or supported option: Seated rhythmic weight-shifting and upper body clapping to the 2/4 meter · For children: Call-and-response circle game mimicking leader movements in a mini-roda (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-and-2-3.
@@ -297,7 +291,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Execute rapid footwork patterns like miudinho and improvisational circle movements.
+NARRATION: You can now: the dancing it fully of Samba.
 NARRATION: Samba evolved from ancestral African batuque dances, lundu, candomblé traditions, and early Brazilian maxixe and choro, subsequently giving rise to modern global derivatives like bossa nova and pagode.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

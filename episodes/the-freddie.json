@@ -2,7 +2,7 @@
  "slug": "the-freddie",
  "name": "The Freddie",
  "pack_version": "e2",
- "built_at": "2026-12-26T03:48:19Z",
+ "built_at": "2026-12-26T07:57:21Z",
  "researched_at": "2026-12-16T05:37:08Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -120,7 +120,7 @@
      "The dance is performed to mid-1960s pop and Merseybeat music, characterized by upbeat tempos and guitar-heavy arrangements.",
      "Key tracks include 'Do the Freddie' by Freddie and the Dreamers and 'Let's Do the Freddie' by Chubby Checker.",
      "Listen for the Electric guitar, Bass guitar, Drums, Vocals.",
-     "The pulse is 4/4 at about 120 beats a minute.",
+     "The pulse is 4/4.",
      "A bright, guitar-driven Merseybeat sound with a driving snare-heavy rhythm that encourages vertical movement."
     ],
     "on_screen": [
@@ -128,7 +128,10 @@
      "Listen later: Do the Freddie — Freddie and the Dreamers; Let's Do the Freddie — Chubby Checker; Freddie and the Dreamers — Freddie & the Dreamers (1963)",
      "Waveform or rhythm-pattern graphic: Straight four-on-the-floor or standard backbeat pop rhythm."
     ],
-    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original"
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "tempo"
+    ]
    },
    {
     "code": "costume",
@@ -210,16 +213,16 @@
   {
    "chapter": 1,
    "title": "First steps",
-   "goal": "Master the arm and leg coordination.",
-   "level": "The Basic Jack",
+   "goal": "the first steps of The Freddie",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 1 — First steps. Today: Master the arm and leg coordination..",
-      "Level: The Basic Jack. Difficulty of the dance overall: beginner."
+      "Chapter 1 — First steps. Today: the first steps of The Freddie.",
+      "Level: beginner. Difficulty of the dance overall: beginner."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -251,9 +254,12 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 84 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
@@ -262,8 +268,7 @@
      "narration": [
       "Step 1: Stand in a neutral position with feet together.",
       "Step 2: On the beat, extend the left leg outward to the side.",
-      "Footwork from the sources: Alternating lateral leg extensions on the beat.",
-      "Drill: Slow motion arm raises with feet together."
+      "Footwork from the sources: Alternating lateral leg extensions on the beat."
      ],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); three repetitions",
@@ -279,8 +284,7 @@
      "duration_s": 150,
      "narration": [
       "Step 3: Simultaneously raise both arms above the head (jumping jack motion).",
-      "Step 4: Return to neutral position.",
-      "Drill: Alternating leg taps to the side without arms."
+      "Step 4: Return to neutral position."
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo"
@@ -296,8 +300,7 @@
      "narration": [
       "Step A, then Step B, without stopping. Slow first.",
       "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: Combining arms and legs on a slow 4-count."
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
      ],
      "on_screen": [
       "Split screen: front view / back view",
@@ -313,14 +316,10 @@
       "Avoid moving across the floor; the dance is intended to be performed in a single spot."
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Perform arm raises while seated, alternating side-taps with the feet. · For children: A 'Follow the Leader' game where the speed increases with the music."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Perform arm raises while seated, alternating side-taps with the feet.",
-      "For children: A 'Follow the Leader' game where the speed increases with the music."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -333,7 +332,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 120 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -342,7 +341,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Master the arm and leg coordination..",
+      "You can now: the first steps of The Freddie.",
       "As a novelty fad, the Freddie was primarily a social dance for entertainment and youth expression, later becoming a recognizable cultural shorthand for 1960s pop culture in television and film.",
       "Next: Chapter 2."
      ],
@@ -357,16 +356,16 @@
   {
    "chapter": 2,
    "title": "Building the dance",
-   "goal": "Perform the move at the song's full tempo.",
-   "level": "The Rhythm Match",
+   "goal": "the building the dance of The Freddie",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 2 — Building the dance. Today: Perform the move at the song's full tempo..",
-      "Level: The Rhythm Match. Difficulty of the dance overall: beginner."
+      "Chapter 2 — Building the dance. Today: the building the dance of The Freddie.",
+      "Level: intermediate. Difficulty of the dance overall: beginner."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -398,9 +397,12 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 84 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
@@ -408,8 +410,7 @@
      "duration_s": 150,
      "narration": [
       "Step 1: On the next beat, extend the right leg outward to the side.",
-      "Step 2: Simultaneously raise both arms above the head again.",
-      "Drill: Bouncing in place to the beat of 'Do the Freddie'."
+      "Step 2: Simultaneously raise both arms above the head again."
      ],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); three repetitions",
@@ -425,8 +426,7 @@
      "duration_s": 150,
      "narration": [
       "Step 3: Repeat the cycle in rhythm with the music.",
-      "The Freddie Jack: The core movement of extending one leg and both arms simultaneously in rhythm.",
-      "Drill: Executing the full move on every second beat."
+      "The Freddie Jack: The core movement of extending one leg and both arms simultaneously in rhythm."
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo",
@@ -443,8 +443,7 @@
      "narration": [
       "Step A, then Step B, without stopping. Slow first.",
       "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: Executing the full move on every beat for 30 seconds."
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
      ],
      "on_screen": [
       "Split screen: front view / back view",
@@ -460,14 +459,10 @@
       "Avoid moving across the floor; the dance is intended to be performed in a single spot."
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Perform arm raises while seated, alternating side-taps with the feet. · For children: A 'Follow the Leader' game where the speed increases with the music."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Perform arm raises while seated, alternating side-taps with the feet.",
-      "For children: A 'Follow the Leader' game where the speed increases with the music."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -480,7 +475,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 120 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -489,7 +484,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Perform the move at the song's full tempo..",
+      "You can now: the building the dance of The Freddie.",
       "Freddie Garrity of Freddie and the Dreamers is the primary figure; Chubby Checker helped popularize it in the US; John Astin (as Gomez Addams) and Robert Englund (as Freddy Krueger) provided notable pop-culture iterations.",
       "Next: Chapter 3."
      ],
@@ -504,16 +499,16 @@
   {
    "chapter": 3,
    "title": "Dancing it fully",
-   "goal": "Add the characteristic energy and flair.",
-   "level": "The 60s Style",
+   "goal": "the dancing it fully of The Freddie",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 3 — Dancing it fully. Today: Add the characteristic energy and flair..",
-      "Level: The 60s Style. Difficulty of the dance overall: beginner."
+      "Chapter 3 — Dancing it fully. Today: the dancing it fully of The Freddie.",
+      "Level: advanced. Difficulty of the dance overall: beginner."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -545,9 +540,12 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 84 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
@@ -555,8 +553,7 @@
      "duration_s": 150,
      "narration": [
       "Step 1: Simultaneously raise both arms above the head again.",
-      "Step 2: Repeat the cycle in rhythm with the music.",
-      "Drill: Adding a slight head tilt or smile."
+      "Step 2: Repeat the cycle in rhythm with the music."
      ],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); three repetitions",
@@ -571,8 +568,7 @@
      "title": "Step B — the next layer",
      "duration_s": 150,
      "narration": [
-      "The Freddie Jack: The core movement of extending one leg and both arms simultaneously in rhythm.",
-      "Drill: Practicing in a 'spot' without drifting."
+      "The Freddie Jack: The core movement of extending one leg and both arms simultaneously in rhythm."
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo",
@@ -589,8 +585,7 @@
      "narration": [
       "Step A, then Step B, without stopping. Slow first.",
       "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: Simulating a 1960s TV dance show environment."
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
      ],
      "on_screen": [
       "Split screen: front view / back view",
@@ -606,14 +601,10 @@
       "Avoid moving across the floor; the dance is intended to be performed in a single spot."
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Perform arm raises while seated, alternating side-taps with the feet. · For children: A 'Follow the Leader' game where the speed increases with the music."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Perform arm raises while seated, alternating side-taps with the feet.",
-      "For children: A 'Follow the Leader' game where the speed increases with the music."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -626,7 +617,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 120 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -635,7 +626,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Add the characteristic energy and flair..",
+      "You can now: the dancing it fully of The Freddie.",
       "The Freddie belongs to the 1960s 'fad dance' lineage, sharing a cultural space with the Twist, the Frug, and the Mashed Potato.",
       "You know the dance. Go and dance it with people."
      ],
@@ -652,7 +643,7 @@
   "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
   "rights_status": "not_assessed",
   "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
-  "tempo_bpm": 120,
+  "tempo_bpm": null,
   "meter": "4/4",
   "rhythm_pattern": "Straight four-on-the-floor or standard backbeat pop rhythm.",
   "instruments": [
@@ -675,7 +666,7 @@
    "Let's Do the Freddie — Chubby Checker",
    "Freddie and the Dreamers — Freddie & the Dreamers (1963)"
   ],
-  "prompt": "Original instrumental composition in the musical world of The Freddie (United Kingdom). Meter 4/4. Tempo about 120 bpm. Rhythm pattern: Straight four-on-the-floor or standard backbeat pop rhythm.. Instruments: Electric guitar, Bass guitar, Drums, Vocals. Vocal style: Energetic, bright, 1960s British Invasion style.. Form: Verse-chorus pop structure.. Mood: Upbeat, Playful, Energetic, Novelty. It should sound like this: A bright, guitar-driven Merseybeat sound with a driving snare-heavy rhythm that encourages vertical movement. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "prompt": "Original instrumental composition in the musical world of The Freddie (United Kingdom). Meter 4/4. Rhythm pattern: Straight four-on-the-floor or standard backbeat pop rhythm.. Instruments: Electric guitar, Bass guitar, Drums, Vocals. Vocal style: Energetic, bright, 1960s British Invasion style.. Form: Verse-chorus pop structure.. Mood: Upbeat, Playful, Energetic, Novelty. It should sound like this: A bright, guitar-driven Merseybeat sound with a driving snare-heavy rhythm that encourages vertical movement. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
   "tracks": [
    {
     "id": "theme",
@@ -691,13 +682,13 @@
     "id": "lesson_slow",
     "use": "chapters: step practice",
     "length_s": 240,
-    "tempo_bpm": 84
+    "tempo_bpm": null
    },
    {
     "id": "lesson_full",
     "use": "chapters: dance it to the music",
     "length_s": 240,
-    "tempo_bpm": 120
+    "tempo_bpm": null
    }
   ],
   "rules": [
@@ -767,6 +758,7 @@
   "steps_as_taught": []
  },
  "gaps": [
+  "tempo (bpm)",
   "the hero video's vision check",
   "licensed images (3 needed)",
   "licensed reference footage"
@@ -778,6 +770,6 @@
  "claims_verified": 7,
  "claims": 7,
  "polished": false,
- "input_fingerprint": "095fb90ef94c869c118b51284a578f4bdf5e9d898b5ce138ca7ba1a15dd73208",
+ "input_fingerprint": "e2b38c108aa21affa788eca6d348e2c70bc3af835b0cc3c45563da8108d32767",
  "hero_checked": "fail"
 }

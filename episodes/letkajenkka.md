@@ -90,11 +90,11 @@ NARRATION: Sources: 5 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the basic kick sequence. · 13 min
+## Chapter 1 · First steps — the first steps of Letkajenkka · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the basic kick sequence..
-NARRATION: Level: Beginner. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Letkajenkka.
+NARRATION: Level: beginner. Difficulty of the dance overall: beginner.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -118,7 +118,6 @@ NEEDS: tempo
 NARRATION: Step 1: Kick left foot to the left twice.
 NARRATION: Step 2: Kick right foot to the right twice.
 NARRATION: Footwork from the sources: Kicks to the side, jumps forward and backward.
-NARRATION: Drill: Practice left/right kicks in place.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -127,7 +126,6 @@ COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Jump forward with both feet.
 NARRATION: Step 4: Jump backward with both feet.
-NARRATION: Drill: Practice the jump sequence.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
@@ -136,7 +134,6 @@ COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Combine kicks and jumps.
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -144,9 +141,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid breaking the line or losing rhythm with the group.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the kicks while seated, focusing on leg extensions. · For children: Play as a 'follow the leader' game in a line.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the kicks while seated, focusing on leg extensions. · For children: Play as a 'follow the leader' game in a line. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).
@@ -156,7 +151,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the basic kick sequence..
+NARRATION: You can now: the first steps of Letkajenkka.
 NARRATION: The dance served as a social novelty and a popular craze in the mid-1960s.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
@@ -213,9 +208,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid breaking the line or losing rhythm with the group.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the kicks while seated, focusing on leg extensions. · For children: Play as a 'follow the leader' game in a line.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the kicks while seated, focusing on leg extensions. · For children: Play as a 'follow the leader' game in a line. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).
@@ -283,9 +276,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid breaking the line or losing rhythm with the group.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the kicks while seated, focusing on leg extensions. · For children: Play as a 'follow the leader' game in a line.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the kicks while seated, focusing on leg extensions. · For children: Play as a 'follow the leader' game in a line. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).

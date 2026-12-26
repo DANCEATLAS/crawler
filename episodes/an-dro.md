@@ -92,11 +92,11 @@ NARRATION: Sources: 6 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the asymmetric 8-count double branle footwork progression without arms. · 13 min
+## Chapter 1 · First steps — the first steps of An Dro · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the asymmetric 8-count double branle footwork progression without arms..
-NARRATION: Level: Level 1: The Lateral Footwork. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 1 — First steps. Today: the first steps of An Dro.
+NARRATION: Level: beginner. Difficulty of the dance overall: beginner.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -119,7 +119,6 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NARRATION: Step 1: Starting with arms hanging down and little fingers linked, step side-left on the left foot (count 1)
 NARRATION: Step 2: Close the right foot next to the left while beginning to roll forearms forward (count 2)
 NARRATION: Footwork from the sources: Polka-like branle double: counts 1-3 step left-right-left with lateral travel; count 4 hold; counts 5-7 step right-left-right almost in place; count 8 hold.
-NARRATION: Drill: Practice counts 1-3 stepping left-close-left, holding on count 4 with soft knees.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -128,7 +127,6 @@ COUNTS: 1-2-3 / 1-2-3 hop · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Step side-left again on the left foot (count 3)
 NARRATION: Step 4: Hold weight on the left foot with right foot resting lightly unweighted, arms reaching horizontal forward extension (count 4)
-NARRATION: Drill: Practice counts 5-7 stepping right-mark-right on the spot, holding on count 8.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-2-3 / 1-2-3 hop · repetitions: 3
@@ -137,7 +135,6 @@ COUNTS: 1-2-3 / 1-2-3 hop · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Combine the full 8 counts continuously to experience the steady leftward drift.
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -145,9 +142,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Kicking or swinging the unweighted resting foot forward, pulling aggressively on partners' pinky fingers, or turning the torso away from center.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the 8-count sequence seated in a semicircle: tap left heel out, close right, tap left, pause on count 4; tap right, mark left, tap right, pause on count 8, coordinating with the arm roll. · For children: Dance the Chanj Tu variant where dancers listen for call words like 'haut' and 'bas' to raise or drop arms, followed by clapping and switching places.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the 8-count sequence seated in a semicircle: tap left heel out, close right, tap left, pause on count 4; tap right, mark left, tap right, pause on count 8, coordinating with the arm roll. · For children: Dance the Chanj Tu variant where dancers listen for call words like 'haut' and 'bas' to raise or drop arms, followed by clapping and switching places. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3 / 1-2-3 hop.
@@ -157,18 +152,18 @@ ON SCREEN: Track: lesson_full at 90 bpm
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the asymmetric 8-count double branle footwork progression without arms..
+NARRATION: You can now: the first steps of An Dro.
 NARRATION: Originally a collective dance symbolizing rural and village community solidarity, An Dro serves as a welcoming, low-barrier social dance during festoù-noz.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Execute the signature Baud hand and arm rotation in isolation. · 13 min
+## Chapter 2 · Building the dance — the building the dance of An Dro · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Execute the signature Baud hand and arm rotation in isolation..
-NARRATION: Level: Level 2: The Arm Roll Cycle. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of An Dro.
+NARRATION: Level: intermediate. Difficulty of the dance overall: beginner.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -190,7 +185,6 @@ MUSIC: lesson_slow (clicks only until the step lands)
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Step right foot in place or slightly right as arms begin to unroll downward (count 5)
 NARRATION: Step 2: Mark pulse with left foot on the spot without taking weight (count 6)
-NARRATION: Drill: Start arms hanging down, winding forearms inward and up to horizontal on count 4.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -201,7 +195,6 @@ NARRATION: Step 3: Step right foot on the spot, arms sweeping back in an ample d
 NARRATION: Step 4: Hold weight on right foot with left foot resting lightly unweighted, resetting arms for the next cycle (count 8)
 NARRATION: Enroulement des bras: Continuous circular winding of the arms reaching horizontal on count 4 and sweeping back on count 8.
 NARRATION: Branle double vers la gauche: Three lateral progressive steps to the left followed by an unweighted pause on count 4.
-NARRATION: Drill: Unwind arms downward and back in a sweeping figure-9 arc across counts 5 to 8.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -211,7 +204,6 @@ COUNTS: 1-2-3 / 1-2-3 hop · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Loop the arm movement continuously to match a steady 90 bpm metronome.
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -219,9 +211,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Kicking or swinging the unweighted resting foot forward, pulling aggressively on partners' pinky fingers, or turning the torso away from center.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the 8-count sequence seated in a semicircle: tap left heel out, close right, tap left, pause on count 4; tap right, mark left, tap right, pause on count 8, coordinating with the arm roll. · For children: Dance the Chanj Tu variant where dancers listen for call words like 'haut' and 'bas' to raise or drop arms, followed by clapping and switching places.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the 8-count sequence seated in a semicircle: tap left heel out, close right, tap left, pause on count 4; tap right, mark left, tap right, pause on count 8, coordinating with the arm roll. · For children: Dance the Chanj Tu variant where dancers listen for call words like 'haut' and 'bas' to raise or drop arms, followed by clapping and switching places. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3 / 1-2-3 hop.
@@ -231,18 +221,18 @@ ON SCREEN: Track: lesson_full at 90 bpm
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Execute the signature Baud hand and arm rotation in isolation..
+NARRATION: You can now: the building the dance of An Dro.
 NARRATION: Alan Stivell brought the dance's musical airs to international recognition with his 1972 Olympia performance, while the rock outfit Matmatah popularized it in 1998 with 'Lambé An Dro'.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Synchronize footwork and arm motions while linked to partners in an advancing line. · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of An Dro · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Synchronize footwork and arm motions while linked to partners in an advancing line..
-NARRATION: Level: Level 3: Full Chain Integration. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of An Dro.
+NARRATION: Level: advanced. Difficulty of the dance overall: beginner.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -264,7 +254,6 @@ MUSIC: lesson_slow (clicks only until the step lands)
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Step right foot on the spot, arms sweeping back in an ample downward curve (count 7)
 NARRATION: Step 2: Hold weight on right foot with left foot resting lightly unweighted, resetting arms for the next cycle (count 8)
-NARRATION: Drill: Link little fingers with partners while standing still and synchronize the arm swing.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -273,7 +262,6 @@ COUNTS: 1-2-3 / 1-2-3 hop · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Enroulement des bras: Continuous circular winding of the arms reaching horizontal on count 4 and sweeping back on count 8.
 NARRATION: Branle double vers la gauche: Three lateral progressive steps to the left followed by an unweighted pause on count 4.
-NARRATION: Drill: Combine the arm roll and 8-count footwork in a stationary straight line.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -283,7 +271,6 @@ COUNTS: 1-2-3 / 1-2-3 hop · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Follow a line leader navigating curved tracks and spirals across the floor.
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -291,9 +278,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Kicking or swinging the unweighted resting foot forward, pulling aggressively on partners' pinky fingers, or turning the torso away from center.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the 8-count sequence seated in a semicircle: tap left heel out, close right, tap left, pause on count 4; tap right, mark left, tap right, pause on count 8, coordinating with the arm roll. · For children: Dance the Chanj Tu variant where dancers listen for call words like 'haut' and 'bas' to raise or drop arms, followed by clapping and switching places.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the 8-count sequence seated in a semicircle: tap left heel out, close right, tap left, pause on count 4; tap right, mark left, tap right, pause on count 8, coordinating with the arm roll. · For children: Dance the Chanj Tu variant where dancers listen for call words like 'haut' and 'bas' to raise or drop arms, followed by clapping and switching places. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3 / 1-2-3 hop.
@@ -303,7 +288,7 @@ ON SCREEN: Track: lesson_full at 90 bpm
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Synchronize footwork and arm motions while linked to partners in an advancing line..
+NARRATION: You can now: the dancing it fully of An Dro.
 NARRATION: Descended from Renaissance branles doubles and medieval closed rounds, An Dro is closely related to Pilé-menu and Hanter Dro.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

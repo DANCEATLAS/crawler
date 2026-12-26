@@ -80,10 +80,10 @@ NARRATION: Sources: 2 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the forward posture and rhythmic stamp · 13 min
+## Chapter 1 · First steps — the first steps of Nagila · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the forward posture and rhythmic stamp.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Nagila.
 NARRATION: Level: beginner. Difficulty of the dance overall: beginner.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
@@ -107,14 +107,12 @@ NEEDS: tempo, meter
 NARRATION: Step 1: Bend upper body forward forming a right angle between hips and thighs
 NARRATION: Step 2: Hold elbows in front or behind the torso
 NARRATION: Footwork from the sources: Stamping feet on the ground in a rhythmic pattern.
-NARRATION: Drill: Practice the right-angle hip hinge posture
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Stamp feet on the ground in a rhythmic pattern for thirty seconds
-NARRATION: Drill: Hold arm and elbow placement steady
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 
@@ -122,7 +120,6 @@ MUSIC: lesson_slow
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Execute rhythmic foot stamps for a timed 30-second interval
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -140,7 +137,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the forward posture and rhythmic stamp.
+NARRATION: You can now: the first steps of Nagila.
 NARRATION: Performed mostly at festivals and other times for entertainment purposes, functioning as a recreational social activity.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts

@@ -89,10 +89,10 @@ NARRATION: Sources: 2 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the basic Pati and chest slap · 13 min
+## Chapter 1 · First steps — the first steps of Fa’ataupati · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the basic Pati and chest slap.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Fa’ataupati.
 NARRATION: Level: beginner. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
@@ -117,7 +117,6 @@ NEEDS: tempo, meter
 NARRATION: Step 1: Apply coconut oil to the torso, arms, and legs
 NARRATION: Step 2: Assume a stable, wide-legged stance
 NARRATION: Footwork from the sources: Stomping of the feet to create music
-NARRATION: Drill: Practice the 'Pati' (clap) for a sharp, clean sound
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -126,7 +125,6 @@ COUNTS: 1-2-3-4 / lualua tongi e / a'a tongi e · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Perform a sharp hand clap (pati)
 NARRATION: Step 4: Forcefully slap the chest with alternating hands
-NARRATION: Drill: Alternating chest slaps in 4/4 time
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4 / lualua tongi e / a'a tongi e · repetitions: 3
@@ -135,7 +133,6 @@ COUNTS: 1-2-3-4 / lualua tongi e / a'a tongi e · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Combining a clap with a double thigh slap
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -143,9 +140,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid performing without coconut oil as slapping can leave marks on the body
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the claps and slaps while seated in a sturdy chair to maintain stability. · For children: A 'mosquito tag' game where children must perform a slap sequence when 'bitten'.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the claps and slaps while seated in a sturdy chair to maintain stability. · For children: A 'mosquito tag' game where children must perform a slap sequence when 'bitten'. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4 / lualua tongi e / a'a tongi e.
@@ -155,17 +150,17 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the basic Pati and chest slap.
+NARRATION: You can now: the first steps of Fa’ataupati.
 NARRATION: The dance reflects everyday life activities, specifically the historical struggle with mosquitoes.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Build speed and synchronization · 13 min
+## Chapter 2 · Building the dance — the building the dance of Fa’ataupati · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Build speed and synchronization.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Fa’ataupati.
 NARRATION: Level: intermediate. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
@@ -189,7 +184,6 @@ NEEDS: tempo, meter
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Slap the thighs in a rhythmic pattern
 NARRATION: Step 2: Stomp the feet to provide a bass beat
-NARRATION: Drill: Synchronized stomping while maintaining upper body slaps
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -198,7 +192,6 @@ COUNTS: 1-2-3-4 / lualua tongi e / a'a tongi e · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Pati: A forceful clap of the hands used to mark time or accent a rhythm.
 NARRATION: Mosquito Slap: Rapid, rhythmic slapping of the arms and legs mimicking the swatting of insects.
-NARRATION: Drill: Increasing tempo of the 'mosquito' sequence
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -208,7 +201,6 @@ COUNTS: 1-2-3-4 / lualua tongi e / a'a tongi e · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Group timing drills to ensure all slaps land as one sound
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -216,9 +208,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid performing without coconut oil as slapping can leave marks on the body
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the claps and slaps while seated in a sturdy chair to maintain stability. · For children: A 'mosquito tag' game where children must perform a slap sequence when 'bitten'.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the claps and slaps while seated in a sturdy chair to maintain stability. · For children: A 'mosquito tag' game where children must perform a slap sequence when 'bitten'. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4 / lualua tongi e / a'a tongi e.
@@ -228,7 +218,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Build speed and synchronization.
+NARRATION: You can now: the building the dance of Fa’ataupati.
 NARRATION: While individual historical creators are not named in the sources, the contemporary dance company Black Grace, led by Neil Ieremia, is noted for incorporating Fa’ataupati into modern works like 'Minoi'.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
@@ -286,9 +276,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid performing without coconut oil as slapping can leave marks on the body
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the claps and slaps while seated in a sturdy chair to maintain stability. · For children: A 'mosquito tag' game where children must perform a slap sequence when 'bitten'.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the claps and slaps while seated in a sturdy chair to maintain stability. · For children: A 'mosquito tag' game where children must perform a slap sequence when 'bitten'. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4 / lualua tongi e / a'a tongi e.

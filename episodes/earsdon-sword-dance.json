@@ -2,7 +2,7 @@
  "slug": "earsdon-sword-dance",
  "name": "Earsdon Sword Dance",
  "pack_version": "e2",
- "built_at": "2026-12-26T03:48:17Z",
+ "built_at": "2026-12-26T07:57:19Z",
  "researched_at": "2026-11-19T19:03:49Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -121,7 +121,7 @@
      "A single fiddler provides the music.",
      "The fiddler typically wears normal clothes, contrasting with the bright costumes of the dancers.",
      "Listen for the Fiddle.",
-     "The pulse is 6/8 or 4/4 at about 110 beats a minute.",
+     "The pulse is 6/8 or 4/4.",
      "A solo fiddle playing fast-paced traditional Northumbrian tunes, punctuated by the rhythmic percussive sound of five dancers' feet and the occasional metallic clink of flexible steel blades."
     ],
     "on_screen": [
@@ -129,7 +129,10 @@
      "Verified recording — MISSING",
      "Waveform or rhythm-pattern graphic: Rapid, driving jigs or hornpipes"
     ],
-    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original"
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "tempo"
+    ]
    },
    {
     "code": "costume",
@@ -215,15 +218,15 @@
   {
    "chapter": 1,
    "title": "First steps",
-   "goal": "Master the rapper grip and circle movement",
-   "level": "beginner",
+   "goal": "the first steps of Earsdon Sword Dance",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 1 — First steps. Today: Master the rapper grip and circle movement.",
+      "Chapter 1 — First steps. Today: the first steps of Earsdon Sword Dance.",
       "Level: beginner. Difficulty of the dance overall: advanced."
      ],
      "on_screen": [
@@ -256,9 +259,12 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 77 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
@@ -267,8 +273,7 @@
      "narration": [
       "Step 1: Form a circle of five dancers",
       "Step 2: Each dancer grasps the handle of their own sword and the tip of the sword to their left",
-      "Footwork from the sources: Rapid rhythmic stepping, often described as a form of clog dancing or 'shuffling' in time with the music.",
-      "Drill: Holding the handle and tip correctly"
+      "Footwork from the sources: Rapid rhythmic stepping, often described as a form of clog dancing or 'shuffling' in time with the music."
      ],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); three repetitions",
@@ -284,8 +289,7 @@
      "duration_s": 150,
      "narration": [
       "Step 3: Perform rhythmic stepping (clog-style) in place",
-      "Step 4: Execute weaving figures (under and over swords) while maintaining the circle",
-      "Drill: Moving in a circle while maintaining tension"
+      "Step 4: Execute weaving figures (under and over swords) while maintaining the circle"
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo"
@@ -301,8 +305,7 @@
      "narration": [
       "Step A, then Step B, without stopping. Slow first.",
       "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: Basic rhythmic stepping in place"
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
      ],
      "on_screen": [
       "Split screen: front view / back view",
@@ -318,14 +321,10 @@
       "Releasing the sword grip during figures; losing the rhythmic timing which can lead to entanglement."
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Participants sit in a circle and use ribbons or lightweight flexible rods to simulate the weaving patterns without the weight or danger of steel. · For children: Use foam 'swords' or pool noodles to learn the weaving patterns as a puzzle-solving game."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Participants sit in a circle and use ribbons or lightweight flexible rods to simulate the weaving patterns without the weight or danger of steel.",
-      "For children: Use foam 'swords' or pool noodles to learn the weaving patterns as a puzzle-solving game."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -338,7 +337,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 110 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -347,7 +346,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Master the rapper grip and circle movement.",
+      "You can now: the first steps of Earsdon Sword Dance.",
       "Traditionally performed during the Christmas season, specifically for the Dukes of Northumberland.",
       "Next: Chapter 2."
      ],
@@ -362,15 +361,15 @@
   {
    "chapter": 2,
    "title": "Building the dance",
-   "goal": "Basic weaving figures",
-   "level": "intermediate",
+   "goal": "the building the dance of Earsdon Sword Dance",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 2 — Building the dance. Today: Basic weaving figures.",
+      "Chapter 2 — Building the dance. Today: the building the dance of Earsdon Sword Dance.",
       "Level: intermediate. Difficulty of the dance overall: advanced."
      ],
      "on_screen": [
@@ -403,17 +402,19 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 77 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
      "narration": [
-      "Step 1: Lock swords into a 'nut' or star formation",
-      "Drill: The 'under' move where one dancer passes under a sword"
+      "Step 1: Lock swords into a 'nut' or star formation"
      ],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); three repetitions",
@@ -428,8 +429,7 @@
      "title": "Step B — the next layer",
      "duration_s": 150,
      "narration": [
-      "The Nut: The swords are woven together into a five-pointed star and held aloft by the leader.",
-      "Drill: The 'over' move jumping over a low blade"
+      "The Nut: The swords are woven together into a five-pointed star and held aloft by the leader."
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo",
@@ -446,8 +446,7 @@
      "narration": [
       "Step A, then Step B, without stopping. Slow first.",
       "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: Maintaining step timing during transitions"
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
      ],
      "on_screen": [
       "Split screen: front view / back view",
@@ -463,14 +462,10 @@
       "Releasing the sword grip during figures; losing the rhythmic timing which can lead to entanglement."
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Participants sit in a circle and use ribbons or lightweight flexible rods to simulate the weaving patterns without the weight or danger of steel. · For children: Use foam 'swords' or pool noodles to learn the weaving patterns as a puzzle-solving game."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Participants sit in a circle and use ribbons or lightweight flexible rods to simulate the weaving patterns without the weight or danger of steel.",
-      "For children: Use foam 'swords' or pool noodles to learn the weaving patterns as a puzzle-solving game."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -483,7 +478,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 110 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -492,7 +487,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Basic weaving figures.",
+      "You can now: the building the dance of Earsdon Sword Dance.",
       "The Royal Earsdon Sword Dancers are the primary custodians of this specific tradition.",
       "Next: Chapter 3."
      ],
@@ -507,15 +502,15 @@
   {
    "chapter": 3,
    "title": "Dancing it fully",
-   "goal": "The Nut and high-speed execution",
-   "level": "advanced",
+   "goal": "the dancing it fully of Earsdon Sword Dance",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 3 — Dancing it fully. Today: The Nut and high-speed execution.",
+      "Chapter 3 — Dancing it fully. Today: the dancing it fully of Earsdon Sword Dance.",
       "Level: advanced. Difficulty of the dance overall: advanced."
      ],
      "on_screen": [
@@ -548,9 +543,12 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 77 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
@@ -558,8 +556,7 @@
      "duration_s": 150,
      "narration": [
       "Step 1: Execute weaving figures (under and over swords) while maintaining the circle",
-      "Step 2: Lock swords into a 'nut' or star formation",
-      "Drill: Fast-paced figure transitions"
+      "Step 2: Lock swords into a 'nut' or star formation"
      ],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); three repetitions",
@@ -574,8 +571,7 @@
      "title": "Step B — the next layer",
      "duration_s": 150,
      "narration": [
-      "The Nut: The swords are woven together into a five-pointed star and held aloft by the leader.",
-      "Drill: Weaving the swords into the star formation"
+      "The Nut: The swords are woven together into a five-pointed star and held aloft by the leader."
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo",
@@ -592,8 +588,7 @@
      "narration": [
       "Step A, then Step B, without stopping. Slow first.",
       "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: Synchronized final pose"
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
      ],
      "on_screen": [
       "Split screen: front view / back view",
@@ -609,14 +604,10 @@
       "Releasing the sword grip during figures; losing the rhythmic timing which can lead to entanglement."
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Participants sit in a circle and use ribbons or lightweight flexible rods to simulate the weaving patterns without the weight or danger of steel. · For children: Use foam 'swords' or pool noodles to learn the weaving patterns as a puzzle-solving game."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Participants sit in a circle and use ribbons or lightweight flexible rods to simulate the weaving patterns without the weight or danger of steel.",
-      "For children: Use foam 'swords' or pool noodles to learn the weaving patterns as a puzzle-solving game."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -629,7 +620,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 110 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -638,7 +629,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: The Nut and high-speed execution.",
+      "You can now: the dancing it fully of Earsdon Sword Dance.",
       "The tradition has been continuous since the early 19th century, documented by Cecil Sharp in 1911.",
       "You know the dance. Go and dance it with people."
      ],
@@ -655,7 +646,7 @@
   "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
   "rights_status": "not_assessed",
   "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
-  "tempo_bpm": 110,
+  "tempo_bpm": null,
   "meter": "6/8 or 4/4",
   "rhythm_pattern": "Rapid, driving jigs or hornpipes",
   "instruments": [
@@ -671,7 +662,7 @@
   ],
   "sound_description": "A solo fiddle playing fast-paced traditional Northumbrian tunes, punctuated by the rhythmic percussive sound of five dancers' feet and the occasional metallic clink of flexible steel blades.",
   "listen_before_composing": [],
-  "prompt": "Original instrumental composition in the musical world of Earsdon Sword Dance (England). Meter 6/8 or 4/4. Tempo about 110 bpm. Rhythm pattern: Rapid, driving jigs or hornpipes. Instruments: Fiddle. Vocal style: Introductory songs or speeches by the Tommy character. Form: Binary folk tunes repeated for different dance figures. Mood: energetic, rhythmic, festive, driving. It should sound like this: A solo fiddle playing fast-paced traditional Northumbrian tunes, punctuated by the rhythmic percussive sound of five dancers' feet and the occasional metallic clink of flexible steel blades. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "prompt": "Original instrumental composition in the musical world of Earsdon Sword Dance (England). Meter 6/8 or 4/4. Rhythm pattern: Rapid, driving jigs or hornpipes. Instruments: Fiddle. Vocal style: Introductory songs or speeches by the Tommy character. Form: Binary folk tunes repeated for different dance figures. Mood: energetic, rhythmic, festive, driving. It should sound like this: A solo fiddle playing fast-paced traditional Northumbrian tunes, punctuated by the rhythmic percussive sound of five dancers' feet and the occasional metallic clink of flexible steel blades. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
   "tracks": [
    {
     "id": "theme",
@@ -687,13 +678,13 @@
     "id": "lesson_slow",
     "use": "chapters: step practice",
     "length_s": 240,
-    "tempo_bpm": 77
+    "tempo_bpm": null
    },
    {
     "id": "lesson_full",
     "use": "chapters: dance it to the music",
     "length_s": 240,
-    "tempo_bpm": 110
+    "tempo_bpm": null
    }
   ],
   "rules": [
@@ -748,6 +739,7 @@
   "steps_as_taught": []
  },
  "gaps": [
+  "tempo (bpm)",
   "a verified recording to listen to",
   "a hero video",
   "licensed images (3 needed)",
@@ -761,6 +753,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "4f465a7362f45eeeac0a5ca71a0c41750938405c2443b6b707510903aad74f5a",
+ "input_fingerprint": "0200525fc217c90ef8ad606c6ca6d7c2da34dce0fd20e1c6e99d0d91f8f32522",
  "hero_checked": null
 }

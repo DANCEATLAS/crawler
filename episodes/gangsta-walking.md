@@ -92,11 +92,11 @@ NARRATION: Sources: 2 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the rhythmic march, heavy stepping, and pacman patterns on beat. · 13 min
+## Chapter 1 · First steps — the first steps of Gangsta Walking · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the rhythmic march, heavy stepping, and pacman patterns on beat..
-NARRATION: Level: Level 1: Foundation. Difficulty of the dance overall: advanced.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Gangsta Walking.
+NARRATION: Level: beginner. Difficulty of the dance overall: advanced.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -120,7 +120,6 @@ NEEDS: tempo
 NARRATION: Step 1: Stepping: fundamental rhythmic weight transfers into the floor
 NARRATION: Step 2: Pacman: directional pivoting footwork maneuver
 NARRATION: Footwork from the sources: Quick jerking steps, stomps, pacmans, two-steps, low and elevated slides, glides, and spins or walks executed on the tips of the toes.
-NARRATION: Drill: Execute basic down-beat heavy stepping in place
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -129,7 +128,6 @@ COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Buck jump: high-energy upward leap or hop accompanied by arm swinging
 NARRATION: Step 4: Two-step transition: intermediate connecting step used before initiating spins or toe-stands
-NARRATION: Drill: Practice the rhythmic two-step transition
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
@@ -138,7 +136,6 @@ COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Drill directional pacman shifts across eight counts
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -146,9 +143,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid uncontrolled collisions outside crunk spaces; avoid attempting unsupported toe-stands without adequate foot and ankle conditioning.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform rhythmic heel and toe taps while seated, accompanying the beat with controlled arm swings and gentle wrist gestures. · For children: Practice the G-Train as a follow-the-leader circle game, hopping in rhythm and freezing when the music stops.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform rhythmic heel and toe taps while seated, accompanying the beat with controlled arm swings and gentle wrist gestures. · For children: Practice the G-Train as a follow-the-leader circle game, hopping in rhythm and freezing when the music stops. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).
@@ -158,18 +153,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the rhythmic march, heavy stepping, and pacman patterns on beat..
+NARRATION: You can now: the first steps of Gangsta Walking.
 NARRATION: Gangsta Walking emerged as an energetic club expression and an emotional release.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Integrate the buck jump and synchronized arm throws into circular travel. · 13 min
+## Chapter 2 · Building the dance — the building the dance of Gangsta Walking · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Integrate the buck jump and synchronized arm throws into circular travel..
-NARRATION: Level: Level 2: Elevation & Bounce. Difficulty of the dance overall: advanced.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Gangsta Walking.
+NARRATION: Level: intermediate. Difficulty of the dance overall: advanced.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -191,7 +186,6 @@ NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Toe stand: elevating and walking or spinning directly on the tips of the toes
-NARRATION: Drill: Practice controlled buck hops with upward arm swings
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -200,7 +194,6 @@ COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Buck Jump: High-energy leap or hop incorporating arm swinging and heavy foot landing.
 NARRATION: Toe Stand and Walk: Spinning or stepping directly on the tips of the sneaker toes.
-NARRATION: Drill: Execute circular travel matching the G-Walk rhythm
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -210,7 +203,6 @@ COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Perform group G-Train hopping sequences with chanted vocal cues
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -218,9 +210,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid uncontrolled collisions outside crunk spaces; avoid attempting unsupported toe-stands without adequate foot and ankle conditioning.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform rhythmic heel and toe taps while seated, accompanying the beat with controlled arm swings and gentle wrist gestures. · For children: Practice the G-Train as a follow-the-leader circle game, hopping in rhythm and freezing when the music stops.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform rhythmic heel and toe taps while seated, accompanying the beat with controlled arm swings and gentle wrist gestures. · For children: Practice the G-Train as a follow-the-leader circle game, hopping in rhythm and freezing when the music stops. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).
@@ -230,18 +220,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Integrate the buck jump and synchronized arm throws into circular travel..
+NARRATION: You can now: the building the dance of Gangsta Walking.
 NARRATION: Key originators and practitioners include DJ Spanish Fly, who anchored the sound and early club culture; the Bovan Crime Family, creators of the precursor Bovan Walk; Crunchy Black, renowned for the foundational jerking G-Walk; and the rap trio G-Style (Romeo, Wolf, and Hurricane).
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Execute smooth sliding, Icin' dual-foot mechanics, and controlled toe-stands. · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Gangsta Walking · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Execute smooth sliding, Icin' dual-foot mechanics, and controlled toe-stands..
-NARRATION: Level: Level 3: Jookin' & Glides. Difficulty of the dance overall: advanced.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Gangsta Walking.
+NARRATION: Level: advanced. Difficulty of the dance overall: advanced.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -264,7 +254,6 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Two-step transition: intermediate connecting step used before initiating spins or toe-stands
 NARRATION: Step 2: Toe stand: elevating and walking or spinning directly on the tips of the toes
-NARRATION: Drill: Drill one-foot slide paired with opposite-foot glide
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -274,7 +263,6 @@ COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
 NARRATION: G-Train: Three or more dancers hopping in a circular train while raising hands and chanting 'Get Buck'.
 NARRATION: Pacman: Foundational stepping pattern with shifting angles across the floor.
 NARRATION: Icin' Slide: Simultaneous sliding with one foot while gliding with the opposite foot to give an ice skating illusion.
-NARRATION: Drill: Practice brief toe-tip balances and pivot turns
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -284,7 +272,6 @@ COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Combine a two-step into a toe-stand turn and freeze
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -292,9 +279,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid uncontrolled collisions outside crunk spaces; avoid attempting unsupported toe-stands without adequate foot and ankle conditioning.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform rhythmic heel and toe taps while seated, accompanying the beat with controlled arm swings and gentle wrist gestures. · For children: Practice the G-Train as a follow-the-leader circle game, hopping in rhythm and freezing when the music stops.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform rhythmic heel and toe taps while seated, accompanying the beat with controlled arm swings and gentle wrist gestures. · For children: Practice the G-Train as a follow-the-leader circle game, hopping in rhythm and freezing when the music stops. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).
@@ -304,7 +289,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Execute smooth sliding, Icin' dual-foot mechanics, and controlled toe-stands..
+NARRATION: You can now: the dancing it fully of Gangsta Walking.
 NARRATION: Gangsta Walking descended from the Bovan Walk as well as New Orleans Buck Dancing and Bounce music traditions.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

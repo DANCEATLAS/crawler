@@ -2,7 +2,7 @@
  "slug": "kamsale",
  "name": "Kamsale",
  "pack_version": "e2",
- "built_at": "2026-12-26T03:48:18Z",
+ "built_at": "2026-12-26T07:57:20Z",
  "researched_at": "2026-12-15T03:49:11Z",
  "qc_score": 9.85,
  "status": "withheld-chapters",
@@ -124,7 +124,7 @@
      "Music in Kamsale performance is driven by the rhythmic clangs of the brass kamsale idiophones, accompanied by vocal singing of the Kamsale Mela.",
      "This oral epic details the history and deeds of Lord Mahadeshwara.",
      "Listen for the Kamsale (brass idiophones / cymbals).",
-     "The pulse is 4/4 or 3/4 rhythmic cycles at about 120 beats a minute.",
+     "The pulse is 4/4 or 3/4 rhythmic cycles.",
      "Bright, sharp brass cymbals clashing in driving rhythmic patterns, accompanied by resonant male vocal recitations of devotional epics."
     ],
     "on_screen": [
@@ -132,7 +132,10 @@
      "Verified recording — MISSING",
      "Waveform or rhythm-pattern graphic: Continuous metallic cymbal striking with accelerating rhythmic patterns"
     ],
-    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original"
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "tempo"
+    ]
    },
    {
     "code": "costume",
@@ -214,7 +217,7 @@
   "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
   "rights_status": "not_assessed",
   "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
-  "tempo_bpm": 120,
+  "tempo_bpm": null,
   "meter": "4/4 or 3/4 rhythmic cycles",
   "rhythm_pattern": "Continuous metallic cymbal striking with accelerating rhythmic patterns",
   "instruments": [
@@ -231,7 +234,7 @@
   ],
   "sound_description": "Bright, sharp brass cymbals clashing in driving rhythmic patterns, accompanied by resonant male vocal recitations of devotional epics.",
   "listen_before_composing": [],
-  "prompt": "Original instrumental composition in the musical world of Kamsale (India). Meter 4/4 or 3/4 rhythmic cycles. Tempo about 120 bpm. Rhythm pattern: Continuous metallic cymbal striking with accelerating rhythmic patterns. Instruments: Kamsale (brass idiophones / cymbals). Vocal style: Unaccompanied or call-and-response oral epic singing of the Kamsale Mela in Kannada. Form: Strophic oral epic recitation with rhythmic brass percussion punctuation. Mood: devotional, martial, energetic, rhythmic, sacred. It should sound like this: Bright, sharp brass cymbals clashing in driving rhythmic patterns, accompanied by resonant male vocal recitations of devotional epics. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "prompt": "Original instrumental composition in the musical world of Kamsale (India). Meter 4/4 or 3/4 rhythmic cycles. Rhythm pattern: Continuous metallic cymbal striking with accelerating rhythmic patterns. Instruments: Kamsale (brass idiophones / cymbals). Vocal style: Unaccompanied or call-and-response oral epic singing of the Kamsale Mela in Kannada. Form: Strophic oral epic recitation with rhythmic brass percussion punctuation. Mood: devotional, martial, energetic, rhythmic, sacred. It should sound like this: Bright, sharp brass cymbals clashing in driving rhythmic patterns, accompanied by resonant male vocal recitations of devotional epics. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
   "tracks": [
    {
     "id": "theme",
@@ -247,13 +250,13 @@
     "id": "lesson_slow",
     "use": "chapters: step practice",
     "length_s": 240,
-    "tempo_bpm": 84
+    "tempo_bpm": null
    },
    {
     "id": "lesson_full",
     "use": "chapters: dance it to the music",
     "length_s": 240,
-    "tempo_bpm": 120
+    "tempo_bpm": null
    }
   ],
   "rules": [
@@ -316,6 +319,7 @@
  },
  "teaching_formula": null,
  "gaps": [
+  "tempo (bpm)",
   "a verified recording to listen to",
   "licensed images (3 needed)",
   "licensed reference footage",
@@ -328,6 +332,6 @@
  "claims_verified": 7,
  "claims": 7,
  "polished": false,
- "input_fingerprint": "0e51bda03ce12cccda6d7a03593fae1b10dd325be6051f4e23847ac4b2d78c9d",
+ "input_fingerprint": "ae0119ce99b8079df3582b78fb37a82964db41756a92500659a5487623ac0036",
  "hero_checked": "pass"
 }

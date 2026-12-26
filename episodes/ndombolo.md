@@ -88,11 +88,11 @@ NARRATION: Sources: 4 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Understand basic posture and rhythm cues. · 13 min
+## Chapter 1 · First steps — the first steps of Ndombolo · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Understand basic posture and rhythm cues..
-NARRATION: Level: Beginner. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Ndombolo.
+NARRATION: Level: beginner. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -115,7 +115,6 @@ NEEDS: tempo, meter
 NARRATION: Step 1: Pelvic oscillations
 NARRATION: Step 2: Rapid leg maneuvers
 NARRATION: Footwork from the sources: rapid leg maneuvers, 180-degree body rotations
-NARRATION: Drill: Upper body alignment drill
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -124,7 +123,6 @@ COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Équerre (square) posture
 NARRATION: Step 4: 180-degree body rotations
-NARRATION: Drill: Basic weight shifting
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
@@ -143,9 +141,7 @@ NARRATION: Teachers of this dance warn against: dancing with straight legs, whic
 NARRATION: Teachers of this dance warn against: moving legs incorrectly during hip rotation instead of keeping the lower body stable
 NARRATION: Teachers of this dance warn against: confusing ndombolo hip movement with coupé-décalé or shakira-style hip shakes
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Seated upper-body version focusing on arm placements and torso undulations. · For children: A rhythm-following game focusing on geometric shapes like the square and playful animal-inspired postures.
 MUSIC: silence
-OPTIONS: Seated or supported option: Seated upper-body version focusing on arm placements and torso undulations. · For children: A rhythm-following game focusing on geometric shapes like the square and playful animal-inspired postures. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4-5-6-7-8.
@@ -155,18 +151,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Understand basic posture and rhythm cues..
+NARRATION: You can now: the first steps of Ndombolo.
 NARRATION: Originally performed during the dance-oriented générique segments of modern Congolese music recordings and live concert sets, ndombolo became a dominant youth culture expression despite facing government censorship and bans due to its provocative choreography.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Execute the square posture and basic leg maneuvers. · 13 min
+## Chapter 2 · Building the dance — the building the dance of Ndombolo · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Execute the square posture and basic leg maneuvers..
-NARRATION: Level: Intermediate. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Ndombolo.
+NARRATION: Level: intermediate. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -187,7 +183,6 @@ NEEDS: tempo, meter
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Snake undulating movements
-NARRATION: Drill: Équerre geometry practice
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -196,7 +191,6 @@ COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Équerre (Square): A choreographic posture creating a specific geometric body shape resembling a table.
 NARRATION: Snake: Undulating body movements.
-NARRATION: Drill: Controlled leg isolation drills
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -216,9 +210,7 @@ NARRATION: Teachers of this dance warn against: dancing with straight legs, whic
 NARRATION: Teachers of this dance warn against: moving legs incorrectly during hip rotation instead of keeping the lower body stable
 NARRATION: Teachers of this dance warn against: confusing ndombolo hip movement with coupé-décalé or shakira-style hip shakes
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Seated upper-body version focusing on arm placements and torso undulations. · For children: A rhythm-following game focusing on geometric shapes like the square and playful animal-inspired postures.
 MUSIC: silence
-OPTIONS: Seated or supported option: Seated upper-body version focusing on arm placements and torso undulations. · For children: A rhythm-following game focusing on geometric shapes like the square and playful animal-inspired postures. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4-5-6-7-8.
@@ -228,18 +220,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Execute the square posture and basic leg maneuvers..
+NARRATION: You can now: the building the dance of Ndombolo.
 NARRATION: Key figures include Bouro Mpela, Séguin Mignon, Éric Ndombasi, Alain Biongo, Tutu Callugi, Japonais Maladi, JB Mpiana, and Koffi Olomide.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Integrate pelvic oscillations and 180-degree turns. · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Ndombolo · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Integrate pelvic oscillations and 180-degree turns..
-NARRATION: Level: Advanced. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Ndombolo.
+NARRATION: Level: advanced. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -261,7 +253,6 @@ NEEDS: tempo, meter
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: 180-degree body rotations
 NARRATION: Step 2: Snake undulating movements
-NARRATION: Drill: Rotation coordination drill
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -270,7 +261,6 @@ COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Équerre (Square): A choreographic posture creating a specific geometric body shape resembling a table.
 NARRATION: Snake: Undulating body movements.
-NARRATION: Drill: Full tempo sebene combination
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -290,9 +280,7 @@ NARRATION: Teachers of this dance warn against: dancing with straight legs, whic
 NARRATION: Teachers of this dance warn against: moving legs incorrectly during hip rotation instead of keeping the lower body stable
 NARRATION: Teachers of this dance warn against: confusing ndombolo hip movement with coupé-décalé or shakira-style hip shakes
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Seated upper-body version focusing on arm placements and torso undulations. · For children: A rhythm-following game focusing on geometric shapes like the square and playful animal-inspired postures.
 MUSIC: silence
-OPTIONS: Seated or supported option: Seated upper-body version focusing on arm placements and torso undulations. · For children: A rhythm-following game focusing on geometric shapes like the square and playful animal-inspired postures. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4-5-6-7-8.
@@ -302,7 +290,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Integrate pelvic oscillations and 180-degree turns..
+NARRATION: You can now: the dancing it fully of Ndombolo.
 NARRATION: Ndombolo evolved directly from Congolese rumba and soukous, succeeding earlier popular dances like kwassa-kwassa and cavacha, and later influencing pan-African genres such as coupé-décalé.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

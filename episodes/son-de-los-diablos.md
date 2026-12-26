@@ -88,11 +88,11 @@ NARRATION: Sources: 3 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Understand the processional rhythm and basic comparsa march. · 13 min
+## Chapter 1 · First steps — the first steps of Son de los Diablos · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Understand the processional rhythm and basic comparsa march..
-NARRATION: Level: Beginner. Difficulty of the dance overall: advanced.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Son de los Diablos.
+NARRATION: Level: beginner. Difficulty of the dance overall: advanced.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -114,7 +114,6 @@ NEEDS: tempo, meter
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Comparsa marching formation step led by the caporal
 NARRATION: Step 2: Pasadas de zapateo (percussive foot-tapping)
-NARRATION: Drill: Marching in time to guitar and cajita
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 8
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -123,7 +122,6 @@ COUNTS: 1-2-3-4 · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Acrobatic movement bursts
 NARRATION: Step 4: Theatrical lunges and shouting gestures
-NARRATION: Drill: Basic postured walking
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4 · repetitions: 3
@@ -139,9 +137,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Teachers of this dance warn against: confusing the steps with the basic step of the jungle
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Seated rhythmic tapping using feet and hands to simulate zapateo and cajita patterns. · For children: A playful processional game mimicking devil characters with safe foam tridents and simple marching rhythms.
 MUSIC: silence
-OPTIONS: Seated or supported option: Seated rhythmic tapping using feet and hands to simulate zapateo and cajita patterns. · For children: A playful processional game mimicking devil characters with safe foam tridents and simple marching rhythms. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4.
@@ -151,18 +147,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Understand the processional rhythm and basic comparsa march..
+NARRATION: You can now: the first steps of Son de los Diablos.
 NARRATION: Originally associated with Corpus Christi and subsequently with Carnival and regional festival dates like San Juan in Cañete.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Execute basic zapateo tapping patterns. · 13 min
+## Chapter 2 · Building the dance — the building the dance of Son de los Diablos · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Execute basic zapateo tapping patterns..
-NARRATION: Level: Intermediate. Difficulty of the dance overall: advanced.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Son de los Diablos.
+NARRATION: Level: intermediate. Difficulty of the dance overall: advanced.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -184,7 +180,6 @@ NEEDS: tempo, meter
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Comparsa marching formation step led by the caporal
 NARRATION: Step 2: Pasadas de zapateo (percussive foot-tapping)
-NARRATION: Drill: Single heel-toe taps
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 8
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -195,7 +190,6 @@ NARRATION: Step 3: Acrobatic movement bursts
 NARRATION: Step 4: Theatrical lunges and shouting gestures
 NARRATION: Zapateo pasada: Rhythmic percussive foot-tapping sequence
 NARRATION: Devil lunge: Theatrical movement using a trident to startle onlookers
-NARRATION: Drill: Rhythmic syncopation drills
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -212,9 +206,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Teachers of this dance warn against: confusing the steps with the basic step of the jungle
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Seated rhythmic tapping using feet and hands to simulate zapateo and cajita patterns. · For children: A playful processional game mimicking devil characters with safe foam tridents and simple marching rhythms.
 MUSIC: silence
-OPTIONS: Seated or supported option: Seated rhythmic tapping using feet and hands to simulate zapateo and cajita patterns. · For children: A playful processional game mimicking devil characters with safe foam tridents and simple marching rhythms. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4.
@@ -224,18 +216,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Execute basic zapateo tapping patterns..
+NARRATION: You can now: the building the dance of Son de los Diablos.
 NARRATION: Nicomedes Santa Cruz (researcher), Pancho Fierro (19th-century watercolorist), José Durand (revivalist in the 1950s), and the Movimiento Negro Francisco Congo (returned the dance to the streets in 1986).
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Incorporate theatrical character gestures and dynamic movement. · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Son de los Diablos · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Incorporate theatrical character gestures and dynamic movement..
-NARRATION: Level: Advanced. Difficulty of the dance overall: advanced.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Son de los Diablos.
+NARRATION: Level: advanced. Difficulty of the dance overall: advanced.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -257,7 +249,6 @@ NEEDS: tempo, meter
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Acrobatic movement bursts
 NARRATION: Step 2: Theatrical lunges and shouting gestures
-NARRATION: Drill: Trident handling and lunge combinations
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 8
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -266,7 +257,6 @@ COUNTS: 1-2-3-4 · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Zapateo pasada: Rhythmic percussive foot-tapping sequence
 NARRATION: Devil lunge: Theatrical movement using a trident to startle onlookers
-NARRATION: Drill: Acrobatic transition steps
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -283,9 +273,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Teachers of this dance warn against: confusing the steps with the basic step of the jungle
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Seated rhythmic tapping using feet and hands to simulate zapateo and cajita patterns. · For children: A playful processional game mimicking devil characters with safe foam tridents and simple marching rhythms.
 MUSIC: silence
-OPTIONS: Seated or supported option: Seated rhythmic tapping using feet and hands to simulate zapateo and cajita patterns. · For children: A playful processional game mimicking devil characters with safe foam tridents and simple marching rhythms. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4.
@@ -295,7 +283,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Incorporate theatrical character gestures and dynamic movement..
+NARRATION: You can now: the dancing it fully of Son de los Diablos.
 NARRATION: Evolved from Spanish colonial and Catholic celebrations combined with Afro-Peruvian performance practices, drawing slight comparative parallels to the Diabladas of Oruro.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

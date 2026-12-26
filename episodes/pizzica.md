@@ -2,7 +2,7 @@
 
 *Status: draft · built 2026-12-26 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): licensed reference footage
+**Gaps** (handed to the research queue): tempo (bpm); licensed reference footage
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)
@@ -46,12 +46,13 @@ MUSIC: diegetic (the video's own sound), underscore under narration
 NARRATION: The rhythmic foundation is provided by the tamburello (tambourine), often accompanied by the violin, which leads the melody.
 NARRATION: Other traditional instruments include the mandolin, chitarra battente, flute, and the 'cupa cupa' friction drum.
 NARRATION: Listen for the Tamburello, Violin, Organetto, Chitarra battente.
-NARRATION: The pulse is 6/8 at about 140 beats a minute.
+NARRATION: The pulse is 6/8.
 NARRATION: A wall of sound dominated by the metallic jingle and skin-thump of multiple tambourines, overlaid with a frantic, repetitive violin melody.
 ON SCREEN: Instrument names on screen as each is mentioned
 ON SCREEN: Listen later: Pizzica Tarantata — Luigi Stifani; Notte della Taranta Live — Various Artists; Focu d'amore — Canzoniere Grecanico Salentino (2010)
 ON SCREEN: Waveform or rhythm-pattern graphic: Continuous triplets with heavy accents on the first beat.
 MUSIC: the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original
+NEEDS: tempo
 
 ### 6. The costume and the setting (60 s) · `costume`
 NARRATION: Historically performed in domestic courtyards or during field work, the dance now takes place in public squares and festival stages.
@@ -91,11 +92,11 @@ NARRATION: Sources: 5 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Internalize the triplet rhythm · 13 min
+## Chapter 1 · First steps — the first steps of Pizzica · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Internalize the triplet rhythm.
-NARRATION: Level: The Pulse. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Pizzica.
+NARRATION: Level: beginner. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -111,14 +112,14 @@ NARRATION: Count: 2-3. The meter is 6/8.
 NARRATION: Rhythm pattern: Continuous triplets with heavy accents on the first beat..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 98 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Frontal bounce: Maintain a rhythmic bounce in place following the tamburello triplets.
 NARRATION: Step 2: The Giro: Rotate around the partner or in a small individual circle.
 NARRATION: Footwork from the sources: Small, rapid steps that sync with the tamburello triplets; often involves a light hopping motion.
-NARRATION: Drill: Clapping the 6/8 tamburello pattern
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -127,7 +128,6 @@ COUNTS: 2-3 · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Handkerchief wave: Use a white cloth to invite or signal the partner.
 NARRATION: Step 4: Mimetic gesture: Incorporate playful or erotic gestures if familiar with the partner.
-NARRATION: Drill: Walking in time with the beat
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 2-3 · repetitions: 3
@@ -136,7 +136,6 @@ COUNTS: 2-3 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Adding a light bounce on every third count
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -146,30 +145,28 @@ NARRATION: Avoid physical contact with the partner unless there is high familiar
 NARRATION: Teachers of this dance warn against: confusing the arm movements and looking away during courtship
 NARRATION: Teachers of this dance warn against: falcate grosse
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the triplet rhythm using palms on knees; use the handkerchief for upper-body range of motion. · For children: The 'Spider Tag': one child is the spider, others must dance the 'cure' to stay safe.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the triplet rhythm using palms on knees; use the handkerchief for upper-body range of motion. · For children: The 'Spider Tag': one child is the spider, others must dance the 'cure' to stay safe. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 2-3.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 140 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Internalize the triplet rhythm.
+NARRATION: You can now: the first steps of Pizzica.
 NARRATION: Pizzica was both a 'ludic' dance for festive conviviality and a 'therapeutic' ritual for the tarantati.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Partner interaction without touch · 13 min
+## Chapter 2 · Building the dance — the building the dance of Pizzica · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Partner interaction without touch.
-NARRATION: Level: The Dialogue. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Pizzica.
+NARRATION: Level: intermediate. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -185,12 +182,12 @@ NARRATION: Count: 2-3. The meter is 6/8.
 NARRATION: Rhythm pattern: Continuous triplets with heavy accents on the first beat..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 98 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: The Duel: For male dancers, use fingers to simulate knife-fighting movements.
-NARRATION: Drill: Maintaining eye contact while circling a partner
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -199,7 +196,6 @@ COUNTS: 2-3 · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Pizzica Scherma: A stylized duel between two men using hand gestures to represent knives.
 NARRATION: The Handkerchief Invite: Waving a white cloth to animate the partner and define the dance space.
-NARRATION: Drill: Using the handkerchief to 'lead' the space
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -209,7 +205,6 @@ COUNTS: 2-3 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: The 'giro' turn while keeping the bounce
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -219,30 +214,28 @@ NARRATION: Avoid physical contact with the partner unless there is high familiar
 NARRATION: Teachers of this dance warn against: confusing the arm movements and looking away during courtship
 NARRATION: Teachers of this dance warn against: falcate grosse
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the triplet rhythm using palms on knees; use the handkerchief for upper-body range of motion. · For children: The 'Spider Tag': one child is the spider, others must dance the 'cure' to stay safe.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the triplet rhythm using palms on knees; use the handkerchief for upper-body range of motion. · For children: The 'Spider Tag': one child is the spider, others must dance the 'cure' to stay safe. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 2-3.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Danced in a 'round' or face-to-face as a couple, moving in circular paths.
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 140 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Partner interaction without touch.
+NARRATION: You can now: the building the dance of Pizzica.
 NARRATION: Key figures include the violinist Luigi Stifani, who documented the 'pizzica tarantata' melodies, and the dancer Alice Andrea Demarco.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Sustaining the frantic tempo · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Pizzica · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Sustaining the frantic tempo.
-NARRATION: Level: The Intensity. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Pizzica.
+NARRATION: Level: advanced. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -258,13 +251,13 @@ NARRATION: Count: 2-3. The meter is 6/8.
 NARRATION: Rhythm pattern: Continuous triplets with heavy accents on the first beat..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 98 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Mimetic gesture: Incorporate playful or erotic gestures if familiar with the partner.
 NARRATION: Step 2: The Duel: For male dancers, use fingers to simulate knife-fighting movements.
-NARRATION: Drill: Increasing step speed to match the violin
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -273,7 +266,6 @@ COUNTS: 2-3 · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Pizzica Scherma: A stylized duel between two men using hand gestures to represent knives.
 NARRATION: The Handkerchief Invite: Waving a white cloth to animate the partner and define the dance space.
-NARRATION: Drill: Incorporating mimetic arm gestures
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -283,7 +275,6 @@ COUNTS: 2-3 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: The 'scherma' finger-knife duel
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -293,19 +284,17 @@ NARRATION: Avoid physical contact with the partner unless there is high familiar
 NARRATION: Teachers of this dance warn against: confusing the arm movements and looking away during courtship
 NARRATION: Teachers of this dance warn against: falcate grosse
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the triplet rhythm using palms on knees; use the handkerchief for upper-body range of motion. · For children: The 'Spider Tag': one child is the spider, others must dance the 'cure' to stay safe.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the triplet rhythm using palms on knees; use the handkerchief for upper-body range of motion. · For children: The 'Spider Tag': one child is the spider, others must dance the 'cure' to stay safe. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 2-3.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Danced in a 'round' or face-to-face as a couple, moving in circular paths.
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 140 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Sustaining the frantic tempo.
+NARRATION: You can now: the dancing it fully of Pizzica.
 NARRATION: Pizzica belongs to the broader family of Southern Italian tarantellas.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts
@@ -314,9 +303,9 @@ MUSIC: theme (10 s)
 
 ## Music brief (original, copyright-free)
 
-Original instrumental composition in the musical world of Pizzica (Italy). Meter 6/8. Tempo about 140 bpm. Rhythm pattern: Continuous triplets with heavy accents on the first beat.. Instruments: Tamburello, Violin, Organetto, Chitarra battente, Cupa cupa. Vocal style: Sung in Salentine dialect, often high-pitched and energetic.. Form: Repetitive strophic cycles that increase in intensity.. Mood: hypnotic, frenetic, therapeutic, festive. It should sound like this: A wall of sound dominated by the metallic jingle and skin-thump of multiple tambourines, overlaid with a frantic, repetitive violin melody. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
+Original instrumental composition in the musical world of Pizzica (Italy). Meter 6/8. Rhythm pattern: Continuous triplets with heavy accents on the first beat.. Instruments: Tamburello, Violin, Organetto, Chitarra battente, Cupa cupa. Vocal style: Sung in Salentine dialect, often high-pitched and energetic.. Form: Repetitive strophic cycles that increase in intensity.. Mood: hypnotic, frenetic, therapeutic, festive. It should sound like this: A wall of sound dominated by the metallic jingle and skin-thump of multiple tambourines, overlaid with a frantic, repetitive violin melody. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
 
-Tracks: theme (cold open and closing, 30 s); underscore (narration bed, low dynamics, 180 s); lesson_slow (chapters: step practice, 240 s, 98 bpm); lesson_full (chapters: dance it to the music, 240 s, 140 bpm)
+Tracks: theme (cold open and closing, 30 s); underscore (narration bed, low dynamics, 180 s); lesson_slow (chapters: step practice, 240 s); lesson_full (chapters: dance it to the music, 240 s)
 
 Listen before composing (never copy): Pizzica Tarantata — Luigi Stifani; Notte della Taranta Live — Various Artists; Focu d'amore — Canzoniere Grecanico Salentino (2010)
 

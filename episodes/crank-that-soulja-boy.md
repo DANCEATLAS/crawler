@@ -88,11 +88,11 @@ NARRATION: Sources: 5 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the heel bounce and wrist crank · 13 min
+## Chapter 1 · First steps — the first steps of Crank That (Soulja Boy) · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the heel bounce and wrist crank.
-NARRATION: Level: Beginner. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Crank That (Soulja Boy).
+NARRATION: Level: beginner. Difficulty of the dance overall: beginner.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -116,7 +116,6 @@ NEEDS: tempo
 NARRATION: Step 1: Bounce back on heels
 NARRATION: Step 2: Ripple hands in a wave-like motion
 NARRATION: Footwork from the sources: Bouncing backward on heels followed by a forward stepping lunge
-NARRATION: Drill: Practice rhythmic back-on-heel bouncing
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -125,7 +124,6 @@ COUNTS: 1-2-3 · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Crank wrists outward like revving motorcycle handlebars
 NARRATION: Step 4: Lunge forward into a Superman pose with extended arm
-NARRATION: Drill: Isolate and rotate wrists in motorcycle revving motion
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-2-3 · repetitions: 3
@@ -141,9 +139,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Stiff upper body posture; ensure wrist and arm gestures remain fluid and relaxed.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform hand ripples, motorcycle wrist rotations, and one-arm forward extension (Superman pose) while seated upright in a chair. · For children: 'Superman Freeze': Children bounce and crank their wrists to the music, freezing into their best superhero pose when the music stops.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform hand ripples, motorcycle wrist rotations, and one-arm forward extension (Superman pose) while seated upright in a chair. · For children: 'Superman Freeze': Children bounce and crank their wrists to the music, freezing into their best superhero pose when the music stops. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3.
@@ -153,18 +149,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the heel bounce and wrist crank.
+NARRATION: You can now: the first steps of Crank That (Soulja Boy).
 NARRATION: Originally created for digital entertainment and party culture, the dance served as a fun, interactive social phenomenon and viral challenge spread through peer-to-peer video sharing on MySpace and YouTube.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Combine hand ripples with the Superman lunge · 13 min
+## Chapter 2 · Building the dance — the building the dance of Crank That (Soulja Boy) · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Combine hand ripples with the Superman lunge.
-NARRATION: Level: Intermediate. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Crank That (Soulja Boy).
+NARRATION: Level: intermediate. Difficulty of the dance overall: beginner.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -187,7 +183,6 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Bounce back on heels
 NARRATION: Step 2: Ripple hands in a wave-like motion
-NARRATION: Drill: Practice hand rippling in tempo
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -198,7 +193,6 @@ NARRATION: Step 3: Crank wrists outward like revving motorcycle handlebars
 NARRATION: Step 4: Lunge forward into a Superman pose with extended arm
 NARRATION: Motorcycle Wrist Crank: Twisting wrists downward and outward in rhythm as if revving a motorcycle throttle.
 NARRATION: Superman Pose: Lunging forward with weight onto the front leg while extending one arm straight forward.
-NARRATION: Drill: Execute the step-lunge into the extended arm Superman pose
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -215,9 +209,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Stiff upper body posture; ensure wrist and arm gestures remain fluid and relaxed.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform hand ripples, motorcycle wrist rotations, and one-arm forward extension (Superman pose) while seated upright in a chair. · For children: 'Superman Freeze': Children bounce and crank their wrists to the music, freezing into their best superhero pose when the music stops.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform hand ripples, motorcycle wrist rotations, and one-arm forward extension (Superman pose) while seated upright in a chair. · For children: 'Superman Freeze': Children bounce and crank their wrists to the music, freezing into their best superhero pose when the music stops. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3.
@@ -227,7 +219,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Combine hand ripples with the Superman lunge.
+NARRATION: You can now: the building the dance of Crank That (Soulja Boy).
 NARRATION: DeAndre Way (Soulja Boy Tell 'Em) created the song and dance.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
@@ -285,9 +277,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Stiff upper body posture; ensure wrist and arm gestures remain fluid and relaxed.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform hand ripples, motorcycle wrist rotations, and one-arm forward extension (Superman pose) while seated upright in a chair. · For children: 'Superman Freeze': Children bounce and crank their wrists to the music, freezing into their best superhero pose when the music stops.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform hand ripples, motorcycle wrist rotations, and one-arm forward extension (Superman pose) while seated upright in a chair. · For children: 'Superman Freeze': Children bounce and crank their wrists to the music, freezing into their best superhero pose when the music stops. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3.

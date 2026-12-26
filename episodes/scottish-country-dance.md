@@ -94,11 +94,11 @@ NARRATION: Sources: 8 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master basic walking steps and set formations. · 13 min
+## Chapter 1 · First steps — the first steps of Scottish country dance · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master basic walking steps and set formations..
-NARRATION: Level: Beginner. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Scottish country dance.
+NARRATION: Level: beginner. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -122,7 +122,6 @@ NEEDS: tempo
 NARRATION: Step 1: Skip-change of step
 NARRATION: Step 2: Pas de basque
 NARRATION: Footwork from the sources: Skip-change of step in quick-time dances, strathspey travelling step in strathspey time, pas de basque setting step, and slip step for quick sideways movement.
-NARRATION: Drill: Walking the longwise set in correct order
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -131,7 +130,6 @@ COUNTS: count the 2/2, 2/4, 6/8, or 4/4 depending on the dance type bar out loud
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Strathspey travelling step
 NARRATION: Step 4: Common schottische setting step
-NARRATION: Drill: Basic hand-shaking and turning holds
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: count the 2/2, 2/4, 6/8, or 4/4 depending on the dance type bar out loud, then in pairs of bars · repetitions: 3
@@ -140,7 +138,6 @@ COUNTS: count the 2/2, 2/4, 6/8, or 4/4 depending on the dance type bar out loud
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Simple 4-bar phrasing exercises
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -148,9 +145,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Stiff or grabbing hand holds; mislocating position within the set; failing to coordinate phrasing with the music.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform hand turns, arm gestures, and torso movements while seated in a stable chair. · For children: A simplified follow-the-leader circle dance using natural walking steps and basic hand-holding.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform hand turns, arm gestures, and torso movements while seated in a stable chair. · For children: A simplified follow-the-leader circle dance using natural walking steps and basic hand-holding. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: count the 2/2, 2/4, 6/8, or 4/4 depending on the dance type bar out loud, then in pairs of bars.
@@ -160,18 +155,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master basic walking steps and set formations..
+NARRATION: You can now: the first steps of Scottish country dance.
 NARRATION: Scottish country dancing is primarily a social dance and a team effort where interaction with a partner and other dancers is essential.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Integrate travelling steps and precise covering. · 13 min
+## Chapter 2 · Building the dance — the building the dance of Scottish country dance · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Integrate travelling steps and precise covering..
-NARRATION: Level: Intermediate. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Scottish country dance.
+NARRATION: Level: intermediate. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -193,7 +188,6 @@ NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Slip step
-NARRATION: Drill: Skip-change of step practice
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -202,7 +196,6 @@ COUNTS: count the 2/2, 2/4, 6/8, or 4/4 depending on the dance type bar out loud
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Skip-change of step: A travelling step used in quick-time dances involving a hop and progressive foot placement.
 NARRATION: Pas de basque: A setting step used in quick time executed on the spot.
-NARRATION: Drill: Pas de basque setting drill
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -212,7 +205,6 @@ COUNTS: count the 2/2, 2/4, 6/8, or 4/4 depending on the dance type bar out loud
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Reel of three spatial coordination
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -220,9 +212,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Stiff or grabbing hand holds; mislocating position within the set; failing to coordinate phrasing with the music.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform hand turns, arm gestures, and torso movements while seated in a stable chair. · For children: A simplified follow-the-leader circle dance using natural walking steps and basic hand-holding.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform hand turns, arm gestures, and torso movements while seated in a stable chair. · For children: A simplified follow-the-leader circle dance using natural walking steps and basic hand-holding. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: count the 2/2, 2/4, 6/8, or 4/4 depending on the dance type bar out loud, then in pairs of bars.
@@ -232,18 +222,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Integrate travelling steps and precise covering..
+NARRATION: You can now: the building the dance of Scottish country dance.
 NARRATION: Key historical figures in the preservation and organization of Scottish country dancing include Ysobel Stewart and Jean Milligan, who co-founded the Scottish Country Dance Society in Glasgow in November 1923.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Execute complex progressive figures and maintain musical phrasing. · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Scottish country dance · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Execute complex progressive figures and maintain musical phrasing..
-NARRATION: Level: Advanced. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Scottish country dance.
+NARRATION: Level: advanced. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -266,7 +256,6 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Common schottische setting step
 NARRATION: Step 2: Slip step
-NARRATION: Drill: Full speed 8x32 reel execution
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -275,7 +264,6 @@ COUNTS: count the 2/2, 2/4, 6/8, or 4/4 depending on the dance type bar out loud
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Strathspey travelling step: A gliding travelling step executed to slower strathspey music.
 NARRATION: Grand Chain: A progressive figure where partners give right and left hands alternately while moving around the set.
-NARRATION: Drill: Complex corner chain and poussette integration
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -285,7 +273,6 @@ COUNTS: count the 2/2, 2/4, 6/8, or 4/4 depending on the dance type bar out loud
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Simultaneous multi-set spatial management
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -293,9 +280,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Stiff or grabbing hand holds; mislocating position within the set; failing to coordinate phrasing with the music.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform hand turns, arm gestures, and torso movements while seated in a stable chair. · For children: A simplified follow-the-leader circle dance using natural walking steps and basic hand-holding.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform hand turns, arm gestures, and torso movements while seated in a stable chair. · For children: A simplified follow-the-leader circle dance using natural walking steps and basic hand-holding. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: count the 2/2, 2/4, 6/8, or 4/4 depending on the dance type bar out loud, then in pairs of bars.
@@ -305,7 +290,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Execute complex progressive figures and maintain musical phrasing..
+NARRATION: You can now: the dancing it fully of Scottish country dance.
 NARRATION: Derived from early British forms of country dancing, Scottish country dancing is related to English country dancing, contra dancing, cèilidh dancing, old time dancing, and Irish set dancing, while remaining distinct from solo Scottish Highland dancing.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

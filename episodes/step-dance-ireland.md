@@ -92,11 +92,11 @@ NARRATION: Sources: 2 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master basic posture and foot placement. · 13 min
+## Chapter 1 · First steps — the first steps of Irish stepdance · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master basic posture and foot placement..
-NARRATION: Level: Beginner. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Irish stepdance.
+NARRATION: Level: beginner. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -119,7 +119,6 @@ NEEDS: tempo
 NARRATION: Step 1: Maintain upright, rigid posture with arms held straight at sides.
 NARRATION: Step 2: Turn feet outward and cross legs, keeping knees close together.
 NARRATION: Footwork from the sources: Balls of feet, turned out, crossed legs, knees close together.
-NARRATION: Drill: Standing tall with arms at sides
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -128,7 +127,6 @@ COUNTS: 1-2-3-2-2-3-3-2-3-4-2-3 · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Execute rhythmic footwork on the balls of the feet.
 NARRATION: Step 4: Repeat 8-bar sequences on the right foot, then the left.
-NARRATION: Drill: Turning feet outward
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-2-3-2-2-3-3-2-3-4-2-3 · repetitions: 3
@@ -137,7 +135,6 @@ COUNTS: 1-2-3-2-2-3-3-2-3-4-2-3 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Basic weight transfer on balls of feet
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -146,9 +143,7 @@ MUSIC: lesson_slow then lesson_full
 NARRATION: Videotaping of competitions is forbidden under CLRG rules.
 NARRATION: Teachers of this dance warn against: feet, knees, and ankles not held tightly together
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Rhythmic tapping of feet while seated to maintain tempo. · For children: Rhythm-based games focusing on simple step patterns.
 MUSIC: silence
-OPTIONS: Seated or supported option: Rhythmic tapping of feet while seated to maintain tempo. · For children: Rhythm-based games focusing on simple step patterns. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-2-2-3-3-2-3-4-2-3.
@@ -158,7 +153,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master basic posture and foot placement..
+NARRATION: You can now: the first steps of Irish stepdance.
 NARRATION: Stepdance serves as both a competitive sport and a performance art.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
@@ -218,9 +213,7 @@ MUSIC: lesson_slow then lesson_full
 NARRATION: Videotaping of competitions is forbidden under CLRG rules.
 NARRATION: Teachers of this dance warn against: feet, knees, and ankles not held tightly together
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Rhythmic tapping of feet while seated to maintain tempo. · For children: Rhythm-based games focusing on simple step patterns.
 MUSIC: silence
-OPTIONS: Seated or supported option: Rhythmic tapping of feet while seated to maintain tempo. · For children: Rhythm-based games focusing on simple step patterns. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-2-2-3-3-2-3-4-2-3.
@@ -287,9 +280,7 @@ MUSIC: lesson_slow then lesson_full
 NARRATION: Videotaping of competitions is forbidden under CLRG rules.
 NARRATION: Teachers of this dance warn against: feet, knees, and ankles not held tightly together
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Rhythmic tapping of feet while seated to maintain tempo. · For children: Rhythm-based games focusing on simple step patterns.
 MUSIC: silence
-OPTIONS: Seated or supported option: Rhythmic tapping of feet while seated to maintain tempo. · For children: Rhythm-based games focusing on simple step patterns. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-2-2-3-3-2-3-4-2-3.

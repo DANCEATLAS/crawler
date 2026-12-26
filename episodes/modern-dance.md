@@ -86,11 +86,11 @@ NARRATION: Sources: 9 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Find the center and ground the body · 13 min
+## Chapter 1 · First steps — the first steps of Modern Dance · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Find the center and ground the body.
-NARRATION: Level: Beginner. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Modern Dance.
+NARRATION: Level: beginner. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -112,7 +112,6 @@ NEEDS: tempo, meter
 NARRATION: Step 1: contraction
 NARRATION: Step 2: fall and recovery
 NARRATION: Footwork from the sources: bare feet, skipping, running, jumping, leaping, and abrupt movements
-NARRATION: Drill: Barefoot floor connection
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -120,7 +119,6 @@ COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: free-flowing run and leap
-NARRATION: Drill: Breathing coordination
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
@@ -135,9 +133,7 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 ON SCREEN: Correction withheld until evidence is available
-ON SCREEN: Options card: Seated or supported option: Seated torso contractions and breath coordination · For children: Improvisational animal and nature movement game
 MUSIC: silence
-OPTIONS: Seated or supported option: Seated torso contractions and breath coordination · For children: Improvisational animal and nature movement game (options are derived teaching suggestions, not facts from the sources)
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
@@ -148,7 +144,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Find the center and ground the body.
+NARRATION: You can now: the first steps of Modern Dance.
 NARRATION: Modern dance is performed primarily as a theatrical concert art.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
@@ -203,9 +199,7 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 ON SCREEN: Correction withheld until evidence is available
-ON SCREEN: Options card: Seated or supported option: Seated torso contractions and breath coordination · For children: Improvisational animal and nature movement game
 MUSIC: silence
-OPTIONS: Seated or supported option: Seated torso contractions and breath coordination · For children: Improvisational animal and nature movement game (options are derived teaching suggestions, not facts from the sources)
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
@@ -270,9 +264,7 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 ON SCREEN: Correction withheld until evidence is available
-ON SCREEN: Options card: Seated or supported option: Seated torso contractions and breath coordination · For children: Improvisational animal and nature movement game
 MUSIC: silence
-OPTIONS: Seated or supported option: Seated torso contractions and breath coordination · For children: Improvisational animal and nature movement game (options are derived teaching suggestions, not facts from the sources)
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`

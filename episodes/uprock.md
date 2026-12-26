@@ -87,11 +87,11 @@ NARRATION: Sources: 4 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Learn basic foot shuffles and syncopated rhythm timing · 13 min
+## Chapter 1 · First steps — the first steps of Uprock · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Learn basic foot shuffles and syncopated rhythm timing.
-NARRATION: Level: Beginner. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Uprock.
+NARRATION: Level: beginner. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -114,7 +114,6 @@ NEEDS: tempo, meter
 NARRATION: Step 1: Foot shuffles
 NARRATION: Step 2: Spins and turns
 NARRATION: Footwork from the sources: foot shuffles, spins, turns, and drops
-NARRATION: Drill: Step-touch foot shuffles
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -123,7 +122,6 @@ COUNTS: 1-2-3-4 · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Four-point body jerk
 NARRATION: Step 4: Burn hand gestures
-NARRATION: Drill: Basic level shifts
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4 · repetitions: 3
@@ -132,7 +130,6 @@ COUNTS: 1-2-3-4 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Syncopated beat matching
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -141,9 +138,7 @@ MUSIC: lesson_slow then lesson_full
 NARRATION: physical contact; touching the opponent is penalized and indicates inexperience or dysfunctional behavior
 NARRATION: Teachers of this dance warn against: blowing out your knees
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Seated foot shuffles and upper-body burn gestures. · For children: A rhythm-based mirroring game mimicking harmless hand gestures across a line.
 MUSIC: silence
-OPTIONS: Seated or supported option: Seated foot shuffles and upper-body burn gestures. · For children: A rhythm-based mirroring game mimicking harmless hand gestures across a line. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4.
@@ -153,18 +148,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Learn basic foot shuffles and syncopated rhythm timing.
+NARRATION: You can now: the first steps of Uprock.
 NARRATION: Functioned as an alternative to gang rumbles, transforming street conflict into a sophisticated game of artistic skill and bravado.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Execute the four-point jerk and basic burns safely · 13 min
+## Chapter 2 · Building the dance — the building the dance of Uprock · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Execute the four-point jerk and basic burns safely.
-NARRATION: Level: Intermediate. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Uprock.
+NARRATION: Level: intermediate. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -186,7 +181,6 @@ NEEDS: tempo, meter
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Foot shuffles
 NARRATION: Step 2: Spins and turns
-NARRATION: Drill: Four-point body jerk control
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -197,7 +191,6 @@ NARRATION: Step 3: Four-point body jerk
 NARRATION: Step 4: Burn hand gestures
 NARRATION: Jerk: A four-point sudden body movement executed to the rhythm of the music.
 NARRATION: Burn: A symbolic hand gesture mimicking an action detrimental to the adversary, such as a shotgun or bow and arrow.
-NARRATION: Drill: Bow-and-arrow arm gestures
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -207,7 +200,6 @@ COUNTS: 1-2-3-4 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Facing-line spatial awareness
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -216,9 +208,7 @@ MUSIC: lesson_slow then lesson_full
 NARRATION: physical contact; touching the opponent is penalized and indicates inexperience or dysfunctional behavior
 NARRATION: Teachers of this dance warn against: blowing out your knees
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Seated foot shuffles and upper-body burn gestures. · For children: A rhythm-based mirroring game mimicking harmless hand gestures across a line.
 MUSIC: silence
-OPTIONS: Seated or supported option: Seated foot shuffles and upper-body burn gestures. · For children: A rhythm-based mirroring game mimicking harmless hand gestures across a line. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4.
@@ -228,18 +218,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Execute the four-point jerk and basic burns safely.
+NARRATION: You can now: the building the dance of Uprock.
 NARRATION: Key figures include Apache, Rubber Band, Hector Barrios, Pete Martinez, King Uprock (Ralph Casanova), Break Easy (Richard Santiago), Willie Marine Boy, Frank Rojas, and Enoch Torres, along with pioneering crews like the Latin Symbolics, Dynasty Rockers, and VII Gems Rock Division.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Improvise a complete mock battle sequence · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Uprock · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Improvise a complete mock battle sequence.
-NARRATION: Level: Advanced. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Uprock.
+NARRATION: Level: advanced. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -261,7 +251,6 @@ NEEDS: tempo, meter
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Four-point body jerk
 NARRATION: Step 2: Burn hand gestures
-NARRATION: Drill: Continuous burn-and-jerk transition
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -270,7 +259,6 @@ COUNTS: 1-2-3-4 · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Jerk: A four-point sudden body movement executed to the rhythm of the music.
 NARRATION: Burn: A symbolic hand gesture mimicking an action detrimental to the adversary, such as a shotgun or bow and arrow.
-NARRATION: Drill: Call-and-response spatial shifts
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -280,7 +268,6 @@ COUNTS: 1-2-3-4 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Non-contact opponent reading
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -289,9 +276,7 @@ MUSIC: lesson_slow then lesson_full
 NARRATION: physical contact; touching the opponent is penalized and indicates inexperience or dysfunctional behavior
 NARRATION: Teachers of this dance warn against: blowing out your knees
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Seated foot shuffles and upper-body burn gestures. · For children: A rhythm-based mirroring game mimicking harmless hand gestures across a line.
 MUSIC: silence
-OPTIONS: Seated or supported option: Seated foot shuffles and upper-body burn gestures. · For children: A rhythm-based mirroring game mimicking harmless hand gestures across a line. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4.
@@ -301,7 +286,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Improvise a complete mock battle sequence.
+NARRATION: You can now: the dancing it fully of Uprock.
 NARRATION: Uprock drew early inspiration from salsa, the Latin Hustle, and the stage movements of entertainers like Fred Astaire and Gene Kelly, later influencing the toprock phase of breaking before establishing its own independent global lineages.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

@@ -93,10 +93,10 @@ NARRATION: Sources: 2 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the basic stick strike · 13 min
+## Chapter 1 · First steps — the first steps of Kolattam AP · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the basic stick strike.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Kolattam AP.
 NARRATION: Level: beginner. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
@@ -119,7 +119,6 @@ NEEDS: tempo, meter
 NARRATION: Step 1: Stand in a circular formation holding one 1.5ft wooden stick in each hand.
 NARRATION: Step 2: Strike your own sticks together to establish the base rhythm.
 NARRATION: Footwork from the sources: Moving about in circular formations.
-NARRATION: Drill: Hold sticks correctly and strike them together in front of the chest.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -127,7 +126,6 @@ MUSIC: lesson_slow
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Step toward a partner to crisscross and strike their sticks.
 NARRATION: Step 4: In two circles, the inner circle holds sticks steady to receive strikes from the outer circle.
-NARRATION: Drill: Walk in a slow circle while maintaining a steady 4-count strike.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 
@@ -135,7 +133,6 @@ MUSIC: lesson_slow
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Practice the 'receive' position with sticks held firmly.
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -143,9 +140,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Breaking the rhythmic cycle or missing the strike during pair changes.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the stick-striking patterns while seated in a circle, focusing on arm movements and partner strikes. · For children: A 'follow the leader' game where children mimic the rhythmic strikes and circle movements.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the stick-striking patterns while seated in a circle, focusing on arm movements and partner strikes. · For children: A 'follow the leader' game where children mimic the rhythmic strikes and circle movements. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: .
@@ -155,17 +150,17 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the basic stick strike.
+NARRATION: You can now: the first steps of Kolattam AP.
 NARRATION: Kolannalu is a rural art performed during village festivals and religious ceremonies.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Coordinate with a partner · 13 min
+## Chapter 2 · Building the dance — the building the dance of Kolattam AP · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Coordinate with a partner.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Kolattam AP.
 NARRATION: Level: intermediate. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
@@ -186,7 +181,6 @@ NEEDS: tempo, meter
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Move in a circular path while maintaining the striking pattern and singing.
-NARRATION: Drill: Face a partner and alternate striking your own sticks and theirs.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -194,7 +188,6 @@ MUSIC: lesson_slow
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Crisscrossing: Striking the sticks together to create specific rhythms.
 NARRATION: Inner-Outer Strike: Outer circle dancers deliver strikes to the sticks held by inner circle dancers.
-NARRATION: Drill: Practice the inner-outer circle strike dynamic.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -203,7 +196,6 @@ MUSIC: lesson_slow
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Sync the strike with the rhythm of a basic folk melody.
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -211,9 +203,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Breaking the rhythmic cycle or missing the strike during pair changes.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the stick-striking patterns while seated in a circle, focusing on arm movements and partner strikes. · For children: A 'follow the leader' game where children mimic the rhythmic strikes and circle movements.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the stick-striking patterns while seated in a circle, focusing on arm movements and partner strikes. · For children: A 'follow the leader' game where children mimic the rhythmic strikes and circle movements. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: .
@@ -223,17 +213,17 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Coordinate with a partner.
+NARRATION: You can now: the building the dance of Kolattam AP.
 NARRATION: The sources do not name specific historical individuals but emphasize the role of the 'leader' who directs the Kolannalu group and the community of women who have traditionally preserved the form.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Complex formations and transitions · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Kolattam AP · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Complex formations and transitions.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Kolattam AP.
 NARRATION: Level: advanced. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
@@ -255,7 +245,6 @@ NEEDS: tempo, meter
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: In two circles, the inner circle holds sticks steady to receive strikes from the outer circle.
 NARRATION: Step 2: Move in a circular path while maintaining the striking pattern and singing.
-NARRATION: Drill: Change partners while maintaining the rhythmic strike.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -263,7 +252,6 @@ MUSIC: lesson_slow
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Crisscrossing: Striking the sticks together to create specific rhythms.
 NARRATION: Inner-Outer Strike: Outer circle dancers deliver strikes to the sticks held by inner circle dancers.
-NARRATION: Drill: Transition between multiple circles.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -272,7 +260,6 @@ MUSIC: lesson_slow
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Lead a group in tempo changes.
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -280,9 +267,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Breaking the rhythmic cycle or missing the strike during pair changes.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the stick-striking patterns while seated in a circle, focusing on arm movements and partner strikes. · For children: A 'follow the leader' game where children mimic the rhythmic strikes and circle movements.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the stick-striking patterns while seated in a circle, focusing on arm movements and partner strikes. · For children: A 'follow the leader' game where children mimic the rhythmic strikes and circle movements. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: .
@@ -292,7 +277,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Complex formations and transitions.
+NARRATION: You can now: the dancing it fully of Kolattam AP.
 NARRATION: Kolattam AP (Kolannalu) belongs to the broader family of South Indian stick dances.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

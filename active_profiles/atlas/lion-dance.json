@@ -1,59 +1,7 @@
 {
   "candidate_material": {
-    "adaptations": {
-      "children": {
-        "avoid": [],
-        "counts": "not derivable yet",
-        "duration_minutes": "5",
-        "game_version": "not derivable yet"
-      },
-      "derived": true,
-      "seniors": {
-        "avoid": [],
-        "counts": "not derivable yet",
-        "seated_version": "not derivable yet",
-        "standing_version": "not derivable yet",
-        "tempo_and_range": "not derivable yet"
-      }
-    },
-    "interaction_profile": {
-      "feedback_rules": [],
-      "learning_units": [
-        {
-          "description": "Low martial arts stance holding lion head frame.",
-          "source": "https://en.wikipedia.org/wiki/Lion_dance"
-        }
-      ],
-      "prerequisites": [],
-      "social_formats": [
-        {
-          "description": "Two-person partnered dance inside a head-and-tail lion costume supported by percussive ensemble.",
-          "source": "https://en.wikipedia.org/wiki/Lion_dance"
-        }
-      ]
-    },
-    "movement_profile": {
-      "arms_and_hands": "Lead dancer holds head frame overhead or at chest, manipulating string controls for eyes and ears.",
-      "difficulty": "advanced",
-      "footwork": "Deep martial stances, low stepping, balancing on elevated platforms, high-wire steps, and jumping between jongs.",
-      "formation_and_space": "Two-person single-entity alignment moving through streets, business entrances, or elevated platforms.",
-      "hips_and_torso": "Hinged spine and strong core alignment between front and rear partners.",
-      "levels_and_jumps": "Ranging from floor-level low stances to high lifts, high-wire acts, stool towers, and pole jumps.",
-      "partnering": "Front-and-rear pairing operating inside a shared costume with physical lifts and synchronized movement.",
-      "posture": "Low martial arts stances (kung fu postures) for head dancer; bent-over forward hinge for tail dancer.",
-      "signature_moves": [
-        {
-          "description": "Approaching, evaluating, eating, and scattering lettuce greens to secure a red envelope.",
-          "name": "Choy Chang"
-        },
-        {
-          "description": "Pulling internal strings to blink eyes and twitch ears to mimic a curious animal.",
-          "name": "Head and Ear Twitches"
-        }
-      ],
-      "tempo_feel": "Energetic, dynamic, shifting between cautious animal observation and explosive acrobatic leaps.",
-      "what_to_avoid": "Avoid unsynchronized stepping between head and tail performers to maintain continuous lion body structure."
-    },
+    "interaction_profile": {},
+    "movement_profile": {},
     "music_profile": {
       "instruments": [
         "Chinese drum (Shigu)",
@@ -74,20 +22,10 @@
       "tempo_bpm": "technique not described in sources",
       "vocal_style": "unvoiced percussive accompaniment in modern forms; 140 singers in historical Tang court forms"
     },
-    "teaching": {
-      "basic_steps": [
-        "Head manipulator adopts low kung fu stance while supporting lion head structure",
-        "Tail dancer hinges forward at waist, gripping lead dancer's belt or hips",
-        "Lead dancer pulls interior strings to blink eyes and operate jaw mechanisms in sync with drumbeat",
-        "Pair steps in coordinated low stances to simulate stepping and searching motion"
-      ],
-      "formation": "Duet partnership inside a shared continuous animal costume",
-      "level_notes": "Requires strong foundation in martial arts stances and high physical stamina for head lifting and lifting partner.",
-      "rhythm": "Accentuating percussive drumbeats, gongs, and cymbals guiding civil and martial movements"
-    }
+    "teaching": {}
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "2a35c9df27e084b4d14a23cf1854346497214bde48a4fdaeac3b61f011dbed9e",
+  "fingerprint": "bb922f4d2ad4fa982bfd4687763402cc9038d2adfff2adbd890cbb2caa3dcda4",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -110,7 +48,10 @@
     "rights": [
       "Two musically reviewed choices with composition AND recording rights for intended uses"
     ],
-    "video": []
+    "video": [
+      "Timestamped movement and teaching evidence with observation limits",
+      "Compare independent teachers/variants; preserve unique methods"
+    ]
   },
   "id": "atlas:lion-dance",
   "kind": "atlas",
@@ -151,21 +92,5 @@
     "https://archive.org/details/chinesepapercutscatalogue"
   ],
   "state": "teaching_withheld",
-  "video_evidence": [
-    {
-      "file": "pedagogy/videos/BIt5izcLtSI.json",
-      "status": "candidate_unreviewed",
-      "url": "https://www.youtube.com/watch?v=BIt5izcLtSI"
-    },
-    {
-      "file": "pedagogy/videos/F5dyW8eDCZQ.json",
-      "status": "candidate_unreviewed",
-      "url": "https://www.youtube.com/watch?v=F5dyW8eDCZQ"
-    },
-    {
-      "file": "pedagogy/videos/NxgRXzNK_y8.json",
-      "status": "candidate_unreviewed",
-      "url": "https://www.youtube.com/watch?v=NxgRXzNK_y8"
-    }
-  ]
+  "video_evidence": []
 }

@@ -92,10 +92,10 @@ NARRATION: Sources: 2 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Mastering the mat boundary · 13 min
+## Chapter 1 · First steps — the first steps of Chunaengjeon · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Mastering the mat boundary.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Chunaengjeon.
 NARRATION: Level: beginner. Difficulty of the dance overall: advanced.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
@@ -119,7 +119,6 @@ NEEDS: tempo, meter
 NARRATION: Step 1: Step onto the hwamunseok mat in beoseon (socks)
 NARRATION: Step 2: Recite the introductory poem verse
 NARRATION: Footwork from the sources: Defined and controlled steps confined to a floral mat; moving back and forth and turning.
-NARRATION: Drill: Walking forward and backward in beoseon without looking down
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -127,7 +126,6 @@ MUSIC: lesson_slow
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Perform controlled forward and backward steps within the mat boundaries
 NARRATION: Step 4: Execute slow turns while managing the long aengsam sleeves
-NARRATION: Drill: Maintaining a 180-degree turn within a 1-meter square
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 
@@ -135,7 +133,6 @@ MUSIC: lesson_slow
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Basic arm extensions with weighted sleeves
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -143,9 +140,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Stepping off the mat; exaggerated facial expressions; jerky sleeve movements.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the sleeve movements and the hwajeontae smile while seated on a chair, focusing on upper body grace. · For children: The 'Oriole Challenge': stay on the 'nest' (mat) while moving gracefully to the music.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the sleeve movements and the hwajeontae smile while seated on a chair, focusing on upper body grace. · For children: The 'Oriole Challenge': stay on the 'nest' (mat) while moving gracefully to the music. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: .
@@ -155,17 +150,17 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Mastering the mat boundary.
+NARRATION: You can now: the first steps of Chunaengjeon.
 NARRATION: Originally a banquet dance (jeongjae) for royal celebrations, it symbolizes the beauty of spring and the elegance of the oriole.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Sleeve control and posture · 13 min
+## Chapter 2 · Building the dance — the building the dance of Chunaengjeon · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Sleeve control and posture.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Chunaengjeon.
 NARRATION: Level: intermediate. Difficulty of the dance overall: advanced.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
@@ -187,14 +182,12 @@ NEEDS: tempo, meter
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Perform the hwajeontae: tuck sleeves behind the back and smile
-NARRATION: Drill: Coiling the long sleeves behind the back in one fluid motion
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: hwajeontae: The dancer imitates a bird perching on a flower by putting sleeves behind the back and smiling.
-NARRATION: Drill: Sustaining a slow-motion glide to the pyeongjo hoesang rhythm
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -203,7 +196,6 @@ MUSIC: lesson_slow
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Practicing the 'oriole' head tilt
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -211,9 +203,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Stepping off the mat; exaggerated facial expressions; jerky sleeve movements.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the sleeve movements and the hwajeontae smile while seated on a chair, focusing on upper body grace. · For children: The 'Oriole Challenge': stay on the 'nest' (mat) while moving gracefully to the music.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the sleeve movements and the hwajeontae smile while seated on a chair, focusing on upper body grace. · For children: The 'Oriole Challenge': stay on the 'nest' (mat) while moving gracefully to the music. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: .
@@ -223,17 +213,17 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Sleeve control and posture.
+NARRATION: You can now: the building the dance of Chunaengjeon.
 NARRATION: Crown Prince Hyomyeong is the primary creator and poet behind the 1828 version.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — The Hwajeontae Smile · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Chunaengjeon · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: The Hwajeontae Smile.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Chunaengjeon.
 NARRATION: Level: advanced. Difficulty of the dance overall: advanced.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
@@ -256,14 +246,12 @@ NEEDS: tempo, meter
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Execute slow turns while managing the long aengsam sleeves
 NARRATION: Step 2: Perform the hwajeontae: tuck sleeves behind the back and smile
-NARRATION: Drill: Isolating the facial muscles for a restrained, courtly smile
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: hwajeontae: The dancer imitates a bird perching on a flower by putting sleeves behind the back and smiling.
-NARRATION: Drill: Combining the sleeve tuck with the smile and a momentary freeze
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -272,7 +260,6 @@ MUSIC: lesson_slow
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Performing the full sequence with emotional 'yearning' as per the lyrics
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -280,9 +267,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Stepping off the mat; exaggerated facial expressions; jerky sleeve movements.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the sleeve movements and the hwajeontae smile while seated on a chair, focusing on upper body grace. · For children: The 'Oriole Challenge': stay on the 'nest' (mat) while moving gracefully to the music.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the sleeve movements and the hwajeontae smile while seated on a chair, focusing on upper body grace. · For children: The 'Oriole Challenge': stay on the 'nest' (mat) while moving gracefully to the music. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: .
@@ -292,7 +277,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: The Hwajeontae Smile.
+NARRATION: You can now: the dancing it fully of Chunaengjeon.
 NARRATION: Chunaengjeon is a member of the jeongjae (court dance) family.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

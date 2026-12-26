@@ -90,11 +90,11 @@ NARRATION: Sources: 3 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the basic rhythmic stick movement. · 13 min
+## Chapter 1 · First steps — the first steps of Ayyalah (Al-Ayyala) · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the basic rhythmic stick movement..
-NARRATION: Level: Beginner. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Ayyalah (Al-Ayyala).
+NARRATION: Level: beginner. Difficulty of the dance overall: beginner.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -117,7 +117,6 @@ NEEDS: tempo, meter
 NARRATION: Step 1: Stand in two parallel rows facing the opposite line.
 NARRATION: Step 2: Hold a bamboo stick in the right hand.
 NARRATION: Footwork from the sources: Hopping from one foot to another.
-NARRATION: Drill: Rhythmic tapping with a stick.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -125,7 +124,6 @@ MUSIC: lesson_slow
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Synchronize head and stick movements with the drum beat.
 NARRATION: Step 4: Hop lightly from one foot to the other in time with the rhythm.
-NARRATION: Drill: Synchronizing movement with a drum beat.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 
@@ -139,9 +137,7 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 ON SCREEN: Correction withheld until evidence is available
-ON SCREEN: Options card: Seated or supported option: Perform the stick movements while seated, focusing on arm and wrist rhythm. · For children: A rhythmic game using bamboo sticks to tap out the beat.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the stick movements while seated, focusing on arm and wrist rhythm. · For children: A rhythmic game using bamboo sticks to tap out the beat. (options are derived teaching suggestions, not facts from the sources)
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
@@ -152,18 +148,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the basic rhythmic stick movement..
+NARRATION: You can now: the first steps of Ayyalah (Al-Ayyala).
 NARRATION: Performed for weddings, national holidays, state visits, and football matches.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Coordinate footwork and stick movement. · 13 min
+## Chapter 2 · Building the dance — the building the dance of Ayyalah (Al-Ayyala) · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Coordinate footwork and stick movement..
-NARRATION: Level: Intermediate. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Ayyalah (Al-Ayyala).
+NARRATION: Level: intermediate. Difficulty of the dance overall: beginner.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -185,7 +181,6 @@ NEEDS: tempo, meter
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Stand in two parallel rows facing the opposite line.
 NARRATION: Step 2: Hold a bamboo stick in the right hand.
-NARRATION: Drill: Hopping from foot to foot in time.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -195,7 +190,6 @@ NARRATION: Step 3: Synchronize head and stick movements with the drum beat.
 NARRATION: Step 4: Hop lightly from one foot to the other in time with the rhythm.
 NARRATION: Naash: Women tossing their long hair from side to side.
 NARRATION: Stick movement: Moving bamboo sticks up and down synchronously with the drum rhythm.
-NARRATION: Drill: Adding head movement to the stick rhythm.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -210,9 +204,7 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 ON SCREEN: Correction withheld until evidence is available
-ON SCREEN: Options card: Seated or supported option: Perform the stick movements while seated, focusing on arm and wrist rhythm. · For children: A rhythmic game using bamboo sticks to tap out the beat.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the stick movements while seated, focusing on arm and wrist rhythm. · For children: A rhythmic game using bamboo sticks to tap out the beat. (options are derived teaching suggestions, not facts from the sources)
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
@@ -223,7 +215,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Coordinate footwork and stick movement..
+NARRATION: You can now: the building the dance of Ayyalah (Al-Ayyala).
 NARRATION: The lead performer is typically an inherited role responsible for training other dancers.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
@@ -277,9 +269,7 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 ON SCREEN: Correction withheld until evidence is available
-ON SCREEN: Options card: Seated or supported option: Perform the stick movements while seated, focusing on arm and wrist rhythm. · For children: A rhythmic game using bamboo sticks to tap out the beat.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the stick movements while seated, focusing on arm and wrist rhythm. · For children: A rhythmic game using bamboo sticks to tap out the beat. (options are derived teaching suggestions, not facts from the sources)
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`

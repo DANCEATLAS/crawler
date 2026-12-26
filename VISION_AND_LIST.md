@@ -73,7 +73,7 @@ The product, as the owner defined it on 13 December: the best teacher, with the 
 | part | state | lines it rests on | work | in part | do not |
 |---|---|---|---|---|---|
 | **L0.1** The best teacher | partial | 271 | 12 | 211 | 48 |
-| **L0.2** The widest knowledge | partial | 305 | 24 | 90 | 191 |
+| **L0.2** The widest knowledge | partial | 312 | 24 | 90 | 198 |
 | **L0.3** Its behaviour fitted to each person | nothing | 113 | 4 | 28 | 81 |
 | **L0.4** People want to keep using it | nothing | 63 | 2 | 8 | 53 |
 
@@ -111,7 +111,9 @@ _Counted every night by `places` from the map kept by hand (`pipeline_state/plac
 
 ## What moved in the last seven days
 
-better: 64, worse: 11, new: 135, gone: 0
+better: 66, worse: 11, new: 145, gone: 0
+- better: **N1.10** from partial to nightly (2026-12-26)
+- better: **C7.4** from partial to nightly (2026-12-26)
 - better: **O14.25** from partial to nightly (2026-12-26)
 - better: **T1.4** from partial to nightly (2026-12-26)
 - better: **X.chair.motion_engineer** from nothing to partial (2026-12-25)
@@ -120,9 +122,7 @@ better: 64, worse: 11, new: 135, gone: 0
 - worse: **N.stage.pedagogy** from nightly to partial (2026-12-24)
 - better: **T2.5** from partial to nightly (2026-12-23)
 - better: **T.topic.a_figure_almost_human** from nothing to partial (2026-12-23)
-- better: **T.topic.how_a_figure_moves_when_it_talks** from nothing to partial (2026-12-23)
-- better: **T.topic.reading_a_feeling_from_a_voice** from nothing to partial (2026-12-23)
-- and 65 more: `CHECKLIST.md` has each
+- and 67 more: `CHECKLIST.md` has each
 
 ## What waits for a session
 
@@ -134,7 +134,7 @@ better: 64, worse: 11, new: 135, gone: 0
   - **X1.6.1.m1** Each fact carries its precise geographic place, date of record, cultural group, and specific dance variant version.
   - and 11 more: `CHECKLIST.md` has each
 - Candidates of the red team waiting for a judgement: 41.
-- Lines never gone over by a session: 799.
+- Lines never gone over by a session: 803.
 - What only the owner can decide, and is not decided:
   - **Q3** How many dances must stand ready at the launch: all that may be taught, or a first set that is whole? (never put to him)
   - **Q4** In which countries first? (never put to him)
@@ -142,7 +142,7 @@ better: 64, worse: 11, new: 135, gone: 0
   - **Q6** When the learner is a child of five, who wears the device: is the learner then the adult who leads the children? (never put to him)
   - **Q8** May the repository be connected to the assistant's own platform, so that the assistant can change the machine when his browser is closed, and later be given regular work without him? (put to him on 2026-12-19, no answer)
 
-## Every line kept by hand (608), by domain
+## Every line kept by hand (614), by domain
 
 `[x]` works (made every night, shown, or a rule kept), `[~]` works in part, `[ ]` does not work, is on paper only, or is not known. A line longer than 140 characters is cut here at a word and ends in …; `CHECKLIST.md` has it whole. Lines that work, stand side by side under one line and have nothing beneath them are given together, by what they are called. Lines of which nothing exists or nothing is known, standing the same way, are given together too, each by its first words: read the domain in `CHECKLIST.md`, in full, before working in it.
 
@@ -463,7 +463,7 @@ better: 64, worse: 11, new: 135, gone: 0
   - [~] **X8.7** The candidates are judged
   - [ ] **X8.8** Two wordings of one thing are known to be one
 
-### C. Care and law (23 lines: 2 work, 5 in part, 16 do not)
+### C. Care and law (25 lines: 3 work, 4 in part, 18 do not)
 - [ ] **C1** Children and machines that befriend: the law of each place, a parent's tools, the age assured
   - [ ] **C1.m1** The age of the person is known …; **C1.m2** A parent's tools: to allow, to …; **C1.m3** What of a child's voice, picture … (3 lines of which nothing exists or is known; `CHECKLIST.md` has each)
 - [ ] **C10** A person in distress: what BDF does, and what it never does
@@ -482,11 +482,13 @@ better: 64, worse: 11, new: 135, gone: 0
   - [x] **C7.1** A ruling belongs to a context and rests on the community's own published words; among entries of one dance, withheld wins
   - [ ] **C7.2** A dance held back is opened by a reading against what its own community published; no such reading exists
   - [x] **C7.3** No page calls sacred a dance it teaches: a dance filed under ritual and sacred and read as open shows no family in the open files
-  - [~] **C7.4** A withheld dance carries no teaching in any file: no formula in its pack, no pattern of its own in the study of lessons
+  - [x] **C7.4** A withheld dance carries no teaching in any file: no formula in its pack, no pattern of its own in the study of lessons
+  - [ ] **C7.5** No file of the repository carries teaching of a withheld dance: its record, the studies of its lessons, the lessons found, the counts
+  - [ ] **C7.6** The lesson search follows the catalogue's one ruling: no lesson of a held dance, lessons of a dance two readers read as open
 - [ ] **C8** Who answers when someone is hurt; the terms a person accepts
 - [ ] **C9** BDF says it is a machine, and says what it does not know
 
-### O. Money and organisation (49 lines: 23 work, 13 in part, 13 do not)
+### O. Money and organisation (50 lines: 23 work, 13 in part, 14 do not)
 - [ ] **O1** Grants: which funders, and the proof each asks for
 - [ ] **O10** The people a launch cannot do without, in a company that is to stay lean
 - [x] **O11** Now: only instruments that cost no money
@@ -505,6 +507,7 @@ better: 64, worse: 11, new: 135, gone: 0
   - [ ] **O14.23** Before an action that cannot be undone, it is certain that nothing breaks as a result (the owner, 17 November)
   - [x] **O14.24** No public file holds a learner's sentence, a contact from a film's title or a score; no comment is asked for
   - [x] **O14.25** The description of a film or a picture from an open archive keeps no address for mail; the door counts one and fails the run
+  - [ ] **O14.26** The description of a film or a picture keeps no telephone number that a word leads to or a country's code begins
 - [ ] **O15** So complete that nobody thinks it is easy to copy (30 November)
 - [ ] **O16** A lean company that works by small means and large quantities
 - [ ] **O2** What the go day for music costs
@@ -524,13 +527,13 @@ better: 64, worse: 11, new: 135, gone: 0
 - [ ] **O8** The body that receives grants: its legal form
 - [ ] **O9** The names: Dance Atlas, BDF: whether they are free to use
 
-### N. The machine (20 lines: 1 work, 14 in part, 5 do not)
+### N. The machine (20 lines: 2 work, 13 in part, 5 do not)
 - [~] **N1** The night runs by itself; a failure is seen and said
   - [~] **N1.1** The record of runs holds real runs and nothing else
   - [~] **N1.2** GitHub switches a public repository's schedules off after 60 days with no activity: the night's own commits, and a keeper in the watchdog …
   - [ ] **N1.3** Two runs can wait at once: a run that waits is not cancelled when another comes to wait
   - [x] **N1.9** The night's first step reaches no network: a test that would is refused there and named, and the step fails on the name
-  - [~] **N1.10** A pack is rewritten only when what it carries changed: a lesson studied in a family moves no pack but the dance's own
+  - [x] **N1.10** A pack is rewritten only when what it carries changed: a lesson studied in a family moves no pack but the dance's own
   - [~] **N1.m1** A stage's error is seen without opening the record: a stage that raises makes the run fail; an error a stage writes in its own record …
 - [ ] **N10** The records stay short enough to be read
   - [~] **N10.1** One page made to be read in full at the start of every session: what the product is for, and every line of this list kept by hand with its …
@@ -582,7 +585,7 @@ better: 64, worse: 11, new: 135, gone: 0
     - [ ] **F8.1.5** A reading marked 'about something the list lacks' becomes a line of the list
 - [~] **F9** The technology watch: six capabilities last checked on 11 November; devices and the platforms an agent runs on were read again on 13 …
 
-### A. The library (82 lines: 1 work, 38 in part, 43 do not)
+### A. The library (85 lines: 1 work, 38 in part, 46 do not)
   - [~] **A.line.1** On the starting line a dance has: passed every quality gate and the independent judge
   - [~] **A.line.2** On the starting line a dance has: origins, meaning and occasions, dress and setting — written from sources
   - [~] **A.line.3** On the starting line a dance has: known to be living, revived or historical
@@ -609,6 +612,9 @@ better: 64, worse: 11, new: 135, gone: 0
   - [ ] **A11.21** Ten dances to the bottom from sources other than the encyclopedia, in their own languages, each statement with its root
   - [~] **A11.22** The writer fills nothing its sources do not say: its contract names what may not be filled, and a rule holds every profile to it
   - [ ] **A11.23** Every index the night reads is asked by every stage whose subject it holds; the map says what each stage takes from a place
+  - [ ] **A11.24** No file offers what a writer composed from nothing: a ladder of lessons, an instructor, versions for seniors or children
+  - [ ] **A11.25** A profile written from the article of a person or a work is not published, and is written again with that page refused
+  - [ ] **A11.26** An article whose title shares no word with the dance's name is read by two readers: about it, wider, or about something else
 - [~] **A12** Packages built to the end by hand: three of five
 - [~] **A13** One dance, one page
 - [~] **A14** The list of what spreads
@@ -641,11 +647,11 @@ better: 64, worse: 11, new: 135, gone: 0
 - [ ] **A8** Teaching for the dances nobody filmed a lesson of: from written descriptions
 - [~] **A9** The films each dance rests on: still there, how old, the moments to show
 
-## The lines the machine counts (726), by kind
+## The lines the machine counts (730), by kind
 
 Each is bound to a thing the machine makes or keeps (a stage of the night, a subject of study, a hole, an open item of the ledger) and takes its state from it. `CHECKLIST.md` writes each one out.
 - `topic`: 147 lines: 0 work, 144 in part, 3 do not
-- `hole`: 123 lines: 0 work, 0 in part, 123 do not
+- `hole`: 127 lines: 0 work, 0 in part, 127 do not
 - `board`: 110 lines: 41 work, 35 in part, 34 do not
 - `ledger`: 89 lines: 0 work, 0 in part, 89 do not
 - `stage`: 47 lines: 31 work, 12 in part, 4 do not
@@ -657,4 +663,4 @@ Each is bound to a thing the machine makes or keeps (a stage of the night, a sub
 - `watch`: 14 lines: 0 work, 8 in part, 6 do not
 - `workflow`: 13 lines: 0 work, 0 in part, 13 do not
 
-_This page is 74903 characters long. The limit a session chose for it is 80000: past that, it is no longer read in full by rule, and the page or the limit has to change._
+_This page is 75681 characters long. The limit a session chose for it is 80000: past that, it is no longer read in full by rule, and the page or the limit has to change._

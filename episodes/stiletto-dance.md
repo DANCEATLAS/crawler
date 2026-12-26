@@ -2,7 +2,7 @@
 
 *Status: draft · built 2026-12-26 · judge 9.6 · 7/7 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): a verified recording to listen to; licensed images (3 needed); notable figures
+**Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; licensed images (3 needed); notable figures
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)
@@ -45,12 +45,13 @@ MUSIC: diegetic (the video's own sound), underscore under narration
 NARRATION: The dance is typically performed to pop and hip-hop music.
 NARRATION: The rhythm and tempo are dictated by the commercial tracks used in music videos or stage performances, often featuring strong beats that support sharp isolations and rhythmic footwork.
 NARRATION: Listen for the Synthesizers, Drum machines, Electronic bass, Vocals.
-NARRATION: The pulse is 4/4 at about 109 beats a minute.
+NARRATION: The pulse is 4/4.
 NARRATION: The sound is defined by modern commercial production, featuring heavy basslines and sharp percussive elements that facilitate the 'hits' and isolations in the choreography.
 ON SCREEN: Instrument names on screen as each is mentioned
 ON SCREEN: Verified recording — MISSING
 ON SCREEN: Waveform or rhythm-pattern graphic: Strong backbeat with electronic or synthesized percussion typical of pop and hip-hop.
 MUSIC: the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original
+NEEDS: tempo
 
 ### 6. The costume and the setting (60 s) · `costume`
 NARRATION: The defining costume element is the stiletto heel shoe.
@@ -90,11 +91,11 @@ NARRATION: Sources: 2 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Mastering balance in heels · 13 min
+## Chapter 1 · First steps — the first steps of Stiletto dance · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Mastering balance in heels.
-NARRATION: Level: Foundations. Difficulty of the dance overall: advanced.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Stiletto dance.
+NARRATION: Level: beginner. Difficulty of the dance overall: advanced.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -110,14 +111,14 @@ NARRATION: Count: 1-2-3. The meter is 4/4.
 NARRATION: Rhythm pattern: Strong backbeat with electronic or synthesized percussion typical of pop and hip-hop..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 76 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Weight distribution adjustment for high heels
 NARRATION: Step 2: Jazz-based dynamic footwork
 NARRATION: Footwork from the sources: Dynamic steps based on jazz and ballroom; requires constant awareness of the heel's placement.
-NARRATION: Drill: Static balance holds in heels
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -126,7 +127,6 @@ COUNTS: 1-2-3 · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Torso isolations (hip-hop and belly dance style)
 NARRATION: Step 4: Fluid arm extensions
-NARRATION: Drill: Slow-motion walking to find the center of gravity
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-2-3 · repetitions: 3
@@ -135,7 +135,6 @@ COUNTS: 1-2-3 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Basic jazz squares in heels
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -143,30 +142,28 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid locking knees; avoid placing full weight on the heel during rapid lateral movements to prevent ankle injury.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform torso and arm isolations while seated in a stable chair; wear flat, supportive shoes instead of heels. · For children: Focus on 'statue' isolations (moving only one body part at a time) to pop music.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform torso and arm isolations while seated in a stable chair; wear flat, supportive shoes instead of heels. · For children: Focus on 'statue' isolations (moving only one body part at a time) to pop music. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 109 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Mastering balance in heels.
+NARRATION: You can now: the first steps of Stiletto dance.
 NARRATION: Stiletto dance is primarily a professional performance art used in the entertainment industry.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Separating upper and lower body movement · 13 min
+## Chapter 2 · Building the dance — the building the dance of Stiletto dance · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Separating upper and lower body movement.
-NARRATION: Level: Isolations. Difficulty of the dance overall: advanced.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Stiletto dance.
+NARRATION: Level: intermediate. Difficulty of the dance overall: advanced.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -182,12 +179,12 @@ NARRATION: Count: 1-2-3. The meter is 4/4.
 NARRATION: Rhythm pattern: Strong backbeat with electronic or synthesized percussion typical of pop and hip-hop..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 76 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Floor work transitions
-NARRATION: Drill: Hip circles while maintaining a fixed head position
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -196,7 +193,6 @@ COUNTS: 1-2-3 · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Torso Isolation: Independent movement of the chest or hips while the rest of the body remains still.
 NARRATION: Floor work: Athletic movements performed on the ground, transitioning from standing to floor and back.
-NARRATION: Drill: Chest pops and slides
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -206,7 +202,6 @@ COUNTS: 1-2-3 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Arm waves while maintaining a steady stance
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -214,29 +209,27 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid locking knees; avoid placing full weight on the heel during rapid lateral movements to prevent ankle injury.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform torso and arm isolations while seated in a stable chair; wear flat, supportive shoes instead of heels. · For children: Focus on 'statue' isolations (moving only one body part at a time) to pop music.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform torso and arm isolations while seated in a stable chair; wear flat, supportive shoes instead of heels. · For children: Focus on 'statue' isolations (moving only one body part at a time) to pop music. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Solo performance; utilizes both vertical space and floor levels.
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 109 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Separating upper and lower body movement.
+NARRATION: You can now: the building the dance of Stiletto dance.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Combining levels and speed · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Stiletto dance · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Combining levels and speed.
-NARRATION: Level: Performance. Difficulty of the dance overall: advanced.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Stiletto dance.
+NARRATION: Level: advanced. Difficulty of the dance overall: advanced.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -252,13 +245,13 @@ NARRATION: Count: 1-2-3. The meter is 4/4.
 NARRATION: Rhythm pattern: Strong backbeat with electronic or synthesized percussion typical of pop and hip-hop..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 76 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Fluid arm extensions
 NARRATION: Step 2: Floor work transitions
-NARRATION: Drill: Standing to floor transitions
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -267,7 +260,6 @@ COUNTS: 1-2-3 · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Torso Isolation: Independent movement of the chest or hips while the rest of the body remains still.
 NARRATION: Floor work: Athletic movements performed on the ground, transitioning from standing to floor and back.
-NARRATION: Drill: Rapid footwork sequences
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -277,7 +269,6 @@ COUNTS: 1-2-3 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Full routine integration with pop music
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -285,19 +276,17 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid locking knees; avoid placing full weight on the heel during rapid lateral movements to prevent ankle injury.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform torso and arm isolations while seated in a stable chair; wear flat, supportive shoes instead of heels. · For children: Focus on 'statue' isolations (moving only one body part at a time) to pop music.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform torso and arm isolations while seated in a stable chair; wear flat, supportive shoes instead of heels. · For children: Focus on 'statue' isolations (moving only one body part at a time) to pop music. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Solo performance; utilizes both vertical space and floor levels.
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 109 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Combining levels and speed.
+NARRATION: You can now: the dancing it fully of Stiletto dance.
 NARRATION: It descends from showgirl dance and incorporates elements from jazz, ballroom, Latin, belly dance, hip-hop, exotic dance, and contemporary dance.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts
@@ -306,9 +295,9 @@ MUSIC: theme (10 s)
 
 ## Music brief (original, copyright-free)
 
-Original instrumental composition in the musical world of Stiletto dance (United States; Europe). Meter 4/4. Tempo about 109 bpm. Rhythm pattern: Strong backbeat with electronic or synthesized percussion typical of pop and hip-hop.. Instruments: Synthesizers, Drum machines, Electronic bass, Vocals. Vocal style: Pop and hip-hop vocals. Form: Verse-chorus structure. Mood: energetic, sensual, powerful, commercial. It should sound like this: The sound is defined by modern commercial production, featuring heavy basslines and sharp percussive elements that facilitate the 'hits' and isolations in the choreography. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
+Original instrumental composition in the musical world of Stiletto dance (United States; Europe). Meter 4/4. Rhythm pattern: Strong backbeat with electronic or synthesized percussion typical of pop and hip-hop.. Instruments: Synthesizers, Drum machines, Electronic bass, Vocals. Vocal style: Pop and hip-hop vocals. Form: Verse-chorus structure. Mood: energetic, sensual, powerful, commercial. It should sound like this: The sound is defined by modern commercial production, featuring heavy basslines and sharp percussive elements that facilitate the 'hits' and isolations in the choreography. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
 
-Tracks: theme (cold open and closing, 30 s); underscore (narration bed, low dynamics, 180 s); lesson_slow (chapters: step practice, 240 s, 76 bpm); lesson_full (chapters: dance it to the music, 240 s, 109 bpm)
+Tracks: theme (cold open and closing, 30 s); underscore (narration bed, low dynamics, 180 s); lesson_slow (chapters: step practice, 240 s); lesson_full (chapters: dance it to the music, 240 s)
 
 Rules: Original composition only — no sampling, no melody of any existing recording, no lyrics from any song. Traditional public-domain tunes may be used only when the profile names them and a public-domain source is on file; otherwise compose new material in the idiom. Keep the proportions true: the meter, the tempo range and the instrument roles the sources describe. Label every generated track with the tool, the date and this brief, so provenance is always clear.
 

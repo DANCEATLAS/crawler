@@ -83,11 +83,11 @@ NARRATION: Sources: 2 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the initial formation, shoulder hold, and basic 2/4 pulse in slow tempo · 13 min
+## Chapter 1 · First steps — the first steps of Starotikveško · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the initial formation, shoulder hold, and basic 2/4 pulse in slow tempo.
-NARRATION: Level: Level 1: Half Circle Foundation. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Starotikveško.
+NARRATION: Level: beginner. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -108,7 +108,6 @@ NEEDS: tempo
 NARRATION: Step 1: Form a half circle and establish a shoulder-to-shoulder hold with adjacent dancers
 NARRATION: Step 2: Execute slow opening footwork patterns in 2/4 rhythm while maintaining the shoulder grip
 NARRATION: Footwork from the sources: Fast and complex footwork progressing across five sections from slow to fast
-NARRATION: Drill: Shoulder grip alignment and maintaining line integrity in a half circle
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -117,7 +116,6 @@ COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Transition hand position from shoulder hold to loose hands as the tempo increases
 NARRATION: Step 4: Adjust the spatial path from a half circle into a full circular formation, moving one dancer in front of the other
-NARRATION: Drill: Stepping on the primary beats of a slow 2/4 meter
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
@@ -126,7 +124,6 @@ COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Synchronized group weight transfer while linked
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -134,9 +131,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid rushing the transition between the five tempo sections and breaking formation during the shift from half circle to full circle
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the 2/4 tapping and heel-toe movements while seated in a half-circle arrangement, mirroring the arm transitions from hands resting on neighboring shoulders to loose hand swings. · For children: Play 'The Tikveš Train': children start linked shoulder-to-shoulder in an arc, listening for a musical signal to unlock hands and form a moving circle one behind the other.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the 2/4 tapping and heel-toe movements while seated in a half-circle arrangement, mirroring the arm transitions from hands resting on neighboring shoulders to loose hand swings. · For children: Play 'The Tikveš Train': children start linked shoulder-to-shoulder in an arc, listening for a musical signal to unlock hands and form a moving circle one behind the other. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).
@@ -146,17 +141,17 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the initial formation, shoulder hold, and basic 2/4 pulse in slow tempo.
+NARRATION: You can now: the first steps of Starotikveško.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Execute the change of grip and spatial restructuring into a circle · 13 min
+## Chapter 2 · Building the dance — the building the dance of Starotikveško · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Execute the change of grip and spatial restructuring into a circle.
-NARRATION: Level: Level 2: The Transition. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Starotikveško.
+NARRATION: Level: intermediate. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -175,7 +170,6 @@ NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Perform accelerated, complex footwork patterns in the final fast parts of the dance
-NARRATION: Drill: Controlled release of shoulder hold to loose hands without interrupting step rhythm
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -184,7 +178,6 @@ COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Shoulder-hold half circle: Initial group formation holding neighboring shoulders in a semi-circle during the slow opening part
 NARRATION: Single-file circle transition: Releasing the shoulder hold to dance with loose hands in a continuous circle one behind the other
-NARRATION: Drill: Curving the line from a half circle into a continuous circular track
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -194,7 +187,6 @@ COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Following the lead dancer with one participant in front of the other
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -202,9 +194,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid rushing the transition between the five tempo sections and breaking formation during the shift from half circle to full circle
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the 2/4 tapping and heel-toe movements while seated in a half-circle arrangement, mirroring the arm transitions from hands resting on neighboring shoulders to loose hand swings. · For children: Play 'The Tikveš Train': children start linked shoulder-to-shoulder in an arc, listening for a musical signal to unlock hands and form a moving circle one behind the other.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the 2/4 tapping and heel-toe movements while seated in a half-circle arrangement, mirroring the arm transitions from hands resting on neighboring shoulders to loose hand swings. · For children: Play 'The Tikveš Train': children start linked shoulder-to-shoulder in an arc, listening for a musical signal to unlock hands and form a moving circle one behind the other. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).
@@ -214,18 +204,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Execute the change of grip and spatial restructuring into a circle.
+NARRATION: You can now: the building the dance of Starotikveško.
 NARRATION: Mihailo Dimovski documented the dance in his 1977 publication Macedonian folk dances (Македонски народни ора) with the Institut za folklor in Skopje.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Maintain precise footwork through the fourth and fifth accelerated sections · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Starotikveško · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Maintain precise footwork through the fourth and fifth accelerated sections.
-NARRATION: Level: Level 3: Acceleration and Complex Footwork. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Starotikveško.
+NARRATION: Level: advanced. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -245,7 +235,6 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Adjust the spatial path from a half circle into a full circular formation, moving one dancer in front of the other
 NARRATION: Step 2: Perform accelerated, complex footwork patterns in the final fast parts of the dance
-NARRATION: Drill: Footwork speed-building drills matching the 2/4 acceleration
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -254,7 +243,6 @@ COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Shoulder-hold half circle: Initial group formation holding neighboring shoulders in a semi-circle during the slow opening part
 NARRATION: Single-file circle transition: Releasing the shoulder hold to dance with loose hands in a continuous circle one behind the other
-NARRATION: Drill: Dynamic spacing adjustments at high tempo in single-file formation
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -264,7 +252,6 @@ COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Full five-part continuous run-through
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -272,9 +259,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid rushing the transition between the five tempo sections and breaking formation during the shift from half circle to full circle
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the 2/4 tapping and heel-toe movements while seated in a half-circle arrangement, mirroring the arm transitions from hands resting on neighboring shoulders to loose hand swings. · For children: Play 'The Tikveš Train': children start linked shoulder-to-shoulder in an arc, listening for a musical signal to unlock hands and form a moving circle one behind the other.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the 2/4 tapping and heel-toe movements while seated in a half-circle arrangement, mirroring the arm transitions from hands resting on neighboring shoulders to loose hand swings. · For children: Play 'The Tikveš Train': children start linked shoulder-to-shoulder in an arc, listening for a musical signal to unlock hands and form a moving circle one behind the other. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).
@@ -284,7 +269,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Maintain precise footwork through the fourth and fifth accelerated sections.
+NARRATION: You can now: the dancing it fully of Starotikveško.
 NARRATION: Classified as a subclass of Macedonian oro, Starotikveško represents the regional folk dance tradition of central North Macedonia's Tikveš region.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

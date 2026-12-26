@@ -86,11 +86,11 @@ NARRATION: Sources: 2 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the initial slow tempo and deliberate stepping pattern · 13 min
+## Chapter 1 · First steps — the first steps of Gerontikos · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the initial slow tempo and deliberate stepping pattern.
-NARRATION: Level: Beginner. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Gerontikos.
+NARRATION: Level: beginner. Difficulty of the dance overall: beginner.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -112,7 +112,6 @@ NEEDS: tempo
 NARRATION: Step 1: Begin with slow, deliberate walking steps.
 NARRATION: Step 2: Maintain the structural step pattern related to Berance.
 NARRATION: Footwork from the sources: Begins with very slow, deliberate steps; structurally related to Berance.
-NARRATION: Drill: Practice stepping deliberately to slow rhythmic counts.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -120,7 +119,6 @@ COUNTS: count the 12/8 (alternating measures of 7 and 5) bar out loud, then in p
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Transition into the faster tempo of Leventikos (Pusteno) as the music accelerates.
-NARRATION: Drill: Count the alternating 7 and 5 pattern in 12/8 time.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: count the 12/8 (alternating measures of 7 and 5) bar out loud, then in pairs of bars · repetitions: 3
@@ -135,9 +133,7 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 ON SCREEN: Correction withheld until evidence is available
-ON SCREEN: Options card: Seated or supported option: Perform the slow deliberate stepping gestures with foot taps while seated. · For children: A rhythm game stepping to the count of 7 and 5, practicing slow controlled movements before speeding up.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the slow deliberate stepping gestures with foot taps while seated. · For children: A rhythm game stepping to the count of 7 and 5, practicing slow controlled movements before speeding up. (options are derived teaching suggestions, not facts from the sources)
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
@@ -148,18 +144,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the initial slow tempo and deliberate stepping pattern.
+NARRATION: You can now: the first steps of Gerontikos.
 NARRATION: Translating as the 'old men's dance,' Gerontikos carries historical significance through its association with Ottoman-era bandit ballads like 'Ibraim Odza' and 'Dafino Vino Crveno.'
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Connect footwork with the 12/8 musical phrasing · 13 min
+## Chapter 2 · Building the dance — the building the dance of Gerontikos · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Connect footwork with the 12/8 musical phrasing.
-NARRATION: Level: Intermediate. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Gerontikos.
+NARRATION: Level: intermediate. Difficulty of the dance overall: beginner.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -180,7 +176,6 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Begin with slow, deliberate walking steps.
 NARRATION: Step 2: Maintain the structural step pattern related to Berance.
-NARRATION: Drill: Execute the Berance-related step structure over alternating measures.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -205,9 +200,7 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 ON SCREEN: Correction withheld until evidence is available
-ON SCREEN: Options card: Seated or supported option: Perform the slow deliberate stepping gestures with foot taps while seated. · For children: A rhythm game stepping to the count of 7 and 5, practicing slow controlled movements before speeding up.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the slow deliberate stepping gestures with foot taps while seated. · For children: A rhythm game stepping to the count of 7 and 5, practicing slow controlled movements before speeding up. (options are derived teaching suggestions, not facts from the sources)
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
@@ -218,17 +211,17 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Connect footwork with the 12/8 musical phrasing.
+NARRATION: You can now: the building the dance of Gerontikos.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Perform the seamless transition from Gerontikos to up-tempo Leventikos · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Gerontikos · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Perform the seamless transition from Gerontikos to up-tempo Leventikos.
-NARRATION: Level: Advanced. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Gerontikos.
+NARRATION: Level: advanced. Difficulty of the dance overall: beginner.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -249,7 +242,6 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Maintain the structural step pattern related to Berance.
 NARRATION: Step 2: Transition into the faster tempo of Leventikos (Pusteno) as the music accelerates.
-NARRATION: Drill: Practice the tempo transition from slow steps into Pusteno acceleration.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -273,9 +265,7 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 ON SCREEN: Correction withheld until evidence is available
-ON SCREEN: Options card: Seated or supported option: Perform the slow deliberate stepping gestures with foot taps while seated. · For children: A rhythm game stepping to the count of 7 and 5, practicing slow controlled movements before speeding up.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the slow deliberate stepping gestures with foot taps while seated. · For children: A rhythm game stepping to the count of 7 and 5, practicing slow controlled movements before speeding up. (options are derived teaching suggestions, not facts from the sources)
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
@@ -286,7 +276,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Perform the seamless transition from Gerontikos to up-tempo Leventikos.
+NARRATION: You can now: the dancing it fully of Gerontikos.
 NARRATION: Gerontikos connects structurally to the Berance dance of the Republic of Macedonia and transitions in performance into Leventikos (Pusteno).
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

@@ -2,7 +2,7 @@
  "slug": "sabar",
  "name": "Sabar",
  "pack_version": "e2",
- "built_at": "2026-12-26T03:48:19Z",
+ "built_at": "2026-12-26T07:57:21Z",
  "researched_at": "2026-12-08T00:15:38Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -125,7 +125,7 @@
      "The ensemble typically consists of seven drums: the N'der (leader), Mbëng-mbëng (basic accompaniment), Lambe (bass), Talmbat (tenor), Gorong yeguel, and the Khine (spiritual drum).",
      "They are played with one hand and a tamarind wood stick (galan).",
      "Listen for the N'der, Mbëng-mbëng, Lambe, Talmbat.",
-     "The pulse is Complex, often interpreted in 12/8 or 4/4 with heavy syncopation at about 140 beats a minute.",
+     "The pulse is Complex, often interpreted in 12/8 or 4/4 with heavy syncopation.",
      "A sharp, cracking percussion sound dominated by the 'galan' stick hitting goat-skin heads, underpinned by deep, muffled bass tones from the Lambe drum."
     ],
     "on_screen": [
@@ -133,7 +133,10 @@
      "Listen later: Sabar Wolof: Dance Drumming of Senegal — Mamadou Ly",
      "Waveform or rhythm-pattern graphic: Interlocking parts between seven different drums using hand and stick"
     ],
-    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original"
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "tempo"
+    ]
    },
    {
     "code": "costume",
@@ -218,15 +221,15 @@
   {
    "chapter": 1,
    "title": "First steps",
-   "goal": "Basic Pulse",
-   "level": "beginner",
+   "goal": "the first steps of Sabar",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 1 — First steps. Today: Basic Pulse.",
+      "Chapter 1 — First steps. Today: the first steps of Sabar.",
       "Level: beginner. Difficulty of the dance overall: advanced."
      ],
      "on_screen": [
@@ -259,9 +262,12 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 98 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
@@ -270,8 +276,7 @@
      "narration": [
       "Step 1: Stand facing the drummers to establish the connection",
       "Step 2: Listen for the 'bakk' (rhythmic phrase) to initiate movement",
-      "Footwork from the sources: Rapid, percussive steps and high-reaching leg extensions",
-      "Drill: Identify the sound of the galan stick"
+      "Footwork from the sources: Rapid, percussive steps and high-reaching leg extensions"
      ],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
@@ -287,8 +292,7 @@
      "duration_s": 150,
      "narration": [
       "Step 3: Execute high leg extensions or jumps in sync with the stick strikes",
-      "Step 4: Incorporate rhythmic hip movements (sensual style)",
-      "Drill: Basic weight shift to the main beat"
+      "Step 4: Incorporate rhythmic hip movements (sensual style)"
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo"
@@ -304,8 +308,7 @@
      "narration": [
       "Step A, then Step B, without stopping. Slow first.",
       "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: Simple arm movements for balance"
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
      ],
      "on_screen": [
       "Split screen: front view / back view",
@@ -321,14 +324,10 @@
       "Moving out of sync with the lead drummer's specific rhythmic phrases"
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Focus on hand clapping and rhythmic torso swaying while seated · For children: A 'call and response' game where children mimic the drum sounds with their feet"
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Focus on hand clapping and rhythmic torso swaying while seated",
-      "For children: A 'call and response' game where children mimic the drum sounds with their feet"
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -341,7 +340,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 140 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -350,7 +349,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Basic Pulse.",
+      "You can now: the first steps of Sabar.",
       "Beyond celebrations, Sabar is essential to the Simb (lion ritual), traditional Senegalese wrestling matches, and the Ndëpp therapeutic rituals of the Lébou people.",
       "Next: Chapter 2."
      ],
@@ -365,15 +364,15 @@
   {
    "chapter": 2,
    "title": "Building the dance",
-   "goal": "Rhythmic Response",
-   "level": "intermediate",
+   "goal": "the building the dance of Sabar",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 2 — Building the dance. Today: Rhythmic Response.",
+      "Chapter 2 — Building the dance. Today: the building the dance of Sabar.",
       "Level: intermediate. Difficulty of the dance overall: advanced."
      ],
      "on_screen": [
@@ -406,17 +405,19 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 98 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
      "narration": [
-      "Step 1: Exit the circle to allow the next dancer to enter",
-      "Drill: Matching a simple foot strike to a drum accent"
+      "Step 1: Exit the circle to allow the next dancer to enter"
      ],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
@@ -431,8 +432,7 @@
      "title": "Step B — the next layer",
      "duration_s": 150,
      "narration": [
-      "High Leg Extension: A sharp, high kick or lift of the leg synchronized with a drum crack",
-      "Drill: Introduction to hip rotations"
+      "High Leg Extension: A sharp, high kick or lift of the leg synchronized with a drum crack"
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo",
@@ -449,8 +449,7 @@
      "narration": [
       "Step A, then Step B, without stopping. Slow first.",
       "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: Practicing the 'entry' into the circle"
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
      ],
      "on_screen": [
       "Split screen: front view / back view",
@@ -466,14 +465,10 @@
       "Moving out of sync with the lead drummer's specific rhythmic phrases"
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Focus on hand clapping and rhythmic torso swaying while seated · For children: A 'call and response' game where children mimic the drum sounds with their feet"
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Focus on hand clapping and rhythmic torso swaying while seated",
-      "For children: A 'call and response' game where children mimic the drum sounds with their feet"
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -486,7 +481,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 140 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -495,7 +490,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Rhythmic Response.",
+      "You can now: the building the dance of Sabar.",
       "Doudou N'Diaye Rose is the most famous virtuoso and innovator of the Sabar.",
       "Next: Chapter 3."
      ],
@@ -510,15 +505,15 @@
   {
    "chapter": 3,
    "title": "Dancing it fully",
-   "goal": "The Dialogue",
-   "level": "advanced",
+   "goal": "the dancing it fully of Sabar",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 3 — Dancing it fully. Today: The Dialogue.",
+      "Chapter 3 — Dancing it fully. Today: the dancing it fully of Sabar.",
       "Level: advanced. Difficulty of the dance overall: advanced."
      ],
      "on_screen": [
@@ -551,9 +546,12 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 98 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
@@ -561,8 +559,7 @@
      "duration_s": 150,
      "narration": [
       "Step 1: Incorporate rhythmic hip movements (sensual style)",
-      "Step 2: Exit the circle to allow the next dancer to enter",
-      "Drill: High leg extensions on the off-beat"
+      "Step 2: Exit the circle to allow the next dancer to enter"
      ],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
@@ -577,8 +574,7 @@
      "title": "Step B — the next layer",
      "duration_s": 150,
      "narration": [
-      "High Leg Extension: A sharp, high kick or lift of the leg synchronized with a drum crack",
-      "Drill: Improvising to a lead drummer's solo"
+      "High Leg Extension: A sharp, high kick or lift of the leg synchronized with a drum crack"
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo",
@@ -595,8 +591,7 @@
      "narration": [
       "Step A, then Step B, without stopping. Slow first.",
       "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: Executing a full 'bakk' sequence"
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
      ],
      "on_screen": [
       "Split screen: front view / back view",
@@ -612,14 +607,10 @@
       "Moving out of sync with the lead drummer's specific rhythmic phrases"
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Focus on hand clapping and rhythmic torso swaying while seated · For children: A 'call and response' game where children mimic the drum sounds with their feet"
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Focus on hand clapping and rhythmic torso swaying while seated",
-      "For children: A 'call and response' game where children mimic the drum sounds with their feet"
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -632,7 +623,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 140 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -641,7 +632,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: The Dialogue.",
+      "You can now: the dancing it fully of Sabar.",
       "The tradition is passed down through the griot (gewel) caste.",
       "You know the dance. Go and dance it with people."
      ],
@@ -658,7 +649,7 @@
   "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
   "rights_status": "not_assessed",
   "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
-  "tempo_bpm": 140,
+  "tempo_bpm": null,
   "meter": "Complex, often interpreted in 12/8 or 4/4 with heavy syncopation",
   "rhythm_pattern": "Interlocking parts between seven different drums using hand and stick",
   "instruments": [
@@ -683,7 +674,7 @@
   "listen_before_composing": [
    "Sabar Wolof: Dance Drumming of Senegal — Mamadou Ly"
   ],
-  "prompt": "Original instrumental composition in the musical world of Sabar (Senegal). Meter Complex, often interpreted in 12/8 or 4/4 with heavy syncopation. Tempo about 140 bpm. Rhythm pattern: Interlocking parts between seven different drums using hand and stick. Instruments: N'der, Mbëng-mbëng, Lambe, Talmbat, Gorong yeguel, Khine, Galan (tamarind stick). Vocal style: Griot praise singing or call-and-response. Form: Call and response between lead drum and ensemble/dancer. Mood: explosive, festive, sharp, rhythmic, communicative. It should sound like this: A sharp, cracking percussion sound dominated by the 'galan' stick hitting goat-skin heads, underpinned by deep, muffled bass tones from the Lambe drum. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "prompt": "Original instrumental composition in the musical world of Sabar (Senegal). Meter Complex, often interpreted in 12/8 or 4/4 with heavy syncopation. Rhythm pattern: Interlocking parts between seven different drums using hand and stick. Instruments: N'der, Mbëng-mbëng, Lambe, Talmbat, Gorong yeguel, Khine, Galan (tamarind stick). Vocal style: Griot praise singing or call-and-response. Form: Call and response between lead drum and ensemble/dancer. Mood: explosive, festive, sharp, rhythmic, communicative. It should sound like this: A sharp, cracking percussion sound dominated by the 'galan' stick hitting goat-skin heads, underpinned by deep, muffled bass tones from the Lambe drum. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
   "tracks": [
    {
     "id": "theme",
@@ -699,13 +690,13 @@
     "id": "lesson_slow",
     "use": "chapters: step practice",
     "length_s": 240,
-    "tempo_bpm": 98
+    "tempo_bpm": null
    },
    {
     "id": "lesson_full",
     "use": "chapters: dance it to the music",
     "length_s": 240,
-    "tempo_bpm": 140
+    "tempo_bpm": null
    }
   ],
   "rules": [
@@ -813,6 +804,7 @@
   ]
  },
  "gaps": [
+  "tempo (bpm)",
   "a verified recording to listen to",
   "the hero video's vision check",
   "licensed images (3 needed)",
@@ -829,6 +821,6 @@
  "claims_verified": 7,
  "claims": 7,
  "polished": false,
- "input_fingerprint": "e3f37b93e7d8f44672b930e257b20613a48e1233320194a27e96b1971dec8d72",
+ "input_fingerprint": "3cd82b56e730cc0836e5012ba7bc7f833d69546994dbb0bbc657193233735a5b",
  "hero_checked": null
 }

@@ -90,11 +90,11 @@ NARRATION: Sources: 5 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Learn the SSQQ basic step sequence and close embrace · 13 min
+## Chapter 1 · First steps — the first steps of Finnish tango · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Learn the SSQQ basic step sequence and close embrace.
-NARRATION: Level: Beginner. Difficulty of the dance overall: beginner to intermediate.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Finnish tango.
+NARRATION: Level: beginner. Difficulty of the dance overall: beginner to intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -117,7 +117,6 @@ NEEDS: tempo
 NARRATION: Step 1: Step forward with heel (slow)
 NARRATION: Step 2: Step forward with heel (slow)
 NARRATION: Footwork from the sources: Heel leads forward steps; backward steps push off heel; feet stay close to floor except slight leg raise in dips; step sequence SSQQ with variations
-NARRATION: Drill: Practice slow heel leads forward
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -126,7 +125,6 @@ COUNTS: count the not explicitly described; rhythm follows ballroom tango with h
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Step side with quick step
 NARRATION: Step 4: Close feet with quick step
-NARRATION: Drill: Practice backward heel push-offs
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: count the not explicitly described; rhythm follows ballroom tango with habanera and beguine influences bar out loud, then in pairs of bars · repetitions: 3
@@ -135,7 +133,6 @@ COUNTS: count the not explicitly described; rhythm follows ballroom tango with h
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Combine slow and quick steps in sequence
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -153,18 +150,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Learn the SSQQ basic step sequence and close embrace.
+NARRATION: You can now: the first steps of Finnish tango.
 NARRATION: Finnish tango is performed at festivals such as the Tangomarkkinat in Seinäjoki, which attracts over 100,000 attendees annually.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Introduce rhythm variations and rotations · 13 min
+## Chapter 2 · Building the dance — the building the dance of Finnish tango · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Introduce rhythm variations and rotations.
-NARRATION: Level: Intermediate. Difficulty of the dance overall: beginner to intermediate.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Finnish tango.
+NARRATION: Level: intermediate. Difficulty of the dance overall: beginner to intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -185,7 +182,6 @@ NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Alternate step sequences QQS or SQQ for rhythm changes
-NARRATION: Drill: Practice QQS and SQQ step variations
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -194,7 +190,6 @@ COUNTS: count the not explicitly described; rhythm follows ballroom tango with h
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Dip: Follower slightly raises left leg while dipping
 NARRATION: Rotation: Frequent rotations within close embrace
-NARRATION: Drill: Add dips with slight leg raise
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -204,7 +199,6 @@ COUNTS: count the not explicitly described; rhythm follows ballroom tango with h
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Practice smooth rotations
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -222,18 +216,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Introduce rhythm variations and rotations.
+NARRATION: You can now: the building the dance of Finnish tango.
 NARRATION: Notable Finnish tango composers include Olavi Virta, Toivo Kärki, and Unto Mononen.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Express musicality and emotional themes · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Finnish tango · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Express musicality and emotional themes.
-NARRATION: Level: Advanced. Difficulty of the dance overall: beginner to intermediate.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Finnish tango.
+NARRATION: Level: advanced. Difficulty of the dance overall: beginner to intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -255,7 +249,6 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Close feet with quick step
 NARRATION: Step 2: Alternate step sequences QQS or SQQ for rhythm changes
-NARRATION: Drill: Improvise step timing to match melody
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -264,7 +257,6 @@ COUNTS: count the not explicitly described; rhythm follows ballroom tango with h
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Dip: Follower slightly raises left leg while dipping
 NARRATION: Rotation: Frequent rotations within close embrace
-NARRATION: Drill: Explore dynamic rises and falls
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -274,7 +266,6 @@ COUNTS: count the not explicitly described; rhythm follows ballroom tango with h
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Refine dips and rotations with fluidity
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -292,7 +283,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Express musicality and emotional themes.
+NARRATION: You can now: the dancing it fully of Finnish tango.
 NARRATION: Finnish tango is a variation of Argentine tango introduced to Europe in the 1910s.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

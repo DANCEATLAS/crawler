@@ -92,11 +92,11 @@ NARRATION: Sources: 3 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the eye-swipe finger gesture · 13 min
+## Chapter 1 · First steps — the first steps of Batusi · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the eye-swipe finger gesture.
-NARRATION: Level: Beginner. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Batusi.
+NARRATION: Level: beginner. Difficulty of the dance overall: beginner.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -120,7 +120,6 @@ NEEDS: tempo
 NARRATION: Step 1: Form a horizontal V-sign with the index and middle fingers of both hands, palms facing toward your face.
 NARRATION: Step 2: Position your fingers in front of your eyes so your eyes look between the V-shape.
 NARRATION: Footwork from the sources: Simple rhythmic weight shifts, 1960s go-go stepping or foot tapping on the beat.
-NARRATION: Drill: Practice forming the horizontal V-sign with palms facing inward.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -129,7 +128,6 @@ COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Draw both hands outward away from the center of the face horizontally in time with the music beat.
 NARRATION: Step 4: Maintain a continuous rhythmic go-go step or torso twist with the lower body.
-NARRATION: Drill: Draw fingers slowly across the eyes on beat counts 1-2 and 3-4.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
@@ -146,9 +144,7 @@ MUSIC: lesson_slow then lesson_full
 NARRATION: Turning palms outward away from face (which reflects the Pulp Fiction variation rather than the 1966 original).
 NARRATION: Teachers of this dance warn against: incorrect hand placement for the batusi
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the arm and finger V-sign eye swipes while seated upright in a chair. · For children: Superhero Mask Game: Perform the eye-swipe move while pretending to peer through superhero goggles on signal.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the arm and finger V-sign eye swipes while seated upright in a chair. · For children: Superhero Mask Game: Perform the eye-swipe move while pretending to peer through superhero goggles on signal. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).
@@ -158,18 +154,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the eye-swipe finger gesture.
+NARRATION: You can now: the first steps of Batusi.
 NARRATION: Originally staged for comic effect within a television narrative, the Batusi quickly exploded into a national dance craze across 1960s dance halls.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Combine upper body gesture with go-go footwork · 13 min
+## Chapter 2 · Building the dance — the building the dance of Batusi · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Combine upper body gesture with go-go footwork.
-NARRATION: Level: Intermediate. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Batusi.
+NARRATION: Level: intermediate. Difficulty of the dance overall: beginner.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -192,7 +188,6 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Form a horizontal V-sign with the index and middle fingers of both hands, palms facing toward your face.
 NARRATION: Step 2: Position your fingers in front of your eyes so your eyes look between the V-shape.
-NARRATION: Drill: Add side-to-side weight transfer while executing eye swipes.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -202,7 +197,6 @@ COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
 NARRATION: Step 3: Draw both hands outward away from the center of the face horizontally in time with the music beat.
 NARRATION: Step 4: Maintain a continuous rhythmic go-go step or torso twist with the lower body.
 NARRATION: Eye Swipe V-Sign: Drawing horizontal finger V-signs across the eyes away from the face center with palms inward.
-NARRATION: Drill: Introduce subtle lower-body hip twisting in rhythm.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -220,9 +214,7 @@ MUSIC: lesson_slow then lesson_full
 NARRATION: Turning palms outward away from face (which reflects the Pulp Fiction variation rather than the 1966 original).
 NARRATION: Teachers of this dance warn against: incorrect hand placement for the batusi
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the arm and finger V-sign eye swipes while seated upright in a chair. · For children: Superhero Mask Game: Perform the eye-swipe move while pretending to peer through superhero goggles on signal.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the arm and finger V-sign eye swipes while seated upright in a chair. · For children: Superhero Mask Game: Perform the eye-swipe move while pretending to peer through superhero goggles on signal. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).
@@ -232,7 +224,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Combine upper body gesture with go-go footwork.
+NARRATION: You can now: the building the dance of Batusi.
 NARRATION: Adam West played a central role in popularizing the Batusi on television and claimed credit in 2005 for creating its distinct gestures.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
@@ -290,9 +282,7 @@ MUSIC: lesson_slow then lesson_full
 NARRATION: Turning palms outward away from face (which reflects the Pulp Fiction variation rather than the 1966 original).
 NARRATION: Teachers of this dance warn against: incorrect hand placement for the batusi
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the arm and finger V-sign eye swipes while seated upright in a chair. · For children: Superhero Mask Game: Perform the eye-swipe move while pretending to peer through superhero goggles on signal.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the arm and finger V-sign eye swipes while seated upright in a chair. · For children: Superhero Mask Game: Perform the eye-swipe move while pretending to peer through superhero goggles on signal. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).

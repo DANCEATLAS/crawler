@@ -95,11 +95,11 @@ NARRATION: Sources: 4 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the shoulder hold and 2/4 pulse · 13 min
+## Chapter 1 · First steps — the first steps of Hasaposerviko · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the shoulder hold and 2/4 pulse.
-NARRATION: Level: 1. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Hasaposerviko.
+NARRATION: Level: beginner. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -123,7 +123,6 @@ NEEDS: tempo
 NARRATION: Step 1: Stand in a line or open circle
 NARRATION: Step 2: Place hands on the shoulders of neighbors
 NARRATION: Footwork from the sources: Fast, synchronized steps; specific footwork not detailed in sources beyond its 2/4 timing
-NARRATION: Drill: Find the 2/4 beat with simple weight shifts
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -132,7 +131,6 @@ COUNTS: 1-2-3-4-5-6 · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Execute synchronized steps in 2/4 time
 NARRATION: Step 4: Follow the lead dancer's shoulder-tap signals for variations
-NARRATION: Drill: Practice the shoulder hold while walking in a line
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4-5-6 · repetitions: 3
@@ -141,7 +139,6 @@ COUNTS: 1-2-3-4-5-6 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Maintain the connection while increasing tempo
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -150,9 +147,7 @@ MUSIC: lesson_slow then lesson_full
 NARRATION: Breaking the shoulder-hold connection or falling out of sync with the 2/4 pulse
 NARRATION: Teachers of this dance warn against: πιέζουμε τον διπλανό μας προς τα κάτω
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the shoulder hold while seated, focusing on rhythmic torso sways and heel taps to the 2/4 beat. · For children: A 'follow the leader' game where children must mimic the lead dancer's footwork changes signaled by shoulder taps.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the shoulder hold while seated, focusing on rhythmic torso sways and heel taps to the 2/4 beat. · For children: A 'follow the leader' game where children must mimic the lead dancer's footwork changes signaled by shoulder taps. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4-5-6.
@@ -162,18 +157,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the shoulder hold and 2/4 pulse.
+NARRATION: You can now: the first steps of Hasaposerviko.
 NARRATION: The Hasaposerviko is a social dance used to build energy and communal spirit.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Synchronized lateral movement · 13 min
+## Chapter 2 · Building the dance — the building the dance of Hasaposerviko · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Synchronized lateral movement.
-NARRATION: Level: 2. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Hasaposerviko.
+NARRATION: Level: intermediate. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -196,7 +191,6 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Stand in a line or open circle
 NARRATION: Step 2: Place hands on the shoulders of neighbors
-NARRATION: Drill: Basic side-steps in unison
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -206,7 +200,6 @@ COUNTS: 1-2-3-4-5-6 · repetitions: 3
 NARRATION: Step 3: Execute synchronized steps in 2/4 time
 NARRATION: Step 4: Follow the lead dancer's shoulder-tap signals for variations
 NARRATION: Shoulder Tap Signal: The lead dancer taps the shoulder of the next dancer to signal a change in the step variation.
-NARRATION: Drill: Responding to a lead dancer's change in direction
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -216,7 +209,6 @@ COUNTS: 1-2-3-4-5-6 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Executing 8-measure phrases
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -225,9 +217,7 @@ MUSIC: lesson_slow then lesson_full
 NARRATION: Breaking the shoulder-hold connection or falling out of sync with the 2/4 pulse
 NARRATION: Teachers of this dance warn against: πιέζουμε τον διπλανό μας προς τα κάτω
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the shoulder hold while seated, focusing on rhythmic torso sways and heel taps to the 2/4 beat. · For children: A 'follow the leader' game where children must mimic the lead dancer's footwork changes signaled by shoulder taps.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the shoulder hold while seated, focusing on rhythmic torso sways and heel taps to the 2/4 beat. · For children: A 'follow the leader' game where children must mimic the lead dancer's footwork changes signaled by shoulder taps. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4-5-6.
@@ -237,18 +227,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Synchronized lateral movement.
+NARRATION: You can now: the building the dance of Hasaposerviko.
 NARRATION: Anthony Quinn is the most globally recognized figure associated with the dance, as his performance of the Sirtaki in the film 'Zorba the Greek' introduced a choreographed version of the Hasaposerviko to international audiences.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Speed and Improvisation · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Hasaposerviko · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Speed and Improvisation.
-NARRATION: Level: 3. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Hasaposerviko.
+NARRATION: Level: advanced. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -271,7 +261,6 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Execute synchronized steps in 2/4 time
 NARRATION: Step 2: Follow the lead dancer's shoulder-tap signals for variations
-NARRATION: Drill: High-speed footwork drills
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -279,7 +268,6 @@ COUNTS: 1-2-3-4-5-6 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Shoulder Tap Signal: The lead dancer taps the shoulder of the next dancer to signal a change in the step variation.
-NARRATION: Drill: Practicing the shoulder-tap signal for variations
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -289,7 +277,6 @@ COUNTS: 1-2-3-4-5-6 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Transitioning from slow hasapiko to fast hasaposerviko
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -298,9 +285,7 @@ MUSIC: lesson_slow then lesson_full
 NARRATION: Breaking the shoulder-hold connection or falling out of sync with the 2/4 pulse
 NARRATION: Teachers of this dance warn against: πιέζουμε τον διπλανό μας προς τα κάτω
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the shoulder hold while seated, focusing on rhythmic torso sways and heel taps to the 2/4 beat. · For children: A 'follow the leader' game where children must mimic the lead dancer's footwork changes signaled by shoulder taps.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the shoulder hold while seated, focusing on rhythmic torso sways and heel taps to the 2/4 beat. · For children: A 'follow the leader' game where children must mimic the lead dancer's footwork changes signaled by shoulder taps. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4-5-6.
@@ -310,7 +295,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Speed and Improvisation.
+NARRATION: You can now: the dancing it fully of Hasaposerviko.
 NARRATION: The Hasaposerviko is a direct descendant of the Byzantine 'makellarikos horos'. it is the fast sibling of the 'Hasapiko Varys' (slow hasapiko) and is the primary structural component of the modern 'Sirtaki'.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

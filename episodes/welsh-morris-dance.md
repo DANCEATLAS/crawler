@@ -92,11 +92,11 @@ NARRATION: Sources: 2 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master basic double stepping and straight arm raises · 13 min
+## Chapter 1 · First steps — the first steps of Welsh Morris dance · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master basic double stepping and straight arm raises.
-NARRATION: Level: Beginner. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Welsh Morris dance.
+NARRATION: Level: beginner. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -120,7 +120,6 @@ NEEDS: tempo
 NARRATION: Step 1: Double step forward
 NARRATION: Step 2: Second double step forward
 NARRATION: Footwork from the sources: Two double steps followed by four capers, or single stepping with chipping (hopping in place while rotating)
-NARRATION: Drill: Practice two double steps in place
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -129,7 +128,6 @@ COUNTS: count the Hornpipe time (4/4 or 2/4) or carol meter bar out loud, then i
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Four capers with waist-level circular hand movements
 NARRATION: Step 4: Chipping (hopping in place while rotating with alternating arm lifts)
-NARRATION: Drill: Add straight up-and-down arm movements in tempo
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: count the Hornpipe time (4/4 or 2/4) or carol meter bar out loud, then in pairs of bars · repetitions: 3
@@ -145,9 +143,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Truncating the second double step and leaping prematurely into capers, which causes loss of balance and poise.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform arm movements (straight up-and-down and waist-level circular caper motions) and seated stick clashing while seated upright in a chair. · For children: The Snowball Roll: Children make large hand circles pretending to roll snowballs during Y Gaseg Eira footwork.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform arm movements (straight up-and-down and waist-level circular caper motions) and seated stick clashing while seated upright in a chair. · For children: The Snowball Roll: Children make large hand circles pretending to roll snowballs during Y Gaseg Eira footwork. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: count the Hornpipe time (4/4 or 2/4) or carol meter bar out loud, then in pairs of bars.
@@ -157,18 +153,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master basic double stepping and straight arm raises.
+NARRATION: You can now: the first steps of Welsh Morris dance.
 NARRATION: Performance occasions are tied to seasonal calendar customs and display festivals.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Combine double steps with capers and chipping · 13 min
+## Chapter 2 · Building the dance — the building the dance of Welsh Morris dance · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Combine double steps with capers and chipping.
-NARRATION: Level: Intermediate. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Welsh Morris dance.
+NARRATION: Level: intermediate. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -191,7 +187,6 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Double step forward
 NARRATION: Step 2: Second double step forward
-NARRATION: Drill: Execute two double steps followed immediately by four capers with waist circular hands
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -202,7 +197,6 @@ NARRATION: Step 3: Four capers with waist-level circular hand movements
 NARRATION: Step 4: Chipping (hopping in place while rotating with alternating arm lifts)
 NARRATION: Chipping: Hopping in one spot whilst simultaneously rotating the body with alternating arm raises.
 NARRATION: Skiing Stick Clash: Holding sticks skiing-fashion and bringing them up in front of the face to clash.
-NARRATION: Drill: Practice chipping while hopping in place and rotating 360 degrees
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -219,9 +213,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Truncating the second double step and leaping prematurely into capers, which causes loss of balance and poise.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform arm movements (straight up-and-down and waist-level circular caper motions) and seated stick clashing while seated upright in a chair. · For children: The Snowball Roll: Children make large hand circles pretending to roll snowballs during Y Gaseg Eira footwork.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform arm movements (straight up-and-down and waist-level circular caper motions) and seated stick clashing while seated upright in a chair. · For children: The Snowball Roll: Children make large hand circles pretending to roll snowballs during Y Gaseg Eira footwork. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: count the Hornpipe time (4/4 or 2/4) or carol meter bar out loud, then in pairs of bars.
@@ -231,18 +223,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Combine double steps with capers and chipping.
+NARRATION: You can now: the building the dance of Welsh Morris dance.
 NARRATION: Lois Blake and Ceinwen Thomas recorded and published traditional Welsh dances, including the Llanover and Nantgarw traditions.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Perform set figures and stick clashing mechanics · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Welsh Morris dance · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Perform set figures and stick clashing mechanics.
-NARRATION: Level: Advanced. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Welsh Morris dance.
+NARRATION: Level: advanced. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -265,7 +257,6 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Four capers with waist-level circular hand movements
 NARRATION: Step 2: Chipping (hopping in place while rotating with alternating arm lifts)
-NARRATION: Drill: Practice skiing-fashion stick raises and clashing in front of face
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -273,7 +264,6 @@ COUNTS: count the Hornpipe time (4/4 or 2/4) or carol meter bar out loud, then i
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Snowball Roll Hand Wave: Hand waving movements in Y Gaseg Eira that resemble rolling a large snowball.
-NARRATION: Drill: Run full figures: Foot Up, Corners Change, Top Hey, and Circular Hey
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -290,9 +280,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Truncating the second double step and leaping prematurely into capers, which causes loss of balance and poise.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform arm movements (straight up-and-down and waist-level circular caper motions) and seated stick clashing while seated upright in a chair. · For children: The Snowball Roll: Children make large hand circles pretending to roll snowballs during Y Gaseg Eira footwork.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform arm movements (straight up-and-down and waist-level circular caper motions) and seated stick clashing while seated upright in a chair. · For children: The Snowball Roll: Children make large hand circles pretending to roll snowballs during Y Gaseg Eira footwork. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: count the Hornpipe time (4/4 or 2/4) or carol meter bar out loud, then in pairs of bars.
@@ -302,7 +290,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Perform set figures and stick clashing mechanics.
+NARRATION: You can now: the dancing it fully of Welsh Morris dance.
 NARRATION: Welsh Morris reflects longways display dance traditions, processional May Day and winter customs, and twentieth-century revived forms influenced by academic collections and English border morris revivals of the 1960s.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

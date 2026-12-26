@@ -92,11 +92,11 @@ NARRATION: Sources: 2 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master basic footwork and weight distribution wearing ankle bells. · 13 min
+## Chapter 1 · First steps — the first steps of Kachchhi Ghodi dance · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master basic footwork and weight distribution wearing ankle bells..
-NARRATION: Level: Beginner. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Kachchhi Ghodi dance.
+NARRATION: Level: beginner. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -120,7 +120,6 @@ NEEDS: tempo, meter
 NARRATION: Step 1: Step into the horse costume frame and secure it at the waist.
 NARRATION: Step 2: Tie ghungroo (ankle bells) securely around both ankles.
 NARRATION: Footwork from the sources: Quick back-and-forth running steps marked by ghungroo bells at the ankles
-NARRATION: Drill: Practice rhythmic stepping with ghungroo to match dhol beats.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -128,7 +127,6 @@ MUSIC: lesson_slow
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Hold a sword in hand while maintaining upright posture inside the dummy horse frame.
 NARRATION: Step 4: Perform rapid back-and-forth linear runs directly facing another dancer to form intersecting flower-like patterns.
-NARRATION: Drill: Maintain balanced posture while moving inside a waist-mounted frame.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 
@@ -143,9 +141,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid collisions with opposing dancers while performing fast sword passes within costume constraints.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Performers sit in a chair holding the light mock-horse frame on their lap, practicing arm movements and sword flourishes to the rhythm. · For children: A playful game of 'flower opening' where two lines of children run towards each other and step back on drum signals while wearing cardboard horse hoops.
 MUSIC: silence
-OPTIONS: Seated or supported option: Performers sit in a chair holding the light mock-horse frame on their lap, practicing arm movements and sword flourishes to the rhythm. · For children: A playful game of 'flower opening' where two lines of children run towards each other and step back on drum signals while wearing cardboard horse hoops. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: .
@@ -155,18 +151,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master basic footwork and weight distribution wearing ankle bells..
+NARRATION: You can now: the first steps of Kachchhi Ghodi dance.
 NARRATION: Kachchhi Ghodi is commonly performed during wedding ceremonies to welcome and entertain the bridegroom's party, as well as during diverse social settings and cultural events.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Execute sword handling combined with linear directional runs. · 13 min
+## Chapter 2 · Building the dance — the building the dance of Kachchhi Ghodi dance · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Execute sword handling combined with linear directional runs..
-NARRATION: Level: Intermediate. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Kachchhi Ghodi dance.
+NARRATION: Level: intermediate. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -189,7 +185,6 @@ NEEDS: tempo, meter
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Step into the horse costume frame and secure it at the waist.
 NARRATION: Step 2: Tie ghungroo (ankle bells) securely around both ankles.
-NARRATION: Drill: Practice forward and backward linear sprints with sword extension.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -198,7 +193,6 @@ MUSIC: lesson_slow
 NARRATION: Step 3: Hold a sword in hand while maintaining upright posture inside the dummy horse frame.
 NARRATION: Step 4: Perform rapid back-and-forth linear runs directly facing another dancer to form intersecting flower-like patterns.
 NARRATION: Opening flower formation: Opposing dancers running back and forth quickly, creating a floral illusion when seen from above.
-NARRATION: Drill: Coordinate motion timing with a facing partner.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -214,9 +208,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid collisions with opposing dancers while performing fast sword passes within costume constraints.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Performers sit in a chair holding the light mock-horse frame on their lap, practicing arm movements and sword flourishes to the rhythm. · For children: A playful game of 'flower opening' where two lines of children run towards each other and step back on drum signals while wearing cardboard horse hoops.
 MUSIC: silence
-OPTIONS: Seated or supported option: Performers sit in a chair holding the light mock-horse frame on their lap, practicing arm movements and sword flourishes to the rhythm. · For children: A playful game of 'flower opening' where two lines of children run towards each other and step back on drum signals while wearing cardboard horse hoops. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: .
@@ -226,17 +218,17 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Execute sword handling combined with linear directional runs..
+NARRATION: You can now: the building the dance of Kachchhi Ghodi dance.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Perform fast group flower formations in full costume. · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Kachchhi Ghodi dance · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Perform fast group flower formations in full costume..
-NARRATION: Level: Advanced. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Kachchhi Ghodi dance.
+NARRATION: Level: advanced. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -259,14 +251,12 @@ NEEDS: tempo, meter
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Hold a sword in hand while maintaining upright posture inside the dummy horse frame.
 NARRATION: Step 2: Perform rapid back-and-forth linear runs directly facing another dancer to form intersecting flower-like patterns.
-NARRATION: Drill: Run full-speed intersecting lines with a team of dancers.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Opening flower formation: Opposing dancers running back and forth quickly, creating a floral illusion when seen from above.
-NARRATION: Drill: Synchronize sword mock fights with live vocal storytelling cues.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -282,9 +272,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid collisions with opposing dancers while performing fast sword passes within costume constraints.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Performers sit in a chair holding the light mock-horse frame on their lap, practicing arm movements and sword flourishes to the rhythm. · For children: A playful game of 'flower opening' where two lines of children run towards each other and step back on drum signals while wearing cardboard horse hoops.
 MUSIC: silence
-OPTIONS: Seated or supported option: Performers sit in a chair holding the light mock-horse frame on their lap, practicing arm movements and sword flourishes to the rhythm. · For children: A playful game of 'flower opening' where two lines of children run towards each other and step back on drum signals while wearing cardboard horse hoops. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: .
@@ -294,7 +282,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Perform fast group flower formations in full costume..
+NARRATION: You can now: the dancing it fully of Kachchhi Ghodi dance.
 NARRATION: Historically rooted in the folk culture of Rajasthan's Shekhawati region, the dance forms part of the heritage of the Kamdholi, Sarghara, Bhambi, and Bhavi communities, evolving into a recognized Indian folk dance form.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

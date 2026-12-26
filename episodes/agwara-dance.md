@@ -89,11 +89,11 @@ NARRATION: Sources: 2 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the waist twist · 13 min
+## Chapter 1 · First steps — the first steps of Agwara · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the waist twist.
-NARRATION: Level: Basics. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Agwara.
+NARRATION: Level: beginner. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -114,7 +114,6 @@ NEEDS: tempo, meter
 NARRATION: Step 1: Stand in a linear or circular formation
 NARRATION: Step 2: Begin rhythmic twisting of the waist
 NARRATION: Footwork from the sources: Twisting of the legs emphasized by ankle bells
-NARRATION: Drill: Stationary waist rotations to the drum beat
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -122,7 +121,6 @@ MUSIC: lesson_slow
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Incorporate leg twisting while maintaining balance
 NARRATION: Step 4: Stomp or step to activate ankle bells in time with the drums
-NARRATION: Drill: Slow-motion leg twisting to find balance
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 
@@ -136,9 +134,7 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 ON SCREEN: Correction withheld until evidence is available
-ON SCREEN: Options card: Seated or supported option: Perform the waist twisting and arm movements while seated in a sturdy chair. · For children: A 'building the house' game where children mimic smearing mud before breaking into dance.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the waist twisting and arm movements while seated in a sturdy chair. · For children: A 'building the house' game where children mimic smearing mud before breaking into dance. (options are derived teaching suggestions, not facts from the sources)
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
@@ -149,18 +145,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the waist twist.
+NARRATION: You can now: the first steps of Agwara.
 NARRATION: Agwara is performed for royal celebrations, clan competitions, and rituals to appease gods for rain or harvests.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Coordinate footwork with sound · 13 min
+## Chapter 2 · Building the dance — the building the dance of Agwara · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Coordinate footwork with sound.
-NARRATION: Level: Rhythm. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Agwara.
+NARRATION: Level: intermediate. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -180,7 +176,6 @@ NEEDS: tempo, meter
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Stand in a linear or circular formation
 NARRATION: Step 2: Begin rhythmic twisting of the waist
-NARRATION: Drill: Walking in a circle while maintaining the waist twist
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -189,7 +184,6 @@ MUSIC: lesson_slow
 NARRATION: Step 3: Incorporate leg twisting while maintaining balance
 NARRATION: Step 4: Stomp or step to activate ankle bells in time with the drums
 NARRATION: Mud-smearing twist: A movement derived from the historical action of smearing mud on house walls.
-NARRATION: Drill: Timed stomps to make the ankle bells ring on the downbeat
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -204,9 +198,7 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 ON SCREEN: Correction withheld until evidence is available
-ON SCREEN: Options card: Seated or supported option: Perform the waist twisting and arm movements while seated in a sturdy chair. · For children: A 'building the house' game where children mimic smearing mud before breaking into dance.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the waist twisting and arm movements while seated in a sturdy chair. · For children: A 'building the house' game where children mimic smearing mud before breaking into dance. (options are derived teaching suggestions, not facts from the sources)
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
@@ -217,18 +209,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Coordinate footwork with sound.
+NARRATION: You can now: the building the dance of Agwara.
 NARRATION: The Rwot (King of the Alur) is the central figure for whom the royal versions of the dance are performed.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Group formation and endurance · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Agwara · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Group formation and endurance.
-NARRATION: Level: Performance. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Agwara.
+NARRATION: Level: advanced. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -248,14 +240,12 @@ NEEDS: tempo, meter
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Incorporate leg twisting while maintaining balance
 NARRATION: Step 2: Stomp or step to activate ankle bells in time with the drums
-NARRATION: Drill: Switching from linear to circular formations without stopping the twist
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Mud-smearing twist: A movement derived from the historical action of smearing mud on house walls.
-NARRATION: Drill: Sustaining the movement for a 3-minute Selewa-style sequence
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -270,9 +260,7 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 ON SCREEN: Correction withheld until evidence is available
-ON SCREEN: Options card: Seated or supported option: Perform the waist twisting and arm movements while seated in a sturdy chair. · For children: A 'building the house' game where children mimic smearing mud before breaking into dance.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the waist twisting and arm movements while seated in a sturdy chair. · For children: A 'building the house' game where children mimic smearing mud before breaking into dance. (options are derived teaching suggestions, not facts from the sources)
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
@@ -283,7 +271,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Group formation and endurance.
+NARRATION: You can now: the dancing it fully of Agwara.
 NARRATION: The dance is indigenous to the Alur people of Northern Uganda and the West Nile sub-region.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

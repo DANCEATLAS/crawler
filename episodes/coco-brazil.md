@@ -91,11 +91,11 @@ NARRATION: Sources: 5 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the percussive pulse and circle hand-clapping. · 13 min
+## Chapter 1 · First steps — the first steps of Coco · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the percussive pulse and circle hand-clapping..
-NARRATION: Level: Level 1: Ground and Stomp. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Coco.
+NARRATION: Level: beginner. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -119,7 +119,6 @@ NEEDS: tempo, meter
 NARRATION: Step 1: Keep body grounded in an open circle or facing a partner
 NARRATION: Step 2: Stomp rhythmically against the floor to produce a clear percussive beat
 NARRATION: Footwork from the sources: Rhythmic stomping ('Aufstampfen') on the ground; no fixed steps, relying on improvisation and expressiveness
-NARRATION: Drill: Establish steady pulse with alternating heel and full-foot stomps
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -127,7 +126,6 @@ MUSIC: lesson_slow
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Clap rhythmically in time with the call-and-response song
 NARRATION: Step 4: Step into the center of the roda to improvise foot stomps and expressive body movements
-NARRATION: Drill: Synchronize rhythmic hand claps with the stomping pulse
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 
@@ -135,7 +133,6 @@ MUSIC: lesson_slow
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Practice vocalizing responses to a call-and-response track
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -143,9 +140,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid executing rigid, choreographed foot patterns, as the dance requires spontaneous rhythmic improvisation and dialogue with the singers and circle.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the rhythmic call-and-response clapping from a sturdy chair while tapping feet flat on the floor to maintain the percussive pulse without load-bearing impact. · For children: Form a circle game where children clap the beat; one child enters the center, invents a stomping rhythm with their shoes, and tags the next dancer using a gentle tummy-touch umbigada.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the rhythmic call-and-response clapping from a sturdy chair while tapping feet flat on the floor to maintain the percussive pulse without load-bearing impact. · For children: Form a circle game where children clap the beat; one child enters the center, invents a stomping rhythm with their shoes, and tags the next dancer using a gentle tummy-touch umbigada. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: .
@@ -155,18 +150,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the percussive pulse and circle hand-clapping..
+NARRATION: You can now: the first steps of Coco.
 NARRATION: Coco serves as a communal celebration, social gathering, and venue for playful challenge.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Enter the circle and improvise percussive stomping variations. · 13 min
+## Chapter 2 · Building the dance — the building the dance of Coco · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Enter the circle and improvise percussive stomping variations..
-NARRATION: Level: Level 2: The Solo Entry and Groove. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Coco.
+NARRATION: Level: intermediate. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -188,7 +183,6 @@ NEEDS: tempo, meter
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Execute the umbigada by thrusting the navel toward another participant to summon them into the center
-NARRATION: Drill: Step into the center from the circle perimeter while maintaining the beat
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -196,7 +190,6 @@ MUSIC: lesson_slow
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Aufstampfen (Stomping): Forceful, rhythmic stamping of the feet on the floor, augmented acoustically by wooden footwear to act as an instrument.
 NARRATION: Umbigada: Extending the navel forward toward another dancer as an invitation or challenge to enter the dance circle, sometimes making belly contact.
-NARRATION: Drill: Improvise dynamic footwork accents using weighted stamps
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -205,7 +198,6 @@ MUSIC: lesson_slow
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Incorporate Capoeira-inspired evasive or flowing torso shifts
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -213,9 +205,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid executing rigid, choreographed foot patterns, as the dance requires spontaneous rhythmic improvisation and dialogue with the singers and circle.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the rhythmic call-and-response clapping from a sturdy chair while tapping feet flat on the floor to maintain the percussive pulse without load-bearing impact. · For children: Form a circle game where children clap the beat; one child enters the center, invents a stomping rhythm with their shoes, and tags the next dancer using a gentle tummy-touch umbigada.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the rhythmic call-and-response clapping from a sturdy chair while tapping feet flat on the floor to maintain the percussive pulse without load-bearing impact. · For children: Form a circle game where children clap the beat; one child enters the center, invents a stomping rhythm with their shoes, and tags the next dancer using a gentle tummy-touch umbigada. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: .
@@ -225,18 +215,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Enter the circle and improvise percussive stomping variations..
+NARRATION: You can now: the building the dance of Coco.
 NARRATION: Jackson do Pandeiro brought Coco to nationwide prominence with his 1953 recording of 'Sebastiana'.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Invite and exchange roles in the circle using the traditional umbigada. · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Coco · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Invite and exchange roles in the circle using the traditional umbigada..
-NARRATION: Level: Level 3: The Umbigada Invitation. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Coco.
+NARRATION: Level: advanced. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -259,7 +249,6 @@ NEEDS: tempo, meter
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Step into the center of the roda to improvise foot stomps and expressive body movements
 NARRATION: Step 2: Execute the umbigada by thrusting the navel toward another participant to summon them into the center
-NARRATION: Drill: Advance toward a partner with the torso leading and navel presented
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -267,7 +256,6 @@ MUSIC: lesson_slow
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Aufstampfen (Stomping): Forceful, rhythmic stamping of the feet on the floor, augmented acoustically by wooden footwear to act as an instrument.
 NARRATION: Umbigada: Extending the navel forward toward another dancer as an invitation or challenge to enter the dance circle, sometimes making belly contact.
-NARRATION: Drill: Execute coordinated approach and gentle navel-to-navel touch
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -276,7 +264,6 @@ MUSIC: lesson_slow
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Transition cleanly between solo dancer in the center and clapping in the outer ring
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -284,9 +271,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid executing rigid, choreographed foot patterns, as the dance requires spontaneous rhythmic improvisation and dialogue with the singers and circle.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the rhythmic call-and-response clapping from a sturdy chair while tapping feet flat on the floor to maintain the percussive pulse without load-bearing impact. · For children: Form a circle game where children clap the beat; one child enters the center, invents a stomping rhythm with their shoes, and tags the next dancer using a gentle tummy-touch umbigada.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the rhythmic call-and-response clapping from a sturdy chair while tapping feet flat on the floor to maintain the percussive pulse without load-bearing impact. · For children: Form a circle game where children clap the beat; one child enters the center, invents a stomping rhythm with their shoes, and tags the next dancer using a gentle tummy-touch umbigada. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: .
@@ -296,7 +281,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Invite and exchange roles in the circle using the traditional umbigada..
+NARRATION: You can now: the dancing it fully of Coco.
 NARRATION: Coco is related to Baião and shares musical, vocal, and movement characteristics with Capoeira and other Afro-Brazilian dance traditions featuring umbigadas.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

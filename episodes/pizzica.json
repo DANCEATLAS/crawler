@@ -2,7 +2,7 @@
  "slug": "pizzica",
  "name": "Pizzica",
  "pack_version": "e2",
- "built_at": "2026-12-26T03:48:18Z",
+ "built_at": "2026-12-26T07:57:20Z",
  "researched_at": "2026-12-08T22:11:03Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -125,7 +125,7 @@
      "The rhythmic foundation is provided by the tamburello (tambourine), often accompanied by the violin, which leads the melody.",
      "Other traditional instruments include the mandolin, chitarra battente, flute, and the 'cupa cupa' friction drum.",
      "Listen for the Tamburello, Violin, Organetto, Chitarra battente.",
-     "The pulse is 6/8 at about 140 beats a minute.",
+     "The pulse is 6/8.",
      "A wall of sound dominated by the metallic jingle and skin-thump of multiple tambourines, overlaid with a frantic, repetitive violin melody."
     ],
     "on_screen": [
@@ -133,7 +133,10 @@
      "Listen later: Pizzica Tarantata — Luigi Stifani; Notte della Taranta Live — Various Artists; Focu d'amore — Canzoniere Grecanico Salentino (2010)",
      "Waveform or rhythm-pattern graphic: Continuous triplets with heavy accents on the first beat."
     ],
-    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original"
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "tempo"
+    ]
    },
    {
     "code": "costume",
@@ -215,16 +218,16 @@
   {
    "chapter": 1,
    "title": "First steps",
-   "goal": "Internalize the triplet rhythm",
-   "level": "The Pulse",
+   "goal": "the first steps of Pizzica",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 1 — First steps. Today: Internalize the triplet rhythm.",
-      "Level: The Pulse. Difficulty of the dance overall: intermediate."
+      "Chapter 1 — First steps. Today: the first steps of Pizzica.",
+      "Level: beginner. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -256,9 +259,12 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 98 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
@@ -267,8 +273,7 @@
      "narration": [
       "Step 1: Frontal bounce: Maintain a rhythmic bounce in place following the tamburello triplets.",
       "Step 2: The Giro: Rotate around the partner or in a small individual circle.",
-      "Footwork from the sources: Small, rapid steps that sync with the tamburello triplets; often involves a light hopping motion.",
-      "Drill: Clapping the 6/8 tamburello pattern"
+      "Footwork from the sources: Small, rapid steps that sync with the tamburello triplets; often involves a light hopping motion."
      ],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); three repetitions",
@@ -284,8 +289,7 @@
      "duration_s": 150,
      "narration": [
       "Step 3: Handkerchief wave: Use a white cloth to invite or signal the partner.",
-      "Step 4: Mimetic gesture: Incorporate playful or erotic gestures if familiar with the partner.",
-      "Drill: Walking in time with the beat"
+      "Step 4: Mimetic gesture: Incorporate playful or erotic gestures if familiar with the partner."
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo"
@@ -301,8 +305,7 @@
      "narration": [
       "Step A, then Step B, without stopping. Slow first.",
       "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: Adding a light bounce on every third count"
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
      ],
      "on_screen": [
       "Split screen: front view / back view",
@@ -320,14 +323,10 @@
       "Teachers of this dance warn against: falcate grosse"
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Perform the triplet rhythm using palms on knees; use the handkerchief for upper-body range of motion. · For children: The 'Spider Tag': one child is the spider, others must dance the 'cure' to stay safe."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Perform the triplet rhythm using palms on knees; use the handkerchief for upper-body range of motion.",
-      "For children: The 'Spider Tag': one child is the spider, others must dance the 'cure' to stay safe."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -340,7 +339,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 140 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -349,7 +348,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Internalize the triplet rhythm.",
+      "You can now: the first steps of Pizzica.",
       "Pizzica was both a 'ludic' dance for festive conviviality and a 'therapeutic' ritual for the tarantati.",
       "Next: Chapter 2."
      ],
@@ -364,16 +363,16 @@
   {
    "chapter": 2,
    "title": "Building the dance",
-   "goal": "Partner interaction without touch",
-   "level": "The Dialogue",
+   "goal": "the building the dance of Pizzica",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 2 — Building the dance. Today: Partner interaction without touch.",
-      "Level: The Dialogue. Difficulty of the dance overall: intermediate."
+      "Chapter 2 — Building the dance. Today: the building the dance of Pizzica.",
+      "Level: intermediate. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -405,17 +404,19 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 98 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
      "narration": [
-      "Step 1: The Duel: For male dancers, use fingers to simulate knife-fighting movements.",
-      "Drill: Maintaining eye contact while circling a partner"
+      "Step 1: The Duel: For male dancers, use fingers to simulate knife-fighting movements."
      ],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); three repetitions",
@@ -431,8 +432,7 @@
      "duration_s": 150,
      "narration": [
       "Pizzica Scherma: A stylized duel between two men using hand gestures to represent knives.",
-      "The Handkerchief Invite: Waving a white cloth to animate the partner and define the dance space.",
-      "Drill: Using the handkerchief to 'lead' the space"
+      "The Handkerchief Invite: Waving a white cloth to animate the partner and define the dance space."
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo",
@@ -449,8 +449,7 @@
      "narration": [
       "Step A, then Step B, without stopping. Slow first.",
       "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: The 'giro' turn while keeping the bounce"
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
      ],
      "on_screen": [
       "Split screen: front view / back view",
@@ -468,14 +467,10 @@
       "Teachers of this dance warn against: falcate grosse"
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Perform the triplet rhythm using palms on knees; use the handkerchief for upper-body range of motion. · For children: The 'Spider Tag': one child is the spider, others must dance the 'cure' to stay safe."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Perform the triplet rhythm using palms on knees; use the handkerchief for upper-body range of motion.",
-      "For children: The 'Spider Tag': one child is the spider, others must dance the 'cure' to stay safe."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -488,7 +483,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 140 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -497,7 +492,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Partner interaction without touch.",
+      "You can now: the building the dance of Pizzica.",
       "Key figures include the violinist Luigi Stifani, who documented the 'pizzica tarantata' melodies, and the dancer Alice Andrea Demarco.",
       "Next: Chapter 3."
      ],
@@ -512,16 +507,16 @@
   {
    "chapter": 3,
    "title": "Dancing it fully",
-   "goal": "Sustaining the frantic tempo",
-   "level": "The Intensity",
+   "goal": "the dancing it fully of Pizzica",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 3 — Dancing it fully. Today: Sustaining the frantic tempo.",
-      "Level: The Intensity. Difficulty of the dance overall: intermediate."
+      "Chapter 3 — Dancing it fully. Today: the dancing it fully of Pizzica.",
+      "Level: advanced. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -553,9 +548,12 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 98 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
@@ -563,8 +561,7 @@
      "duration_s": 150,
      "narration": [
       "Step 1: Mimetic gesture: Incorporate playful or erotic gestures if familiar with the partner.",
-      "Step 2: The Duel: For male dancers, use fingers to simulate knife-fighting movements.",
-      "Drill: Increasing step speed to match the violin"
+      "Step 2: The Duel: For male dancers, use fingers to simulate knife-fighting movements."
      ],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); three repetitions",
@@ -580,8 +577,7 @@
      "duration_s": 150,
      "narration": [
       "Pizzica Scherma: A stylized duel between two men using hand gestures to represent knives.",
-      "The Handkerchief Invite: Waving a white cloth to animate the partner and define the dance space.",
-      "Drill: Incorporating mimetic arm gestures"
+      "The Handkerchief Invite: Waving a white cloth to animate the partner and define the dance space."
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo",
@@ -598,8 +594,7 @@
      "narration": [
       "Step A, then Step B, without stopping. Slow first.",
       "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: The 'scherma' finger-knife duel"
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
      ],
      "on_screen": [
       "Split screen: front view / back view",
@@ -617,14 +612,10 @@
       "Teachers of this dance warn against: falcate grosse"
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Perform the triplet rhythm using palms on knees; use the handkerchief for upper-body range of motion. · For children: The 'Spider Tag': one child is the spider, others must dance the 'cure' to stay safe."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Perform the triplet rhythm using palms on knees; use the handkerchief for upper-body range of motion.",
-      "For children: The 'Spider Tag': one child is the spider, others must dance the 'cure' to stay safe."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -637,7 +628,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 140 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -646,7 +637,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Sustaining the frantic tempo.",
+      "You can now: the dancing it fully of Pizzica.",
       "Pizzica belongs to the broader family of Southern Italian tarantellas.",
       "You know the dance. Go and dance it with people."
      ],
@@ -663,7 +654,7 @@
   "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
   "rights_status": "not_assessed",
   "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
-  "tempo_bpm": 140,
+  "tempo_bpm": null,
   "meter": "6/8",
   "rhythm_pattern": "Continuous triplets with heavy accents on the first beat.",
   "instruments": [
@@ -687,7 +678,7 @@
    "Notte della Taranta Live — Various Artists",
    "Focu d'amore — Canzoniere Grecanico Salentino (2010)"
   ],
-  "prompt": "Original instrumental composition in the musical world of Pizzica (Italy). Meter 6/8. Tempo about 140 bpm. Rhythm pattern: Continuous triplets with heavy accents on the first beat.. Instruments: Tamburello, Violin, Organetto, Chitarra battente, Cupa cupa. Vocal style: Sung in Salentine dialect, often high-pitched and energetic.. Form: Repetitive strophic cycles that increase in intensity.. Mood: hypnotic, frenetic, therapeutic, festive. It should sound like this: A wall of sound dominated by the metallic jingle and skin-thump of multiple tambourines, overlaid with a frantic, repetitive violin melody. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "prompt": "Original instrumental composition in the musical world of Pizzica (Italy). Meter 6/8. Rhythm pattern: Continuous triplets with heavy accents on the first beat.. Instruments: Tamburello, Violin, Organetto, Chitarra battente, Cupa cupa. Vocal style: Sung in Salentine dialect, often high-pitched and energetic.. Form: Repetitive strophic cycles that increase in intensity.. Mood: hypnotic, frenetic, therapeutic, festive. It should sound like this: A wall of sound dominated by the metallic jingle and skin-thump of multiple tambourines, overlaid with a frantic, repetitive violin melody. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
   "tracks": [
    {
     "id": "theme",
@@ -703,13 +694,13 @@
     "id": "lesson_slow",
     "use": "chapters: step practice",
     "length_s": 240,
-    "tempo_bpm": 98
+    "tempo_bpm": null
    },
    {
     "id": "lesson_full",
     "use": "chapters: dance it to the music",
     "length_s": 240,
-    "tempo_bpm": 140
+    "tempo_bpm": null
    }
   ],
   "rules": [
@@ -857,6 +848,7 @@
   ]
  },
  "gaps": [
+  "tempo (bpm)",
   "licensed reference footage"
  ],
  "sources": [
@@ -869,6 +861,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "c8656023d801a09f8c47bcea476c8463947aab49bb93f0e1dd4ac74f86ec6c7d",
+ "input_fingerprint": "c561709c400040741fe2cb66ce285004f016dbc2cf31adb1765e2fca46c3961d",
  "hero_checked": "pass"
 }

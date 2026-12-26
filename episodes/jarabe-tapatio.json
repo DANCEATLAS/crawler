@@ -2,7 +2,7 @@
  "slug": "jarabe-tapatio",
  "name": "Jarabe Tapatio",
  "pack_version": "e2",
- "built_at": "2026-12-26T03:48:17Z",
+ "built_at": "2026-12-26T07:57:20Z",
  "researched_at": "2026-12-05T19:16:01Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -126,7 +126,7 @@
      "The standard melody was composed by Jesús González Rubio in the 19th century.",
      "It is a medley of different 'sones' (sounds) and rhythms, including zapateado, waltz, and polka.",
      "Listen for the Violin, Guitar, Harp, Guitarrón.",
-     "The pulse is Mixed (6/8, 3/4, 2/4) at about 120 beats a minute.",
+     "The pulse is Mixed (6/8, 3/4, 2/4).",
      "A bright, energetic medley that shifts from driving 6/8 zapateado rhythms to lyrical waltzes and bouncy polkas, characterized by the sharp staccato of violins and the deep resonance of the guitarrón."
     ],
     "on_screen": [
@@ -134,7 +134,10 @@
      "Listen later: Jarabe Tapatío — Mariachi Vargas de Tecalitlán",
      "Waveform or rhythm-pattern graphic: Alternating zapateado, waltz, and polka rhythms"
     ],
-    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original"
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "tempo"
+    ]
    },
    {
     "code": "costume",
@@ -216,16 +219,16 @@
   {
    "chapter": 1,
    "title": "First steps",
-   "goal": "Basic Zapateado",
-   "level": "1",
+   "goal": "the first steps of Jarabe Tapatio",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 1 — First steps. Today: Basic Zapateado.",
-      "Level: 1. Difficulty of the dance overall: intermediate."
+      "Chapter 1 — First steps. Today: the first steps of Jarabe Tapatio.",
+      "Level: beginner. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -257,9 +260,12 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 84 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
@@ -268,8 +274,7 @@
      "narration": [
       "Step 1: Zapateado: Rhythmic heel and toe striking against the floor",
       "Step 2: The Invitation: The man approaches the woman with flirtatious steps",
-      "Footwork from the sources: Intricate zapateado (heel-toe striking); dancers hammer the rhythm onto the floor.",
-      "Drill: Single heel strikes in 6/8 time"
+      "Footwork from the sources: Intricate zapateado (heel-toe striking); dancers hammer the rhythm onto the floor."
      ],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 8",
@@ -285,8 +290,7 @@
      "duration_s": 150,
      "narration": [
       "Step 3: The Rejection: The woman turns away while maintaining rhythmic footwork",
-      "Step 4: The Hat Toss: The man places his sombrero on the floor",
-      "Drill: Alternating toe-heel patterns"
+      "Step 4: The Hat Toss: The man places his sombrero on the floor"
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo"
@@ -302,8 +306,7 @@
      "narration": [
       "Step A, then Step B, without stopping. Slow first.",
       "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: Maintaining an upright posture while moving feet"
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
      ],
      "on_screen": [
       "Split screen: front view / back view",
@@ -321,14 +324,10 @@
       "Teachers of this dance warn against: timing issues"
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Perform zapateado rhythms with feet while seated; use hand fans or small cloths to mimic skirt movements. · For children: A 'don't touch the hat' game where children dance around sombreros without tripping."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Perform zapateado rhythms with feet while seated; use hand fans or small cloths to mimic skirt movements.",
-      "For children: A 'don't touch the hat' game where children dance around sombreros without tripping."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -341,7 +340,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 120 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -350,7 +349,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Basic Zapateado.",
+      "You can now: the first steps of Jarabe Tapatio.",
       "Originally a courtship ritual, it now serves as a symbol of Mexican national unity.",
       "Next: Chapter 2."
      ],
@@ -365,16 +364,16 @@
   {
    "chapter": 2,
    "title": "Building the dance",
-   "goal": "The Courtship Path",
-   "level": "2",
+   "goal": "the building the dance of Jarabe Tapatio",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 2 — Building the dance. Today: The Courtship Path.",
-      "Level: 2. Difficulty of the dance overall: intermediate."
+      "Chapter 2 — Building the dance. Today: the building the dance of Jarabe Tapatio.",
+      "Level: intermediate. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -406,9 +405,12 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 84 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
@@ -416,8 +418,7 @@
      "duration_s": 150,
      "narration": [
       "Step 1: The Brim Walk: Dancers step carefully around the edge of the hat",
-      "Step 2: The Leg Over: The man swings his leg over the woman as she bends to the hat",
-      "Drill: Skirt manipulation for women"
+      "Step 2: The Leg Over: The man swings his leg over the woman as she bends to the hat"
      ],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 8",
@@ -434,8 +435,7 @@
      "narration": [
       "Step 3: The Diana: A triumphant march to conclude the dance",
       "The Hat Dance: Stepping flirtatiously around the brim of a sombrero placed on the floor.",
-      "The Leg Swing: The man passes his leg over the woman's head as she stoops to pick up the hat.",
-      "Drill: Hands-behind-back posture for men"
+      "The Leg Swing: The man passes his leg over the woman's head as she stoops to pick up the hat."
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo",
@@ -452,8 +452,7 @@
      "narration": [
       "Step A, then Step B, without stopping. Slow first.",
       "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: Circular displacement around a central marker"
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
      ],
      "on_screen": [
       "Split screen: front view / back view",
@@ -471,14 +470,10 @@
       "Teachers of this dance warn against: timing issues"
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Perform zapateado rhythms with feet while seated; use hand fans or small cloths to mimic skirt movements. · For children: A 'don't touch the hat' game where children dance around sombreros without tripping."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Perform zapateado rhythms with feet while seated; use hand fans or small cloths to mimic skirt movements.",
-      "For children: A 'don't touch the hat' game where children dance around sombreros without tripping."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -491,7 +486,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 120 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -500,7 +495,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: The Courtship Path.",
+      "You can now: the building the dance of Jarabe Tapatio.",
       "Jesús González Rubio composed the standard melody; Felipa Lopez choreographed the modern standard version in the 1920s; Anna Pavlova popularized it internationally by performing it en pointe in 1919.",
       "Next: Chapter 3."
      ],
@@ -515,16 +510,16 @@
   {
    "chapter": 3,
    "title": "Dancing it fully",
-   "goal": "The Sombrero Sequence",
-   "level": "3",
+   "goal": "the dancing it fully of Jarabe Tapatio",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 3 — Dancing it fully. Today: The Sombrero Sequence.",
-      "Level: 3. Difficulty of the dance overall: intermediate."
+      "Chapter 3 — Dancing it fully. Today: the dancing it fully of Jarabe Tapatio.",
+      "Level: advanced. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -556,9 +551,12 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 84 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
@@ -566,8 +564,7 @@
      "duration_s": 150,
      "narration": [
       "Step 1: The Leg Over: The man swings his leg over the woman as she bends to the hat",
-      "Step 2: The Diana: A triumphant march to conclude the dance",
-      "Drill: Stepping around the brim without touching the hat"
+      "Step 2: The Diana: A triumphant march to conclude the dance"
      ],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 8",
@@ -583,8 +580,7 @@
      "duration_s": 150,
      "narration": [
       "The Hat Dance: Stepping flirtatiously around the brim of a sombrero placed on the floor.",
-      "The Leg Swing: The man passes his leg over the woman's head as she stoops to pick up the hat.",
-      "Drill: The stoop and leg-over coordination"
+      "The Leg Swing: The man passes his leg over the woman's head as she stoops to pick up the hat."
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo",
@@ -601,8 +597,7 @@
      "narration": [
       "Step A, then Step B, without stopping. Slow first.",
       "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: The final 'Diana' march and hat-kiss pose"
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
      ],
      "on_screen": [
       "Split screen: front view / back view",
@@ -620,14 +615,10 @@
       "Teachers of this dance warn against: timing issues"
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Perform zapateado rhythms with feet while seated; use hand fans or small cloths to mimic skirt movements. · For children: A 'don't touch the hat' game where children dance around sombreros without tripping."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Perform zapateado rhythms with feet while seated; use hand fans or small cloths to mimic skirt movements.",
-      "For children: A 'don't touch the hat' game where children dance around sombreros without tripping."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -640,7 +631,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 120 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -649,7 +640,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: The Sombrero Sequence.",
+      "You can now: the dancing it fully of Jarabe Tapatio.",
       "Descended from Spanish colonial dances like the zambra and jarabe gitano; influenced by the jota aragonesa; it has influenced modern Mexican folkloric ballet and remains a core part of the 'charro' culture.",
       "You know the dance. Go and dance it with people."
      ],
@@ -666,7 +657,7 @@
   "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
   "rights_status": "not_assessed",
   "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
-  "tempo_bpm": 120,
+  "tempo_bpm": null,
   "meter": "Mixed (6/8, 3/4, 2/4)",
   "rhythm_pattern": "Alternating zapateado, waltz, and polka rhythms",
   "instruments": [
@@ -688,7 +679,7 @@
   "listen_before_composing": [
    "Jarabe Tapatío — Mariachi Vargas de Tecalitlán"
   ],
-  "prompt": "Original instrumental composition in the musical world of Jarabe Tapatio (Mexico). Meter Mixed (6/8, 3/4, 2/4). Tempo about 120 bpm. Rhythm pattern: Alternating zapateado, waltz, and polka rhythms. Instruments: Violin, Guitar, Harp, Guitarrón, Trumpet. Vocal style: Often instrumental, but can include traditional coplas. Form: Medley of various sones and aires. Mood: festive, patriotic, flirtatious, triumphant. It should sound like this: A bright, energetic medley that shifts from driving 6/8 zapateado rhythms to lyrical waltzes and bouncy polkas, characterized by the sharp staccato of violins and the deep resonance of the guitarrón. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "prompt": "Original instrumental composition in the musical world of Jarabe Tapatio (Mexico). Meter Mixed (6/8, 3/4, 2/4). Rhythm pattern: Alternating zapateado, waltz, and polka rhythms. Instruments: Violin, Guitar, Harp, Guitarrón, Trumpet. Vocal style: Often instrumental, but can include traditional coplas. Form: Medley of various sones and aires. Mood: festive, patriotic, flirtatious, triumphant. It should sound like this: A bright, energetic medley that shifts from driving 6/8 zapateado rhythms to lyrical waltzes and bouncy polkas, characterized by the sharp staccato of violins and the deep resonance of the guitarrón. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
   "tracks": [
    {
     "id": "theme",
@@ -704,13 +695,13 @@
     "id": "lesson_slow",
     "use": "chapters: step practice",
     "length_s": 240,
-    "tempo_bpm": 84
+    "tempo_bpm": null
    },
    {
     "id": "lesson_full",
     "use": "chapters: dance it to the music",
     "length_s": 240,
-    "tempo_bpm": 120
+    "tempo_bpm": null
    }
   ],
   "rules": [
@@ -890,6 +881,7 @@
   ]
  },
  "gaps": [
+  "tempo (bpm)",
   "a verified recording to listen to"
  ],
  "sources": [
@@ -903,6 +895,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "6297d90e493f92ed1be0d73cb1debbacf2b8faa719e8946822563e58ff809ccc",
+ "input_fingerprint": "d3b15e5053f8b8ef7be7c5dc571d88f278e1985c74dc3ce3a7365b36f78534f5",
  "hero_checked": "pass"
 }

@@ -94,11 +94,11 @@ NARRATION: Sources: 7 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the grounded pelvic rhythm and basic walking bounce. · 13 min
+## Chapter 1 · First steps — the first steps of Champeta · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the grounded pelvic rhythm and basic walking bounce..
-NARRATION: Level: Level 1: The Terapia Base. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Champeta.
+NARRATION: Level: beginner. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -122,7 +122,6 @@ NEEDS: tempo
 NARRATION: Step 1: Base groove: Grounded bounce syncing weight transfers to the heavy bass line
 NARRATION: Step 2: Caballito: Trotting step variation alternating rhythmic leg taps with hip counter-motion
 NARRATION: Footwork from the sources: Rhythmic stepping shifting between syncopated weight shifts and quick running or trotting foot placements
-NARRATION: Drill: Four-count soft knee bounce syncing downbeats with pelvic weight shifts.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -131,7 +130,6 @@ COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Caracol: Sinuous winding spiral motion through the hips and torso
 NARRATION: Step 4: Cama: Close-partnered low-center-of-gravity syncopated rocking step
-NARRATION: Drill: Weight transfers forward and back to the bass line.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
@@ -140,7 +138,6 @@ COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Isolating relaxed hip circles while maintaining a solid base.
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -148,9 +145,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Do not stiffen the knees or disengage the core; champeta requires a grounded, relaxed pelvic release.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform hip rocks and upper body sways seated upright on a stable chair, tapping heels to the 4/4 bass pulse. · For children: Play 'Picó Freeze': children dance freely mimicking the Caballito trotting step, freezing completely in place whenever the DJ drops a 'placa' sound effect.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform hip rocks and upper body sways seated upright on a stable chair, tapping heels to the 4/4 bass pulse. · For children: Play 'Picó Freeze': children dance freely mimicking the Caballito trotting step, freezing completely in place whenever the DJ drops a 'placa' sound effect. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).
@@ -160,18 +155,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the grounded pelvic rhythm and basic walking bounce..
+NARRATION: You can now: the first steps of Champeta.
 NARRATION: Originally titled terapia ('therapy'), the dance served as an emotional release and physical escape from poverty, inequality, and systemic neglect faced by Afro-descendant populations in Colombia.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Execute the classic named champeta patterns. · 13 min
+## Chapter 2 · Building the dance — the building the dance of Champeta · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Execute the classic named champeta patterns..
-NARRATION: Level: Level 2: Signature Barrio Figures. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Champeta.
+NARRATION: Level: intermediate. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -193,7 +188,6 @@ NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Espeluque acceleration: Fast rapid-fire footwork and shaking movements responding to repetitive percussive bursts
-NARRATION: Drill: The Caballito drill: alternating syncopated trotting steps.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -202,7 +196,6 @@ COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Cama: A tight, sensuous partner figure characterized by close bodily contact and synchronized pelvic motions.
 NARRATION: Caballito: A rhythmic trotting or galloping step mirroring the cadence of a small horse.
-NARRATION: Drill: The Caracol figure: fluid lateral spiral isolations through the hips.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -212,7 +205,6 @@ COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Transitioning between solo spatial footwork and close partner frame.
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -220,9 +212,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Do not stiffen the knees or disengage the core; champeta requires a grounded, relaxed pelvic release.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform hip rocks and upper body sways seated upright on a stable chair, tapping heels to the 4/4 bass pulse. · For children: Play 'Picó Freeze': children dance freely mimicking the Caballito trotting step, freezing completely in place whenever the DJ drops a 'placa' sound effect.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform hip rocks and upper body sways seated upright on a stable chair, tapping heels to the 4/4 bass pulse. · For children: Play 'Picó Freeze': children dance freely mimicking the Caballito trotting step, freezing completely in place whenever the DJ drops a 'placa' sound effect. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).
@@ -232,18 +222,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Execute the classic named champeta patterns..
+NARRATION: You can now: the building the dance of Champeta.
 NARRATION: Key pioneers include Viviano Torres, who formed Anne Swing in the late 1980s, achieving international chart presence.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Handle the acceleration of tempo and rapid placas. · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Champeta · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Handle the acceleration of tempo and rapid placas..
-NARRATION: Level: Level 3: Surviving El Espeluque. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Champeta.
+NARRATION: Level: advanced. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -266,7 +256,6 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Cama: Close-partnered low-center-of-gravity syncopated rocking step
 NARRATION: Step 2: Espeluque acceleration: Fast rapid-fire footwork and shaking movements responding to repetitive percussive bursts
-NARRATION: Drill: Reaction drill: immediate freeze or burst on simulated placa interruptions.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -275,7 +264,6 @@ COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Caracol: A spiraling or winding movement through the waist and hips.
 NARRATION: Sacerdote: A distinct traditional movement figure named among classic champeta steps.
-NARRATION: Drill: Rapid-fire low foot switches matching high-tempo conga loops.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -285,7 +273,6 @@ COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Full social flow combining basic steps with spontaneous espeluque frenzy.
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -293,9 +280,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Do not stiffen the knees or disengage the core; champeta requires a grounded, relaxed pelvic release.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform hip rocks and upper body sways seated upright on a stable chair, tapping heels to the 4/4 bass pulse. · For children: Play 'Picó Freeze': children dance freely mimicking the Caballito trotting step, freezing completely in place whenever the DJ drops a 'placa' sound effect.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform hip rocks and upper body sways seated upright on a stable chair, tapping heels to the 4/4 bass pulse. · For children: Play 'Picó Freeze': children dance freely mimicking the Caballito trotting step, freezing completely in place whenever the DJ drops a 'placa' sound effect. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).
@@ -305,7 +290,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Handle the acceleration of tempo and rapid placas..
+NARRATION: You can now: the dancing it fully of Champeta.
 NARRATION: Champeta descends genealogically from traditional Afro-Colombian music including chalupa, bullerengue, mapalé, and zambapalo, alongside Congolese soukous, West African highlife and jùjú, South African mbaqanga, and Antillean compás, zouk, and ragga.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

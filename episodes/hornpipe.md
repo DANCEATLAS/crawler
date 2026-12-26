@@ -89,11 +89,11 @@ NARRATION: Sources: 7 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the calm upper body posture. · 13 min
+## Chapter 1 · First steps — the first steps of Hornpipe · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the calm upper body posture..
-NARRATION: Level: Beginner. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Hornpipe.
+NARRATION: Level: beginner. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -116,7 +116,6 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NARRATION: Step 1: Maintain a calm, upright torso with arms folded across the chest.
 NARRATION: Step 2: Execute rapid, percussive footwork using hard shoes.
 NARRATION: Footwork from the sources: Rapid, percussive steps using hard shoes to emphasize the beat.
-NARRATION: Drill: Standing still with folded arms.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -124,7 +123,6 @@ COUNTS: 8-2-3 / 1-2-3-4 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Syncopate the rhythm to match the 4/4 or 3/2 time signature.
-NARRATION: Drill: Simple rhythmic tapping.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 8-2-3 / 1-2-3-4 · repetitions: 3
@@ -142,9 +140,7 @@ NARRATION: Excessive upper body movement.
 NARRATION: Teachers of this dance warn against: walking the drop heel too pedestrian-like instead of digging the toe and heel hard into the floor
 NARRATION: Teachers of this dance warn against: letting the body run off without keeping it over the rhythm
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the footwork while seated, focusing on rhythmic tapping. · For children: A rhythmic tapping game mimicking the sailor's hornpipe.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the footwork while seated, focusing on rhythmic tapping. · For children: A rhythmic tapping game mimicking the sailor's hornpipe. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 8-2-3 / 1-2-3-4.
@@ -154,7 +150,7 @@ ON SCREEN: Track: lesson_full at 113 bpm
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the calm upper body posture..
+NARRATION: You can now: the first steps of Hornpipe.
 NARRATION: The dance served as a social pastime, a theatrical performance, and a practical exercise for sailors.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
@@ -213,9 +209,7 @@ NARRATION: Excessive upper body movement.
 NARRATION: Teachers of this dance warn against: walking the drop heel too pedestrian-like instead of digging the toe and heel hard into the floor
 NARRATION: Teachers of this dance warn against: letting the body run off without keeping it over the rhythm
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the footwork while seated, focusing on rhythmic tapping. · For children: A rhythmic tapping game mimicking the sailor's hornpipe.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the footwork while seated, focusing on rhythmic tapping. · For children: A rhythmic tapping game mimicking the sailor's hornpipe. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 8-2-3 / 1-2-3-4.
@@ -283,9 +277,7 @@ NARRATION: Excessive upper body movement.
 NARRATION: Teachers of this dance warn against: walking the drop heel too pedestrian-like instead of digging the toe and heel hard into the floor
 NARRATION: Teachers of this dance warn against: letting the body run off without keeping it over the rhythm
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the footwork while seated, focusing on rhythmic tapping. · For children: A rhythmic tapping game mimicking the sailor's hornpipe.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the footwork while seated, focusing on rhythmic tapping. · For children: A rhythmic tapping game mimicking the sailor's hornpipe. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 8-2-3 / 1-2-3-4.

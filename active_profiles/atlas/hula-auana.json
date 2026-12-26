@@ -1,45 +1,7 @@
 {
   "candidate_material": {
-    "adaptations": {
-      "children": {
-        "avoid": [
-          "Complex footwork"
-        ],
-        "counts": "Simplified 4-count steps.",
-        "duration_minutes": "15",
-        "game_version": "Focus on hand gestures representing animals and nature."
-      },
-      "derived": true,
-      "seniors": {
-        "avoid": [
-          "Jumps",
-          "Deep knee bends"
-        ],
-        "counts": "Simplified counts.",
-        "seated_version": "Perform the dance using the noho (seated) style.",
-        "standing_version": "Supportive standing with reduced range of motion.",
-        "tempo_and_range": "Reduced tempo."
-      }
-    },
-    "interaction_profile": {
-      "feedback_rules": [],
-      "learning_units": [],
-      "prerequisites": [],
-      "social_formats": []
-    },
-    "movement_profile": {
-      "arms_and_hands": "Fluid gestures representing nature (swaying trees, ocean waves) and emotions (yearning, fondness).",
-      "difficulty": "beginner",
-      "footwork": "Uses a library of steps including kāholo, kaʻo, kāwelu, hela, ʻuwehe, and ʻami.",
-      "formation_and_space": "not described in sources",
-      "hips_and_torso": "not described in sources",
-      "levels_and_jumps": "Standing and sitting levels.",
-      "partnering": "not described in sources",
-      "posture": "Standing (luna) or sitting (noho).",
-      "signature_moves": [],
-      "tempo_feel": "not described in sources",
-      "what_to_avoid": "not described in sources"
-    },
+    "interaction_profile": {},
+    "movement_profile": {},
     "music_profile": {
       "instruments": [
         "Guitar",
@@ -60,22 +22,10 @@
       "tempo_bpm": "not described in sources",
       "vocal_style": "Lead voice in a major scale with occasional harmony."
     },
-    "teaching": {
-      "basic_steps": [
-        "Kāholo",
-        "Kaʻo",
-        "Kāwelu",
-        "Hela",
-        "ʻUwehe",
-        "ʻAmi"
-      ],
-      "formation": "Standing (luna) or sitting (noho).",
-      "level_notes": "Requires mastery of hand gestures and basic footwork.",
-      "rhythm": "not described in sources"
-    }
+    "teaching": {}
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "a14d02a15b1c65b1b6fb5e596e8094b2399b79c6fef4b66e4f1f2e8fe912ebcf",
+  "fingerprint": "1e6e2a9843397cce864df1c6e02c8ea5aa3b856bc7e6c9096989623563b16215",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -100,7 +50,10 @@
     "rights": [
       "Two musically reviewed choices with composition AND recording rights for intended uses"
     ],
-    "video": []
+    "video": [
+      "Timestamped movement and teaching evidence with observation limits",
+      "Compare independent teachers/variants; preserve unique methods"
+    ]
   },
   "id": "atlas:hula-auana",
   "kind": "atlas",
@@ -140,21 +93,5 @@
     "https://de.wikipedia.org/wiki/Hula_(Tanz)"
   ],
   "state": "teaching_withheld",
-  "video_evidence": [
-    {
-      "file": "pedagogy/videos/MA91i8kZDQ4.json",
-      "status": "candidate_unreviewed",
-      "url": "https://www.youtube.com/watch?v=MA91i8kZDQ4"
-    },
-    {
-      "file": "pedagogy/videos/TBG7m5utCPo.json",
-      "status": "candidate_unreviewed",
-      "url": "https://www.youtube.com/watch?v=TBG7m5utCPo"
-    },
-    {
-      "file": "pedagogy/videos/jXZN41z3dgM.json",
-      "status": "candidate_unreviewed",
-      "url": "https://www.youtube.com/watch?v=jXZN41z3dgM"
-    }
-  ]
+  "video_evidence": []
 }

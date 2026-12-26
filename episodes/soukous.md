@@ -2,7 +2,7 @@
 
 *Status: draft · built 2026-12-26 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): a verified recording to listen to
+**Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)
@@ -47,12 +47,13 @@ MUSIC: diegetic (the video's own sound), underscore under narration
 NARRATION: The music utilizes a 4/4 time signature (often described as 128 in some contexts) and major chords in arpeggiated forms.
 NARRATION: Key instruments include multiple electric guitars (lead, rhythm, and bass), congas, and often a Western-style drum kit.
 NARRATION: Listen for the Electric lead guitar, Electric rhythm guitar, Electric bass guitar, Congas.
-NARRATION: The pulse is 4/4 at about 120 beats a minute.
+NARRATION: The pulse is 4/4.
 NARRATION: A high-pitched, clean electric guitar sound characterized by rapid arpeggios and 'circular runs' over a driving, syncopated bassline and steady percussion.
 ON SCREEN: Instrument names on screen as each is mentioned
 ON SCREEN: Listen later: Marie-Louise — Wendo Kolosoy; Afrika Mokili Mobimba — African Fiesta; Éluzam — Zaïko Langa Langa
 ON SCREEN: Waveform or rhythm-pattern graphic: 16th-note bass cadence with eighth-note doubling in the lead guitar.
 MUSIC: the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original
+NEEDS: tempo
 
 ### 6. The costume and the setting (60 s) · `costume`
 NARRATION: Soukous is deeply tied to the 'Sapeur' movement (La Sape), where elegance and high fashion are paramount.
@@ -93,10 +94,10 @@ NARRATION: Sources: 7 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the basic weight shift · 13 min
+## Chapter 1 · First steps — the first steps of soukous · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the basic weight shift.
+NARRATION: Chapter 1 — First steps. Today: the first steps of soukous.
 NARRATION: Level: beginner. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
@@ -113,14 +114,14 @@ NARRATION: Count: 1-2-3-4-5-6-7-8. The meter is 4/4.
 NARRATION: Rhythm pattern: 16th-note bass cadence with eighth-note doubling in the lead guitar..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 84 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Weight shift: Alternating weight between the left and right legs with a slight knee bend.
 NARRATION: Step 2: Hip isolation: Rotating or 'shaking' the hips in a circular or lateral motion while the upper body remains relatively stable.
 NARRATION: Footwork from the sources: Shifting body weight between the legs in a rhythmic cadence, often doubling the speed during the sebene.
-NARRATION: Drill: Step-touch in 4/4 time with soft knees
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -129,7 +130,6 @@ COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: The Sebene transition: Increasing the speed of hip movements and footwork as the music shifts from the vocal section to the instrumental bridge.
 NARRATION: Step 4: Jerky motions: Incorporating sudden 'shocks' or 'jolts' (secousse) into the torso or shoulders in time with the guitar accents.
-NARRATION: Drill: Isolating the hips while keeping the feet planted
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
@@ -138,7 +138,6 @@ COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Matching the 1-2-3-4 beat of the bass drum
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -148,29 +147,27 @@ NARRATION: Avoid stiffness in the waist and hips; the movement must flow from th
 NARRATION: Teachers of this dance warn against: upper body moving instead of staying still
 NARRATION: Teachers of this dance warn against: not jiggling the butt/hips correctly
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform hip sways and shoulder 'jolts' while seated, focusing on the rhythmic weight shift in the torso. · For children: A 'follow the leader' game where children mimic the 'atalaku' animator's shouts and movements.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform hip sways and shoulder 'jolts' while seated, focusing on the rhythmic weight shift in the torso. · For children: A 'follow the leader' game where children mimic the 'atalaku' animator's shouts and movements. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4-5-6-7-8.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 120 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the basic weight shift.
+NARRATION: You can now: the first steps of soukous.
 NARRATION: Originally a social dance for urban nightlife, soukous became a symbol of national identity in Zaire during the 'Authenticité' campaign.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Introduce the 'Secousse' (Shake) · 13 min
+## Chapter 2 · Building the dance — the building the dance of soukous · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Introduce the 'Secousse' (Shake).
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of soukous.
 NARRATION: Level: intermediate. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
@@ -187,13 +184,13 @@ NARRATION: Count: 1-2-3-4-5-6-7-8. The meter is 4/4.
 NARRATION: Rhythm pattern: 16th-note bass cadence with eighth-note doubling in the lead guitar..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 84 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Weight shift: Alternating weight between the left and right legs with a slight knee bend.
 NARRATION: Step 2: Hip isolation: Rotating or 'shaking' the hips in a circular or lateral motion while the upper body remains relatively stable.
-NARRATION: Drill: Rapid lateral hip shaking to the 16th-note bass cadence
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -204,7 +201,6 @@ NARRATION: Step 3: The Sebene transition: Increasing the speed of hip movements 
 NARRATION: Step 4: Jerky motions: Incorporating sudden 'shocks' or 'jolts' (secousse) into the torso or shoulders in time with the guitar accents.
 NARRATION: Secousse: A sudden jerky or shaking movement of the body.
 NARRATION: Cavacha: A fast-paced dance rhythm involving rapid footwork and hip motion synchronized with snare drums.
-NARRATION: Drill: Adding shoulder 'jolts' on the offbeats
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -214,7 +210,6 @@ COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Transitioning from slow to fast tempo as the 'sebene' starts
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -224,29 +219,27 @@ NARRATION: Avoid stiffness in the waist and hips; the movement must flow from th
 NARRATION: Teachers of this dance warn against: upper body moving instead of staying still
 NARRATION: Teachers of this dance warn against: not jiggling the butt/hips correctly
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform hip sways and shoulder 'jolts' while seated, focusing on the rhythmic weight shift in the torso. · For children: A 'follow the leader' game where children mimic the 'atalaku' animator's shouts and movements.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform hip sways and shoulder 'jolts' while seated, focusing on the rhythmic weight shift in the torso. · For children: A 'follow the leader' game where children mimic the 'atalaku' animator's shouts and movements. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4-5-6-7-8.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Individual freestyle in social settings; dancers often face the band or move in loose circles.
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 120 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Introduce the 'Secousse' (Shake).
+NARRATION: You can now: the building the dance of soukous.
 NARRATION: Key pioneers include Franco Luambo (TP OK Jazz), Grand Kalle (African Jazz), and Docteur Nico.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Sebene Freestyle · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of soukous · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Sebene Freestyle.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of soukous.
 NARRATION: Level: advanced. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
@@ -263,13 +256,13 @@ NARRATION: Count: 1-2-3-4-5-6-7-8. The meter is 4/4.
 NARRATION: Rhythm pattern: 16th-note bass cadence with eighth-note doubling in the lead guitar..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 84 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: The Sebene transition: Increasing the speed of hip movements and footwork as the music shifts from the vocal section to the instrumental bridge.
 NARRATION: Step 2: Jerky motions: Incorporating sudden 'shocks' or 'jolts' (secousse) into the torso or shoulders in time with the guitar accents.
-NARRATION: Drill: Coordinating rapid footwork with intricate guitar arpeggios
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -278,7 +271,6 @@ COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Secousse: A sudden jerky or shaking movement of the body.
 NARRATION: Cavacha: A fast-paced dance rhythm involving rapid footwork and hip motion synchronized with snare drums.
-NARRATION: Drill: Incorporating 'atalaku' rhythmic shouts into movement timing
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -288,7 +280,6 @@ COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Maintaining high-energy hip motion for extended sequences
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -298,19 +289,17 @@ NARRATION: Avoid stiffness in the waist and hips; the movement must flow from th
 NARRATION: Teachers of this dance warn against: upper body moving instead of staying still
 NARRATION: Teachers of this dance warn against: not jiggling the butt/hips correctly
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform hip sways and shoulder 'jolts' while seated, focusing on the rhythmic weight shift in the torso. · For children: A 'follow the leader' game where children mimic the 'atalaku' animator's shouts and movements.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform hip sways and shoulder 'jolts' while seated, focusing on the rhythmic weight shift in the torso. · For children: A 'follow the leader' game where children mimic the 'atalaku' animator's shouts and movements. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4-5-6-7-8.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Individual freestyle in social settings; dancers often face the band or move in loose circles.
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 120 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Sebene Freestyle.
+NARRATION: You can now: the dancing it fully of soukous.
 NARRATION: Soukous is a direct descendant of Congolese Rumba and Maringa.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts
@@ -319,9 +308,9 @@ MUSIC: theme (10 s)
 
 ## Music brief (original, copyright-free)
 
-Original instrumental composition in the musical world of soukous (Democratic Republic of the Congo). Meter 4/4. Tempo about 120 bpm. Rhythm pattern: 16th-note bass cadence with eighth-note doubling in the lead guitar.. Instruments: Electric lead guitar, Electric rhythm guitar, Electric bass guitar, Congas, Snare drum, Hi-hat, Brass/woodwinds. Vocal style: Harmonized call-and-response, often in Lingala, with rhythmic shouting from animators (atalaku).. Form: Two-part structure: a slower vocal rumba section followed by a long, fast instrumental sebene.. Mood: energetic, festive, hypnotic, vital, celebratory. It should sound like this: A high-pitched, clean electric guitar sound characterized by rapid arpeggios and 'circular runs' over a driving, syncopated bassline and steady percussion. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
+Original instrumental composition in the musical world of soukous (Democratic Republic of the Congo). Meter 4/4. Rhythm pattern: 16th-note bass cadence with eighth-note doubling in the lead guitar.. Instruments: Electric lead guitar, Electric rhythm guitar, Electric bass guitar, Congas, Snare drum, Hi-hat, Brass/woodwinds. Vocal style: Harmonized call-and-response, often in Lingala, with rhythmic shouting from animators (atalaku).. Form: Two-part structure: a slower vocal rumba section followed by a long, fast instrumental sebene.. Mood: energetic, festive, hypnotic, vital, celebratory. It should sound like this: A high-pitched, clean electric guitar sound characterized by rapid arpeggios and 'circular runs' over a driving, syncopated bassline and steady percussion. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
 
-Tracks: theme (cold open and closing, 30 s); underscore (narration bed, low dynamics, 180 s); lesson_slow (chapters: step practice, 240 s, 84 bpm); lesson_full (chapters: dance it to the music, 240 s, 120 bpm)
+Tracks: theme (cold open and closing, 30 s); underscore (narration bed, low dynamics, 180 s); lesson_slow (chapters: step practice, 240 s); lesson_full (chapters: dance it to the music, 240 s)
 
 Listen before composing (never copy): Marie-Louise — Wendo Kolosoy; Afrika Mokili Mobimba — African Fiesta; Éluzam — Zaïko Langa Langa
 

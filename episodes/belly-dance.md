@@ -92,11 +92,11 @@ NARRATION: Sources: 6 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Mastering Isolations · 13 min
+## Chapter 1 · First steps — the first steps of Belly dance · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Mastering Isolations.
-NARRATION: Level: Beginner. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Belly dance.
+NARRATION: Level: beginner. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -120,7 +120,6 @@ NEEDS: tempo
 NARRATION: Step 1: Hip Drop: Lift one hip and release it sharply downward using the oblique muscles
 NARRATION: Step 2: Figure Eight: Trace a horizontal or vertical infinity loop with the hips
 NARRATION: Footwork from the sources: Flat-footed for grounding or on the balls of the feet (relevé) for traveling; small, controlled steps
-NARRATION: Drill: The Hip Hit: Isolating the hip without moving the upper body
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -129,7 +128,6 @@ COUNTS: 4-3-2-1 / slow counting · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Shimmy: Rapidly alternate knee movements to create a vibration in the hips
 NARRATION: Step 4: Chest Lift: Isolate and lift the ribcage without moving the shoulders
-NARRATION: Drill: Chest Slides: Moving the ribcage side-to-side
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 4-3-2-1 / slow counting · repetitions: 3
@@ -138,7 +136,6 @@ COUNTS: 4-3-2-1 / slow counting · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: The Basic Shimmy: Knee-driven vibration
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -149,9 +146,7 @@ NARRATION: Teachers of this dance warn against: bending forward instead of keepi
 NARRATION: Teachers of this dance warn against: arching pelvis too far under or back
 NARRATION: Teachers of this dance warn against: slanted side-to-side movement instead of pulling
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Focus on upper body isolations: chest slides, shoulder rolls, and snake arms while seated. · For children: Follow-the-leader focusing on 'animal' movements (snake arms, camel walk).
 MUSIC: silence
-OPTIONS: Seated or supported option: Focus on upper body isolations: chest slides, shoulder rolls, and snake arms while seated. · For children: Follow-the-leader focusing on 'animal' movements (snake arms, camel walk). (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 4-3-2-1 / slow counting.
@@ -161,18 +156,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Mastering Isolations.
+NARRATION: You can now: the first steps of Belly dance.
 NARRATION: Raqs Baladi is a social dance for celebrations like weddings.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Fluidity and Transitions · 13 min
+## Chapter 2 · Building the dance — the building the dance of Belly dance · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Fluidity and Transitions.
-NARRATION: Level: Intermediate. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Belly dance.
+NARRATION: Level: intermediate. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -194,7 +189,6 @@ NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Snake Arms: Sinuous, undulating arm movements starting from the shoulder
-NARRATION: Drill: Vertical Figure 8s
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -203,7 +197,6 @@ COUNTS: 4-3-2-1 / slow counting · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Shimmy: Small, fast, continuous vibrations of the hips or ribcage
 NARRATION: Figure of 8: Sinuous horizontal or vertical infinity loops with the hips
-NARRATION: Drill: Snake Arms coordination
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -213,7 +206,6 @@ COUNTS: 4-3-2-1 / slow counting · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Layering a shimmy on a walk
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -224,9 +216,7 @@ NARRATION: Teachers of this dance warn against: bending forward instead of keepi
 NARRATION: Teachers of this dance warn against: arching pelvis too far under or back
 NARRATION: Teachers of this dance warn against: slanted side-to-side movement instead of pulling
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Focus on upper body isolations: chest slides, shoulder rolls, and snake arms while seated. · For children: Follow-the-leader focusing on 'animal' movements (snake arms, camel walk).
 MUSIC: silence
-OPTIONS: Seated or supported option: Focus on upper body isolations: chest slides, shoulder rolls, and snake arms while seated. · For children: Follow-the-leader focusing on 'animal' movements (snake arms, camel walk). (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 4-3-2-1 / slow counting.
@@ -236,7 +226,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Fluidity and Transitions.
+NARRATION: You can now: the building the dance of Belly dance.
 NARRATION: Badia Masabni (club owner), Samia Gamal, Taheyya Kariokka, and Hekmet Fahmy (cinema stars).
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
@@ -297,9 +287,7 @@ NARRATION: Teachers of this dance warn against: bending forward instead of keepi
 NARRATION: Teachers of this dance warn against: arching pelvis too far under or back
 NARRATION: Teachers of this dance warn against: slanted side-to-side movement instead of pulling
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Focus on upper body isolations: chest slides, shoulder rolls, and snake arms while seated. · For children: Follow-the-leader focusing on 'animal' movements (snake arms, camel walk).
 MUSIC: silence
-OPTIONS: Seated or supported option: Focus on upper body isolations: chest slides, shoulder rolls, and snake arms while seated. · For children: Follow-the-leader focusing on 'animal' movements (snake arms, camel walk). (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 4-3-2-1 / slow counting.

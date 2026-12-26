@@ -90,11 +90,11 @@ NARRATION: Sources: 4 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Understanding the five positions · 13 min
+## Chapter 1 · First steps — the first steps of Classical Ballet · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Understanding the five positions.
-NARRATION: Level: Beginner. Difficulty of the dance overall: advanced.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Classical Ballet.
+NARRATION: Level: beginner. Difficulty of the dance overall: advanced.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -117,7 +117,6 @@ NEEDS: tempo, meter
 NARRATION: Step 1: First position of the feet
 NARRATION: Step 2: Second position of the feet
 NARRATION: Footwork from the sources: Based on five fundamental positions of the feet, performed with turnout.
-NARRATION: Drill: First position alignment
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -126,7 +125,6 @@ COUNTS: the teacher does not use a specific counting scheme, but rat · repetiti
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Third position of the feet
 NARRATION: Step 4: Fourth position of the feet
-NARRATION: Drill: Second position stance
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: the teacher does not use a specific counting scheme, but rat · repetitions: 3
@@ -135,7 +133,6 @@ COUNTS: the teacher does not use a specific counting scheme, but rat · repetiti
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Introduction to turnout
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -144,9 +141,7 @@ MUSIC: lesson_slow then lesson_full
 NARRATION: Premature pointe work before feet are fully developed (typically before age 12).
 NARRATION: Teachers of this dance warn against: the teacher mentions keeping the knuckles of the toes grounded on the floor
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Barre exercises performed while seated to maintain alignment and turnout. · For children: Games focusing on identifying the five positions and basic arm movements.
 MUSIC: silence
-OPTIONS: Seated or supported option: Barre exercises performed while seated to maintain alignment and turnout. · For children: Games focusing on identifying the five positions and basic arm movements. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: the teacher does not use a specific counting scheme, but rat.
@@ -156,18 +151,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Understanding the five positions.
+NARRATION: You can now: the first steps of Classical Ballet.
 NARRATION: Ballet is a theatrical art form performed for audiences.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Core stability and spotting · 13 min
+## Chapter 2 · Building the dance — the building the dance of Classical Ballet · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Core stability and spotting.
-NARRATION: Level: Intermediate. Difficulty of the dance overall: advanced.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Classical Ballet.
+NARRATION: Level: intermediate. Difficulty of the dance overall: advanced.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -188,7 +183,6 @@ NEEDS: tempo, meter
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Fifth position of the feet
-NARRATION: Drill: Spotting technique for turns
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -197,7 +191,6 @@ COUNTS: the teacher does not use a specific counting scheme, but rat · repetiti
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Pointe work: Supporting body weight on the tips of fully extended feet in pointe shoes.
 NARRATION: Turnout: Outward rotation of the legs and feet from the hip.
-NARRATION: Drill: Core engagement exercises
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -207,7 +200,6 @@ COUNTS: the teacher does not use a specific counting scheme, but rat · repetiti
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Basic port de bras
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -216,9 +208,7 @@ MUSIC: lesson_slow then lesson_full
 NARRATION: Premature pointe work before feet are fully developed (typically before age 12).
 NARRATION: Teachers of this dance warn against: the teacher mentions keeping the knuckles of the toes grounded on the floor
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Barre exercises performed while seated to maintain alignment and turnout. · For children: Games focusing on identifying the five positions and basic arm movements.
 MUSIC: silence
-OPTIONS: Seated or supported option: Barre exercises performed while seated to maintain alignment and turnout. · For children: Games focusing on identifying the five positions and basic arm movements. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: the teacher does not use a specific counting scheme, but rat.
@@ -228,18 +218,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Core stability and spotting.
+NARRATION: You can now: the building the dance of Classical Ballet.
 NARRATION: Marius Petipa, Anna Pavlova, Margot Fonteyn, Rudolf Nureyev, Enrico Cecchetti, Agrippina Vaganova, Nikolai Legat, August Bournonville.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Pointe work and partnering · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Classical Ballet · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Pointe work and partnering.
-NARRATION: Level: Advanced. Difficulty of the dance overall: advanced.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Classical Ballet.
+NARRATION: Level: advanced. Difficulty of the dance overall: advanced.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -261,7 +251,6 @@ NEEDS: tempo, meter
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Fourth position of the feet
 NARRATION: Step 2: Fifth position of the feet
-NARRATION: Drill: Pointe shoe preparation
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -270,7 +259,6 @@ COUNTS: the teacher does not use a specific counting scheme, but rat · repetiti
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Pointe work: Supporting body weight on the tips of fully extended feet in pointe shoes.
 NARRATION: Turnout: Outward rotation of the legs and feet from the hip.
-NARRATION: Drill: Advanced jumps
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -280,7 +268,6 @@ COUNTS: the teacher does not use a specific counting scheme, but rat · repetiti
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Partnered lifts
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -289,9 +276,7 @@ MUSIC: lesson_slow then lesson_full
 NARRATION: Premature pointe work before feet are fully developed (typically before age 12).
 NARRATION: Teachers of this dance warn against: the teacher mentions keeping the knuckles of the toes grounded on the floor
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Barre exercises performed while seated to maintain alignment and turnout. · For children: Games focusing on identifying the five positions and basic arm movements.
 MUSIC: silence
-OPTIONS: Seated or supported option: Barre exercises performed while seated to maintain alignment and turnout. · For children: Games focusing on identifying the five positions and basic arm movements. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: the teacher does not use a specific counting scheme, but rat.
@@ -301,7 +286,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Pointe work and partnering.
+NARRATION: You can now: the dancing it fully of Classical Ballet.
 NARRATION: Evolved from Renaissance court dances, through the Romantic era, into the classical era defined by Petipa.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

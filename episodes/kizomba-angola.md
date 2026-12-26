@@ -92,11 +92,11 @@ NARRATION: Sources: 6 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the basic 2-step and 3-step · 13 min
+## Chapter 1 · First steps — the first steps of Kizomba · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the basic 2-step and 3-step.
-NARRATION: Level: 1. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Kizomba.
+NARRATION: Level: beginner. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -119,7 +119,6 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NARRATION: Step 1: Básico 1: Side-to-side step with a mark (marqua) on the 4th beat
 NARRATION: Step 2: Básico 2: Forward and backward walking steps in a closed frame
 NARRATION: Footwork from the sources: Grounded steps with frequent 'marks' (joining feet without weight transfer) on counts 4 or 8
-NARRATION: Drill: Side-to-side weight transfer with a mark
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -128,7 +127,6 @@ COUNTS: and-1-and-2 / 5-6-7-8 · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Básico 3: Three-step sequence with a weight change and mark
 NARRATION: Step 4: Saida Homem: Leader steps out of the line of dance to the left
-NARRATION: Drill: Walking in time with the heavy bass beat
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: and-1-and-2 / 5-6-7-8 · repetitions: 3
@@ -137,7 +135,6 @@ COUNTS: and-1-and-2 / 5-6-7-8 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Maintaining the closed frame without tension
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -147,9 +144,7 @@ NARRATION: Avoid rigidity in the upper body and excessive distance between partn
 NARRATION: Teachers of this dance warn against: sliding feet on the ground instead of lifting them slightly
 NARRATION: Teachers of this dance warn against: tilting the upper body while walking
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Focus on upper body swaying and rhythmic hand-clapping to the 4/4 beat. · For children: A 'follow the leader' game focusing on walking in sync with a partner.
 MUSIC: silence
-OPTIONS: Seated or supported option: Focus on upper body swaying and rhythmic hand-clapping to the 4/4 beat. · For children: A 'follow the leader' game focusing on walking in sync with a partner. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: and-1-and-2 / 5-6-7-8.
@@ -159,18 +154,18 @@ ON SCREEN: Track: lesson_full at 95 bpm
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the basic 2-step and 3-step.
+NARRATION: You can now: the first steps of Kizomba.
 NARRATION: The name 'Kizomba' comes from the Kimbundu word for 'party' or 'celebration.' It represents a space of social gathering and community resilience.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Introduce the Saidas · 13 min
+## Chapter 2 · Building the dance — the building the dance of Kizomba · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Introduce the Saidas.
-NARRATION: Level: 2. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Kizomba.
+NARRATION: Level: intermediate. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -191,7 +186,6 @@ MUSIC: lesson_slow (clicks only until the step lands)
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Saida Mulher: Leader guides the follower to step out of the line of dance
-NARRATION: Drill: Leading the follower to the side (Saida Mulher)
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -200,7 +194,6 @@ COUNTS: and-1-and-2 / 5-6-7-8 · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Ginga: Fluid, figure-eight hip movement used by followers to express femininity
 NARRATION: Banga: Stylized masculine posture and rhythmic hip emphasis used by leaders
-NARRATION: Drill: Stepping out of the line (Saida Homem)
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -210,7 +203,6 @@ COUNTS: and-1-and-2 / 5-6-7-8 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Coordinating hip movement with the walk
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -220,9 +212,7 @@ NARRATION: Avoid rigidity in the upper body and excessive distance between partn
 NARRATION: Teachers of this dance warn against: sliding feet on the ground instead of lifting them slightly
 NARRATION: Teachers of this dance warn against: tilting the upper body while walking
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Focus on upper body swaying and rhythmic hand-clapping to the 4/4 beat. · For children: A 'follow the leader' game focusing on walking in sync with a partner.
 MUSIC: silence
-OPTIONS: Seated or supported option: Focus on upper body swaying and rhythmic hand-clapping to the 4/4 beat. · For children: A 'follow the leader' game focusing on walking in sync with a partner. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: and-1-and-2 / 5-6-7-8.
@@ -232,18 +222,18 @@ ON SCREEN: Track: lesson_full at 95 bpm
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Introduce the Saidas.
+NARRATION: You can now: the building the dance of Kizomba.
 NARRATION: Eduardo Paím is widely recognized as the 'father of Kizomba' for his role in developing the musical sound.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Musicality and Ginga · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Kizomba · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Musicality and Ginga.
-NARRATION: Level: 3. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Kizomba.
+NARRATION: Level: advanced. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -265,7 +255,6 @@ MUSIC: lesson_slow (clicks only until the step lands)
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Saida Homem: Leader steps out of the line of dance to the left
 NARRATION: Step 2: Saida Mulher: Leader guides the follower to step out of the line of dance
-NARRATION: Drill: Adding Ginga/Banga styling to basic steps
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -273,7 +262,6 @@ COUNTS: and-1-and-2 / 5-6-7-8 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Virgula: A series of quarter turns with a syncopated mark in the middle
-NARRATION: Drill: Pausing and marking during musical bridges
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -283,7 +271,6 @@ COUNTS: and-1-and-2 / 5-6-7-8 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Executing the Virgula turn
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -293,9 +280,7 @@ NARRATION: Avoid rigidity in the upper body and excessive distance between partn
 NARRATION: Teachers of this dance warn against: sliding feet on the ground instead of lifting them slightly
 NARRATION: Teachers of this dance warn against: tilting the upper body while walking
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Focus on upper body swaying and rhythmic hand-clapping to the 4/4 beat. · For children: A 'follow the leader' game focusing on walking in sync with a partner.
 MUSIC: silence
-OPTIONS: Seated or supported option: Focus on upper body swaying and rhythmic hand-clapping to the 4/4 beat. · For children: A 'follow the leader' game focusing on walking in sync with a partner. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: and-1-and-2 / 5-6-7-8.
@@ -305,7 +290,7 @@ ON SCREEN: Track: lesson_full at 95 bpm
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Musicality and Ginga.
+NARRATION: You can now: the dancing it fully of Kizomba.
 NARRATION: Kizomba is a direct descendant of Semba.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

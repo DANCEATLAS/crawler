@@ -88,11 +88,11 @@ NARRATION: Sources: 8 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the basic ronde walking step. · 13 min
+## Chapter 1 · First steps — the first steps of Passepied · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the basic ronde walking step..
-NARRATION: Level: Beginner. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Passepied.
+NARRATION: Level: beginner. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -114,14 +114,12 @@ NEEDS: tempo
 NARRATION: Step 1: Walking or galloping steps moving to the left in a circle.
 NARRATION: Step 2: Stationary crossing step (pass-foot) performed in place.
 NARRATION: Footwork from the sources: Walking or galloping steps; crossing steps (pass-foot).
-NARRATION: Drill: Walking in a circle to a 3/8 beat.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: count the 3/8, 6/8, 3/4 (courtly); 2/4, 4/4 (folk) bar out loud, then in pairs of bars · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Drill: Maintaining consistent spacing in the ronde.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: count the 3/8, 6/8, 3/4 (courtly); 2/4, 4/4 (folk) bar out loud, then in pairs of bars · repetitions: 3
@@ -137,9 +135,7 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 ON SCREEN: Correction withheld until evidence is available
-ON SCREEN: Options card: Seated or supported option: Perform the arm movements and foot-tapping to the rhythm while seated. · For children: A circle game where children walk to the left and perform a 'cross-step' when the music changes.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the arm movements and foot-tapping to the rhythm while seated. · For children: A circle game where children walk to the left and perform a 'cross-step' when the music changes. (options are derived teaching suggestions, not facts from the sources)
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
@@ -150,18 +146,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the basic ronde walking step..
+NARRATION: You can now: the first steps of Passepied.
 NARRATION: Historically a courtly entertainment and a folk ronde.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Execute the crossing step. · 13 min
+## Chapter 2 · Building the dance — the building the dance of Passepied · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Execute the crossing step..
-NARRATION: Level: Intermediate. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Passepied.
+NARRATION: Level: intermediate. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -182,7 +178,6 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Walking or galloping steps moving to the left in a circle.
 NARRATION: Step 2: Stationary crossing step (pass-foot) performed in place.
-NARRATION: Drill: Practicing the cross-over foot movement in place.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -190,7 +185,6 @@ COUNTS: count the 3/8, 6/8, 3/4 (courtly); 2/4, 4/4 (folk) bar out loud, then in
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Pass-foot: A crossing step where one foot passes over the other.
-NARRATION: Drill: Transitioning between walking and the crossing step.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -206,9 +200,7 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 ON SCREEN: Correction withheld until evidence is available
-ON SCREEN: Options card: Seated or supported option: Perform the arm movements and foot-tapping to the rhythm while seated. · For children: A circle game where children walk to the left and perform a 'cross-step' when the music changes.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the arm movements and foot-tapping to the rhythm while seated. · For children: A circle game where children walk to the left and perform a 'cross-step' when the music changes. (options are derived teaching suggestions, not facts from the sources)
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
@@ -219,7 +211,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Execute the crossing step..
+NARRATION: You can now: the building the dance of Passepied.
 NARRATION: Jean-Baptiste Lully, Jean-Philippe Rameau, J.S. Bach, Léo Delibes, Claude Debussy, Igor Stravinsky.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
@@ -273,9 +265,7 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 ON SCREEN: Correction withheld until evidence is available
-ON SCREEN: Options card: Seated or supported option: Perform the arm movements and foot-tapping to the rhythm while seated. · For children: A circle game where children walk to the left and perform a 'cross-step' when the music changes.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the arm movements and foot-tapping to the rhythm while seated. · For children: A circle game where children walk to the left and perform a 'cross-step' when the music changes. (options are derived teaching suggestions, not facts from the sources)
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`

@@ -89,11 +89,11 @@ NARRATION: Sources: 6 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Learn basic box step (American) and basic quick-quick-slow (International) · 13 min
+## Chapter 1 · First steps — the first steps of Rhumba · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Learn basic box step (American) and basic quick-quick-slow (International).
-NARRATION: Level: Beginner. Difficulty of the dance overall: Beginner to advanced depending on figures.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Rhumba.
+NARRATION: Level: beginner. Difficulty of the dance overall: Beginner to advanced depending on figures.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -116,7 +116,6 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NARRATION: Step 1: American style box step: slow step forward on beat 1, quick step to side on beat 3, quick step to close on beat 4
 NARRATION: Step 2: International style basic: quick step on beat 2, quick step on beat 3, slow step on beat 4
 NARRATION: Footwork from the sources: American style: slow-quick-quick box step on beats 1, 3, 4; International style: quick-quick-slow on beats 2, 3, 4
-NARRATION: Drill: Step timing with counts slow-quick-quick and quick-quick-slow
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 2
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -125,7 +124,6 @@ COUNTS: 2-3-4-1 · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Maintain pronounced hip sway over standing leg
 NARRATION: Step 4: Keep steps compact without rise and fall
-NARRATION: Drill: Practice hip sway over standing leg
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 2-3-4-1 · repetitions: 3
@@ -134,7 +132,6 @@ COUNTS: 2-3-4-1 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Basic closed ballroom hold posture
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -145,9 +142,7 @@ NARRATION: Teachers of this dance warn against: taking the arm too far behind yo
 NARRATION: Teachers of this dance warn against: over-leading the underarm turn
 NARRATION: Teachers of this dance warn against: being too late with the underarm turn
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Basic slow-quick-quick steps adapted to seated foot taps and hip sways · For children: Simplified box step as a follow-the-leader game with hip sway imitation
 MUSIC: silence
-OPTIONS: Seated or supported option: Basic slow-quick-quick steps adapted to seated foot taps and hip sways · For children: Simplified box step as a follow-the-leader game with hip sway imitation (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 2-3-4-1.
@@ -157,18 +152,18 @@ ON SCREEN: Track: lesson_full at 96 bpm
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Learn basic box step (American) and basic quick-quick-slow (International).
+NARRATION: You can now: the first steps of Rhumba.
 NARRATION: Rhumba is danced socially and in international ballroom competitions worldwide.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Add turns and arm movements · 13 min
+## Chapter 2 · Building the dance — the building the dance of Rhumba · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Add turns and arm movements.
-NARRATION: Level: Intermediate. Difficulty of the dance overall: Beginner to advanced depending on figures.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Rhumba.
+NARRATION: Level: intermediate. Difficulty of the dance overall: Beginner to advanced depending on figures.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -189,7 +184,6 @@ MUSIC: lesson_slow (clicks only until the step lands)
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Use free arm movements
-NARRATION: Drill: Simple turns with timing
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 2
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -198,7 +192,6 @@ COUNTS: 2-3-4-1 · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Box Step: Basic American style step forming a box shape with slow-quick-quick timing
 NARRATION: Cuban Motion: Hip sway over standing leg characteristic of rhumba
-NARRATION: Drill: Expressive arm gestures
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -208,7 +201,6 @@ COUNTS: 2-3-4-1 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Partner lead and follow exercises
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -219,9 +211,7 @@ NARRATION: Teachers of this dance warn against: taking the arm too far behind yo
 NARRATION: Teachers of this dance warn against: over-leading the underarm turn
 NARRATION: Teachers of this dance warn against: being too late with the underarm turn
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Basic slow-quick-quick steps adapted to seated foot taps and hip sways · For children: Simplified box step as a follow-the-leader game with hip sway imitation
 MUSIC: silence
-OPTIONS: Seated or supported option: Basic slow-quick-quick steps adapted to seated foot taps and hip sways · For children: Simplified box step as a follow-the-leader game with hip sway imitation (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 2-3-4-1.
@@ -231,18 +221,18 @@ ON SCREEN: Track: lesson_full at 96 bpm
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Add turns and arm movements.
+NARRATION: You can now: the building the dance of Rhumba.
 NARRATION: Don Azpiazú, whose 1930 recording 'El manisero' launched the rhumba craze; Monsieur Pierre (Pierre Zurcher-Margolle), who codified the International style after studying Cuban dancers in 1947, 1951, and 1953; bandleaders Xavier Cugat, Jimmy Dorsey, Nathaniel Shilkret, Leo Reisman, and Enric Madriguera.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Perform complex competition figures · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Rhumba · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Perform complex competition figures.
-NARRATION: Level: Advanced. Difficulty of the dance overall: Beginner to advanced depending on figures.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Rhumba.
+NARRATION: Level: advanced. Difficulty of the dance overall: Beginner to advanced depending on figures.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -264,7 +254,6 @@ MUSIC: lesson_slow (clicks only until the step lands)
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Keep steps compact without rise and fall
 NARRATION: Step 2: Use free arm movements
-NARRATION: Drill: Multiple turns and spins
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 2
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -273,7 +262,6 @@ COUNTS: 2-3-4-1 · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Box Step: Basic American style step forming a box shape with slow-quick-quick timing
 NARRATION: Cuban Motion: Hip sway over standing leg characteristic of rhumba
-NARRATION: Drill: Precision in hip motion and foot placement
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -283,7 +271,6 @@ COUNTS: 2-3-4-1 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Styling and musical interpretation
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -294,9 +281,7 @@ NARRATION: Teachers of this dance warn against: taking the arm too far behind yo
 NARRATION: Teachers of this dance warn against: over-leading the underarm turn
 NARRATION: Teachers of this dance warn against: being too late with the underarm turn
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Basic slow-quick-quick steps adapted to seated foot taps and hip sways · For children: Simplified box step as a follow-the-leader game with hip sway imitation
 MUSIC: silence
-OPTIONS: Seated or supported option: Basic slow-quick-quick steps adapted to seated foot taps and hip sways · For children: Simplified box step as a follow-the-leader game with hip sway imitation (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 2-3-4-1.
@@ -306,7 +291,7 @@ ON SCREEN: Track: lesson_full at 96 bpm
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Perform complex competition figures.
+NARRATION: You can now: the dancing it fully of Rhumba.
 NARRATION: Rhumba derives from Afro-Cuban son cubano, conga, and rumba rhythms, adapted by American big bands in the 1930s.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

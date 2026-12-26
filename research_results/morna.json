@@ -233,23 +233,13 @@
     "The dance: learning the basic partner sway.",
     "The legacy of Cesária Évora and the international reach of the genre."
    ],
-   "lesson_ladder": [
-    {
-     "level": "Beginner",
-     "goal": "Master the basic partner sway.",
-     "drills": [
-      "Practice swaying to a 2/4 beat.",
-      "Maintain hand-hold connection with a partner.",
-      "Coordinate body weight shift with the music."
-     ]
-    }
-   ],
+   "lesson_ladder": [],
    "visual_motifs": [
     "Ocean waves",
     "Acoustic guitar strings",
     "Couples dancing in a ballroom setting"
    ],
-   "instructor_persona": "A Cape Verdean cultural historian or traditional dancer.",
+   "instructor_persona": "",
    "music_cue": "A traditional morna track featuring guitar and violin."
   },
   "connections": [
@@ -266,19 +256,7 @@
   ],
   "tradition_status": "living",
   "adaptations": {
-   "seniors": {
-    "seated_version": "not derivable yet",
-    "standing_version": "not derivable yet",
-    "tempo_and_range": "not derivable yet",
-    "counts": "not derivable yet",
-    "avoid": []
-   },
-   "children": {
-    "game_version": "not derivable yet",
-    "duration_minutes": "not derivable yet",
-    "counts": "not derivable yet",
-    "avoid": []
-   },
+   "withheld": "not written: nothing in the sources teaches it",
    "derived": true
   },
   "confidence": 1.0,
@@ -407,5 +385,13 @@
   "url": "https://ich.unesco.org/en/RL/01469"
  },
  "coords": null,
- "llm_calls": 40
+ "llm_calls": 40,
+ "tempo_check": {
+  "on": "2026-12-26",
+  "stands_in_the_sources": true,
+  "where": {
+   "in": "https://en.wikipedia.org/wiki/Morna_(music)",
+   "words": "des having a slower tempo than the Boa Vista morna (lento ± 60 bpm), it has typical Romanticism characteristics, such as t"
+  }
+ }
 }

@@ -90,11 +90,11 @@ NARRATION: Sources: 3 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the basic brushing movement. · 13 min
+## Chapter 1 · First steps — the first steps of Seann Triubhas · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the basic brushing movement..
-NARRATION: Level: Beginner. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Seann Triubhas.
+NARRATION: Level: beginner. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -115,7 +115,6 @@ NEEDS: meter
 NARRATION: Step 1: Brushing (first step)
 NARRATION: Step 2: Side travel
 NARRATION: Footwork from the sources: Brushing, shedding, highcuts, entrechats, and back-stepping.
-NARRATION: Drill: Slow weight transfers
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -123,7 +122,6 @@ MUSIC: lesson_slow
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Diagonal travel
 NARRATION: Step 4: Backward travel
-NARRATION: Drill: Simple brushing footwork
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 
@@ -131,16 +129,13 @@ MUSIC: lesson_slow
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Maintaining posture
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 ON SCREEN: Correction withheld until evidence is available
-ON SCREEN: Options card: Seated or supported option: Perform the brushing and leg movements while seated, focusing on ankle mobility. · For children: A 'Trousers Off' game where children mimic the brushing motion to music, freezing when the music stops.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the brushing and leg movements while seated, focusing on ankle mobility. · For children: A 'Trousers Off' game where children mimic the brushing motion to music, freezing when the music stops. (options are derived teaching suggestions, not facts from the sources)
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
@@ -151,18 +146,18 @@ ON SCREEN: Track: lesson_full at 99 bpm
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the basic brushing movement..
+NARRATION: You can now: the first steps of Seann Triubhas.
 NARRATION: The dance is a primary event in global Highland dance competitions and is a standard requirement for dance theory exams.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Execute the transition to quick time. · 13 min
+## Chapter 2 · Building the dance — the building the dance of Seann Triubhas · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Execute the transition to quick time..
-NARRATION: Level: Intermediate. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Seann Triubhas.
+NARRATION: Level: intermediate. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -181,7 +176,6 @@ NEEDS: meter
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Shedding with back-step
-NARRATION: Drill: Tempo acceleration practice
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -189,7 +183,6 @@ MUSIC: lesson_slow
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Brushing: The initial movement of the dance involving sweeping leg motions.
 NARRATION: Shedding: A technical movement involving the rapid movement of the feet.
-NARRATION: Drill: Highcut technique
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -198,16 +191,13 @@ MUSIC: lesson_slow
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Combining slow and quick steps
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 ON SCREEN: Correction withheld until evidence is available
-ON SCREEN: Options card: Seated or supported option: Perform the brushing and leg movements while seated, focusing on ankle mobility. · For children: A 'Trousers Off' game where children mimic the brushing motion to music, freezing when the music stops.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the brushing and leg movements while seated, focusing on ankle mobility. · For children: A 'Trousers Off' game where children mimic the brushing motion to music, freezing when the music stops. (options are derived teaching suggestions, not facts from the sources)
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
@@ -218,7 +208,7 @@ ON SCREEN: Track: lesson_full at 99 bpm
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Execute the transition to quick time..
+NARRATION: You can now: the building the dance of Seann Triubhas.
 NARRATION: D. G. MacLennan, Elizabeth Grant, Margaret Gillis, Frank Rhodes, G. Douglas Taylor, William Cameron, Joan & Tom Flett.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
@@ -270,9 +260,7 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 ON SCREEN: Correction withheld until evidence is available
-ON SCREEN: Options card: Seated or supported option: Perform the brushing and leg movements while seated, focusing on ankle mobility. · For children: A 'Trousers Off' game where children mimic the brushing motion to music, freezing when the music stops.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the brushing and leg movements while seated, focusing on ankle mobility. · For children: A 'Trousers Off' game where children mimic the brushing motion to music, freezing when the music stops. (options are derived teaching suggestions, not facts from the sources)
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`

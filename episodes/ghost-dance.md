@@ -2,7 +2,7 @@
 
 *Status: withheld-chapters · built 2026-12-26 · judge 9.55 · 7/7 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): a verified recording to listen to; the hero video's vision check
+**Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; the hero video's vision check
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** none: the teaching of this dance is withheld
@@ -45,12 +45,13 @@ MUSIC: diegetic (the video's own sound), underscore under narration
 NARRATION: The original Ghost Dance was accompanied only by vocal chants and songs, specifically excluding instruments like drums.
 NARRATION: The songs often described visions of returning buffalo and the coming of a new nation.
 NARRATION: Listen for the None (traditionally a cappella).
-NARRATION: The pulse is 2/4 or 4/4 at about 60 beats a minute.
+NARRATION: The pulse is 2/4 or 4/4.
 NARRATION: The sound is characterized by a cappella group chanting without percussion. The voices follow a steady, repetitive rhythm that mimics the side-shuffle of the feet, creating a hypnotic, droning effect.
 ON SCREEN: Instrument names on screen as each is mentioned
 ON SCREEN: Listen later: Ghost Dance Songs (1894 recordings) — Curated by James Mooney
 ON SCREEN: Waveform or rhythm-pattern graphic: Long-short vocal cadence
 MUSIC: the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original
+NEEDS: tempo
 
 ### 6. The costume and the setting (60 s) · `costume`
 NARRATION: Participants often underwent purification in sweat lodges before dancing.
@@ -88,9 +89,9 @@ MUSIC: theme (20 s)
 
 ## Music brief (original, copyright-free)
 
-Original instrumental composition in the musical world of Ghost Dance (United States). Meter 2/4 or 4/4. Tempo about 60 bpm. Rhythm pattern: Long-short vocal cadence. Instruments: None (traditionally a cappella). Vocal style: Monotonous chanting, repetitive incantations. Form: Repetitive strophic chants. Mood: solemn, trance-like, mournful, hopeful. It should sound like this: The sound is characterized by a cappella group chanting without percussion. The voices follow a steady, repetitive rhythm that mimics the side-shuffle of the feet, creating a hypnotic, droning effect. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
+Original instrumental composition in the musical world of Ghost Dance (United States). Meter 2/4 or 4/4. Rhythm pattern: Long-short vocal cadence. Instruments: None (traditionally a cappella). Vocal style: Monotonous chanting, repetitive incantations. Form: Repetitive strophic chants. Mood: solemn, trance-like, mournful, hopeful. It should sound like this: The sound is characterized by a cappella group chanting without percussion. The voices follow a steady, repetitive rhythm that mimics the side-shuffle of the feet, creating a hypnotic, droning effect. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
 
-Tracks: theme (cold open and closing, 30 s); underscore (narration bed, low dynamics, 180 s); lesson_slow (chapters: step practice, 240 s, 42 bpm); lesson_full (chapters: dance it to the music, 240 s, 60 bpm)
+Tracks: theme (cold open and closing, 30 s); underscore (narration bed, low dynamics, 180 s); lesson_slow (chapters: step practice, 240 s); lesson_full (chapters: dance it to the music, 240 s)
 
 Listen before composing (never copy): Ghost Dance Songs (1894 recordings) — Curated by James Mooney
 

@@ -92,11 +92,11 @@ NARRATION: Sources: 2 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master basic posture and ball-of-foot balance. · 13 min
+## Chapter 1 · First steps — the first steps of Irish Stepdance · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master basic posture and ball-of-foot balance..
-NARRATION: Level: Beginner. Difficulty of the dance overall: advanced.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Irish Stepdance.
+NARRATION: Level: beginner. Difficulty of the dance overall: advanced.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -119,7 +119,6 @@ NEEDS: tempo
 NARRATION: Step 1: Maintain rigid torso with arms at sides
 NARRATION: Step 2: Rise onto the balls of the feet
 NARRATION: Footwork from the sources: Performed on the balls of the feet with legs crossed and knees close together.
-NARRATION: Drill: Standing with rigid torso
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -128,7 +127,6 @@ COUNTS: the teacher does not use a formal counting scheme, instead u · repetiti
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Cross legs and keep knees close together
 NARRATION: Step 4: Execute rapid footwork sequences
-NARRATION: Drill: Rising to balls of feet
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: the teacher does not use a formal counting scheme, instead u · repetitions: 3
@@ -137,7 +135,6 @@ COUNTS: the teacher does not use a formal counting scheme, instead u · repetiti
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Maintaining crossed-leg position
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -145,9 +142,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Teachers of this dance warn against: the student struggles to keep his arms still while dancing
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Focus on foot tapping and arm positioning while seated. · For children: Rhythm-based footwork games focusing on timing.
 MUSIC: silence
-OPTIONS: Seated or supported option: Focus on foot tapping and arm positioning while seated. · For children: Rhythm-based footwork games focusing on timing. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: the teacher does not use a formal counting scheme, instead u.
@@ -157,18 +152,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master basic posture and ball-of-foot balance..
+NARRATION: You can now: the first steps of Irish Stepdance.
 NARRATION: The dance is performed at feiseanna (competitions) and in large-scale theatrical productions.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Learn basic footwork patterns. · 13 min
+## Chapter 2 · Building the dance — the building the dance of Irish Stepdance · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Learn basic footwork patterns..
-NARRATION: Level: Intermediate. Difficulty of the dance overall: advanced.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Irish Stepdance.
+NARRATION: Level: intermediate. Difficulty of the dance overall: advanced.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -190,7 +185,6 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Maintain rigid torso with arms at sides
 NARRATION: Step 2: Rise onto the balls of the feet
-NARRATION: Drill: Executing simple reel steps
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -201,7 +195,6 @@ NARRATION: Step 3: Cross legs and keep knees close together
 NARRATION: Step 4: Execute rapid footwork sequences
 NARRATION: Clicking: Striking the heels of the shoes against each other.
 NARRATION: Trebles: The toe of the shoe striking the floor.
-NARRATION: Drill: Practicing basic treble movements
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -218,9 +211,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Teachers of this dance warn against: the student struggles to keep his arms still while dancing
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Focus on foot tapping and arm positioning while seated. · For children: Rhythm-based footwork games focusing on timing.
 MUSIC: silence
-OPTIONS: Seated or supported option: Focus on foot tapping and arm positioning while seated. · For children: Rhythm-based footwork games focusing on timing. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: the teacher does not use a formal counting scheme, instead u.
@@ -230,18 +221,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Learn basic footwork patterns..
+NARRATION: You can now: the building the dance of Irish Stepdance.
 NARRATION: Michael Flatley is a prominent name associated with the theatrical expansion of the dance.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Execute traditional set dance choreography. · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Irish Stepdance · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Execute traditional set dance choreography..
-NARRATION: Level: Advanced. Difficulty of the dance overall: advanced.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Irish Stepdance.
+NARRATION: Level: advanced. Difficulty of the dance overall: advanced.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -263,7 +254,6 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Cross legs and keep knees close together
 NARRATION: Step 2: Execute rapid footwork sequences
-NARRATION: Drill: Performing St. Patrick's Day set
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -271,7 +261,6 @@ COUNTS: the teacher does not use a formal counting scheme, instead u · repetiti
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Stamps: The entire foot striking the floor.
-NARRATION: Drill: Integrating heel clicks and stamps
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -288,9 +277,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Teachers of this dance warn against: the student struggles to keep his arms still while dancing
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Focus on foot tapping and arm positioning while seated. · For children: Rhythm-based footwork games focusing on timing.
 MUSIC: silence
-OPTIONS: Seated or supported option: Focus on foot tapping and arm positioning while seated. · For children: Rhythm-based footwork games focusing on timing. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: the teacher does not use a formal counting scheme, instead u.
@@ -300,7 +287,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Execute traditional set dance choreography..
+NARRATION: You can now: the dancing it fully of Irish Stepdance.
 NARRATION: Descended from traditional Irish social dance and influenced by continental quadrilles.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

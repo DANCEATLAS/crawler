@@ -2,7 +2,7 @@
  "slug": "earl-of-erroll",
  "name": "Earl of Erroll",
  "pack_version": "e2",
- "built_at": "2026-12-26T03:48:17Z",
+ "built_at": "2026-12-26T07:57:19Z",
  "researched_at": "2026-11-23T22:30:04Z",
  "qc_score": 9.7,
  "status": "draft",
@@ -122,7 +122,7 @@
      "The dance is performed to two specific slow reels in 4/4 time: 'Earl of Erroll' and 'The 23rd Countess of Erroll'.",
      "The music is typically provided by a solo piper or a fiddler at Highland games.",
      "Listen for the Bagpipes, Fiddle.",
-     "The pulse is 4/4 at about 100 beats a minute.",
+     "The pulse is 4/4.",
      "A measured 4/4 reel rhythm played with the clarity required for step dancing. The melody is formal and repetitive, providing a steady pulse for the dancer's weight changes."
     ],
     "on_screen": [
@@ -130,7 +130,10 @@
      "Listen later: Earl of Erroll — not described in sources; 23rd Countess of Erroll — not described in sources",
      "Waveform or rhythm-pattern graphic: "
     ],
-    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original"
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "tempo"
+    ]
    },
    {
     "code": "costume",
@@ -213,16 +216,16 @@
   {
    "chapter": 1,
    "title": "First steps",
-   "goal": "Master the slow reel pulse",
-   "level": "Beginner",
+   "goal": "the first steps of Earl of Erroll",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 1 — First steps. Today: Master the slow reel pulse.",
-      "Level: Beginner. Difficulty of the dance overall: advanced."
+      "Chapter 1 — First steps. Today: the first steps of Earl of Erroll.",
+      "Level: beginner. Difficulty of the dance overall: advanced."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -252,9 +255,12 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 70 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
@@ -263,8 +269,7 @@
      "narration": [
       "Step 1: Preparation in first position",
       "Step 2: Balletic foot placements",
-      "Footwork from the sources: Intricate step dancing; originally hard-soled, now soft-shoe",
-      "Drill: Walking to the 4/4 slow reel beat"
+      "Footwork from the sources: Intricate step dancing; originally hard-soled, now soft-shoe"
      ],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 2",
@@ -279,8 +284,7 @@
      "title": "Step B — the next layer",
      "duration_s": 150,
      "narration": [
-      "Step 3: Transition between the two reels",
-      "Drill: Basic Scottish first and second positions"
+      "Step 3: Transition between the two reels"
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo"
@@ -296,8 +300,7 @@
      "narration": [
       "Step A, then Step B, without stopping. Slow first.",
       "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: Simple weight transfers"
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
      ],
      "on_screen": [
       "Split screen: front view / back view",
@@ -313,14 +316,10 @@
       "Avoid heavy or aggressive movements; maintain a 'soft balletic' quality."
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Perform the footwork patterns while seated, focusing on the rhythmic tapping of the toes and heels. · For children: A 'follow the leader' game focusing on the precise placement of feet in 'secret' patterns."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Perform the footwork patterns while seated, focusing on the rhythmic tapping of the toes and heels.",
-      "For children: A 'follow the leader' game focusing on the precise placement of feet in 'secret' patterns."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -333,7 +332,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 100 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -342,7 +341,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Master the slow reel pulse.",
+      "You can now: the first steps of Earl of Erroll.",
       "The dance is a staple of the Scottish National dance competitive repertoire.",
       "Next: Chapter 2."
      ],
@@ -357,16 +356,16 @@
   {
    "chapter": 2,
    "title": "Building the dance",
-   "goal": "Develop balletic carriage",
-   "level": "Intermediate",
+   "goal": "the building the dance of Earl of Erroll",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 2 — Building the dance. Today: Develop balletic carriage.",
-      "Level: Intermediate. Difficulty of the dance overall: advanced."
+      "Chapter 2 — Building the dance. Today: the building the dance of Earl of Erroll.",
+      "Level: intermediate. Difficulty of the dance overall: advanced."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -396,9 +395,12 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 70 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
@@ -406,8 +408,7 @@
      "duration_s": 150,
      "narration": [
       "Step 1: Preparation in first position",
-      "Step 2: Balletic foot placements",
-      "Drill: Arm positioning (National style)"
+      "Step 2: Balletic foot placements"
      ],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 2",
@@ -423,8 +424,7 @@
      "duration_s": 150,
      "narration": [
       "Step 3: Transition between the two reels",
-      "Step dancing: Intricate footwork derived from 19th-century manuscripts",
-      "Drill: Slow-motion foot placements"
+      "Step dancing: Intricate footwork derived from 19th-century manuscripts"
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo",
@@ -441,8 +441,7 @@
      "narration": [
       "Step A, then Step B, without stopping. Slow first.",
       "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: Maintaining turnout during steps"
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
      ],
      "on_screen": [
       "Split screen: front view / back view",
@@ -458,14 +457,10 @@
       "Avoid heavy or aggressive movements; maintain a 'soft balletic' quality."
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Perform the footwork patterns while seated, focusing on the rhythmic tapping of the toes and heels. · For children: A 'follow the leader' game focusing on the precise placement of feet in 'secret' patterns."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Perform the footwork patterns while seated, focusing on the rhythmic tapping of the toes and heels.",
-      "For children: A 'follow the leader' game focusing on the precise placement of feet in 'secret' patterns."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -478,7 +473,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 100 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -487,7 +482,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Develop balletic carriage.",
+      "You can now: the building the dance of Earl of Erroll.",
       "James Hay (15th Earl of Erroll), Francis Peacock (18th-century dancing master), Frederick Hill (author of the 1841 manuscript), and Isobel 'Tibbie' Cramb (20th-century dance scholar).",
       "Next: Chapter 3."
      ],
@@ -502,16 +497,16 @@
   {
    "chapter": 3,
    "title": "Dancing it fully",
-   "goal": "Execute the full choreography",
-   "level": "Advanced",
+   "goal": "the dancing it fully of Earl of Erroll",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 3 — Dancing it fully. Today: Execute the full choreography.",
-      "Level: Advanced. Difficulty of the dance overall: advanced."
+      "Chapter 3 — Dancing it fully. Today: the dancing it fully of Earl of Erroll.",
+      "Level: advanced. Difficulty of the dance overall: advanced."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -541,9 +536,12 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 70 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
@@ -551,8 +549,7 @@
      "duration_s": 150,
      "narration": [
       "Step 1: Balletic foot placements",
-      "Step 2: Transition between the two reels",
-      "Drill: Linking steps from the Hill manuscript"
+      "Step 2: Transition between the two reels"
      ],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 2",
@@ -567,8 +564,7 @@
      "title": "Step B — the next layer",
      "duration_s": 150,
      "narration": [
-      "Step dancing: Intricate footwork derived from 19th-century manuscripts",
-      "Drill: Managing the transition between the two reels"
+      "Step dancing: Intricate footwork derived from 19th-century manuscripts"
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo",
@@ -585,8 +581,7 @@
      "narration": [
       "Step A, then Step B, without stopping. Slow first.",
       "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: Sustaining balance at slow tempos"
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
      ],
      "on_screen": [
       "Split screen: front view / back view",
@@ -602,14 +597,10 @@
       "Avoid heavy or aggressive movements; maintain a 'soft balletic' quality."
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Perform the footwork patterns while seated, focusing on the rhythmic tapping of the toes and heels. · For children: A 'follow the leader' game focusing on the precise placement of feet in 'secret' patterns."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Perform the footwork patterns while seated, focusing on the rhythmic tapping of the toes and heels.",
-      "For children: A 'follow the leader' game focusing on the precise placement of feet in 'secret' patterns."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -622,7 +613,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 100 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -631,7 +622,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Execute the full choreography.",
+      "You can now: the dancing it fully of Earl of Erroll.",
       "The dance belongs to the Scottish National dance family, descending from 19th-century step dancing traditions and preserved through the Hill Manuscript (1841).",
       "You know the dance. Go and dance it with people."
      ],
@@ -648,7 +639,7 @@
   "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
   "rights_status": "not_assessed",
   "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
-  "tempo_bpm": 100,
+  "tempo_bpm": null,
   "meter": "4/4",
   "rhythm_pattern": null,
   "instruments": [
@@ -667,7 +658,7 @@
    "Earl of Erroll — not described in sources",
    "23rd Countess of Erroll — not described in sources"
   ],
-  "prompt": "Original instrumental composition in the musical world of Earl of Erroll (Scotland). Meter 4/4. Tempo about 100 bpm. Instruments: Bagpipes, Fiddle. Form: Two distinct reels played in sequence. Mood: stately, precise, traditional. It should sound like this: A measured 4/4 reel rhythm played with the clarity required for step dancing. The melody is formal and repetitive, providing a steady pulse for the dancer's weight changes. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "prompt": "Original instrumental composition in the musical world of Earl of Erroll (Scotland). Meter 4/4. Instruments: Bagpipes, Fiddle. Form: Two distinct reels played in sequence. Mood: stately, precise, traditional. It should sound like this: A measured 4/4 reel rhythm played with the clarity required for step dancing. The melody is formal and repetitive, providing a steady pulse for the dancer's weight changes. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
   "tracks": [
    {
     "id": "theme",
@@ -683,13 +674,13 @@
     "id": "lesson_slow",
     "use": "chapters: step practice",
     "length_s": 240,
-    "tempo_bpm": 70
+    "tempo_bpm": null
    },
    {
     "id": "lesson_full",
     "use": "chapters: dance it to the music",
     "length_s": 240,
-    "tempo_bpm": 100
+    "tempo_bpm": null
    }
   ],
   "rules": [
@@ -807,6 +798,7 @@
   ]
  },
  "gaps": [
+  "tempo (bpm)",
   "a verified recording to listen to",
   "licensed images (3 needed)",
   "licensed reference footage"
@@ -818,6 +810,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "0be7cd0ad58cf68d45d87189538eac1bce50df2d195d36c9b1c67eb59523061f",
+ "input_fingerprint": "bb8e1891f74d582e9ed575e5e90818770333a2ea37d7cf72f309a49cf88ccb78",
  "hero_checked": "pass"
 }

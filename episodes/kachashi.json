@@ -2,7 +2,7 @@
  "slug": "kachashi",
  "name": "kachāshī",
  "pack_version": "e2",
- "built_at": "2026-12-26T03:48:17Z",
+ "built_at": "2026-12-26T07:57:20Z",
  "researched_at": "2026-11-24T20:57:52Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -124,7 +124,7 @@
      "The dance is traditionally accompanied by the sanshin (a three-stringed lute) and drums.",
      "A critical element is the yubi-bue, or finger whistling, which provides sharp rhythmic accents.",
      "Listen for the Sanshin, Drum, Yubi-bue (finger whistle).",
-     "The pulse is 2/4 or 4/4 at about 160 beats a minute.",
+     "The pulse is 2/4 or 4/4.",
      "A high-energy sound dominated by the bright, percussive twang of the sanshin and the sharp, piercing interruptions of finger whistling. The tempo often increases toward a frantic, joyful climax."
     ],
     "on_screen": [
@@ -132,7 +132,10 @@
      "Listen later: Tooshin dooi — Traditional; Kaadikuuu — Traditional",
      "Waveform or rhythm-pattern graphic: Rapid, driving eighth-note plucking on the sanshin with steady drum pulses."
     ],
-    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original"
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "tempo"
+    ]
    },
    {
     "code": "costume",
@@ -220,16 +223,16 @@
   {
    "chapter": 1,
    "title": "First steps",
-   "goal": "Master the rhythmic bounce",
-   "level": "1",
+   "goal": "the first steps of kachāshī",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 1 — First steps. Today: Master the rhythmic bounce.",
-      "Level: 1. Difficulty of the dance overall: intermediate."
+      "Chapter 1 — First steps. Today: the first steps of kachāshī.",
+      "Level: beginner. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -261,9 +264,12 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 112 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
@@ -272,8 +278,7 @@
      "narration": [
       "Step 1: Assume a slight bow-legged stance with knees relaxed.",
       "Step 2: Raise both hands above head level.",
-      "Footwork from the sources: Alternately lifting and lowering the feet to the rhythm; mostly improvised.",
-      "Drill: Find the bow-legged stance"
+      "Footwork from the sources: Alternately lifting and lowering the feet to the rhythm; mostly improvised."
      ],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); three repetitions",
@@ -289,8 +294,7 @@
      "duration_s": 150,
      "narration": [
       "Step 3: For men, curl hands into fists; for women, keep palms flat.",
-      "Step 4: Move hands in an alternating elliptical motion, one pushing out and up, the other pulling in and down.",
-      "Drill: Alternate foot lifts to a slow 4/4 beat"
+      "Step 4: Move hands in an alternating elliptical motion, one pushing out and up, the other pulling in and down."
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo"
@@ -306,8 +310,7 @@
      "narration": [
       "Step A, then Step B, without stopping. Slow first.",
       "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: Increase tempo while maintaining a relaxed torso"
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
      ],
      "on_screen": [
       "Split screen: front view / back view",
@@ -325,14 +328,10 @@
       "Teachers of this dance warn against: men doing fists incorrectly or women using fists instead of flat palms"
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Perform the elliptical hand motions while seated, focusing on the push-pull coordination. · For children: The 'Mixing Pot' game: children must 'stir' faster as the music speeds up."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Perform the elliptical hand motions while seated, focusing on the push-pull coordination.",
-      "For children: The 'Mixing Pot' game: children must 'stir' faster as the music speeds up."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -345,7 +344,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 160 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -354,7 +353,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Master the rhythmic bounce.",
+      "You can now: the first steps of kachāshī.",
       "It is a festive dance used to celebrate weddings, harvest (Hoonen ondo), courtship (Kaadikuuu), and general success.",
       "Next: Chapter 2."
      ],
@@ -369,16 +368,16 @@
   {
    "chapter": 2,
    "title": "Building the dance",
-   "goal": "The Elliptical Hand Path",
-   "level": "2",
+   "goal": "the building the dance of kachāshī",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 2 — Building the dance. Today: The Elliptical Hand Path.",
-      "Level: 2. Difficulty of the dance overall: intermediate."
+      "Chapter 2 — Building the dance. Today: the building the dance of kachāshī.",
+      "Level: intermediate. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -410,17 +409,19 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 112 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
      "narration": [
-      "Step 1: Step rhythmically by lifting and lowering feet in place to the sanshin beat.",
-      "Drill: Practice the 'push-pull' motion with one hand"
+      "Step 1: Step rhythmically by lifting and lowering feet in place to the sanshin beat."
      ],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); three repetitions",
@@ -435,8 +436,7 @@
      "title": "Step B — the next layer",
      "duration_s": 150,
      "narration": [
-      "The Stirring Motion: Alternating elliptical hand movements mimicking the act of mixing.",
-      "Drill: Coordinate both hands in the elliptical cycle"
+      "The Stirring Motion: Alternating elliptical hand movements mimicking the act of mixing."
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo",
@@ -453,8 +453,7 @@
      "narration": [
       "Step A, then Step B, without stopping. Slow first.",
       "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: Switch between flat palms and fists"
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
      ],
      "on_screen": [
       "Split screen: front view / back view",
@@ -472,14 +471,10 @@
       "Teachers of this dance warn against: men doing fists incorrectly or women using fists instead of flat palms"
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Perform the elliptical hand motions while seated, focusing on the push-pull coordination. · For children: The 'Mixing Pot' game: children must 'stir' faster as the music speeds up."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Perform the elliptical hand motions while seated, focusing on the push-pull coordination.",
-      "For children: The 'Mixing Pot' game: children must 'stir' faster as the music speeds up."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -492,7 +487,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 160 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -501,7 +496,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: The Elliptical Hand Path.",
+      "You can now: the building the dance of kachāshī.",
       "Next: Chapter 3."
      ],
      "on_screen": [
@@ -515,16 +510,16 @@
   {
    "chapter": 3,
    "title": "Dancing it fully",
-   "goal": "Full Coordination",
-   "level": "3",
+   "goal": "the dancing it fully of kachāshī",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 3 — Dancing it fully. Today: Full Coordination.",
-      "Level: 3. Difficulty of the dance overall: intermediate."
+      "Chapter 3 — Dancing it fully. Today: the dancing it fully of kachāshī.",
+      "Level: advanced. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -556,9 +551,12 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 112 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
@@ -566,8 +564,7 @@
      "duration_s": 150,
      "narration": [
       "Step 1: Move hands in an alternating elliptical motion, one pushing out and up, the other pulling in and down.",
-      "Step 2: Step rhythmically by lifting and lowering feet in place to the sanshin beat.",
-      "Drill: Combine footwork and hand motions at half speed"
+      "Step 2: Step rhythmically by lifting and lowering feet in place to the sanshin beat."
      ],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); three repetitions",
@@ -582,8 +579,7 @@
      "title": "Step B — the next layer",
      "duration_s": 150,
      "narration": [
-      "The Stirring Motion: Alternating elliptical hand movements mimicking the act of mixing.",
-      "Drill: Perform to the song 'Tooshin dooi'"
+      "The Stirring Motion: Alternating elliptical hand movements mimicking the act of mixing."
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo",
@@ -600,8 +596,7 @@
      "narration": [
       "Step A, then Step B, without stopping. Slow first.",
       "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: Incorporate improvisational turns while maintaining the hand rhythm"
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
      ],
      "on_screen": [
       "Split screen: front view / back view",
@@ -619,14 +614,10 @@
       "Teachers of this dance warn against: men doing fists incorrectly or women using fists instead of flat palms"
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Perform the elliptical hand motions while seated, focusing on the push-pull coordination. · For children: The 'Mixing Pot' game: children must 'stir' faster as the music speeds up."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Perform the elliptical hand motions while seated, focusing on the push-pull coordination.",
-      "For children: The 'Mixing Pot' game: children must 'stir' faster as the music speeds up."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -639,7 +630,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 160 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -648,7 +639,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Full Coordination.",
+      "You can now: the dancing it fully of kachāshī.",
       "Kachāshī is a distinct branch of Ryūkyūan folk dance, separate from the more formal court dances of the Ryūkyū Kingdom, emphasizing improvisation and communal participation.",
       "You know the dance. Go and dance it with people."
      ],
@@ -665,7 +656,7 @@
   "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
   "rights_status": "not_assessed",
   "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
-  "tempo_bpm": 160,
+  "tempo_bpm": null,
   "meter": "2/4 or 4/4",
   "rhythm_pattern": "Rapid, driving eighth-note plucking on the sanshin with steady drum pulses.",
   "instruments": [
@@ -686,7 +677,7 @@
    "Tooshin dooi — Traditional",
    "Kaadikuuu — Traditional"
   ],
-  "prompt": "Original instrumental composition in the musical world of kachāshī (Japan). Meter 2/4 or 4/4. Tempo about 160 bpm. Rhythm pattern: Rapid, driving eighth-note plucking on the sanshin with steady drum pulses.. Instruments: Sanshin, Drum, Yubi-bue (finger whistle). Vocal style: Energetic, celebratory chanting and singing.. Form: Strophic with accelerating tempo.. Mood: festive, ecstatic, energetic, communal. It should sound like this: A high-energy sound dominated by the bright, percussive twang of the sanshin and the sharp, piercing interruptions of finger whistling. The tempo often increases toward a frantic, joyful climax. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "prompt": "Original instrumental composition in the musical world of kachāshī (Japan). Meter 2/4 or 4/4. Rhythm pattern: Rapid, driving eighth-note plucking on the sanshin with steady drum pulses.. Instruments: Sanshin, Drum, Yubi-bue (finger whistle). Vocal style: Energetic, celebratory chanting and singing.. Form: Strophic with accelerating tempo.. Mood: festive, ecstatic, energetic, communal. It should sound like this: A high-energy sound dominated by the bright, percussive twang of the sanshin and the sharp, piercing interruptions of finger whistling. The tempo often increases toward a frantic, joyful climax. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
   "tracks": [
    {
     "id": "theme",
@@ -702,13 +693,13 @@
     "id": "lesson_slow",
     "use": "chapters: step practice",
     "length_s": 240,
-    "tempo_bpm": 112
+    "tempo_bpm": null
    },
    {
     "id": "lesson_full",
     "use": "chapters: dance it to the music",
     "length_s": 240,
-    "tempo_bpm": 160
+    "tempo_bpm": null
    }
   ],
   "rules": [
@@ -821,6 +812,7 @@
   ]
  },
  "gaps": [
+  "tempo (bpm)",
   "a verified recording to listen to",
   "licensed images (3 needed)",
   "licensed reference footage",
@@ -835,6 +827,6 @@
  "claims_verified": 7,
  "claims": 7,
  "polished": false,
- "input_fingerprint": "867eb379aa5903e398bc81cd8c7171ef983fc5622482422c8ee6a45448289e50",
+ "input_fingerprint": "95850d2dc16109e0cd9a0b7aa2906047e34f6d39054f2cd211bf0888fe5852e5",
  "hero_checked": "pass"
 }

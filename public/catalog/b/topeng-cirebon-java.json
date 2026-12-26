@@ -26,7 +26,7 @@
   ],
   "rhythm": "Variable; shifts from slow and ethereal to fast and aggressive based on the mask character.",
   "meter": "4/4",
-  "tempo": "40-120",
+  "tempo": "not described in sources",
   "counted_steps_from_lessons": [
    {
     "name": "Jalan Angkat Kaki",
@@ -115,11 +115,10 @@
  },
  "next": {
   "entry": {
-   "score": 55,
+   "score": 50,
    "because": [
     "its profile says of its difficulty: advanced",
     "no partner is needed",
-    "its music can be as slow as 40 beats a minute",
     "a lesson was found",
     "its steps are on record with counts",
     "its page holds everything on the starting line"
@@ -158,16 +157,6 @@
     ]
    },
    {
-    "slug": "saman",
-    "name": "Saman",
-    "ready": false,
-    "why": [
-     "same country",
-     "same family of dances",
-     "tempos that overlap"
-    ]
-   },
-   {
     "slug": "gandrung",
     "name": "Gandrung",
     "ready": false,
@@ -176,14 +165,23 @@
      "same family of dances",
      "shared instruments: bonang, gong"
     ]
+   },
+   {
+    "slug": "randai-minangkabau",
+    "name": "Randai",
+    "ready": true,
+    "why": [
+     "same country",
+     "same family of dances"
+    ]
    }
   ]
  },
  "care": {
   "taught": true,
   "where_it_belongs": "Performed for traditional celebrations, harvest rites, and for local officials. The dance represents the stages of the human soul and its struggle with worldly lust. The term 'Rumyang' specifically refers to a 'fragrant human' who has overcome materialistic de",
-  "seated_version": "Focus on the graceful hand and arm gestures of Panji and Rumyang while seated.",
-  "seated_version_is": "proposed by the writer of the profile from the dance's description; no teacher's lesson and no published source stands behind it; not to be offered as advice"
+  "seated_version": null,
+  "seated_version_is": "none is held: no lesson made for seated dancers was looked for yet, and what the writer of a profile proposed by itself is carried for no dance"
  },
  "held": {
   "film": {
@@ -279,9 +277,8 @@
     ]
    },
    "tempo": {
-    "grade": "not_compared",
+    "grade": "one",
     "kinds": [
-     "words",
      "film"
     ],
     "grades": [
@@ -318,10 +315,10 @@
    "general": 0,
    "otherwise": 0,
    "read": 0,
-   "not_compared": 10,
-   "one": 3
+   "not_compared": 9,
+   "one": 4
   }
  },
  "more": "d/topeng-cirebon-java.json",
- "updated": "2026-12-25"
+ "updated": "2026-12-26"
 }

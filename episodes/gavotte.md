@@ -89,11 +89,11 @@ NARRATION: Sources: 9 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Understand the half-bar upbeat. · 13 min
+## Chapter 1 · First steps — the first steps of Gavotte · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Understand the half-bar upbeat..
-NARRATION: Level: Beginner. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Gavotte.
+NARRATION: Level: beginner. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -116,7 +116,6 @@ NEEDS: tempo
 NARRATION: Step 1: Contretemps: A hop on the supporting foot while extending the other leg.
 NARRATION: Step 2: Assemblé: A jump from one or two feet landing in a closed position.
 NARRATION: Footwork from the sources: Contretemps (hop and extension) and assemblé (jump to closed position).
-NARRATION: Drill: Clapping the upbeat.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -124,7 +123,6 @@ COUNTS: 8-count phrasing · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Pas de gavotte: A combination of a contretemps followed by an assemblé.
-NARRATION: Drill: Walking to the rhythm.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 8-count phrasing · repetitions: 3
@@ -143,9 +141,7 @@ NARRATION: Teachers of this dance warn against: chanter trop aigu
 NARRATION: Teachers of this dance warn against: chanter trop grave
 NARRATION: Teachers of this dance warn against: coupure de son
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform arm movements and rhythmic tapping to the 2/2 beat. · For children: Follow-the-leader chain dance.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform arm movements and rhythmic tapping to the 2/2 beat. · For children: Follow-the-leader chain dance. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 8-count phrasing.
@@ -155,18 +151,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Understand the half-bar upbeat..
+NARRATION: You can now: the first steps of Gavotte.
 NARRATION: Historically a courtly ballroom dance, the gavotte is now a central feature of Breton social life, particularly at weddings and community festivals.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Execute the pas de gavotte. · 13 min
+## Chapter 2 · Building the dance — the building the dance of Gavotte · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Execute the pas de gavotte..
-NARRATION: Level: Intermediate. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Gavotte.
+NARRATION: Level: intermediate. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -188,7 +184,6 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Contretemps: A hop on the supporting foot while extending the other leg.
 NARRATION: Step 2: Assemblé: A jump from one or two feet landing in a closed position.
-NARRATION: Drill: Practicing the contretemps hop.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -197,7 +192,6 @@ COUNTS: 8-count phrasing · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Pas de gavotte: A combination of a contretemps followed by an assemblé.
 NARRATION: Contretemps de gavotte: A hop on the supporting foot with an extension of the other leg followed by forward steps.
-NARRATION: Drill: Linking the assemblé.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -217,9 +211,7 @@ NARRATION: Teachers of this dance warn against: chanter trop aigu
 NARRATION: Teachers of this dance warn against: chanter trop grave
 NARRATION: Teachers of this dance warn against: coupure de son
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform arm movements and rhythmic tapping to the 2/2 beat. · For children: Follow-the-leader chain dance.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform arm movements and rhythmic tapping to the 2/2 beat. · For children: Follow-the-leader chain dance. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 8-count phrasing.
@@ -229,7 +221,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Execute the pas de gavotte..
+NARRATION: You can now: the building the dance of Gavotte.
 NARRATION: Jean-Baptiste Lully, Jean-Philippe Rameau, Johann Sebastian Bach, Auguste Vestris, Anna Pavlova.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
@@ -288,9 +280,7 @@ NARRATION: Teachers of this dance warn against: chanter trop aigu
 NARRATION: Teachers of this dance warn against: chanter trop grave
 NARRATION: Teachers of this dance warn against: coupure de son
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform arm movements and rhythmic tapping to the 2/2 beat. · For children: Follow-the-leader chain dance.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform arm movements and rhythmic tapping to the 2/2 beat. · For children: Follow-the-leader chain dance. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 8-count phrasing.

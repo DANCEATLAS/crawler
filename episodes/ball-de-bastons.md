@@ -90,11 +90,11 @@ NARRATION: Sources: 4 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master stationary stick strikes in duple time · 13 min
+## Chapter 1 · First steps — the first steps of ball de bastons · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master stationary stick strikes in duple time.
-NARRATION: Level: Beginner. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 1 — First steps. Today: the first steps of ball de bastons.
+NARRATION: Level: beginner. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -118,7 +118,6 @@ NEEDS: tempo
 NARRATION: Step 1: Stand in parallel double file facing partner with stick held upright in right hand
 NARRATION: Step 2: Step forward on count 1 in 2/4 meter while striking partner's stick at chest level
 NARRATION: Footwork from the sources: Springy marching steps, directional passes, and single-leg lifts in 2/4 rhythm.
-NARRATION: Drill: Practice basic right-to-left stick contact with partner on count 1 and 2
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -127,7 +126,6 @@ COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Execute pasada by stepping past partner to the right while striking sticks in passing
 NARRATION: Step 4: Perform bajocama by lifting left leg and striking sticks underneath the raised thigh
-NARRATION: Drill: Learn defensive derechero positioning vs offensive izquierdero timing
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
@@ -143,9 +141,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Loose grip on sticks, uncoordinated swing timing, and leaning into partner's strike path.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Seated in chairs facing a partner, hold light foam or lightweight wood dowels and execute alternating front strikes on counts 1 and 2 without leg lifts. · For children: 'Stick Tag Rally': Children form two lines and practice rhythmic light tapping games to musical cues, earning points for clean rhythm.
 MUSIC: silence
-OPTIONS: Seated or supported option: Seated in chairs facing a partner, hold light foam or lightweight wood dowels and execute alternating front strikes on counts 1 and 2 without leg lifts. · For children: 'Stick Tag Rally': Children form two lines and practice rhythmic light tapping games to musical cues, earning points for clean rhythm. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).
@@ -155,18 +151,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master stationary stick strikes in duple time.
+NARRATION: You can now: the first steps of ball de bastons.
 NARRATION: The choreography symbolizes ritual combat between two opposing sides, alternating battle motions with intricate geometric intercrossings.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Execute dynamic spatial crossings · 13 min
+## Chapter 2 · Building the dance — the building the dance of ball de bastons · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Execute dynamic spatial crossings.
-NARRATION: Level: Intermediate. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of ball de bastons.
+NARRATION: Level: intermediate. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -189,7 +185,6 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Stand in parallel double file facing partner with stick held upright in right hand
 NARRATION: Step 2: Step forward on count 1 in 2/4 meter while striking partner's stick at chest level
-NARRATION: Drill: Perform pasada step-through while maintaining stick strike rhythm
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -200,7 +195,6 @@ NARRATION: Step 3: Execute pasada by stepping past partner to the right while st
 NARRATION: Step 4: Perform bajocama by lifting left leg and striking sticks underneath the raised thigh
 NARRATION: pasada: Dancers cross paths moving in opposite directions while striking sticks in passing.
 NARRATION: bajocama: A emblematic move striking sticks together beneath a raised leg.
-NARRATION: Drill: Practice batacada 3-strike combination in sequence
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -217,9 +211,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Loose grip on sticks, uncoordinated swing timing, and leaning into partner's strike path.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Seated in chairs facing a partner, hold light foam or lightweight wood dowels and execute alternating front strikes on counts 1 and 2 without leg lifts. · For children: 'Stick Tag Rally': Children form two lines and practice rhythmic light tapping games to musical cues, earning points for clean rhythm.
 MUSIC: silence
-OPTIONS: Seated or supported option: Seated in chairs facing a partner, hold light foam or lightweight wood dowels and execute alternating front strikes on counts 1 and 2 without leg lifts. · For children: 'Stick Tag Rally': Children form two lines and practice rhythmic light tapping games to musical cues, earning points for clean rhythm. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).
@@ -229,18 +221,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Execute dynamic spatial crossings.
+NARRATION: You can now: the building the dance of ball de bastons.
 NARRATION: Key individual roles within the performance group include the 'cabeza de cola' who directs the ensemble, and the 'banderero' (flag-bearer) stationed at the end of the line carrying a flag in the left hand and a single stick in the right hand.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Combine aerial jumps and under-leg strikes in set formation · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of ball de bastons · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Combine aerial jumps and under-leg strikes in set formation.
-NARRATION: Level: Advanced. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of ball de bastons.
+NARRATION: Level: advanced. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -263,7 +255,6 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Execute pasada by stepping past partner to the right while striking sticks in passing
 NARRATION: Step 2: Perform bajocama by lifting left leg and striking sticks underneath the raised thigh
-NARRATION: Drill: Master the bajocama under-leg strike timing at full speed
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -272,7 +263,6 @@ COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: batacada: A rapid sequence of three heavy strikes alternating front, left, and front.
 NARRATION: cadena: Two concentric closed loops rotating in opposite directions while striking sticks with each passing dancer.
-NARRATION: Drill: Execute the full circular rotating cadena with continuous partner switches
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -289,9 +279,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Loose grip on sticks, uncoordinated swing timing, and leaning into partner's strike path.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Seated in chairs facing a partner, hold light foam or lightweight wood dowels and execute alternating front strikes on counts 1 and 2 without leg lifts. · For children: 'Stick Tag Rally': Children form two lines and practice rhythmic light tapping games to musical cues, earning points for clean rhythm.
 MUSIC: silence
-OPTIONS: Seated or supported option: Seated in chairs facing a partner, hold light foam or lightweight wood dowels and execute alternating front strikes on counts 1 and 2 without leg lifts. · For children: 'Stick Tag Rally': Children form two lines and practice rhythmic light tapping games to musical cues, earning points for clean rhythm. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).
@@ -301,7 +289,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Combine aerial jumps and under-leg strikes in set formation.
+NARRATION: You can now: the dancing it fully of ball de bastons.
 NARRATION: Traced back to medieval sword and weapon dances, documented continuously in Catalonia since 1150 CE, and preserved today through regional 'colles bastoneres' across Catalonia, Valencia, Aragon, and Castile and León.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

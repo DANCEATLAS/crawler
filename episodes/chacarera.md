@@ -93,11 +93,11 @@ NARRATION: Sources: 6 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the basic step and rhythm · 13 min
+## Chapter 1 · First steps — the first steps of Chacarera · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the basic step and rhythm.
-NARRATION: Level: Beginner. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Chacarera.
+NARRATION: Level: beginner. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -121,7 +121,6 @@ NEEDS: tempo
 NARRATION: Step 1: Paso básico: A three-movement waltz-like step starting with the left foot.
 NARRATION: Step 2: Castañetas: Rhythmic finger-snapping with arms raised above head height.
 NARRATION: Footwork from the sources: Three-beat basic step (paso básico); percussive heel-and-toe strikes for zapateo.
-NARRATION: Drill: Clapping the 3/4 bombo rhythm
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -130,7 +129,6 @@ COUNTS: 1-2-3 · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Palmas: Rhythmic hand-clapping during the musical introduction.
 NARRATION: Step 4: Avance y retroceso: Two steps forward and two steps back in a straight line.
-NARRATION: Drill: The 3-beat 'paso básico' in place
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-2-3 · repetitions: 3
@@ -139,7 +137,6 @@ COUNTS: 1-2-3 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Basic castañetas hand position
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -147,9 +144,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid turning your back on your partner during the 'vuelta' or 'zarandeo'; do not touch the partner until the final pose.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the castañetas and palmas while seated; use feet to tap the 3-beat rhythm on the floor. · For children: A 'follow the leader' game for the 'vuelta entera' path; a 'clapping battle' for the introduction.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the castañetas and palmas while seated; use feet to tap the 3-beat rhythm on the floor. · For children: A 'follow the leader' game for the 'vuelta entera' path; a 'clapping battle' for the introduction. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3.
@@ -159,18 +154,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the basic step and rhythm.
+NARRATION: You can now: the first steps of Chacarera.
 NARRATION: Originally a rural social dance, it carries deep regional pride for Santiago del Estero.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Navigate the spatial figures · 13 min
+## Chapter 2 · Building the dance — the building the dance of Chacarera · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Navigate the spatial figures.
-NARRATION: Level: Intermediate. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Chacarera.
+NARRATION: Level: intermediate. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -192,7 +187,6 @@ NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Vuelta entera: A large circular path where partners exchange and return to places.
-NARRATION: Drill: Avance y retroceso (4 bars)
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -201,7 +195,6 @@ COUNTS: 1-2-3 · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Zapateo: Rhythmic foot-stomping performed by the man to demonstrate skill and vigor.
 NARRATION: Zarandeo: The woman's figure where she swirls her skirt in a figure-eight or circular motion.
-NARRATION: Drill: The Vuelta Entera circular path
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -211,7 +204,6 @@ COUNTS: 1-2-3 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Coordinating steps with castañetas
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -219,9 +211,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid turning your back on your partner during the 'vuelta' or 'zarandeo'; do not touch the partner until the final pose.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the castañetas and palmas while seated; use feet to tap the 3-beat rhythm on the floor. · For children: A 'follow the leader' game for the 'vuelta entera' path; a 'clapping battle' for the introduction.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the castañetas and palmas while seated; use feet to tap the 3-beat rhythm on the floor. · For children: A 'follow the leader' game for the 'vuelta entera' path; a 'clapping battle' for the introduction. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3.
@@ -231,18 +221,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Navigate the spatial figures.
+NARRATION: You can now: the building the dance of Chacarera.
 NARRATION: Andrés Chazarreta (pioneer), Los Hermanos Ábalos (standardizers), Atahualpa Yupanqui (composer), Mercedes Sosa (singer), and the Carabajal family (multi-generational musical dynasty).
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Expressive Zapateo and Zarandeo · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Chacarera · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Expressive Zapateo and Zarandeo.
-NARRATION: Level: Advanced. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Chacarera.
+NARRATION: Level: advanced. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -265,7 +255,6 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Avance y retroceso: Two steps forward and two steps back in a straight line.
 NARRATION: Step 2: Vuelta entera: A large circular path where partners exchange and return to places.
-NARRATION: Drill: Basic 8-bar zapateo patterns
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -273,7 +262,6 @@ COUNTS: 1-2-3 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Coronación: The final move where partners meet in the center, mimicking an embrace without touching.
-NARRATION: Drill: Skirt manipulation (zarandeo) while moving
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -283,7 +271,6 @@ COUNTS: 1-2-3 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: The 'coronación' final turn and pose
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -291,9 +278,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid turning your back on your partner during the 'vuelta' or 'zarandeo'; do not touch the partner until the final pose.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the castañetas and palmas while seated; use feet to tap the 3-beat rhythm on the floor. · For children: A 'follow the leader' game for the 'vuelta entera' path; a 'clapping battle' for the introduction.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the castañetas and palmas while seated; use feet to tap the 3-beat rhythm on the floor. · For children: A 'follow the leader' game for the 'vuelta entera' path; a 'clapping battle' for the introduction. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3.
@@ -303,7 +288,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Expressive Zapateo and Zarandeo.
+NARRATION: You can now: the dancing it fully of Chacarera.
 NARRATION: Derived from Spanish Contradance and Peruvian Marinera/Zamacueca; influenced by African percussion traditions brought by enslaved populations to Santiago del Estero.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

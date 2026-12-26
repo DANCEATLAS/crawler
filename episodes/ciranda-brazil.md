@@ -92,11 +92,11 @@ NARRATION: Sources: 5 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the left-foot accent · 13 min
+## Chapter 1 · First steps — the first steps of Ciranda · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the left-foot accent.
-NARRATION: Level: 1. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Ciranda.
+NARRATION: Level: beginner. Difficulty of the dance overall: beginner.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -120,7 +120,6 @@ NEEDS: tempo
 NARRATION: Step 1: Hold hands to form an open circle facing inward.
 NARRATION: Step 2: Step left foot forward firmly on beat 1 (zabumba downbeat).
 NARRATION: Footwork from the sources: Firm left foot step forward on count 1, followed by two steps backward and two steps forward while moving rightward along the circle.
-NARRATION: Drill: Count 1-2-3-4 while stepping firmly forward on 1 with the left foot.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -144,9 +143,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid stepping off-beat from the zabumba downbeat or breaking the circle continuity.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Sit in a circle, stomp left foot on count 1, sway arms side to side on counts 2, 3, 4. · For children: Play ring-around-the-rosy style where children open the ring for new friends whenever the drum hits beat one.
 MUSIC: silence
-OPTIONS: Seated or supported option: Sit in a circle, stomp left foot on count 1, sway arms side to side on counts 2, 3, 4. · For children: Play ring-around-the-rosy style where children open the ring for new friends whenever the drum hits beat one. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).
@@ -156,18 +153,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the left-foot accent.
+NARRATION: You can now: the first steps of Ciranda.
 NARRATION: As a democratic performance art, Ciranda operates without restrictions regarding age, gender, race, or socioeconomic standing.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Circle progression · 13 min
+## Chapter 2 · Building the dance — the building the dance of Ciranda · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Circle progression.
-NARRATION: Level: 2. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Ciranda.
+NARRATION: Level: intermediate. Difficulty of the dance overall: beginner.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -190,7 +187,6 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Hold hands to form an open circle facing inward.
 NARRATION: Step 2: Step left foot forward firmly on beat 1 (zabumba downbeat).
-NARRATION: Drill: Take two steps back and two steps forward moving right while keeping the count 1 accent.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -217,9 +213,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid stepping off-beat from the zabumba downbeat or breaking the circle continuity.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Sit in a circle, stomp left foot on count 1, sway arms side to side on counts 2, 3, 4. · For children: Play ring-around-the-rosy style where children open the ring for new friends whenever the drum hits beat one.
 MUSIC: silence
-OPTIONS: Seated or supported option: Sit in a circle, stomp left foot on count 1, sway arms side to side on counts 2, 3, 4. · For children: Play ring-around-the-rosy style where children open the ring for new friends whenever the drum hits beat one. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).
@@ -229,18 +223,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Circle progression.
+NARRATION: You can now: the building the dance of Ciranda.
 NARRATION: Prominent figures in the Ciranda tradition include renowned masters from Paraíba such as Penha Cirandeira, Tina, Dona Edite, Cida, Vó Mera, Mestre Cícero, Mestre Mané Baixinho, and Odete de Pilar.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Group circle integration · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Ciranda · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Group circle integration.
-NARRATION: Level: 3. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Ciranda.
+NARRATION: Level: advanced. Difficulty of the dance overall: beginner.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -263,7 +257,6 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Progress to the right taking two steps backward and two steps forward.
 NARRATION: Step 2: Optionally add individual body and hand movements while keeping the left foot downbeat marker.
-NARRATION: Drill: Hold hands in a ring and adapt to forming an inner circle when space closes.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -288,9 +281,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid stepping off-beat from the zabumba downbeat or breaking the circle continuity.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Sit in a circle, stomp left foot on count 1, sway arms side to side on counts 2, 3, 4. · For children: Play ring-around-the-rosy style where children open the ring for new friends whenever the drum hits beat one.
 MUSIC: silence
-OPTIONS: Seated or supported option: Sit in a circle, stomp left foot on count 1, sway arms side to side on counts 2, 3, 4. · For children: Play ring-around-the-rosy style where children open the ring for new friends whenever the drum hits beat one. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).
@@ -300,7 +291,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Group circle integration.
+NARRATION: You can now: the dancing it fully of Ciranda.
 NARRATION: Ciranda belongs to the broader family of northeastern Brazilian round dances and folk traditions.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

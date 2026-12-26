@@ -93,11 +93,11 @@ NARRATION: Sources: 8 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the Ginga · 13 min
+## Chapter 1 · First steps — the first steps of Capoeira · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the Ginga.
-NARRATION: Level: 1. Difficulty of the dance overall: advanced.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Capoeira.
+NARRATION: Level: beginner. Difficulty of the dance overall: advanced.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -121,7 +121,6 @@ NEEDS: tempo
 NARRATION: Step 1: Ginga (the fundamental rhythmic sidestep)
 NARRATION: Step 2: Cadeira (low parallel stance)
 NARRATION: Footwork from the sources: The ginga involves stepping one foot back into a lunge and returning to a parallel stance in a triangular pattern.
-NARRATION: Drill: Triangular footwork in 4 counts
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -130,7 +129,6 @@ COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Aú (cartwheel used for movement or evasion)
 NARRATION: Step 4: Meia lua de frente (front crescent kick)
-NARRATION: Drill: Hand positioning for face protection
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
@@ -139,7 +137,6 @@ COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Cocorinha (basic squat defense)
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -147,9 +144,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid fixed stances or 'locking' joints; do not turn your back to the partner without a defensive transition.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the arm movements and torso sways of the ginga while seated, focusing on upper body coordination. · For children: Animal-themed movements: 'Aú' like a monkey, 'Cocorinha' like a frog.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the arm movements and torso sways of the ginga while seated, focusing on upper body coordination. · For children: Animal-themed movements: 'Aú' like a monkey, 'Cocorinha' like a frog. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).
@@ -159,18 +154,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the Ginga.
+NARRATION: You can now: the first steps of Capoeira.
 NARRATION: Originally a form of resistance and self-defense for enslaved Africans, capoeira is now practiced as a sport, art form, and cultural celebration.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Basic Attacks and Evasions · 13 min
+## Chapter 2 · Building the dance — the building the dance of Capoeira · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Basic Attacks and Evasions.
-NARRATION: Level: 2. Difficulty of the dance overall: advanced.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Capoeira.
+NARRATION: Level: intermediate. Difficulty of the dance overall: advanced.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -192,7 +187,6 @@ NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Cocorinha (squatting defense)
-NARRATION: Drill: Meia lua de frente (front crescent)
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -201,7 +195,6 @@ COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Ginga: The fundamental triangular footwork that maintains momentum.
 NARRATION: Meia lua de compasso: A spinning heel kick with one or two hands on the ground.
-NARRATION: Drill: Esquiva lateral (side dodge)
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -211,7 +204,6 @@ COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Negativa (low ground transition)
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -219,9 +211,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid fixed stances or 'locking' joints; do not turn your back to the partner without a defensive transition.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the arm movements and torso sways of the ginga while seated, focusing on upper body coordination. · For children: Animal-themed movements: 'Aú' like a monkey, 'Cocorinha' like a frog.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the arm movements and torso sways of the ginga while seated, focusing on upper body coordination. · For children: Animal-themed movements: 'Aú' like a monkey, 'Cocorinha' like a frog. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).
@@ -231,18 +221,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Basic Attacks and Evasions.
+NARRATION: You can now: the building the dance of Capoeira.
 NARRATION: Mestre Bimba (1899-1974) is the father of Capoeira Regional and established the first formal school.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — The Flow · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Capoeira · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: The Flow.
-NARRATION: Level: 3. Difficulty of the dance overall: advanced.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Capoeira.
+NARRATION: Level: advanced. Difficulty of the dance overall: advanced.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -265,7 +255,6 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Meia lua de frente (front crescent kick)
 NARRATION: Step 2: Cocorinha (squatting defense)
-NARRATION: Drill: Combining ginga with aú (cartwheel)
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -273,7 +262,6 @@ COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Rasteira: A sweeping move intended to unbalance the opponent.
-NARRATION: Drill: Meia lua de compasso from a low stance
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -283,7 +271,6 @@ COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Responding to rhythm changes
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -291,9 +278,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid fixed stances or 'locking' joints; do not turn your back to the partner without a defensive transition.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the arm movements and torso sways of the ginga while seated, focusing on upper body coordination. · For children: Animal-themed movements: 'Aú' like a monkey, 'Cocorinha' like a frog.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the arm movements and torso sways of the ginga while seated, focusing on upper body coordination. · For children: Animal-themed movements: 'Aú' like a monkey, 'Cocorinha' like a frog. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).
@@ -303,7 +288,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: The Flow.
+NARRATION: You can now: the dancing it fully of Capoeira.
 NARRATION: Capoeira is part of a broader family of Afro-diasporic martial arts, including 'moring' in Madagascar and Reunion, 'ladja' in Martinique, and 'maní' in Cuba.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

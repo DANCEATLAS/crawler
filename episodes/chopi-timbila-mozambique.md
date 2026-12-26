@@ -90,10 +90,10 @@ NARRATION: Sources: 7 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Understand the basic timbila pulse · 13 min
+## Chapter 1 · First steps — the first steps of Chopi Timbila · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Understand the basic timbila pulse.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Chopi Timbila.
 NARRATION: Level: beginner. Difficulty of the dance overall: advanced.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
@@ -116,7 +116,6 @@ NEEDS: tempo, meter
 NARRATION: Step 1: Warrior step (pas guerriers)
 NARRATION: Step 2: Shield positioning
 NARRATION: Footwork from the sources: Warrior steps (pas guerriers)
-NARRATION: Drill: Clapping the primary beat of the orchestra
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -124,7 +123,6 @@ MUSIC: lesson_slow
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Spear thrusting rhythm
 NARRATION: Step 4: M'zeno slow movement
-NARRATION: Drill: Holding the shield in the traditional warrior posture
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 
@@ -132,7 +130,6 @@ MUSIC: lesson_slow
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Basic weight shift in time with the mbila
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -140,9 +137,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid generic movements; the dance must strictly follow the complex orchestral rhythms.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the rhythmic arm movements and shield positioning while seated, focusing on the upper body warrior gestures. · For children: A 'follow the master' game where children mimic the shield movements of the elders.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the rhythmic arm movements and shield positioning while seated, focusing on the upper body warrior gestures. · For children: A 'follow the master' game where children mimic the shield movements of the elders. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: .
@@ -152,17 +147,17 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Understand the basic timbila pulse.
+NARRATION: You can now: the first steps of Chopi Timbila.
 NARRATION: The performance serves as a chronicle of community events and a platform for social commentary.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Coordinate warrior steps with weaponry · 13 min
+## Chapter 2 · Building the dance — the building the dance of Chopi Timbila · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Coordinate warrior steps with weaponry.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Chopi Timbila.
 NARRATION: Level: intermediate. Difficulty of the dance overall: advanced.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
@@ -184,7 +179,6 @@ NEEDS: tempo, meter
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Warrior step (pas guerriers)
 NARRATION: Step 2: Shield positioning
-NARRATION: Drill: Executing the warrior step while maintaining shield position
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -193,7 +187,6 @@ MUSIC: lesson_slow
 NARRATION: Step 3: Spear thrusting rhythm
 NARRATION: Step 4: M'zeno slow movement
 NARRATION: Warrior Step: Rhythmic steps inspired by 19th-century military maneuvers
-NARRATION: Drill: Spear movements synchronized with the 'head-breaker' rhythm
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -202,7 +195,6 @@ MUSIC: lesson_slow
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Transitioning between slow and fast tempo sets
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -210,9 +202,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid generic movements; the dance must strictly follow the complex orchestral rhythms.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the rhythmic arm movements and shield positioning while seated, focusing on the upper body warrior gestures. · For children: A 'follow the master' game where children mimic the shield movements of the elders.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the rhythmic arm movements and shield positioning while seated, focusing on the upper body warrior gestures. · For children: A 'follow the master' game where children mimic the shield movements of the elders. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: .
@@ -222,17 +212,17 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Coordinate warrior steps with weaponry.
+NARRATION: You can now: the building the dance of Chopi Timbila.
 NARRATION: The tradition is maintained by timbila masters who transmit the craft and choreography from father to son, though specific historical names are not provided in the sources.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Master the ngodo sequence · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Chopi Timbila · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Master the ngodo sequence.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Chopi Timbila.
 NARRATION: Level: advanced. Difficulty of the dance overall: advanced.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
@@ -254,14 +244,12 @@ NEEDS: tempo, meter
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Spear thrusting rhythm
 NARRATION: Step 2: M'zeno slow movement
-NARRATION: Drill: Performing the complex footwork of the 10-set ngodo
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Warrior Step: Rhythmic steps inspired by 19th-century military maneuvers
-NARRATION: Drill: Integrating the satirical m'zeno gestures
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -270,7 +258,6 @@ MUSIC: lesson_slow
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Dancing against the polyrhythmic 'left-hand/right-hand' xylophone patterns
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -278,9 +265,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid generic movements; the dance must strictly follow the complex orchestral rhythms.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the rhythmic arm movements and shield positioning while seated, focusing on the upper body warrior gestures. · For children: A 'follow the master' game where children mimic the shield movements of the elders.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the rhythmic arm movements and shield positioning while seated, focusing on the upper body warrior gestures. · For children: A 'follow the master' game where children mimic the shield movements of the elders. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: .
@@ -290,7 +275,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the ngodo sequence.
+NARRATION: You can now: the dancing it fully of Chopi Timbila.
 NARRATION: The tradition is passed down through families, with children often playing and dancing alongside their grandfathers.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

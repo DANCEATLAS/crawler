@@ -92,11 +92,11 @@ NARRATION: Sources: 3 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the kneeling posture · 13 min
+## Chapter 1 · First steps — the first steps of Tufo · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the kneeling posture.
-NARRATION: Level: The Foundation. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Tufo.
+NARRATION: Level: beginner. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -119,7 +119,6 @@ NEEDS: tempo, meter
 NARRATION: Step 1: Kneel on the ground with a straight back
 NARRATION: Step 2: Sway the upper torso rhythmically from side to side
 NARRATION: Footwork from the sources: Traditionally none (kneeling); modern versions involve moving the whole body
-NARRATION: Drill: Maintain a stable kneeling position for 3 minutes
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -127,7 +126,6 @@ MUSIC: lesson_slow
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Incorporate head tilts synchronized with the torso movement
 NARRATION: Step 4: Sing in call-and-response while maintaining the torso rhythm
-NARRATION: Drill: Isolate the ribcage for side-to-side movement
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 
@@ -135,7 +133,6 @@ MUSIC: lesson_slow
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Synchronize head tilts with torso sways
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -143,9 +140,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Moving the lower body during the traditional kneeling sections
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: The dance is naturally suited for seniors as it was traditionally performed while kneeling; it can be easily adapted to a chair while focusing on the torso sways. · For children: A 'statue' game where children must move only their top half when the drums play and freeze when they stop.
 MUSIC: silence
-OPTIONS: Seated or supported option: The dance is naturally suited for seniors as it was traditionally performed while kneeling; it can be easily adapted to a chair while focusing on the torso sways. · For children: A 'statue' game where children must move only their top half when the drums play and freeze when they stop. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: .
@@ -155,18 +150,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the kneeling posture.
+NARRATION: You can now: the first steps of Tufo.
 NARRATION: Originally performed for Islamic holidays and festivals, Tufo has expanded to include social and political themes.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Coordinate singing and movement · 13 min
+## Chapter 2 · Building the dance — the building the dance of Tufo · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Coordinate singing and movement.
-NARRATION: Level: The Pulse. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Tufo.
+NARRATION: Level: intermediate. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -187,14 +182,12 @@ NEEDS: tempo, meter
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Transition to standing (modern variant) while maintaining upper body undulation
-NARRATION: Drill: Clap the basic tambourine rhythm while kneeling
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Kneeling Torso Sway: The traditional method of dancing while kneeling, moving only the upper half of the body.
-NARRATION: Drill: Practice call-and-response vocalizing while swaying
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -203,7 +196,6 @@ MUSIC: lesson_slow
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Maintain torso rhythm while changing vocal volume
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -211,9 +203,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Moving the lower body during the traditional kneeling sections
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: The dance is naturally suited for seniors as it was traditionally performed while kneeling; it can be easily adapted to a chair while focusing on the torso sways. · For children: A 'statue' game where children must move only their top half when the drums play and freeze when they stop.
 MUSIC: silence
-OPTIONS: Seated or supported option: The dance is naturally suited for seniors as it was traditionally performed while kneeling; it can be easily adapted to a chair while focusing on the torso sways. · For children: A 'statue' game where children must move only their top half when the drums play and freeze when they stop. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: .
@@ -223,18 +213,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Coordinate singing and movement.
+NARRATION: You can now: the building the dance of Tufo.
 NARRATION: Yussuf, a trader from Kilwa, is credited with bringing the dance to Mozambique in the 1930s.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Transition to standing movement · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Tufo · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Transition to standing movement.
-NARRATION: Level: The Evolution. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Tufo.
+NARRATION: Level: advanced. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -256,14 +246,12 @@ NEEDS: tempo, meter
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Sing in call-and-response while maintaining the torso rhythm
 NARRATION: Step 2: Transition to standing (modern variant) while maintaining upper body undulation
-NARRATION: Drill: Rise from kneeling to standing without breaking the torso rhythm
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Kneeling Torso Sway: The traditional method of dancing while kneeling, moving only the upper half of the body.
-NARRATION: Drill: Incorporate subtle weight shifts in the feet while standing
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -272,7 +260,6 @@ MUSIC: lesson_slow
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Execute a group formation change while maintaining the upper body undulation
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -280,9 +267,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Moving the lower body during the traditional kneeling sections
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: The dance is naturally suited for seniors as it was traditionally performed while kneeling; it can be easily adapted to a chair while focusing on the torso sways. · For children: A 'statue' game where children must move only their top half when the drums play and freeze when they stop.
 MUSIC: silence
-OPTIONS: Seated or supported option: The dance is naturally suited for seniors as it was traditionally performed while kneeling; it can be easily adapted to a chair while focusing on the torso sways. · For children: A 'statue' game where children must move only their top half when the drums play and freeze when they stop. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: .
@@ -292,7 +277,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Transition to standing movement.
+NARRATION: You can now: the dancing it fully of Tufo.
 NARRATION: Tufo is a product of Arab-Islamic influence merged with the matrilineal Makhuwa culture of Northern Mozambique.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

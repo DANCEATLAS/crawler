@@ -94,11 +94,11 @@ NARRATION: Sources: 3 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the basic foot pivot and slouched posture · 13 min
+## Chapter 1 · First steps — the first steps of Azonto · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the basic foot pivot and slouched posture.
-NARRATION: Level: Beginner. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Azonto.
+NARRATION: Level: beginner. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -122,7 +122,6 @@ NEEDS: tempo
 NARRATION: Step 1: Plant one foot firmly on the ground while resting the opposite foot on the ball to pivot and twist
 NARRATION: Step 2: Bend the knees and slouch the shoulders while tilting the head to one side
 NARRATION: Footwork from the sources: One foot is stiff and planted while the opposite foot stays on its ball to allow continuous pivoting and twisting
-NARRATION: Drill: Practice planting the right foot and twisting on the ball of the left foot
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -131,7 +130,6 @@ COUNTS: the teacher does not use a formal counting scheme, instead u · repetiti
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Execute circular hand motions flowing between head height and waist height
 NARRATION: Step 4: Mime a daily task such as driving, ironing, washing clothes, or styling hair while pivoting
-NARRATION: Drill: Add slouched shoulders, bent knees, and head tilt with facial expressions
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: the teacher does not use a formal counting scheme, instead u · repetitions: 3
@@ -148,9 +146,7 @@ MUSIC: lesson_slow then lesson_full
 NARRATION: Avoid rigid, stiff posture; the body must maintain slouch, active hips, and facial expression
 NARRATION: Teachers of this dance warn against: standing up straight while doing the twist
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform circular hand mime gestures (ironing, driving, washing) from a seated position while tapping alternating feet. · For children: Guess the Job: children dance the Azonto foot pivot while miming different professions for others to guess.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform circular hand mime gestures (ironing, driving, washing) from a seated position while tapping alternating feet. · For children: Guess the Job: children dance the Azonto foot pivot while miming different professions for others to guess. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: the teacher does not use a formal counting scheme, instead u.
@@ -160,18 +156,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the basic foot pivot and slouched posture.
+NARRATION: You can now: the first steps of Azonto.
 NARRATION: Azonto is a highly expressive, communicative dance centered around humor, self-expression, and coded messaging.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Integrate circular hand gestures and daily mime routines · 13 min
+## Chapter 2 · Building the dance — the building the dance of Azonto · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Integrate circular hand gestures and daily mime routines.
-NARRATION: Level: Intermediate. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Azonto.
+NARRATION: Level: intermediate. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -194,7 +190,6 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Plant one foot firmly on the ground while resting the opposite foot on the ball to pivot and twist
 NARRATION: Step 2: Bend the knees and slouch the shoulders while tilting the head to one side
-NARRATION: Drill: Combine foot pivots with the driving mime gesture
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -205,7 +200,6 @@ NARRATION: Step 3: Execute circular hand motions flowing between head height and
 NARRATION: Step 4: Mime a daily task such as driving, ironing, washing clothes, or styling hair while pivoting
 NARRATION: Ironing: Miming the back-and-forth motion of pressing clothes while pivoting on the ball of the foot
 NARRATION: Driving: Miming holding and turning a steering wheel paired with hip twists
-NARRATION: Drill: Transition between ironing, washing, and praying gestures while keeping rhythm
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -223,9 +217,7 @@ MUSIC: lesson_slow then lesson_full
 NARRATION: Avoid rigid, stiff posture; the body must maintain slouch, active hips, and facial expression
 NARRATION: Teachers of this dance warn against: standing up straight while doing the twist
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform circular hand mime gestures (ironing, driving, washing) from a seated position while tapping alternating feet. · For children: Guess the Job: children dance the Azonto foot pivot while miming different professions for others to guess.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform circular hand mime gestures (ironing, driving, washing) from a seated position while tapping alternating feet. · For children: Guess the Job: children dance the Azonto foot pivot while miming different professions for others to guess. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: the teacher does not use a formal counting scheme, instead u.
@@ -235,18 +227,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Integrate circular hand gestures and daily mime routines.
+NARRATION: You can now: the building the dance of Azonto.
 NARRATION: Key figures in the global rise of Azonto include Ghanaian national team footballer Asamoah Gyan, whose televised goal celebrations brought the dance to worldwide sports audiences.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Execute rapid transitions and battle improvisation · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Azonto · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Execute rapid transitions and battle improvisation.
-NARRATION: Level: Advanced. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Azonto.
+NARRATION: Level: advanced. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -269,7 +261,6 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Execute circular hand motions flowing between head height and waist height
 NARRATION: Step 2: Mime a daily task such as driving, ironing, washing clothes, or styling hair while pivoting
-NARRATION: Drill: Perform fast multi-level mime switches during freestyle battles
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -277,7 +268,6 @@ COUNTS: the teacher does not use a formal counting scheme, instead u · repetiti
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Washing: Miming scrubbing clothes or washing hands with circular arm gestures
-NARRATION: Drill: Incorporate complex footwork variations and acrobatic accents
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -295,9 +285,7 @@ MUSIC: lesson_slow then lesson_full
 NARRATION: Avoid rigid, stiff posture; the body must maintain slouch, active hips, and facial expression
 NARRATION: Teachers of this dance warn against: standing up straight while doing the twist
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform circular hand mime gestures (ironing, driving, washing) from a seated position while tapping alternating feet. · For children: Guess the Job: children dance the Azonto foot pivot while miming different professions for others to guess.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform circular hand mime gestures (ironing, driving, washing) from a seated position while tapping alternating feet. · For children: Guess the Job: children dance the Azonto foot pivot while miming different professions for others to guess. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: the teacher does not use a formal counting scheme, instead u.
@@ -307,7 +295,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Execute rapid transitions and battle improvisation.
+NARRATION: You can now: the dancing it fully of Azonto.
 NARRATION: Azonto directly descends from Apaa, an expressive Ga community dance style whose name translates to 'work'.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

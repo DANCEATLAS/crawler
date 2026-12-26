@@ -93,11 +93,11 @@ NARRATION: Sources: 3 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the basic swaying rhythm · 13 min
+## Chapter 1 · First steps — the first steps of Yangge · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the basic swaying rhythm.
-NARRATION: Level: The Pulse. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Yangge.
+NARRATION: Level: beginner. Difficulty of the dance overall: beginner.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -121,7 +121,6 @@ NEEDS: tempo
 NARRATION: Step 1: Step forward with the right foot
 NARRATION: Step 2: Step forward with the left foot
 NARRATION: Footwork from the sources: Three quick steps forward, one step backward, pause
-NARRATION: Drill: Side-to-side torso sway to the drum beat
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -130,7 +129,6 @@ COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Step forward with the right foot
 NARRATION: Step 4: Step backward with the left foot
-NARRATION: Drill: Arm swings with imaginary ribbons
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
@@ -139,7 +137,6 @@ COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Walking to the 4-count beat
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -147,9 +144,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Excessive makeup or 'erotic' movements in the reform style; ensure stilt safety in Gaoqiao variants
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the rhythmic arm swings and torso swaying while seated; use hand fans for visual effect. · For children: Follow-the-leader style using the 'Dragon Waves Its Tail' formation.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the rhythmic arm swings and torso swaying while seated; use hand fans for visual effect. · For children: Follow-the-leader style using the 'Dragon Waves Its Tail' formation. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4-5-6-7-8.
@@ -159,18 +154,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the basic swaying rhythm.
+NARRATION: You can now: the first steps of Yangge.
 NARRATION: Traditionally associated with the Lunar New Year and agricultural celebrations to express happiness.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Execute the standard footwork · 13 min
+## Chapter 2 · Building the dance — the building the dance of Yangge · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Execute the standard footwork.
-NARRATION: Level: The Reform Step. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Yangge.
+NARRATION: Level: intermediate. Difficulty of the dance overall: beginner.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -192,7 +187,6 @@ NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Pause and reset
-NARRATION: Drill: Three steps forward (R-L-R)
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -201,7 +195,6 @@ COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Double Cabbage Heart: A spiraling group movement
 NARRATION: Dragon Waves Its Tail: A snakelike line formation
-NARRATION: Drill: One step back (L)
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -211,7 +204,6 @@ COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: The 'pause' beat with a slight knee bounce
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -219,9 +211,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Excessive makeup or 'erotic' movements in the reform style; ensure stilt safety in Gaoqiao variants
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the rhythmic arm swings and torso swaying while seated; use hand fans for visual effect. · For children: Follow-the-leader style using the 'Dragon Waves Its Tail' formation.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the rhythmic arm swings and torso swaying while seated; use hand fans for visual effect. · For children: Follow-the-leader style using the 'Dragon Waves Its Tail' formation. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4-5-6-7-8.
@@ -231,18 +221,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Execute the standard footwork.
+NARRATION: You can now: the building the dance of Yangge.
 NARRATION: Li Jinghan and Sidney D. Gamble documented village versions in the 1930s.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Navigate group formations · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Yangge · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Navigate group formations.
-NARRATION: Level: The Procession. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Yangge.
+NARRATION: Level: advanced. Difficulty of the dance overall: beginner.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -265,7 +255,6 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Step backward with the left foot
 NARRATION: Step 2: Pause and reset
-NARRATION: Drill: Maintaining distance in a moving line
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -274,7 +263,6 @@ COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Double Cabbage Heart: A spiraling group movement
 NARRATION: Dragon Waves Its Tail: A snakelike line formation
-NARRATION: Drill: Executing the 'Dragon Waves Its Tail' snake turn
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -284,7 +272,6 @@ COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Coordinating fan snaps with the step-back
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -292,9 +279,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Excessive makeup or 'erotic' movements in the reform style; ensure stilt safety in Gaoqiao variants
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the rhythmic arm swings and torso swaying while seated; use hand fans for visual effect. · For children: Follow-the-leader style using the 'Dragon Waves Its Tail' formation.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the rhythmic arm swings and torso swaying while seated; use hand fans for visual effect. · For children: Follow-the-leader style using the 'Dragon Waves Its Tail' formation. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4-5-6-7-8.
@@ -304,7 +289,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Navigate group formations.
+NARRATION: You can now: the dancing it fully of Yangge.
 NARRATION: Derived from Song dynasty Village Music.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

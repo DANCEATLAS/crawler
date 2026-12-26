@@ -93,11 +93,11 @@ NARRATION: Sources: 8 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the basic 3/4 waltzing progression and posture without hand percussion. · 13 min
+## Chapter 1 · First steps — the first steps of Jota · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the basic 3/4 waltzing progression and posture without hand percussion..
-NARRATION: Level: Level 1: The Triple Foundation. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Jota.
+NARRATION: Level: beginner. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -121,7 +121,6 @@ NEEDS: tempo
 NARRATION: Step 1: Raise both arms high above the head in an open, curved carriage holding castanets.
 NARRATION: Step 2: Execute triple-time waltz-like travelling steps moving forward and backward with a partner.
 NARRATION: Footwork from the sources: Waltzing steps embellished with light spring-like hops on the balls of the feet, rapid foot shifts, and regional variations in sharpness.
-NARRATION: Drill: Practice the 1-2-3 travelling step forward and backward across the floor.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -130,7 +129,6 @@ COUNTS: 1-2-3 / 1-2-3-1-2-3 · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Incorporate small spring-like hops on the balls of the feet between changes of weight.
 NARRATION: Step 4: Click castanets or snap fingers (triscar) rhythmically on the main accents of the triple meter.
-NARRATION: Drill: Hold both arms in a curved position above the head for two consecutive minutes while stepping.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-2-3 / 1-2-3-1-2-3 · repetitions: 3
@@ -139,7 +137,6 @@ COUNTS: 1-2-3 / 1-2-3-1-2-3 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Coordinate step changes with a partner facing three feet away.
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -147,9 +144,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid excessive or exaggerated torso bending; maintain upright posture with arms held elevated rather than dropping elbows below shoulder line.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the 3/4 arm patterns overhead with castanets or finger clicks while seated, tapping alternate heels on beats 1, 2, and 3. · For children: A call-and-response circle game where children jump lightly on count one and click wooden rhythm sticks or finger snaps to mirror the lead dancer.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the 3/4 arm patterns overhead with castanets or finger clicks while seated, tapping alternate heels on beats 1, 2, and 3. · For children: A call-and-response circle game where children jump lightly on count one and click wooden rhythm sticks or finger snaps to mirror the lead dancer. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3 / 1-2-3-1-2-3.
@@ -159,18 +154,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the basic 3/4 waltzing progression and posture without hand percussion..
+NARRATION: You can now: the first steps of Jota.
 NARRATION: The song lyrics of the jota are commonly composed in eight-syllable quartets with assonance in the first and third lines.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Incorporate light hops and rhythmic castanet patterns into the basic footwork. · 13 min
+## Chapter 2 · Building the dance — the building the dance of Jota · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Incorporate light hops and rhythmic castanet patterns into the basic footwork..
-NARRATION: Level: Level 2: The Spring and Castanets. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Jota.
+NARRATION: Level: intermediate. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -193,7 +188,6 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Raise both arms high above the head in an open, curved carriage holding castanets.
 NARRATION: Step 2: Execute triple-time waltz-like travelling steps moving forward and backward with a partner.
-NARRATION: Drill: Execute low springs on beat one of each triple-meter measure.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -204,7 +198,6 @@ NARRATION: Step 3: Incorporate small spring-like hops on the balls of the feet b
 NARRATION: Step 4: Click castanets or snap fingers (triscar) rhythmically on the main accents of the triple meter.
 NARRATION: Pajariteu: An imperceptible, subtle movement of the hips performed by women in the Cantabrian jota montañesa.
 NARRATION: Rusquiu: A sharp, energetic motion executed by the male dancer in Cantabrian tradition.
-NARRATION: Drill: Isolate castanet rhythms using finger rolls and sharp strikes while standing in place.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -214,7 +207,6 @@ COUNTS: 1-2-3 / 1-2-3-1-2-3 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Combine footwork springs with steady castanet clicking in sync with an accompanying guitar.
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -222,9 +214,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid excessive or exaggerated torso bending; maintain upright posture with arms held elevated rather than dropping elbows below shoulder line.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the 3/4 arm patterns overhead with castanets or finger clicks while seated, tapping alternate heels on beats 1, 2, and 3. · For children: A call-and-response circle game where children jump lightly on count one and click wooden rhythm sticks or finger snaps to mirror the lead dancer.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the 3/4 arm patterns overhead with castanets or finger clicks while seated, tapping alternate heels on beats 1, 2, and 3. · For children: A call-and-response circle game where children jump lightly on count one and click wooden rhythm sticks or finger snaps to mirror the lead dancer. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3 / 1-2-3-1-2-3.
@@ -234,18 +224,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Incorporate light hops and rhythmic castanet patterns into the basic footwork..
+NARRATION: You can now: the building the dance of Jota.
 NARRATION: Celebrated Aragonese singers include historical masters such as Pedro Nadal ('el Royo del Rabal'), Mariano Malandía ('el Tuerto de las Tenerías'), Juanito Pardo, Cecilio Navarro, Jesús Gracia, José Iranzo ('el Pastor de Andorra'), and José Oto.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Execute directional changes, turns, and signature footwork at brisk festival tempos. · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Jota · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Execute directional changes, turns, and signature footwork at brisk festival tempos..
-NARRATION: Level: Level 3: Partner Figures and Speed. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Jota.
+NARRATION: Level: advanced. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -268,7 +258,6 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Incorporate small spring-like hops on the balls of the feet between changes of weight.
 NARRATION: Step 2: Click castanets or snap fingers (triscar) rhythmically on the main accents of the triple meter.
-NARRATION: Drill: Practice circular couple rotations around a central axis while maintaining eye contact.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -277,7 +266,6 @@ COUNTS: 1-2-3 / 1-2-3-1-2-3 · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Triscar: The rhythmic clicking of fingers used in place of or alongside castanet accompaniment.
 NARRATION: Tijireta: Intricate, rapid footwork patterns executed during Cantabrian regional jotas.
-NARRATION: Drill: Execute sharp direction changes and tijireta footwork without lowering the arms.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -287,7 +275,6 @@ COUNTS: 1-2-3 / 1-2-3-1-2-3 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Complete a three-copla sequence alternating between traveling steps and rapid stationary variations.
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -295,9 +282,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid excessive or exaggerated torso bending; maintain upright posture with arms held elevated rather than dropping elbows below shoulder line.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the 3/4 arm patterns overhead with castanets or finger clicks while seated, tapping alternate heels on beats 1, 2, and 3. · For children: A call-and-response circle game where children jump lightly on count one and click wooden rhythm sticks or finger snaps to mirror the lead dancer.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the 3/4 arm patterns overhead with castanets or finger clicks while seated, tapping alternate heels on beats 1, 2, and 3. · For children: A call-and-response circle game where children jump lightly on count one and click wooden rhythm sticks or finger snaps to mirror the lead dancer. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3 / 1-2-3-1-2-3.
@@ -307,7 +292,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Execute directional changes, turns, and signature footwork at brisk festival tempos..
+NARRATION: You can now: the dancing it fully of Jota.
 NARRATION: The jota is closely related to the Spanish fandango and influenced eighteenth-century boleros, such as the regional boleros of Alcañiz, Caspe, and Sallent de Gállego.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

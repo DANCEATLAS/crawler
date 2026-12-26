@@ -91,11 +91,11 @@ NARRATION: Sources: 3 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the non-traditional positions. · 13 min
+## Chapter 1 · First steps — the first steps of Grotesque dance · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the non-traditional positions..
-NARRATION: Level: The Stance. Difficulty of the dance overall: advanced.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Grotesque dance.
+NARRATION: Level: beginner. Difficulty of the dance overall: advanced.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -118,7 +118,6 @@ NEEDS: tempo, meter
 NARRATION: Step 1: Assume a 'false position' with feet turned slightly inward.
 NARRATION: Step 2: Execute a 'salto dell'impiccato' by jumping high with a rigid torso and limp arms.
 NARRATION: Footwork from the sources: Uses 'false positions' (inwardly turned) or 'Spanish positions' (neutral). Includes wrapping steps and sprung steps.
-NARRATION: Drill: Practice the 'false' inward-turned position without losing balance.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -126,7 +125,6 @@ MUSIC: lesson_slow
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Perform a 'cabriole' by beating the legs together in the air.
 NARRATION: Step 4: Execute a pirouette on one foot, maintaining balance for multiple rotations.
-NARRATION: Drill: Shift between Spanish neutral and French turnout to feel the difference.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 
@@ -134,7 +132,6 @@ MUSIC: lesson_slow
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Execute small 'sprung steps' from an inward-turned base.
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -142,9 +139,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid standard French turnout (en dehors) when performing specific grotesque positions; avoid 'amateur' two-footed pirouettes.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Focus on the 'vortex' energy in the torso and the 'hangman' arm contrast while seated. · For children: The 'Hangman's Tag': players must freeze in a 'salto dell'impiccato' pose when tagged.
 MUSIC: silence
-OPTIONS: Seated or supported option: Focus on the 'vortex' energy in the torso and the 'hangman' arm contrast while seated. · For children: The 'Hangman's Tag': players must freeze in a 'salto dell'impiccato' pose when tagged. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: .
@@ -154,18 +149,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the non-traditional positions..
+NARRATION: You can now: the first steps of Grotesque dance.
 NARRATION: Originally intended to amuse and entertain spectators or patrons as a contrast to serious courtly themes, it served as a 'comic' or 'lighthearted' counterpoint to the noble dance.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Generate kinetic energy from the core. · 13 min
+## Chapter 2 · Building the dance — the building the dance of Grotesque dance · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Generate kinetic energy from the core..
-NARRATION: Level: The Vortex. Difficulty of the dance overall: advanced.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Grotesque dance.
+NARRATION: Level: intermediate. Difficulty of the dance overall: advanced.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -186,7 +181,6 @@ NEEDS: tempo, meter
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Land on one foot with the second leg extended and detached in the air.
-NARRATION: Drill: Torso isolation drills to create the 'concentrated energy' feel.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -194,7 +188,6 @@ MUSIC: lesson_slow
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Salto dell'impiccato: Hangman's jump; high elevation with a rigid trunk and falling arms, landing on one foot.
 NARRATION: Pirouette on one foot: Revolving for as many turns as possible on a single leg.
-NARRATION: Drill: Single-foot balance drills preparing for multiple rotations.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -203,7 +196,6 @@ MUSIC: lesson_slow
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Controlled release: jumping from a crouched, high-tension position.
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -211,9 +203,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid standard French turnout (en dehors) when performing specific grotesque positions; avoid 'amateur' two-footed pirouettes.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Focus on the 'vortex' energy in the torso and the 'hangman' arm contrast while seated. · For children: The 'Hangman's Tag': players must freeze in a 'salto dell'impiccato' pose when tagged.
 MUSIC: silence
-OPTIONS: Seated or supported option: Focus on the 'vortex' energy in the torso and the 'hangman' arm contrast while seated. · For children: The 'Hangman's Tag': players must freeze in a 'salto dell'impiccato' pose when tagged. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: .
@@ -223,18 +213,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Generate kinetic energy from the core..
+NARRATION: You can now: the building the dance of Grotesque dance.
 NARRATION: Gennaro Magri is the central figure, whose 1779 treatise defended the style.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Execute signature jumps. · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Grotesque dance · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Execute signature jumps..
-NARRATION: Level: The Airborne Grotesque. Difficulty of the dance overall: advanced.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Grotesque dance.
+NARRATION: Level: advanced. Difficulty of the dance overall: advanced.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -256,14 +246,12 @@ NEEDS: tempo, meter
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Execute a pirouette on one foot, maintaining balance for multiple rotations.
 NARRATION: Step 2: Land on one foot with the second leg extended and detached in the air.
-NARRATION: Drill: Basic cabrioles (beating legs) with a focus on height.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Cabrioles: Airborne steps involving interweaving and beating the legs.
-NARRATION: Drill: The 'Hangman' arm drop: jumping while keeping the torso rigid and arms limp.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -272,7 +260,6 @@ MUSIC: lesson_slow
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Landing on one foot with the other leg 'detached' as high as possible.
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -280,9 +267,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid standard French turnout (en dehors) when performing specific grotesque positions; avoid 'amateur' two-footed pirouettes.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Focus on the 'vortex' energy in the torso and the 'hangman' arm contrast while seated. · For children: The 'Hangman's Tag': players must freeze in a 'salto dell'impiccato' pose when tagged.
 MUSIC: silence
-OPTIONS: Seated or supported option: Focus on the 'vortex' energy in the torso and the 'hangman' arm contrast while seated. · For children: The 'Hangman's Tag': players must freeze in a 'salto dell'impiccato' pose when tagged. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: .
@@ -292,7 +277,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Execute signature jumps..
+NARRATION: You can now: the dancing it fully of Grotesque dance.
 NARRATION: It evolved from the anti-masque and the 17th-century 'entrée de ballet' into a formal category of theatrical dance that influenced later character dance in classical ballet.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

@@ -85,10 +85,10 @@ NARRATION: Sources: 2 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Learn the basic three-beat step pattern · 13 min
+## Chapter 1 · First steps — the first steps of Slängpolska · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Learn the basic three-beat step pattern.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Slängpolska.
 NARRATION: Level: beginner. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
@@ -111,7 +111,6 @@ NEEDS: tempo
 NARRATION: Step 1: One long step
 NARRATION: Step 2: Two short steps
 NARRATION: Footwork from the sources: Four steps distributed over three beats: one long, two short, one long
-NARRATION: Drill: Step long, two short, one long on 3/4 time
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -119,7 +118,6 @@ COUNTS: 1-2-3, 2-2-3 (three counts a bar) · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: One long step
-NARRATION: Drill: Practice weight distribution across equal beats
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-2-3, 2-2-3 (three counts a bar) · repetitions: 3
@@ -134,9 +132,7 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 ON SCREEN: Correction withheld until evidence is available
-ON SCREEN: Options card: Seated or supported option: Seated upper-body hold and arm extensions mimicking the centrifugal spin without rotation. · For children: A partner game where children spin with outstretched arms, freeze on a clap, and find a new hold.
 MUSIC: silence
-OPTIONS: Seated or supported option: Seated upper-body hold and arm extensions mimicking the centrifugal spin without rotation. · For children: A partner game where children spin with outstretched arms, freeze on a clap, and find a new hold. (options are derived teaching suggestions, not facts from the sources)
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
@@ -147,16 +143,16 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Learn the basic three-beat step pattern.
+NARRATION: You can now: the first steps of Slängpolska.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Master Type 1 holds and the hand-clap break · 13 min
+## Chapter 2 · Building the dance — the building the dance of Slängpolska · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Master Type 1 holds and the hand-clap break.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Slängpolska.
 NARRATION: Level: intermediate. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
@@ -178,7 +174,6 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: One long step
 NARRATION: Step 2: Two short steps
-NARRATION: Drill: Crossed-hand centrifugal spinning with a partner
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -188,7 +183,6 @@ COUNTS: 1-2-3, 2-2-3 (three counts a bar) · repetitions: 3
 NARRATION: Step 3: One long step
 NARRATION: Centrifugal Spin: Spinning around a partner while holding crossed hands outstretched with centrifugal force
 NARRATION: Hold Break and Clap: Spinning out from a hold, executing a solo spin with a hand clap, and returning to the hold
-NARRATION: Drill: Spinning out, solo spin with a clap, and returning to hold
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -204,9 +198,7 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 ON SCREEN: Correction withheld until evidence is available
-ON SCREEN: Options card: Seated or supported option: Seated upper-body hold and arm extensions mimicking the centrifugal spin without rotation. · For children: A partner game where children spin with outstretched arms, freeze on a clap, and find a new hold.
 MUSIC: silence
-OPTIONS: Seated or supported option: Seated upper-body hold and arm extensions mimicking the centrifugal spin without rotation. · For children: A partner game where children spin with outstretched arms, freeze on a clap, and find a new hold. (options are derived teaching suggestions, not facts from the sources)
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
@@ -217,16 +209,16 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master Type 1 holds and the hand-clap break.
+NARRATION: You can now: the building the dance of Slängpolska.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Execute the high-tempo Type 2 rotational jump · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Slängpolska · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Execute the high-tempo Type 2 rotational jump.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Slängpolska.
 NARRATION: Level: advanced. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
@@ -248,7 +240,6 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Two short steps
 NARRATION: Step 2: One long step
-NARRATION: Drill: Counterclockwise room navigation
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -257,7 +248,6 @@ COUNTS: 1-2-3, 2-2-3 (three counts a bar) · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Centrifugal Spin: Spinning around a partner while holding crossed hands outstretched with centrifugal force
 NARRATION: Hold Break and Clap: Spinning out from a hold, executing a solo spin with a hand clap, and returning to the hold
-NARRATION: Drill: Adding the per-measure jump or lift during rotation
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -273,9 +263,7 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 ON SCREEN: Correction withheld until evidence is available
-ON SCREEN: Options card: Seated or supported option: Seated upper-body hold and arm extensions mimicking the centrifugal spin without rotation. · For children: A partner game where children spin with outstretched arms, freeze on a clap, and find a new hold.
 MUSIC: silence
-OPTIONS: Seated or supported option: Seated upper-body hold and arm extensions mimicking the centrifugal spin without rotation. · For children: A partner game where children spin with outstretched arms, freeze on a clap, and find a new hold. (options are derived teaching suggestions, not facts from the sources)
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
@@ -286,7 +274,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Execute the high-tempo Type 2 rotational jump.
+NARRATION: You can now: the dancing it fully of Slängpolska.
 NARRATION: Part of the Swedish polska tradition, with structural similarities to Norwegian gangar and bonde dances.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

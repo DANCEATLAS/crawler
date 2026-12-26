@@ -89,11 +89,11 @@ NARRATION: Sources: 8 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the basic 3/4 box step and right turn · 13 min
+## Chapter 1 · First steps — the first steps of Waltz · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the basic 3/4 box step and right turn.
-NARRATION: Level: Beginner. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Waltz.
+NARRATION: Level: beginner. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -116,7 +116,6 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NARRATION: Step 1: Man steps backward on left foot (woman forward on right) on beat one.
 NARRATION: Step 2: Man steps side right, woman side left on beat two.
 NARRATION: Footwork from the sources: Sliding steps executing a 1-2-3 count with alternating rotation directions
-NARRATION: Drill: Weight shifts on 3/4 count
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -124,7 +123,6 @@ COUNTS: 1-2-3-4-5-6 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Man closes left foot to right, woman closes right to left on beat three.
-NARRATION: Drill: Side-by-side progression
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4-5-6 · repetitions: 3
@@ -133,7 +131,6 @@ COUNTS: 1-2-3-4-5-6 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Basic closed-hold right turn
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -142,9 +139,7 @@ MUSIC: lesson_slow then lesson_full
 NARRATION: Breaking the closed embrace in International Standard style; leaning away from the shared axis during turns
 NARRATION: Teachers of this dance warn against: pulling on the frame instead of keeping it constant
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Seated upper-body sway and gentle foot taps following the 3/4 oom-pah-pah rhythm. · For children: Chasing-star circle game holding hands and stepping in 3/4 rhythm.
 MUSIC: silence
-OPTIONS: Seated or supported option: Seated upper-body sway and gentle foot taps following the 3/4 oom-pah-pah rhythm. · For children: Chasing-star circle game holding hands and stepping in 3/4 rhythm. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4-5-6.
@@ -154,18 +149,18 @@ ON SCREEN: Track: lesson_full at 84 bpm
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the basic 3/4 box step and right turn.
+NARRATION: You can now: the first steps of Waltz.
 NARRATION: Originally a peasant celebration of bodily energy and rotational momentum, it transformed into a badge of bourgeois modernity and romantic expression.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Maintain smooth rotational momentum without losing balance · 13 min
+## Chapter 2 · Building the dance — the building the dance of Waltz · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Maintain smooth rotational momentum without losing balance.
-NARRATION: Level: Intermediate. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Waltz.
+NARRATION: Level: intermediate. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -187,7 +182,6 @@ MUSIC: lesson_slow (clicks only until the step lands)
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Man steps backward on left foot (woman forward on right) on beat one.
 NARRATION: Step 2: Man steps side right, woman side left on beat two.
-NARRATION: Drill: Heel-toe transitions
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -197,7 +191,6 @@ COUNTS: 1-2-3-4-5-6 · repetitions: 3
 NARRATION: Step 3: Man closes left foot to right, woman closes right to left on beat three.
 NARRATION: Natural Turn: A six-step clockwise rotating figure traveling along the line of dance
 NARRATION: Hesitation Change: A temporary halt on the standing foot with the moving foot suspended during a full bar
-NARRATION: Drill: Left turns (tour à gauche)
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -207,7 +200,6 @@ COUNTS: 1-2-3-4-5-6 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Hesitation steps
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -216,9 +208,7 @@ MUSIC: lesson_slow then lesson_full
 NARRATION: Breaking the closed embrace in International Standard style; leaning away from the shared axis during turns
 NARRATION: Teachers of this dance warn against: pulling on the frame instead of keeping it constant
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Seated upper-body sway and gentle foot taps following the 3/4 oom-pah-pah rhythm. · For children: Chasing-star circle game holding hands and stepping in 3/4 rhythm.
 MUSIC: silence
-OPTIONS: Seated or supported option: Seated upper-body sway and gentle foot taps following the 3/4 oom-pah-pah rhythm. · For children: Chasing-star circle game holding hands and stepping in 3/4 rhythm. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4-5-6.
@@ -228,18 +218,18 @@ ON SCREEN: Track: lesson_full at 84 bpm
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Maintain smooth rotational momentum without losing balance.
+NARRATION: You can now: the building the dance of Waltz.
 NARRATION: Johann Strauss I, Johann Strauss II (the 'Waltz King'), Joseph Lanner, and dance master Thomas Wilson, who published early instructional manuals in 1816.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Incorporate Viennese speed and dynamic rise and fall · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Waltz · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Incorporate Viennese speed and dynamic rise and fall.
-NARRATION: Level: Advanced. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Waltz.
+NARRATION: Level: advanced. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -261,7 +251,6 @@ MUSIC: lesson_slow (clicks only until the step lands)
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Man steps side right, woman side left on beat two.
 NARRATION: Step 2: Man closes left foot to right, woman closes right to left on beat three.
-NARRATION: Drill: High-tempo 180 bpm rotations
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -270,7 +259,6 @@ COUNTS: 1-2-3-4-5-6 · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Natural Turn: A six-step clockwise rotating figure traveling along the line of dance
 NARRATION: Hesitation Change: A temporary halt on the standing foot with the moving foot suspended during a full bar
-NARRATION: Drill: Open American-style figures
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -280,7 +268,6 @@ COUNTS: 1-2-3-4-5-6 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Folk irregular meter 5/4 waltzes
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -289,9 +276,7 @@ MUSIC: lesson_slow then lesson_full
 NARRATION: Breaking the closed embrace in International Standard style; leaning away from the shared axis during turns
 NARRATION: Teachers of this dance warn against: pulling on the frame instead of keeping it constant
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Seated upper-body sway and gentle foot taps following the 3/4 oom-pah-pah rhythm. · For children: Chasing-star circle game holding hands and stepping in 3/4 rhythm.
 MUSIC: silence
-OPTIONS: Seated or supported option: Seated upper-body sway and gentle foot taps following the 3/4 oom-pah-pah rhythm. · For children: Chasing-star circle game holding hands and stepping in 3/4 rhythm. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4-5-6.
@@ -301,7 +286,7 @@ ON SCREEN: Track: lesson_full at 84 bpm
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Incorporate Viennese speed and dynamic rise and fall.
+NARRATION: You can now: the dancing it fully of Waltz.
 NARRATION: Descended from the Alpine ländler and the German allemande, with ancestral ties claimed by some historians to the 16th-century volta.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

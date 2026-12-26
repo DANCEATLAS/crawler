@@ -85,11 +85,11 @@ NARRATION: Sources: 9 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master basic model poses and hand performance. · 13 min
+## Chapter 1 · First steps — the first steps of Vogue · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master basic model poses and hand performance..
-NARRATION: Level: Beginner. Difficulty of the dance overall: advanced.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Vogue.
+NARRATION: Level: beginner. Difficulty of the dance overall: advanced.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -112,7 +112,6 @@ NEEDS: tempo, meter
 NARRATION: Step 1: Hold static fashion magazine poses with angular arm placements
 NARRATION: Step 2: Execute a catwalk with crossed feet and side-to-side hip sashes
 NARRATION: Footwork from the sources: Precise steps including catwalking, duckwalking, and spins with dramatic floor dips.
-NARRATION: Drill: Hold static fashion magazine poses for 30 seconds
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -121,7 +120,6 @@ COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Perform a duckwalk by squatting on heels and kicking feet forward on the beat
 NARRATION: Step 4: Execute hand performance illusions to frame the face
-NARRATION: Drill: Execute basic hand illusions and wrist rotations
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
@@ -130,7 +128,6 @@ COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Practice structured runway walks
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -141,9 +138,7 @@ NARRATION: Teachers of this dance warn against: crossing over while walking
 NARRATION: Teachers of this dance warn against: having a wide stance
 NARRATION: Teachers of this dance warn against: favoring one side
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Seated upper-body hand performance and model pose styling from a stable chair. · For children: A statuesque modeling freeze game mimicking fashion magazine covers on musical cues.
 MUSIC: silence
-OPTIONS: Seated or supported option: Seated upper-body hand performance and model pose styling from a stable chair. · For children: A statuesque modeling freeze game mimicking fashion magazine covers on musical cues. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4-5-6-7-8.
@@ -153,7 +148,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master basic model poses and hand performance..
+NARRATION: You can now: the first steps of Vogue.
 NARRATION: Practised during competitive balls hosted by 'houses'—chosen families that offer social support and collective identity for marginalized LGBTQ individuals.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
@@ -212,9 +207,7 @@ NARRATION: Teachers of this dance warn against: crossing over while walking
 NARRATION: Teachers of this dance warn against: having a wide stance
 NARRATION: Teachers of this dance warn against: favoring one side
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Seated upper-body hand performance and model pose styling from a stable chair. · For children: A statuesque modeling freeze game mimicking fashion magazine covers on musical cues.
 MUSIC: silence
-OPTIONS: Seated or supported option: Seated upper-body hand performance and model pose styling from a stable chair. · For children: A statuesque modeling freeze game mimicking fashion magazine covers on musical cues. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4-5-6-7-8.
@@ -284,9 +277,7 @@ NARRATION: Teachers of this dance warn against: crossing over while walking
 NARRATION: Teachers of this dance warn against: having a wide stance
 NARRATION: Teachers of this dance warn against: favoring one side
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Seated upper-body hand performance and model pose styling from a stable chair. · For children: A statuesque modeling freeze game mimicking fashion magazine covers on musical cues.
 MUSIC: silence
-OPTIONS: Seated or supported option: Seated upper-body hand performance and model pose styling from a stable chair. · For children: A statuesque modeling freeze game mimicking fashion magazine covers on musical cues. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4-5-6-7-8.

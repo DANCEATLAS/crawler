@@ -2,7 +2,7 @@
  "slug": "huapango",
  "name": "Huapango",
  "pack_version": "e2",
- "built_at": "2026-12-26T03:48:17Z",
+ "built_at": "2026-12-26T07:57:20Z",
  "researched_at": "2026-12-23T17:38:42Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -125,7 +125,7 @@
      "The traditional ensemble is the 'trio huasteco,' comprising a violin for the melody, a jarana huasteca (small five-stringed instrument) for harmony, and a quinta huapanguera (large five- or eight-stringed guitar) for the deep rhythmic base.",
      "The music is characterized by the use of falsetto singing and improvised verses.",
      "Listen for the Violin, Jarana huasteca, Quinta huapanguera.",
-     "The pulse is 6/8 and 3/4 at about 150 beats a minute.",
+     "The pulse is 6/8 and 3/4.",
      "A bright, driving sound dominated by the agile, often improvised melody of a violin, supported by the percussive strumming of the jarana and the deep, resonant thrum of the huapanguera. The texture is punctuated by high-pitched falsetto vocals and the sharp, rhythmic clatter of feet on wood."
     ],
     "on_screen": [
@@ -133,7 +133,10 @@
      "Listen later: El Querreque — Various Trio Huastecos; Huapango — José Pablo Moncayo",
      "Waveform or rhythm-pattern graphic: Sesquialtera (alternating duple and triple feel)"
     ],
-    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original"
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "tempo"
+    ]
    },
    {
     "code": "costume",
@@ -256,9 +259,12 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 105 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
@@ -333,7 +339,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 150 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -398,9 +404,12 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 105 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
@@ -476,7 +485,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 150 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -541,9 +550,12 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 105 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
@@ -617,7 +629,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 150 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -643,7 +655,7 @@
   "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
   "rights_status": "not_assessed",
   "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
-  "tempo_bpm": 150,
+  "tempo_bpm": null,
   "meter": "6/8 and 3/4",
   "rhythm_pattern": "Sesquialtera (alternating duple and triple feel)",
   "instruments": [
@@ -664,7 +676,7 @@
    "El Querreque — Various Trio Huastecos",
    "Huapango — José Pablo Moncayo"
   ],
-  "prompt": "Original instrumental composition in the musical world of Huapango (Mexico). Meter 6/8 and 3/4. Tempo about 150 bpm. Rhythm pattern: Sesquialtera (alternating duple and triple feel). Instruments: Violin, Jarana huasteca, Quinta huapanguera. Vocal style: Falsetto, often in duet or alternating verses. Form: Instrumental introductions and interludes (violin) alternating with sung verses (coplas). Mood: energetic, festive, rhythmic, witty. It should sound like this: A bright, driving sound dominated by the agile, often improvised melody of a violin, supported by the percussive strumming of the jarana and the deep, resonant thrum of the huapanguera. The texture is punctuated by high-pitched falsetto vocals and the sharp, rhythmic clatter of feet on wood. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "prompt": "Original instrumental composition in the musical world of Huapango (Mexico). Meter 6/8 and 3/4. Rhythm pattern: Sesquialtera (alternating duple and triple feel). Instruments: Violin, Jarana huasteca, Quinta huapanguera. Vocal style: Falsetto, often in duet or alternating verses. Form: Instrumental introductions and interludes (violin) alternating with sung verses (coplas). Mood: energetic, festive, rhythmic, witty. It should sound like this: A bright, driving sound dominated by the agile, often improvised melody of a violin, supported by the percussive strumming of the jarana and the deep, resonant thrum of the huapanguera. The texture is punctuated by high-pitched falsetto vocals and the sharp, rhythmic clatter of feet on wood. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
   "tracks": [
    {
     "id": "theme",
@@ -680,13 +692,13 @@
     "id": "lesson_slow",
     "use": "chapters: step practice",
     "length_s": 240,
-    "tempo_bpm": 105
+    "tempo_bpm": null
    },
    {
     "id": "lesson_full",
     "use": "chapters: dance it to the music",
     "length_s": 240,
-    "tempo_bpm": 150
+    "tempo_bpm": null
    }
   ],
   "rules": [
@@ -798,6 +810,7 @@
   ]
  },
  "gaps": [
+  "tempo (bpm)",
   "a verified recording to listen to",
   "licensed reference footage"
  ],
@@ -811,6 +824,6 @@
  "claims_verified": 7,
  "claims": 7,
  "polished": false,
- "input_fingerprint": "868524789b302a1057b7e70e18969ab1f47f3378ff5769cebc78de4e5cca37a8",
+ "input_fingerprint": "e9d94b897d1c889ce8c987e5a8ed2e6d76501b9d1dcf67ac72bba61604c07975",
  "hero_checked": "pass"
 }

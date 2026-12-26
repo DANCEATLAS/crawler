@@ -116,7 +116,7 @@
    "level_notes": "Beginners start with basic steps and simple formations; advanced dancers perform complex patterns and solo sections"
   },
   "music_profile": {
-   "tempo_bpm": "Varies by dance style; e.g., Cha Cha ~120 bpm, Waltz ~84 bpm",
+   "tempo_bpm": "not described in sources",
    "meter": "Varies by dance; Latin dances often in 4/4, Waltz in 3/4",
    "rhythm_pattern": "Characteristic rhythms of each dance (e.g., Cha Cha syncopated steps, Waltz flowing 3/4)",
    "instruments": [],
@@ -212,42 +212,14 @@
     "Competition scenes from Blackpool Dance Festival",
     "Closing with the global growth and future of formation dance"
    ],
-   "lesson_ladder": [
-    {
-     "level": "Beginner",
-     "goal": "Learn basic ballroom steps and simple formations",
-     "drills": [
-      "Basic Cha Cha step",
-      "Forming a line",
-      "Walking on beat"
-     ]
-    },
-    {
-     "level": "Intermediate",
-     "goal": "Perform synchronized patterns and transitions",
-     "drills": [
-      "Diamond formation",
-      "Chain reaction practice",
-      "Timing with gong"
-     ]
-    },
-    {
-     "level": "Advanced",
-     "goal": "Master solo sections and complex choreography",
-     "drills": [
-      "Roundabout execution",
-      "Velberter Rose figure",
-      "Smooth walk-off"
-     ]
-    }
-   ],
+   "lesson_ladder": [],
    "visual_motifs": [
     "Geometric floor patterns",
     "Elegant ballroom attire",
     "Gong signal",
     "Team synchronization"
    ],
-   "instructor_persona": "Experienced formation dance coach with competition background",
+   "instructor_persona": "",
    "music_cue": "Medley of Latin and Standard ballroom rhythms with clear beat"
   },
   "connections": [
@@ -269,19 +241,7 @@
   ],
   "tradition_status": "living",
   "adaptations": {
-   "seniors": {
-    "seated_version": "not derivable yet",
-    "standing_version": "not derivable yet",
-    "tempo_and_range": "not derivable yet",
-    "counts": "not derivable yet",
-    "avoid": []
-   },
-   "children": {
-    "game_version": "not derivable yet",
-    "duration_minutes": "not derivable yet",
-    "counts": "not derivable yet",
-    "avoid": []
-   },
+   "withheld": "not written: nothing in the sources teaches it",
    "derived": true
   },
   "confidence": 0.95,
@@ -443,5 +403,10 @@
  "unesco_ref": null,
  "unesco_related": null,
  "coords": null,
- "llm_calls": 45
+ "llm_calls": 45,
+ "tempo_check": {
+  "on": "2026-12-26",
+  "stands_in_the_sources": false,
+  "was": "Varies by dance style; e.g., Cha Cha ~120 bpm, Waltz ~84 bpm"
+ }
 }

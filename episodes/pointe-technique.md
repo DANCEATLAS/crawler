@@ -2,7 +2,7 @@
 
 *Status: draft · built 2026-12-26 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): a verified recording to listen to; licensed reference footage
+**Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; licensed reference footage
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)
@@ -46,12 +46,13 @@ MUSIC: diegetic (the video's own sound), underscore under narration
 NARRATION: Pointe work is set to orchestral classical ballet scores, romantic compositions, and contemporary music.
 NARRATION: Slow adagios utilize controlled relevé and piqué movements to match lyrical, sustained melodies played by strings and woodwinds.
 NARRATION: Listen for the Orchestral strings, Woodwinds, Brass, Timpani.
-NARRATION: The pulse is 2/4, 3/4, 4/4, or 6/8 at about 110 beats a minute.
+NARRATION: The pulse is 2/4, 3/4, 4/4, or 6/8.
 NARRATION: Pointe work is accompanied by full symphonic or chamber orchestration. Soft, sustained string and woodwind passages support slow adagio extensions and balances, while crisp staccato rhythms and percussion punctuate rapid jumps, turns, and allegro footwork.
 ON SCREEN: Instrument names on screen as each is mentioned
 ON SCREEN: Verified recording — MISSING
 ON SCREEN: Waveform or rhythm-pattern graphic: Varies from sustained, lyrical adagio rhythms to sharp, accented allegro pulse patterns.
 MUSIC: the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original
+NEEDS: tempo
 
 ### 6. The costume and the setting (60 s) · `costume`
 NARRATION: Pointe technique requires specialized pointe shoes constructed from structural layers of fabric, paper, cardboard, paste, and leather, topped with satin and secured with satin ribbons and elastic bands.
@@ -90,11 +91,11 @@ NARRATION: Sources: 6 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Build ankle, leg, and core strength at the barre. · 13 min
+## Chapter 1 · First steps — the first steps of Pointe technique · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Build ankle, leg, and core strength at the barre..
-NARRATION: Level: Pre-Pointe Foundation. Difficulty of the dance overall: advanced.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Pointe technique.
+NARRATION: Level: beginner. Difficulty of the dance overall: advanced.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -110,14 +111,14 @@ NARRATION: Count: 1-2-3-4 / 5-6-7-8. The meter is 2/4, 3/4, 4/4, or 6/8.
 NARRATION: Rhythm pattern: Varies from sustained, lyrical adagio rhythms to sharp, accented allegro pulse patterns..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 77 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Relevé: smooth articulation of the foot rolling from flat or demi-pointe onto full pointe
 NARRATION: Step 2: Échappé: sliding the feet from a closed position to an open position en pointe
 NARRATION: Footwork from the sources: Extending the foot so the instep is fully stretched, toes perpendicular to the floor, resting squarely on the flat platform of the toe box.
-NARRATION: Drill: Barre relevés in first and second positions
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -126,7 +127,6 @@ COUNTS: 1-2-3-4 / 5-6-7-8 · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Piqué: stepping directly onto a straight leg on full pointe
 NARRATION: Step 4: Sauté en pointe: springing into the air from plié and landing directly on the tips of the shoes
-NARRATION: Drill: Tendus and jetés focusing on full instep extension
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4 / 5-6-7-8 · repetitions: 3
@@ -135,7 +135,6 @@ COUNTS: 1-2-3-4 / 5-6-7-8 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Two-foot balances in demi-pointe
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -146,30 +145,28 @@ NARRATION: Teachers of this dance warn against: not working hard enough if the e
 NARRATION: Teachers of this dance warn against: wrapping ribbons too many times
 NARRATION: Teachers of this dance warn against: using too much padding
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform ankle plantarflexion and dorsiflexion articulation, toe points, and port de bras while seated upright in a chair. · For children: Pre-pointe balance games on soft flat shoes, practicing 'tiptoe tall as a giraffe' while maintaining straight posture.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform ankle plantarflexion and dorsiflexion articulation, toe points, and port de bras while seated upright in a chair. · For children: Pre-pointe balance games on soft flat shoes, practicing 'tiptoe tall as a giraffe' while maintaining straight posture. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4 / 5-6-7-8.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 110 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Build ankle, leg, and core strength at the barre..
+NARRATION: You can now: the first steps of Pointe technique.
 NARRATION: Originally developed in the Romantic era to symbolize supernatural weightlessness, spiritual grace, and ethereal figures like sylphs and Willis, pointe technique became a core aesthetic component of 19th-century classical repertory including Swan Lake, The Sleeping Beauty, and The Nutcracker.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Master proper weight placement on full pointe at the barre. · 13 min
+## Chapter 2 · Building the dance — the building the dance of Pointe technique · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Master proper weight placement on full pointe at the barre..
-NARRATION: Level: Introductory Pointe Work. Difficulty of the dance overall: advanced.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Pointe technique.
+NARRATION: Level: intermediate. Difficulty of the dance overall: advanced.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -185,13 +182,13 @@ NARRATION: Count: 1-2-3-4 / 5-6-7-8. The meter is 2/4, 3/4, 4/4, or 6/8.
 NARRATION: Rhythm pattern: Varies from sustained, lyrical adagio rhythms to sharp, accented allegro pulse patterns..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 77 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Pas de bourrée en pointe: small, quick travelling steps performed while maintaining full height on pointe
 NARRATION: Step 2: Retiré en pointe: drawing one foot up to the knee of the supporting leg while standing en pointe
-NARRATION: Drill: Two-foot relevés rolling up through demi-pointe
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -200,7 +197,6 @@ COUNTS: 1-2-3-4 / 5-6-7-8 · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Relevé en pointe: Rolling up smoothly through the foot to balance on the shoe platform.
 NARRATION: Piqué sur la pointe: Stepping out directly onto a fully extended vertical leg.
-NARRATION: Drill: Échappé to second position en pointe
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -210,7 +206,6 @@ COUNTS: 1-2-3-4 / 5-6-7-8 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Pas de bourrée transitions holding barre support
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -221,30 +216,28 @@ NARRATION: Teachers of this dance warn against: not working hard enough if the e
 NARRATION: Teachers of this dance warn against: wrapping ribbons too many times
 NARRATION: Teachers of this dance warn against: using too much padding
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform ankle plantarflexion and dorsiflexion articulation, toe points, and port de bras while seated upright in a chair. · For children: Pre-pointe balance games on soft flat shoes, practicing 'tiptoe tall as a giraffe' while maintaining straight posture.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform ankle plantarflexion and dorsiflexion articulation, toe points, and port de bras while seated upright in a chair. · For children: Pre-pointe balance games on soft flat shoes, practicing 'tiptoe tall as a giraffe' while maintaining straight posture. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4 / 5-6-7-8.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Stage-wide spatial movement, linear corps de ballet patterns, circular turn paths, and stationary center balances.
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 110 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master proper weight placement on full pointe at the barre..
+NARRATION: You can now: the building the dance of Pointe technique.
 NARRATION: Historical pioneers of pointe work include Geneviève Gosselin, Amalia Brugnoli, Marie Taglioni, and Anna Pavlova.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Execute single-leg balances and dynamic transitions away from the barre. · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Pointe technique · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Execute single-leg balances and dynamic transitions away from the barre..
-NARRATION: Level: Center Precision. Difficulty of the dance overall: advanced.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Pointe technique.
+NARRATION: Level: advanced. Difficulty of the dance overall: advanced.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -260,13 +253,13 @@ NARRATION: Count: 1-2-3-4 / 5-6-7-8. The meter is 2/4, 3/4, 4/4, or 6/8.
 NARRATION: Rhythm pattern: Varies from sustained, lyrical adagio rhythms to sharp, accented allegro pulse patterns..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 77 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Pas de bourrée en pointe: small, quick travelling steps performed while maintaining full height on pointe
 NARRATION: Step 2: Retiré en pointe: drawing one foot up to the knee of the supporting leg while standing en pointe
-NARRATION: Drill: Center relevés on one foot
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -274,7 +267,6 @@ COUNTS: 1-2-3-4 / 5-6-7-8 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Sauté en pointe: Springing off the floor and landing directly en pointe.
-NARRATION: Drill: Piqué turns across the diagonal
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -284,7 +276,6 @@ COUNTS: 1-2-3-4 / 5-6-7-8 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Retiré balances en pointe
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -295,19 +286,17 @@ NARRATION: Teachers of this dance warn against: not working hard enough if the e
 NARRATION: Teachers of this dance warn against: wrapping ribbons too many times
 NARRATION: Teachers of this dance warn against: using too much padding
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform ankle plantarflexion and dorsiflexion articulation, toe points, and port de bras while seated upright in a chair. · For children: Pre-pointe balance games on soft flat shoes, practicing 'tiptoe tall as a giraffe' while maintaining straight posture.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform ankle plantarflexion and dorsiflexion articulation, toe points, and port de bras while seated upright in a chair. · For children: Pre-pointe balance games on soft flat shoes, practicing 'tiptoe tall as a giraffe' while maintaining straight posture. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4 / 5-6-7-8.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Stage-wide spatial movement, linear corps de ballet patterns, circular turn paths, and stationary center balances.
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 110 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Execute single-leg balances and dynamic transitions away from the barre..
+NARRATION: You can now: the dancing it fully of Pointe technique.
 NARRATION: Pointe technique descended from 18th-century French and Italian classical ballet traditions, evolving through Romantic ballet in Paris and 19th-century Russian Imperial academies into modern classical and contemporary ballet frameworks worldwide.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts
@@ -316,9 +305,9 @@ MUSIC: theme (10 s)
 
 ## Music brief (original, copyright-free)
 
-Original instrumental composition in the musical world of Pointe technique (France, Italy). Meter 2/4, 3/4, 4/4, or 6/8. Tempo about 110 bpm. Rhythm pattern: Varies from sustained, lyrical adagio rhythms to sharp, accented allegro pulse patterns.. Instruments: Orchestral strings, Woodwinds, Brass, Timpani, Piano. Vocal style: Instrumental orchestral music; vocal accompaniment is rare in traditional repertory.. Form: Symphonic ballet suite structure, including variation, adagio, coda, and corps de ballet ensembles.. Mood: Ethereal, Lyrical, Dramatic, Virtuosic, Precise. It should sound like this: Pointe work is accompanied by full symphonic or chamber orchestration. Soft, sustained string and woodwind passages support slow adagio extensions and balances, while crisp staccato rhythms and percussion punctuate rapid jumps, turns, and allegro footwork. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
+Original instrumental composition in the musical world of Pointe technique (France, Italy). Meter 2/4, 3/4, 4/4, or 6/8. Rhythm pattern: Varies from sustained, lyrical adagio rhythms to sharp, accented allegro pulse patterns.. Instruments: Orchestral strings, Woodwinds, Brass, Timpani, Piano. Vocal style: Instrumental orchestral music; vocal accompaniment is rare in traditional repertory.. Form: Symphonic ballet suite structure, including variation, adagio, coda, and corps de ballet ensembles.. Mood: Ethereal, Lyrical, Dramatic, Virtuosic, Precise. It should sound like this: Pointe work is accompanied by full symphonic or chamber orchestration. Soft, sustained string and woodwind passages support slow adagio extensions and balances, while crisp staccato rhythms and percussion punctuate rapid jumps, turns, and allegro footwork. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
 
-Tracks: theme (cold open and closing, 30 s); underscore (narration bed, low dynamics, 180 s); lesson_slow (chapters: step practice, 240 s, 77 bpm); lesson_full (chapters: dance it to the music, 240 s, 110 bpm)
+Tracks: theme (cold open and closing, 30 s); underscore (narration bed, low dynamics, 180 s); lesson_slow (chapters: step practice, 240 s); lesson_full (chapters: dance it to the music, 240 s)
 
 Rules: Original composition only — no sampling, no melody of any existing recording, no lyrics from any song. Traditional public-domain tunes may be used only when the profile names them and a public-domain source is on file; otherwise compose new material in the idiom. Keep the proportions true: the meter, the tempo range and the instrument roles the sources describe. Label every generated track with the tool, the date and this brief, so provenance is always clear.
 

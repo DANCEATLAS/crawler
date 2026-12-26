@@ -2,7 +2,7 @@
  "slug": "tautoga",
  "name": "Tautoga",
  "pack_version": "e2",
- "built_at": "2026-12-26T03:48:19Z",
+ "built_at": "2026-12-26T07:57:21Z",
  "researched_at": "2026-12-08T00:08:54Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -127,7 +127,7 @@
      "Accompaniment is provided by a choir of singers and a percussion group of elders.",
      "The primary instrument is a pile of folded mats beaten with wooden sticks.",
      "Listen for the Folded mats, Wooden sticks.",
-     "The pulse is 2/4 or 6/8 at about 80 beats a minute.",
+     "The pulse is 2/4 or 6/8.",
      "The sound is dominated by the dry, rhythmic thud of sticks hitting folded mats. Vocally, it moves from structured parallel harmonies in the Sua to a continuous, overlapping drone in the Tiap hi'i, ending with lively, yelping vocalizations in the Tiap forau."
     ],
     "on_screen": [
@@ -135,7 +135,10 @@
      "Verified recording — MISSING",
      "Waveform or rhythm-pattern graphic: Steady downbeat pulses on mats; hand claps on downbeats during Tiap hi'i."
     ],
-    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original"
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "tempo"
+    ]
    },
    {
     "code": "costume",
@@ -219,16 +222,16 @@
   {
    "chapter": 1,
    "title": "First steps",
-   "goal": "Master the Sua hand clasp",
-   "level": "1",
+   "goal": "the first steps of Tautoga",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 1 — First steps. Today: Master the Sua hand clasp.",
-      "Level: 1. Difficulty of the dance overall: intermediate."
+      "Chapter 1 — First steps. Today: the first steps of Tautoga.",
+      "Level: beginner. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -260,9 +263,12 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 56 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
@@ -271,8 +277,7 @@
      "narration": [
       "Step 1: Stand in rectangular rows, men on one side, women on the other.",
       "Step 2: For the Sua: Lift hands from the sides and clasp them together in front of the waist.",
-      "Footwork from the sources: Women: Subtle shuffling, feet together. Men: Wide stance, dramatic weight shifts, side-to-side jumps.",
-      "Drill: Practice the knee-bend pulse in time with a 2/4 mat beat."
+      "Footwork from the sources: Women: Subtle shuffling, feet together. Men: Wide stance, dramatic weight shifts, side-to-side jumps."
      ],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); three repetitions",
@@ -288,8 +293,7 @@
      "duration_s": 150,
      "narration": [
       "Step 3: Simultaneously perform alternate bending and straightening of the knees in time with the mat-beating.",
-      "Step 4: For Women: Maintain a subtle shuffling movement, shifting weight from one foot to another with feet nearly together.",
-      "Drill: Coordinate the hand lift and waist-clasp with the knee straightening."
+      "Step 4: For Women: Maintain a subtle shuffling movement, shifting weight from one foot to another with feet nearly together."
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo"
@@ -305,8 +309,7 @@
      "narration": [
       "Step A, then Step B, without stopping. Slow first.",
       "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: Maintain a neutral, forward-facing gaze."
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
      ],
      "on_screen": [
       "Split screen: front view / back view",
@@ -322,14 +325,10 @@
       "Avoid excessive hip movement or casual posture; the dance requires formal restraint and synchronization."
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Perform the Sua hand gestures and the subtle hand motions of the Tiap hi'i while seated in a chair. · For children: The 'Tiap forau' rotation can be taught as a 'follow the leader' game where the back row races to the front."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Perform the Sua hand gestures and the subtle hand motions of the Tiap hi'i while seated in a chair.",
-      "For children: The 'Tiap forau' rotation can be taught as a 'follow the leader' game where the back row races to the front."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -342,7 +341,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 80 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -351,7 +350,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Master the Sua hand clasp.",
+      "You can now: the first steps of Tautoga.",
       "The Tautoga is performed for high-status ceremonies to honor chiefs, celebrate community milestones, or showcase Rotuman culture.",
       "Next: Chapter 2."
      ],
@@ -366,16 +365,16 @@
   {
    "chapter": 2,
    "title": "Building the dance",
-   "goal": "Gender-specific footwork",
-   "level": "2",
+   "goal": "the building the dance of Tautoga",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 2 — Building the dance. Today: Gender-specific footwork.",
-      "Level: 2. Difficulty of the dance overall: intermediate."
+      "Chapter 2 — Building the dance. Today: the building the dance of Tautoga.",
+      "Level: intermediate. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -407,17 +406,19 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 56 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
      "narration": [
-      "Step 1: For Men: Adopt a crouching stance with legs apart, performing vigorous weight shifts or side-to-side jumps during the Tiap sections.",
-      "Drill: Women: Practice the subtle weight-shift shuffle with feet touching."
+      "Step 1: For Men: Adopt a crouching stance with legs apart, performing vigorous weight shifts or side-to-side jumps during the Tiap sections."
      ],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); three repetitions",
@@ -433,8 +434,7 @@
      "duration_s": 150,
      "narration": [
       "Sua Clasp: Lifting hands from the side to clasp in front of the waist and releasing.",
-      "Row Rotation: The back row splits and moves to the front along the sides of the formation.",
-      "Drill: Men: Practice the wide-leg crouch and vigorous weight shifting."
+      "Row Rotation: The back row splits and moves to the front along the sides of the formation."
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo",
@@ -451,8 +451,7 @@
      "narration": [
       "Step A, then Step B, without stopping. Slow first.",
       "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: Sync the footwork with the hand gestures of the Sua."
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
      ],
      "on_screen": [
       "Split screen: front view / back view",
@@ -468,14 +467,10 @@
       "Avoid excessive hip movement or casual posture; the dance requires formal restraint and synchronization."
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Perform the Sua hand gestures and the subtle hand motions of the Tiap hi'i while seated in a chair. · For children: The 'Tiap forau' rotation can be taught as a 'follow the leader' game where the back row races to the front."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Perform the Sua hand gestures and the subtle hand motions of the Tiap hi'i while seated in a chair.",
-      "For children: The 'Tiap forau' rotation can be taught as a 'follow the leader' game where the back row races to the front."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -488,7 +483,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 80 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -497,7 +492,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Gender-specific footwork.",
+      "You can now: the building the dance of Tautoga.",
       "The sources do not name individual historical dancers, but emphasize the role of the 'mạru'—the most skilled and attractive dancers who lead the front row—and the elders who maintain the rhythm.",
       "Next: Chapter 3."
      ],
@@ -512,16 +507,16 @@
   {
    "chapter": 3,
    "title": "Dancing it fully",
-   "goal": "The Tiap forau rotation",
-   "level": "3",
+   "goal": "the dancing it fully of Tautoga",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 3 — Dancing it fully. Today: The Tiap forau rotation.",
-      "Level: 3. Difficulty of the dance overall: intermediate."
+      "Chapter 3 — Dancing it fully. Today: the dancing it fully of Tautoga.",
+      "Level: advanced. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -553,9 +548,12 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 56 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
@@ -563,8 +561,7 @@
      "duration_s": 150,
      "narration": [
       "Step 1: For Women: Maintain a subtle shuffling movement, shifting weight from one foot to another with feet nearly together.",
-      "Step 2: For Men: Adopt a crouching stance with legs apart, performing vigorous weight shifts or side-to-side jumps during the Tiap sections.",
-      "Drill: Execute the split-row march from the back to the front."
+      "Step 2: For Men: Adopt a crouching stance with legs apart, performing vigorous weight shifts or side-to-side jumps during the Tiap sections."
      ],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); three repetitions",
@@ -580,8 +577,7 @@
      "duration_s": 150,
      "narration": [
       "Sua Clasp: Lifting hands from the side to clasp in front of the waist and releasing.",
-      "Row Rotation: The back row splits and moves to the front along the sides of the formation.",
-      "Drill: Maintain the rhythmic pulse while moving through the formation."
+      "Row Rotation: The back row splits and moves to the front along the sides of the formation."
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo",
@@ -598,8 +594,7 @@
      "narration": [
       "Step A, then Step B, without stopping. Slow first.",
       "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: Incorporate the 'yelping' vocalizations of the final movement."
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
      ],
      "on_screen": [
       "Split screen: front view / back view",
@@ -615,14 +610,10 @@
       "Avoid excessive hip movement or casual posture; the dance requires formal restraint and synchronization."
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Perform the Sua hand gestures and the subtle hand motions of the Tiap hi'i while seated in a chair. · For children: The 'Tiap forau' rotation can be taught as a 'follow the leader' game where the back row races to the front."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Perform the Sua hand gestures and the subtle hand motions of the Tiap hi'i while seated in a chair.",
-      "For children: The 'Tiap forau' rotation can be taught as a 'follow the leader' game where the back row races to the front."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -635,7 +626,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 80 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -644,7 +635,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: The Tiap forau rotation.",
+      "You can now: the dancing it fully of Tautoga.",
       "The Tautoga is a Polynesian-outlier tradition.",
       "You know the dance. Go and dance it with people."
      ],
@@ -661,7 +652,7 @@
   "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
   "rights_status": "not_assessed",
   "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
-  "tempo_bpm": 80,
+  "tempo_bpm": null,
   "meter": "2/4 or 6/8",
   "rhythm_pattern": "Steady downbeat pulses on mats; hand claps on downbeats during Tiap hi'i.",
   "instruments": [
@@ -679,7 +670,7 @@
   ],
   "sound_description": "The sound is dominated by the dry, rhythmic thud of sticks hitting folded mats. Vocally, it moves from structured parallel harmonies in the Sua to a continuous, overlapping drone in the Tiap hi'i, ending with lively, yelping vocalizations in the Tiap forau.",
   "listen_before_composing": [],
-  "prompt": "Original instrumental composition in the musical world of Tautoga (Rotuma (Fiji)). Meter 2/4 or 6/8. Tempo about 80 bpm. Rhythm pattern: Steady downbeat pulses on mats; hand claps on downbeats during Tiap hi'i.. Instruments: Folded mats, Wooden sticks. Vocal style: Parallel fifths; men in lower range, women in upper; use of grunts (men) and melodic chanting (women).. Form: Suite of three parts: Sua (stanzas), Tiap hi'i (drones/triads), Tiap forau (lively/yelping).. Mood: formal, restrained, vigorous, ceremonial, rhythmic. It should sound like this: The sound is dominated by the dry, rhythmic thud of sticks hitting folded mats. Vocally, it moves from structured parallel harmonies in the Sua to a continuous, overlapping drone in the Tiap hi'i, ending with lively, yelping vocalizations in the Tiap forau. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "prompt": "Original instrumental composition in the musical world of Tautoga (Rotuma (Fiji)). Meter 2/4 or 6/8. Rhythm pattern: Steady downbeat pulses on mats; hand claps on downbeats during Tiap hi'i.. Instruments: Folded mats, Wooden sticks. Vocal style: Parallel fifths; men in lower range, women in upper; use of grunts (men) and melodic chanting (women).. Form: Suite of three parts: Sua (stanzas), Tiap hi'i (drones/triads), Tiap forau (lively/yelping).. Mood: formal, restrained, vigorous, ceremonial, rhythmic. It should sound like this: The sound is dominated by the dry, rhythmic thud of sticks hitting folded mats. Vocally, it moves from structured parallel harmonies in the Sua to a continuous, overlapping drone in the Tiap hi'i, ending with lively, yelping vocalizations in the Tiap forau. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
   "tracks": [
    {
     "id": "theme",
@@ -695,13 +686,13 @@
     "id": "lesson_slow",
     "use": "chapters: step practice",
     "length_s": 240,
-    "tempo_bpm": 56
+    "tempo_bpm": null
    },
    {
     "id": "lesson_full",
     "use": "chapters: dance it to the music",
     "length_s": 240,
-    "tempo_bpm": 80
+    "tempo_bpm": null
    }
   ],
   "rules": [
@@ -793,6 +784,7 @@
   ]
  },
  "gaps": [
+  "tempo (bpm)",
   "a verified recording to listen to",
   "licensed images (3 needed)",
   "licensed reference footage"
@@ -804,6 +796,6 @@
  "claims_verified": 8,
  "claims": 8,
  "polished": false,
- "input_fingerprint": "0d5d4f2dd80b5d4fa48958bd2308ff19157844231a7d49adcb828efc7c0c4aea",
+ "input_fingerprint": "94dd727e479ab70515d6e47b2fdaedabba33341c05cb651951d6f8a3d5f8f629",
  "hero_checked": "pass"
 }

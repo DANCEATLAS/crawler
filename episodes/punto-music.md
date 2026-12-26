@@ -87,11 +87,11 @@ NARRATION: Sources: 3 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the Paseo · 13 min
+## Chapter 1 · First steps — the first steps of Punto music · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the Paseo.
-NARRATION: Level: Beginner. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Punto music.
+NARRATION: Level: beginner. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -113,7 +113,6 @@ NEEDS: tempo
 NARRATION: Step 1: Kneeling start with left knee on floor
 NARRATION: Step 2: Walking in a wide circle (El Paseo)
 NARRATION: Footwork from the sources: Walking, brushing, and zapateo (foot-tapping)
-NARRATION: Drill: Walking in a circle with a partner
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -122,7 +121,6 @@ COUNTS: 1-2-3 · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Face-to-face footwork (El Zapateo)
 NARRATION: Step 4: Backward-moving separation (El Escobillao)
-NARRATION: Drill: Maintaining eye contact
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-2-3 · repetitions: 3
@@ -148,7 +146,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the Paseo.
+NARRATION: You can now: the first steps of Punto music.
 NARRATION: It is a demonstration of skill, precision, and grace.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts

@@ -92,10 +92,10 @@ NARRATION: Sources: 2 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the basic hip sway · 13 min
+## Chapter 1 · First steps — the first steps of Entogoro · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the basic hip sway.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Entogoro.
 NARRATION: Level: beginner. Difficulty of the dance overall: advanced.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
@@ -118,7 +118,6 @@ NEEDS: tempo, meter
 NARRATION: Step 1: Men: Secure ebinyege rattles to the lower legs.
 NARRATION: Step 2: Women: Position entogoro rings around the hips.
 NARRATION: Footwork from the sources: Energetic leg shaking and vibrations; jumping and spinning.
-NARRATION: Drill: Isolate hip movement without moving the upper body
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -126,7 +125,6 @@ MUSIC: lesson_slow
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Men: Execute rapid leg vibrations to engage rattles in sync with drumbeats.
 NARRATION: Step 4: Women: Perform rhythmic hip sways to move the beaded rings.
-NARRATION: Drill: Step in time with a basic drum pulse
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 
@@ -134,7 +132,6 @@ MUSIC: lesson_slow
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Coordinate hip sways with a 4-count beat
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -142,9 +139,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid losing synchronization between leg movements and the drum rhythm.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform hip sways and arm movements while seated; use handheld rattles instead of leg-tied ones. · For children: A 'last dancer standing' game where children try to keep their rattles sounding the longest.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform hip sways and arm movements while seated; use handheld rattles instead of leg-tied ones. · For children: A 'last dancer standing' game where children try to keep their rattles sounding the longest. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: .
@@ -154,17 +149,17 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the basic hip sway.
+NARRATION: You can now: the first steps of Entogoro.
 NARRATION: Beyond courtship, Entogoro is performed during weddings, initiation rites, and Empaako naming ceremonies.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Engage the leg rattles · 13 min
+## Chapter 2 · Building the dance — the building the dance of Entogoro · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Engage the leg rattles.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Entogoro.
 NARRATION: Level: intermediate. Difficulty of the dance overall: advanced.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
@@ -186,7 +181,6 @@ NEEDS: tempo, meter
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Both: Follow the omukama's vocal cues for formation changes.
 NARRATION: Step 2: Both: Transition into individual improvisation including spins and jumps.
-NARRATION: Drill: Practice rapid leg vibrations while standing in place
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -194,7 +188,6 @@ MUSIC: lesson_slow
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Ebinyege shaking: Rapid vibration of the legs to sound the dried gourd rattles.
 NARRATION: Entogoro swaying: Graceful hip movements designed to swing the beaded waist rings.
-NARRATION: Drill: Sync leg shakes with the primary drum accent
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -203,7 +196,6 @@ MUSIC: lesson_slow
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Maintain vibration while moving in a circular formation
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -211,9 +203,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid losing synchronization between leg movements and the drum rhythm.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform hip sways and arm movements while seated; use handheld rattles instead of leg-tied ones. · For children: A 'last dancer standing' game where children try to keep their rattles sounding the longest.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform hip sways and arm movements while seated; use handheld rattles instead of leg-tied ones. · For children: A 'last dancer standing' game where children try to keep their rattles sounding the longest. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: .
@@ -223,17 +213,17 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Engage the leg rattles.
+NARRATION: You can now: the building the dance of Entogoro.
 NARRATION: The performance is led by the omukama (master of ceremonies), who directs the dancers and audience.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Performance and Stamina · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Entogoro · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Performance and Stamina.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Entogoro.
 NARRATION: Level: advanced. Difficulty of the dance overall: advanced.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
@@ -255,7 +245,6 @@ NEEDS: tempo, meter
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Both: Follow the omukama's vocal cues for formation changes.
 NARRATION: Step 2: Both: Transition into individual improvisation including spins and jumps.
-NARRATION: Drill: Execute a spin while maintaining the rattle rhythm
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -263,7 +252,6 @@ MUSIC: lesson_slow
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Ebinyege shaking: Rapid vibration of the legs to sound the dried gourd rattles.
 NARRATION: Entogoro swaying: Graceful hip movements designed to swing the beaded waist rings.
-NARRATION: Drill: Perform a high jump followed by an immediate leg vibration
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -272,7 +260,6 @@ MUSIC: lesson_slow
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Continuous dancing for 5 minutes to build courtship stamina
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -280,9 +267,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid losing synchronization between leg movements and the drum rhythm.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform hip sways and arm movements while seated; use handheld rattles instead of leg-tied ones. · For children: A 'last dancer standing' game where children try to keep their rattles sounding the longest.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform hip sways and arm movements while seated; use handheld rattles instead of leg-tied ones. · For children: A 'last dancer standing' game where children try to keep their rattles sounding the longest. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: .
@@ -292,7 +277,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Performance and Stamina.
+NARRATION: You can now: the dancing it fully of Entogoro.
 NARRATION: Entogoro is a subclass of Ugandan folk dance, specifically belonging to the Batooro and Banyoro ethnic groups. it is part of the wider 'runyege' performance genre which includes music, dance, and acting.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

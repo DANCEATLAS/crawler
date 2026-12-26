@@ -2,7 +2,7 @@
 
 *Status: withheld-chapters · built 2026-12-26 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): a hero video; licensed reference footage
+**Gaps** (handed to the research queue): tempo (bpm); a hero video; licensed reference footage
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** none: the teaching of this dance is withheld
@@ -47,12 +47,13 @@ MUSIC: diegetic (the video's own sound), underscore under narration
 NARRATION: The dance is driven by lively folk music performed by travelling bands of Wrenboys or Céilí groups.
 NARRATION: Traditional instruments include bodhráns (drums), fifes, melodeons, and tin whistles.
 NARRATION: Listen for the Bodhrán, Fife, Melodeon, Tin whistle.
-NARRATION: The pulse is 2/4, 4/4 or 6/8 at about 120 beats a minute.
+NARRATION: The pulse is 2/4, 4/4 or 6/8.
 NARRATION: Bright acoustic folk sound dominated by rhythmic frame-drum beat, lively melodeon chords, high-pitched fife or whistle tunes, and spirited group singing.
 ON SCREEN: Instrument names on screen as each is mentioned
 ON SCREEN: Listen later: The Wran Song — Liam Clancy; Hunting the Wren — Lankum; The King — Steeleye Span
 ON SCREEN: Waveform or rhythm-pattern graphic: Driving pulse punctuated by bodhrán accents and fife melody lines
 MUSIC: the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original
+NEEDS: tempo
 
 ### 6. The costume and the setting (60 s) · `costume`
 NARRATION: Participants traditionally wear intricate disguises to obscure their identities.
@@ -92,9 +93,9 @@ MUSIC: theme (20 s)
 
 ## Music brief (original, copyright-free)
 
-Original instrumental composition in the musical world of Drui (Ireland). Meter 2/4, 4/4 or 6/8. Tempo about 120 bpm. Rhythm pattern: Driving pulse punctuated by bodhrán accents and fife melody lines. Instruments: Bodhrán, Fife, Melodeon, Tin whistle. Vocal style: Group chorus chanting, begging song call-and-response, or traditional sean-nós ornamentation. Form: Strophic song verses alternating with lively dance reel or jig sections. Mood: Festive, Boisterous, Ritualistic, Communal. It should sound like this: Bright acoustic folk sound dominated by rhythmic frame-drum beat, lively melodeon chords, high-pitched fife or whistle tunes, and spirited group singing. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
+Original instrumental composition in the musical world of Drui (Ireland). Meter 2/4, 4/4 or 6/8. Rhythm pattern: Driving pulse punctuated by bodhrán accents and fife melody lines. Instruments: Bodhrán, Fife, Melodeon, Tin whistle. Vocal style: Group chorus chanting, begging song call-and-response, or traditional sean-nós ornamentation. Form: Strophic song verses alternating with lively dance reel or jig sections. Mood: Festive, Boisterous, Ritualistic, Communal. It should sound like this: Bright acoustic folk sound dominated by rhythmic frame-drum beat, lively melodeon chords, high-pitched fife or whistle tunes, and spirited group singing. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
 
-Tracks: theme (cold open and closing, 30 s); underscore (narration bed, low dynamics, 180 s); lesson_slow (chapters: step practice, 240 s, 84 bpm); lesson_full (chapters: dance it to the music, 240 s, 120 bpm)
+Tracks: theme (cold open and closing, 30 s); underscore (narration bed, low dynamics, 180 s); lesson_slow (chapters: step practice, 240 s); lesson_full (chapters: dance it to the music, 240 s)
 
 Listen before composing (never copy): The Wran Song — Liam Clancy; Hunting the Wren — Lankum; The King — Steeleye Span; Please to See the King — Steeleye Span (1971); The Livelong Day — Lankum (2019); The Bells of Dublin — The Chieftains (1991)
 

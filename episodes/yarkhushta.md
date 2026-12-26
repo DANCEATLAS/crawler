@@ -88,11 +88,11 @@ NARRATION: Sources: 2 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master facing alignment and static two-handed palm claps to drum cues. · 13 min
+## Chapter 1 · First steps — the first steps of Yarkhushta · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master facing alignment and static two-handed palm claps to drum cues..
-NARRATION: Level: Beginner. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Yarkhushta.
+NARRATION: Level: beginner. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -114,7 +114,6 @@ NEEDS: tempo, meter
 NARRATION: Step 1: Form two equal facing rows of dancers.
 NARRATION: Step 2: Advance rapidly toward the opposite line in rhythmic cadence.
 NARRATION: Footwork from the sources: Rapid forward approach toward opposing dancers followed by coordinated retreat.
-NARRATION: Drill: Practice drum-synced palm striking with a partner.
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -123,7 +122,6 @@ COUNTS: 1-2-3-4 · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Vigorously clap open palms against the palms of the opposing dancer (one-handed or two-handed).
 NARRATION: Step 4: Retreat back to formation maintaining the drum beat.
-NARRATION: Drill: Execute one-handed attack/defend palm contacts.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4 · repetitions: 3
@@ -140,9 +138,7 @@ MUSIC: lesson_slow then lesson_full
 NARRATION: Teachers of this dance warn against: not keeping the rhythm
 NARRATION: Teachers of this dance warn against: not keeping the correct posture
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Participants sit facing each other in two rows and execute one-handed and two-handed palm claps on drum beats without forward stepping. · For children: Organize into two teams acting as 'attackers' and 'defenders' taking turns advancing to touch palms on signal.
 MUSIC: silence
-OPTIONS: Seated or supported option: Participants sit facing each other in two rows and execute one-handed and two-handed palm claps on drum beats without forward stepping. · For children: Organize into two teams acting as 'attackers' and 'defenders' taking turns advancing to touch palms on signal. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4.
@@ -152,18 +148,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master facing alignment and static two-handed palm claps to drum cues..
+NARRATION: You can now: the first steps of Yarkhushta.
 NARRATION: Originally a martial preparation ritual and physical training exercise to boost morale before combat, Yarkhushta also holds deep communal significance.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Coordinate forward advancing steps with dynamic palm strikes. · 13 min
+## Chapter 2 · Building the dance — the building the dance of Yarkhushta · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Coordinate forward advancing steps with dynamic palm strikes..
-NARRATION: Level: Intermediate. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Yarkhushta.
+NARRATION: Level: intermediate. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -184,7 +180,6 @@ NEEDS: tempo, meter
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Form two equal facing rows of dancers.
 NARRATION: Step 2: Advance rapidly toward the opposite line in rhythmic cadence.
-NARRATION: Drill: Practice rapid forward step-approach in two lines.
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -195,7 +190,6 @@ NARRATION: Step 3: Vigorously clap open palms against the palms of the opposing 
 NARRATION: Step 4: Retreat back to formation maintaining the drum beat.
 NARRATION: One-handed clap: One dancer advances as attacker striking one palm while the opposing dancer acts as defender.
 NARRATION: Two-handed clap: Both opposing dancers advance simultaneously to strike both palms together in mid-air.
-NARRATION: Drill: Time palm strikes on the accent of the bass drum stick-and-mallet hit.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -213,9 +207,7 @@ MUSIC: lesson_slow then lesson_full
 NARRATION: Teachers of this dance warn against: not keeping the rhythm
 NARRATION: Teachers of this dance warn against: not keeping the correct posture
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Participants sit facing each other in two rows and execute one-handed and two-handed palm claps on drum beats without forward stepping. · For children: Organize into two teams acting as 'attackers' and 'defenders' taking turns advancing to touch palms on signal.
 MUSIC: silence
-OPTIONS: Seated or supported option: Participants sit facing each other in two rows and execute one-handed and two-handed palm claps on drum beats without forward stepping. · For children: Organize into two teams acting as 'attackers' and 'defenders' taking turns advancing to touch palms on signal. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4.
@@ -225,18 +217,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Coordinate forward advancing steps with dynamic palm strikes..
+NARRATION: You can now: the building the dance of Yarkhushta.
 NARRATION: Key figures in the documentation and preservation of Yarkhushta include ethnographer Srbuhi Lisitsian, who recorded it in Ashnak in 1932; choreographer Vahram Aristakesian, who staged it in 1957; Gevorg Emin, who wrote the 1975 poem 'Dance of Sassoun'; and Gagik Ginosyan, founder of the Karin Traditional Song and Dance Group, director of the 2004 documentary 'Yarkhushta', and initiator of the 2017 project to teach martial dances to the Armed Forces of Armenia.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Perform full line transitions maintaining continuous speed and energy. · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Yarkhushta · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Perform full line transitions maintaining continuous speed and energy..
-NARRATION: Level: Advanced. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Yarkhushta.
+NARRATION: Level: advanced. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -257,7 +249,6 @@ NEEDS: tempo, meter
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Vigorously clap open palms against the palms of the opposing dancer (one-handed or two-handed).
 NARRATION: Step 2: Retreat back to formation maintaining the drum beat.
-NARRATION: Drill: Execute full sequence with live zurna and bass drum accompaniment.
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -266,7 +257,6 @@ COUNTS: 1-2-3-4 · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: One-handed clap: One dancer advances as attacker striking one palm while the opposing dancer acts as defender.
 NARRATION: Two-handed clap: Both opposing dancers advance simultaneously to strike both palms together in mid-air.
-NARRATION: Drill: Maintain high physical intensity and rapid line retreats.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -284,9 +274,7 @@ MUSIC: lesson_slow then lesson_full
 NARRATION: Teachers of this dance warn against: not keeping the rhythm
 NARRATION: Teachers of this dance warn against: not keeping the correct posture
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Participants sit facing each other in two rows and execute one-handed and two-handed palm claps on drum beats without forward stepping. · For children: Organize into two teams acting as 'attackers' and 'defenders' taking turns advancing to touch palms on signal.
 MUSIC: silence
-OPTIONS: Seated or supported option: Participants sit facing each other in two rows and execute one-handed and two-handed palm claps on drum beats without forward stepping. · For children: Organize into two teams acting as 'attackers' and 'defenders' taking turns advancing to touch palms on signal. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4.
@@ -296,7 +284,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Perform full line transitions maintaining continuous speed and energy..
+NARRATION: You can now: the dancing it fully of Yarkhushta.
 NARRATION: Belongs to the broader category of Armenian clap dances (tsap-parer) and traditional martial dances of historical Sasun.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

@@ -2,7 +2,7 @@
  "slug": "locking",
  "name": "Locking",
  "pack_version": "e2",
- "built_at": "2026-12-26T03:48:18Z",
+ "built_at": "2026-12-26T07:57:20Z",
  "researched_at": "2026-12-13T01:44:44Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -127,7 +127,7 @@
      "Locking is danced to 1970s funk music characterized by heavy basslines, horn sections, electric guitar riffs, and driving drum grooves.",
      "Traditional music choices include recordings by James Brown and Sly and the Family Stone.",
      "Listen for the Electric bass, Drums, Brass section, Electric guitar.",
-     "The pulse is 4/4 at about 112 beats a minute.",
+     "The pulse is 4/4.",
      "Upbeat classic funk driven by a prominent syncopated bassline, sharp brass accents, rhythmic guitar strumming, and steady drum grooves."
     ],
     "on_screen": [
@@ -135,7 +135,10 @@
      "Listen later: The Campbellock — Don Campbell",
      "Waveform or rhythm-pattern graphic: Heavy syncopated funk beat with strong accents on counts 2 and 4."
     ],
-    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original"
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "tempo"
+    ]
    },
    {
     "code": "costume",
@@ -220,16 +223,16 @@
   {
    "chapter": 1,
    "title": "First steps",
-   "goal": "Master upper-body wrist rolls and basic locks on beats 2 and 4",
-   "level": "Beginner",
+   "goal": "the first steps of Locking",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 1 — First steps. Today: Master upper-body wrist rolls and basic locks on beats 2 and 4.",
-      "Level: Beginner. Difficulty of the dance overall: intermediate."
+      "Chapter 1 — First steps. Today: the first steps of Locking.",
+      "Level: beginner. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -261,9 +264,12 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 78 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
@@ -272,8 +278,7 @@
      "narration": [
       "Step 1: Wrist Twirl (wrist roll near the side of the body)",
       "Step 2: Lock / Double Lock (bending slightly forward with arms forming a circular shape downward)",
-      "Footwork from the sources: Kick-and-shuffle sequences, foot slides (Leo Walk), alternating pendulum side-kicks (Whichaway), and forward walking steps.",
-      "Drill: Practice isolated upward wrist twirls staying close to the torso"
+      "Footwork from the sources: Kick-and-shuffle sequences, foot slides (Leo Walk), alternating pendulum side-kicks (Whichaway), and forward walking steps."
      ],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
@@ -289,8 +294,7 @@
      "duration_s": 150,
      "narration": [
       "Step 3: Up Lock / Muscle Man (drawing arms above the shoulder in a macho pose)",
-      "Step 4: Point / Uncle Sam (sharp extended finger pointing gesture held for emphasis)",
-      "Drill: Execute static Lock freezes with forward torso flexion on count 2"
+      "Step 4: Point / Uncle Sam (sharp extended finger pointing gesture held for emphasis)"
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo"
@@ -306,8 +310,7 @@
      "narration": [
       "Step A, then Step B, without stopping. Slow first.",
       "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: Combine wrist twirls into a two-count Muscle Man pause"
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
      ],
      "on_screen": [
       "Split screen: front view / back view",
@@ -326,14 +329,10 @@
       "Teachers of this dance warn against: the teacher mentions that the student might try to move both legs, but only one is needed"
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Perform wrist twirls, chest locks, and Uncle Sam pointing gestures from a sturdy chair, eliminating ground drops and standing hops. · For children: Play 'Freeze Funk': kids dance freely to funk music, but must freeze in a 'Muscle Man' or 'Lock' pose instantly whenever the music pauses."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Perform wrist twirls, chest locks, and Uncle Sam pointing gestures from a sturdy chair, eliminating ground drops and standing hops.",
-      "For children: Play 'Freeze Funk': kids dance freely to funk music, but must freeze in a 'Muscle Man' or 'Lock' pose instantly whenever the music pauses."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -346,7 +345,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 112 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -355,7 +354,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Master upper-body wrist rolls and basic locks on beats 2 and 4.",
+      "You can now: the first steps of Locking.",
       "Originally performed in Los Angeles dance clubs and social party settings, locking developed into a theatrical performance dance designed to entertain viewers.",
       "Next: Chapter 2."
      ],
@@ -370,16 +369,16 @@
   {
    "chapter": 2,
    "title": "Building the dance",
-   "goal": "Integrate travelling footwork with upper body accents",
-   "level": "Intermediate",
+   "goal": "the building the dance of Locking",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 2 — Building the dance. Today: Integrate travelling footwork with upper body accents.",
-      "Level: Intermediate. Difficulty of the dance overall: intermediate."
+      "Chapter 2 — Building the dance. Today: the building the dance of Locking.",
+      "Level: intermediate. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -411,9 +410,12 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 78 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
@@ -421,8 +423,7 @@
      "duration_s": 150,
      "narration": [
       "Step 1: Pacing (quick wrist-loose jabs to the side)",
-      "Step 2: Leo Walk (exaggerated directional step followed by sliding the trailing foot across)",
-      "Drill: Practice the Leo Walk step-and-slide foot sequence"
+      "Step 2: Leo Walk (exaggerated directional step followed by sliding the trailing foot across)"
      ],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
@@ -438,8 +439,7 @@
      "duration_s": 150,
      "narration": [
       "Lock: Slight forward body bend with arms forming a downward circular loop as if holding a heavy weight.",
-      "Up Lock: High muscle-man pose with flexed arms held above shoulder height.",
-      "Drill: Execute Whichaway alternating side kicks with steady upper torso"
+      "Up Lock: High muscle-man pose with flexed arms held above shoulder height."
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo",
@@ -456,8 +456,7 @@
      "narration": [
       "Step A, then Step B, without stopping. Slow first.",
       "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: Combine Stop-and-Go turns with sudden muscle-man holds"
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
      ],
      "on_screen": [
       "Split screen: front view / back view",
@@ -476,14 +475,10 @@
       "Teachers of this dance warn against: the teacher mentions that the student might try to move both legs, but only one is needed"
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Perform wrist twirls, chest locks, and Uncle Sam pointing gestures from a sturdy chair, eliminating ground drops and standing hops. · For children: Play 'Freeze Funk': kids dance freely to funk music, but must freeze in a 'Muscle Man' or 'Lock' pose instantly whenever the music pauses."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Perform wrist twirls, chest locks, and Uncle Sam pointing gestures from a sturdy chair, eliminating ground drops and standing hops.",
-      "For children: Play 'Freeze Funk': kids dance freely to funk music, but must freeze in a 'Muscle Man' or 'Lock' pose instantly whenever the music pauses."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -496,7 +491,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 112 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -505,7 +500,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Integrate travelling footwork with upper body accents.",
+      "You can now: the building the dance of Locking.",
       "Key pioneers include creator Don Campbell, along with original Lockers members Greg 'Campbellock Jr.' Pope, Tony 'GoGo' Lewis, Fred 'Mr. Penguin' Berry (Rerun), Leo 'Fluky Luke' Williamson, Damita Jo Freeman, Jimmy 'Scoo B Doo' Foster, Anthony 'Skeeter Rabbit' Higgins, Alpha Anderson, and Toni Basil.",
       "Next: Chapter 3."
      ],
@@ -520,16 +515,16 @@
   {
    "chapter": 3,
    "title": "Dancing it fully",
-   "goal": "Perform high-speed 6-count Skeeter Rabbit sequences and ground drops",
-   "level": "Advanced",
+   "goal": "the dancing it fully of Locking",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 3 — Dancing it fully. Today: Perform high-speed 6-count Skeeter Rabbit sequences and ground drops.",
-      "Level: Advanced. Difficulty of the dance overall: intermediate."
+      "Chapter 3 — Dancing it fully. Today: the dancing it fully of Locking.",
+      "Level: advanced. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -561,9 +556,12 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 78 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
@@ -571,8 +569,7 @@
      "duration_s": 150,
      "narration": [
       "Step 1: Pacing (quick wrist-loose jabs to the side)",
-      "Step 2: Leo Walk (exaggerated directional step followed by sliding the trailing foot across)",
-      "Drill: Drill the 6-count Skeeter Rabbit kick-and-shuffle hop sequence"
+      "Step 2: Leo Walk (exaggerated directional step followed by sliding the trailing foot across)"
      ],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
@@ -589,8 +586,7 @@
      "narration": [
       "Point: Rapid extended arm gesture pointing directly at an onlooker or space, held for emphasis.",
       "Wrist Twirl: Fast rotational roll of the wrist and forearm moving upward close to the side of the torso.",
-      "Skeeter Rabbit: A 6-count kick and shuffle hop sequence created by Tony Go Go.",
-      "Drill: Safely execute controlled knee drops using knee pads"
+      "Skeeter Rabbit: A 6-count kick and shuffle hop sequence created by Tony Go Go."
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo",
@@ -607,8 +603,7 @@
      "narration": [
       "Step A, then Step B, without stopping. Slow first.",
       "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: Freestyle cypher drill combining pantomime, points, and rapid locks to live funk beats"
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
      ],
      "on_screen": [
       "Split screen: front view / back view",
@@ -627,14 +622,10 @@
       "Teachers of this dance warn against: the teacher mentions that the student might try to move both legs, but only one is needed"
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Perform wrist twirls, chest locks, and Uncle Sam pointing gestures from a sturdy chair, eliminating ground drops and standing hops. · For children: Play 'Freeze Funk': kids dance freely to funk music, but must freeze in a 'Muscle Man' or 'Lock' pose instantly whenever the music pauses."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Perform wrist twirls, chest locks, and Uncle Sam pointing gestures from a sturdy chair, eliminating ground drops and standing hops.",
-      "For children: Play 'Freeze Funk': kids dance freely to funk music, but must freeze in a 'Muscle Man' or 'Lock' pose instantly whenever the music pauses."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -647,7 +638,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 112 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -656,7 +647,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Perform high-speed 6-count Skeeter Rabbit sequences and ground drops.",
+      "You can now: the dancing it fully of Locking.",
       "Locking emerged from 1960s American social fad dances (including the Jerk, Mashed Potato, and Funky Chicken) and soul party dances, while drawing theatrical inspiration from the Nicholas Brothers and James Brown.",
       "You know the dance. Go and dance it with people."
      ],
@@ -673,7 +664,7 @@
   "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
   "rights_status": "not_assessed",
   "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
-  "tempo_bpm": 112,
+  "tempo_bpm": null,
   "meter": "4/4",
   "rhythm_pattern": "Heavy syncopated funk beat with strong accents on counts 2 and 4.",
   "instruments": [
@@ -695,7 +686,7 @@
   "listen_before_composing": [
    "The Campbellock — Don Campbell"
   ],
-  "prompt": "Original instrumental composition in the musical world of Locking (United States). Meter 4/4. Tempo about 112 bpm. Rhythm pattern: Heavy syncopated funk beat with strong accents on counts 2 and 4.. Instruments: Electric bass, Drums, Brass section, Electric guitar. Vocal style: Exclamatory, energetic funk vocals with call-and-response elements. Form: Strophic groove-based funk compositions with extended breakdown sections. Mood: Funky, Energetic, Comedic, Joyful, Sharply accented. It should sound like this: Upbeat classic funk driven by a prominent syncopated bassline, sharp brass accents, rhythmic guitar strumming, and steady drum grooves. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "prompt": "Original instrumental composition in the musical world of Locking (United States). Meter 4/4. Rhythm pattern: Heavy syncopated funk beat with strong accents on counts 2 and 4.. Instruments: Electric bass, Drums, Brass section, Electric guitar. Vocal style: Exclamatory, energetic funk vocals with call-and-response elements. Form: Strophic groove-based funk compositions with extended breakdown sections. Mood: Funky, Energetic, Comedic, Joyful, Sharply accented. It should sound like this: Upbeat classic funk driven by a prominent syncopated bassline, sharp brass accents, rhythmic guitar strumming, and steady drum grooves. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
   "tracks": [
    {
     "id": "theme",
@@ -711,13 +702,13 @@
     "id": "lesson_slow",
     "use": "chapters: step practice",
     "length_s": 240,
-    "tempo_bpm": 78
+    "tempo_bpm": null
    },
    {
     "id": "lesson_full",
     "use": "chapters: dance it to the music",
     "length_s": 240,
-    "tempo_bpm": 112
+    "tempo_bpm": null
    }
   ],
   "rules": [
@@ -854,6 +845,7 @@
   ]
  },
  "gaps": [
+  "tempo (bpm)",
   "a verified recording to listen to",
   "the hero video's vision check",
   "licensed images (3 needed)"
@@ -870,6 +862,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "723aca7519776dc6eb84a1691bcd72193aaa74125075233c47d7b18a0e63fca4",
+ "input_fingerprint": "da24c5c924ceed1ae5fac77757f0132d189b21fd9aeef27a16648d5aa0041d53",
  "hero_checked": null
 }

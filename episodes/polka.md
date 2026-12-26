@@ -90,11 +90,11 @@ NARRATION: Sources: 8 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the basic chassis step · 13 min
+## Chapter 1 · First steps — the first steps of Polka · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the basic chassis step.
-NARRATION: Level: Beginner. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Polka.
+NARRATION: Level: beginner. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -117,7 +117,6 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NARRATION: Step 1: Step forward or sideways with the leading foot (Count 1)
 NARRATION: Step 2: Close the trailing foot to the leading foot (Count &)
 NARRATION: Footwork from the sources: Three quick steps followed by a hop; steps are small and 'half-sized' (půlka).
-NARRATION: Drill: Side-close-side steps to a slow 2/4 beat
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -126,7 +125,6 @@ COUNTS: 1-and-2 / 3-and-4 / triple-1 / triple-2 · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Step forward or sideways again with the leading foot (Count 2)
 NARRATION: Step 4: Perform a small hop or lift on the leading foot while bringing the other leg through (Count &)
-NARRATION: Drill: Walking the 'step-close-step' in a straight line
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-and-2 / 3-and-4 / triple-1 / triple-2 · repetitions: 3
@@ -135,7 +133,6 @@ COUNTS: 1-and-2 / 3-and-4 / triple-1 / triple-2 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Adding the 'and' count for the close
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -145,9 +142,7 @@ NARRATION: Avoid large, sweeping steps; the polka requires compact, precise foot
 NARRATION: Teachers of this dance warn against: zigzagging instead of staying in a straight line
 NARRATION: Teachers of this dance warn against: blurring the lines of which triple has the turn
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the 'step-close-step' using only the feet while seated, tapping toes to the 2/4 rhythm. · For children: The 'White Horse' game: children dance the polka step in a circle, and when the music stops, they must 'freeze' like a statue of a horse.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the 'step-close-step' using only the feet while seated, tapping toes to the 2/4 rhythm. · For children: The 'White Horse' game: children dance the polka step in a circle, and when the music stops, they must 'freeze' like a statue of a horse. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-and-2 / 3-and-4 / triple-1 / triple-2.
@@ -157,18 +152,18 @@ ON SCREEN: Track: lesson_full at 120 bpm
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the basic chassis step.
+NARRATION: You can now: the first steps of Polka.
 NARRATION: Originally a courtship dance, the polka became a symbol of national identity for Czechs and other Central Europeans.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Integrate the hop and rotation · 13 min
+## Chapter 2 · Building the dance — the building the dance of Polka · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Integrate the hop and rotation.
-NARRATION: Level: Intermediate. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Polka.
+NARRATION: Level: intermediate. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -190,7 +185,6 @@ MUSIC: lesson_slow (clicks only until the step lands)
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Step forward or sideways with the leading foot (Count 1)
 NARRATION: Step 2: Close the trailing foot to the leading foot (Count &)
-NARRATION: Drill: Adding a small lift (hop) on the final '&' count
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -201,7 +195,6 @@ NARRATION: Step 3: Step forward or sideways again with the leading foot (Count 2
 NARRATION: Step 4: Perform a small hop or lift on the leading foot while bringing the other leg through (Count &)
 NARRATION: The Polka Step: A chassis step (step-close-step) followed by a hop.
 NARRATION: The Rotation: A full 360-degree turn executed over two measures of music.
-NARRATION: Drill: Practicing the step-hop while turning 90 degrees
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -211,7 +204,6 @@ COUNTS: 1-and-2 / 3-and-4 / triple-1 / triple-2 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Coupling up and maintaining a closed hold while moving
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -221,9 +213,7 @@ NARRATION: Avoid large, sweeping steps; the polka requires compact, precise foot
 NARRATION: Teachers of this dance warn against: zigzagging instead of staying in a straight line
 NARRATION: Teachers of this dance warn against: blurring the lines of which triple has the turn
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the 'step-close-step' using only the feet while seated, tapping toes to the 2/4 rhythm. · For children: The 'White Horse' game: children dance the polka step in a circle, and when the music stops, they must 'freeze' like a statue of a horse.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the 'step-close-step' using only the feet while seated, tapping toes to the 2/4 rhythm. · For children: The 'White Horse' game: children dance the polka step in a circle, and when the music stops, they must 'freeze' like a statue of a horse. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-and-2 / 3-and-4 / triple-1 / triple-2.
@@ -233,18 +223,18 @@ ON SCREEN: Track: lesson_full at 120 bpm
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Integrate the hop and rotation.
+NARRATION: You can now: the building the dance of Polka.
 NARRATION: Anna Slezáková (credited creator); Josef Neruda (first to document the tune); Johann Strauss II (prolific composer of 160 polkas); Frankie Yankovic ('America's Polka King'); Jimmy Sturr (18-time Grammy winner); and Bedřich Smetana (integrated polka into Czech opera).
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Speed and regional styling · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Polka · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Speed and regional styling.
-NARRATION: Level: Advanced. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Polka.
+NARRATION: Level: advanced. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -266,7 +256,6 @@ MUSIC: lesson_slow (clicks only until the step lands)
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Step forward or sideways again with the leading foot (Count 2)
 NARRATION: Step 2: Perform a small hop or lift on the leading foot while bringing the other leg through (Count &)
-NARRATION: Drill: Increasing tempo to 140+ bpm
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -275,7 +264,6 @@ COUNTS: 1-and-2 / 3-and-4 / triple-1 / triple-2 · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: The Polka Step: A chassis step (step-close-step) followed by a hop.
 NARRATION: The Rotation: A full 360-degree turn executed over two measures of music.
-NARRATION: Drill: Executing full rotations while traveling the circle
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -285,7 +273,6 @@ COUNTS: 1-and-2 / 3-and-4 / triple-1 / triple-2 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Adding regional flourishes like the 'heel-click' or 'stamp'
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -295,9 +282,7 @@ NARRATION: Avoid large, sweeping steps; the polka requires compact, precise foot
 NARRATION: Teachers of this dance warn against: zigzagging instead of staying in a straight line
 NARRATION: Teachers of this dance warn against: blurring the lines of which triple has the turn
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the 'step-close-step' using only the feet while seated, tapping toes to the 2/4 rhythm. · For children: The 'White Horse' game: children dance the polka step in a circle, and when the music stops, they must 'freeze' like a statue of a horse.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the 'step-close-step' using only the feet while seated, tapping toes to the 2/4 rhythm. · For children: The 'White Horse' game: children dance the polka step in a circle, and when the music stops, they must 'freeze' like a statue of a horse. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-and-2 / 3-and-4 / triple-1 / triple-2.
@@ -307,7 +292,7 @@ ON SCREEN: Track: lesson_full at 120 bpm
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Speed and regional styling.
+NARRATION: You can now: the dancing it fully of Polka.
 NARRATION: The polka evolved as a quicker version of the waltz and was influenced by earlier dances like the 'Nimra' and 'Hopser'.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

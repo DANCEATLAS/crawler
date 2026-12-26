@@ -2,7 +2,7 @@
 
 *Status: withheld-chapters · built 2026-12-26 · judge 10.0 · 8/8 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): a verified recording to listen to
+**Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** none: the teaching of this dance is withheld
@@ -47,12 +47,13 @@ MUSIC: diegetic (the video's own sound), underscore under narration
 NARRATION: Music for Mohiniyattam follows the Carnatic system executed in the local Sopana style, characterized by a slow, step-like melodic delivery.
 NARRATION: Lyrics are composed in Manipravalam, a hybrid of Sanskrit and Malayalam.
 NARRATION: Listen for the Mridangam, Madhalam, Idakka, Flute.
-NARRATION: The pulse is Flexible Carnatic meters (often 4/4 or 8/4 slow cycles) at about 75 beats a minute.
+NARRATION: The pulse is Flexible Carnatic meters (often 4/4 or 8/4 slow cycles).
 NARRATION: A slow, melodic vocal line in Sopana style accompanied by the soft resonance of the Idakka drum, flute, and rhythmic Kuzhitalam cymbals.
 ON SCREEN: Instrument names on screen as each is mentioned
 ON SCREEN: Verified recording — MISSING
 ON SCREEN: Waveform or rhythm-pattern graphic: Slow, undulating drum pattern featuring rhythmic variations called chollu
 MUSIC: the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original
+NEEDS: tempo
 
 ### 6. The costume and the setting (60 s) · `costume`
 NARRATION: The soloist wears a traditional white or off-white Kasavu sari trimmed with gold brocade, paired with a matching blouse and a gold waist belt.
@@ -92,9 +93,9 @@ MUSIC: theme (20 s)
 
 ## Music brief (original, copyright-free)
 
-Original instrumental composition in the musical world of Mohiniyattam (India). Meter Flexible Carnatic meters (often 4/4 or 8/4 slow cycles). Tempo about 75 bpm. Rhythm pattern: Slow, undulating drum pattern featuring rhythmic variations called chollu. Instruments: Mridangam, Madhalam, Idakka, Flute, Veena, Kuzhitalam. Vocal style: Carnatic singing in Sopana style using Manipravalam text. Form: Sequential classical suite: Cholkettu, Swarajeti, Varnam, Padam, Tillana, Shlokam, Saptam. Mood: Devotional, Graceful, Sensual, Calming, Serene. It should sound like this: A slow, melodic vocal line in Sopana style accompanied by the soft resonance of the Idakka drum, flute, and rhythmic Kuzhitalam cymbals. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
+Original instrumental composition in the musical world of Mohiniyattam (India). Meter Flexible Carnatic meters (often 4/4 or 8/4 slow cycles). Rhythm pattern: Slow, undulating drum pattern featuring rhythmic variations called chollu. Instruments: Mridangam, Madhalam, Idakka, Flute, Veena, Kuzhitalam. Vocal style: Carnatic singing in Sopana style using Manipravalam text. Form: Sequential classical suite: Cholkettu, Swarajeti, Varnam, Padam, Tillana, Shlokam, Saptam. Mood: Devotional, Graceful, Sensual, Calming, Serene. It should sound like this: A slow, melodic vocal line in Sopana style accompanied by the soft resonance of the Idakka drum, flute, and rhythmic Kuzhitalam cymbals. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
 
-Tracks: theme (cold open and closing, 30 s); underscore (narration bed, low dynamics, 180 s); lesson_slow (chapters: step practice, 240 s, 52 bpm); lesson_full (chapters: dance it to the music, 240 s, 75 bpm)
+Tracks: theme (cold open and closing, 30 s); underscore (narration bed, low dynamics, 180 s); lesson_slow (chapters: step practice, 240 s); lesson_full (chapters: dance it to the music, 240 s)
 
 Rules: Original composition only — no sampling, no melody of any existing recording, no lyrics from any song. Traditional public-domain tunes may be used only when the profile names them and a public-domain source is on file; otherwise compose new material in the idiom. Keep the proportions true: the meter, the tempo range and the instrument roles the sources describe. Label every generated track with the tool, the date and this brief, so provenance is always clear.
 

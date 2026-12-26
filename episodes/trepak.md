@@ -92,11 +92,11 @@ NARRATION: Sources: 7 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the syncopated walking stamp · 13 min
+## Chapter 1 · First steps — the first steps of Trepak · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the syncopated walking stamp.
-NARRATION: Level: Beginner. Difficulty of the dance overall: advanced.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Trepak.
+NARRATION: Level: beginner. Difficulty of the dance overall: advanced.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -120,7 +120,6 @@ NEEDS: tempo
 NARRATION: Step 1: Entrance and pause in center with hands on hips or crossed chest
 NARRATION: Step 2: Syncopated sole stamp onto the ground
 NARRATION: Footwork from the sources: Simple walk with syncopated stamps, sole strikes to the ground, knee bends, squatting, crawling, and leg kicks in multiple directions.
-NARRATION: Drill: Practice 2/4 duple counting with a stamp on the off-beat
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -129,7 +128,6 @@ COUNTS: 16 beats · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Wide arm fling with right hand elevated higher than left
 NARRATION: Step 4: Syncopated walking steps
-NARRATION: Drill: Walk in a small circle executing sole strikes on signal
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 16 beats · repetitions: 3
@@ -155,18 +153,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the syncopated walking stamp.
+NARRATION: You can now: the first steps of Trepak.
 NARRATION: Originating as a social folk dance performed by Cossacks during festive occasions, the Trepak served as an outlet for competitive athletic display and expression.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Execute the arm fling and torso entrance stance · 13 min
+## Chapter 2 · Building the dance — the building the dance of Trepak · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Execute the arm fling and torso entrance stance.
-NARRATION: Level: Intermediate. Difficulty of the dance overall: advanced.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Trepak.
+NARRATION: Level: intermediate. Difficulty of the dance overall: advanced.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -188,7 +186,6 @@ NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Squat kicks and twisting knee movements
-NARRATION: Drill: Hold chest-crossed stance and transition into wide arm flings
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -197,7 +194,6 @@ COUNTS: 16 beats · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Syncopated stamp walk: Rhythmic walking step interrupted by sharp syncopated sole strikes.
 NARRATION: Squat kick: Dropping into a deep knee bend while thrusting legs outward in changing directions.
-NARRATION: Drill: Combine upper torso shoulder rolls with syncopated footwork
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -224,18 +220,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Execute the arm fling and torso entrance stance.
+NARRATION: You can now: the building the dance of Trepak.
 NARRATION: Beyond traditional village dancers and kobzars, prominent classical composers integrated the Trepak into orchestral and vocal literature.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Perform low squats and accelerating kicks · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Trepak · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Perform low squats and accelerating kicks.
-NARRATION: Level: Advanced. Difficulty of the dance overall: advanced.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Trepak.
+NARRATION: Level: advanced. Difficulty of the dance overall: advanced.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -258,7 +254,6 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Syncopated walking steps
 NARRATION: Step 2: Squat kicks and twisting knee movements
-NARRATION: Drill: Squat drops maintaining balance while thrusting one leg forward
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -267,7 +262,6 @@ COUNTS: 16 beats · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Syncopated stamp walk: Rhythmic walking step interrupted by sharp syncopated sole strikes.
 NARRATION: Squat kick: Dropping into a deep knee bend while thrusting legs outward in changing directions.
-NARRATION: Drill: Accelerating 2/4 rhythm drill moving from steady tempo to maximum speed
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -294,7 +288,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Perform low squats and accelerating kicks.
+NARRATION: You can now: the dancing it fully of Trepak.
 NARRATION: The dance developed as a subclass of Ukrainian folk dance and Russian plyaska, sharing direct roots with Cossack military and social dance traditions.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

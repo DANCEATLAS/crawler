@@ -2,7 +2,7 @@
 
 *Status: draft · built 2026-12-26 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): a verified recording to listen to
+**Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)
@@ -44,12 +44,13 @@ MUSIC: diegetic (the video's own sound), underscore under narration
 NARRATION: Traditional accompaniment includes the bagpipe (torupill), fiddle, and accordion.
 NARRATION: The music is characterized by steady 2/4 or 3/4 rhythms, often played with a calm, deliberate tempo.
 NARRATION: Listen for the Accordion, Fiddle, Bagpipe (torupill), Kannel.
-NARRATION: The pulse is 3/4 or 2/4 at about 100 beats a minute.
+NARRATION: The pulse is 3/4 or 2/4.
 NARRATION: A blend of melodic fiddle or accordion lines over a steady, rhythmic pulse, often featuring the drone-like qualities of the traditional torupill.
 ON SCREEN: Instrument names on screen as each is mentioned
 ON SCREEN: Verified recording — MISSING
 ON SCREEN: Waveform or rhythm-pattern graphic: Steady, grounded pulses with emphasis on the first beat.
 MUSIC: the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original
+NEEDS: tempo
 
 ### 6. The costume and the setting (60 s) · `costume`
 NARRATION: Performers wear regional folk dress (rahvarõivad) featuring parish-specific embroidery and patterns.
@@ -87,11 +88,11 @@ NARRATION: Sources: 2 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the flat-foot walk · 13 min
+## Chapter 1 · First steps — the first steps of Estonian folk dance · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the flat-foot walk.
-NARRATION: Level: The Grounding. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Estonian folk dance.
+NARRATION: Level: beginner. Difficulty of the dance overall: beginner.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -107,14 +108,14 @@ NARRATION: Count: 1-2-3, 2-2-3 (three counts a bar). The meter is 3/4 or 2/4.
 NARRATION: Rhythm pattern: Steady, grounded pulses with emphasis on the first beat..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 70 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Labajala samm (Flat-foot step)
 NARRATION: Step 2: Polka samm (Polka step)
 NARRATION: Footwork from the sources: Characterized by the 'flat-foot' (labajala) technique where the dancer does not rise onto the toes.
-NARRATION: Drill: Walking in 3/4 time keeping the heel and toe hitting simultaneously
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -122,7 +123,6 @@ COUNTS: 1-2-3, 2-2-3 (three counts a bar) · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Hüplev samm (Skipping step)
-NARRATION: Drill: Maintaining a level head height while moving (no bouncing)
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-2-3, 2-2-3 (three counts a bar) · repetitions: 3
@@ -138,30 +138,28 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid rising onto the balls of the feet (relevé) which breaks the traditional 'flat-foot' aesthetic.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the 3/4 rhythmic tapping with feet while seated; arm movements mimic the weaving patterns of the group dances. · For children: The 'Kaerajaan' mimicry steps, imitating farm tasks or animals.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the 3/4 rhythmic tapping with feet while seated; arm movements mimic the weaving patterns of the group dances. · For children: The 'Kaerajaan' mimicry steps, imitating farm tasks or animals. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3, 2-2-3 (three counts a bar).
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 100 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the flat-foot walk.
+NARRATION: You can now: the first steps of Estonian folk dance.
 NARRATION: The dance is a primary expression of Estonian national identity.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Basic couple rotation · 13 min
+## Chapter 2 · Building the dance — the building the dance of Estonian folk dance · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Basic couple rotation.
-NARRATION: Level: The Connection. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Estonian folk dance.
+NARRATION: Level: intermediate. Difficulty of the dance overall: beginner.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -177,13 +175,13 @@ NARRATION: Count: 1-2-3, 2-2-3 (three counts a bar). The meter is 3/4 or 2/4.
 NARRATION: Rhythm pattern: Steady, grounded pulses with emphasis on the first beat..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 70 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Labajala samm (Flat-foot step)
 NARRATION: Step 2: Polka samm (Polka step)
-NARRATION: Drill: Closed position hold with steady torso
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -192,7 +190,6 @@ COUNTS: 1-2-3, 2-2-3 (three counts a bar) · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Hüplev samm (Skipping step)
 NARRATION: Labajalavalss: A waltz step performed with flat feet and no vertical rise.
-NARRATION: Drill: Rotating 360 degrees over six counts using flat steps
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -209,19 +206,17 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid rising onto the balls of the feet (relevé) which breaks the traditional 'flat-foot' aesthetic.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the 3/4 rhythmic tapping with feet while seated; arm movements mimic the weaving patterns of the group dances. · For children: The 'Kaerajaan' mimicry steps, imitating farm tasks or animals.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the 3/4 rhythmic tapping with feet while seated; arm movements mimic the weaving patterns of the group dances. · For children: The 'Kaerajaan' mimicry steps, imitating farm tasks or animals. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3, 2-2-3 (three counts a bar).
 NARRATION: Full tempo, the whole sequence, twice. Formation: Transitions from small circles or couple rotations to massive, stadium-wide geometric patterns.
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 100 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Basic couple rotation.
+NARRATION: You can now: the building the dance of Estonian folk dance.
 NARRATION: Anna Raudkats is credited with the first major systematization of the dances in her 1926 book 'Eesti rahvatantsud'.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
@@ -248,8 +243,9 @@ NARRATION: Count: 1-2-3, 2-2-3 (three counts a bar). The meter is 3/4 or 2/4.
 NARRATION: Rhythm pattern: Steady, grounded pulses with emphasis on the first beat..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 70 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Polka samm (Polka step)
@@ -277,15 +273,13 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid rising onto the balls of the feet (relevé) which breaks the traditional 'flat-foot' aesthetic.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the 3/4 rhythmic tapping with feet while seated; arm movements mimic the weaving patterns of the group dances. · For children: The 'Kaerajaan' mimicry steps, imitating farm tasks or animals.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the 3/4 rhythmic tapping with feet while seated; arm movements mimic the weaving patterns of the group dances. · For children: The 'Kaerajaan' mimicry steps, imitating farm tasks or animals. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3, 2-2-3 (three counts a bar).
 NARRATION: Full tempo, the whole sequence, twice. Formation: Transitions from small circles or couple rotations to massive, stadium-wide geometric patterns.
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 100 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
@@ -298,9 +292,9 @@ MUSIC: theme (10 s)
 
 ## Music brief (original, copyright-free)
 
-Original instrumental composition in the musical world of Estonian folk dance (Estonia). Meter 3/4 or 2/4. Tempo about 100 bpm. Rhythm pattern: Steady, grounded pulses with emphasis on the first beat.. Instruments: Accordion, Fiddle, Bagpipe (torupill), Kannel. Vocal style: Historically runic chanting; modernly instrumental or choral.. Form: Binary or ternary folk tunes with repeated sections.. Mood: Steady, Calm, Communal, Sturdy. It should sound like this: A blend of melodic fiddle or accordion lines over a steady, rhythmic pulse, often featuring the drone-like qualities of the traditional torupill. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
+Original instrumental composition in the musical world of Estonian folk dance (Estonia). Meter 3/4 or 2/4. Rhythm pattern: Steady, grounded pulses with emphasis on the first beat.. Instruments: Accordion, Fiddle, Bagpipe (torupill), Kannel. Vocal style: Historically runic chanting; modernly instrumental or choral.. Form: Binary or ternary folk tunes with repeated sections.. Mood: Steady, Calm, Communal, Sturdy. It should sound like this: A blend of melodic fiddle or accordion lines over a steady, rhythmic pulse, often featuring the drone-like qualities of the traditional torupill. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
 
-Tracks: theme (cold open and closing, 30 s); underscore (narration bed, low dynamics, 180 s); lesson_slow (chapters: step practice, 240 s, 70 bpm); lesson_full (chapters: dance it to the music, 240 s, 100 bpm)
+Tracks: theme (cold open and closing, 30 s); underscore (narration bed, low dynamics, 180 s); lesson_slow (chapters: step practice, 240 s); lesson_full (chapters: dance it to the music, 240 s)
 
 Rules: Original composition only — no sampling, no melody of any existing recording, no lyrics from any song. Traditional public-domain tunes may be used only when the profile names them and a public-domain source is on file; otherwise compose new material in the idiom. Keep the proportions true: the meter, the tempo range and the instrument roles the sources describe. Label every generated track with the tool, the date and this brief, so provenance is always clear.
 

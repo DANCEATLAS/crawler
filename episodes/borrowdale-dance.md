@@ -82,11 +82,11 @@ NARRATION: Sources: 2 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Internalize the basic galloping pulse and weight shift · 13 min
+## Chapter 1 · First steps — the first steps of Borrowdale dance · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Internalize the basic galloping pulse and weight shift.
-NARRATION: Level: Level 1: Foundational Cadence. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Borrowdale dance.
+NARRATION: Level: beginner. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -107,7 +107,6 @@ NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Footwork from the sources: Fancy footwork and galloping steps simulating horse racing strides
-NARRATION: Drill: Alternate foot tapping to a galloping count
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -115,7 +114,6 @@ COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
 NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Drill: Low-impact weight transfers forward and back
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
@@ -125,16 +123,13 @@ NEEDS: teaching steps
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Synchronized bounce to sungura guitar tempos
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 ON SCREEN: Correction withheld until evidence is available
-ON SCREEN: Options card: Seated or supported option: Perform rhythmic heel-toe taps from a seated position to replicate the horse stride cadence without bearing full weight. · For children: Pony race game where dancers mimic racehorses galloping along marked lanes to the music.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform rhythmic heel-toe taps from a seated position to replicate the horse stride cadence without bearing full weight. · For children: Pony race game where dancers mimic racehorses galloping along marked lanes to the music. (options are derived teaching suggestions, not facts from the sources)
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
@@ -145,18 +140,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Internalize the basic galloping pulse and weight shift.
+NARRATION: You can now: the first steps of Borrowdale dance.
 NARRATION: Performed primarily at live musical concerts, social celebrations, and dance halls, the Borrowdale dance embodies urban popular culture and humor, capturing the spectacle, speed, and kinetic thrill of horse racing in a celebratory social format.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Execute the signature galloping body motion with coordinated footwork · 13 min
+## Chapter 2 · Building the dance — the building the dance of Borrowdale dance · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Execute the signature galloping body motion with coordinated footwork.
-NARRATION: Level: Level 2: The Gallop Step. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Borrowdale dance.
+NARRATION: Level: intermediate. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -176,7 +171,6 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Drill: Forward traveling gallop drill
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -185,7 +179,6 @@ NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Galloping horse motion: Rapid bounding and stepping movements mimicking the stride of a racing horse.
-NARRATION: Drill: Quick-step horse mimicry drill
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -195,16 +188,13 @@ COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Tempo elevation drills matching bass progressions
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 ON SCREEN: Correction withheld until evidence is available
-ON SCREEN: Options card: Seated or supported option: Perform rhythmic heel-toe taps from a seated position to replicate the horse stride cadence without bearing full weight. · For children: Pony race game where dancers mimic racehorses galloping along marked lanes to the music.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform rhythmic heel-toe taps from a seated position to replicate the horse stride cadence without bearing full weight. · For children: Pony race game where dancers mimic racehorses galloping along marked lanes to the music. (options are derived teaching suggestions, not facts from the sources)
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
@@ -215,18 +205,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Execute the signature galloping body motion with coordinated footwork.
+NARRATION: You can now: the building the dance of Borrowdale dance.
 NARRATION: Key figures who popularized the dance include members of the Zimbabwean band Khiama Boyz: bassist and bandleader Alick Macheso, vocalist and musician Madzibaba Nicholas Zakaria, and singer-songwriter System Tazvida.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Integrate fancy footwork flourishes and speed variations · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Borrowdale dance · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Integrate fancy footwork flourishes and speed variations.
-NARRATION: Level: Level 3: Stage Expression. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Borrowdale dance.
+NARRATION: Level: advanced. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -246,7 +236,6 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Drill: Fancy directional footwork transitions
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -255,7 +244,6 @@ NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Galloping horse motion: Rapid bounding and stepping movements mimicking the stride of a racing horse.
-NARRATION: Drill: Sprint accelerations to peak rhythm breaks
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -265,16 +253,13 @@ COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Freeform solo improvisation in the Khiama Boyz performance style
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 ON SCREEN: Correction withheld until evidence is available
-ON SCREEN: Options card: Seated or supported option: Perform rhythmic heel-toe taps from a seated position to replicate the horse stride cadence without bearing full weight. · For children: Pony race game where dancers mimic racehorses galloping along marked lanes to the music.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform rhythmic heel-toe taps from a seated position to replicate the horse stride cadence without bearing full weight. · For children: Pony race game where dancers mimic racehorses galloping along marked lanes to the music. (options are derived teaching suggestions, not facts from the sources)
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
@@ -285,7 +270,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Integrate fancy footwork flourishes and speed variations.
+NARRATION: You can now: the dancing it fully of Borrowdale dance.
 NARRATION: Developed as an urban dance form within modern Zimbabwean popular music, sharing cultural space with contemporary guitar-based social dance styles such as sungura.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

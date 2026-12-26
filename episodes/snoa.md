@@ -82,11 +82,11 @@ NARRATION: Sources: 2 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Feel the 4/4 duple pulse while stepping in place with a partner. · 13 min
+## Chapter 1 · First steps — the first steps of Snoa · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Feel the 4/4 duple pulse while stepping in place with a partner..
-NARRATION: Level: Level 1: Pulse and Alignment. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Snoa.
+NARRATION: Level: beginner. Difficulty of the dance overall: beginner.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -108,14 +108,12 @@ NEEDS: tempo
 NARRATION: Step 1: Step into partner hold in duple meter (4/4 time)
 NARRATION: Step 2: Execute a simple pivot-spin step while turning continuously with a partner
 NARRATION: Footwork from the sources: Simple pivot-spin step in 4/4 time.
-NARRATION: Drill: March in place on counts 1, 2, 3, 4.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Drill: Weight transfer drill shifting smoothly beat by beat.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
@@ -125,16 +123,13 @@ NEEDS: teaching steps
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Couple connection drill maintaining frame while stepping.
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 ON SCREEN: Correction withheld until evidence is available
-ON SCREEN: Options card: Seated or supported option: Perform alternating foot taps to the 4/4 beat while gently rotating the upper torso in time with partner hands. · For children: The Spinning Top game: pairs hold hands and practice two slow turning steps, freezing on beat 4.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform alternating foot taps to the 4/4 beat while gently rotating the upper torso in time with partner hands. · For children: The Spinning Top game: pairs hold hands and practice two slow turning steps, freezing on beat 4. (options are derived teaching suggestions, not facts from the sources)
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
@@ -145,18 +140,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Feel the 4/4 duple pulse while stepping in place with a partner..
+NARRATION: You can now: the first steps of Snoa.
 NARRATION: Snoa is a social couple dance designed for participatory dance settings, representing a shared tradition of rotating partner dances in Scandinavia.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Initiate rotation using half-turn pivot mechanics. · 13 min
+## Chapter 2 · Building the dance — the building the dance of Snoa · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Initiate rotation using half-turn pivot mechanics..
-NARRATION: Level: Level 2: The Half-Pivot. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Snoa.
+NARRATION: Level: intermediate. Difficulty of the dance overall: beginner.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -177,7 +172,6 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Step into partner hold in duple meter (4/4 time)
 NARRATION: Step 2: Execute a simple pivot-spin step while turning continuously with a partner
-NARRATION: Drill: Solo half-pivot turns across two counts.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -185,7 +179,6 @@ COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Pivot-spin step: A simple rotational step executed by the couple in 4/4 time to turn or rotate smoothly.
-NARRATION: Drill: Partnered half-pivot with shared center of gravity.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -195,16 +188,13 @@ COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Sustained two-step rotation without losing timing.
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 ON SCREEN: Correction withheld until evidence is available
-ON SCREEN: Options card: Seated or supported option: Perform alternating foot taps to the 4/4 beat while gently rotating the upper torso in time with partner hands. · For children: The Spinning Top game: pairs hold hands and practice two slow turning steps, freezing on beat 4.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform alternating foot taps to the 4/4 beat while gently rotating the upper torso in time with partner hands. · For children: The Spinning Top game: pairs hold hands and practice two slow turning steps, freezing on beat 4. (options are derived teaching suggestions, not facts from the sources)
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
@@ -215,17 +205,17 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Initiate rotation using half-turn pivot mechanics..
+NARRATION: You can now: the building the dance of Snoa.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Sustain a fluid, unbroken Snoa pivot-spin in 4/4 time. · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Snoa · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Sustain a fluid, unbroken Snoa pivot-spin in 4/4 time..
-NARRATION: Level: Level 3: Continuous Pivot-Spin. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Snoa.
+NARRATION: Level: advanced. Difficulty of the dance overall: beginner.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -246,7 +236,6 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Step into partner hold in duple meter (4/4 time)
 NARRATION: Step 2: Execute a simple pivot-spin step while turning continuously with a partner
-NARRATION: Drill: Continuous rotation across 8 counts of 4/4 music.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -254,7 +243,6 @@ COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Pivot-spin step: A simple rotational step executed by the couple in 4/4 time to turn or rotate smoothly.
-NARRATION: Drill: Traveling while maintaining rotation on the social floor.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -264,16 +252,13 @@ COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Speed adjustment to match varying tempos of duple tunes.
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 ON SCREEN: Correction withheld until evidence is available
-ON SCREEN: Options card: Seated or supported option: Perform alternating foot taps to the 4/4 beat while gently rotating the upper torso in time with partner hands. · For children: The Spinning Top game: pairs hold hands and practice two slow turning steps, freezing on beat 4.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform alternating foot taps to the 4/4 beat while gently rotating the upper torso in time with partner hands. · For children: The Spinning Top game: pairs hold hands and practice two slow turning steps, freezing on beat 4. (options are derived teaching suggestions, not facts from the sources)
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
@@ -284,7 +269,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Sustain a fluid, unbroken Snoa pivot-spin in 4/4 time..
+NARRATION: You can now: the dancing it fully of Snoa.
 NARRATION: Snoa stands alongside related Scandinavian rotational folk dances, maintaining a direct sibling relationship with the Norwegian rudl or rull.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

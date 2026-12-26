@@ -91,11 +91,11 @@ NARRATION: Sources: 3 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master basic circular hand-held walking and vocal entry · 13 min
+## Chapter 1 · First steps — the first steps of Vesnianky · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master basic circular hand-held walking and vocal entry.
-NARRATION: Level: Beginner. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Vesnianky.
+NARRATION: Level: beginner. Difficulty of the dance overall: beginner.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -119,7 +119,6 @@ NEEDS: tempo, meter
 NARRATION: Step 1: Choral circle walking with connected hands
 NARRATION: Step 2: Rhythmic stepping matching call-and-response vocal phrases
 NARRATION: Footwork from the sources: Rhythmic walking and stepping in circle or line formations
-NARRATION: Drill: Practice rhythmic walking in a joined circle while maintaining consistent spacing
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -128,7 +127,6 @@ COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Mimetic arm gestures simulating bird flight or sowing seeds
 NARRATION: Step 4: Interactive line-crossing and partner facing during courtship verses
-NARRATION: Drill: Vocal projection drills combining simple step-touch with call-and-response refrains
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
@@ -146,9 +144,7 @@ NARRATION: Avoid rigid ballroom posture or modern theatrical staging that obscur
 NARRATION: Teachers of this dance warn against: not keeping legs straight
 NARRATION: Teachers of this dance warn against: not pointing toes
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform seated circle arm gestures mimicking bird flight and agricultural sowing while singing call-and-response phrases. · For children: Spring bird-calling game: children circle while tossing bird-shaped bread or cardboard birds into the air on vocal cues.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform seated circle arm gestures mimicking bird flight and agricultural sowing while singing call-and-response phrases. · For children: Spring bird-calling game: children circle while tossing bird-shaped bread or cardboard birds into the air on vocal cues. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4-5-6-7-8.
@@ -158,7 +154,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master basic circular hand-held walking and vocal entry.
+NARRATION: You can now: the first steps of Vesnianky.
 NARRATION: Performed seasonally from the feast of Annunciation or early bird migrations through Easter and concluding on Green holidays (Trinity Sunday).
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
@@ -220,9 +216,7 @@ NARRATION: Avoid rigid ballroom posture or modern theatrical staging that obscur
 NARRATION: Teachers of this dance warn against: not keeping legs straight
 NARRATION: Teachers of this dance warn against: not pointing toes
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform seated circle arm gestures mimicking bird flight and agricultural sowing while singing call-and-response phrases. · For children: Spring bird-calling game: children circle while tossing bird-shaped bread or cardboard birds into the air on vocal cues.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform seated circle arm gestures mimicking bird flight and agricultural sowing while singing call-and-response phrases. · For children: Spring bird-calling game: children circle while tossing bird-shaped bread or cardboard birds into the air on vocal cues. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4-5-6-7-8.
@@ -292,9 +286,7 @@ NARRATION: Avoid rigid ballroom posture or modern theatrical staging that obscur
 NARRATION: Teachers of this dance warn against: not keeping legs straight
 NARRATION: Teachers of this dance warn against: not pointing toes
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform seated circle arm gestures mimicking bird flight and agricultural sowing while singing call-and-response phrases. · For children: Spring bird-calling game: children circle while tossing bird-shaped bread or cardboard birds into the air on vocal cues.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform seated circle arm gestures mimicking bird flight and agricultural sowing while singing call-and-response phrases. · For children: Spring bird-calling game: children circle while tossing bird-shaped bread or cardboard birds into the air on vocal cues. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4-5-6-7-8.

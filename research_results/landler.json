@@ -222,24 +222,14 @@
     "Classical composers like Schubert and Mahler penning the rustic rhythm into symphony halls.",
     "Modern folk troupes keeping the traditional hopping steps alive."
    ],
-   "lesson_ladder": [
-    {
-     "level": "beginner",
-     "goal": "Understand the 3/4 rhythm and basic stepping",
-     "drills": [
-      "Listen to a 60-120 BPM 3/4 Ländler melody",
-      "Practice basic step patterns",
-      "Maintain posture in circle formation"
-     ]
-    }
-   ],
+   "lesson_ladder": [],
    "visual_motifs": [
     "Zither",
     "Hobnail boots",
     "Alpine village square",
     "3/4 sheet music"
    ],
-   "instructor_persona": "A traditional Austrian folk dance archivist with a focus on Alpine movement history.",
+   "instructor_persona": "",
    "music_cue": "An 8-bar zither melody in moderate 3/4 time featuring a live yodel."
   },
   "connections": [
@@ -251,26 +241,7 @@
   ],
   "tradition_status": "living",
   "adaptations": {
-   "seniors": {
-    "seated_version": "Seated upper-body arm figure practice without hops",
-    "standing_version": "Supported standing 3/4 weight shifts",
-    "tempo_and_range": "Reduced tempo to 60 BPM with minimal range",
-    "counts": "3/4 slow counts",
-    "avoid": [
-     "jumps",
-     "stamps",
-     "fast turns"
-    ]
-   },
-   "children": {
-    "game_version": "Circle hopping game to 3/4 music",
-    "duration_minutes": "5",
-    "counts": "1-2-3 per measure",
-    "avoid": [
-     "complex arm entanglements",
-     "heavy boots"
-    ]
-   },
+   "withheld": "not written: nothing in the sources teaches it",
    "derived": true
   },
   "confidence": 0.9,
@@ -425,5 +396,13 @@
  "unesco_ref": null,
  "unesco_related": null,
  "coords": null,
- "llm_calls": 84
+ "llm_calls": 84,
+ "tempo_check": {
+  "on": "2026-12-26",
+  "stands_in_the_sources": true,
+  "where": {
+   "in": "https://de.wikipedia.org/wiki/Ländler",
+   "words": "österreich) über 83 (Innerschweiz), 120 (am häufigsten) bis 180 (Tirol) Viertel pro Minute. Eine Sonderform des Ländlers is"
+  }
+ }
 }

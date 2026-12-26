@@ -2,7 +2,7 @@
  "slug": "maypole-dance",
  "name": "Maypole dance",
  "pack_version": "e2",
- "built_at": "2026-12-26T03:48:18Z",
+ "built_at": "2026-12-26T07:57:20Z",
  "researched_at": "2026-12-21T20:25:23Z",
  "qc_score": 9.65,
  "status": "draft",
@@ -123,7 +123,7 @@
      "Maypole performances rely on local instrumental traditions, ranging from brass bands and pipes to village fiddle accompaniment.",
      "In 19th and early 20th-century English and educational arrangements, popular tunes like 'Come Lasses and Lads' or schottische compositions like 'Sugar Moon' provided the regular binary or duple cadence needed to keep dancers in sync while interweaving ribbons.",
      "Listen for the Brass band, Fiddle, Pipe, Accordion.",
-     "The pulse is 2/4 or 4/4 at about 110 beats a minute.",
+     "The pulse is 2/4 or 4/4.",
      "Bright, steady duple-meter folk accompaniment driven by brass instruments or fiddles, featuring clear, repeating 32-measure phrases suited for synchronized marching and touch-stepping around a central point."
     ],
     "on_screen": [
@@ -131,7 +131,10 @@
      "Listen later: Come Lasses and Lads — Massed Bands; Sugar Moon — Standard Schottische Ensemble",
      "Waveform or rhythm-pattern graphic: Brisk duple or schottische beat with steady emphasis on alternating downbeats"
     ],
-    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original"
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "tempo"
+    ]
    },
    {
     "code": "costume",
@@ -212,16 +215,16 @@
   {
    "chapter": 1,
    "title": "First steps",
-   "goal": "Master circle orientation while holding the ribbon taut.",
-   "level": "Level 1: Circle & Streamer Grip",
+   "goal": "the first steps of Maypole dance",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 1 — First steps. Today: Master circle orientation while holding the ribbon taut..",
-      "Level: Level 1: Circle & Streamer Grip. Difficulty of the dance overall: beginner."
+      "Chapter 1 — First steps. Today: the first steps of Maypole dance.",
+      "Level: beginner. Difficulty of the dance overall: beginner."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -253,9 +256,12 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 77 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
@@ -264,8 +270,7 @@
      "narration": [
       "Step 1: Face along the circle path with left shoulder toward the central pole, holding streamer in left hand.",
       "Step 2: Execute Single Touch Step: touch left toe forward lightly on count 1 while turning body partially right.",
-      "Footwork from the sources: Single touch-step: touch toe lightly forward on count 1, step forward on count 2; alternating sides",
-      "Drill: Stand facing tangential to circle with left shoulder to center."
+      "Footwork from the sources: Single touch-step: touch toe lightly forward on count 1, step forward on count 2; alternating sides"
      ],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); three repetitions",
@@ -281,8 +286,7 @@
      "duration_s": 150,
      "narration": [
       "Step 3: Step forward onto the left foot on count 2.",
-      "Step 4: Repeat single touch step with opposite footwork continuously along the strain.",
-      "Drill: Grasp streamer end securely with left hand at waist height."
+      "Step 4: Repeat single touch step with opposite footwork continuously along the strain."
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo"
@@ -298,8 +302,7 @@
      "narration": [
       "Step A, then Step B, without stopping. Slow first.",
       "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: Walk 16 counts clockwise maintaining tension without pulling the pole."
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
      ],
      "on_screen": [
       "Split screen: front view / back view",
@@ -316,14 +319,10 @@
       "Teachers of this dance warn against: dancers making a mix-up in the pattern"
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Perform the ribbon weaving patterns from a seated circle surrounding a short portable pole, moving streamers from left to right hand to create simple patterns. · For children: Ribbon Braiding Challenge: Children step around the pole to see who can create an even braid around the shaft without stopping the circle."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Perform the ribbon weaving patterns from a seated circle surrounding a short portable pole, moving streamers from left to right hand to create simple patterns.",
-      "For children: Ribbon Braiding Challenge: Children step around the pole to see who can create an even braid around the shaft without stopping the circle."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -336,7 +335,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 110 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -345,7 +344,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Master circle orientation while holding the ribbon taut..",
+      "You can now: the first steps of Maypole dance.",
       "Maypole events occur primarily on May Day (1 May), May Eve (30 April), Pentecost (Whitsun), or Midsummer (late June).",
       "Next: Chapter 2."
      ],
@@ -360,16 +359,16 @@
   {
    "chapter": 2,
    "title": "Building the dance",
-   "goal": "Execute basic touch-step timing to duple schottische music.",
-   "level": "Level 2: Single Touch-Step",
+   "goal": "the building the dance of Maypole dance",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 2 — Building the dance. Today: Execute basic touch-step timing to duple schottische music..",
-      "Level: Level 2: Single Touch-Step. Difficulty of the dance overall: beginner."
+      "Chapter 2 — Building the dance. Today: the building the dance of Maypole dance.",
+      "Level: intermediate. Difficulty of the dance overall: beginner."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -401,9 +400,12 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 77 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
@@ -411,8 +413,7 @@
      "duration_s": 150,
      "narration": [
       "Step 1: Face along the circle path with left shoulder toward the central pole, holding streamer in left hand.",
-      "Step 2: Execute Single Touch Step: touch left toe forward lightly on count 1 while turning body partially right.",
-      "Drill: Practice light left toe-touch forward on count 1 with upper body turn."
+      "Step 2: Execute Single Touch Step: touch left toe forward lightly on count 1 while turning body partially right."
      ],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); three repetitions",
@@ -430,8 +431,7 @@
       "Step 3: Step forward onto the left foot on count 2.",
       "Step 4: Repeat single touch step with opposite footwork continuously along the strain.",
       "Single Touch Step: A rhythmic forward step preceded by a light toe-touch with slight body rotation outward.",
-      "Heel and Toe Polka: Alternating heel-forward and toe-backward floor touches with torso leaning.",
-      "Drill: Step left foot forward on count 2."
+      "Heel and Toe Polka: Alternating heel-forward and toe-backward floor touches with torso leaning."
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo",
@@ -448,8 +448,7 @@
      "narration": [
       "Step A, then Step B, without stopping. Slow first.",
       "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: Repeat with right foot on counts 3-4 through 32 measures."
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
      ],
      "on_screen": [
       "Split screen: front view / back view",
@@ -466,14 +465,10 @@
       "Teachers of this dance warn against: dancers making a mix-up in the pattern"
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Perform the ribbon weaving patterns from a seated circle surrounding a short portable pole, moving streamers from left to right hand to create simple patterns. · For children: Ribbon Braiding Challenge: Children step around the pole to see who can create an even braid around the shaft without stopping the circle."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Perform the ribbon weaving patterns from a seated circle surrounding a short portable pole, moving streamers from left to right hand to create simple patterns.",
-      "For children: Ribbon Braiding Challenge: Children step around the pole to see who can create an even braid around the shaft without stopping the circle."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -486,7 +481,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 110 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -495,7 +490,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Execute basic touch-step timing to duple schottische music..",
+      "You can now: the building the dance of Maypole dance.",
       "Historical accounts cite figures such as Caesarius of Heisterbach, who recorded the 1224 Aachen pole; Geoffrey Chaucer, who noted the St Andrew Undershaft pole; Duke John II of Brabant, who granted Brussels the right to erect its Meyboom in 1308; and physical education authors such as Gertrude Williams-Lundgren, who codified standard ribbon step routines in the early 20th century.",
       "Next: Chapter 3."
      ],
@@ -510,16 +505,16 @@
   {
    "chapter": 3,
    "title": "Dancing it fully",
-   "goal": "Weave ribbons seamlessly into braided patterns around the pole.",
-   "level": "Level 3: Synchronized Plaiting",
+   "goal": "the dancing it fully of Maypole dance",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 3 — Dancing it fully. Today: Weave ribbons seamlessly into braided patterns around the pole..",
-      "Level: Level 3: Synchronized Plaiting. Difficulty of the dance overall: beginner."
+      "Chapter 3 — Dancing it fully. Today: the dancing it fully of Maypole dance.",
+      "Level: advanced. Difficulty of the dance overall: beginner."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -551,9 +546,12 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 77 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
@@ -561,8 +559,7 @@
      "duration_s": 150,
      "narration": [
       "Step 1: Step forward onto the left foot on count 2.",
-      "Step 2: Repeat single touch step with opposite footwork continuously along the strain.",
-      "Drill: Divide circle into alternating inner and outer passing lanes."
+      "Step 2: Repeat single touch step with opposite footwork continuously along the strain."
      ],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); three repetitions",
@@ -578,8 +575,7 @@
      "duration_s": 150,
      "narration": [
       "Single Touch Step: A rhythmic forward step preceded by a light toe-touch with slight body rotation outward.",
-      "Heel and Toe Polka: Alternating heel-forward and toe-backward floor touches with torso leaning.",
-      "Drill: Execute touch-steps while weaving in and out around oncoming dancers."
+      "Heel and Toe Polka: Alternating heel-forward and toe-backward floor touches with torso leaning."
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo",
@@ -596,8 +592,7 @@
      "narration": [
       "Step A, then Step B, without stopping. Slow first.",
       "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: Reverse circle orientation on cue to unwind braided ribbons."
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
      ],
      "on_screen": [
       "Split screen: front view / back view",
@@ -614,14 +609,10 @@
       "Teachers of this dance warn against: dancers making a mix-up in the pattern"
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Perform the ribbon weaving patterns from a seated circle surrounding a short portable pole, moving streamers from left to right hand to create simple patterns. · For children: Ribbon Braiding Challenge: Children step around the pole to see who can create an even braid around the shaft without stopping the circle."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Perform the ribbon weaving patterns from a seated circle surrounding a short portable pole, moving streamers from left to right hand to create simple patterns.",
-      "For children: Ribbon Braiding Challenge: Children step around the pole to see who can create an even braid around the shaft without stopping the circle."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -634,7 +625,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 110 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -643,7 +634,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Weave ribbons seamlessly into braided patterns around the pole..",
+      "You can now: the dancing it fully of Maypole dance.",
       "The maypole tradition stems from medieval European May practices and seasonal foliage customs.",
       "You know the dance. Go and dance it with people."
      ],
@@ -660,7 +651,7 @@
   "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
   "rights_status": "not_assessed",
   "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
-  "tempo_bpm": 110,
+  "tempo_bpm": null,
   "meter": "2/4 or 4/4",
   "rhythm_pattern": "Brisk duple or schottische beat with steady emphasis on alternating downbeats",
   "instruments": [
@@ -683,7 +674,7 @@
    "Come Lasses and Lads — Massed Bands",
    "Sugar Moon — Standard Schottische Ensemble"
   ],
-  "prompt": "Original instrumental composition in the musical world of Maypole dance (United Kingdom). Meter 2/4 or 4/4. Tempo about 110 bpm. Rhythm pattern: Brisk duple or schottische beat with steady emphasis on alternating downbeats. Instruments: Brass band, Fiddle, Pipe, Accordion. Vocal style: Unison community singing or instrumental accompaniment. Form: Symmetrical 8-bar and 32-bar repeating folk strains. Mood: festive, bright, cheerful, rhythmic, vernal. It should sound like this: Bright, steady duple-meter folk accompaniment driven by brass instruments or fiddles, featuring clear, repeating 32-measure phrases suited for synchronized marching and touch-stepping around a central point. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "prompt": "Original instrumental composition in the musical world of Maypole dance (United Kingdom). Meter 2/4 or 4/4. Rhythm pattern: Brisk duple or schottische beat with steady emphasis on alternating downbeats. Instruments: Brass band, Fiddle, Pipe, Accordion. Vocal style: Unison community singing or instrumental accompaniment. Form: Symmetrical 8-bar and 32-bar repeating folk strains. Mood: festive, bright, cheerful, rhythmic, vernal. It should sound like this: Bright, steady duple-meter folk accompaniment driven by brass instruments or fiddles, featuring clear, repeating 32-measure phrases suited for synchronized marching and touch-stepping around a central point. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
   "tracks": [
    {
     "id": "theme",
@@ -699,13 +690,13 @@
     "id": "lesson_slow",
     "use": "chapters: step practice",
     "length_s": 240,
-    "tempo_bpm": 77
+    "tempo_bpm": null
    },
    {
     "id": "lesson_full",
     "use": "chapters: dance it to the music",
     "length_s": 240,
-    "tempo_bpm": 110
+    "tempo_bpm": null
    }
   ],
   "rules": [
@@ -891,6 +882,7 @@
   ]
  },
  "gaps": [
+  "tempo (bpm)",
   "a verified recording to listen to"
  ],
  "sources": [
@@ -905,6 +897,6 @@
  "claims_verified": 7,
  "claims": 8,
  "polished": false,
- "input_fingerprint": "877240ba8288b9cfe4022972bb3d11acb1bf251090eb8536f0c917a963d86b9c",
+ "input_fingerprint": "ec8c3be9d2358ee0e22965024f209ab061817c37ed368406fb2092f9d74cfa56",
  "hero_checked": "pass"
 }

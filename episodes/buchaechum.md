@@ -79,11 +79,11 @@ NARRATION: Sources: 6 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master fan grip, wrist snap, and face-reveal timing · 13 min
+## Chapter 1 · First steps — the first steps of Buchaechum (Fan dance) · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master fan grip, wrist snap, and face-reveal timing.
-NARRATION: Level: Beginner. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Buchaechum (Fan dance).
+NARRATION: Level: beginner. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -107,7 +107,6 @@ NEEDS: tempo
 NARRATION: Step 1: Tippelnde Schritt (light pattering tiptoe step moving smoothly while keeping upper body level)
 NARRATION: Step 2: Fan Unfurling (holding mulberry paper fan closed near face, snapping it open in unison to reveal face)
 NARRATION: Footwork from the sources: Small, light pattering steps (tippelnde Schritt) executed on ball of foot to create a gliding motion beneath long skirts.
-NARRATION: Drill: Practice holding fan at chest level and snapping wrist open in 1 count
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -115,7 +114,6 @@ COUNTS: 1-2-3, 2-2-3 (three counts a bar) · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Flower Wave Formation (linking adjacent fan edges while standing in line and waving arms sequentially)
-NARRATION: Drill: Seated face-reveal drill from hidden position to smiling pose
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-2-3, 2-2-3 (three counts a bar) · repetitions: 3
@@ -131,9 +129,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid heavy heel strikes, erratic torso bobbing, or uncoordinated fan snaps that disrupt group wave illusions.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Performers remain seated in sturdy chairs, executing fan opening snaps, arm sweeps, and face-reveal movements without footwork. · For children: The Blooming Garden game: children start as closed seeds (hiding behind fans) and bloom on cue when music plays, forming group giant flowers.
 MUSIC: silence
-OPTIONS: Seated or supported option: Performers remain seated in sturdy chairs, executing fan opening snaps, arm sweeps, and face-reveal movements without footwork. · For children: The Blooming Garden game: children start as closed seeds (hiding behind fans) and bloom on cue when music plays, forming group giant flowers. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3, 2-2-3 (three counts a bar).
@@ -143,17 +139,17 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master fan grip, wrist snap, and face-reveal timing.
+NARRATION: You can now: the first steps of Buchaechum (Fan dance).
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Execute floating pattering steps with smooth posture · 13 min
+## Chapter 2 · Building the dance — the building the dance of Buchaechum (Fan dance) · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Execute floating pattering steps with smooth posture.
-NARRATION: Level: Intermediate. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Buchaechum (Fan dance).
+NARRATION: Level: intermediate. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -176,7 +172,6 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Tippelnde Schritt (light pattering tiptoe step moving smoothly while keeping upper body level)
 NARRATION: Step 2: Fan Unfurling (holding mulberry paper fan closed near face, snapping it open in unison to reveal face)
-NARRATION: Drill: Tippelnde step walking across floor keeping upper body completely steady
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -186,7 +181,6 @@ COUNTS: 1-2-3, 2-2-3 (three counts a bar) · repetitions: 3
 NARRATION: Step 3: Flower Wave Formation (linking adjacent fan edges while standing in line and waving arms sequentially)
 NARRATION: Peony Bloom: Dancers kneel or cluster in a tight circle, opening painted fans outward simultaneously to resemble a giant blooming flower.
 NARRATION: Wave Motion (Pado): Performers stand side-by-side, raising and lowering overlapping fans in continuous sequential waves.
-NARRATION: Drill: Synchronized 4-step turn while keeping fan open overhead
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -203,9 +197,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid heavy heel strikes, erratic torso bobbing, or uncoordinated fan snaps that disrupt group wave illusions.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Performers remain seated in sturdy chairs, executing fan opening snaps, arm sweeps, and face-reveal movements without footwork. · For children: The Blooming Garden game: children start as closed seeds (hiding behind fans) and bloom on cue when music plays, forming group giant flowers.
 MUSIC: silence
-OPTIONS: Seated or supported option: Performers remain seated in sturdy chairs, executing fan opening snaps, arm sweeps, and face-reveal movements without footwork. · For children: The Blooming Garden game: children start as closed seeds (hiding behind fans) and bloom on cue when music plays, forming group giant flowers. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3, 2-2-3 (three counts a bar).
@@ -215,17 +207,17 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Execute floating pattering steps with smooth posture.
+NARRATION: You can now: the building the dance of Buchaechum (Fan dance).
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Build dynamic ensemble formations and connected wave motions · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Buchaechum (Fan dance) · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Build dynamic ensemble formations and connected wave motions.
-NARRATION: Level: Advanced. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Buchaechum (Fan dance).
+NARRATION: Level: advanced. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -248,7 +240,6 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Fan Unfurling (holding mulberry paper fan closed near face, snapping it open in unison to reveal face)
 NARRATION: Step 2: Flower Wave Formation (linking adjacent fan edges while standing in line and waving arms sequentially)
-NARRATION: Drill: 3-person flower bloom formation opening fans on sequential beats
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -257,7 +248,6 @@ COUNTS: 1-2-3, 2-2-3 (three counts a bar) · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Peony Bloom: Dancers kneel or cluster in a tight circle, opening painted fans outward simultaneously to resemble a giant blooming flower.
 NARRATION: Wave Motion (Pado): Performers stand side-by-side, raising and lowering overlapping fans in continuous sequential waves.
-NARRATION: Drill: Full group wave drill with overlapping fan edges
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -274,9 +264,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid heavy heel strikes, erratic torso bobbing, or uncoordinated fan snaps that disrupt group wave illusions.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Performers remain seated in sturdy chairs, executing fan opening snaps, arm sweeps, and face-reveal movements without footwork. · For children: The Blooming Garden game: children start as closed seeds (hiding behind fans) and bloom on cue when music plays, forming group giant flowers.
 MUSIC: silence
-OPTIONS: Seated or supported option: Performers remain seated in sturdy chairs, executing fan opening snaps, arm sweeps, and face-reveal movements without footwork. · For children: The Blooming Garden game: children start as closed seeds (hiding behind fans) and bloom on cue when music plays, forming group giant flowers. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3, 2-2-3 (three counts a bar).
@@ -286,7 +274,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Build dynamic ensemble formations and connected wave motions.
+NARRATION: You can now: the dancing it fully of Buchaechum (Fan dance).
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card

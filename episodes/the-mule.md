@@ -92,11 +92,11 @@ NARRATION: Sources: 5 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the basic alternating knee lift. · 13 min
+## Chapter 1 · First steps — the first steps of The Mule · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the basic alternating knee lift..
-NARRATION: Level: The Stride. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 1 — First steps. Today: the first steps of The Mule.
+NARRATION: Level: beginner. Difficulty of the dance overall: beginner.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -120,7 +120,6 @@ NEEDS: tempo
 NARRATION: Step 1: Stand straight with feet a few inches apart facing a partner.
 NARRATION: Step 2: Lift right hand overhead with elbow bent and palms forward.
 NARRATION: Footwork from the sources: Alternating knee lifts to hip height with feet coming down to a neutral stance; later includes kicks.
-NARRATION: Drill: March in place to a 2/4 stride beat.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -129,7 +128,6 @@ COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Lift right knee to hip height while bringing the right arm down and chest forward.
 NARRATION: Step 4: Straighten body and bring foot down while raising the left hand overhead.
-NARRATION: Drill: Lift knee to hip height on the accented 2nd count.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
@@ -138,7 +136,6 @@ COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Practice the 'straighten and bend' torso groove.
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -146,9 +143,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Losing the rhythm when transitioning from the basic walk to kicks and turns.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the knee lifts and arm strikes while seated in a sturdy chair, focusing on the rhythmic coordination. · For children: A 'Follow the Leader' game where children mimic different 'mule' behaviors (walking, kicking, flapping) on cue.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the knee lifts and arm strikes while seated in a sturdy chair, focusing on the rhythmic coordination. · For children: A 'Follow the Leader' game where children mimic different 'mule' behaviors (walking, kicking, flapping) on cue. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).
@@ -158,18 +153,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the basic alternating knee lift..
+NARRATION: You can now: the first steps of The Mule.
 NARRATION: Originally a social expression of the stride music scene in Harlem, it became a commercial fad in the 1960s.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Coordinate the upper body with the leg movement. · 13 min
+## Chapter 2 · Building the dance — the building the dance of The Mule · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Coordinate the upper body with the leg movement..
-NARRATION: Level: The Arm Strike. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of The Mule.
+NARRATION: Level: intermediate. Difficulty of the dance overall: beginner.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -192,7 +187,6 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Repeat the knee lift and arm strike on the left side.
 NARRATION: Step 2: Incorporate turns, kicks, and hand-flapping while maintaining the rhythm.
-NARRATION: Drill: Hold hands overhead with palms forward.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -201,7 +195,6 @@ COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: The Mule Walk: A rhythmic alternating knee lift and arm strike mimicking a walking mule.
 NARRATION: Mule Flap: Flapping hands like a mule while maintaining the basic rhythm.
-NARRATION: Drill: Snap arms down as the opposite knee rises.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -211,7 +204,6 @@ COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Sync the chest lean with the downward arm motion.
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -219,9 +211,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Losing the rhythm when transitioning from the basic walk to kicks and turns.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the knee lifts and arm strikes while seated in a sturdy chair, focusing on the rhythmic coordination. · For children: A 'Follow the Leader' game where children mimic different 'mule' behaviors (walking, kicking, flapping) on cue.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the knee lifts and arm strikes while seated in a sturdy chair, focusing on the rhythmic coordination. · For children: A 'Follow the Leader' game where children mimic different 'mule' behaviors (walking, kicking, flapping) on cue. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).
@@ -231,18 +221,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Coordinate the upper body with the leg movement..
+NARRATION: You can now: the building the dance of The Mule.
 NARRATION: James P. Johnson is the composer of the original music.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Add improvisation while keeping the beat. · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of The Mule · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Add improvisation while keeping the beat..
-NARRATION: Level: The Wild Mule. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of The Mule.
+NARRATION: Level: advanced. Difficulty of the dance overall: beginner.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -265,7 +255,6 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Repeat the knee lift and arm strike on the left side.
 NARRATION: Step 2: Incorporate turns, kicks, and hand-flapping while maintaining the rhythm.
-NARRATION: Drill: Introduce a 360-degree turn over four counts.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -274,7 +263,6 @@ COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: The Mule Walk: A rhythmic alternating knee lift and arm strike mimicking a walking mule.
 NARRATION: Mule Flap: Flapping hands like a mule while maintaining the basic rhythm.
-NARRATION: Drill: Add hand-flapping during the walk.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -284,7 +272,6 @@ COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Incorporate low kicks without breaking the stride rhythm.
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -292,9 +279,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Losing the rhythm when transitioning from the basic walk to kicks and turns.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the knee lifts and arm strikes while seated in a sturdy chair, focusing on the rhythmic coordination. · For children: A 'Follow the Leader' game where children mimic different 'mule' behaviors (walking, kicking, flapping) on cue.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the knee lifts and arm strikes while seated in a sturdy chair, focusing on the rhythmic coordination. · For children: A 'Follow the Leader' game where children mimic different 'mule' behaviors (walking, kicking, flapping) on cue. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).
@@ -304,7 +289,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Add improvisation while keeping the beat..
+NARRATION: You can now: the dancing it fully of The Mule.
 NARRATION: The Mule is a subclass of social dance, descending from early 20th-century square dances and country steps, evolving through the stride piano era into a 1960s novelty fad.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

@@ -91,11 +91,11 @@ NARRATION: Sources: 4 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the 3-beat basic footwork and upright ballroom hold without drifting across the floor. · 13 min
+## Chapter 1 · First steps — the first steps of Discofox · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the 3-beat basic footwork and upright ballroom hold without drifting across the floor..
-NARRATION: Level: Level 1: The Stationary Foundation. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Discofox.
+NARRATION: Level: beginner. Difficulty of the dance overall: beginner.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -118,7 +118,6 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NARRATION: Step 1: Leader steps forward with the left foot as follower steps back with the right foot (Beat 1).
 NARRATION: Step 2: Leader steps forward with the right foot as follower steps back with the left foot (Beat 2).
 NARRATION: Footwork from the sources: Leader begins forward left, forward right, left tap beside right; follower steps back right, back left, right tap beside left. Reverse cycle follows.
-NARRATION: Drill: Solo tap drill: stepping forward-forward-tap and backward-backward-tap counting 1-2-3.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -127,7 +126,6 @@ COUNTS: 5-6-7-8 / 1-2-tap · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Leader taps the left toe parallel beside the right foot with bent knee as follower taps the right toe parallel beside the left foot without weight transfer (Beat 3).
 NARRATION: Step 4: Leader steps backward with the left foot as follower steps forward with the right foot (Beat 4 / new 1).
-NARRATION: Drill: Partner frame alignment: locking leader-follower handhold at shoulder height with upright posture.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 5-6-7-8 / 1-2-tap · repetitions: 3
@@ -136,7 +134,6 @@ COUNTS: 5-6-7-8 / 1-2-tap · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Continuous 3-beat cycle: dancing 12 consecutive bars to a 120 BPM steady disco track.
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -146,9 +143,7 @@ NARRATION: Avoid taking wide, traveling steps that collide in restricted discoth
 NARRATION: Teachers of this dance warn against: loud stomping
 NARRATION: Teachers of this dance warn against: follower leaning on the leader
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Dancers sit upright facing a partner or mirror, tapping left toe forward, right toe forward, and tapping left toe in place on count 3. · For children: 'Traffic Light Tap': Children dance the step-step-tap pattern in pairs; when the leader signals red, both must freeze precisely on the tap with knee bent.
 MUSIC: silence
-OPTIONS: Seated or supported option: Dancers sit upright facing a partner or mirror, tapping left toe forward, right toe forward, and tapping left toe in place on count 3. · For children: 'Traffic Light Tap': Children dance the step-step-tap pattern in pairs; when the leader signals red, both must freeze precisely on the tap with knee bent. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 5-6-7-8 / 1-2-tap.
@@ -158,18 +153,18 @@ ON SCREEN: Track: lesson_full at 128 bpm
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the 3-beat basic footwork and upright ballroom hold without drifting across the floor..
+NARRATION: You can now: the first steps of Discofox.
 NARRATION: Discofox is an accessible social fixture across Central Europe and Poland, rivaling salsa in popularity in German-speaking regions.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Integrate basic single and double handholds with an outside turn. · 13 min
+## Chapter 2 · Building the dance — the building the dance of Discofox · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Integrate basic single and double handholds with an outside turn..
-NARRATION: Level: Level 2: Open Figures and Rotations. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Discofox.
+NARRATION: Level: intermediate. Difficulty of the dance overall: beginner.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -191,7 +186,6 @@ MUSIC: lesson_slow (clicks only until the step lands)
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Leader steps backward with the right foot as follower steps forward with the left foot (Beat 2).
 NARRATION: Step 2: Leader taps the left toe parallel beside the right foot as follower taps the right toe parallel beside the left foot without weight transfer (Beat 3).
-NARRATION: Drill: Transition drill from closed ballroom hold to open single-hand connection.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -200,7 +194,6 @@ COUNTS: 5-6-7-8 / 1-2-tap · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: 3er-Schritt (Three-Step Basic): Two weighted traveling steps followed by an unweighted tap with a bent knee over three beats.
 NARRATION: 4er-Schritt (Split-Beat Basic): Four steps executed over three musical beats using syncopations like 1, 2, & 3 or 1, 2, a3.
-NARRATION: Drill: Follower underarm turn executing the basic count over 3 beats.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -210,7 +203,6 @@ COUNTS: 5-6-7-8 / 1-2-tap · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Return to closed hold seamlessly without dropping the rhythm.
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -220,9 +212,7 @@ NARRATION: Avoid taking wide, traveling steps that collide in restricted discoth
 NARRATION: Teachers of this dance warn against: loud stomping
 NARRATION: Teachers of this dance warn against: follower leaning on the leader
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Dancers sit upright facing a partner or mirror, tapping left toe forward, right toe forward, and tapping left toe in place on count 3. · For children: 'Traffic Light Tap': Children dance the step-step-tap pattern in pairs; when the leader signals red, both must freeze precisely on the tap with knee bent.
 MUSIC: silence
-OPTIONS: Seated or supported option: Dancers sit upright facing a partner or mirror, tapping left toe forward, right toe forward, and tapping left toe in place on count 3. · For children: 'Traffic Light Tap': Children dance the step-step-tap pattern in pairs; when the leader signals red, both must freeze precisely on the tap with knee bent. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 5-6-7-8 / 1-2-tap.
@@ -232,17 +222,17 @@ ON SCREEN: Track: lesson_full at 128 bpm
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Integrate basic single and double handholds with an outside turn..
+NARRATION: You can now: the building the dance of Discofox.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Introduce the four-step split-beat variation and simple handwrap combinations. · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Discofox · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Introduce the four-step split-beat variation and simple handwrap combinations..
-NARRATION: Level: Level 3: Syncopation and Salsa Wraps. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Discofox.
+NARRATION: Level: advanced. Difficulty of the dance overall: beginner.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -264,7 +254,6 @@ MUSIC: lesson_slow (clicks only until the step lands)
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Leader steps backward with the right foot as follower steps forward with the left foot (Beat 2).
 NARRATION: Step 2: Leader taps the left toe parallel beside the right foot as follower taps the right toe parallel beside the left foot without weight transfer (Beat 3).
-NARRATION: Drill: Split-beat syncopation drill counting 1, 2, & 3 with intermediate foot placement.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -272,7 +261,6 @@ COUNTS: 5-6-7-8 / 1-2-tap · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Wickelfiguren (Handwraps): Salsa-inspired rotational arm wraps and unraveling figures maintaining hand connection.
-NARRATION: Drill: Two-hand wrap figure (Wickelfigur) passing follower under the leader's arms.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -282,7 +270,6 @@ COUNTS: 5-6-7-8 / 1-2-tap · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Musical phrasing drill maintaining the three-count figure over changing 4/4 song choruses.
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -292,9 +279,7 @@ NARRATION: Avoid taking wide, traveling steps that collide in restricted discoth
 NARRATION: Teachers of this dance warn against: loud stomping
 NARRATION: Teachers of this dance warn against: follower leaning on the leader
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Dancers sit upright facing a partner or mirror, tapping left toe forward, right toe forward, and tapping left toe in place on count 3. · For children: 'Traffic Light Tap': Children dance the step-step-tap pattern in pairs; when the leader signals red, both must freeze precisely on the tap with knee bent.
 MUSIC: silence
-OPTIONS: Seated or supported option: Dancers sit upright facing a partner or mirror, tapping left toe forward, right toe forward, and tapping left toe in place on count 3. · For children: 'Traffic Light Tap': Children dance the step-step-tap pattern in pairs; when the leader signals red, both must freeze precisely on the tap with knee bent. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 5-6-7-8 / 1-2-tap.
@@ -304,7 +289,7 @@ ON SCREEN: Track: lesson_full at 128 bpm
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Introduce the four-step split-beat variation and simple handwrap combinations..
+NARRATION: You can now: the dancing it fully of Discofox.
 NARRATION: Derived from classical foxtrot and influenced by swing, boogie-woogie, salsa, two-step, mambo, and cha-cha-cha; parallel in evolution to the American hustle.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

@@ -2,7 +2,7 @@
  "slug": "limbo-dance",
  "name": "Limbo (dance)",
  "pack_version": "e2",
- "built_at": "2026-12-26T03:48:18Z",
+ "built_at": "2026-12-26T07:57:20Z",
  "researched_at": "2026-12-08T21:59:06Z",
  "qc_score": 9.5,
  "status": "withheld-chapters",
@@ -119,7 +119,7 @@
      "Limbo performance relies on Afro-Caribbean drum patterns, calypso rhythms, and soca arrangements.",
      "In Jamaica during the 1950s, limbo mento tracks were structured around clave rhythms.",
      "Listen for the Steelpan drums, Hand drums, Percussion.",
-     "The pulse is 4/4 at about 100 beats a minute.",
+     "The pulse is 4/4.",
      "Bright steelpan melodies and driven Afro-Caribbean hand drum syncopation anchored by steady percussion, frequently accompanied by call-and-response chants."
     ],
     "on_screen": [
@@ -127,7 +127,10 @@
      "Listen later: Limbo Rock — Chubby Checker; Limbo Break — Brigo (Samuel Abrahams); Limbo — Lord Tickler and Calypsonians",
      "Waveform or rhythm-pattern graphic: Afro-Caribbean calypso beat or Jamaican mento clave rhythm."
     ],
-    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original"
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "tempo"
+    ]
    },
    {
     "code": "costume",
@@ -206,7 +209,7 @@
   "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
   "rights_status": "not_assessed",
   "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
-  "tempo_bpm": 100,
+  "tempo_bpm": null,
   "meter": "4/4",
   "rhythm_pattern": "Afro-Caribbean calypso beat or Jamaican mento clave rhythm.",
   "instruments": [
@@ -230,7 +233,7 @@
    "Limbo — Denzil Laing & the Wrigglers",
    "Limbo Rock — Chubby Checker (1962)"
   ],
-  "prompt": "Original instrumental composition in the musical world of Limbo (dance) (Trinidad and Tobago). Meter 4/4. Tempo about 100 bpm. Rhythm pattern: Afro-Caribbean calypso beat or Jamaican mento clave rhythm.. Instruments: Steelpan drums, Hand drums, Percussion. Vocal style: Upbeat call-and-response vocal chants and lively calypso singing.. Form: Strophic song structure with repeating rhythmic chorus sections.. Mood: festive, energetic, rhythmic, playful. It should sound like this: Bright steelpan melodies and driven Afro-Caribbean hand drum syncopation anchored by steady percussion, frequently accompanied by call-and-response chants. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "prompt": "Original instrumental composition in the musical world of Limbo (dance) (Trinidad and Tobago). Meter 4/4. Rhythm pattern: Afro-Caribbean calypso beat or Jamaican mento clave rhythm.. Instruments: Steelpan drums, Hand drums, Percussion. Vocal style: Upbeat call-and-response vocal chants and lively calypso singing.. Form: Strophic song structure with repeating rhythmic chorus sections.. Mood: festive, energetic, rhythmic, playful. It should sound like this: Bright steelpan melodies and driven Afro-Caribbean hand drum syncopation anchored by steady percussion, frequently accompanied by call-and-response chants. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
   "tracks": [
    {
     "id": "theme",
@@ -246,13 +249,13 @@
     "id": "lesson_slow",
     "use": "chapters: step practice",
     "length_s": 240,
-    "tempo_bpm": 70
+    "tempo_bpm": null
    },
    {
     "id": "lesson_full",
     "use": "chapters: dance it to the music",
     "length_s": 240,
-    "tempo_bpm": 100
+    "tempo_bpm": null
    }
   ],
   "rules": [
@@ -347,7 +350,9 @@
   ]
  },
  "teaching_formula": null,
- "gaps": [],
+ "gaps": [
+  "tempo (bpm)"
+ ],
  "sources": [
   "https://en.wikipedia.org/wiki/Limbo_(dance)",
   "https://www.wikidata.org/wiki/Q1756379",
@@ -359,6 +364,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "57ffc1a72b5f2d72f5698178b994c4ed3b9e0e85ca5e49dd6d1cf1ef2a92c5df",
+ "input_fingerprint": "e9fc107dd3289a53885d84b520cab025c4a5e516ff64c6f6b3cc747de7829e32",
  "hero_checked": "pass"
 }

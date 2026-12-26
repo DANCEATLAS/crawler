@@ -84,11 +84,11 @@ NARRATION: Sources: 2 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the belt hold position · 13 min
+## Chapter 1 · First steps — the first steps of Povrateno · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the belt hold position.
-NARRATION: Level: Beginner. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Povrateno.
+NARRATION: Level: beginner. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -110,7 +110,6 @@ NEEDS: tempo
 NARRATION: Step 1: Form a half circle with other women dancers.
 NARRATION: Step 2: Grasp the belts of adjacent dancers with the left hand crossed over the right hand.
 NARRATION: Footwork from the sources: Whole feet stepping at medium-fast tempo.
-NARRATION: Drill: Practice holding adjacent belts with left hand over right hand in line.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -133,9 +132,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid dancing on toes; maintain full contact with whole feet as described.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Seated in a semi-circle, participants hold hands or lap-belts left-over-right while tapping feet on 2/4 counts. · For children: Children form a half-circle holding belts and practice staying connected while marching to 2/4 music.
 MUSIC: silence
-OPTIONS: Seated or supported option: Seated in a semi-circle, participants hold hands or lap-belts left-over-right while tapping feet on 2/4 counts. · For children: Children form a half-circle holding belts and practice staying connected while marching to 2/4 music. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).
@@ -145,17 +142,17 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the belt hold position.
+NARRATION: You can now: the first steps of Povrateno.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Step in 2/4 time on flat feet · 13 min
+## Chapter 2 · Building the dance — the building the dance of Povrateno · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Step in 2/4 time on flat feet.
-NARRATION: Level: Intermediate. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Povrateno.
+NARRATION: Level: intermediate. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -176,7 +173,6 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Form a half circle with other women dancers.
 NARRATION: Step 2: Grasp the belts of adjacent dancers with the left hand crossed over the right hand.
-NARRATION: Drill: Practice whole-foot stepping to 2/4 Macedonian rhythmic tempo.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -201,9 +197,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid dancing on toes; maintain full contact with whole feet as described.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Seated in a semi-circle, participants hold hands or lap-belts left-over-right while tapping feet on 2/4 counts. · For children: Children form a half-circle holding belts and practice staying connected while marching to 2/4 music.
 MUSIC: silence
-OPTIONS: Seated or supported option: Seated in a semi-circle, participants hold hands or lap-belts left-over-right while tapping feet on 2/4 counts. · For children: Children form a half-circle holding belts and practice staying connected while marching to 2/4 music. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).
@@ -213,18 +207,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Step in 2/4 time on flat feet.
+NARRATION: You can now: the building the dance of Povrateno.
 NARRATION: Mihailo Dimovski documented the dance in his 1977 work *Macedonian folk dances* (Skopje: Naša kniga & Institut za folklor).
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Execute the full half-circle oro · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Povrateno · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Execute the full half-circle oro.
-NARRATION: Level: Advanced. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Povrateno.
+NARRATION: Level: advanced. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -245,7 +239,6 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Grasp the belts of adjacent dancers with the left hand crossed over the right hand.
 NARRATION: Step 2: Step on whole feet at a medium-fast tempo in 2/4 meter.
-NARRATION: Drill: Perform the full half-circle traveling pattern at medium-fast speed maintaining continuous belt contact.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -269,9 +262,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid dancing on toes; maintain full contact with whole feet as described.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Seated in a semi-circle, participants hold hands or lap-belts left-over-right while tapping feet on 2/4 counts. · For children: Children form a half-circle holding belts and practice staying connected while marching to 2/4 music.
 MUSIC: silence
-OPTIONS: Seated or supported option: Seated in a semi-circle, participants hold hands or lap-belts left-over-right while tapping feet on 2/4 counts. · For children: Children form a half-circle holding belts and practice staying connected while marching to 2/4 music. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).
@@ -281,7 +272,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Execute the full half-circle oro.
+NARRATION: You can now: the dancing it fully of Povrateno.
 NARRATION: Povrateno is a subclass of the Macedonian oro dance family, specific to the Skopje region.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

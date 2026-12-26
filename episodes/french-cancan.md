@@ -2,7 +2,7 @@
 
 *Status: draft · built 2026-12-26 · judge 9.85 · 8/8 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): a verified recording to listen to; teaching steps written out
+**Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; teaching steps written out
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)
@@ -47,12 +47,13 @@ MUSIC: diegetic (the video's own sound), underscore under narration
 NARRATION: The dance is performed to high-speed 2/4 meter music.
 NARRATION: Its most famous piece is Jacques Offenbach's 'Galop infernal' from his 1858 operetta Orphée aux Enfers.
 NARRATION: Listen for the cornets, trombones, cymbals, triangles.
-NARRATION: The pulse is 2/4 at about 160 beats a minute.
+NARRATION: The pulse is 2/4.
 NARRATION: A breathless, driving gallop propelled by rapid 2/4 brass melodies, clashing cymbals, and sparkling triangles, punctuated at every phrase climax by the shrieks and cheering of the dancers.
 ON SCREEN: Instrument names on screen as each is mentioned
 ON SCREEN: Listen later: Galop infernal (from Orphée aux Enfers) — Jacques Offenbach; Ta-ra-ra Boom-de-ay — Henry Sayers; Sabre Dance (from Gayane) — Aram Khachaturian
 ON SCREEN: Waveform or rhythm-pattern graphic: Rapid galop rhythm with driving eighth-note pulses and sharp downbeat accents.
 MUSIC: the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original
+NEEDS: tempo
 
 ### 6. The costume and the setting (60 s) · `costume`
 NARRATION: In its 19th-century ballroom beginnings, dancers wore standard period petticoats and open-crotch pantalettes.
@@ -109,8 +110,9 @@ NARRATION: Count: 1-2, 1-2 (two beats a bar; practice pulse only). The meter is 
 NARRATION: Rhythm pattern: Rapid galop rhythm with driving eighth-note pulses and sharp downbeat accents..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 112 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
@@ -144,7 +146,7 @@ MUSIC: silence
 NARRATION: Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 160 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
@@ -175,8 +177,9 @@ NARRATION: Count: 1-2, 1-2 (two beats a bar; practice pulse only). The meter is 
 NARRATION: Rhythm pattern: Rapid galop rhythm with driving eighth-note pulses and sharp downbeat accents..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 112 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
@@ -212,7 +215,7 @@ MUSIC: silence
 NARRATION: Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).
 NARRATION: Full tempo, the whole sequence, twice. Formation: Straight chorus line facing front on a raised proscenium or cabaret stage, transitioning into center-stage solo clearings.
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 160 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
@@ -243,8 +246,9 @@ NARRATION: Count: 1-2, 1-2 (two beats a bar; practice pulse only). The meter is 
 NARRATION: Rhythm pattern: Rapid galop rhythm with driving eighth-note pulses and sharp downbeat accents..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 112 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
@@ -281,7 +285,7 @@ MUSIC: silence
 NARRATION: Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).
 NARRATION: Full tempo, the whole sequence, twice. Formation: Straight chorus line facing front on a raised proscenium or cabaret stage, transitioning into center-stage solo clearings.
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 160 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
@@ -294,9 +298,9 @@ MUSIC: theme (10 s)
 
 ## Music brief (original, copyright-free)
 
-Original instrumental composition in the musical world of French Cancan (France). Meter 2/4. Tempo about 160 bpm. Rhythm pattern: Rapid galop rhythm with driving eighth-note pulses and sharp downbeat accents.. Instruments: cornets, trombones, cymbals, triangles, orchestral strings. Vocal style: High-pitched enthusiastic screams, yelps, trills, and whistling interjections from the dancers.. Form: Sectional operetta galop and overture structures with accelerating refrains and grand dynamic crescendos.. Mood: exuberant, frantic, theatrical, scandalous, celebratory. It should sound like this: A breathless, driving gallop propelled by rapid 2/4 brass melodies, clashing cymbals, and sparkling triangles, punctuated at every phrase climax by the shrieks and cheering of the dancers. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
+Original instrumental composition in the musical world of French Cancan (France). Meter 2/4. Rhythm pattern: Rapid galop rhythm with driving eighth-note pulses and sharp downbeat accents.. Instruments: cornets, trombones, cymbals, triangles, orchestral strings. Vocal style: High-pitched enthusiastic screams, yelps, trills, and whistling interjections from the dancers.. Form: Sectional operetta galop and overture structures with accelerating refrains and grand dynamic crescendos.. Mood: exuberant, frantic, theatrical, scandalous, celebratory. It should sound like this: A breathless, driving gallop propelled by rapid 2/4 brass melodies, clashing cymbals, and sparkling triangles, punctuated at every phrase climax by the shrieks and cheering of the dancers. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
 
-Tracks: theme (cold open and closing, 30 s); underscore (narration bed, low dynamics, 180 s); lesson_slow (chapters: step practice, 240 s, 112 bpm); lesson_full (chapters: dance it to the music, 240 s, 160 bpm)
+Tracks: theme (cold open and closing, 30 s); underscore (narration bed, low dynamics, 180 s); lesson_slow (chapters: step practice, 240 s); lesson_full (chapters: dance it to the music, 240 s)
 
 Listen before composing (never copy): Galop infernal (from Orphée aux Enfers) — Jacques Offenbach; Ta-ra-ra Boom-de-ay — Henry Sayers; Sabre Dance (from Gayane) — Aram Khachaturian
 

@@ -2,7 +2,7 @@
 
 *Status: draft · built 2026-12-26 · judge 8.9 · 6/6 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): the hero video's vision check; two or more connections
+**Gaps** (handed to the research queue): tempo (bpm); the hero video's vision check; two or more connections
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)
@@ -44,12 +44,13 @@ MUSIC: diegetic (the video's own sound), underscore under narration
 NARRATION: Music is typically house-influenced, featuring sharp, rhythmic beats.
 NARRATION: The 'HA!'—a metallic crash or vocal cue—is a critical rhythmic marker used to accent specific movements like dips.
 NARRATION: Listen for the Synthesizers, Drum machines.
-NARRATION: The pulse is 4/4 at about 125 beats a minute.
+NARRATION: The pulse is 4/4.
 NARRATION: High-energy house music characterized by repetitive, driving percussion and sharp, metallic 'HA!' sound effects that serve as rhythmic cues for dancers.
 ON SCREEN: Instrument names on screen as each is mentioned
 ON SCREEN: Listen later: Vogue — Madonna; Deep in Vogue — Malcolm McLaren; Vogue — Madonna (1990)
 ON SCREEN: Waveform or rhythm-pattern graphic: Driving house beat with syncopated accents.
 MUSIC: the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original
+NEEDS: tempo
 
 ### 6. The costume and the setting (60 s) · `costume`
 NARRATION: Performances occur at 'balls,' where dancers often wear extravagant, fashion-inspired attire.
@@ -87,11 +88,11 @@ NARRATION: Sources: 6 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master basic hand performance and posing. · 13 min
+## Chapter 1 · First steps — the first steps of Vogueing · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master basic hand performance and posing..
-NARRATION: Level: Beginner. Difficulty of the dance overall: advanced.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Vogueing.
+NARRATION: Level: beginner. Difficulty of the dance overall: advanced.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -107,14 +108,14 @@ NARRATION: Count: 1-2-3-4-5-6-7-8. The meter is 4/4.
 NARRATION: Rhythm pattern: Driving house beat with syncopated accents..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 87 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Catwalk: Exaggerated feminine walk with crossed legs and hip thrusts.
 NARRATION: Step 2: Duckwalk: Squatting on heels and kicking feet forward on the beat.
 NARRATION: Footwork from the sources: Duckwalk (squatting, kicking feet) and Catwalk (crossing legs, hip thrusts).
-NARRATION: Drill: Mirror posing
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 8
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -123,7 +124,6 @@ COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Hand Performance: Using hands and wrists to tell a story or throw shade.
 NARRATION: Step 4: Floorwork: Sensual movement, twisting, and rolling on the ground.
-NARRATION: Drill: Hand isolation exercises
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
@@ -141,30 +141,28 @@ NARRATION: Avoid improper landing during dips to prevent knee injury.
 NARRATION: Teachers of this dance warn against: dropping the chin instead of keeping the head lifted
 NARRATION: Teachers of this dance warn against: doing the arm movement too quickly without upper back support
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Focus on hand performance and upper body posing while seated. · For children: A 'freeze-pose' game inspired by fashion modeling.
 MUSIC: silence
-OPTIONS: Seated or supported option: Focus on hand performance and upper body posing while seated. · For children: A 'freeze-pose' game inspired by fashion modeling. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4-5-6-7-8.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 125 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master basic hand performance and posing..
+NARRATION: You can now: the first steps of Vogueing.
 NARRATION: Balls serve as both competitive sports and community gatherings.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Learn the Catwalk and basic floor transitions. · 13 min
+## Chapter 2 · Building the dance — the building the dance of Vogueing · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Learn the Catwalk and basic floor transitions..
-NARRATION: Level: Intermediate. Difficulty of the dance overall: advanced.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Vogueing.
+NARRATION: Level: intermediate. Difficulty of the dance overall: advanced.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -180,12 +178,12 @@ NARRATION: Count: 1-2-3-4-5-6-7-8. The meter is 4/4.
 NARRATION: Rhythm pattern: Driving house beat with syncopated accents..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 87 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Spins and Dips: Spiraling down to the floor, tucking one leg while extending the other.
-NARRATION: Drill: Cross-step walk
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 8
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -194,7 +192,6 @@ COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Dip: A ground-level stunt where the dancer spirals to the floor, tucking one leg and extending the other.
 NARRATION: Duckwalk: Squatting on heels and kicking feet forward on the beat.
-NARRATION: Drill: Floor rolls
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -213,30 +210,28 @@ NARRATION: Avoid improper landing during dips to prevent knee injury.
 NARRATION: Teachers of this dance warn against: dropping the chin instead of keeping the head lifted
 NARRATION: Teachers of this dance warn against: doing the arm movement too quickly without upper back support
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Focus on hand performance and upper body posing while seated. · For children: A 'freeze-pose' game inspired by fashion modeling.
 MUSIC: silence
-OPTIONS: Seated or supported option: Focus on hand performance and upper body posing while seated. · For children: A 'freeze-pose' game inspired by fashion modeling. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4-5-6-7-8.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Linear paths, often performed in a 'battle' formation.
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 125 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Learn the Catwalk and basic floor transitions..
+NARRATION: You can now: the building the dance of Vogueing.
 NARRATION: Willi Ninja, Jose Gutierez Xtravaganza, Luis Camacho.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Execute the Duckwalk and safe Dip technique. · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Vogueing · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Execute the Duckwalk and safe Dip technique..
-NARRATION: Level: Advanced. Difficulty of the dance overall: advanced.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Vogueing.
+NARRATION: Level: advanced. Difficulty of the dance overall: advanced.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -252,13 +247,13 @@ NARRATION: Count: 1-2-3-4-5-6-7-8. The meter is 4/4.
 NARRATION: Rhythm pattern: Driving house beat with syncopated accents..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 87 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Floorwork: Sensual movement, twisting, and rolling on the ground.
 NARRATION: Step 2: Spins and Dips: Spiraling down to the floor, tucking one leg while extending the other.
-NARRATION: Drill: Squat balance
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 8
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -267,7 +262,6 @@ COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Dip: A ground-level stunt where the dancer spirals to the floor, tucking one leg and extending the other.
 NARRATION: Duckwalk: Squatting on heels and kicking feet forward on the beat.
-NARRATION: Drill: Controlled descent drills
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -286,19 +280,17 @@ NARRATION: Avoid improper landing during dips to prevent knee injury.
 NARRATION: Teachers of this dance warn against: dropping the chin instead of keeping the head lifted
 NARRATION: Teachers of this dance warn against: doing the arm movement too quickly without upper back support
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Focus on hand performance and upper body posing while seated. · For children: A 'freeze-pose' game inspired by fashion modeling.
 MUSIC: silence
-OPTIONS: Seated or supported option: Focus on hand performance and upper body posing while seated. · For children: A 'freeze-pose' game inspired by fashion modeling. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4-5-6-7-8.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Linear paths, often performed in a 'battle' formation.
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 125 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Execute the Duckwalk and safe Dip technique..
+NARRATION: You can now: the dancing it fully of Vogueing.
 NARRATION: Evolved from 1960s ballroom 'presentation,' influenced by fashion modeling, prison dance, and later, elements of jazz, ballet, and modern dance.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts
@@ -307,9 +299,9 @@ MUSIC: theme (10 s)
 
 ## Music brief (original, copyright-free)
 
-Original instrumental composition in the musical world of Vogueing (United States). Meter 4/4. Tempo about 125 bpm. Rhythm pattern: Driving house beat with syncopated accents.. Instruments: Synthesizers, Drum machines. Vocal style: Spoken word, rhythmic chanting, or vocal samples.. Form: Repetitive, high-energy dance tracks.. Mood: extravagant, competitive, sharp. It should sound like this: High-energy house music characterized by repetitive, driving percussion and sharp, metallic 'HA!' sound effects that serve as rhythmic cues for dancers. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
+Original instrumental composition in the musical world of Vogueing (United States). Meter 4/4. Rhythm pattern: Driving house beat with syncopated accents.. Instruments: Synthesizers, Drum machines. Vocal style: Spoken word, rhythmic chanting, or vocal samples.. Form: Repetitive, high-energy dance tracks.. Mood: extravagant, competitive, sharp. It should sound like this: High-energy house music characterized by repetitive, driving percussion and sharp, metallic 'HA!' sound effects that serve as rhythmic cues for dancers. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
 
-Tracks: theme (cold open and closing, 30 s); underscore (narration bed, low dynamics, 180 s); lesson_slow (chapters: step practice, 240 s, 87 bpm); lesson_full (chapters: dance it to the music, 240 s, 125 bpm)
+Tracks: theme (cold open and closing, 30 s); underscore (narration bed, low dynamics, 180 s); lesson_slow (chapters: step practice, 240 s); lesson_full (chapters: dance it to the music, 240 s)
 
 Listen before composing (never copy): Vogue — Madonna; Deep in Vogue — Malcolm McLaren; Vogue — Madonna (1990)
 

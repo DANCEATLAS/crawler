@@ -100,10 +100,10 @@ NARRATION: Sources: 4 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Understand the basic plié and leg extension · 13 min
+## Chapter 1 · First steps — the first steps of Fouetté · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Understand the basic plié and leg extension.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Fouetté.
 NARRATION: Level: beginner. Difficulty of the dance overall: advanced.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
@@ -125,7 +125,6 @@ NEEDS: tempo, meter
 NARRATION: Step 1: Stand on one flat foot in plié with the knee bent
 NARRATION: Step 2: Extend and whip the working leg to the side to create momentum
 NARRATION: Footwork from the sources: supporting foot transitions from flat foot in plié to relevé or en pointe; working leg extends, whips to the side, and pulls into retiré
-NARRATION: Drill: Stand in plié on one flat foot
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 10
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -134,7 +133,6 @@ COUNTS: 1-2 · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Pull the working leg into a retiré or passé position while transitioning the supporting foot to relevé or en pointe
 NARRATION: Step 4: Rotate in place on the supporting foot to complete the turn
-NARRATION: Drill: Extend the working leg to the side
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-2 · repetitions: 3
@@ -143,7 +141,6 @@ COUNTS: 1-2 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Transition the supporting foot to relevé
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -163,7 +160,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Understand the basic plié and leg extension.
+NARRATION: You can now: the first steps of Fouetté.
 NARRATION: Performing 32 consecutive fouettés is considered a bravura demonstration of a ballerina's strength, stamina, and technique.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts

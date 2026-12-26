@@ -89,11 +89,11 @@ NARRATION: Sources: 2 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the face-to-face orientation · 13 min
+## Chapter 1 · First steps — the first steps of Endeka Kozanis · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the face-to-face orientation.
-NARRATION: Level: 1. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Endeka Kozanis.
+NARRATION: Level: beginner. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -114,7 +114,6 @@ NEEDS: tempo, meter
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Partners stand facing each other
 NARRATION: Step 2: Execute a sequence of eleven steps
-NARRATION: Drill: Mirroring partner's basic weight shifts
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -122,7 +121,6 @@ MUSIC: lesson_slow
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Maintain face-to-face orientation throughout the movement
 NARRATION: Step 4: Coordinate steps with the specific antikristos rhythm
-NARRATION: Drill: Maintaining eye contact while moving
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 
@@ -137,9 +135,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Breaking the face-to-face orientation or losing the eleven-step count.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the 11-step rhythm using foot taps while seated, facing a partner. · For children: A 'freeze' game where dancers must finish their 11th step exactly when the music stops.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the 11-step rhythm using foot taps while seated, facing a partner. · For children: A 'freeze' game where dancers must finish their 11th step exactly when the music stops. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: .
@@ -149,18 +145,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the face-to-face orientation.
+NARRATION: You can now: the first steps of Endeka Kozanis.
 NARRATION: Endeka is the most famous local song and dance of Kozani.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — The Eleven-Step Count · 13 min
+## Chapter 2 · Building the dance — the building the dance of Endeka Kozanis · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: The Eleven-Step Count.
-NARRATION: Level: 2. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Endeka Kozanis.
+NARRATION: Level: intermediate. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -181,7 +177,6 @@ NEEDS: tempo, meter
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Partners stand facing each other
 NARRATION: Step 2: Execute a sequence of eleven steps
-NARRATION: Drill: Walking the 11-step sequence solo
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -190,7 +185,6 @@ MUSIC: lesson_slow
 NARRATION: Step 3: Maintain face-to-face orientation throughout the movement
 NARRATION: Step 4: Coordinate steps with the specific antikristos rhythm
 NARRATION: The Eleven Steps: A sequence of 11 steps that defines the dance's structure and name.
-NARRATION: Drill: Coordinating the 11 steps with the music
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -206,9 +200,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Breaking the face-to-face orientation or losing the eleven-step count.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the 11-step rhythm using foot taps while seated, facing a partner. · For children: A 'freeze' game where dancers must finish their 11th step exactly when the music stops.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the 11-step rhythm using foot taps while seated, facing a partner. · For children: A 'freeze' game where dancers must finish their 11th step exactly when the music stops. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: .
@@ -218,17 +210,17 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: The Eleven-Step Count.
+NARRATION: You can now: the building the dance of Endeka Kozanis.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Partner Coordination · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Endeka Kozanis · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Partner Coordination.
-NARRATION: Level: 3. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Endeka Kozanis.
+NARRATION: Level: advanced. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -249,14 +241,12 @@ NEEDS: tempo, meter
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Maintain face-to-face orientation throughout the movement
 NARRATION: Step 2: Coordinate steps with the specific antikristos rhythm
-NARRATION: Drill: Performing the full 11-step sequence face-to-face
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: The Eleven Steps: A sequence of 11 steps that defines the dance's structure and name.
-NARRATION: Drill: Adjusting spacing and rotation with a partner
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -272,9 +262,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Breaking the face-to-face orientation or losing the eleven-step count.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the 11-step rhythm using foot taps while seated, facing a partner. · For children: A 'freeze' game where dancers must finish their 11th step exactly when the music stops.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the 11-step rhythm using foot taps while seated, facing a partner. · For children: A 'freeze' game where dancers must finish their 11th step exactly when the music stops. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: .
@@ -284,7 +272,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Partner Coordination.
+NARRATION: You can now: the dancing it fully of Endeka Kozanis.
 NARRATION: Endeka is a subclass of the 'Makedonikos antikristos' (Macedonian face-to-face dance) and is categorized under the broader umbrella of Greek folk dances.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

@@ -2,7 +2,7 @@
 
 *Status: draft · built 2026-12-26 · judge 9.85 · 8/8 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): instruments; a verified recording to listen to; licensed images (3 needed)
+**Gaps** (handed to the research queue): tempo (bpm); instruments; a verified recording to listen to; licensed images (3 needed)
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)
@@ -45,11 +45,12 @@ MUSIC: diegetic (the video's own sound), underscore under narration
 ### 5. Listen (70 s) · `music`
 NARRATION: Music for formation dance is arranged to fit the choreography, typically lasting six minutes with entrance, main, and exit parts separated by a gong.
 NARRATION: The main part, which is judged, lasts 3 to 4.5 minutes.
-NARRATION: The pulse is Varies by dance; Latin dances often in 4/4, Waltz in 3/4 at about 120 beats a minute.
+NARRATION: The pulse is Varies by dance; Latin dances often in 4/4, Waltz in 3/4.
 ON SCREEN: Instrument names on screen as each is mentioned
 ON SCREEN: Verified recording — MISSING
 ON SCREEN: Waveform or rhythm-pattern graphic: Characteristic rhythms of each dance (e.g., Cha Cha syncopated steps, Waltz flowing 3/4)
 MUSIC: the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original
+NEEDS: tempo
 
 ### 6. The costume and the setting (60 s) · `costume`
 NARRATION: Men in Standard formation wear black or midnight blue tailcoats; in Latin formation, men wear uniform colored shirts, often black.
@@ -91,11 +92,11 @@ NARRATION: Sources: 3 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Learn basic ballroom steps and simple formations · 13 min
+## Chapter 1 · First steps — the first steps of Formation dance · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Learn basic ballroom steps and simple formations.
-NARRATION: Level: Beginner. Difficulty of the dance overall: Intermediate to advanced.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Formation dance.
+NARRATION: Level: beginner. Difficulty of the dance overall: Intermediate to advanced.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -111,14 +112,14 @@ NARRATION: Count: 1-2-3, 2-2-3 (three counts a bar). The meter is Varies by danc
 NARRATION: Rhythm pattern: Characteristic rhythms of each dance (e.g., Cha Cha syncopated steps, Waltz flowing 3/4).
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 84 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Couples line up in formation (e.g., diamond or line)
 NARRATION: Step 2: Start synchronized basic steps of chosen dance (e.g., Cha Cha basic step)
 NARRATION: Footwork from the sources: Precise steps matching dance style; synchronized with team
-NARRATION: Drill: Basic Cha Cha step
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -127,7 +128,6 @@ COUNTS: 1-2-3, 2-2-3 (three counts a bar) · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Execute coordinated turns or chain reactions on beat
 NARRATION: Step 4: Transition smoothly to next formation pattern
-NARRATION: Drill: Forming a line
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-2-3, 2-2-3 (three counts a bar) · repetitions: 3
@@ -136,7 +136,6 @@ COUNTS: 1-2-3, 2-2-3 (three counts a bar) · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Walking on beat
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -150,22 +149,22 @@ MUSIC: silence
 NARRATION: Count-in: 1-2-3, 2-2-3 (three counts a bar).
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 120 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Learn basic ballroom steps and simple formations.
+NARRATION: You can now: the first steps of Formation dance.
 NARRATION: Formation dance is performed in competitions governed by the International DanceSport Federation and national bodies.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Perform synchronized patterns and transitions · 13 min
+## Chapter 2 · Building the dance — the building the dance of Formation dance · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Perform synchronized patterns and transitions.
-NARRATION: Level: Intermediate. Difficulty of the dance overall: Intermediate to advanced.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Formation dance.
+NARRATION: Level: intermediate. Difficulty of the dance overall: Intermediate to advanced.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -181,12 +180,12 @@ NARRATION: Count: 1-2-3, 2-2-3 (three counts a bar). The meter is Varies by danc
 NARRATION: Rhythm pattern: Characteristic rhythms of each dance (e.g., Cha Cha syncopated steps, Waltz flowing 3/4).
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 84 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Walk off formation in coordinated exit
-NARRATION: Drill: Diamond formation
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -195,7 +194,6 @@ COUNTS: 1-2-3, 2-2-3 (three counts a bar) · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Chain Reaction: Sequential movement passed through the team creating a wave effect
 NARRATION: Roundabout: Couples rotate in a circular pattern around a point
-NARRATION: Drill: Chain reaction practice
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -205,7 +203,6 @@ COUNTS: 1-2-3, 2-2-3 (three counts a bar) · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Timing with gong
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -219,22 +216,22 @@ MUSIC: silence
 NARRATION: Count-in: 1-2-3, 2-2-3 (three counts a bar).
 NARRATION: Full tempo, the whole sequence, twice. Formation: Geometric patterns with clear spacing; transitions between shapes
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 120 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Perform synchronized patterns and transitions.
+NARRATION: You can now: the building the dance of Formation dance.
 NARRATION: Olive Ripman introduced formation dancing in 1932.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Master solo sections and complex choreography · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Formation dance · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Master solo sections and complex choreography.
-NARRATION: Level: Advanced. Difficulty of the dance overall: Intermediate to advanced.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Formation dance.
+NARRATION: Level: advanced. Difficulty of the dance overall: Intermediate to advanced.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -250,13 +247,13 @@ NARRATION: Count: 1-2-3, 2-2-3 (three counts a bar). The meter is Varies by danc
 NARRATION: Rhythm pattern: Characteristic rhythms of each dance (e.g., Cha Cha syncopated steps, Waltz flowing 3/4).
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 84 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Transition smoothly to next formation pattern
 NARRATION: Step 2: Walk off formation in coordinated exit
-NARRATION: Drill: Roundabout execution
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -264,7 +261,6 @@ COUNTS: 1-2-3, 2-2-3 (three counts a bar) · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Velberter Rose: A specific formation figure unique to formation dance
-NARRATION: Drill: Velberter Rose figure
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -274,7 +270,6 @@ COUNTS: 1-2-3, 2-2-3 (three counts a bar) · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Smooth walk-off
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -288,11 +283,11 @@ MUSIC: silence
 NARRATION: Count-in: 1-2-3, 2-2-3 (three counts a bar).
 NARRATION: Full tempo, the whole sequence, twice. Formation: Geometric patterns with clear spacing; transitions between shapes
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 120 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master solo sections and complex choreography.
+NARRATION: You can now: the dancing it fully of Formation dance.
 NARRATION: Formation dance evolved from ballroom dancing and pattern dancing introduced in early 20th-century England.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts
@@ -301,9 +296,9 @@ MUSIC: theme (10 s)
 
 ## Music brief (original, copyright-free)
 
-Original instrumental composition in the musical world of Formation dance (United Kingdom (origin)). Meter Varies by dance; Latin dances often in 4/4, Waltz in 3/4. Tempo about 120 bpm. Rhythm pattern: Characteristic rhythms of each dance (e.g., Cha Cha syncopated steps, Waltz flowing 3/4). Form: Music arranged in three parts: entrance, main judged section, and exit, separated by a gong. Mood: energetic, synchronized, dynamic, elegant. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
+Original instrumental composition in the musical world of Formation dance (United Kingdom (origin)). Meter Varies by dance; Latin dances often in 4/4, Waltz in 3/4. Rhythm pattern: Characteristic rhythms of each dance (e.g., Cha Cha syncopated steps, Waltz flowing 3/4). Form: Music arranged in three parts: entrance, main judged section, and exit, separated by a gong. Mood: energetic, synchronized, dynamic, elegant. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
 
-Tracks: theme (cold open and closing, 30 s); underscore (narration bed, low dynamics, 180 s); lesson_slow (chapters: step practice, 240 s, 84 bpm); lesson_full (chapters: dance it to the music, 240 s, 120 bpm)
+Tracks: theme (cold open and closing, 30 s); underscore (narration bed, low dynamics, 180 s); lesson_slow (chapters: step practice, 240 s); lesson_full (chapters: dance it to the music, 240 s)
 
 Rules: Original composition only — no sampling, no melody of any existing recording, no lyrics from any song. Traditional public-domain tunes may be used only when the profile names them and a public-domain source is on file; otherwise compose new material in the idiom. Keep the proportions true: the meter, the tempo range and the instrument roles the sources describe. Label every generated track with the tool, the date and this brief, so provenance is always clear.
 

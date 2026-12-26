@@ -2,7 +2,7 @@
  "slug": "formation-dance",
  "name": "Formation dance",
  "pack_version": "e2",
- "built_at": "2026-12-26T03:48:17Z",
+ "built_at": "2026-12-26T07:57:19Z",
  "researched_at": "2026-11-14T16:51:42Z",
  "qc_score": 9.85,
  "status": "draft",
@@ -121,14 +121,17 @@
     "narration": [
      "Music for formation dance is arranged to fit the choreography, typically lasting six minutes with entrance, main, and exit parts separated by a gong.",
      "The main part, which is judged, lasts 3 to 4.5 minutes.",
-     "The pulse is Varies by dance; Latin dances often in 4/4, Waltz in 3/4 at about 120 beats a minute."
+     "The pulse is Varies by dance; Latin dances often in 4/4, Waltz in 3/4."
     ],
     "on_screen": [
      "Instrument names on screen as each is mentioned",
      "Verified recording — MISSING",
      "Waveform or rhythm-pattern graphic: Characteristic rhythms of each dance (e.g., Cha Cha syncopated steps, Waltz flowing 3/4)"
     ],
-    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original"
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "tempo"
+    ]
    },
    {
     "code": "costume",
@@ -214,16 +217,16 @@
   {
    "chapter": 1,
    "title": "First steps",
-   "goal": "Learn basic ballroom steps and simple formations",
-   "level": "Beginner",
+   "goal": "the first steps of Formation dance",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 1 — First steps. Today: Learn basic ballroom steps and simple formations.",
-      "Level: Beginner. Difficulty of the dance overall: Intermediate to advanced."
+      "Chapter 1 — First steps. Today: the first steps of Formation dance.",
+      "Level: beginner. Difficulty of the dance overall: Intermediate to advanced."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -255,9 +258,12 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 84 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
@@ -266,8 +272,7 @@
      "narration": [
       "Step 1: Couples line up in formation (e.g., diamond or line)",
       "Step 2: Start synchronized basic steps of chosen dance (e.g., Cha Cha basic step)",
-      "Footwork from the sources: Precise steps matching dance style; synchronized with team",
-      "Drill: Basic Cha Cha step"
+      "Footwork from the sources: Precise steps matching dance style; synchronized with team"
      ],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); three repetitions",
@@ -283,8 +288,7 @@
      "duration_s": 150,
      "narration": [
       "Step 3: Execute coordinated turns or chain reactions on beat",
-      "Step 4: Transition smoothly to next formation pattern",
-      "Drill: Forming a line"
+      "Step 4: Transition smoothly to next formation pattern"
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo"
@@ -300,8 +304,7 @@
      "narration": [
       "Step A, then Step B, without stopping. Slow first.",
       "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: Walking on beat"
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
      ],
      "on_screen": [
       "Split screen: front view / back view",
@@ -333,7 +336,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 120 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -342,7 +345,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Learn basic ballroom steps and simple formations.",
+      "You can now: the first steps of Formation dance.",
       "Formation dance is performed in competitions governed by the International DanceSport Federation and national bodies.",
       "Next: Chapter 2."
      ],
@@ -357,16 +360,16 @@
   {
    "chapter": 2,
    "title": "Building the dance",
-   "goal": "Perform synchronized patterns and transitions",
-   "level": "Intermediate",
+   "goal": "the building the dance of Formation dance",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 2 — Building the dance. Today: Perform synchronized patterns and transitions.",
-      "Level: Intermediate. Difficulty of the dance overall: Intermediate to advanced."
+      "Chapter 2 — Building the dance. Today: the building the dance of Formation dance.",
+      "Level: intermediate. Difficulty of the dance overall: Intermediate to advanced."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -398,17 +401,19 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 84 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
      "narration": [
-      "Step 1: Walk off formation in coordinated exit",
-      "Drill: Diamond formation"
+      "Step 1: Walk off formation in coordinated exit"
      ],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); three repetitions",
@@ -424,8 +429,7 @@
      "duration_s": 150,
      "narration": [
       "Chain Reaction: Sequential movement passed through the team creating a wave effect",
-      "Roundabout: Couples rotate in a circular pattern around a point",
-      "Drill: Chain reaction practice"
+      "Roundabout: Couples rotate in a circular pattern around a point"
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo",
@@ -442,8 +446,7 @@
      "narration": [
       "Step A, then Step B, without stopping. Slow first.",
       "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: Timing with gong"
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
      ],
      "on_screen": [
       "Split screen: front view / back view",
@@ -475,7 +478,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 120 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -484,7 +487,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Perform synchronized patterns and transitions.",
+      "You can now: the building the dance of Formation dance.",
       "Olive Ripman introduced formation dancing in 1932.",
       "Next: Chapter 3."
      ],
@@ -499,16 +502,16 @@
   {
    "chapter": 3,
    "title": "Dancing it fully",
-   "goal": "Master solo sections and complex choreography",
-   "level": "Advanced",
+   "goal": "the dancing it fully of Formation dance",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 3 — Dancing it fully. Today: Master solo sections and complex choreography.",
-      "Level: Advanced. Difficulty of the dance overall: Intermediate to advanced."
+      "Chapter 3 — Dancing it fully. Today: the dancing it fully of Formation dance.",
+      "Level: advanced. Difficulty of the dance overall: Intermediate to advanced."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -540,9 +543,12 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 84 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
@@ -550,8 +556,7 @@
      "duration_s": 150,
      "narration": [
       "Step 1: Transition smoothly to next formation pattern",
-      "Step 2: Walk off formation in coordinated exit",
-      "Drill: Roundabout execution"
+      "Step 2: Walk off formation in coordinated exit"
      ],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); three repetitions",
@@ -566,8 +571,7 @@
      "title": "Step B — the next layer",
      "duration_s": 150,
      "narration": [
-      "Velberter Rose: A specific formation figure unique to formation dance",
-      "Drill: Velberter Rose figure"
+      "Velberter Rose: A specific formation figure unique to formation dance"
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo",
@@ -584,8 +588,7 @@
      "narration": [
       "Step A, then Step B, without stopping. Slow first.",
       "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: Smooth walk-off"
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
      ],
      "on_screen": [
       "Split screen: front view / back view",
@@ -617,7 +620,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 120 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -626,7 +629,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Master solo sections and complex choreography.",
+      "You can now: the dancing it fully of Formation dance.",
       "Formation dance evolved from ballroom dancing and pattern dancing introduced in early 20th-century England.",
       "You know the dance. Go and dance it with people."
      ],
@@ -643,7 +646,7 @@
   "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
   "rights_status": "not_assessed",
   "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
-  "tempo_bpm": 120,
+  "tempo_bpm": null,
   "meter": "Varies by dance; Latin dances often in 4/4, Waltz in 3/4",
   "rhythm_pattern": "Characteristic rhythms of each dance (e.g., Cha Cha syncopated steps, Waltz flowing 3/4)",
   "instruments": [],
@@ -657,7 +660,7 @@
   ],
   "sound_description": null,
   "listen_before_composing": [],
-  "prompt": "Original instrumental composition in the musical world of Formation dance (United Kingdom (origin)). Meter Varies by dance; Latin dances often in 4/4, Waltz in 3/4. Tempo about 120 bpm. Rhythm pattern: Characteristic rhythms of each dance (e.g., Cha Cha syncopated steps, Waltz flowing 3/4). Form: Music arranged in three parts: entrance, main judged section, and exit, separated by a gong. Mood: energetic, synchronized, dynamic, elegant. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "prompt": "Original instrumental composition in the musical world of Formation dance (United Kingdom (origin)). Meter Varies by dance; Latin dances often in 4/4, Waltz in 3/4. Rhythm pattern: Characteristic rhythms of each dance (e.g., Cha Cha syncopated steps, Waltz flowing 3/4). Form: Music arranged in three parts: entrance, main judged section, and exit, separated by a gong. Mood: energetic, synchronized, dynamic, elegant. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
   "tracks": [
    {
     "id": "theme",
@@ -673,13 +676,13 @@
     "id": "lesson_slow",
     "use": "chapters: step practice",
     "length_s": 240,
-    "tempo_bpm": 84
+    "tempo_bpm": null
    },
    {
     "id": "lesson_full",
     "use": "chapters: dance it to the music",
     "length_s": 240,
-    "tempo_bpm": 120
+    "tempo_bpm": null
    }
   ],
   "rules": [
@@ -792,6 +795,7 @@
   "steps_as_taught": []
  },
  "gaps": [
+  "tempo (bpm)",
   "instruments",
   "a verified recording to listen to",
   "licensed images (3 needed)"
@@ -804,6 +808,6 @@
  "claims_verified": 8,
  "claims": 8,
  "polished": false,
- "input_fingerprint": "2832370f1a5f7a352232650184e8bdaa8260ae60ed203b5ee090e23f2ceca348",
+ "input_fingerprint": "18e6c5434076fe81800dfd6432459639b1380d6cea65ac9ffc9b39296be97847",
  "hero_checked": "pass"
 }

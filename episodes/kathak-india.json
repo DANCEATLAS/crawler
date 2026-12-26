@@ -2,7 +2,7 @@
  "slug": "kathak-india",
  "name": "Kathak",
  "pack_version": "e2",
- "built_at": "2026-12-26T03:48:18Z",
+ "built_at": "2026-12-26T07:57:20Z",
  "researched_at": "2026-12-02T03:55:16Z",
  "qc_score": 10.0,
  "status": "withheld-chapters",
@@ -122,7 +122,7 @@
      "Accompanied by Hindustani classical music.",
      "Key instruments include the tabla (drums), pakhawaj, sarangi (bowed lute), sitar, and harmonium.",
      "Listen for the Tabla, Pakhawaj, Sarangi, Sitar.",
-     "The pulse is Various talas (e.g., Teental of 16 beats) at about 150 beats a minute.",
+     "The pulse is Various talas (e.g., Teental of 16 beats).",
      "A dialogue between the percussive strikes of the dancer's ankle bells and the tabla, supported by the melodic drone of the sarangi or harmonium."
     ],
     "on_screen": [
@@ -130,7 +130,10 @@
      "Listen later: Thumri in Kathak — Various Artists",
      "Waveform or rhythm-pattern graphic: Complex subdivisions including triplets and quintuplets against a steady cycle."
     ],
-    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original"
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "tempo"
+    ]
    },
    {
     "code": "costume",
@@ -208,7 +211,7 @@
   "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
   "rights_status": "not_assessed",
   "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
-  "tempo_bpm": 150,
+  "tempo_bpm": null,
   "meter": "Various talas (e.g., Teental of 16 beats)",
   "rhythm_pattern": "Complex subdivisions including triplets and quintuplets against a steady cycle.",
   "instruments": [
@@ -231,7 +234,7 @@
   "listen_before_composing": [
    "Thumri in Kathak — Various Artists"
   ],
-  "prompt": "Original instrumental composition in the musical world of Kathak (India). Meter Various talas (e.g., Teental of 16 beats). Tempo about 150 bpm. Rhythm pattern: Complex subdivisions including triplets and quintuplets against a steady cycle.. Instruments: Tabla, Pakhawaj, Sarangi, Sitar, Harmonium, Bansuri. Vocal style: Hindustani classical; includes Thumri, Bhajan, and Ghazal.. Form: Starts with an invocation, followed by rhythmic cycles that increase in speed.. Mood: devotional, virtuosic, rhythmic, elegant. It should sound like this: A dialogue between the percussive strikes of the dancer's ankle bells and the tabla, supported by the melodic drone of the sarangi or harmonium. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "prompt": "Original instrumental composition in the musical world of Kathak (India). Meter Various talas (e.g., Teental of 16 beats). Rhythm pattern: Complex subdivisions including triplets and quintuplets against a steady cycle.. Instruments: Tabla, Pakhawaj, Sarangi, Sitar, Harmonium, Bansuri. Vocal style: Hindustani classical; includes Thumri, Bhajan, and Ghazal.. Form: Starts with an invocation, followed by rhythmic cycles that increase in speed.. Mood: devotional, virtuosic, rhythmic, elegant. It should sound like this: A dialogue between the percussive strikes of the dancer's ankle bells and the tabla, supported by the melodic drone of the sarangi or harmonium. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
   "tracks": [
    {
     "id": "theme",
@@ -247,13 +250,13 @@
     "id": "lesson_slow",
     "use": "chapters: step practice",
     "length_s": 240,
-    "tempo_bpm": 105
+    "tempo_bpm": null
    },
    {
     "id": "lesson_full",
     "use": "chapters: dance it to the music",
     "length_s": 240,
-    "tempo_bpm": 150
+    "tempo_bpm": null
    }
   ],
   "rules": [
@@ -417,6 +420,7 @@
  },
  "teaching_formula": null,
  "gaps": [
+  "tempo (bpm)",
   "a verified recording to listen to"
  ],
  "sources": [
@@ -431,6 +435,6 @@
  "claims_verified": 5,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "b301dcbacdafb8218ac35f69e194830dd4c223c7a6265b3c4c561247697f1d30",
+ "input_fingerprint": "db0e0d379810972b3c28c77eefa89314349368d0c7c0bd017c5e0802514437d1",
  "hero_checked": "pass"
 }

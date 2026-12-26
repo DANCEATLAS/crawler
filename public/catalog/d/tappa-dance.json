@@ -140,7 +140,7 @@
   ],
   "confidence": 0.8,
   "music_profile": {
-   "tempo_bpm": "Starts slow (approx 60-80 BPM) and accelerates to a high speed",
+   "tempo_bpm": "not described in sources",
    "meter": "not described in sources",
    "rhythm_pattern": "Driven by the pappa hand drum beats with a constant accelerando",
    "instruments": [
@@ -186,38 +186,11 @@
     "The climax of the dance: blurred feet and rapid drum beats in a high-speed finale.",
     "A quiet moment after the dance ends, showing the connection between the drummer and the participants."
    ],
-   "lesson_ladder": [
-    {
-     "level": "1",
-     "goal": "Master the slow tempo",
-     "drills": [
-      "Step in time with a slow, 60 BPM pappa beat",
-      "Maintain balance during long intervals between beats"
-     ]
-    },
-    {
-     "level": "2",
-     "goal": "Manage the transition",
-     "drills": [
-      "Practice increasing step speed every 4 bars",
-      "Listen for the drummer's cues to accelerate"
-     ]
-    },
-    {
-     "level": "3",
-     "goal": "The high-speed finale",
-     "drills": [
-      "Execute rapid footwork at double the starting tempo",
-      "Maintain rhythmic precision during the fastest phase of the pappa beats"
-     ]
-    }
-   ],
    "visual_motifs": [
     "The surface of the pappa drum vibrating",
     "Dust rising from the ground during the fast finale",
     "The focused eyes of the drummer"
    ],
-   "instructor_persona": "A respected Magar elder from the Dang District who emphasizes the spiritual and physical link between the drum and the dancer.",
    "music_cue": "A solo pappa drum track that starts with a 10-second slow intro before beginning a 2-minute steady acceleration."
   },
   "connections": [
@@ -230,29 +203,6 @@
   "movie_ready": true,
   "schema": 5,
   "tradition_status": "living",
-  "adaptations": {
-   "seniors": {
-    "seated_version": "Perform rhythmic hand clapping or lap tapping to mirror the pappa drum's acceleration while seated.",
-    "standing_version": "March in place, focusing on the rhythmic timing rather than large spatial movements.",
-    "tempo_and_range": "Cap the acceleration at a comfortable walking pace; avoid the high-speed finale.",
-    "counts": "Use 1-2-1-2 marching counts to stay synchronized with the drum.",
-    "avoid": [
-     "Rapid pivots",
-     "High-speed footwork",
-     "Sudden stops"
-    ]
-   },
-   "children": {
-    "game_version": "A 'follow the leader' game where children must match the speed of a drum, freezing if the drum stops.",
-    "duration_minutes": "3",
-    "counts": "Simple 1-2-3-4 counts that get faster.",
-    "avoid": [
-     "Over-exertion during the fast phase",
-     "Colliding with others during acceleration"
-    ]
-   },
-   "derived": true
-  },
   "researched_at": "2026-11-27T20:05:03Z",
   "qc_score": 8.7
  },
@@ -278,7 +228,8 @@
    "posture": "performance",
    "arms": "performance",
    "formation": "performance",
-   "signature_moves": "performance"
+   "signature_moves": "performance",
+   "rhythm": "performance"
   }
  },
  "performances": [
@@ -346,11 +297,11 @@
   "status": "draft",
   "chapters": 3,
   "scenes": 37,
-  "gaps": 8,
+  "gaps": 9,
   "runtime_min": 50,
   "polished": false,
   "file": "episodes/tappa-dance.json"
  },
- "fingerprint": "7fadb868b3755948",
- "updated": "2026-12-22"
+ "fingerprint": "480a33193147e4d3",
+ "updated": "2026-12-26"
 }

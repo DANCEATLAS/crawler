@@ -2,7 +2,7 @@
 
 *Status: draft · built 2026-12-26 · judge 9.25 · 5/6 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): a verified recording to listen to; licensed reference footage; the origins & history section; the occasions & meaning section; the how-it-is-danced section; the music & instruments section; the costume & setting section; notable figures; lineage; two or more connections
+**Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; licensed reference footage; the origins & history section; the occasions & meaning section; the how-it-is-danced section; the music & instruments section; the costume & setting section; notable figures; lineage; two or more connections
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)
@@ -39,13 +39,13 @@ NEEDS: how_it_is_danced
 
 ### 5. Listen (70 s) · `music`
 NARRATION: Listen for the mandar, dholak, jhanjh.
-NARRATION: The pulse is 4/4 at about 90 beats a minute.
+NARRATION: The pulse is 4/4.
 NARRATION: A driving rhythmic landscape dominated by traditional percussion and brass cymbals, accompanied by unison devotional singing that continuously accelerates in speed.
 ON SCREEN: Instrument names on screen as each is mentioned
 ON SCREEN: Verified recording — MISSING
 ON SCREEN: Waveform or rhythm-pattern graphic: Accelerating rhythmic pattern driven by mandar drum beats
 MUSIC: the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original
-NEEDS: music_and_instruments
+NEEDS: music_and_instruments, tempo
 
 ### 6. The costume and the setting (60 s) · `costume`
 ON SCREEN: Image gallery: 3 licensed images with attribution
@@ -78,11 +78,11 @@ NARRATION: Sources: 3 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master basic circular stepping and cymbal-clap rhythm · 13 min
+## Chapter 1 · First steps — the first steps of Panthi · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master basic circular stepping and cymbal-clap rhythm.
-NARRATION: Level: Beginner. Difficulty of the dance overall: advanced.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Panthi.
+NARRATION: Level: beginner. Difficulty of the dance overall: advanced.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -98,14 +98,14 @@ NARRATION: Count: 1-2-3-4 then 5-6-7-8 (eight counts, two bars). The meter is 4/
 NARRATION: Rhythm pattern: Accelerating rhythmic pattern driven by mandar drum beats.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 62 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Circular stepping pattern synchronized with percussion
 NARRATION: Step 2: Dynamic torso bends with arm extensions
 NARRATION: Footwork from the sources: Rhythmic stepping shifting into fast leaps and high-knee lifts
-NARRATION: Drill: 4-count basic circle step
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -114,7 +114,6 @@ COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Rapid spin and leap into tight circular alignment
 NARRATION: Step 4: Human pyramid base assembly and climbing technique
-NARRATION: Drill: Torso dip in unison with drum beat
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
@@ -130,29 +129,27 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Uncoordinated pyramid climbing without proper base support.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Seated rhythmic arm movements and chest taps mimicking drum beats. · For children: Follow-the-leader circular movement game accelerating to a gentle freeze pose.
 MUSIC: silence
-OPTIONS: Seated or supported option: Seated rhythmic arm movements and chest taps mimicking drum beats. · For children: Follow-the-leader circular movement game accelerating to a gentle freeze pose. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 90 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master basic circular stepping and cymbal-clap rhythm.
+NARRATION: You can now: the first steps of Panthi.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Execute rapid spin transitions and high-knee leaps · 13 min
+## Chapter 2 · Building the dance — the building the dance of Panthi · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Execute rapid spin transitions and high-knee leaps.
-NARRATION: Level: Intermediate. Difficulty of the dance overall: advanced.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Panthi.
+NARRATION: Level: intermediate. Difficulty of the dance overall: advanced.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -168,13 +165,13 @@ NARRATION: Count: 1-2-3-4 then 5-6-7-8 (eight counts, two bars). The meter is 4/
 NARRATION: Rhythm pattern: Accelerating rhythmic pattern driven by mandar drum beats.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 62 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Circular stepping pattern synchronized with percussion
 NARRATION: Step 2: Dynamic torso bends with arm extensions
-NARRATION: Drill: Spin-to-leap rhythm drill
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -185,7 +182,6 @@ NARRATION: Step 3: Rapid spin and leap into tight circular alignment
 NARRATION: Step 4: Human pyramid base assembly and climbing technique
 NARRATION: Jaitkhamb Circle: Group circular movement surrounding the central pole while singing.
 NARRATION: Human Pyramid: Multi-tiered structural balance formed by dancers locking shoulders and climbing.
-NARRATION: Drill: Accelerated footwork combinations
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -202,29 +198,27 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Uncoordinated pyramid climbing without proper base support.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Seated rhythmic arm movements and chest taps mimicking drum beats. · For children: Follow-the-leader circular movement game accelerating to a gentle freeze pose.
 MUSIC: silence
-OPTIONS: Seated or supported option: Seated rhythmic arm movements and chest taps mimicking drum beats. · For children: Follow-the-leader circular movement game accelerating to a gentle freeze pose. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).
 NARRATION: Full tempo, the whole sequence, twice. Formation: Concentric circular path evolving into stacked spatial pyramids
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 90 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Execute rapid spin transitions and high-knee leaps.
+NARRATION: You can now: the building the dance of Panthi.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Safely build base support for group acrobatic structures · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Panthi · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Safely build base support for group acrobatic structures.
-NARRATION: Level: Advanced. Difficulty of the dance overall: advanced.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Panthi.
+NARRATION: Level: advanced. Difficulty of the dance overall: advanced.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -240,13 +234,13 @@ NARRATION: Count: 1-2-3-4 then 5-6-7-8 (eight counts, two bars). The meter is 4/
 NARRATION: Rhythm pattern: Accelerating rhythmic pattern driven by mandar drum beats.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 62 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Rapid spin and leap into tight circular alignment
 NARRATION: Step 2: Human pyramid base assembly and climbing technique
-NARRATION: Drill: Base-tier shoulder lock stance
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -255,7 +249,6 @@ COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Jaitkhamb Circle: Group circular movement surrounding the central pole while singing.
 NARRATION: Human Pyramid: Multi-tiered structural balance formed by dancers locking shoulders and climbing.
-NARRATION: Drill: Second-tier climbing and balance entry
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -272,19 +265,17 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Uncoordinated pyramid climbing without proper base support.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Seated rhythmic arm movements and chest taps mimicking drum beats. · For children: Follow-the-leader circular movement game accelerating to a gentle freeze pose.
 MUSIC: silence
-OPTIONS: Seated or supported option: Seated rhythmic arm movements and chest taps mimicking drum beats. · For children: Follow-the-leader circular movement game accelerating to a gentle freeze pose. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).
 NARRATION: Full tempo, the whole sequence, twice. Formation: Concentric circular path evolving into stacked spatial pyramids
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 90 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Safely build base support for group acrobatic structures.
+NARRATION: You can now: the dancing it fully of Panthi.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
@@ -292,9 +283,9 @@ MUSIC: theme (10 s)
 
 ## Music brief (original, copyright-free)
 
-Original instrumental composition in the musical world of Panthi (India). Meter 4/4. Tempo about 90 bpm. Rhythm pattern: Accelerating rhythmic pattern driven by mandar drum beats. Instruments: mandar, dholak, jhanjh. Vocal style: Call-and-response devotional singing (Panthi geet). Form: Strophic devotional song escalating in tempo. Mood: devotional, energetic, ecstatic, rhythmic. It should sound like this: A driving rhythmic landscape dominated by traditional percussion and brass cymbals, accompanied by unison devotional singing that continuously accelerates in speed. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
+Original instrumental composition in the musical world of Panthi (India). Meter 4/4. Rhythm pattern: Accelerating rhythmic pattern driven by mandar drum beats. Instruments: mandar, dholak, jhanjh. Vocal style: Call-and-response devotional singing (Panthi geet). Form: Strophic devotional song escalating in tempo. Mood: devotional, energetic, ecstatic, rhythmic. It should sound like this: A driving rhythmic landscape dominated by traditional percussion and brass cymbals, accompanied by unison devotional singing that continuously accelerates in speed. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
 
-Tracks: theme (cold open and closing, 30 s); underscore (narration bed, low dynamics, 180 s); lesson_slow (chapters: step practice, 240 s, 62 bpm); lesson_full (chapters: dance it to the music, 240 s, 90 bpm)
+Tracks: theme (cold open and closing, 30 s); underscore (narration bed, low dynamics, 180 s); lesson_slow (chapters: step practice, 240 s); lesson_full (chapters: dance it to the music, 240 s)
 
 Rules: Original composition only — no sampling, no melody of any existing recording, no lyrics from any song. Traditional public-domain tunes may be used only when the profile names them and a public-domain source is on file; otherwise compose new material in the idiom. Keep the proportions true: the meter, the tempo range and the instrument roles the sources describe. Label every generated track with the tool, the date and this brief, so provenance is always clear.
 

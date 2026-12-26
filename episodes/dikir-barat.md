@@ -93,11 +93,11 @@ NARRATION: Sources: 2 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the basic seated rhythm · 13 min
+## Chapter 1 · First steps — the first steps of Dikir barat · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the basic seated rhythm.
-NARRATION: Level: The Pulse. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Dikir barat.
+NARRATION: Level: beginner. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -121,7 +121,6 @@ NEEDS: tempo, meter
 NARRATION: Step 1: Sit cross-legged on a flat platform in a tight group formation
 NARRATION: Step 2: Perform rhythmic hand-clapping in unison with the chorus
 NARRATION: Footwork from the sources: None (seated performance)
-NARRATION: Drill: Seated cross-legged posture check
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -130,7 +129,6 @@ COUNTS: 1-2-3-4 · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Execute synchronized torso swaying and shoulder movements
 NARRATION: Step 4: Listen to the tukang karut's improvised line
-NARRATION: Drill: Basic 4-beat unison hand-clapping
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4 · repetitions: 3
@@ -139,7 +137,6 @@ COUNTS: 1-2-3-4 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Synchronized torso sway on the downbeat
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -148,9 +145,7 @@ MUSIC: lesson_slow then lesson_full
 NARRATION: Individual improvisation during chorus segments; movements must be in perfect unison
 NARRATION: Teachers of this dance warn against: the teacher corrects the children on the timing of the hand-clapping and the sequence of the movements
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Naturally seated; can be performed in standard chairs if cross-legged is difficult. · For children: A 'copy-cat' game where the leader makes up a funny line and the children repeat it with a clap.
 MUSIC: silence
-OPTIONS: Seated or supported option: Naturally seated; can be performed in standard chairs if cross-legged is difficult. · For children: A 'copy-cat' game where the leader makes up a funny line and the children repeat it with a clap. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4.
@@ -160,18 +155,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the basic seated rhythm.
+NARRATION: You can now: the first steps of Dikir barat.
 NARRATION: Originally a harvest entertainment, it evolved into a banquet performance for guests ('jamuan lebe ulu').
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Learn responsorial singing · 13 min
+## Chapter 2 · Building the dance — the building the dance of Dikir barat · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Learn responsorial singing.
-NARRATION: Level: The Echo. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Dikir barat.
+NARRATION: Level: intermediate. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -193,7 +188,6 @@ NEEDS: tempo, meter
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Sing the line back in responsorial unison
-NARRATION: Drill: Call and response vocal exercises
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -201,7 +195,6 @@ COUNTS: 1-2-3-4 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Awak-awak clapping: Synchronized rhythmic hand-clapping performed by the entire chorus
-NARRATION: Drill: Singing while maintaining the clap rhythm
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -211,7 +204,6 @@ COUNTS: 1-2-3-4 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Transitioning between tok juara and tukang karut cues
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -220,9 +212,7 @@ MUSIC: lesson_slow then lesson_full
 NARRATION: Individual improvisation during chorus segments; movements must be in perfect unison
 NARRATION: Teachers of this dance warn against: the teacher corrects the children on the timing of the hand-clapping and the sequence of the movements
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Naturally seated; can be performed in standard chairs if cross-legged is difficult. · For children: A 'copy-cat' game where the leader makes up a funny line and the children repeat it with a clap.
 MUSIC: silence
-OPTIONS: Seated or supported option: Naturally seated; can be performed in standard chairs if cross-legged is difficult. · For children: A 'copy-cat' game where the leader makes up a funny line and the children repeat it with a clap. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4.
@@ -232,18 +222,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Learn responsorial singing.
+NARRATION: You can now: the building the dance of Dikir barat.
 NARRATION: The 'tukang karut' and 'tok juara' are the central figures.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Understand the competitive structure · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Dikir barat · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Understand the competitive structure.
-NARRATION: Level: The Duel. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Dikir barat.
+NARRATION: Level: advanced. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -266,7 +256,6 @@ NEEDS: tempo, meter
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Listen to the tukang karut's improvised line
 NARRATION: Step 2: Sing the line back in responsorial unison
-NARRATION: Drill: Mock lyrical debate practice
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -274,7 +263,6 @@ COUNTS: 1-2-3-4 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Awak-awak clapping: Synchronized rhythmic hand-clapping performed by the entire chorus
-NARRATION: Drill: Maintaining unison energy during long sets
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -284,7 +272,6 @@ COUNTS: 1-2-3-4 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Reacting to the tukang karut's improvisations
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -293,9 +280,7 @@ MUSIC: lesson_slow then lesson_full
 NARRATION: Individual improvisation during chorus segments; movements must be in perfect unison
 NARRATION: Teachers of this dance warn against: the teacher corrects the children on the timing of the hand-clapping and the sequence of the movements
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Naturally seated; can be performed in standard chairs if cross-legged is difficult. · For children: A 'copy-cat' game where the leader makes up a funny line and the children repeat it with a clap.
 MUSIC: silence
-OPTIONS: Seated or supported option: Naturally seated; can be performed in standard chairs if cross-legged is difficult. · For children: A 'copy-cat' game where the leader makes up a funny line and the children repeat it with a clap. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4.
@@ -305,7 +290,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Understand the competitive structure.
+NARRATION: You can now: the dancing it fully of Dikir barat.
 NARRATION: Dikir barat is a subclass of Malaysian dance and Malay music.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

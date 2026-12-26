@@ -88,11 +88,11 @@ NARRATION: Sources: 2 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Understand the circle formation and basic rhythm. · 13 min
+## Chapter 1 · First steps — the first steps of Samba de Roda · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Understand the circle formation and basic rhythm..
-NARRATION: Level: Beginner. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Samba de Roda.
+NARRATION: Level: beginner. Difficulty of the dance overall: beginner.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -114,7 +114,6 @@ NEEDS: tempo
 NARRATION: Step 1: Form a circle with participants.
 NARRATION: Step 2: Step in time to the syncopated rhythm.
 NARRATION: Footwork from the sources: Syncopated steps to fill the 'absent beat'.
-NARRATION: Drill: Clapping the syncopated rhythm.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -122,7 +121,6 @@ COUNTS: 1-2-3 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Perform the umbigada to invite a new dancer into the center.
-NARRATION: Drill: Walking in a circle to the beat.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-2-3 · repetitions: 3
@@ -139,9 +137,7 @@ MUSIC: lesson_slow then lesson_full
 NARRATION: Teachers of this dance warn against: pointing your feet
 NARRATION: Teachers of this dance warn against: lifting your hands too high
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Clapping and rhythmic movement while seated in a circle. · For children: A circle game where children take turns dancing in the center.
 MUSIC: silence
-OPTIONS: Seated or supported option: Clapping and rhythmic movement while seated in a circle. · For children: A circle game where children take turns dancing in the center. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3.
@@ -151,7 +147,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Understand the circle formation and basic rhythm..
+NARRATION: You can now: the first steps of Samba de Roda.
 NARRATION: Traditionally performed after Candomblé ceremonies, it is an expression of freedom and identity.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
@@ -208,9 +204,7 @@ MUSIC: lesson_slow then lesson_full
 NARRATION: Teachers of this dance warn against: pointing your feet
 NARRATION: Teachers of this dance warn against: lifting your hands too high
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Clapping and rhythmic movement while seated in a circle. · For children: A circle game where children take turns dancing in the center.
 MUSIC: silence
-OPTIONS: Seated or supported option: Clapping and rhythmic movement while seated in a circle. · For children: A circle game where children take turns dancing in the center. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3.
@@ -275,9 +269,7 @@ MUSIC: lesson_slow then lesson_full
 NARRATION: Teachers of this dance warn against: pointing your feet
 NARRATION: Teachers of this dance warn against: lifting your hands too high
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Clapping and rhythmic movement while seated in a circle. · For children: A circle game where children take turns dancing in the center.
 MUSIC: silence
-OPTIONS: Seated or supported option: Clapping and rhythmic movement while seated in a circle. · For children: A circle game where children take turns dancing in the center. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3.

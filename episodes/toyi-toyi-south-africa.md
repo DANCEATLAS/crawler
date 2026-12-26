@@ -86,11 +86,11 @@ NARRATION: Sources: 2 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the rhythmic marching stomp · 13 min
+## Chapter 1 · First steps — the first steps of Toyi-toyi · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the rhythmic marching stomp.
-NARRATION: Level: Level 1: Footwork. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Toyi-toyi.
+NARRATION: Level: beginner. Difficulty of the dance overall: beginner.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -112,13 +112,11 @@ NEEDS: tempo, meter
 NARRATION: Step 1: Stomping of feet in a rhythmic, high-kneed marching motion
 NARRATION: Step 2: Vocal call-and-response chanting of slogans or political songs
 NARRATION: Footwork from the sources: Heavy foot stomping with high-knee lifts
-NARRATION: Drill: Alternating high-knee march in place
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 
 ### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Drill: Synchronized heavy foot stomping with a partner
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 NEEDS: teaching steps
@@ -133,9 +131,7 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 ON SCREEN: Correction withheld until evidence is available
-ON SCREEN: Options card: Seated or supported option: Seated alternating knee lifts with foot taps while performing call-and-response chants. · For children: Call-and-response follow-the-leader marching game.
 MUSIC: silence
-OPTIONS: Seated or supported option: Seated alternating knee lifts with foot taps while performing call-and-response chants. · For children: Call-and-response follow-the-leader marching game. (options are derived teaching suggestions, not facts from the sources)
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
@@ -146,18 +142,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the rhythmic marching stomp.
+NARRATION: You can now: the first steps of Toyi-toyi.
 NARRATION: Originally used during anti-apartheid demonstrations to intimidate police and security forces, toyi-toyi served as a non-technological weapon of solidarity and resistance.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Combine high-stepping with call-and-response chants · 13 min
+## Chapter 2 · Building the dance — the building the dance of Toyi-toyi · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Combine high-stepping with call-and-response chants.
-NARRATION: Level: Level 2: Vocal Integration. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Toyi-toyi.
+NARRATION: Level: intermediate. Difficulty of the dance overall: beginner.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -178,14 +174,12 @@ NEEDS: tempo, meter
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Stomping of feet in a rhythmic, high-kneed marching motion
 NARRATION: Step 2: Vocal call-and-response chanting of slogans or political songs
-NARRATION: Drill: Call-and-response chanting while maintaining steady march
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: High-knee foot stomp: Lifting knees high and bringing feet down heavily in a marching cadence.
-NARRATION: Drill: Group march with unified slogans
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -200,9 +194,7 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 ON SCREEN: Correction withheld until evidence is available
-ON SCREEN: Options card: Seated or supported option: Seated alternating knee lifts with foot taps while performing call-and-response chants. · For children: Call-and-response follow-the-leader marching game.
 MUSIC: silence
-OPTIONS: Seated or supported option: Seated alternating knee lifts with foot taps while performing call-and-response chants. · For children: Call-and-response follow-the-leader marching game. (options are derived teaching suggestions, not facts from the sources)
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
@@ -213,7 +205,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Combine high-stepping with call-and-response chants.
+NARRATION: You can now: the building the dance of Toyi-toyi.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
@@ -264,9 +256,7 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 ON SCREEN: Correction withheld until evidence is available
-ON SCREEN: Options card: Seated or supported option: Seated alternating knee lifts with foot taps while performing call-and-response chants. · For children: Call-and-response follow-the-leader marching game.
 MUSIC: silence
-OPTIONS: Seated or supported option: Seated alternating knee lifts with foot taps while performing call-and-response chants. · For children: Call-and-response follow-the-leader marching game. (options are derived teaching suggestions, not facts from the sources)
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`

@@ -91,10 +91,10 @@ NARRATION: Sources: 5 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Understand the 12-count compás rhythm structure · 13 min
+## Chapter 1 · First steps — the first steps of siguiriyas · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Understand the 12-count compás rhythm structure.
+NARRATION: Chapter 1 — First steps. Today: the first steps of siguiriyas.
 NARRATION: Level: beginner. Difficulty of the dance overall: advanced.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
@@ -117,7 +117,6 @@ NEEDS: tempo
 NARRATION: Step 1: Guitar and singer introduction
 NARRATION: Step 2: Entrada (ceremonious entrance)
 NARRATION: Footwork from the sources: Escobilla footwork creating interlocking counter-rhythms with the compás
-NARRATION: Drill: Clapping the 1, 3, 5, 8, 11 accent pattern
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -126,7 +125,6 @@ COUNTS: 12-beat compas / 1-2-3-4-5-6-7-8-9-10-11-12 · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Letra response
 NARRATION: Step 4: Escobilla (footwork section)
-NARRATION: Drill: Walking slowly on the primary beat
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 12-beat compas / 1-2-3-4-5-6-7-8-9-10-11-12 · repetitions: 3
@@ -135,16 +133,13 @@ COUNTS: 12-beat compas / 1-2-3-4-5-6-7-8-9-10-11-12 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Practicing basic palmas timing
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 ON SCREEN: Correction withheld until evidence is available
-ON SCREEN: Options card: Seated or supported option: Seated rhythmic tapping of the 12-count compás using hands and soft foot stamps · For children: Rhythmic clapping game following the 12-count accent pattern
 MUSIC: silence
-OPTIONS: Seated or supported option: Seated rhythmic tapping of the 12-count compás using hands and soft foot stamps · For children: Rhythmic clapping game following the 12-count accent pattern (options are derived teaching suggestions, not facts from the sources)
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
@@ -155,17 +150,17 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Understand the 12-count compás rhythm structure.
+NARRATION: You can now: the first steps of siguiriyas.
 NARRATION: Embodying the quintessence of jondura and cante puro, siguiriyas addresses profound human suffering, tragic love, imprisonment, and death.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Align movement with the singer's letra · 13 min
+## Chapter 2 · Building the dance — the building the dance of siguiriyas · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Align movement with the singer's letra.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of siguiriyas.
 NARRATION: Level: intermediate. Difficulty of the dance overall: advanced.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
@@ -186,7 +181,6 @@ NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Danced falseta
-NARRATION: Drill: Stepping to the 6-6-11-6 verse meter
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -194,7 +188,6 @@ COUNTS: 12-beat compas / 1-2-3-4-5-6-7-8-9-10-11-12 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Escobilla: A dedicated footwork section performed by the dancer creating counter-rhythms.
-NARRATION: Drill: Matching footwork timing with guitar strokes
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -210,9 +203,7 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 ON SCREEN: Correction withheld until evidence is available
-ON SCREEN: Options card: Seated or supported option: Seated rhythmic tapping of the 12-count compás using hands and soft foot stamps · For children: Rhythmic clapping game following the 12-count accent pattern
 MUSIC: silence
-OPTIONS: Seated or supported option: Seated rhythmic tapping of the 12-count compás using hands and soft foot stamps · For children: Rhythmic clapping game following the 12-count accent pattern (options are derived teaching suggestions, not facts from the sources)
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
@@ -223,17 +214,17 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Align movement with the singer's letra.
+NARRATION: You can now: the building the dance of siguiriyas.
 NARRATION: El Planeta (credited with the oldest style), El Fillo, Frasco el Colorao, La Niña de los Peines, Vicente Escudero (who introduced the dance in 1940), Paco La Luz, Silverio Franconetti, Diego Bermúdez Cala ('El Tenazas'), and Manolo Caracol.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Perform the solemn entrance and escobilla · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of siguiriyas · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Perform the solemn entrance and escobilla.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of siguiriyas.
 NARRATION: Level: advanced. Difficulty of the dance overall: advanced.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
@@ -255,7 +246,6 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Escobilla (footwork section)
 NARRATION: Step 2: Danced falseta
-NARRATION: Drill: Executing the ceremonious entrada
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -263,7 +253,6 @@ COUNTS: 12-beat compas / 1-2-3-4-5-6-7-8-9-10-11-12 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Escobilla: A dedicated footwork section performed by the dancer creating counter-rhythms.
-NARRATION: Drill: Interlocking footwork counter-rhythms
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -279,9 +268,7 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 ON SCREEN: Correction withheld until evidence is available
-ON SCREEN: Options card: Seated or supported option: Seated rhythmic tapping of the 12-count compás using hands and soft foot stamps · For children: Rhythmic clapping game following the 12-count accent pattern
 MUSIC: silence
-OPTIONS: Seated or supported option: Seated rhythmic tapping of the 12-count compás using hands and soft foot stamps · For children: Rhythmic clapping game following the 12-count accent pattern (options are derived teaching suggestions, not facts from the sources)
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
@@ -292,7 +279,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Perform the solemn entrance and escobilla.
+NARRATION: You can now: the dancing it fully of siguiriyas.
 NARRATION: Derived from primitive tonás.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

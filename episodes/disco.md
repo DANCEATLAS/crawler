@@ -87,11 +87,11 @@ NARRATION: Sources: 9 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the basic steady pulse. · 13 min
+## Chapter 1 · First steps — the first steps of Disco · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the basic steady pulse..
-NARRATION: Level: Level 1. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Disco.
+NARRATION: Level: beginner. Difficulty of the dance overall: beginner.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -114,7 +114,6 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NARRATION: Step 1: Freestyle hang loose body movement
 NARRATION: Step 2: Four-on-the-floor foot tapping to the beat
 NARRATION: Footwork from the sources: Stepping steadily to the beat with improvised variations or structured counts depending on the specific dance style (e.g., Hustle).
-NARRATION: Drill: Foot tapping on the quarter-note beat
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -123,7 +122,6 @@ COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Basic Hustle step pattern
 NARRATION: Step 4: Off-beat hi-hat body accentuation
-NARRATION: Drill: Hip sway isolation
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
@@ -132,7 +130,6 @@ COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Off-beat hand clap
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -142,9 +139,7 @@ NARRATION: Stiff upper-body posture, ignoring the four-on-the-floor beat, and un
 NARRATION: Teachers of this dance warn against: losing the hitchhiker hand coordination
 NARRATION: Teachers of this dance warn against: forgetting to commit to the freeze
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Seated upper-body groove focusing on shoulder rolls, gentle arm extensions, and foot taps to the 4/4 beat. · For children: Musical freeze-dance game where children move freely to disco tracks and freeze in dynamic poses when the music stops.
 MUSIC: silence
-OPTIONS: Seated or supported option: Seated upper-body groove focusing on shoulder rolls, gentle arm extensions, and foot taps to the 4/4 beat. · For children: Musical freeze-dance game where children move freely to disco tracks and freeze in dynamic poses when the music stops. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4-5-6-7-8.
@@ -154,18 +149,18 @@ ON SCREEN: Track: lesson_full at 125 bpm
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the basic steady pulse..
+NARRATION: You can now: the first steps of Disco.
 NARRATION: Disco functioned as a liberation movement for marginalized communities—particularly women, racial minorities, and gay individuals—thriving during the sexual revolution within discothèques, private loft parties, and roller discos.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Introduce freestyle arm and torso coordination. · 13 min
+## Chapter 2 · Building the dance — the building the dance of Disco · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Introduce freestyle arm and torso coordination..
-NARRATION: Level: Level 2. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Disco.
+NARRATION: Level: intermediate. Difficulty of the dance overall: beginner.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -187,7 +182,6 @@ MUSIC: lesson_slow (clicks only until the step lands)
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Freestyle hang loose body movement
 NARRATION: Step 2: Four-on-the-floor foot tapping to the beat
-NARRATION: Drill: Loose shoulder rolls to rhythm guitars
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -198,7 +192,6 @@ NARRATION: Step 3: Basic Hustle step pattern
 NARRATION: Step 4: Off-beat hi-hat body accentuation
 NARRATION: The Bump: Bumping hips gently with a partner in time with the heavy bass beat.
 NARRATION: The Hustle: A highly stylized, sophisticated partner dance incorporating precise turns and syncopated steps.
-NARRATION: Drill: Continuous weight shifts
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -208,7 +201,6 @@ COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Spatial awareness drills in tight formations
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -218,9 +210,7 @@ NARRATION: Stiff upper-body posture, ignoring the four-on-the-floor beat, and un
 NARRATION: Teachers of this dance warn against: losing the hitchhiker hand coordination
 NARRATION: Teachers of this dance warn against: forgetting to commit to the freeze
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Seated upper-body groove focusing on shoulder rolls, gentle arm extensions, and foot taps to the 4/4 beat. · For children: Musical freeze-dance game where children move freely to disco tracks and freeze in dynamic poses when the music stops.
 MUSIC: silence
-OPTIONS: Seated or supported option: Seated upper-body groove focusing on shoulder rolls, gentle arm extensions, and foot taps to the 4/4 beat. · For children: Musical freeze-dance game where children move freely to disco tracks and freeze in dynamic poses when the music stops. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4-5-6-7-8.
@@ -230,18 +220,18 @@ ON SCREEN: Track: lesson_full at 125 bpm
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Introduce freestyle arm and torso coordination..
+NARRATION: You can now: the building the dance of Disco.
 NARRATION: Key figures include producers and mixers like Tom Moulton and Giorgio Moroder, DJs such as David Mancuso, Francis Grasso, and Larry Levan, and performing artists including Donna Summer, Gloria Gaynor, the Bee Gees, and Chic.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Execute basic partner hustle patterns. · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Disco · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Execute basic partner hustle patterns..
-NARRATION: Level: Level 3. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Disco.
+NARRATION: Level: advanced. Difficulty of the dance overall: beginner.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -263,7 +253,6 @@ MUSIC: lesson_slow (clicks only until the step lands)
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Basic Hustle step pattern
 NARRATION: Step 2: Off-beat hi-hat body accentuation
-NARRATION: Drill: Basic side-to-side step counts
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -271,7 +260,6 @@ COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: The Robot: Executing rigid, mechanical isolations that contrast sharply with fluid disco grooves.
-NARRATION: Drill: Partner connection and tension drills
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -281,7 +269,6 @@ COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Single turn execution
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -291,9 +278,7 @@ NARRATION: Stiff upper-body posture, ignoring the four-on-the-floor beat, and un
 NARRATION: Teachers of this dance warn against: losing the hitchhiker hand coordination
 NARRATION: Teachers of this dance warn against: forgetting to commit to the freeze
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Seated upper-body groove focusing on shoulder rolls, gentle arm extensions, and foot taps to the 4/4 beat. · For children: Musical freeze-dance game where children move freely to disco tracks and freeze in dynamic poses when the music stops.
 MUSIC: silence
-OPTIONS: Seated or supported option: Seated upper-body groove focusing on shoulder rolls, gentle arm extensions, and foot taps to the 4/4 beat. · For children: Musical freeze-dance game where children move freely to disco tracks and freeze in dynamic poses when the music stops. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4-5-6-7-8.
@@ -303,7 +288,7 @@ ON SCREEN: Track: lesson_full at 125 bpm
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Execute basic partner hustle patterns..
+NARRATION: You can now: the dancing it fully of Disco.
 NARRATION: Derived from funk, soul, Latin music, and psychedelic music, disco directly influenced the development of electronic dance music, house, hip-hop, new wave, dance-punk, and post-disco.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

@@ -164,7 +164,7 @@
   ],
   "confidence": 0.9,
   "music_profile": {
-   "tempo_bpm": "120",
+   "tempo_bpm": "not described in sources",
    "meter": "not described in sources",
    "rhythm_pattern": "Fast national music",
    "instruments": [],
@@ -214,38 +214,11 @@
     "The dancers increase speed, reaching the climax of the performance",
     "Final synchronized pose as the music stops abruptly"
    ],
-   "lesson_ladder": [
-    {
-     "level": "1",
-     "goal": "Master the basic rhythm",
-     "drills": [
-      "Clapping to the fast national music tempo",
-      "Basic weight shifts in time with the beat"
-     ]
-    },
-    {
-     "level": "2",
-     "goal": "Synchronization",
-     "drills": [
-      "Mirroring a partner's movements at a slow tempo",
-      "Group stepping in unison to a 4-count beat"
-     ]
-    },
-    {
-     "level": "3",
-     "goal": "Full Speed Execution",
-     "drills": [
-      "Performing the synchronized sequence at the traditional fast pace",
-      "Maintaining formation while increasing movement intensity"
-     ]
-    }
-   ],
    "visual_motifs": [
     "Dust rising from the feet of dancers in a village square",
     "Traditional Azerbaijani male hats (papakhs)",
     "The rhythmic hands of a naghara player"
    ],
-   "instructor_persona": "An elder from the Shirvan region who emphasizes the 'spirit of the tribe' and the importance of the group over the individual.",
    "music_cue": "A fast-paced, traditional Azerbaijani instrumental piece featuring a sharp, driving rhythm."
   },
   "connections": [
@@ -258,35 +231,12 @@
   "movie_ready": false,
   "schema": 5,
   "tradition_status": "living",
-  "adaptations": {
-   "seniors": {
-    "seated_version": "Perform the synchronized arm gestures and upper body rhythmic pulses while seated.",
-    "standing_version": "Reduce the speed by half and use a chair for balance during footwork.",
-    "tempo_and_range": "Significantly slower tempo; focus on small, controlled steps.",
-    "counts": "Standard 4-count rhythm but at 60 BPM.",
-    "avoid": [
-     "Rapid pivots",
-     "High-impact jumps",
-     "Fast weight changes"
-    ]
-   },
-   "children": {
-    "game_version": "A 'follow the leader' game where children must stay in perfect sync with the head dancer.",
-    "duration_minutes": "2",
-    "counts": "Simple 1-2-3-4 counts",
-    "avoid": [
-     "Complex technical footwork",
-     "Over-exertion in high heat"
-    ]
-   },
-   "derived": true
-  },
   "researched_at": "2026-11-18T19:35:06Z",
   "qc_score": 8.7
  },
  "readiness": {
   "standard": "AR-2",
-  "have": 8,
+  "have": 7,
   "of": 15,
   "missing": [
    {
@@ -306,6 +256,10 @@
     "label": "two or more signature moves"
    },
    {
+    "key": "rhythm",
+    "label": "tempo, meter or the teacher's count"
+   },
+   {
     "key": "sound",
     "label": "the instruments and what the music sounds like"
    },
@@ -323,11 +277,11 @@
   "status": "draft",
   "chapters": 3,
   "scenes": 37,
-  "gaps": 8,
+  "gaps": 9,
   "runtime_min": 50,
   "polished": false,
   "file": "episodes/khanchobany.json"
  },
- "fingerprint": "6f58ed25f8b38602",
- "updated": "2026-12-23"
+ "fingerprint": "414ceffd8e5e77e7",
+ "updated": "2026-12-26"
 }

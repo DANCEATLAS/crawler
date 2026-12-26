@@ -91,11 +91,11 @@ NARRATION: Sources: 5 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the paso simple and basic handkerchief waving patterns. · 13 min
+## Chapter 1 · First steps — the first steps of Zamba (music) · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the paso simple and basic handkerchief waving patterns..
-NARRATION: Level: Level 1: The Handkerchief & The Walking Step. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Zamba (music).
+NARRATION: Level: beginner. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -119,7 +119,6 @@ NEEDS: tempo
 NARRATION: Step 1: Paso simple: lateral displacement with right foot taking full body weight on a curved path, followed by crossing the left foot in front of the right.
 NARRATION: Step 2: Paso con sobrepaso: lateral displacement right, cross left in front, lateral displacement right, and close left next to right taking full body weight.
 NARRATION: Footwork from the sources: Walking steps (simple), alternate steps (sobrepaso), and tip-toe alternate steps (punteo) travelling along curved floor patterns.
-NARRATION: Drill: Side-step weight transitions stepping right and crossing left on a curved circle line.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -128,7 +127,6 @@ COUNTS: 8 compases / 4 compases · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Paso con punteo: alternate tip-toe stepping taking three movements within half a bar of music.
 NARRATION: Step 4: Vuelta entera: full circular trajectory through the partner's starting territory and returning to the home position.
-NARRATION: Drill: Figure-eight wrist rotations holding the white cloth at eye level.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 8 compases / 4 compases · repetitions: 3
@@ -137,7 +135,6 @@ COUNTS: 8 compases / 4 compases · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Coordinating walking steps with outward handkerchief flares.
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -146,9 +143,7 @@ MUSIC: lesson_slow then lesson_full
 NARRATION: Avoid rushing the slow cadence, dropping the handkerchief below chest height during arrestos, or making bodily physical contact with the partner.
 NARRATION: Teachers of this dance warn against: mixing up the foot placement for cruza and abre in the picado step
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Performers sit upright facing a partner, executing the curved arm pathways and figure-eight handkerchief waving during the vuelta and arresto musical phrases. · For children: The Handkerchief Mirror Game: children mirror a partner across a circular path, holding scarves and avoiding touching while trying to copy cloth gestures.
 MUSIC: silence
-OPTIONS: Seated or supported option: Performers sit upright facing a partner, executing the curved arm pathways and figure-eight handkerchief waving during the vuelta and arresto musical phrases. · For children: The Handkerchief Mirror Game: children mirror a partner across a circular path, holding scarves and avoiding touching while trying to copy cloth gestures. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 8 compases / 4 compases.
@@ -158,18 +153,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the paso simple and basic handkerchief waving patterns..
+NARRATION: You can now: the first steps of Zamba (music).
 NARRATION: The zamba represents an intimate narrative of respectful romantic courtship, described as a theatrical story in motion where the gentleman pursues and the lady eventually accepts his advances.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Execute the vuelta entera and media vuelta with correct count structures. · 13 min
+## Chapter 2 · Building the dance — the building the dance of Zamba (music) · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Execute the vuelta entera and media vuelta with correct count structures..
-NARRATION: Level: Level 2: The Core Floor Figures. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Zamba (music).
+NARRATION: Level: intermediate. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -192,7 +187,6 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Media vuelta: semicircular path exchanging places with the partner across eight or seven steps.
 NARRATION: Step 2: Arresto: central interaction figure turning in both directions while waving the white handkerchief.
-NARRATION: Drill: Tracking a complete 16-step circle returning precisely to starting spots.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -202,7 +196,6 @@ COUNTS: 8 compases / 4 compases · repetitions: 3
 NARRATION: Step 3: Coronación: final movement where the partner delicately extends the handkerchief behind the woman's head.
 NARRATION: Vuelta entera: Full circular path where each dancer visits the partner's side before returning to the original post.
 NARRATION: Media vuelta: Semicircular trajectory across eight or seven steps where partners exchange territorial sides.
-NARRATION: Drill: Executing an 8-step media vuelta to exchange positions smoothly.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -212,7 +205,6 @@ COUNTS: 8 compases / 4 compases · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Partner eye-contact maintenance across the space without physical touching.
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -221,9 +213,7 @@ MUSIC: lesson_slow then lesson_full
 NARRATION: Avoid rushing the slow cadence, dropping the handkerchief below chest height during arrestos, or making bodily physical contact with the partner.
 NARRATION: Teachers of this dance warn against: mixing up the foot placement for cruza and abre in the picado step
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Performers sit upright facing a partner, executing the curved arm pathways and figure-eight handkerchief waving during the vuelta and arresto musical phrases. · For children: The Handkerchief Mirror Game: children mirror a partner across a circular path, holding scarves and avoiding touching while trying to copy cloth gestures.
 MUSIC: silence
-OPTIONS: Seated or supported option: Performers sit upright facing a partner, executing the curved arm pathways and figure-eight handkerchief waving during the vuelta and arresto musical phrases. · For children: The Handkerchief Mirror Game: children mirror a partner across a circular path, holding scarves and avoiding touching while trying to copy cloth gestures. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 8 compases / 4 compases.
@@ -233,18 +223,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Execute the vuelta entera and media vuelta with correct count structures..
+NARRATION: You can now: the building the dance of Zamba (music).
 NARRATION: Key historical commentators and arrangers include musicologist Carlos Vega, who cataloged zamacueca choreographies in 1953, and 19th-century composer José Zapiola Cortés.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Perform the sobrepaso, central arrestos, and the final crowning gesture. · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Zamba (music) · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Perform the sobrepaso, central arrestos, and the final crowning gesture..
-NARRATION: Level: Level 3: The Arresto and Final Coronation. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Zamba (music).
+NARRATION: Level: advanced. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -267,7 +257,6 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Arresto: central interaction figure turning in both directions while waving the white handkerchief.
 NARRATION: Step 2: Coronación: final movement where the partner delicately extends the handkerchief behind the woman's head.
-NARRATION: Drill: Paso con sobrepaso lateral weight transfers with 4 movements.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -276,7 +265,6 @@ COUNTS: 8 compases / 4 compases · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Arresto: Central face-to-face courtship encounter where partners revolve together with handkerchiefs raised.
 NARRATION: Coronación: Closing gesture where the gentleman drapes or extends his handkerchief behind the woman's head.
-NARRATION: Drill: Entering the center for four-beat arresto turns to left and right.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -286,7 +274,6 @@ COUNTS: 8 compases / 4 compases · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Two-handed overhead extension of the pañuelo for the final coronación.
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -295,9 +282,7 @@ MUSIC: lesson_slow then lesson_full
 NARRATION: Avoid rushing the slow cadence, dropping the handkerchief below chest height during arrestos, or making bodily physical contact with the partner.
 NARRATION: Teachers of this dance warn against: mixing up the foot placement for cruza and abre in the picado step
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Performers sit upright facing a partner, executing the curved arm pathways and figure-eight handkerchief waving during the vuelta and arresto musical phrases. · For children: The Handkerchief Mirror Game: children mirror a partner across a circular path, holding scarves and avoiding touching while trying to copy cloth gestures.
 MUSIC: silence
-OPTIONS: Seated or supported option: Performers sit upright facing a partner, executing the curved arm pathways and figure-eight handkerchief waving during the vuelta and arresto musical phrases. · For children: The Handkerchief Mirror Game: children mirror a partner across a circular path, holding scarves and avoiding touching while trying to copy cloth gestures. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 8 compases / 4 compases.
@@ -307,7 +292,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Perform the sobrepaso, central arrestos, and the final crowning gesture..
+NARRATION: You can now: the dancing it fully of Zamba (music).
 NARRATION: Derived from the colonial zamacueca born in Lima, Peru, and related closely to the cueca, the zamba takes its name from the colonial racial caste designation 'zambo' (referring to people of mixed Amerindian and African ancestry).
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

@@ -92,11 +92,11 @@ NARRATION: Sources: 4 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Finding natural movement · 13 min
+## Chapter 1 · First steps — the first steps of Interpretive dance · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Finding natural movement.
-NARRATION: Level: Beginner. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Interpretive dance.
+NARRATION: Level: beginner. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -120,7 +120,6 @@ NEEDS: tempo
 NARRATION: Step 1: Natural walking or running with fluid posture
 NARRATION: Step 2: Grandiloquent arm extensions to express emotion
 NARRATION: Footwork from the sources: Often barefoot; involves natural steps, runs, and grounded contact with the floor.
-NARRATION: Drill: Walking barefoot with awareness of weight
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -129,7 +128,6 @@ COUNTS: count the Variable bar out loud, then in pairs of bars · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Controlled drops to the floor (floor work)
 NARRATION: Step 4: Spontaneous turns and rotations
-NARRATION: Drill: Expressing 'joy' or 'sorrow' through arm gestures only
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: count the Variable bar out loud, then in pairs of bars · repetitions: 3
@@ -138,16 +136,13 @@ COUNTS: count the Variable bar out loud, then in pairs of bars · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Simple fall to the knees and recovery
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 ON SCREEN: Correction withheld until evidence is available
-ON SCREEN: Options card: Seated or supported option: Focus on the 'grandiloquent movements of the arms' and torso expression while seated. · For children: Musical statues where the 'freeze' must express a specific emotion (e.g., 'be a happy cloud').
 MUSIC: silence
-OPTIONS: Seated or supported option: Focus on the 'grandiloquent movements of the arms' and torso expression while seated. · For children: Musical statues where the 'freeze' must express a specific emotion (e.g., 'be a happy cloud'). (options are derived teaching suggestions, not facts from the sources)
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
@@ -158,18 +153,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Finding natural movement.
+NARRATION: You can now: the first steps of Interpretive dance.
 NARRATION: The dance serves as a medium for translating human emotions, conditions, or fantasies into movement.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Integrating floor and space · 13 min
+## Chapter 2 · Building the dance — the building the dance of Interpretive dance · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Integrating floor and space.
-NARRATION: Level: Intermediate. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Interpretive dance.
+NARRATION: Level: intermediate. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -191,7 +186,6 @@ NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Recovery from the floor to a standing position
-NARRATION: Drill: Rolling transitions between floor positions
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -200,7 +194,6 @@ COUNTS: count the Variable bar out loud, then in pairs of bars · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Fall and Recovery: A technique developed by Doris Humphrey involving the body's response to gravity.
 NARRATION: Floor Work: Movement sequences performed while sitting, kneeling, or lying on the ground.
-NARRATION: Drill: Translating a specific poem into a 30-second sequence
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -210,16 +203,13 @@ COUNTS: count the Variable bar out loud, then in pairs of bars · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Moving to silence while maintaining emotional intensity
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 ON SCREEN: Correction withheld until evidence is available
-ON SCREEN: Options card: Seated or supported option: Focus on the 'grandiloquent movements of the arms' and torso expression while seated. · For children: Musical statues where the 'freeze' must express a specific emotion (e.g., 'be a happy cloud').
 MUSIC: silence
-OPTIONS: Seated or supported option: Focus on the 'grandiloquent movements of the arms' and torso expression while seated. · For children: Musical statues where the 'freeze' must express a specific emotion (e.g., 'be a happy cloud'). (options are derived teaching suggestions, not facts from the sources)
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
@@ -230,7 +220,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Integrating floor and space.
+NARRATION: You can now: the building the dance of Interpretive dance.
 NARRATION: Key figures include Isadora Duncan (founder), Ruth St. Denis (spiritual/Eastern influence), Martha Graham (psychological themes), Doris Humphrey (fall and recovery), and Merce Cunningham (chance procedures).
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
@@ -287,9 +277,7 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 ON SCREEN: Correction withheld until evidence is available
-ON SCREEN: Options card: Seated or supported option: Focus on the 'grandiloquent movements of the arms' and torso expression while seated. · For children: Musical statues where the 'freeze' must express a specific emotion (e.g., 'be a happy cloud').
 MUSIC: silence
-OPTIONS: Seated or supported option: Focus on the 'grandiloquent movements of the arms' and torso expression while seated. · For children: Musical statues where the 'freeze' must express a specific emotion (e.g., 'be a happy cloud'). (options are derived teaching suggestions, not facts from the sources)
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`

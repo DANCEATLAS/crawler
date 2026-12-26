@@ -87,11 +87,11 @@ NARRATION: Sources: 5 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the basic walking step. · 13 min
+## Chapter 1 · First steps — the first steps of Zamba · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the basic walking step..
-NARRATION: Level: Beginner. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Zamba.
+NARRATION: Level: beginner. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -113,7 +113,6 @@ NEEDS: tempo
 NARRATION: Step 1: Simple step: two movements within one bar.
 NARRATION: Step 2: Overstep: four movements within one and a half bars.
 NARRATION: Footwork from the sources: simple steps, oversteps, and pointed steps
-NARRATION: Drill: Practice simple lateral displacement.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -121,7 +120,6 @@ COUNTS: 1-2-3, 2-2-3 (three counts a bar) · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Pointed step: three movements within half a bar.
-NARRATION: Drill: Coordinate arm movement with the handkerchief.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-2-3, 2-2-3 (three counts a bar) · repetitions: 3
@@ -147,18 +145,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the basic walking step..
+NARRATION: You can now: the first steps of Zamba.
 NARRATION: The dance is a courtship ritual, with lyrics often evoking love, rural life, and regional beauty.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Learn the vuelta entera. · 13 min
+## Chapter 2 · Building the dance — the building the dance of Zamba · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Learn the vuelta entera..
-NARRATION: Level: Intermediate. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Zamba.
+NARRATION: Level: intermediate. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -179,7 +177,6 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Simple step: two movements within one bar.
 NARRATION: Step 2: Overstep: four movements within one and a half bars.
-NARRATION: Drill: Practice circular pathing.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -189,7 +186,6 @@ COUNTS: 1-2-3, 2-2-3 (three counts a bar) · repetitions: 3
 NARRATION: Step 3: Pointed step: three movements within half a bar.
 NARRATION: Vuelta entera: A full circular path returning to the starting position.
 NARRATION: Media vuelta: A semi-circular path changing positions with the partner.
-NARRATION: Drill: Maintain rhythm while turning.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -216,7 +212,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Learn the vuelta entera..
+NARRATION: You can now: the building the dance of Zamba.
 NARRATION: Atahualpa Yupanqui, Eduardo Falú, Mercedes Sosa, Amando Risueño, Facundo Toro, and Raly Barrionuevo.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts

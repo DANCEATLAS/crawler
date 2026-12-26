@@ -91,11 +91,11 @@ NARRATION: Sources: 7 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the basic 8-count footwork and bounce · 13 min
+## Chapter 1 · First steps — the first steps of Lindy Hop · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the basic 8-count footwork and bounce.
-NARRATION: Level: Beginner. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Lindy Hop.
+NARRATION: Level: beginner. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -119,14 +119,12 @@ NEEDS: tempo
 NARRATION: Step 1: Rock step
 NARRATION: Step 2: Triple step
 NARRATION: Footwork from the sources: 8-count basic structure incorporating rock steps and triple steps
-NARRATION: Drill: Bounce in place to swing music
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-1-2 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Drill: Rock step practice
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-2-1-2 · repetitions: 3
@@ -136,7 +134,6 @@ NEEDS: teaching steps
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Triple step timing
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -144,9 +141,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: executing air steps on social dance floors where safety is compromised
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Seated upper-body bounce and hand-connection drills with a partner · For children: Snow-ball mixer game where children tag partners to music
 MUSIC: silence
-OPTIONS: Seated or supported option: Seated upper-body bounce and hand-connection drills with a partner · For children: Snow-ball mixer game where children tag partners to music (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-1-2.
@@ -156,7 +151,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the basic 8-count footwork and bounce.
+NARRATION: You can now: the first steps of Lindy Hop.
 NARRATION: Functioning as a social, competitive, and performance art, the Lindy Hop served as a crucial space of liberation and cultural expression for African Americans during an era of intense racial segregation and Jim Crow laws.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
@@ -214,9 +209,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: executing air steps on social dance floors where safety is compromised
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Seated upper-body bounce and hand-connection drills with a partner · For children: Snow-ball mixer game where children tag partners to music
 MUSIC: silence
-OPTIONS: Seated or supported option: Seated upper-body bounce and hand-connection drills with a partner · For children: Snow-ball mixer game where children tag partners to music (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-1-2.
@@ -284,9 +277,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: executing air steps on social dance floors where safety is compromised
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Seated upper-body bounce and hand-connection drills with a partner · For children: Snow-ball mixer game where children tag partners to music
 MUSIC: silence
-OPTIONS: Seated or supported option: Seated upper-body bounce and hand-connection drills with a partner · For children: Snow-ball mixer game where children tag partners to music (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-1-2.

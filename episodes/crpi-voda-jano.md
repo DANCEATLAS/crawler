@@ -88,11 +88,11 @@ NARRATION: Sources: 2 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the belt-hold and posture · 13 min
+## Chapter 1 · First steps — the first steps of Crpi voda, Jano · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the belt-hold and posture.
-NARRATION: Level: The Stance. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Crpi voda, Jano.
+NARRATION: Level: beginner. Difficulty of the dance overall: beginner.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -115,7 +115,6 @@ NEEDS: tempo
 NARRATION: Step 1: Assume a half-circle formation with other dancers.
 NARRATION: Step 2: Grasp your own belt firmly with both hands.
 NARRATION: Footwork from the sources: Performed on 'half feet' (balls of the feet) with steady, simple movements.
-NARRATION: Drill: Find the natural grip on the belt
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -124,7 +123,6 @@ COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Rise onto the balls of the feet (half feet).
 NARRATION: Step 4: Execute steady, simple steps in synchronization with the 2/4 beat.
-NARRATION: Drill: Practice standing on the balls of the feet without wobbling
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
@@ -133,7 +131,6 @@ COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Maintain an upright torso while looking toward the center of the circle
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -141,9 +138,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid dropping to flat feet; avoid letting go of the belt.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the 2/4 rhythmic tapping with the balls of the feet while seated, holding the sides of the chair to simulate the belt-hold. · For children: A 'follow the leader' game in a half-circle where children must keep their hands on their waist/belts at all times.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the 2/4 rhythmic tapping with the balls of the feet while seated, holding the sides of the chair to simulate the belt-hold. · For children: A 'follow the leader' game in a half-circle where children must keep their hands on their waist/belts at all times. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).
@@ -153,18 +148,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the belt-hold and posture.
+NARRATION: You can now: the first steps of Crpi voda, Jano.
 NARRATION: The dance is associated with the act of drawing water, as indicated by the title 'Draw water, Jana'.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Step to the 2/4 rhythm · 13 min
+## Chapter 2 · Building the dance — the building the dance of Crpi voda, Jano · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Step to the 2/4 rhythm.
-NARRATION: Level: The Pulse. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Crpi voda, Jano.
+NARRATION: Level: intermediate. Difficulty of the dance overall: beginner.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -185,7 +180,6 @@ NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Maintain the half-circle path while moving.
-NARRATION: Drill: March in place on the balls of the feet to a 2/4 beat
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -194,7 +188,6 @@ COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Belt-hold: Dancers hold their own belts rather than joining hands with neighbors.
 NARRATION: Half-feet stepping: Executing the entire dance on the balls of the feet.
-NARRATION: Drill: Practice the 'steady simple movements' described in the text
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -204,7 +197,6 @@ COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Coordinate the step with the vocal melody
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -212,9 +204,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid dropping to flat feet; avoid letting go of the belt.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the 2/4 rhythmic tapping with the balls of the feet while seated, holding the sides of the chair to simulate the belt-hold. · For children: A 'follow the leader' game in a half-circle where children must keep their hands on their waist/belts at all times.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the 2/4 rhythmic tapping with the balls of the feet while seated, holding the sides of the chair to simulate the belt-hold. · For children: A 'follow the leader' game in a half-circle where children must keep their hands on their waist/belts at all times. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).
@@ -224,18 +214,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Step to the 2/4 rhythm.
+NARRATION: You can now: the building the dance of Crpi voda, Jano.
 NARRATION: Mihailo Dimovski is the primary researcher who documented the dance in his 1977 publication 'Macedonian folk dances'.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Maintain formation · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Crpi voda, Jano · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Maintain formation.
-NARRATION: Level: The Circle. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Crpi voda, Jano.
+NARRATION: Level: advanced. Difficulty of the dance overall: beginner.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -257,7 +247,6 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Execute steady, simple steps in synchronization with the 2/4 beat.
 NARRATION: Step 2: Maintain the half-circle path while moving.
-NARRATION: Drill: Walk the half-circle path while maintaining the belt-hold
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -266,7 +255,6 @@ COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Belt-hold: Dancers hold their own belts rather than joining hands with neighbors.
 NARRATION: Half-feet stepping: Executing the entire dance on the balls of the feet.
-NARRATION: Drill: Synchronize footwork with other dancers in the line
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -276,7 +264,6 @@ COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Complete a full rotation of the song's verse
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -284,9 +271,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid dropping to flat feet; avoid letting go of the belt.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the 2/4 rhythmic tapping with the balls of the feet while seated, holding the sides of the chair to simulate the belt-hold. · For children: A 'follow the leader' game in a half-circle where children must keep their hands on their waist/belts at all times.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the 2/4 rhythmic tapping with the balls of the feet while seated, holding the sides of the chair to simulate the belt-hold. · For children: A 'follow the leader' game in a half-circle where children must keep their hands on their waist/belts at all times. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).
@@ -296,7 +281,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Maintain formation.
+NARRATION: You can now: the dancing it fully of Crpi voda, Jano.
 NARRATION: Crpi voda, Jano is a subclass of the Macedonian oro, a broad family of Balkan circle dances.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

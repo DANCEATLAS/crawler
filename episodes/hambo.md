@@ -92,11 +92,11 @@ NARRATION: Sources: 4 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the individual dalsteg footwork and accent pattern. · 13 min
+## Chapter 1 · First steps — the first steps of Hambo · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the individual dalsteg footwork and accent pattern..
-NARRATION: Level: Beginner. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Hambo.
+NARRATION: Level: beginner. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -119,7 +119,6 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NARRATION: Step 1: Dalsteg measure 1: Step forward on outside foot, swing inside foot forward and out, raising heel of stationary foot.
 NARRATION: Step 2: Dalsteg measure 2: Step forward on inside foot, swing outside foot forward and in with opposite lift.
 NARRATION: Footwork from the sources: Dalsteg steps with heel raises and foot swings in measures 1-2, 3 forward transition steps in measure 3, turning steps in measures 4-7, and 3 forward steps in measure 8.
-NARRATION: Drill: Practice step-swing-lift on beat one in solo line formation.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -128,7 +127,6 @@ COUNTS: 1-2-3, 2-2-3 (three counts a bar) · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Transition measure 3: Take three steps forward to prepare for turns.
 NARRATION: Step 4: Turning measures 4-7: Execute four measures of turning steps as a couple.
-NARRATION: Drill: Count 3/4 measures while emphasizing the primary downbeat.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-2-3, 2-2-3 (three counts a bar) · repetitions: 3
@@ -144,9 +142,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Failing to accent the primary beat or losing partner coordination during turning measures.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform seated leg swings on beat one to mimic dalsteg motion while clapping on the accented downbeat. · For children: Group circle game matching the dalsteg foot swing on count 1 before turning with a partner on signal.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform seated leg swings on beat one to mimic dalsteg motion while clapping on the accented downbeat. · For children: Group circle game matching the dalsteg foot swing on count 1 before turning with a partner on signal. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3, 2-2-3 (three counts a bar).
@@ -156,18 +152,18 @@ ON SCREEN: Track: lesson_full at 110 bpm
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the individual dalsteg footwork and accent pattern..
+NARRATION: You can now: the first steps of Hambo.
 NARRATION: The Hambo is a cornerstone of Sweden's gammaldans ("old-time dance") tradition.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Execute the full eight-measure sequence with a partner. · 13 min
+## Chapter 2 · Building the dance — the building the dance of Hambo · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Execute the full eight-measure sequence with a partner..
-NARRATION: Level: Intermediate. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Hambo.
+NARRATION: Level: intermediate. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -188,7 +184,6 @@ MUSIC: lesson_slow (clicks only until the step lands)
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Exit measure 8: Take three forward steps to end pattern and free outside foot.
-NARRATION: Drill: Practice inside hand hold walking transition on measure three.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -197,7 +192,6 @@ COUNTS: 1-2-3, 2-2-3 (three counts a bar) · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Dalsteg: Forward step accompanied by a diagonal foot swing and a heel lift on the standing foot.
 NARRATION: Svikt: A controlled dip-and-lift motion characteristic of elegant performance styles.
-NARRATION: Drill: Drill partner turning step mechanics for four continuous measures.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -214,9 +208,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Failing to accent the primary beat or losing partner coordination during turning measures.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform seated leg swings on beat one to mimic dalsteg motion while clapping on the accented downbeat. · For children: Group circle game matching the dalsteg foot swing on count 1 before turning with a partner on signal.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform seated leg swings on beat one to mimic dalsteg motion while clapping on the accented downbeat. · For children: Group circle game matching the dalsteg foot swing on count 1 before turning with a partner on signal. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3, 2-2-3 (three counts a bar).
@@ -226,18 +218,18 @@ ON SCREEN: Track: lesson_full at 110 bpm
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Execute the full eight-measure sequence with a partner..
+NARRATION: You can now: the building the dance of Hambo.
 NARRATION: No specific individual historical creators are credited in the documentation; the tradition developed through rural folk musicians and community dancers across Sweden.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Incorporate svikt (dip and lift) into continuous turns. · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Hambo · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Incorporate svikt (dip and lift) into continuous turns..
-NARRATION: Level: Advanced. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Hambo.
+NARRATION: Level: advanced. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -259,7 +251,6 @@ MUSIC: lesson_slow (clicks only until the step lands)
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Turning measures 4-7: Execute four measures of turning steps as a couple.
 NARRATION: Step 2: Exit measure 8: Take three forward steps to end pattern and free outside foot.
-NARRATION: Drill: Refine svikt balance during rapid rotations at 120 bpm.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -268,7 +259,6 @@ COUNTS: 1-2-3, 2-2-3 (three counts a bar) · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Dalsteg: Forward step accompanied by a diagonal foot swing and a heel lift on the standing foot.
 NARRATION: Svikt: A controlled dip-and-lift motion characteristic of elegant performance styles.
-NARRATION: Drill: Dance full eight-bar phrases repeatedly without losing spatial alignment.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -285,9 +275,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Failing to accent the primary beat or losing partner coordination during turning measures.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform seated leg swings on beat one to mimic dalsteg motion while clapping on the accented downbeat. · For children: Group circle game matching the dalsteg foot swing on count 1 before turning with a partner on signal.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform seated leg swings on beat one to mimic dalsteg motion while clapping on the accented downbeat. · For children: Group circle game matching the dalsteg foot swing on count 1 before turning with a partner on signal. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3, 2-2-3 (three counts a bar).
@@ -297,7 +285,7 @@ ON SCREEN: Track: lesson_full at 110 bpm
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Incorporate svikt (dip and lift) into continuous turns..
+NARRATION: You can now: the dancing it fully of Hambo.
 NARRATION: The Hambo is a subclass of Swedish folk music and Polska.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

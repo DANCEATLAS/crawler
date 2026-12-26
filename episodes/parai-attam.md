@@ -93,11 +93,11 @@ NARRATION: Sources: 2 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master drum strapping and the three basic hand strikes while remaining stationary. · 13 min
+## Chapter 1 · First steps — the first steps of Parai Attam · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master drum strapping and the three basic hand strikes while remaining stationary..
-NARRATION: Level: Foundations. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Parai Attam.
+NARRATION: Level: beginner. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -121,7 +121,6 @@ NEEDS: tempo, meter
 NARRATION: Step 1: Strap the parai over one shoulder using the nadai harness, securing the frame against the side of the torso.
 NARRATION: Step 2: Grip the Adi Kucchi (short stick) loosely between the thumb and fingers of the dominant hand near the drum's lower rim.
 NARRATION: Footwork from the sources: Rhythmic stamping of the feet in synchronization with drum beats, walking transitions, and patterned floor steps resembling classical dance geometry.
-NARRATION: Drill: Fit the nadai cloth harness over one shoulder and position the drum against the ribcage.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -129,7 +128,6 @@ MUSIC: lesson_slow
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Rest the off-hand on the upper frame, balancing the Sundu Kuchi (long stick) between the fingers pointed downward.
 NARRATION: Step 4: Execute the center stroke by striking the middle of the drumhead with the short stick.
-NARRATION: Drill: Practice the short stick strike to the drum center using dominant hand finger control.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 
@@ -137,7 +135,6 @@ MUSIC: lesson_slow
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Practice the long bamboo stick downward slap with the off hand.
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -145,9 +142,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid overheating the drum hide during fire tempering to prevent burning, black spots, or tears, which are considered bad omens.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Performers sit in a sturdy chair with the parai resting comfortably on the lap, practicing the three fundamental hand strokes with the Adi Kucchi and Sundu Kuchi while tapping heels gently on the floor. · For children: Call-and-response echo game: the teacher plays a short rhythm on the drum with a single foot stamp, and students mirror both the beat and the step in unison.
 MUSIC: silence
-OPTIONS: Seated or supported option: Performers sit in a sturdy chair with the parai resting comfortably on the lap, practicing the three fundamental hand strokes with the Adi Kucchi and Sundu Kuchi while tapping heels gently on the floor. · For children: Call-and-response echo game: the teacher plays a short rhythm on the drum with a single foot stamp, and students mirror both the beat and the step in unison. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: .
@@ -157,18 +152,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master drum strapping and the three basic hand strikes while remaining stationary..
+NARRATION: You can now: the first steps of Parai Attam.
 NARRATION: Historically used as a communication tool, the parai gathered communities, alerted people to warfare, proclaimed victory or defeat, signaled reservoir breaches, summoned farm laborers, and frightened away wild animals.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Synchronize foot stamping and body swaying with basic percussive meters. · 13 min
+## Chapter 2 · Building the dance — the building the dance of Parai Attam · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Synchronize foot stamping and body swaying with basic percussive meters..
-NARRATION: Level: Rhythm and Motion. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Parai Attam.
+NARRATION: Level: intermediate. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -191,7 +186,6 @@ NEEDS: tempo, meter
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Execute the slap stroke across the drum center using the long bamboo stick.
 NARRATION: Step 2: Perform the compound stroke by striking with the dominant stick immediately followed by the off stick.
-NARRATION: Drill: Execute alternating foot stamps on each primary beat while sustaining the Othayadi rhythm.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -201,7 +195,6 @@ NARRATION: Step 3: Stamp the feet rhythmically in place while swaying the torso 
 NARRATION: Step 4: Advance through spatial pathways while sustaining the rhythm in one of the five core meters such as Othayadi or Thullal.
 NARRATION: Adi Kucchi Center Strike: A direct strike to the center of the hide using the short, thick wooden stick held near the lower rim.
 NARRATION: Sundu Kuchi Slap: A slapping stroke delivered across the center of the drum using the long bamboo stick angled from above.
-NARRATION: Drill: Introduce torso sways matching the accent strokes of the Thenmangu meter.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -210,7 +203,6 @@ MUSIC: lesson_slow
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Practice forward walking steps while playing continuous stroke cycles.
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -218,9 +210,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid overheating the drum hide during fire tempering to prevent burning, black spots, or tears, which are considered bad omens.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Performers sit in a sturdy chair with the parai resting comfortably on the lap, practicing the three fundamental hand strokes with the Adi Kucchi and Sundu Kuchi while tapping heels gently on the floor. · For children: Call-and-response echo game: the teacher plays a short rhythm on the drum with a single foot stamp, and students mirror both the beat and the step in unison.
 MUSIC: silence
-OPTIONS: Seated or supported option: Performers sit in a sturdy chair with the parai resting comfortably on the lap, practicing the three fundamental hand strokes with the Adi Kucchi and Sundu Kuchi while tapping heels gently on the floor. · For children: Call-and-response echo game: the teacher plays a short rhythm on the drum with a single foot stamp, and students mirror both the beat and the step in unison. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: .
@@ -230,18 +220,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Synchronize foot stamping and body swaying with basic percussive meters..
+NARRATION: You can now: the building the dance of Parai Attam.
 NARRATION: Tamil film director Bala brought the art form into mainstream cinema with his 2016 film Tharai Thappattai.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Navigate spatial transitions and speed variations in ensemble formations. · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Parai Attam · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Navigate spatial transitions and speed variations in ensemble formations..
-NARRATION: Level: Performance Coordination. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Parai Attam.
+NARRATION: Level: advanced. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -264,14 +254,12 @@ NEEDS: tempo, meter
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Stamp the feet rhythmically in place while swaying the torso in synchronization with the drum strikes.
 NARRATION: Step 2: Advance through spatial pathways while sustaining the rhythm in one of the five core meters such as Othayadi or Thullal.
-NARRATION: Drill: Shift between standing, stepping, and seated lap playing without breaking tempo.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Synchronized Stamping and Sway: Continuous alternating foot stamps coordinated with upper-torso swaying while maintaining continuous rhythmic drum strikes.
-NARRATION: Drill: Execute the Thullal rhythm with rapid stepping across circular paths.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -280,7 +268,6 @@ MUSIC: lesson_slow
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Perform call-and-response rhythmic patterns facing an opposing partner line.
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -288,9 +275,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid overheating the drum hide during fire tempering to prevent burning, black spots, or tears, which are considered bad omens.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Performers sit in a sturdy chair with the parai resting comfortably on the lap, practicing the three fundamental hand strokes with the Adi Kucchi and Sundu Kuchi while tapping heels gently on the floor. · For children: Call-and-response echo game: the teacher plays a short rhythm on the drum with a single foot stamp, and students mirror both the beat and the step in unison.
 MUSIC: silence
-OPTIONS: Seated or supported option: Performers sit in a sturdy chair with the parai resting comfortably on the lap, practicing the three fundamental hand strokes with the Adi Kucchi and Sundu Kuchi while tapping heels gently on the floor. · For children: Call-and-response echo game: the teacher plays a short rhythm on the drum with a single foot stamp, and students mirror both the beat and the step in unison. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: .
@@ -300,7 +285,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Navigate spatial transitions and speed variations in ensemble formations..
+NARRATION: You can now: the dancing it fully of Parai Attam.
 NARRATION: Parai Attam descends directly from ancient Tamil percussion and announcement practices dating to the Sangam era, with roots preserved across centuries of oral and performance lineages among Paraiyar communities.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

@@ -92,11 +92,11 @@ NARRATION: Sources: 4 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the upright stance and grounded foot stamping · 13 min
+## Chapter 1 · First steps — the first steps of Montea · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the upright stance and grounded foot stamping.
-NARRATION: Level: Level 1: Foundation. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Montea.
+NARRATION: Level: beginner. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -120,7 +120,6 @@ NEEDS: tempo, meter
 NARRATION: Step 1: Stand facing a partner around the fire with the upper body held straight
 NARRATION: Step 2: Stamp the foot rhythmically to the moderate beat of the frame drum
 NARRATION: Footwork from the sources: Rhythmic foot stamping in cadence with the drum
-NARRATION: Drill: Hold torso erect while stepping in place around a marked circle
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -128,7 +127,6 @@ MUSIC: lesson_slow
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Roll the hips smoothly in time with the percussion
 NARRATION: Step 4: Hold and swish skirts while maintaining distance, ensuring partners do not touch
-NARRATION: Drill: Execute deliberate foot stamps on the primary drum pulse
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 
@@ -136,7 +134,6 @@ MUSIC: lesson_slow
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Maintain clear spatial distance from a partner without touching
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -144,9 +141,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Do not make physical contact with your partner; do not slouch the upper body.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform upright in a sturdy chair, stamping alternate feet on the drum beats while executing gentle upper-body sways and seated skirt manipulations. · For children: Circle around a mock paper campfire, stamping feet to drum calls and freezing whenever the drummer stops heating the imaginary drum.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform upright in a sturdy chair, stamping alternate feet on the drum beats while executing gentle upper-body sways and seated skirt manipulations. · For children: Circle around a mock paper campfire, stamping feet to drum calls and freezing whenever the drummer stops heating the imaginary drum. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: .
@@ -156,18 +151,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the upright stance and grounded foot stamping.
+NARRATION: You can now: the first steps of Montea.
 NARRATION: Originally a nocturnal refuge from slavery, moutya serves as an homage to ancestors and an expression of the aspiration to freedom.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Integrate sensual hip motion and skirt manipulation · 13 min
+## Chapter 2 · Building the dance — the building the dance of Montea · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Integrate sensual hip motion and skirt manipulation.
-NARRATION: Level: Level 2: The Hip Roll and Skirt Sway. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Montea.
+NARRATION: Level: intermediate. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -189,7 +184,6 @@ NEEDS: tempo, meter
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Gradually increase the speed and hip articulation as the drumming accelerates
-NARRATION: Drill: Isolate smooth circular hip rolls over stationary footwork
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -197,7 +191,6 @@ MUSIC: lesson_slow
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Roulant des hanches: Continuous, sensual rolling of the hips while maintaining an upright spine
 NARRATION: Frappant du pied: Rhythmic stamping of the feet in synchronization with the goatskin drum
-NARRATION: Drill: Practice holding and lifting skirts in rhythm with hip movement
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -206,7 +199,6 @@ MUSIC: lesson_slow
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Coordinate continuous hip rolls with alternating foot stamps
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -214,9 +206,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Do not make physical contact with your partner; do not slouch the upper body.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform upright in a sturdy chair, stamping alternate feet on the drum beats while executing gentle upper-body sways and seated skirt manipulations. · For children: Circle around a mock paper campfire, stamping feet to drum calls and freezing whenever the drummer stops heating the imaginary drum.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform upright in a sturdy chair, stamping alternate feet on the drum beats while executing gentle upper-body sways and seated skirt manipulations. · For children: Circle around a mock paper campfire, stamping feet to drum calls and freezing whenever the drummer stops heating the imaginary drum. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: .
@@ -226,18 +216,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Integrate sensual hip motion and skirt manipulation.
+NARRATION: You can now: the building the dance of Montea.
 NARRATION: Secretary General for Culture David André championed the successful 2021 UNESCO intangible cultural heritage inscription.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Sustain fluid non-contact partnering through progressive tempo increases · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Montea · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Sustain fluid non-contact partnering through progressive tempo increases.
-NARRATION: Level: Level 3: The Acceleration. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Montea.
+NARRATION: Level: advanced. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -260,14 +250,12 @@ NEEDS: tempo, meter
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Hold and swish skirts while maintaining distance, ensuring partners do not touch
 NARRATION: Step 2: Gradually increase the speed and hip articulation as the drumming accelerates
-NARRATION: Drill: Follow accelerating drum patterns from moderate to rapid speed
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Mouvement de jupes: Manipulating and swaying the fabric of wide skirts to the percussive tempo
-NARRATION: Drill: Maintain partner focus and suggestive expression across the space
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -276,7 +264,6 @@ MUSIC: lesson_slow
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Execute full sequence with live call-and-response vocal participation
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -284,9 +271,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Do not make physical contact with your partner; do not slouch the upper body.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform upright in a sturdy chair, stamping alternate feet on the drum beats while executing gentle upper-body sways and seated skirt manipulations. · For children: Circle around a mock paper campfire, stamping feet to drum calls and freezing whenever the drummer stops heating the imaginary drum.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform upright in a sturdy chair, stamping alternate feet on the drum beats while executing gentle upper-body sways and seated skirt manipulations. · For children: Circle around a mock paper campfire, stamping feet to drum calls and freezing whenever the drummer stops heating the imaginary drum. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: .
@@ -296,7 +281,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Sustain fluid non-contact partnering through progressive tempo increases.
+NARRATION: You can now: the dancing it fully of Montea.
 NARRATION: Moutya was introduced by enslaved Africans in the early 18th century, undergoing creolization in the Seychelles.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

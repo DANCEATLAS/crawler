@@ -90,11 +90,11 @@ NARRATION: Sources: 9 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the close posture and small advancing 3/4 steps. · 13 min
+## Chapter 1 · First steps — the first steps of Java · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the close posture and small advancing 3/4 steps..
-NARRATION: Level: Beginner. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Java.
+NARRATION: Level: beginner. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -118,7 +118,6 @@ NEEDS: tempo
 NARRATION: Step 1: Small advancing steps in 3/4 time with a swaying pelvic action
 NARRATION: Step 2: Close embrace positioning with hands on partner's buttocks or around the neck
 NARRATION: Footwork from the sources: Small steps used to advance across the floor in 3/4 time, avoiding large sweeping rotations.
-NARRATION: Drill: Establish close partner hold
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -126,7 +125,6 @@ COUNTS: 1-2-3, 2-2-3 (three counts a bar) · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Le déroulé: holding arms in the back to one side and pivoting on a strong musical phrase
-NARRATION: Drill: Practice small forward steps to a 3/4 beat
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-2-3, 2-2-3 (three counts a bar) · repetitions: 3
@@ -135,7 +133,6 @@ COUNTS: 1-2-3, 2-2-3 (three counts a bar) · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Incorporate gentle hip swaying
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -143,9 +140,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid wide, sweeping waltz rotations and incorrect arm positioning prior to 'le déroulé' which causes arms to cross and lock.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Seated upper-body sway and foot-tapping following the 3/4 accordion rhythm. · For children: A partner-matching rhythm game stepping in 3/4 time to accordion music.
 MUSIC: silence
-OPTIONS: Seated or supported option: Seated upper-body sway and foot-tapping following the 3/4 accordion rhythm. · For children: A partner-matching rhythm game stepping in 3/4 time to accordion music. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3, 2-2-3 (three counts a bar).
@@ -155,18 +150,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the close posture and small advancing 3/4 steps..
+NARRATION: You can now: the first steps of Java.
 NARRATION: The java served as a vital social release and expression of working-class identity in urban France.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Execute the marked downbeats and rhythmic phrasing. · 13 min
+## Chapter 2 · Building the dance — the building the dance of Java · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Execute the marked downbeats and rhythmic phrasing..
-NARRATION: Level: Intermediate. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Java.
+NARRATION: Level: intermediate. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -189,7 +184,6 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Small advancing steps in 3/4 time with a swaying pelvic action
 NARRATION: Step 2: Close embrace positioning with hands on partner's buttocks or around the neck
-NARRATION: Drill: Emphasize the first beat of each measure
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -198,7 +192,6 @@ COUNTS: 1-2-3, 2-2-3 (three counts a bar) · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Le déroulé: holding arms in the back to one side and pivoting on a strong musical phrase
 NARRATION: Le déroulé: Couples in closed position holding arms in the back to one side pivot together on a strong musical phrase.
-NARRATION: Drill: Integrate dotted quaver rhythm into footwork
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -215,9 +208,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid wide, sweeping waltz rotations and incorrect arm positioning prior to 'le déroulé' which causes arms to cross and lock.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Seated upper-body sway and foot-tapping following the 3/4 accordion rhythm. · For children: A partner-matching rhythm game stepping in 3/4 time to accordion music.
 MUSIC: silence
-OPTIONS: Seated or supported option: Seated upper-body sway and foot-tapping following the 3/4 accordion rhythm. · For children: A partner-matching rhythm game stepping in 3/4 time to accordion music. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3, 2-2-3 (three counts a bar).
@@ -227,18 +218,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Execute the marked downbeats and rhythmic phrasing..
+NARRATION: You can now: the building the dance of Java.
 NARRATION: Key cultural figures associated with the java include performers and songwriters who popularized it through recordings, such as Mistinguett, Georgius, Fréhel, Édith Piaf, Boris Vian, Léo Ferré, and accordionists like Émile Vacher and Jo Privat.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Perform the signature 'le déroulé' turn safely. · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Java · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Perform the signature 'le déroulé' turn safely..
-NARRATION: Level: Advanced. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Java.
+NARRATION: Level: advanced. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -261,7 +252,6 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Close embrace positioning with hands on partner's buttocks or around the neck
 NARRATION: Step 2: Le déroulé: holding arms in the back to one side and pivoting on a strong musical phrase
-NARRATION: Drill: Set correct arm positioning behind the back
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -269,7 +259,6 @@ COUNTS: 1-2-3, 2-2-3 (three counts a bar) · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Le déroulé: Couples in closed position holding arms in the back to one side pivot together on a strong musical phrase.
-NARRATION: Drill: Pivot on the strong musical phrase without crossing arms
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -286,9 +275,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid wide, sweeping waltz rotations and incorrect arm positioning prior to 'le déroulé' which causes arms to cross and lock.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Seated upper-body sway and foot-tapping following the 3/4 accordion rhythm. · For children: A partner-matching rhythm game stepping in 3/4 time to accordion music.
 MUSIC: silence
-OPTIONS: Seated or supported option: Seated upper-body sway and foot-tapping following the 3/4 accordion rhythm. · For children: A partner-matching rhythm game stepping in 3/4 time to accordion music. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3, 2-2-3 (three counts a bar).
@@ -298,7 +285,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Perform the signature 'le déroulé' turn safely..
+NARRATION: You can now: the dancing it fully of Java.
 NARRATION: The java evolved primarily from the European waltz and the Italian mazurka, serving as a direct precursor or sibling style within the broader bal-musette musical and dance repertoire.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

@@ -89,11 +89,11 @@ NARRATION: Sources: 6 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the Samba bounce and basic stationary whisks · 13 min
+## Chapter 1 · First steps — the first steps of Samba (ballroom dance) · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the Samba bounce and basic stationary whisks.
-NARRATION: Level: Beginner. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Samba (ballroom dance).
+NARRATION: Level: beginner. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -116,7 +116,6 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NARRATION: Step 1: Samba Basic
 NARRATION: Step 2: Samba Whisks
 NARRATION: Footwork from the sources: Uses full weight placement alongside quick partial-weight taps, quarter-beat 'a' counts, and ball-change transfers
-NARRATION: Drill: Knee bending and pelvic forward placement drill
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -125,7 +124,6 @@ COUNTS: 1-2-3 / tum-tum / trás-frente-trás · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Samba Walks
 NARRATION: Step 4: Botafogos
-NARRATION: Drill: Stationary basic step counting '1 a 2'
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-2-3 / tum-tum / trás-frente-trás · repetitions: 3
@@ -134,7 +132,6 @@ COUNTS: 1-2-3 / tum-tum / trás-frente-trás · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Samba Whisks in open partner hold
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -145,9 +142,7 @@ NARRATION: Teachers of this dance warn against: walking backward instead of taki
 NARRATION: Teachers of this dance warn against: doing two consecutive steps with the front leg
 NARRATION: Teachers of this dance warn against: putting weight on the front foot, which makes the step look like salsa
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Seated ankle taps and knee flexion exercising 2/4 syncopated counting without weight transfer · For children: Line-of-dance follow-the-leader train performing Samba Walks around the room
 MUSIC: silence
-OPTIONS: Seated or supported option: Seated ankle taps and knee flexion exercising 2/4 syncopated counting without weight transfer · For children: Line-of-dance follow-the-leader train performing Samba Walks around the room (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3 / tum-tum / trás-frente-trás.
@@ -157,18 +152,18 @@ ON SCREEN: Track: lesson_full at 50 bpm
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the Samba bounce and basic stationary whisks.
+NARRATION: You can now: the first steps of Samba (ballroom dance).
 NARRATION: Serves as one of the five Latin American dances in international dancesport competitions, medal test examinations, and social ballroom programs.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Execute traveling figures along the line of dance · 13 min
+## Chapter 2 · Building the dance — the building the dance of Samba (ballroom dance) · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Execute traveling figures along the line of dance.
-NARRATION: Level: Intermediate. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Samba (ballroom dance).
+NARRATION: Level: intermediate. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -190,7 +185,6 @@ MUSIC: lesson_slow (clicks only until the step lands)
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Samba Basic
 NARRATION: Step 2: Samba Whisks
-NARRATION: Drill: Samba Walks moving counter-clockwise
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -201,7 +195,6 @@ NARRATION: Step 3: Samba Walks
 NARRATION: Step 4: Botafogos
 NARRATION: Samba Bounce: Knee bending and straightening action creating forward pelvic tilt without head elevation
 NARRATION: Botafogos: Traveling syncopated cross-step figure switching between promenade and counter-promenade
-NARRATION: Drill: Botafogo footwork transfers
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -211,7 +204,6 @@ COUNTS: 1-2-3 / tum-tum / trás-frente-trás · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Volta spot turns
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -222,9 +214,7 @@ NARRATION: Teachers of this dance warn against: walking backward instead of taki
 NARRATION: Teachers of this dance warn against: doing two consecutive steps with the front leg
 NARRATION: Teachers of this dance warn against: putting weight on the front foot, which makes the step look like salsa
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Seated ankle taps and knee flexion exercising 2/4 syncopated counting without weight transfer · For children: Line-of-dance follow-the-leader train performing Samba Walks around the room
 MUSIC: silence
-OPTIONS: Seated or supported option: Seated ankle taps and knee flexion exercising 2/4 syncopated counting without weight transfer · For children: Line-of-dance follow-the-leader train performing Samba Walks around the room (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3 / tum-tum / trás-frente-trás.
@@ -234,18 +224,18 @@ ON SCREEN: Track: lesson_full at 50 bpm
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Execute traveling figures along the line of dance.
+NARRATION: You can now: the building the dance of Samba (ballroom dance).
 NARRATION: Walter Laird and Guy Howard (via published syllabi like WDC/Burns Latin Tek) codified standard technique for international Latin competitions.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Perform complex syllabus locks and fast syncopation · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Samba (ballroom dance) · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Perform complex syllabus locks and fast syncopation.
-NARRATION: Level: Advanced. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Samba (ballroom dance).
+NARRATION: Level: advanced. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -267,7 +257,6 @@ MUSIC: lesson_slow (clicks only until the step lands)
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Samba Walks
 NARRATION: Step 2: Botafogos
-NARRATION: Drill: Batucada hip action drill
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -275,7 +264,6 @@ COUNTS: 1-2-3 / tum-tum / trás-frente-trás · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Voltas: Continuous circular syncopated steps crossing one foot over the other
-NARRATION: Drill: Cruzado Locks with rapid foot placement
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -285,7 +273,6 @@ COUNTS: 1-2-3 / tum-tum / trás-frente-trás · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Continuous Drop Voltas in turn
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -296,9 +283,7 @@ NARRATION: Teachers of this dance warn against: walking backward instead of taki
 NARRATION: Teachers of this dance warn against: doing two consecutive steps with the front leg
 NARRATION: Teachers of this dance warn against: putting weight on the front foot, which makes the step look like salsa
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Seated ankle taps and knee flexion exercising 2/4 syncopated counting without weight transfer · For children: Line-of-dance follow-the-leader train performing Samba Walks around the room
 MUSIC: silence
-OPTIONS: Seated or supported option: Seated ankle taps and knee flexion exercising 2/4 syncopated counting without weight transfer · For children: Line-of-dance follow-the-leader train performing Samba Walks around the room (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3 / tum-tum / trás-frente-trás.
@@ -308,7 +293,7 @@ ON SCREEN: Track: lesson_full at 50 bpm
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Perform complex syllabus locks and fast syncopation.
+NARRATION: You can now: the dancing it fully of Samba (ballroom dance).
 NARRATION: Descended from 19th-century Afro-Brazilian roots and early 20th-century maxixe; standardized in Europe into international Latin dancesport syllabus.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

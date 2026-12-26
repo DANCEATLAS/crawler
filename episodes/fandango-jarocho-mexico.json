@@ -2,10 +2,10 @@
  "slug": "fandango-jarocho-mexico",
  "name": "Fandango Jarocho",
  "pack_version": "e2",
- "built_at": "2026-12-26T03:48:17Z",
+ "built_at": "2026-12-26T07:57:19Z",
  "researched_at": "2026-12-16T05:28:30Z",
  "qc_score": 9.65,
- "status": "complete",
+ "status": "draft",
  "release_status": "not_validated",
  "sacred": false,
  "chapters_note": null,
@@ -127,7 +127,7 @@
      "The 'conjunto jarocho' ensemble features the jarana jarocha (harmonic guitar), requinto jarocho (plucked with a cow-horn pick), and the arpa jarocha (diatonic harp).",
      "Percussion includes the tarima (wooden platform), quijada (donkey jawbone), pandero (octagonal tambourine), and sometimes the marimbol (plucked key box) or cajón.",
      "Listen for the jarana jarocha, requinto jarocho, arpa jarocha, tarima.",
-     "The pulse is 6/8 and 3/4 at about 120 beats a minute.",
+     "The pulse is 6/8 and 3/4.",
      "A bright, driving acoustic sound dominated by the rhythmic strumming of jaranas and the sharp, percussive stamps of feet on wood. The harp provides melodic flourishes while the quijada adds a rattling texture."
     ],
     "on_screen": [
@@ -135,7 +135,10 @@
      "Listen later: La Bamba — Los Cojolites; El Siquisirí — Mono Blanco; Sembrando flores — Los Cojolites (2012)",
      "Waveform or rhythm-pattern graphic: 1/8 - 1/4 - 1/4 - 1/8 (café con pan)"
     ],
-    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original"
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "tempo"
+    ]
    },
    {
     "code": "costume",
@@ -217,16 +220,16 @@
   {
    "chapter": 1,
    "title": "First steps",
-   "goal": "Master the basic 'café con pan' rhythm",
-   "level": "The Pulse",
+   "goal": "the first steps of Fandango Jarocho",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 1 — First steps. Today: Master the basic 'café con pan' rhythm.",
-      "Level: The Pulse. Difficulty of the dance overall: intermediate."
+      "Chapter 1 — First steps. Today: the first steps of Fandango Jarocho.",
+      "Level: beginner. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -258,9 +261,12 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 84 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
@@ -269,8 +275,7 @@
      "narration": [
       "Step 1: Step onto the tarima to establish the percussive base",
       "Step 2: Execute the 'café con pan' rhythm with the heels and soles",
-      "Footwork from the sources: Percussive zapateado using heels and soles to create rhythmic patterns like 'café con pan'.",
-      "Drill: Clapping the 6/8 pattern"
+      "Footwork from the sources: Percussive zapateado using heels and soles to create rhythmic patterns like 'café con pan'."
      ],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 7",
@@ -286,8 +291,7 @@
      "duration_s": 150,
      "narration": [
       "Step 3: Perform 'mudanzas' (softer traveling steps) during the vocal pregón",
-      "Step 4: Execute 'redobles' (loud percussive stamps) during instrumental figures",
-      "Drill: Walking the rhythm on the floor"
+      "Step 4: Execute 'redobles' (loud percussive stamps) during instrumental figures"
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo"
@@ -303,8 +307,7 @@
      "narration": [
       "Step A, then Step B, without stopping. Slow first.",
       "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: Adding the heel strike on the final beat"
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
      ],
      "on_screen": [
       "Split screen: front view / back view",
@@ -321,14 +324,10 @@
       "Teachers of this dance warn against: not making the tacón and punta sounds clearly"
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Perform the 'café con pan' rhythm using palms on thighs or feet while seated. · For children: The 'Iguana' game: dancers mimic the animal's movements on the floor during the chorus."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Perform the 'café con pan' rhythm using palms on thighs or feet while seated.",
-      "For children: The 'Iguana' game: dancers mimic the animal's movements on the floor during the chorus."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -341,7 +340,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 120 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -350,7 +349,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Master the basic 'café con pan' rhythm.",
+      "You can now: the first steps of Fandango Jarocho.",
       "The fandango is a participatory celebration used for religious festivals, such as the Virgin of Candlemas in Tlacotalpan, as well as secular social gatherings.",
       "Next: Chapter 2."
      ],
@@ -365,16 +364,16 @@
   {
    "chapter": 2,
    "title": "Building the dance",
-   "goal": "Distinguish between mudanzas and redobles",
-   "level": "The Dialogue",
+   "goal": "the building the dance of Fandango Jarocho",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 2 — Building the dance. Today: Distinguish between mudanzas and redobles.",
-      "Level: The Dialogue. Difficulty of the dance overall: intermediate."
+      "Chapter 2 — Building the dance. Today: the building the dance of Fandango Jarocho.",
+      "Level: intermediate. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -406,17 +405,19 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 84 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
      "narration": [
-      "Step 1: Maintain a dialogue with the jarana player's strumming",
-      "Drill: Soft stepping during a vocal track"
+      "Step 1: Maintain a dialogue with the jarana player's strumming"
      ],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 7",
@@ -432,8 +433,7 @@
      "duration_s": 150,
      "narration": [
       "Redobles: Rapid, loud percussive stamps performed during instrumental breaks.",
-      "Mudanzas: Lighter, traveling steps used while the singer is performing verses.",
-      "Drill: Switching to stamps when the harp solos"
+      "Mudanzas: Lighter, traveling steps used while the singer is performing verses."
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo",
@@ -450,8 +450,7 @@
      "narration": [
       "Step A, then Step B, without stopping. Slow first.",
       "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: Maintaining posture while increasing speed"
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
      ],
      "on_screen": [
       "Split screen: front view / back view",
@@ -468,14 +467,10 @@
       "Teachers of this dance warn against: not making the tacón and punta sounds clearly"
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Perform the 'café con pan' rhythm using palms on thighs or feet while seated. · For children: The 'Iguana' game: dancers mimic the animal's movements on the floor during the chorus."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Perform the 'café con pan' rhythm using palms on thighs or feet while seated.",
-      "For children: The 'Iguana' game: dancers mimic the animal's movements on the floor during the chorus."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -488,7 +483,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 120 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -497,7 +492,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Distinguish between mudanzas and redobles.",
+      "You can now: the building the dance of Fandango Jarocho.",
       "Key figures include harpist Fermin Herrera, who spread the tradition in the US, and groups like Mono Blanco, Los Cojolites (Grammy nominees), and Son de Madera.",
       "Next: Chapter 3."
      ],
@@ -553,9 +548,12 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 84 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
@@ -613,14 +611,10 @@
       "Teachers of this dance warn against: not making the tacón and punta sounds clearly"
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Perform the 'café con pan' rhythm using palms on thighs or feet while seated. · For children: The 'Iguana' game: dancers mimic the animal's movements on the floor during the chorus."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Perform the 'café con pan' rhythm using palms on thighs or feet while seated.",
-      "For children: The 'Iguana' game: dancers mimic the animal's movements on the floor during the chorus."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -633,7 +627,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 120 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -659,7 +653,7 @@
   "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
   "rights_status": "not_assessed",
   "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
-  "tempo_bpm": 120,
+  "tempo_bpm": null,
   "meter": "6/8 and 3/4",
   "rhythm_pattern": "1/8 - 1/4 - 1/4 - 1/8 (café con pan)",
   "instruments": [
@@ -684,7 +678,7 @@
    "El Siquisirí — Mono Blanco",
    "Sembrando flores — Los Cojolites (2012)"
   ],
-  "prompt": "Original instrumental composition in the musical world of Fandango Jarocho (Mexico). Meter 6/8 and 3/4. Tempo about 120 bpm. Rhythm pattern: 1/8 - 1/4 - 1/4 - 1/8 (café con pan). Instruments: jarana jarocha, requinto jarocho, arpa jarocha, tarima, quijada, marimbol. Vocal style: High-pitched falsetto and call-and-response pregones. Form: Alternation of instrumental figures and vocal pregones. Mood: festive, rhythmic, communal, improvised. It should sound like this: A bright, driving acoustic sound dominated by the rhythmic strumming of jaranas and the sharp, percussive stamps of feet on wood. The harp provides melodic flourishes while the quijada adds a rattling texture. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "prompt": "Original instrumental composition in the musical world of Fandango Jarocho (Mexico). Meter 6/8 and 3/4. Rhythm pattern: 1/8 - 1/4 - 1/4 - 1/8 (café con pan). Instruments: jarana jarocha, requinto jarocho, arpa jarocha, tarima, quijada, marimbol. Vocal style: High-pitched falsetto and call-and-response pregones. Form: Alternation of instrumental figures and vocal pregones. Mood: festive, rhythmic, communal, improvised. It should sound like this: A bright, driving acoustic sound dominated by the rhythmic strumming of jaranas and the sharp, percussive stamps of feet on wood. The harp provides melodic flourishes while the quijada adds a rattling texture. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
   "tracks": [
    {
     "id": "theme",
@@ -700,13 +694,13 @@
     "id": "lesson_slow",
     "use": "chapters: step practice",
     "length_s": 240,
-    "tempo_bpm": 84
+    "tempo_bpm": null
    },
    {
     "id": "lesson_full",
     "use": "chapters: dance it to the music",
     "length_s": 240,
-    "tempo_bpm": 120
+    "tempo_bpm": null
    }
   ],
   "rules": [
@@ -859,7 +853,9 @@
    }
   ]
  },
- "gaps": [],
+ "gaps": [
+  "tempo (bpm)"
+ ],
  "sources": [
   "https://en.wikipedia.org/wiki/Son_jarocho",
   "https://www.wikidata.org/wiki/Q1797650",
@@ -871,6 +867,6 @@
  "claims_verified": 5,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "4cc3a04f0d3b74b0c5d8d456e35d01517931f3bcc83cd12a3949c8f90ec92b44",
+ "input_fingerprint": "f069cd0138810a337bce5f94ea6436858227ba3566b8e708365c32214513a0b6",
  "hero_checked": "pass"
 }

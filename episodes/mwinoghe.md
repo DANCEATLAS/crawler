@@ -84,11 +84,11 @@ NARRATION: Sources: 4 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Establish two-row formation and basic stance · 13 min
+## Chapter 1 · First steps — the first steps of Mwinoghe · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Establish two-row formation and basic stance.
-NARRATION: Level: Beginner. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Mwinoghe.
+NARRATION: Level: beginner. Difficulty of the dance overall: beginner.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -109,14 +109,12 @@ NEEDS: tempo, meter
 NARRATION: Step 1: Line up in two parallel rows with men on one side and women on the other
 NARRATION: Step 2: Execute twisting body movements
 NARRATION: Footwork from the sources: elaborate foot movements
-NARRATION: Drill: Line up in alternating gender rows
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Perform elaborate foot movements synchronized with the three drums and whistle
-NARRATION: Drill: Practice posture facing across the row
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 
@@ -130,9 +128,7 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 ON SCREEN: Correction withheld until evidence is available
-ON SCREEN: Options card: Seated or supported option: Perform torso twists and upper body alignment while seated in a stable chair. · For children: A call-and-response rhythm game following whistle and drum cues in two lines.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform torso twists and upper body alignment while seated in a stable chair. · For children: A call-and-response rhythm game following whistle and drum cues in two lines. (options are derived teaching suggestions, not facts from the sources)
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
@@ -143,18 +139,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Establish two-row formation and basic stance.
+NARRATION: You can now: the first steps of Mwinoghe.
 NARRATION: The dance expresses joy and happiness, serving a unifying function among different communities and celebrating diverse regional cultures.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Integrate torso twists with footwork · 13 min
+## Chapter 2 · Building the dance — the building the dance of Mwinoghe · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Integrate torso twists with footwork.
-NARRATION: Level: Intermediate. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Mwinoghe.
+NARRATION: Level: intermediate. Difficulty of the dance overall: beginner.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -174,14 +170,12 @@ NEEDS: tempo, meter
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Line up in two parallel rows with men on one side and women on the other
 NARRATION: Step 2: Execute twisting body movements
-NARRATION: Drill: Execute upper body twists
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Perform elaborate foot movements synchronized with the three drums and whistle
-NARRATION: Drill: Combine twisting with elaborate foot movements
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 
@@ -195,9 +189,7 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 ON SCREEN: Correction withheld until evidence is available
-ON SCREEN: Options card: Seated or supported option: Perform torso twists and upper body alignment while seated in a stable chair. · For children: A call-and-response rhythm game following whistle and drum cues in two lines.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform torso twists and upper body alignment while seated in a stable chair. · For children: A call-and-response rhythm game following whistle and drum cues in two lines. (options are derived teaching suggestions, not facts from the sources)
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
@@ -208,17 +200,17 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Integrate torso twists with footwork.
+NARRATION: You can now: the building the dance of Mwinoghe.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Sync movement with drum and whistle cues · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Mwinoghe · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Sync movement with drum and whistle cues.
-NARRATION: Level: Advanced. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Mwinoghe.
+NARRATION: Level: advanced. Difficulty of the dance overall: beginner.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -238,13 +230,11 @@ NEEDS: tempo, meter
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Execute twisting body movements
 NARRATION: Step 2: Perform elaborate foot movements synchronized with the three drums and whistle
-NARRATION: Drill: React to group leader commands
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 
 ### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Drill: Maintain rhythm solely to drums and whistle without vocal counts
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 NEEDS: signature moves
@@ -259,9 +249,7 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 ON SCREEN: Correction withheld until evidence is available
-ON SCREEN: Options card: Seated or supported option: Perform torso twists and upper body alignment while seated in a stable chair. · For children: A call-and-response rhythm game following whistle and drum cues in two lines.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform torso twists and upper body alignment while seated in a stable chair. · For children: A call-and-response rhythm game following whistle and drum cues in two lines. (options are derived teaching suggestions, not facts from the sources)
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
@@ -272,7 +260,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Sync movement with drum and whistle cues.
+NARRATION: You can now: the dancing it fully of Mwinoghe.
 NARRATION: Derived from the Indingala ceremonial dance of the Karonga district.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

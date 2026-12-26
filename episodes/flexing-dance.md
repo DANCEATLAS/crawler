@@ -92,11 +92,11 @@ NARRATION: Sources: 2 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the Groove · 13 min
+## Chapter 1 · First steps — the first steps of Flexing (dance) · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the Groove.
-NARRATION: Level: Beginner. Difficulty of the dance overall: advanced.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Flexing (dance).
+NARRATION: Level: beginner. Difficulty of the dance overall: advanced.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -120,7 +120,6 @@ NEEDS: tempo, meter
 NARRATION: Step 1: Grooving: Establish a rhythmic bounce based on Jamaican dancehall foundations.
 NARRATION: Step 2: Gliding: Practice foot placement and weight shifting to create a sliding illusion.
 NARRATION: Footwork from the sources: Gliding and sliding techniques used to create illusions of air walking.
-NARRATION: Drill: Basic dancehall-style rhythmic bounce.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -128,7 +127,6 @@ MUSIC: lesson_slow
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Connecting: Create geometric shapes with the arms and hands, similar to tutting.
 NARRATION: Step 4: Pausing: Move in a staccato fashion, stopping abruptly to mimic a frame-by-frame effect.
-NARRATION: Drill: Simple side-to-side glides.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 
@@ -136,7 +134,6 @@ MUSIC: lesson_slow
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Introduction to basic arm 'connections'.
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -144,9 +141,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid attempting Bone-breaking without proper flexibility training to prevent joint injury.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Focus on 'Connecting' arm movements and 'Hat Tricks' while seated. · For children: A 'freeze dance' style game using the 'Pauzn' technique.
 MUSIC: silence
-OPTIONS: Seated or supported option: Focus on 'Connecting' arm movements and 'Hat Tricks' while seated. · For children: A 'freeze dance' style game using the 'Pauzn' technique. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: .
@@ -156,18 +151,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the Groove.
+NARRATION: You can now: the first steps of Flexing (dance).
 NARRATION: Originally a form of local expression and competition on Brooklyn cable TV, Flexing has become a medium for storytelling and showmanship.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Illusion and Staccato · 13 min
+## Chapter 2 · Building the dance — the building the dance of Flexing (dance) · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Illusion and Staccato.
-NARRATION: Level: Intermediate. Difficulty of the dance overall: advanced.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Flexing (dance).
+NARRATION: Level: intermediate. Difficulty of the dance overall: advanced.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -189,7 +184,6 @@ NEEDS: tempo, meter
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Bone-breaking: Gently explore rhythmic contortion movements (requires extreme flexibility).
-NARRATION: Drill: Practicing the 'Pauzn' frame-by-frame effect.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -197,7 +191,6 @@ MUSIC: lesson_slow
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Bone-breaking: Rhythmic contortionist movement of the limbs.
 NARRATION: Pauzn: Discrete movement similar to a movie watched frame by frame.
-NARRATION: Drill: Advanced hat manipulation tricks.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -206,7 +199,6 @@ MUSIC: lesson_slow
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Transitioning from standing to 'Get Lo' floor work.
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -214,9 +206,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid attempting Bone-breaking without proper flexibility training to prevent joint injury.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Focus on 'Connecting' arm movements and 'Hat Tricks' while seated. · For children: A 'freeze dance' style game using the 'Pauzn' technique.
 MUSIC: silence
-OPTIONS: Seated or supported option: Focus on 'Connecting' arm movements and 'Hat Tricks' while seated. · For children: A 'freeze dance' style game using the 'Pauzn' technique. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: .
@@ -226,18 +216,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Illusion and Staccato.
+NARRATION: You can now: the building the dance of Flexing (dance).
 NARRATION: Significant figures include Rocky and Sandra Cummings, who founded the 'Flex N Brooklyn' show.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — The Art of Bone-breaking · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Flexing (dance) · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: The Art of Bone-breaking.
-NARRATION: Level: Advanced. Difficulty of the dance overall: advanced.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Flexing (dance).
+NARRATION: Level: advanced. Difficulty of the dance overall: advanced.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -260,14 +250,12 @@ NEEDS: tempo, meter
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Pausing: Move in a staccato fashion, stopping abruptly to mimic a frame-by-frame effect.
 NARRATION: Step 2: Bone-breaking: Gently explore rhythmic contortion movements (requires extreme flexibility).
-NARRATION: Drill: Safe rhythmic contortion techniques.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: GlidN: Illusion of air walking, sliding, and floating.
-NARRATION: Drill: Combining all eight styles into a freestyle set.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -276,7 +264,6 @@ MUSIC: lesson_slow
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Complex 'Connecting' sequences.
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -284,9 +271,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid attempting Bone-breaking without proper flexibility training to prevent joint injury.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Focus on 'Connecting' arm movements and 'Hat Tricks' while seated. · For children: A 'freeze dance' style game using the 'Pauzn' technique.
 MUSIC: silence
-OPTIONS: Seated or supported option: Focus on 'Connecting' arm movements and 'Hat Tricks' while seated. · For children: A 'freeze dance' style game using the 'Pauzn' technique. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: .
@@ -296,7 +281,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: The Art of Bone-breaking.
+NARRATION: You can now: the dancing it fully of Flexing (dance).
 NARRATION: Flexing is a subclass of street dance.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

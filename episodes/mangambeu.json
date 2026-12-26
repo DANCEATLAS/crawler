@@ -2,7 +2,7 @@
  "slug": "mangambeu",
  "name": "mangambeu",
  "pack_version": "e2",
- "built_at": "2026-12-26T03:48:18Z",
+ "built_at": "2026-12-26T07:57:20Z",
  "researched_at": "2026-11-25T19:44:40Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -125,7 +125,7 @@
      "The music is modal, usually oscillating between two chords.",
      "It features a rhythmic superposition where the bass plays in 4/4 while xylophones and percussions play in 3/4 or 6/8.",
      "Listen for the Xylophone (Mendzan), Sanza Mambala, Drums (Tam-tam), Electric Guitar.",
-     "The pulse is Polymetric (4/4 and 6/8) at about 110 beats a minute.",
+     "The pulse is Polymetric (4/4 and 6/8).",
      "A dense, interlocking sound where a steady 4/4 pulse is challenged by rapid, triple-meter xylophone patterns and percussive accents."
     ],
     "on_screen": [
@@ -133,7 +133,10 @@
      "Listen later: Mythologie du Mangambeu — Pierre Didy Tchakounté; Mangambeu sophistiqué — Pierre Didy Tchakounté",
      "Waveform or rhythm-pattern graphic: Bass in 4/4; Xylophones/Percussion in 3/4 or 6/8"
     ],
-    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original"
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "tempo"
+    ]
    },
    {
     "code": "costume",
@@ -217,16 +220,16 @@
   {
    "chapter": 1,
    "title": "First steps",
-   "goal": "Master the forward-leaning posture",
-   "level": "The Foundation",
+   "goal": "the first steps of mangambeu",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 1 — First steps. Today: Master the forward-leaning posture.",
-      "Level: The Foundation. Difficulty of the dance overall: intermediate."
+      "Chapter 1 — First steps. Today: the first steps of mangambeu.",
+      "Level: beginner. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -257,9 +260,12 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 77 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
@@ -268,8 +274,7 @@
      "narration": [
       "Step 1: Adopt a forward-leaning torso posture",
       "Step 2: Execute small, rhythmic steps in place or moving slowly",
-      "Footwork from the sources: Small, rhythmic steps (petits pas)",
-      "Drill: Practice the forward tilt without losing balance"
+      "Footwork from the sources: Small, rhythmic steps (petits pas)"
      ],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); three repetitions",
@@ -285,8 +290,7 @@
      "duration_s": 150,
      "narration": [
       "Step 3: Initiate a rhythmic swaying of the hips (déhanchement)",
-      "Step 4: Coordinate hip movements with the 6/8 pulse of the xylophones",
-      "Drill: Step in 4/4 time while maintaining the tilt"
+      "Step 4: Coordinate hip movements with the 6/8 pulse of the xylophones"
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo"
@@ -318,14 +322,10 @@
       "Avoid upright, stiff posture; the dance requires a forward lean and fluid hips"
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Perform the hip swaying and torso leaning while seated; use feet to tap the 4/4 pulse. · For children: A 'follow the leader' game where children must mimic the 'Mangambeu' dancer's hip sways."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Perform the hip swaying and torso leaning while seated; use feet to tap the 4/4 pulse.",
-      "For children: A 'follow the leader' game where children must mimic the 'Mangambeu' dancer's hip sways."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -338,7 +338,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 110 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -347,7 +347,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Master the forward-leaning posture.",
+      "You can now: the first steps of mangambeu.",
       "Originally born at a funeral, it is now used for births, weddings, and celebrations.",
       "Next: Chapter 2."
      ],
@@ -362,16 +362,16 @@
   {
    "chapter": 2,
    "title": "Building the dance",
-   "goal": "Isolate the hip movement",
-   "level": "The Pulse",
+   "goal": "the building the dance of mangambeu",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 2 — Building the dance. Today: Isolate the hip movement.",
-      "Level: The Pulse. Difficulty of the dance overall: intermediate."
+      "Chapter 2 — Building the dance. Today: the building the dance of mangambeu.",
+      "Level: intermediate. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -402,9 +402,12 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 77 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
@@ -412,8 +415,7 @@
      "duration_s": 150,
      "narration": [
       "Step 1: Adopt a forward-leaning torso posture",
-      "Step 2: Execute small, rhythmic steps in place or moving slowly",
-      "Drill: Slow hip sways to a 6/8 count"
+      "Step 2: Execute small, rhythmic steps in place or moving slowly"
      ],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); three repetitions",
@@ -430,8 +432,7 @@
      "narration": [
       "Step 3: Initiate a rhythmic swaying of the hips (déhanchement)",
       "Step 4: Coordinate hip movements with the 6/8 pulse of the xylophones",
-      "Déhanchement: Rhythmic swaying of the hips synchronized with the percussion",
-      "Drill: Combining small steps with hip movement"
+      "Déhanchement: Rhythmic swaying of the hips synchronized with the percussion"
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo",
@@ -464,14 +465,10 @@
       "Avoid upright, stiff posture; the dance requires a forward lean and fluid hips"
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Perform the hip swaying and torso leaning while seated; use feet to tap the 4/4 pulse. · For children: A 'follow the leader' game where children must mimic the 'Mangambeu' dancer's hip sways."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Perform the hip swaying and torso leaning while seated; use feet to tap the 4/4 pulse.",
-      "For children: A 'follow the leader' game where children must mimic the 'Mangambeu' dancer's hip sways."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -484,7 +481,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 110 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -493,7 +490,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Isolate the hip movement.",
+      "You can now: the building the dance of mangambeu.",
       "Pierre Didy Tchakounté is the 'King of Mangambeu' for modernizing the sound.",
       "Next: Chapter 3."
      ],
@@ -508,16 +505,16 @@
   {
    "chapter": 3,
    "title": "Dancing it fully",
-   "goal": "Coordinate feet and hips to polyrhythms",
-   "level": "The Syncopation",
+   "goal": "the dancing it fully of mangambeu",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 3 — Dancing it fully. Today: Coordinate feet and hips to polyrhythms.",
-      "Level: The Syncopation. Difficulty of the dance overall: intermediate."
+      "Chapter 3 — Dancing it fully. Today: the dancing it fully of mangambeu.",
+      "Level: advanced. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -548,9 +545,12 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 77 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
@@ -558,8 +558,7 @@
      "duration_s": 150,
      "narration": [
       "Step 1: Initiate a rhythmic swaying of the hips (déhanchement)",
-      "Step 2: Coordinate hip movements with the 6/8 pulse of the xylophones",
-      "Drill: Marching in 4 while swaying in 6"
+      "Step 2: Coordinate hip movements with the 6/8 pulse of the xylophones"
      ],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); three repetitions",
@@ -574,8 +573,7 @@
      "title": "Step B — the next layer",
      "duration_s": 150,
      "narration": [
-      "Déhanchement: Rhythmic swaying of the hips synchronized with the percussion",
-      "Drill: Increasing tempo to match the 'explosive' feel"
+      "Déhanchement: Rhythmic swaying of the hips synchronized with the percussion"
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo",
@@ -608,14 +606,10 @@
       "Avoid upright, stiff posture; the dance requires a forward lean and fluid hips"
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Perform the hip swaying and torso leaning while seated; use feet to tap the 4/4 pulse. · For children: A 'follow the leader' game where children must mimic the 'Mangambeu' dancer's hip sways."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Perform the hip swaying and torso leaning while seated; use feet to tap the 4/4 pulse.",
-      "For children: A 'follow the leader' game where children must mimic the 'Mangambeu' dancer's hip sways."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -628,7 +622,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 110 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -637,7 +631,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Coordinate feet and hips to polyrhythms.",
+      "You can now: the dancing it fully of mangambeu.",
       "Derived from the Netchaa rhythm.",
       "You know the dance. Go and dance it with people."
      ],
@@ -654,7 +648,7 @@
   "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
   "rights_status": "not_assessed",
   "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
-  "tempo_bpm": 110,
+  "tempo_bpm": null,
   "meter": "Polymetric (4/4 and 6/8)",
   "rhythm_pattern": "Bass in 4/4; Xylophones/Percussion in 3/4 or 6/8",
   "instruments": [
@@ -677,7 +671,7 @@
    "Mythologie du Mangambeu — Pierre Didy Tchakounté",
    "Mangambeu sophistiqué — Pierre Didy Tchakounté"
   ],
-  "prompt": "Original instrumental composition in the musical world of mangambeu (Cameroon). Meter Polymetric (4/4 and 6/8). Tempo about 110 bpm. Rhythm pattern: Bass in 4/4; Xylophones/Percussion in 3/4 or 6/8. Instruments: Xylophone (Mendzan), Sanza Mambala, Drums (Tam-tam), Electric Guitar, Bass Guitar. Vocal style: Praise-singing and call-and-response. Form: Modal, oscillating between two chords with rhythmic improvisation. Mood: explosive, festive, rhythmic, driving. It should sound like this: A dense, interlocking sound where a steady 4/4 pulse is challenged by rapid, triple-meter xylophone patterns and percussive accents. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "prompt": "Original instrumental composition in the musical world of mangambeu (Cameroon). Meter Polymetric (4/4 and 6/8). Rhythm pattern: Bass in 4/4; Xylophones/Percussion in 3/4 or 6/8. Instruments: Xylophone (Mendzan), Sanza Mambala, Drums (Tam-tam), Electric Guitar, Bass Guitar. Vocal style: Praise-singing and call-and-response. Form: Modal, oscillating between two chords with rhythmic improvisation. Mood: explosive, festive, rhythmic, driving. It should sound like this: A dense, interlocking sound where a steady 4/4 pulse is challenged by rapid, triple-meter xylophone patterns and percussive accents. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
   "tracks": [
    {
     "id": "theme",
@@ -693,13 +687,13 @@
     "id": "lesson_slow",
     "use": "chapters: step practice",
     "length_s": 240,
-    "tempo_bpm": 77
+    "tempo_bpm": null
    },
    {
     "id": "lesson_full",
     "use": "chapters: dance it to the music",
     "length_s": 240,
-    "tempo_bpm": 110
+    "tempo_bpm": null
    }
   ],
   "rules": [
@@ -758,6 +752,7 @@
   "steps_as_taught": []
  },
  "gaps": [
+  "tempo (bpm)",
   "a verified recording to listen to",
   "licensed images (3 needed)",
   "licensed reference footage"
@@ -769,6 +764,6 @@
  "claims_verified": 7,
  "claims": 7,
  "polished": false,
- "input_fingerprint": "a463cc2c4e0aa71446199e8e3cf7f87d5bbaefa889a7f05b419b7b8107fe9245",
+ "input_fingerprint": "9cc8771cb779788c5f944a962fc062483677dd3479ca78a4825bffe56cf67401",
  "hero_checked": "pass"
 }

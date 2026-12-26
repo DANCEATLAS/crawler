@@ -2,7 +2,7 @@
  "slug": "panthi",
  "name": "Panthi",
  "pack_version": "e2",
- "built_at": "2026-12-26T03:48:18Z",
+ "built_at": "2026-12-26T07:57:20Z",
  "researched_at": "2026-12-10T00:42:12Z",
  "qc_score": 9.25,
  "status": "draft",
@@ -120,7 +120,7 @@
     "duration_s": 70,
     "narration": [
      "Listen for the mandar, dholak, jhanjh.",
-     "The pulse is 4/4 at about 90 beats a minute.",
+     "The pulse is 4/4.",
      "A driving rhythmic landscape dominated by traditional percussion and brass cymbals, accompanied by unison devotional singing that continuously accelerates in speed."
     ],
     "on_screen": [
@@ -130,7 +130,8 @@
     ],
     "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
     "needs": [
-     "music_and_instruments"
+     "music_and_instruments",
+     "tempo"
     ]
    },
    {
@@ -210,16 +211,16 @@
   {
    "chapter": 1,
    "title": "First steps",
-   "goal": "Master basic circular stepping and cymbal-clap rhythm",
-   "level": "Beginner",
+   "goal": "the first steps of Panthi",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 1 — First steps. Today: Master basic circular stepping and cymbal-clap rhythm.",
-      "Level: Beginner. Difficulty of the dance overall: advanced."
+      "Chapter 1 — First steps. Today: the first steps of Panthi.",
+      "Level: beginner. Difficulty of the dance overall: advanced."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -251,9 +252,12 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 62 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
@@ -262,8 +266,7 @@
      "narration": [
       "Step 1: Circular stepping pattern synchronized with percussion",
       "Step 2: Dynamic torso bends with arm extensions",
-      "Footwork from the sources: Rhythmic stepping shifting into fast leaps and high-knee lifts",
-      "Drill: 4-count basic circle step"
+      "Footwork from the sources: Rhythmic stepping shifting into fast leaps and high-knee lifts"
      ],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); three repetitions",
@@ -279,8 +282,7 @@
      "duration_s": 150,
      "narration": [
       "Step 3: Rapid spin and leap into tight circular alignment",
-      "Step 4: Human pyramid base assembly and climbing technique",
-      "Drill: Torso dip in unison with drum beat"
+      "Step 4: Human pyramid base assembly and climbing technique"
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo"
@@ -312,14 +314,10 @@
       "Uncoordinated pyramid climbing without proper base support."
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Seated rhythmic arm movements and chest taps mimicking drum beats. · For children: Follow-the-leader circular movement game accelerating to a gentle freeze pose."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Seated rhythmic arm movements and chest taps mimicking drum beats.",
-      "For children: Follow-the-leader circular movement game accelerating to a gentle freeze pose."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -332,7 +330,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 90 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -341,7 +339,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Master basic circular stepping and cymbal-clap rhythm.",
+      "You can now: the first steps of Panthi.",
       "Next: Chapter 2."
      ],
      "on_screen": [
@@ -355,16 +353,16 @@
   {
    "chapter": 2,
    "title": "Building the dance",
-   "goal": "Execute rapid spin transitions and high-knee leaps",
-   "level": "Intermediate",
+   "goal": "the building the dance of Panthi",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 2 — Building the dance. Today: Execute rapid spin transitions and high-knee leaps.",
-      "Level: Intermediate. Difficulty of the dance overall: advanced."
+      "Chapter 2 — Building the dance. Today: the building the dance of Panthi.",
+      "Level: intermediate. Difficulty of the dance overall: advanced."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -396,9 +394,12 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 62 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
@@ -406,8 +407,7 @@
      "duration_s": 150,
      "narration": [
       "Step 1: Circular stepping pattern synchronized with percussion",
-      "Step 2: Dynamic torso bends with arm extensions",
-      "Drill: Spin-to-leap rhythm drill"
+      "Step 2: Dynamic torso bends with arm extensions"
      ],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); three repetitions",
@@ -425,8 +425,7 @@
       "Step 3: Rapid spin and leap into tight circular alignment",
       "Step 4: Human pyramid base assembly and climbing technique",
       "Jaitkhamb Circle: Group circular movement surrounding the central pole while singing.",
-      "Human Pyramid: Multi-tiered structural balance formed by dancers locking shoulders and climbing.",
-      "Drill: Accelerated footwork combinations"
+      "Human Pyramid: Multi-tiered structural balance formed by dancers locking shoulders and climbing."
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo",
@@ -459,14 +458,10 @@
       "Uncoordinated pyramid climbing without proper base support."
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Seated rhythmic arm movements and chest taps mimicking drum beats. · For children: Follow-the-leader circular movement game accelerating to a gentle freeze pose."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Seated rhythmic arm movements and chest taps mimicking drum beats.",
-      "For children: Follow-the-leader circular movement game accelerating to a gentle freeze pose."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -479,7 +474,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 90 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -488,7 +483,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Execute rapid spin transitions and high-knee leaps.",
+      "You can now: the building the dance of Panthi.",
       "Next: Chapter 3."
      ],
      "on_screen": [
@@ -502,16 +497,16 @@
   {
    "chapter": 3,
    "title": "Dancing it fully",
-   "goal": "Safely build base support for group acrobatic structures",
-   "level": "Advanced",
+   "goal": "the dancing it fully of Panthi",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 3 — Dancing it fully. Today: Safely build base support for group acrobatic structures.",
-      "Level: Advanced. Difficulty of the dance overall: advanced."
+      "Chapter 3 — Dancing it fully. Today: the dancing it fully of Panthi.",
+      "Level: advanced. Difficulty of the dance overall: advanced."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -543,9 +538,12 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 62 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
@@ -553,8 +551,7 @@
      "duration_s": 150,
      "narration": [
       "Step 1: Rapid spin and leap into tight circular alignment",
-      "Step 2: Human pyramid base assembly and climbing technique",
-      "Drill: Base-tier shoulder lock stance"
+      "Step 2: Human pyramid base assembly and climbing technique"
      ],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); three repetitions",
@@ -570,8 +567,7 @@
      "duration_s": 150,
      "narration": [
       "Jaitkhamb Circle: Group circular movement surrounding the central pole while singing.",
-      "Human Pyramid: Multi-tiered structural balance formed by dancers locking shoulders and climbing.",
-      "Drill: Second-tier climbing and balance entry"
+      "Human Pyramid: Multi-tiered structural balance formed by dancers locking shoulders and climbing."
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo",
@@ -604,14 +600,10 @@
       "Uncoordinated pyramid climbing without proper base support."
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Seated rhythmic arm movements and chest taps mimicking drum beats. · For children: Follow-the-leader circular movement game accelerating to a gentle freeze pose."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Seated rhythmic arm movements and chest taps mimicking drum beats.",
-      "For children: Follow-the-leader circular movement game accelerating to a gentle freeze pose."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -624,7 +616,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 90 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -633,7 +625,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Safely build base support for group acrobatic structures.",
+      "You can now: the dancing it fully of Panthi.",
       "You know the dance. Go and dance it with people."
      ],
      "on_screen": [
@@ -649,7 +641,7 @@
   "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
   "rights_status": "not_assessed",
   "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
-  "tempo_bpm": 90,
+  "tempo_bpm": null,
   "meter": "4/4",
   "rhythm_pattern": "Accelerating rhythmic pattern driven by mandar drum beats",
   "instruments": [
@@ -667,7 +659,7 @@
   ],
   "sound_description": "A driving rhythmic landscape dominated by traditional percussion and brass cymbals, accompanied by unison devotional singing that continuously accelerates in speed.",
   "listen_before_composing": [],
-  "prompt": "Original instrumental composition in the musical world of Panthi (India). Meter 4/4. Tempo about 90 bpm. Rhythm pattern: Accelerating rhythmic pattern driven by mandar drum beats. Instruments: mandar, dholak, jhanjh. Vocal style: Call-and-response devotional singing (Panthi geet). Form: Strophic devotional song escalating in tempo. Mood: devotional, energetic, ecstatic, rhythmic. It should sound like this: A driving rhythmic landscape dominated by traditional percussion and brass cymbals, accompanied by unison devotional singing that continuously accelerates in speed. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "prompt": "Original instrumental composition in the musical world of Panthi (India). Meter 4/4. Rhythm pattern: Accelerating rhythmic pattern driven by mandar drum beats. Instruments: mandar, dholak, jhanjh. Vocal style: Call-and-response devotional singing (Panthi geet). Form: Strophic devotional song escalating in tempo. Mood: devotional, energetic, ecstatic, rhythmic. It should sound like this: A driving rhythmic landscape dominated by traditional percussion and brass cymbals, accompanied by unison devotional singing that continuously accelerates in speed. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
   "tracks": [
    {
     "id": "theme",
@@ -683,13 +675,13 @@
     "id": "lesson_slow",
     "use": "chapters: step practice",
     "length_s": 240,
-    "tempo_bpm": 62
+    "tempo_bpm": null
    },
    {
     "id": "lesson_full",
     "use": "chapters: dance it to the music",
     "length_s": 240,
-    "tempo_bpm": 90
+    "tempo_bpm": null
    }
   ],
   "rules": [
@@ -790,6 +782,7 @@
   ]
  },
  "gaps": [
+  "tempo (bpm)",
   "a verified recording to listen to",
   "licensed reference footage",
   "the origins & history section",
@@ -809,6 +802,6 @@
  "claims_verified": 5,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "661342cbc6b827382512770b860486d78ceba986432bab4ec05473eb525aeb70",
+ "input_fingerprint": "8b557c15b9a0cf0bea3ebd665a67e0c28679c16a305dfde55611b4207cb72442",
  "hero_checked": "pass"
 }

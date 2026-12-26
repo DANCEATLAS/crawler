@@ -88,10 +88,10 @@ NARRATION: Sources: 6 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the basic 8-count rhythm and rock step · 13 min
+## Chapter 1 · First steps — the first steps of Lindy Hop · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the basic 8-count rhythm and rock step.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Lindy Hop.
 NARRATION: Level: beginner. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
@@ -116,7 +116,6 @@ NEEDS: tempo, meter
 NARRATION: Step 1: rock step
 NARRATION: Step 2: triple step
 NARRATION: Footwork from the sources: Rock step and triple step, eight-count basic structure
-NARRATION: Drill: Practice the basic downward bounce with raised heels
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -124,7 +123,6 @@ COUNTS: rock-step triple-step step-step triple-step · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: breakaway swingout
-NARRATION: Drill: Execute the rock step and triple step timing
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: rock-step triple-step step-step triple-step · repetitions: 3
@@ -133,16 +131,13 @@ COUNTS: rock-step triple-step step-step triple-step · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Connect with a partner in closed and open position
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 ON SCREEN: Correction withheld until evidence is available
-ON SCREEN: Options card: Seated or supported option: Seated rhythmic bounce matching the swing tempo with arm extensions and weight shifts. · For children: Snowball freeze game where couples invite new partners on cue.
 MUSIC: silence
-OPTIONS: Seated or supported option: Seated rhythmic bounce matching the swing tempo with arm extensions and weight shifts. · For children: Snowball freeze game where couples invite new partners on cue. (options are derived teaching suggestions, not facts from the sources)
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
@@ -153,17 +148,17 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the basic 8-count rhythm and rock step.
+NARRATION: You can now: the first steps of Lindy Hop.
 NARRATION: Functioning as a social, competitive, and performance dance, the Lindy Hop served as an African-American cultural expression and a space of liberation amid historical segregation and Jim Crow laws, later becoming America's national folk dance in 1943.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Execute the defining swingout pattern · 13 min
+## Chapter 2 · Building the dance — the building the dance of Lindy Hop · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Execute the defining swingout pattern.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Lindy Hop.
 NARRATION: Level: intermediate. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
@@ -187,7 +182,6 @@ NEEDS: tempo, meter
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: rock step
 NARRATION: Step 2: triple step
-NARRATION: Drill: Guide a partner using small pushes and pulls
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -197,7 +191,6 @@ COUNTS: rock-step triple-step step-step triple-step · repetitions: 3
 NARRATION: Step 3: breakaway swingout
 NARRATION: swingout: Defining move alternating open and closed positions with a rectangular axis.
 NARRATION: air step: A dramatic, acrobatic dance move where at least one partner leaves the ground in time with the music.
-NARRATION: Drill: Maintain the rectangular axis while rotating
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -207,16 +200,13 @@ COUNTS: rock-step triple-step step-step triple-step · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Allow follower improvisation within the open connection
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 ON SCREEN: Correction withheld until evidence is available
-ON SCREEN: Options card: Seated or supported option: Seated rhythmic bounce matching the swing tempo with arm extensions and weight shifts. · For children: Snowball freeze game where couples invite new partners on cue.
 MUSIC: silence
-OPTIONS: Seated or supported option: Seated rhythmic bounce matching the swing tempo with arm extensions and weight shifts. · For children: Snowball freeze game where couples invite new partners on cue. (options are derived teaching suggestions, not facts from the sources)
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
@@ -227,17 +217,17 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Execute the defining swingout pattern.
+NARRATION: You can now: the building the dance of Lindy Hop.
 NARRATION: Key figures include George 'Shorty' Snowden, Frankie Manning (pioneer of aerials), Al Minns, Leon James, Pepsi Bethel, Norma Miller, and Freida Washington, many of whom performed with Whitey's Lindy Hoppers.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Explore performance styles and jam circles · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Lindy Hop · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Explore performance styles and jam circles.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Lindy Hop.
 NARRATION: Level: advanced. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
@@ -261,7 +251,6 @@ NEEDS: tempo, meter
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: triple step
 NARRATION: Step 2: breakaway swingout
-NARRATION: Drill: Enter and exit a cypher/jam circle smoothly
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -270,7 +259,6 @@ COUNTS: rock-step triple-step step-step triple-step · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: swingout: Defining move alternating open and closed positions with a rectangular axis.
 NARRATION: air step: A dramatic, acrobatic dance move where at least one partner leaves the ground in time with the music.
-NARRATION: Drill: Incorporate stylistic foot variations
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -280,16 +268,13 @@ COUNTS: rock-step triple-step step-step triple-step · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Understand tempo adaptation for fast swing music
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 ON SCREEN: Correction withheld until evidence is available
-ON SCREEN: Options card: Seated or supported option: Seated rhythmic bounce matching the swing tempo with arm extensions and weight shifts. · For children: Snowball freeze game where couples invite new partners on cue.
 MUSIC: silence
-OPTIONS: Seated or supported option: Seated rhythmic bounce matching the swing tempo with arm extensions and weight shifts. · For children: Snowball freeze game where couples invite new partners on cue. (options are derived teaching suggestions, not facts from the sources)
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
@@ -300,7 +285,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Explore performance styles and jam circles.
+NARRATION: You can now: the dancing it fully of Lindy Hop.
 NARRATION: The Lindy Hop evolved from the Charleston, breakaway, Texas Tommy, and jazz, and subsequently served as the direct ancestor to the Jive, Boogie-Woogie, and modern swing dance family.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

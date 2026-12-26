@@ -2,7 +2,7 @@
 
 *Status: draft · built 2026-12-26 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): the hero video's vision check; licensed images (3 needed); licensed reference footage; two or more connections
+**Gaps** (handed to the research queue): tempo (bpm); the hero video's vision check; licensed images (3 needed); licensed reference footage; two or more connections
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)
@@ -44,12 +44,13 @@ MUSIC: diegetic (the video's own sound), underscore under narration
 NARRATION: Danced to 1960s R&B and rock and roll tracks featuring a 1&2, 3&4 beat rhythm.
 NARRATION: The lyrics of 'Pony Time' feature vocal commands such as 'gee' and 'haw'.
 NARRATION: Listen for the electric guitar, bass guitar, drums, vocals.
-NARRATION: The pulse is 4/4 at about 122 beats a minute.
+NARRATION: The pulse is 4/4.
 NARRATION: Mid-tempo early 1960s rock and roll driving an accented 1&2, 3&4 beat rhythm, characterized by expressive vocals and rhythmic calls.
 ON SCREEN: Instrument names on screen as each is mentioned
 ON SCREEN: Listen later: Pony Time — Chubby Checker; Pony Time — Don Covay with the Goodtimers; It’s Pony Time — Chubby Checker (1961)
 ON SCREEN: Waveform or rhythm-pattern graphic: 1&2, 3&4 subdivided rhythm
 MUSIC: the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original
+NEEDS: tempo
 
 ### 6. The costume and the setting (60 s) · `costume`
 NARRATION: Social dance halls and party settings.
@@ -86,11 +87,11 @@ NARRATION: Sources: 5 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the 1&2, 3&4 foot bounce · 13 min
+## Chapter 1 · First steps — the first steps of Pony · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the 1&2, 3&4 foot bounce.
-NARRATION: Level: Basic Rhythm. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Pony.
+NARRATION: Level: beginner. Difficulty of the dance overall: beginner.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -106,14 +107,14 @@ NARRATION: Count: 1-and-2-3-and-4. The meter is 4/4.
 NARRATION: Rhythm pattern: 1&2, 3&4 subdivided rhythm.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 85 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Keep feet comfortably together.
 NARRATION: Step 2: Step or hop in place to the rhythmic count of 1&2, 3&4.
 NARRATION: Footwork from the sources: Feet kept comfortably together, moving on counts 1&2, 3&4.
-NARRATION: Drill: Count 1&2, 3&4 aloud while bouncing softly on both feet.
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -122,7 +123,6 @@ COUNTS: 1-and-2-3-and-4 · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Imitate riding a horse using optional hand and arm motions.
 NARRATION: Step 4: Maintain a position facing your partner without physical contact.
-NARRATION: Drill: Keep feet comfortably close together while maintaining rhythm.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-and-2-3-and-4 · repetitions: 3
@@ -140,30 +140,28 @@ NARRATION: Avoid touching partner or sticking strictly to a rigid line-of-dance.
 NARRATION: Teachers of this dance warn against: hips have to be evenly high and don't sag at one hip
 NARRATION: Teachers of this dance warn against: land on the balls of your feet and don't land on the heel or flat-footed
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the 1&2, 3&4 rhythm seated in a chair, tapping feet comfortably together while moving arms gently. · For children: Pretend to be galloping ponies around an arena, keeping time with the 1&2, 3&4 beat.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the 1&2, 3&4 rhythm seated in a chair, tapping feet comfortably together while moving arms gently. · For children: Pretend to be galloping ponies around an arena, keeping time with the 1&2, 3&4 beat. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-and-2-3-and-4.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 122 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the 1&2, 3&4 foot bounce.
+NARRATION: You can now: the first steps of Pony.
 NARRATION: A 1960s novelty party dance designed for open social dancing, youth gatherings, and rock and roll television showcases.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Add arm motions and non-touch partner facing position · 13 min
+## Chapter 2 · Building the dance — the building the dance of Pony · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Add arm motions and non-touch partner facing position.
-NARRATION: Level: Upper Body & Motion. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Pony.
+NARRATION: Level: intermediate. Difficulty of the dance overall: beginner.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -179,12 +177,12 @@ NARRATION: Count: 1-and-2-3-and-4. The meter is 4/4.
 NARRATION: Rhythm pattern: 1&2, 3&4 subdivided rhythm.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 85 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Optionally add turns or chase movements around the dance space.
-NARRATION: Drill: Add hand motions simulating holding reins.
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -192,7 +190,6 @@ COUNTS: 1-and-2-3-and-4 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Horse-riding bounce: Rhythmic bounce keeping feet together to look as if riding a horse on beat 1&2, 3&4.
-NARRATION: Drill: Face a partner without touching while staying on beat.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -211,30 +208,28 @@ NARRATION: Avoid touching partner or sticking strictly to a rigid line-of-dance.
 NARRATION: Teachers of this dance warn against: hips have to be evenly high and don't sag at one hip
 NARRATION: Teachers of this dance warn against: land on the balls of your feet and don't land on the heel or flat-footed
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the 1&2, 3&4 rhythm seated in a chair, tapping feet comfortably together while moving arms gently. · For children: Pretend to be galloping ponies around an arena, keeping time with the 1&2, 3&4 beat.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the 1&2, 3&4 rhythm seated in a chair, tapping feet comfortably together while moving arms gently. · For children: Pretend to be galloping ponies around an arena, keeping time with the 1&2, 3&4 beat. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-and-2-3-and-4.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Couples generally face each other without touching; open floor with no line-of-dance; turns and chase positions allowed.
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 122 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Add arm motions and non-touch partner facing position.
+NARRATION: You can now: the building the dance of Pony.
 NARRATION: Chubby Checker (who popularized 'Pony Time' in 1961), Don Covay and John Berry (songwriters), and Cindy Wilson of The B-52's (who performed the dance in 1978–1980).
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Execute turns and chase positions across the floor · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Pony · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Execute turns and chase positions across the floor.
-NARRATION: Level: Spatial Movement. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Pony.
+NARRATION: Level: advanced. Difficulty of the dance overall: beginner.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -250,13 +245,13 @@ NARRATION: Count: 1-and-2-3-and-4. The meter is 4/4.
 NARRATION: Rhythm pattern: 1&2, 3&4 subdivided rhythm.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 85 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Maintain a position facing your partner without physical contact.
 NARRATION: Step 2: Optionally add turns or chase movements around the dance space.
-NARRATION: Drill: Perform full turns while keeping the 1&2, 3&4 bounce.
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -264,7 +259,6 @@ COUNTS: 1-and-2-3-and-4 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Horse-riding bounce: Rhythmic bounce keeping feet together to look as if riding a horse on beat 1&2, 3&4.
-NARRATION: Drill: Move around partner in a chase formation.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -283,19 +277,17 @@ NARRATION: Avoid touching partner or sticking strictly to a rigid line-of-dance.
 NARRATION: Teachers of this dance warn against: hips have to be evenly high and don't sag at one hip
 NARRATION: Teachers of this dance warn against: land on the balls of your feet and don't land on the heel or flat-footed
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the 1&2, 3&4 rhythm seated in a chair, tapping feet comfortably together while moving arms gently. · For children: Pretend to be galloping ponies around an arena, keeping time with the 1&2, 3&4 beat.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the 1&2, 3&4 rhythm seated in a chair, tapping feet comfortably together while moving arms gently. · For children: Pretend to be galloping ponies around an arena, keeping time with the 1&2, 3&4 beat. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-and-2-3-and-4.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Couples generally face each other without touching; open floor with no line-of-dance; turns and chase positions allowed.
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 122 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Execute turns and chase positions across the floor.
+NARRATION: You can now: the dancing it fully of Pony.
 NARRATION: Emerged from American 1960s rock and roll fad dances following the popularity of the Twist.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts
@@ -304,9 +296,9 @@ MUSIC: theme (10 s)
 
 ## Music brief (original, copyright-free)
 
-Original instrumental composition in the musical world of Pony (United States). Meter 4/4. Tempo about 122 bpm. Rhythm pattern: 1&2, 3&4 subdivided rhythm. Instruments: electric guitar, bass guitar, drums, vocals. Vocal style: Upbeat 1960s R&B/rock and roll vocals with rhythmic calls. Form: Verse-chorus pop structure. Mood: playful, energetic, retro, upbeat. It should sound like this: Mid-tempo early 1960s rock and roll driving an accented 1&2, 3&4 beat rhythm, characterized by expressive vocals and rhythmic calls. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
+Original instrumental composition in the musical world of Pony (United States). Meter 4/4. Rhythm pattern: 1&2, 3&4 subdivided rhythm. Instruments: electric guitar, bass guitar, drums, vocals. Vocal style: Upbeat 1960s R&B/rock and roll vocals with rhythmic calls. Form: Verse-chorus pop structure. Mood: playful, energetic, retro, upbeat. It should sound like this: Mid-tempo early 1960s rock and roll driving an accented 1&2, 3&4 beat rhythm, characterized by expressive vocals and rhythmic calls. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
 
-Tracks: theme (cold open and closing, 30 s); underscore (narration bed, low dynamics, 180 s); lesson_slow (chapters: step practice, 240 s, 85 bpm); lesson_full (chapters: dance it to the music, 240 s, 122 bpm)
+Tracks: theme (cold open and closing, 30 s); underscore (narration bed, low dynamics, 180 s); lesson_slow (chapters: step practice, 240 s); lesson_full (chapters: dance it to the music, 240 s)
 
 Listen before composing (never copy): Pony Time — Chubby Checker; Pony Time — Don Covay with the Goodtimers; It’s Pony Time — Chubby Checker (1961)
 

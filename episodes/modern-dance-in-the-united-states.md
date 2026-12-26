@@ -95,11 +95,11 @@ NARRATION: Sources: 2 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Finding the natural breath and core · 13 min
+## Chapter 1 · First steps — the first steps of modern dance in the United States · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Finding the natural breath and core.
-NARRATION: Level: Beginner. Difficulty of the dance overall: advanced.
+NARRATION: Chapter 1 — First steps. Today: the first steps of modern dance in the United States.
+NARRATION: Level: beginner. Difficulty of the dance overall: advanced.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -123,7 +123,6 @@ NEEDS: tempo
 NARRATION: Step 1: Natural walking and skipping (Duncan style)
 NARRATION: Step 2: Torso contraction and release (Graham style)
 NARRATION: Footwork from the sources: Often performed barefoot; involves parallel positions rather than the turned-out positions of ballet.
-NARRATION: Drill: Breath-initiated arm swings
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -132,7 +131,6 @@ COUNTS: count the Variable bar out loud, then in pairs of bars · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Fall and recovery (Humphrey style)
 NARRATION: Step 4: Limb isolation (Dunham style)
-NARRATION: Drill: Basic floor contractions
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: count the Variable bar out loud, then in pairs of bars · repetitions: 3
@@ -141,7 +139,6 @@ COUNTS: count the Variable bar out loud, then in pairs of bars · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Parallel foot walking
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -149,9 +146,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid rigid balletic posture unless specifically required; do not ignore the breath as the driver of movement.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform contractions and releases while seated; use arm gestures to explore the 'natural world' themes of Duncan. · For children: Use 'chance' games (like rolling dice) to decide the next movement, following Cunningham's method.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform contractions and releases while seated; use arm gestures to explore the 'natural world' themes of Duncan. · For children: Use 'chance' games (like rolling dice) to decide the next movement, following Cunningham's method. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: count the Variable bar out loud, then in pairs of bars.
@@ -161,18 +156,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Finding the natural breath and core.
+NARRATION: You can now: the first steps of modern dance in the United States.
 NARRATION: Modern dance is primarily a concert art form used to express social, psychological, and cultural themes.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Mastering weight and gravity · 13 min
+## Chapter 2 · Building the dance — the building the dance of modern dance in the United States · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Mastering weight and gravity.
-NARRATION: Level: Intermediate. Difficulty of the dance overall: advanced.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of modern dance in the United States.
+NARRATION: Level: intermediate. Difficulty of the dance overall: advanced.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -195,7 +190,6 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Articulated pelvis movements
 NARRATION: Step 2: Large dramatic leaps (Primus style)
-NARRATION: Drill: Fall and recovery sequences
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -204,7 +198,6 @@ COUNTS: count the Variable bar out loud, then in pairs of bars · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Contraction and Release: A Graham technique move involving the curving of the spine followed by its extension.
 NARRATION: Fall and Recovery: A Humphrey technique move exploring the body's resistance to and acceptance of gravity.
-NARRATION: Drill: Pelvic isolations
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -214,7 +207,6 @@ COUNTS: count the Variable bar out loud, then in pairs of bars · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Spiraling floor-to-standing transitions
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -222,9 +214,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid rigid balletic posture unless specifically required; do not ignore the breath as the driver of movement.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform contractions and releases while seated; use arm gestures to explore the 'natural world' themes of Duncan. · For children: Use 'chance' games (like rolling dice) to decide the next movement, following Cunningham's method.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform contractions and releases while seated; use arm gestures to explore the 'natural world' themes of Duncan. · For children: Use 'chance' games (like rolling dice) to decide the next movement, following Cunningham's method. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: count the Variable bar out loud, then in pairs of bars.
@@ -234,18 +224,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Mastering weight and gravity.
+NARRATION: You can now: the building the dance of modern dance in the United States.
 NARRATION: Key figures include Isadora Duncan, Ruth St. Denis, Ted Shawn, Martha Graham, Doris Humphrey, and Merce Cunningham.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Complex polyrhythms and expression · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of modern dance in the United States · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Complex polyrhythms and expression.
-NARRATION: Level: Advanced. Difficulty of the dance overall: advanced.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of modern dance in the United States.
+NARRATION: Level: advanced. Difficulty of the dance overall: advanced.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -268,7 +258,6 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Articulated pelvis movements
 NARRATION: Step 2: Large dramatic leaps (Primus style)
-NARRATION: Drill: Polyrhythmic limb isolations
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -276,7 +265,6 @@ COUNTS: count the Variable bar out loud, then in pairs of bars · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Isolations: Moving one part of the body (e.g., head, shoulder, or hip) independently of the rest.
-NARRATION: Drill: Graham-style floor series
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -286,7 +274,6 @@ COUNTS: count the Variable bar out loud, then in pairs of bars · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Chance-based improvisation
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -294,9 +281,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid rigid balletic posture unless specifically required; do not ignore the breath as the driver of movement.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform contractions and releases while seated; use arm gestures to explore the 'natural world' themes of Duncan. · For children: Use 'chance' games (like rolling dice) to decide the next movement, following Cunningham's method.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform contractions and releases while seated; use arm gestures to explore the 'natural world' themes of Duncan. · For children: Use 'chance' games (like rolling dice) to decide the next movement, following Cunningham's method. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: count the Variable bar out loud, then in pairs of bars.
@@ -306,7 +291,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Complex polyrhythms and expression.
+NARRATION: You can now: the dancing it fully of modern dance in the United States.
 NARRATION: The tradition descends from a rejection of classical ballet.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

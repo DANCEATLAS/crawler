@@ -89,11 +89,11 @@ NARRATION: Sources: 8 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the basic rhythm and quarter turn. · 13 min
+## Chapter 1 · First steps — the first steps of Quickstep · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the basic rhythm and quarter turn..
-NARRATION: Level: Beginner. Difficulty of the dance overall: advanced.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Quickstep.
+NARRATION: Level: beginner. Difficulty of the dance overall: advanced.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -116,7 +116,6 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NARRATION: Step 1: Quarter turn to right
 NARRATION: Step 2: Natural turn
 NARRATION: Footwork from the sources: Rapid steps, chassés, lock steps, and runs.
-NARRATION: Drill: Walking in rhythm
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -125,7 +124,6 @@ COUNTS: 1-2-3 / side-close-side · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Progressive chassé
 NARRATION: Step 4: Forward lock
-NARRATION: Drill: Quarter turn practice
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-2-3 / side-close-side · repetitions: 3
@@ -134,7 +132,6 @@ COUNTS: 1-2-3 / side-close-side · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Basic chassé
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -143,9 +140,7 @@ MUSIC: lesson_slow then lesson_full
 NARRATION: Teachers of this dance warn against: turning the wrong way
 NARRATION: Teachers of this dance warn against: losing balance on spin turn
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: For children: Children's Quickstep I and II (The Wind)
 MUSIC: silence
-OPTIONS: For children: Children's Quickstep I and II (The Wind) (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3 / side-close-side.
@@ -155,18 +150,18 @@ ON SCREEN: Track: lesson_full at 200 bpm
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the basic rhythm and quarter turn..
+NARRATION: You can now: the first steps of Quickstep.
 NARRATION: It is a standard competitive ballroom dance and is also performed at social events.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Incorporate lock steps and flow. · 13 min
+## Chapter 2 · Building the dance — the building the dance of Quickstep · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Incorporate lock steps and flow..
-NARRATION: Level: Intermediate. Difficulty of the dance overall: advanced.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Quickstep.
+NARRATION: Level: intermediate. Difficulty of the dance overall: advanced.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -188,7 +183,6 @@ MUSIC: lesson_slow (clicks only until the step lands)
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Quarter turn to right
 NARRATION: Step 2: Natural turn
-NARRATION: Drill: Forward lock
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -199,7 +193,6 @@ NARRATION: Step 3: Progressive chassé
 NARRATION: Step 4: Forward lock
 NARRATION: Chassé: A step-together-step movement where the feet are brought together.
 NARRATION: Lock step: A movement where one foot is placed behind or in front of the other, locking the legs.
-NARRATION: Drill: Natural turn
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -209,7 +202,6 @@ COUNTS: 1-2-3 / side-close-side · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Connecting figures
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -218,9 +210,7 @@ MUSIC: lesson_slow then lesson_full
 NARRATION: Teachers of this dance warn against: turning the wrong way
 NARRATION: Teachers of this dance warn against: losing balance on spin turn
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: For children: Children's Quickstep I and II (The Wind)
 MUSIC: silence
-OPTIONS: For children: Children's Quickstep I and II (The Wind) (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3 / side-close-side.
@@ -230,17 +220,17 @@ ON SCREEN: Track: lesson_full at 200 bpm
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Incorporate lock steps and flow..
+NARRATION: You can now: the building the dance of Quickstep.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Execute syncopated runs and jumps. · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Quickstep · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Execute syncopated runs and jumps..
-NARRATION: Level: Advanced. Difficulty of the dance overall: advanced.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Quickstep.
+NARRATION: Level: advanced. Difficulty of the dance overall: advanced.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -262,7 +252,6 @@ MUSIC: lesson_slow (clicks only until the step lands)
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Progressive chassé
 NARRATION: Step 2: Forward lock
-NARRATION: Drill: Split-beat timing
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -271,7 +260,6 @@ COUNTS: 1-2-3 / side-close-side · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Chassé: A step-together-step movement where the feet are brought together.
 NARRATION: Lock step: A movement where one foot is placed behind or in front of the other, locking the legs.
-NARRATION: Drill: Running right turn
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -281,7 +269,6 @@ COUNTS: 1-2-3 / side-close-side · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Controlled jumps
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -290,9 +277,7 @@ MUSIC: lesson_slow then lesson_full
 NARRATION: Teachers of this dance warn against: turning the wrong way
 NARRATION: Teachers of this dance warn against: losing balance on spin turn
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: For children: Children's Quickstep I and II (The Wind)
 MUSIC: silence
-OPTIONS: For children: Children's Quickstep I and II (The Wind) (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3 / side-close-side.
@@ -302,7 +287,7 @@ ON SCREEN: Track: lesson_full at 200 bpm
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Execute syncopated runs and jumps..
+NARRATION: You can now: the dancing it fully of Quickstep.
 NARRATION: Evolved from the fast foxtrot, Charleston, shag, peabody, and one-step.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

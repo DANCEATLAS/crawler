@@ -92,11 +92,11 @@ NARRATION: Sources: 2 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the bouncy elevated footwork and simple progressional steps. · 13 min
+## Chapter 1 · First steps — the first steps of Regency dance · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the bouncy elevated footwork and simple progressional steps..
-NARRATION: Level: Level 1: The Longways Step. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Regency dance.
+NARRATION: Level: beginner. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -118,7 +118,6 @@ NEEDS: tempo
 NARRATION: Step 1: Marching in procession
 NARRATION: Step 2: Skipping steps
 NARRATION: Footwork from the sources: Ranging from simple skipping steps to elaborate ballet-style movements and fancy setting steps
-NARRATION: Drill: Bouncy posture check up on the balls of the feet.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -127,7 +126,6 @@ COUNTS: 5-6-ready-go / 5-6-7-8 · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Setting (fancy footwork in place)
 NARRATION: Step 4: Heying (interlacing through lines)
-NARRATION: Drill: Basic skipping in progression line.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 5-6-ready-go / 5-6-7-8 · repetitions: 3
@@ -145,9 +143,7 @@ NARRATION: Avoid dancing in a smooth, slow, or stately manner, which misrepresen
 NARRATION: Teachers of this dance warn against: slouching which does not show off your beautiful dress
 NARRATION: Teachers of this dance warn against: ladies sticking their hand out to turn instead of the gentleman offering
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Execute upper body hand connections, moulinet arm stars, and rhythmic foot tapping while seated. · For children: Follow-the-leader longways progression game where top dancers invent simple skipping patterns.
 MUSIC: silence
-OPTIONS: Seated or supported option: Execute upper body hand connections, moulinet arm stars, and rhythmic foot tapping while seated. · For children: Follow-the-leader longways progression game where top dancers invent simple skipping patterns. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 5-6-ready-go / 5-6-7-8.
@@ -157,18 +153,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the bouncy elevated footwork and simple progressional steps..
+NARRATION: You can now: the first steps of Regency dance.
 NARRATION: Dance served as a major social ritual for courtship, status display, and community assembly during the late Georgian and Regency eras.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Execute stationary setting steps and interlacing heys. · 13 min
+## Chapter 2 · Building the dance — the building the dance of Regency dance · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Execute stationary setting steps and interlacing heys..
-NARRATION: Level: Level 2: Figures and Setting. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Regency dance.
+NARRATION: Level: intermediate. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -188,7 +184,6 @@ NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Moulinet / Star (right-hand or left-hand turn in square or set)
-NARRATION: Drill: Stationary setting footwork practice.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -197,7 +192,6 @@ COUNTS: 5-6-ready-go / 5-6-7-8 · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Setting: Fancy steps danced in place during reels or country dances.
 NARRATION: Heying: Interlacing paths woven through a line of three or four dancers.
-NARRATION: Drill: Three-person interlacing hey movement path.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -216,9 +210,7 @@ NARRATION: Avoid dancing in a smooth, slow, or stately manner, which misrepresen
 NARRATION: Teachers of this dance warn against: slouching which does not show off your beautiful dress
 NARRATION: Teachers of this dance warn against: ladies sticking their hand out to turn instead of the gentleman offering
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Execute upper body hand connections, moulinet arm stars, and rhythmic foot tapping while seated. · For children: Follow-the-leader longways progression game where top dancers invent simple skipping patterns.
 MUSIC: silence
-OPTIONS: Seated or supported option: Execute upper body hand connections, moulinet arm stars, and rhythmic foot tapping while seated. · For children: Follow-the-leader longways progression game where top dancers invent simple skipping patterns. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 5-6-ready-go / 5-6-7-8.
@@ -228,18 +220,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Execute stationary setting steps and interlacing heys..
+NARRATION: You can now: the building the dance of Regency dance.
 NARRATION: Jane Austen famously depicted assembly balls in her novels and described calling dances in her letters.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Perform the original elevated 3/4 waltz and 2/4 leap-glide-close sauteuse. · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Regency dance · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Perform the original elevated 3/4 waltz and 2/4 leap-glide-close sauteuse..
-NARRATION: Level: Level 3: The Regency Waltz & Sauteuse. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Regency dance.
+NARRATION: Level: advanced. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -260,7 +252,6 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Heying (interlacing through lines)
 NARRATION: Step 2: Moulinet / Star (right-hand or left-hand turn in square or set)
-NARRATION: Drill: 3/4 elevated ball-of-foot waltz movement with upper body posture.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -268,7 +259,6 @@ COUNTS: 5-6-ready-go / 5-6-7-8 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Moulinet: A right-hand or left-hand star figure performed in square cotillion sets.
-NARRATION: Drill: 2/4 leap-glide-close sauteuse leap drill.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -287,9 +277,7 @@ NARRATION: Avoid dancing in a smooth, slow, or stately manner, which misrepresen
 NARRATION: Teachers of this dance warn against: slouching which does not show off your beautiful dress
 NARRATION: Teachers of this dance warn against: ladies sticking their hand out to turn instead of the gentleman offering
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Execute upper body hand connections, moulinet arm stars, and rhythmic foot tapping while seated. · For children: Follow-the-leader longways progression game where top dancers invent simple skipping patterns.
 MUSIC: silence
-OPTIONS: Seated or supported option: Execute upper body hand connections, moulinet arm stars, and rhythmic foot tapping while seated. · For children: Follow-the-leader longways progression game where top dancers invent simple skipping patterns. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 5-6-ready-go / 5-6-7-8.
@@ -299,7 +287,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Perform the original elevated 3/4 waltz and 2/4 leap-glide-close sauteuse..
+NARRATION: You can now: the dancing it fully of Regency dance.
 NARRATION: Regency country dance descended from traditional English Country Dance and contributed to later nineteenth-century social dances, including the American Virginia Reel (derived from Sir Roger de Coverley).
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

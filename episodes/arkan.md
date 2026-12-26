@@ -87,11 +87,11 @@ NARRATION: Sources: 4 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the 4-part lateral step sequence · 13 min
+## Chapter 1 · First steps — the first steps of Arkan · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the 4-part lateral step sequence.
-NARRATION: Level: Basic. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Arkan.
+NARRATION: Level: beginner. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -115,7 +115,6 @@ NEEDS: tempo
 NARRATION: Step 1: Step right foot to the right side (or execute double stamp)
 NARRATION: Step 2: Cross left foot behind right foot
 NARRATION: Footwork from the sources: Right foot side step or double stamp, left foot cross-behind, right foot side step, hop on right foot while lifting bent left knee in front until thigh is parallel to ground
-NARRATION: Drill: Practice side step right, cross left behind, side step right in half-time
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -124,7 +123,6 @@ COUNTS: 1-2-3-4 · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Step right foot to the right side again
 NARRATION: Step 4: Hop on right foot while lifting bent left knee in front until thigh is parallel to ground
-NARRATION: Drill: Add the right foot hop with left knee raise to waist height
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4 · repetitions: 3
@@ -140,9 +138,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Breaking the shoulder hold or losing synch with the leader's shouted rhythmic calls
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform side-tap right, cross-tap left behind, side-tap right, and seated knee lift while holding hand rails or maintaining shoulder contact. · For children: Follow-the-leader circle game where kids stay linked at the shoulders and react to shouted calls to hop or double-stamp.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform side-tap right, cross-tap left behind, side-tap right, and seated knee lift while holding hand rails or maintaining shoulder contact. · For children: Follow-the-leader circle game where kids stay linked at the shoulders and react to shouted calls to hop or double-stamp. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4.
@@ -152,18 +148,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the 4-part lateral step sequence.
+NARRATION: You can now: the first steps of Arkan.
 NARRATION: Arkan embodies both physical endurance and communal solidarity among Hutsul men.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Integrate shoulder hold and group circle mechanics · 13 min
+## Chapter 2 · Building the dance — the building the dance of Arkan · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Integrate shoulder hold and group circle mechanics.
-NARRATION: Level: Intermediate. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Arkan.
+NARRATION: Level: intermediate. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -186,7 +182,6 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Step right foot to the right side (or execute double stamp)
 NARRATION: Step 2: Cross left foot behind right foot
-NARRATION: Drill: Execute root step in a moving circle linked arm-on-shoulder
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -197,7 +192,6 @@ NARRATION: Step 3: Step right foot to the right side again
 NARRATION: Step 4: Hop on right foot while lifting bent left knee in front until thigh is parallel to ground
 NARRATION: Arkan root step: Side step right, cross left behind, side step right, hop right with bent left knee raised high
 NARRATION: Double stamp variation: Double stamping on the initial right side step as tempo accelerates
-NARRATION: Drill: Practice double stamp variations on count one
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -214,9 +208,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Breaking the shoulder hold or losing synch with the leader's shouted rhythmic calls
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform side-tap right, cross-tap left behind, side-tap right, and seated knee lift while holding hand rails or maintaining shoulder contact. · For children: Follow-the-leader circle game where kids stay linked at the shoulders and react to shouted calls to hop or double-stamp.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform side-tap right, cross-tap left behind, side-tap right, and seated knee lift while holding hand rails or maintaining shoulder contact. · For children: Follow-the-leader circle game where kids stay linked at the shoulders and react to shouted calls to hop or double-stamp. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4.
@@ -226,18 +218,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Integrate shoulder hold and group circle mechanics.
+NARRATION: You can now: the building the dance of Arkan.
 NARRATION: While traditional village practice relies on informal leaders who call out movement changes during the performance, professional interpretations have been preserved and showcased by prominent Ukrainian dance troupes such as Vesnianka, Barvinok, and Rosi Svitanku.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Perform under accelerating tempo and leader signals · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Arkan · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Perform under accelerating tempo and leader signals.
-NARRATION: Level: Advanced. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Arkan.
+NARRATION: Level: advanced. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -260,7 +252,6 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Step right foot to the right side again
 NARRATION: Step 2: Hop on right foot while lifting bent left knee in front until thigh is parallel to ground
-NARRATION: Drill: Respond to vocal callouts for tempo changes while maintaining uniform footwork
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -285,9 +276,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Breaking the shoulder hold or losing synch with the leader's shouted rhythmic calls
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform side-tap right, cross-tap left behind, side-tap right, and seated knee lift while holding hand rails or maintaining shoulder contact. · For children: Follow-the-leader circle game where kids stay linked at the shoulders and react to shouted calls to hop or double-stamp.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform side-tap right, cross-tap left behind, side-tap right, and seated knee lift while holding hand rails or maintaining shoulder contact. · For children: Follow-the-leader circle game where kids stay linked at the shoulders and react to shouted calls to hop or double-stamp. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4.
@@ -297,7 +286,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Perform under accelerating tempo and leader signals.
+NARRATION: You can now: the dancing it fully of Arkan.
 NARRATION: Arkan forms part of the broader East Slavic and Carpathian folk dance tradition, categorized as a Ukrainian folk men's dance within the Hutsul cultural sphere.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

@@ -84,11 +84,11 @@ NARRATION: Sources: 2 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Acclimatise to standing and balancing on rigid wooden soles · 13 min
+## Chapter 1 · First steps — the first steps of Klompendansen · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Acclimatise to standing and balancing on rigid wooden soles.
-NARRATION: Level: Level 1: Grounding and Balance. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Klompendansen.
+NARRATION: Level: beginner. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -109,7 +109,6 @@ NEEDS: tempo, meter
 NARRATION: Step 1: Tap the toe of the wooden clog against the floor to produce a crisp strike
 NARRATION: Step 2: Drop the heel of the ash-wood sole onto the floor to sound a resonant lower beat
 NARRATION: Footwork from the sources: Tapping the toes and heels on the floor to sound rhythmic patterns.
-NARRATION: Drill: Weight shifting from side to side in flat-soled clogs
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -117,7 +116,6 @@ COUNTS: 3-and-step-shuffle / step-step-step-step · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Alternate toe taps and heel drops between left and right feet to create continuous percussive meter
-NARRATION: Drill: Single toe touch without shifting body weight
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 3-and-step-shuffle / step-step-step-step · repetitions: 3
@@ -126,7 +124,6 @@ COUNTS: 3-and-step-shuffle / step-step-step-step · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Controlled heel drop while holding a stable upright stance
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -134,9 +131,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid heavy, rigid traditional working clogs; performance requires lighter footwear cut lower at the ankle.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform toe taps and heel drops while seated on a sturdy chair, maintaining the crisp rhythmic clacking without balance strain. · For children: Call-and-response rhythm game where children echo the teacher's toe and heel patterns on a sounding board.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform toe taps and heel drops while seated on a sturdy chair, maintaining the crisp rhythmic clacking without balance strain. · For children: Call-and-response rhythm game where children echo the teacher's toe and heel patterns on a sounding board. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 3-and-step-shuffle / step-step-step-step.
@@ -146,18 +141,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Acclimatise to standing and balancing on rigid wooden soles.
+NARRATION: You can now: the first steps of Klompendansen.
 NARRATION: Traditionally associated with rural and farming celebrations, Klompendansen appears in folk showcases and modern record attempts, such as the 2006 gathering in The Hague where nearly 500 teenagers danced a staged version.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Produce clean, alternating toe and heel acoustics · 13 min
+## Chapter 2 · Building the dance — the building the dance of Klompendansen · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Produce clean, alternating toe and heel acoustics.
-NARRATION: Level: Level 2: Basic Rhythmic Strikes. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Klompendansen.
+NARRATION: Level: intermediate. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -177,7 +172,6 @@ NEEDS: tempo, meter
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Tap the toe of the wooden clog against the floor to produce a crisp strike
 NARRATION: Step 2: Drop the heel of the ash-wood sole onto the floor to sound a resonant lower beat
-NARRATION: Drill: Alternate right toe tap and right heel drop
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -187,7 +181,6 @@ COUNTS: 3-and-step-shuffle / step-step-step-step · repetitions: 3
 NARRATION: Step 3: Alternate toe taps and heel drops between left and right feet to create continuous percussive meter
 NARRATION: Toe tap: Striking the forward tip of the wooden clog against the floor to produce an acoustic snap.
 NARRATION: Heel strike: Dropping the rear heel of the ash-wood shoe to produce a deeper percussive accent.
-NARRATION: Drill: Alternate left toe tap and left heel drop
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -197,7 +190,6 @@ COUNTS: 3-and-step-shuffle / step-step-step-step · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Continuous four-count pattern alternating feet (Toe-Heel-Toe-Heel)
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -205,9 +197,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid heavy, rigid traditional working clogs; performance requires lighter footwear cut lower at the ankle.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform toe taps and heel drops while seated on a sturdy chair, maintaining the crisp rhythmic clacking without balance strain. · For children: Call-and-response rhythm game where children echo the teacher's toe and heel patterns on a sounding board.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform toe taps and heel drops while seated on a sturdy chair, maintaining the crisp rhythmic clacking without balance strain. · For children: Call-and-response rhythm game where children echo the teacher's toe and heel patterns on a sounding board. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 3-and-step-shuffle / step-step-step-step.
@@ -217,18 +207,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Produce clean, alternating toe and heel acoustics.
+NARRATION: You can now: the building the dance of Klompendansen.
 NARRATION: Choreographer Stanley Holden (1928–2007) created the celebrated clog choreography within Frederick Ashton's staging of the ballet La fille mal gardée.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Chain toe-heel strikes into continuous motion across the floor · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Klompendansen · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Chain toe-heel strikes into continuous motion across the floor.
-NARRATION: Level: Level 3: Stepping and Cadence. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Klompendansen.
+NARRATION: Level: advanced. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -248,7 +238,6 @@ NEEDS: tempo, meter
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Drop the heel of the ash-wood sole onto the floor to sound a resonant lower beat
 NARRATION: Step 2: Alternate toe taps and heel drops between left and right feet to create continuous percussive meter
-NARRATION: Drill: Forward stepping toe-heel sequence
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -257,7 +246,6 @@ COUNTS: 3-and-step-shuffle / step-step-step-step · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Toe tap: Striking the forward tip of the wooden clog against the floor to produce an acoustic snap.
 NARRATION: Heel strike: Dropping the rear heel of the ash-wood shoe to produce a deeper percussive accent.
-NARRATION: Drill: Rhythm acceleration matching a steady metronome
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -267,7 +255,6 @@ COUNTS: 3-and-step-shuffle / step-step-step-step · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Ballet-style clog combination inspired by Holden's stage patterns
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -275,9 +262,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid heavy, rigid traditional working clogs; performance requires lighter footwear cut lower at the ankle.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform toe taps and heel drops while seated on a sturdy chair, maintaining the crisp rhythmic clacking without balance strain. · For children: Call-and-response rhythm game where children echo the teacher's toe and heel patterns on a sounding board.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform toe taps and heel drops while seated on a sturdy chair, maintaining the crisp rhythmic clacking without balance strain. · For children: Call-and-response rhythm game where children echo the teacher's toe and heel patterns on a sounding board. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 3-and-step-shuffle / step-step-step-step.
@@ -287,7 +272,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Chain toe-heel strikes into continuous motion across the floor.
+NARRATION: You can now: the dancing it fully of Klompendansen.
 NARRATION: Categorised as a folk dance of the Netherlands, Klompendansen belongs to the wider European clog dancing lineage, sharing structural and percussive connections with international clogging forms.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

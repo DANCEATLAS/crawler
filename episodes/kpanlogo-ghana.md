@@ -86,11 +86,11 @@ NARRATION: Sources: 3 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the grounded posture. · 13 min
+## Chapter 1 · First steps — the first steps of Kpanlogo · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the grounded posture..
-NARRATION: Level: Beginner. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Kpanlogo.
+NARRATION: Level: beginner. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -114,7 +114,6 @@ NEEDS: tempo, meter
 NARRATION: Step 1: Adopt a low stance with knees bent and back bowed.
 NARRATION: Step 2: Engage in rhythmic waist twisting.
 NARRATION: Footwork from the sources: Quick footwork synchronized with the bell pattern.
-NARRATION: Drill: Maintain a bent-knee stance for 30 seconds.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -122,7 +121,6 @@ MUSIC: lesson_slow
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Incorporate sweeping arm gestures in response to the music.
 NARRATION: Step 4: Execute quick footwork patterns synchronized with the nono bell.
-NARRATION: Drill: Practice rhythmic breathing while in a low position.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 
@@ -136,9 +134,7 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 ON SCREEN: Correction withheld until evidence is available
-ON SCREEN: Options card: Seated or supported option: Perform the waist twists and arm gestures while seated, focusing on torso mobility. · For children: A storytelling game where children mimic the 'story' through movement.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the waist twists and arm gestures while seated, focusing on torso mobility. · For children: A storytelling game where children mimic the 'story' through movement. (options are derived teaching suggestions, not facts from the sources)
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
@@ -149,18 +145,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the grounded posture..
+NARRATION: You can now: the first steps of Kpanlogo.
 NARRATION: Kpanlogo is a recreational dance used for social gatherings and celebrations.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Coordinate waist and arm movements. · 13 min
+## Chapter 2 · Building the dance — the building the dance of Kpanlogo · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Coordinate waist and arm movements..
-NARRATION: Level: Intermediate. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Kpanlogo.
+NARRATION: Level: intermediate. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -183,7 +179,6 @@ NEEDS: tempo, meter
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Adopt a low stance with knees bent and back bowed.
 NARRATION: Step 2: Engage in rhythmic waist twisting.
-NARRATION: Drill: Twist the waist in time with a 4/4 pulse.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -191,7 +186,6 @@ MUSIC: lesson_slow
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Incorporate sweeping arm gestures in response to the music.
 NARRATION: Step 4: Execute quick footwork patterns synchronized with the nono bell.
-NARRATION: Drill: Add sweeping arm gestures to the waist twist.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 
@@ -205,9 +199,7 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 ON SCREEN: Correction withheld until evidence is available
-ON SCREEN: Options card: Seated or supported option: Perform the waist twists and arm gestures while seated, focusing on torso mobility. · For children: A storytelling game where children mimic the 'story' through movement.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the waist twists and arm gestures while seated, focusing on torso mobility. · For children: A storytelling game where children mimic the 'story' through movement. (options are derived teaching suggestions, not facts from the sources)
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
@@ -218,7 +210,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Coordinate waist and arm movements..
+NARRATION: You can now: the building the dance of Kpanlogo.
 NARRATION: C. K. Ladzekpo, a Ghanaian master drummer, is a key figure who has documented and defined the cultural significance of the dance.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
@@ -271,9 +263,7 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 ON SCREEN: Correction withheld until evidence is available
-ON SCREEN: Options card: Seated or supported option: Perform the waist twists and arm gestures while seated, focusing on torso mobility. · For children: A storytelling game where children mimic the 'story' through movement.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the waist twists and arm gestures while seated, focusing on torso mobility. · For children: A storytelling game where children mimic the 'story' through movement. (options are derived teaching suggestions, not facts from the sources)
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`

@@ -92,11 +92,11 @@ NARRATION: Sources: 2 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Establish the circle formation · 13 min
+## Chapter 1 · First steps — the first steps of Thabal Chongba · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Establish the circle formation.
-NARRATION: Level: The Chain. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Thabal Chongba.
+NARRATION: Level: beginner. Difficulty of the dance overall: beginner.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -119,7 +119,6 @@ NEEDS: tempo, meter
 NARRATION: Step 1: Join hands with neighbors to form a continuous circle
 NARRATION: Step 2: Listen for the drum beat to establish the tempo
 NARRATION: Footwork from the sources: Hop on one foot and swing the free leg across
-NARRATION: Drill: Form a circle and practice clutching hands firmly but comfortably
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -127,7 +126,6 @@ MUSIC: lesson_slow
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Hop on one foot while simultaneously swinging the free leg across the front of the body
 NARRATION: Step 4: Shift weight and repeat the hop on the other foot to advance the circle clockwise or counter-clockwise
-NARRATION: Drill: Walk in a circle to the slow drum beat to find collective timing
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 
@@ -142,9 +140,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Breaking the chain of hands; losing the rhythmic synchronization with the drum.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the leg swing and arm-holding motion while seated in a circle, tapping feet to the rhythm. · For children: A 'follow the leader' style circle where the speed increases as the moon 'rises'.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the leg swing and arm-holding motion while seated in a circle, tapping feet to the rhythm. · For children: A 'follow the leader' style circle where the speed increases as the moon 'rises'. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: .
@@ -154,18 +150,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Establish the circle formation.
+NARRATION: You can now: the first steps of Thabal Chongba.
 NARRATION: Thabal Chongba is performed during Yaoshang, the Manipuri spring festival.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Master the leg movement · 13 min
+## Chapter 2 · Building the dance — the building the dance of Thabal Chongba · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Master the leg movement.
-NARRATION: Level: The Swing. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Thabal Chongba.
+NARRATION: Level: intermediate. Difficulty of the dance overall: beginner.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -187,7 +183,6 @@ NEEDS: tempo, meter
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Join hands with neighbors to form a continuous circle
 NARRATION: Step 2: Listen for the drum beat to establish the tempo
-NARRATION: Drill: Stand in place and practice swinging one leg across the other
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -196,7 +191,6 @@ MUSIC: lesson_slow
 NARRATION: Step 3: Hop on one foot while simultaneously swinging the free leg across the front of the body
 NARRATION: Step 4: Shift weight and repeat the hop on the other foot to advance the circle clockwise or counter-clockwise
 NARRATION: Thabal Hop: A rhythmic hop on one leg while the other leg swings across the body.
-NARRATION: Drill: Coordinate the swing with a small bounce on the standing leg
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -212,9 +206,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Breaking the chain of hands; losing the rhythmic synchronization with the drum.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the leg swing and arm-holding motion while seated in a circle, tapping feet to the rhythm. · For children: A 'follow the leader' style circle where the speed increases as the moon 'rises'.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the leg swing and arm-holding motion while seated in a circle, tapping feet to the rhythm. · For children: A 'follow the leader' style circle where the speed increases as the moon 'rises'. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: .
@@ -224,17 +216,17 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the leg movement.
+NARRATION: You can now: the building the dance of Thabal Chongba.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Combine hopping and advancing · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Thabal Chongba · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Combine hopping and advancing.
-NARRATION: Level: The Thabal Chongba. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Thabal Chongba.
+NARRATION: Level: advanced. Difficulty of the dance overall: beginner.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -256,14 +248,12 @@ NEEDS: tempo, meter
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Hop on one foot while simultaneously swinging the free leg across the front of the body
 NARRATION: Step 2: Shift weight and repeat the hop on the other foot to advance the circle clockwise or counter-clockwise
-NARRATION: Drill: Perform the hop-swing while moving slowly to the side
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Thabal Hop: A rhythmic hop on one leg while the other leg swings across the body.
-NARRATION: Drill: Respond to tempo changes in the music from slow to fast
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -279,9 +269,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Breaking the chain of hands; losing the rhythmic synchronization with the drum.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the leg swing and arm-holding motion while seated in a circle, tapping feet to the rhythm. · For children: A 'follow the leader' style circle where the speed increases as the moon 'rises'.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the leg swing and arm-holding motion while seated in a circle, tapping feet to the rhythm. · For children: A 'follow the leader' style circle where the speed increases as the moon 'rises'. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: .
@@ -291,7 +279,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Combine hopping and advancing.
+NARRATION: You can now: the dancing it fully of Thabal Chongba.
 NARRATION: Thabal Chongba is classified as a subclass of circle dance and Indian folk dance.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

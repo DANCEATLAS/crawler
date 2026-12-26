@@ -2,7 +2,7 @@
 
 *Status: draft · built 2026-12-26 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): a verified recording to listen to; licensed images (3 needed); teaching steps written out
+**Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; licensed images (3 needed); teaching steps written out
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)
@@ -47,12 +47,13 @@ MUSIC: diegetic (the video's own sound), underscore under narration
 NARRATION: Finger tutting is typically performed to hip-hop, electronic, or 'glitch' music that features sharp, percussive beats.
 NARRATION: The movements are often synchronized with 'clicks,' 'pops,' or 'snaps' in the audio track.
 NARRATION: Listen for the Synthesizers, Drum machines, Electronic percussion.
-NARRATION: The pulse is 4/4 at about 100 beats a minute.
+NARRATION: The pulse is 4/4.
 NARRATION: The music is characterized by crisp, clean electronic beats that provide clear 'points' for the dancer to hit. It often features a heavy emphasis on the snare or 'click' sounds to mirror the snapping movements of the finger joints.
 ON SCREEN: Instrument names on screen as each is mentioned
 ON SCREEN: Listen later: Naughty — Red Velvet - Irene & Seulgi; Shake It Off — Taylor Swift
 ON SCREEN: Waveform or rhythm-pattern graphic: Sharp, percussive hits with occasional glitchy or rapid subdivisions.
 MUSIC: the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original
+NEEDS: tempo
 
 ### 6. The costume and the setting (60 s) · `costume`
 NARRATION: There is no specific traditional costume, though practitioners often wear clothing that does not obstruct the view of the hands.
@@ -109,8 +110,9 @@ NARRATION: Count: 1-2-3-4-5-6-7-8. The meter is 4/4.
 NARRATION: Rhythm pattern: Sharp, percussive hits with occasional glitchy or rapid subdivisions..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 70 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
@@ -144,7 +146,7 @@ MUSIC: silence
 NARRATION: Count-in: 1-2-3-4-5-6-7-8.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 100 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
@@ -175,8 +177,9 @@ NARRATION: Count: 1-2-3-4-5-6-7-8. The meter is 4/4.
 NARRATION: Rhythm pattern: Sharp, percussive hits with occasional glitchy or rapid subdivisions..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 70 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
@@ -212,7 +215,7 @@ MUSIC: silence
 NARRATION: Count-in: 1-2-3-4-5-6-7-8.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Small, localized space directly in front of the dancer's body.
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 100 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
@@ -243,8 +246,9 @@ NARRATION: Count: 1-2-3-4-5-6-7-8. The meter is 4/4.
 NARRATION: Rhythm pattern: Sharp, percussive hits with occasional glitchy or rapid subdivisions..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 70 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
@@ -280,7 +284,7 @@ MUSIC: silence
 NARRATION: Count-in: 1-2-3-4-5-6-7-8.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Small, localized space directly in front of the dancer's body.
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 100 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
@@ -293,9 +297,9 @@ MUSIC: theme (10 s)
 
 ## Music brief (original, copyright-free)
 
-Original instrumental composition in the musical world of Finger Tutting (United States). Meter 4/4. Tempo about 100 bpm. Rhythm pattern: Sharp, percussive hits with occasional glitchy or rapid subdivisions.. Instruments: Synthesizers, Drum machines, Electronic percussion. Vocal style: Often instrumental or with rhythmic vocal samples.. Form: Repetitive, beat-driven loops.. Mood: Mechanical, Digital, Precise, Hypnotic. It should sound like this: The music is characterized by crisp, clean electronic beats that provide clear 'points' for the dancer to hit. It often features a heavy emphasis on the snare or 'click' sounds to mirror the snapping movements of the finger joints. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
+Original instrumental composition in the musical world of Finger Tutting (United States). Meter 4/4. Rhythm pattern: Sharp, percussive hits with occasional glitchy or rapid subdivisions.. Instruments: Synthesizers, Drum machines, Electronic percussion. Vocal style: Often instrumental or with rhythmic vocal samples.. Form: Repetitive, beat-driven loops.. Mood: Mechanical, Digital, Precise, Hypnotic. It should sound like this: The music is characterized by crisp, clean electronic beats that provide clear 'points' for the dancer to hit. It often features a heavy emphasis on the snare or 'click' sounds to mirror the snapping movements of the finger joints. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
 
-Tracks: theme (cold open and closing, 30 s); underscore (narration bed, low dynamics, 180 s); lesson_slow (chapters: step practice, 240 s, 70 bpm); lesson_full (chapters: dance it to the music, 240 s, 100 bpm)
+Tracks: theme (cold open and closing, 30 s); underscore (narration bed, low dynamics, 180 s); lesson_slow (chapters: step practice, 240 s); lesson_full (chapters: dance it to the music, 240 s)
 
 Listen before composing (never copy): Naughty — Red Velvet - Irene & Seulgi; Shake It Off — Taylor Swift
 

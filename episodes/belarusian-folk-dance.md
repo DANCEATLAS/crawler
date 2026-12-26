@@ -88,10 +88,10 @@ NARRATION: Sources: 2 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master circle floor geometry and basic 2/4 timing · 13 min
+## Chapter 1 · First steps — the first steps of Belarusian folk dance · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master circle floor geometry and basic 2/4 timing.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Belarusian folk dance.
 NARRATION: Level: beginner. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
@@ -112,7 +112,6 @@ NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Footwork from the sources: Free, quick, easy steps with jumping, chasing, and whirling depending on the genre
-NARRATION: Drill: Follow a leader in snake, gate, and circle floor pathways
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -120,7 +119,6 @@ COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
 NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Drill: Step in steady 2/4 meter with group walking cadence
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
@@ -130,7 +128,6 @@ NEEDS: teaching steps
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Coordinate basic hand gestures to convey cheerful emotion
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -138,9 +135,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid stiff, static upper body posture and blank facial expressions, as gesture and theatrical acting are essential to the style.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform expressive upper-body hand movements, rhythmic clapping, and head gestures to 2/4 meter while seated in a circle. · For children: Play traditional game dances like Repka or Dzhigun, taking turns chasing partners and forming gates for dancers to duck under.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform expressive upper-body hand movements, rhythmic clapping, and head gestures to 2/4 meter while seated in a circle. · For children: Play traditional game dances like Repka or Dzhigun, taking turns chasing partners and forming gates for dancers to duck under. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).
@@ -150,17 +145,17 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master circle floor geometry and basic 2/4 timing.
+NARRATION: You can now: the first steps of Belarusian folk dance.
 NARRATION: Originally rooted in East Slavic rituals, work, family life, love, and relationships, Belarusian folk dances convey the emotions, sentiment, and personality of the people.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Execute couple formations and rapid directional shifts · 13 min
+## Chapter 2 · Building the dance — the building the dance of Belarusian folk dance · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Execute couple formations and rapid directional shifts.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Belarusian folk dance.
 NARRATION: Level: intermediate. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
@@ -180,7 +175,6 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Drill: Partner travel steps in rapid ornamental patterns
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -190,7 +184,6 @@ NEEDS: teaching steps
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Kryzhachok bird imitation: Fast ornamental group couple movements imitating the flight or motions of a wild drake.
 NARRATION: Playful chase: Dynamic chasing movements between dancers to accomplish game-like goals in game dances.
-NARRATION: Drill: Transition cleanly between slow promenade and fast whirling
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -200,7 +193,6 @@ COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Incorporate playful chase patterns and responsive facial expressions
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -208,9 +200,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid stiff, static upper body posture and blank facial expressions, as gesture and theatrical acting are essential to the style.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform expressive upper-body hand movements, rhythmic clapping, and head gestures to 2/4 meter while seated in a circle. · For children: Play traditional game dances like Repka or Dzhigun, taking turns chasing partners and forming gates for dancers to duck under.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform expressive upper-body hand movements, rhythmic clapping, and head gestures to 2/4 meter while seated in a circle. · For children: Play traditional game dances like Repka or Dzhigun, taking turns chasing partners and forming gates for dancers to duck under. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).
@@ -220,17 +210,17 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Execute couple formations and rapid directional shifts.
+NARRATION: You can now: the building the dance of Belarusian folk dance.
 NARRATION: Key historic figures include Ihnat Bujnicki (founder of the Belarusian National Theatre in 1907), choreographers Larisa Aleksyutovich, K. Oleksyutovich, K. Muller, L. Lyashenko, I. Hvorost, and N. Chistyakov, as well as writer S. Byadulia and Russian composer Alexander Glazunov.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Perform signature stage choreography with dynamic jumps · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Belarusian folk dance · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Perform signature stage choreography with dynamic jumps.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Belarusian folk dance.
 NARRATION: Level: advanced. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
@@ -250,7 +240,6 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Drill: Lead dancer jumps and spins within circle game dances
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -260,7 +249,6 @@ NEEDS: teaching steps
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Kryzhachok bird imitation: Fast ornamental group couple movements imitating the flight or motions of a wild drake.
 NARRATION: Playful chase: Dynamic chasing movements between dancers to accomplish game-like goals in game dances.
-NARRATION: Drill: Synchronized 40-couple thick quadrille geometric figures
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -270,7 +258,6 @@ COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: High-tempo execution of Lyavonikha and Kryzhachok combinations
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -278,9 +265,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid stiff, static upper body posture and blank facial expressions, as gesture and theatrical acting are essential to the style.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform expressive upper-body hand movements, rhythmic clapping, and head gestures to 2/4 meter while seated in a circle. · For children: Play traditional game dances like Repka or Dzhigun, taking turns chasing partners and forming gates for dancers to duck under.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform expressive upper-body hand movements, rhythmic clapping, and head gestures to 2/4 meter while seated in a circle. · For children: Play traditional game dances like Repka or Dzhigun, taking turns chasing partners and forming gates for dancers to duck under. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).
@@ -290,7 +275,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Perform signature stage choreography with dynamic jumps.
+NARRATION: You can now: the dancing it fully of Belarusian folk dance.
 NARRATION: Subclass of East-Slavic folk dance, originating in ancient East Slavic rites.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

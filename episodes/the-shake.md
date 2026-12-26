@@ -90,11 +90,11 @@ NARRATION: Sources: 2 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Establish individual posture and leg trembling beat. · 13 min
+## Chapter 1 · First steps — the first steps of The Shake · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Establish individual posture and leg trembling beat..
-NARRATION: Level: Basic. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 1 — First steps. Today: the first steps of The Shake.
+NARRATION: Level: beginner. Difficulty of the dance overall: beginner.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -118,7 +118,6 @@ NEEDS: tempo
 NARRATION: Step 1: Stand independently without a partner.
 NARRATION: Step 2: Initiate a continuous trembling motion through the legs.
 NARRATION: Footwork from the sources: Basically no particular danced moves or steps; legs tremble continuously
-NARRATION: Drill: Stand solo and practice relaxed, continuous shaking through the knees and legs.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -127,7 +126,6 @@ COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Allow the head to shake rhythmically or erratically.
 NARRATION: Step 4: Gesticulate arbitrarily with the arms in response to the ostinato guitar beat.
-NARRATION: Drill: Isolate head shaking to the electric guitar ostinato.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
@@ -143,9 +141,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid structured partner steps, formal foot patterns, or rigid posture.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform gentle head shaking and rhythmic arm gestures while seated in a secure chair, maintaining soft knee taps. · For children: The Freeze-Shake Game: kids shake freely and tremble their limbs until the guitar ostinato stops.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform gentle head shaking and rhythmic arm gestures while seated in a secure chair, maintaining soft knee taps. · For children: The Freeze-Shake Game: kids shake freely and tremble their limbs until the guitar ostinato stops. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).
@@ -155,18 +151,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Establish individual posture and leg trembling beat..
+NARRATION: You can now: the first steps of The Shake.
 NARRATION: The Shake served as a social release mechanism for 1960s youth, exemplifying individualistic expression without the constraints of formal partner dancing.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Combine head, leg, and arbitrary arm movements. · 13 min
+## Chapter 2 · Building the dance — the building the dance of The Shake · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Combine head, leg, and arbitrary arm movements..
-NARRATION: Level: Intermediate. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of The Shake.
+NARRATION: Level: intermediate. Difficulty of the dance overall: beginner.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -189,7 +185,6 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Stand independently without a partner.
 NARRATION: Step 2: Initiate a continuous trembling motion through the legs.
-NARRATION: Drill: Layer arbitrary arm gesticulations over continuous leg trembling.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -200,7 +195,6 @@ NARRATION: Step 3: Allow the head to shake rhythmically or erratically.
 NARRATION: Step 4: Gesticulate arbitrarily with the arms in response to the ostinato guitar beat.
 NARRATION: Head Shake: Continuous shaking of the head in time with the driving R&B music.
 NARRATION: Leg Tremble: Rapid, tense trembling through the legs without structured footwork.
-NARRATION: Drill: Maintain tense jerkiness across the whole body for a full musical phrase.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -217,9 +211,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid structured partner steps, formal foot patterns, or rigid posture.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform gentle head shaking and rhythmic arm gestures while seated in a secure chair, maintaining soft knee taps. · For children: The Freeze-Shake Game: kids shake freely and tremble their limbs until the guitar ostinato stops.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform gentle head shaking and rhythmic arm gestures while seated in a secure chair, maintaining soft knee taps. · For children: The Freeze-Shake Game: kids shake freely and tremble their limbs until the guitar ostinato stops. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).
@@ -229,18 +221,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Combine head, leg, and arbitrary arm movements..
+NARRATION: You can now: the building the dance of The Shake.
 NARRATION: While individual dancers were non-professional participants in the Mod scene, musician and composer Laurie Johnson stands out for capturing the movement's sonic marker in his 1965 album 'The Shake LP'.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Achieve complete freestyle immersion in an R&B environment. · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of The Shake · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Achieve complete freestyle immersion in an R&B environment..
-NARRATION: Level: Advanced. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of The Shake.
+NARRATION: Level: advanced. Difficulty of the dance overall: beginner.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -263,7 +255,6 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Allow the head to shake rhythmically or erratically.
 NARRATION: Step 2: Gesticulate arbitrarily with the arms in response to the ostinato guitar beat.
-NARRATION: Drill: Freestyle continuously without using formal steps or fixed patterns.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -272,7 +263,6 @@ COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Head Shake: Continuous shaking of the head in time with the driving R&B music.
 NARRATION: Leg Tremble: Rapid, tense trembling through the legs without structured footwork.
-NARRATION: Drill: Respond directly to live or loud ostinato guitar riffs.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -289,9 +279,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid structured partner steps, formal foot patterns, or rigid posture.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform gentle head shaking and rhythmic arm gestures while seated in a secure chair, maintaining soft knee taps. · For children: The Freeze-Shake Game: kids shake freely and tremble their limbs until the guitar ostinato stops.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform gentle head shaking and rhythmic arm gestures while seated in a secure chair, maintaining soft knee taps. · For children: The Freeze-Shake Game: kids shake freely and tremble their limbs until the guitar ostinato stops. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).
@@ -301,7 +289,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Achieve complete freestyle immersion in an R&B environment..
+NARRATION: You can now: the dancing it fully of The Shake.
 NARRATION: The Shake evolved directly from the blue beat style within the Mod scene and displaced the Twist as the dominant British fad dance of 1965.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

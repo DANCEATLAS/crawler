@@ -114,7 +114,7 @@
    "level_notes": "The difficulty lies in the tempo transition; the steps themselves are basic walking and skipping."
   },
   "music_profile": {
-   "tempo_bpm": "Slow (approx. 60-70 BPM) then Fast (approx. 120-140 BPM)",
+   "tempo_bpm": "not described in sources",
    "meter": "3/8 and 2/4",
    "rhythm_pattern": "8 bars of slow triple meter followed by 8 bars of fast duple meter (4+4 repeated).",
    "instruments": [
@@ -181,42 +181,14 @@
     "The story of Princess Marie’s 1825 wedding march requirement.",
     "Closing scene: A modern recreation of the dance clearing a hall."
    ],
-   "lesson_ladder": [
-    {
-     "level": "The Stately Walk",
-     "goal": "Master the 3/8 processional",
-     "drills": [
-      "Walking on the beat in 3/8 time",
-      "Pairing up and maintaining distance in a line",
-      "Adding a slight dip on the first beat of each bar"
-     ]
-    },
-    {
-     "level": "The Gear Shift",
-     "goal": "Transition between meters",
-     "drills": [
-      "Clapping the 3/8 rhythm then switching to 2/4 on a cue",
-      "Walking slow then immediately skipping fast",
-      "Practicing the transition with a partner without breaking hand-hold"
-     ]
-    },
-    {
-     "level": "The Kehraus Circle",
-     "goal": "Execute the fast Rundtanz",
-     "drills": [
-      "Circular skipping in a group",
-      "Maintaining the 2/4 tempo while rotating as a pair",
-      "The final 'clear-out' exit move"
-     ]
-    }
-   ],
+   "lesson_ladder": [],
    "visual_motifs": [
     "A grandfather clock ticking",
     "A wedding candle being blown out",
     "The sheet music of 'The Nutcracker' highlighting the quote",
     "Spinning wooden floorboards"
    ],
-   "instructor_persona": "A traditional German Tanzmeister (dance master) with a stopwatch and a sense of humor about party-goers who stay too late.",
+   "instructor_persona": "",
    "music_cue": "The transition point in Tchaikovsky's 'Grandfather Dance' where the tempo doubles."
   },
   "connections": [
@@ -233,26 +205,7 @@
   ],
   "tradition_status": "revived",
   "adaptations": {
-   "seniors": {
-    "seated_version": "Perform the 3/8 section with rhythmic foot tapping and the 2/4 section with faster hand clapping on the knees.",
-    "standing_version": "Maintain the walking pace throughout both sections to avoid the balance challenge of skipping.",
-    "tempo_and_range": "Keep the 2/4 section at a moderate walking pace; reduce the circle's rotation speed.",
-    "counts": "1-2-3 for the slow part; 1-2, 1-2 for the fast part.",
-    "avoid": [
-     "Rapid spinning",
-     "Skipping steps",
-     "Sudden changes in direction"
-    ]
-   },
-   "children": {
-    "game_version": "A 'musical chairs' style game where children must find a new partner during the 2/4 transition.",
-    "duration_minutes": "3",
-    "counts": "Big steps for 3/8; tiny 'mouse' steps for 2/4.",
-    "avoid": [
-     "Complex lyrics",
-     "Long processional lines"
-    ]
-   },
+   "withheld": "not written: nothing in the sources teaches it",
    "derived": true
   },
   "confidence": 1.0,
@@ -355,5 +308,10 @@
  "unesco_ref": null,
  "unesco_related": null,
  "coords": null,
- "llm_calls": 64
+ "llm_calls": 64,
+ "tempo_check": {
+  "on": "2026-12-26",
+  "stands_in_the_sources": false,
+  "was": "Slow (approx. 60-70 BPM) then Fast (approx. 120-140 BPM)"
+ }
 }

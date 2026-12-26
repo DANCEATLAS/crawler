@@ -88,11 +88,11 @@ NARRATION: Sources: 3 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the basic step pattern · 13 min
+## Chapter 1 · First steps — the first steps of Pravo Horo · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the basic step pattern.
-NARRATION: Level: Beginner. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Pravo Horo.
+NARRATION: Level: beginner. Difficulty of the dance overall: beginner.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -115,7 +115,6 @@ NEEDS: tempo
 NARRATION: Step 1: Step R foot forward and slightly diagonally R
 NARRATION: Step 2: Step L foot next to R
 NARRATION: Footwork from the sources: Quick-quick-slow-slow pattern with sliding motions on the first two steps.
-NARRATION: Drill: Practice the quick-quick-slow-slow rhythm in place
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -124,7 +123,6 @@ COUNTS: 7-8 and 1-2-3-4-5 · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Step R foot forward and slightly diagonally R
 NARRATION: Step 4: Step L foot forward and slightly diagonally to R
-NARRATION: Drill: Add the forward/backward step progression
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 7-8 and 1-2-3-4-5 · repetitions: 3
@@ -133,7 +131,6 @@ COUNTS: 7-8 and 1-2-3-4-5 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Focus on knee flexion
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -141,9 +138,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid locking knees; maintain constant flexion.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the arm movements and upper body sway while seated. · For children: A follow-the-leader line game using the basic step.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the arm movements and upper body sway while seated. · For children: A follow-the-leader line game using the basic step. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 7-8 and 1-2-3-4-5.
@@ -153,7 +148,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the basic step pattern.
+NARRATION: You can now: the first steps of Pravo Horo.
 NARRATION: A social dance for celebrations; it is considered the national dance of Bulgaria, Albania, and North Macedonia.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
@@ -212,9 +207,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid locking knees; maintain constant flexion.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the arm movements and upper body sway while seated. · For children: A follow-the-leader line game using the basic step.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the arm movements and upper body sway while seated. · For children: A follow-the-leader line game using the basic step. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 7-8 and 1-2-3-4-5.
@@ -279,9 +272,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid locking knees; maintain constant flexion.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the arm movements and upper body sway while seated. · For children: A follow-the-leader line game using the basic step.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the arm movements and upper body sway while seated. · For children: A follow-the-leader line game using the basic step. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 7-8 and 1-2-3-4-5.

@@ -2,7 +2,7 @@
  "slug": "kolo",
  "name": "Kolo",
  "pack_version": "e2",
- "built_at": "2026-12-26T03:48:18Z",
+ "built_at": "2026-12-26T07:57:20Z",
  "researched_at": "2026-12-05T19:11:47Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -127,7 +127,7 @@
      "The music is generally fast-paced and instrumental.",
      "Primary instruments include the accordion, violin, frula (flute), kaval, and stringed instruments like the tamburica and šargija.",
      "Listen for the Accordion, Violin, Frula, Tamburica.",
-     "The pulse is 2/4 at about 120 beats a minute.",
+     "The pulse is 2/4.",
      "A high-energy, driving sound dominated by the rapid bellows-work of the accordion or the piercing trills of the frula flute, supported by rhythmic string accompaniment."
     ],
     "on_screen": [
@@ -135,7 +135,10 @@
      "Listen later: Slavonic Dances, Op. 72, No. 7 — Antonín Dvořák; Mercedes Kolo — Siniša Tufegdžič; Slavonic Dances / Carnival Overture — Antonín Dvořák (1993)",
      "Waveform or rhythm-pattern graphic: Fast, driving eighth or sixteenth note patterns with syncopated accents"
     ],
-    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original"
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "tempo"
+    ]
    },
    {
     "code": "costume",
@@ -217,16 +220,16 @@
   {
    "chapter": 1,
    "title": "First steps",
-   "goal": "Master the grip and the circle formation",
-   "level": "The Link",
+   "goal": "the first steps of Kolo",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 1 — First steps. Today: Master the grip and the circle formation.",
-      "Level: The Link. Difficulty of the dance overall: beginner."
+      "Chapter 1 — First steps. Today: the first steps of Kolo.",
+      "Level: beginner. Difficulty of the dance overall: beginner."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -258,9 +261,12 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 84 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
@@ -269,8 +275,7 @@
      "narration": [
       "Step 1: Join the circle by grasping the neighbors' hands or waists",
       "Step 2: Maintain a steady, upright torso with minimal upper body movement",
-      "Footwork from the sources: Small, quick steps; syncopated ornaments; rhythmic stamping in silent variants.",
-      "Drill: Hand-holding vs waist-holding positions"
+      "Footwork from the sources: Small, quick steps; syncopated ornaments; rhythmic stamping in silent variants."
      ],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); three repetitions",
@@ -286,8 +291,7 @@
      "duration_s": 150,
      "narration": [
       "Step 3: Execute small, rhythmic steps following the lead dancer (kolovođa)",
-      "Step 4: Incorporate syncopated accents or 'shaking' (drmeš) as the tempo increases",
-      "Drill: Maintaining circle spacing while walking"
+      "Step 4: Incorporate syncopated accents or 'shaking' (drmeš) as the tempo increases"
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo"
@@ -303,8 +307,7 @@
      "narration": [
       "Step A, then Step B, without stopping. Slow first.",
       "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: Following the direction of the leader"
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
      ],
      "on_screen": [
       "Split screen: front view / back view",
@@ -320,14 +323,10 @@
       "Excessive arm swinging or torso swaying which breaks the traditional aesthetic."
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Dancers sit in a circle and perform the rhythmic foot tapping and side-to-side leg movements while holding hands. · For children: A 'follow the leader' game where the kolovođa chooses different speeds or simple foot patterns for the circle to mimic."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Dancers sit in a circle and perform the rhythmic foot tapping and side-to-side leg movements while holding hands.",
-      "For children: A 'follow the leader' game where the kolovođa chooses different speeds or simple foot patterns for the circle to mimic."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -340,7 +339,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 120 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -349,7 +348,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Master the grip and the circle formation.",
+      "You can now: the first steps of Kolo.",
       "Kolo is performed at major life transitions and communal celebrations, including weddings and religious feasts.",
       "Next: Chapter 2."
      ],
@@ -364,16 +363,16 @@
   {
    "chapter": 2,
    "title": "Building the dance",
-   "goal": "Basic 2/4 footwork",
-   "level": "The Pulse",
+   "goal": "the building the dance of Kolo",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 2 — Building the dance. Today: Basic 2/4 footwork.",
-      "Level: The Pulse. Difficulty of the dance overall: beginner."
+      "Chapter 2 — Building the dance. Today: the building the dance of Kolo.",
+      "Level: intermediate. Difficulty of the dance overall: beginner."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -405,9 +404,12 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 84 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
@@ -415,8 +417,7 @@
      "duration_s": 150,
      "narration": [
       "Step 1: Join the circle by grasping the neighbors' hands or waists",
-      "Step 2: Maintain a steady, upright torso with minimal upper body movement",
-      "Drill: Small side-steps in rhythm"
+      "Step 2: Maintain a steady, upright torso with minimal upper body movement"
      ],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); three repetitions",
@@ -434,8 +435,7 @@
       "Step 3: Execute small, rhythmic steps following the lead dancer (kolovođa)",
       "Step 4: Incorporate syncopated accents or 'shaking' (drmeš) as the tempo increases",
       "Drmeš: A rhythmic shaking or vibrating of the body triggered by rapid footwork.",
-      "Syncopated Step: Ornamental footwork added by experienced dancers to break the basic pulse.",
-      "Drill: Keeping the upper body still while legs move"
+      "Syncopated Step: Ornamental footwork added by experienced dancers to break the basic pulse."
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo",
@@ -452,8 +452,7 @@
      "narration": [
       "Step A, then Step B, without stopping. Slow first.",
       "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: The 'drmeš' shaking technique"
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
      ],
      "on_screen": [
       "Split screen: front view / back view",
@@ -469,14 +468,10 @@
       "Excessive arm swinging or torso swaying which breaks the traditional aesthetic."
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Dancers sit in a circle and perform the rhythmic foot tapping and side-to-side leg movements while holding hands. · For children: A 'follow the leader' game where the kolovođa chooses different speeds or simple foot patterns for the circle to mimic."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Dancers sit in a circle and perform the rhythmic foot tapping and side-to-side leg movements while holding hands.",
-      "For children: A 'follow the leader' game where the kolovođa chooses different speeds or simple foot patterns for the circle to mimic."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -489,7 +484,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 120 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -498,7 +493,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Basic 2/4 footwork.",
+      "You can now: the building the dance of Kolo.",
       "Professional ensembles such as 'Kolo' and 'Venac' (Serbia), 'Lado' (Croatia), and 'Tanec' (North Macedonia) are central to its preservation.",
       "Next: Chapter 3."
      ],
@@ -513,16 +508,16 @@
   {
    "chapter": 3,
    "title": "Dancing it fully",
-   "goal": "Syncopation and speed",
-   "level": "The Ornament",
+   "goal": "the dancing it fully of Kolo",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 3 — Dancing it fully. Today: Syncopation and speed.",
-      "Level: The Ornament. Difficulty of the dance overall: beginner."
+      "Chapter 3 — Dancing it fully. Today: the dancing it fully of Kolo.",
+      "Level: advanced. Difficulty of the dance overall: beginner."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -554,9 +549,12 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 84 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
@@ -564,8 +562,7 @@
      "duration_s": 150,
      "narration": [
       "Step 1: Execute small, rhythmic steps following the lead dancer (kolovođa)",
-      "Step 2: Incorporate syncopated accents or 'shaking' (drmeš) as the tempo increases",
-      "Drill: Adding double-time steps"
+      "Step 2: Incorporate syncopated accents or 'shaking' (drmeš) as the tempo increases"
      ],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); three repetitions",
@@ -581,8 +578,7 @@
      "duration_s": 150,
      "narration": [
       "Drmeš: A rhythmic shaking or vibrating of the body triggered by rapid footwork.",
-      "Syncopated Step: Ornamental footwork added by experienced dancers to break the basic pulse.",
-      "Drill: Stamping patterns for the silent variant"
+      "Syncopated Step: Ornamental footwork added by experienced dancers to break the basic pulse."
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo",
@@ -599,8 +595,7 @@
      "narration": [
       "Step A, then Step B, without stopping. Slow first.",
       "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: Leading the chain as the kolovođa"
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
      ],
      "on_screen": [
       "Split screen: front view / back view",
@@ -616,14 +611,10 @@
       "Excessive arm swinging or torso swaying which breaks the traditional aesthetic."
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Dancers sit in a circle and perform the rhythmic foot tapping and side-to-side leg movements while holding hands. · For children: A 'follow the leader' game where the kolovođa chooses different speeds or simple foot patterns for the circle to mimic."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Dancers sit in a circle and perform the rhythmic foot tapping and side-to-side leg movements while holding hands.",
-      "For children: A 'follow the leader' game where the kolovođa chooses different speeds or simple foot patterns for the circle to mimic."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -636,7 +627,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 120 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -645,7 +636,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Syncopation and speed.",
+      "You can now: the dancing it fully of Kolo.",
       "Kolo belongs to the broader family of Balkan circle dances, sharing structural similarities with the Romanian 'hora', Bulgarian 'horo', Macedonian 'oro', and Ukrainian 'kolomyika'.",
       "You know the dance. Go and dance it with people."
      ],
@@ -662,7 +653,7 @@
   "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
   "rights_status": "not_assessed",
   "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
-  "tempo_bpm": 120,
+  "tempo_bpm": null,
   "meter": "2/4",
   "rhythm_pattern": "Fast, driving eighth or sixteenth note patterns with syncopated accents",
   "instruments": [
@@ -687,7 +678,7 @@
    "Mercedes Kolo — Siniša Tufegdžič",
    "Slavonic Dances / Carnival Overture — Antonín Dvořák (1993)"
   ],
-  "prompt": "Original instrumental composition in the musical world of Kolo (Serbia). Meter 2/4. Tempo about 120 bpm. Rhythm pattern: Fast, driving eighth or sixteenth note patterns with syncopated accents. Instruments: Accordion, Violin, Frula, Tamburica, Šargija, Kaval. Vocal style: Generally instrumental; occasionally accompanied by communal singing in specific regions. Form: Repetitive melodic cycles that increase in intensity. Mood: energetic, communal, fast, celebratory. It should sound like this: A high-energy, driving sound dominated by the rapid bellows-work of the accordion or the piercing trills of the frula flute, supported by rhythmic string accompaniment. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "prompt": "Original instrumental composition in the musical world of Kolo (Serbia). Meter 2/4. Rhythm pattern: Fast, driving eighth or sixteenth note patterns with syncopated accents. Instruments: Accordion, Violin, Frula, Tamburica, Šargija, Kaval. Vocal style: Generally instrumental; occasionally accompanied by communal singing in specific regions. Form: Repetitive melodic cycles that increase in intensity. Mood: energetic, communal, fast, celebratory. It should sound like this: A high-energy, driving sound dominated by the rapid bellows-work of the accordion or the piercing trills of the frula flute, supported by rhythmic string accompaniment. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
   "tracks": [
    {
     "id": "theme",
@@ -703,13 +694,13 @@
     "id": "lesson_slow",
     "use": "chapters: step practice",
     "length_s": 240,
-    "tempo_bpm": 84
+    "tempo_bpm": null
    },
    {
     "id": "lesson_full",
     "use": "chapters: dance it to the music",
     "length_s": 240,
-    "tempo_bpm": 120
+    "tempo_bpm": null
    }
   ],
   "rules": [
@@ -813,6 +804,7 @@
   "steps_as_taught": []
  },
  "gaps": [
+  "tempo (bpm)",
   "the hero video's vision check"
  ],
  "sources": [
@@ -825,6 +817,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "f057ae86668433eecca6349116e33e0e52ae7a683af15ae4dd0ab5f233257f5f",
+ "input_fingerprint": "2b39b756a5190c495ede5722711d6073b4c4b5d400edb5b7130fa7fb3baea8d8",
  "hero_checked": null
 }

@@ -91,11 +91,11 @@ NARRATION: Sources: 8 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the basic waltz step · 13 min
+## Chapter 1 · First steps — the first steps of Apache · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the basic waltz step.
-NARRATION: Level: Beginner. Difficulty of the dance overall: advanced.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Apache.
+NARRATION: Level: beginner. Difficulty of the dance overall: advanced.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -118,7 +118,6 @@ NEEDS: tempo
 NARRATION: Step 1: Waltz step sequence
 NARRATION: Step 2: Mock slap/punch sequence
 NARRATION: Footwork from the sources: Waltz-based steps interrupted by lunges and combat footwork
-NARRATION: Drill: Waltz box step
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -127,7 +126,6 @@ COUNTS: 1-2-3, 2-2-3 (three counts a bar) · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Controlled lift or throw
 NARRATION: Step 4: Struggle and recovery
-NARRATION: Drill: Partner connection
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-2-3, 2-2-3 (three counts a bar) · repetitions: 3
@@ -143,9 +141,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Unsupervised stage combat, improper lifting techniques, and lack of partner communication.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Seated waltz arm movements and rhythmic swaying. · For children: A rhythmic movement game focusing on waltz steps and dramatic acting.
 MUSIC: silence
-OPTIONS: Seated or supported option: Seated waltz arm movements and rhythmic swaying. · For children: A rhythmic movement game focusing on waltz steps and dramatic acting. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3, 2-2-3 (three counts a bar).
@@ -155,18 +151,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the basic waltz step.
+NARRATION: You can now: the first steps of Apache.
 NARRATION: Originally a theatrical performance piece for cabarets and music halls.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Integrate dramatic gestures · 13 min
+## Chapter 2 · Building the dance — the building the dance of Apache · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Integrate dramatic gestures.
-NARRATION: Level: Intermediate. Difficulty of the dance overall: advanced.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Apache.
+NARRATION: Level: intermediate. Difficulty of the dance overall: advanced.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -188,7 +184,6 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Waltz step sequence
 NARRATION: Step 2: Mock slap/punch sequence
-NARRATION: Drill: Mock slap timing
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -199,7 +194,6 @@ NARRATION: Step 3: Controlled lift or throw
 NARRATION: Step 4: Struggle and recovery
 NARRATION: The Throw: The male partner throws the female partner to the ground.
 NARRATION: The Lift: The male partner lifts the female partner while she struggles.
-NARRATION: Drill: Dramatic posture
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -216,9 +210,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Unsupervised stage combat, improper lifting techniques, and lack of partner communication.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Seated waltz arm movements and rhythmic swaying. · For children: A rhythmic movement game focusing on waltz steps and dramatic acting.
 MUSIC: silence
-OPTIONS: Seated or supported option: Seated waltz arm movements and rhythmic swaying. · For children: A rhythmic movement game focusing on waltz steps and dramatic acting. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3, 2-2-3 (three counts a bar).
@@ -228,18 +220,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Integrate dramatic gestures.
+NARRATION: You can now: the building the dance of Apache.
 NARRATION: Max Dearly, Maurice Mouvet, Mistinguett, Leona, and later performers like Clara Bow and Buster Keaton.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Execute controlled lifts · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Apache · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Execute controlled lifts.
-NARRATION: Level: Advanced. Difficulty of the dance overall: advanced.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Apache.
+NARRATION: Level: advanced. Difficulty of the dance overall: advanced.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -261,7 +253,6 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Controlled lift or throw
 NARRATION: Step 2: Struggle and recovery
-NARRATION: Drill: Safe lifting mechanics
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -270,7 +261,6 @@ COUNTS: 1-2-3, 2-2-3 (three counts a bar) · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: The Throw: The male partner throws the female partner to the ground.
 NARRATION: The Lift: The male partner lifts the female partner while she struggles.
-NARRATION: Drill: Choreographed struggle
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -287,9 +277,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Unsupervised stage combat, improper lifting techniques, and lack of partner communication.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Seated waltz arm movements and rhythmic swaying. · For children: A rhythmic movement game focusing on waltz steps and dramatic acting.
 MUSIC: silence
-OPTIONS: Seated or supported option: Seated waltz arm movements and rhythmic swaying. · For children: A rhythmic movement game focusing on waltz steps and dramatic acting. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3, 2-2-3 (three counts a bar).
@@ -299,7 +287,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Execute controlled lifts.
+NARRATION: You can now: the dancing it fully of Apache.
 NARRATION: Evolved from Parisian street culture and the 'cake-walk' variations performed by Mistinguett.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

@@ -93,11 +93,11 @@ NARRATION: Sources: 2 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master basic flag holding and steady vertical drop-spins. · 13 min
+## Chapter 1 · First steps — the first steps of Winterguard · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master basic flag holding and steady vertical drop-spins..
-NARRATION: Level: Beginner. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Winterguard.
+NARRATION: Level: beginner. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -121,7 +121,6 @@ NEEDS: tempo
 NARRATION: Step 1: Standard spin posture set in parallel or turned-out position
 NARRATION: Step 2: Right-handed drop-spin using the equipment neck or pole axis
 NARRATION: Footwork from the sources: Ballet tendus, degagés, chasse steps, jazz runs, and contemporary floor transitions executed while tracking and controlling equipment in flight.
-NARRATION: Drill: Stand in parallel position and practise flag grip at tape marker.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -130,7 +129,6 @@ COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Prep dip and release toss into single or multiple aerial rotations
 NARRATION: Step 4: Catch in drop-spin or split-hand position catching equipment by key spotter tape
-NARRATION: Drill: Execute 16 consecutive right-handed drop-spins on steady 4/4 counts.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
@@ -139,7 +137,6 @@ COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Add a basic side-step transition between 8-count spin blocks.
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -147,9 +144,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid poor spatial awareness of surrounding performers while equipment is aloft; avoid spinning without protective electrical tape on heavy wooden equipment ends.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Performers execute seated flag flourishes, hand drop-spins, and rhythmic arm sweeps using lightweight short-pole flags while remaining comfortably seated in a sturdy chair. · For children: Spin & Catch Freeze Game: Children form a safe circle with soft lightweight mini-flags, performing synchronized drop-spins to music and freezing in a dance pose when the music stops.
 MUSIC: silence
-OPTIONS: Seated or supported option: Performers execute seated flag flourishes, hand drop-spins, and rhythmic arm sweeps using lightweight short-pole flags while remaining comfortably seated in a sturdy chair. · For children: Spin & Catch Freeze Game: Children form a safe circle with soft lightweight mini-flags, performing synchronized drop-spins to music and freezing in a dance pose when the music stops. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4-5-6-7-8.
@@ -159,18 +154,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master basic flag holding and steady vertical drop-spins..
+NARRATION: You can now: the first steps of Winterguard.
 NARRATION: Winterguard is fundamentally a competitive performance sport, often referred to by WGI as the 'Sport of the Arts.' Routines are designed for regional circuit contests and national or international championship events.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Execute single rifle tosses while maintaining dance footwork. · 13 min
+## Chapter 2 · Building the dance — the building the dance of Winterguard · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Execute single rifle tosses while maintaining dance footwork..
-NARRATION: Level: Intermediate. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Winterguard.
+NARRATION: Level: intermediate. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -192,7 +187,6 @@ NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Contemporary dance floor-work transition incorporating lyrical or jazz extensions
-NARRATION: Drill: Hold rifle at neck and swivel in solid prep stance.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -201,7 +195,6 @@ COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Drop-spin: Continuous vertical equipment rotation initiated by hand toggling at the axis of the flag pole or rifle neck.
 NARRATION: Rifle Toss: Releasing a prop rifle from a dip into multiple lofted aerial rotations before catching cleanly by the neck and butt.
-NARRATION: Drill: Execute a dip-and-release single toss, catching cleanly at neck and butt.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -211,7 +204,6 @@ COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Perform a single toss while completing a step-ball-change turn underneath.
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -219,9 +211,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid poor spatial awareness of surrounding performers while equipment is aloft; avoid spinning without protective electrical tape on heavy wooden equipment ends.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Performers execute seated flag flourishes, hand drop-spins, and rhythmic arm sweeps using lightweight short-pole flags while remaining comfortably seated in a sturdy chair. · For children: Spin & Catch Freeze Game: Children form a safe circle with soft lightweight mini-flags, performing synchronized drop-spins to music and freezing in a dance pose when the music stops.
 MUSIC: silence
-OPTIONS: Seated or supported option: Performers execute seated flag flourishes, hand drop-spins, and rhythmic arm sweeps using lightweight short-pole flags while remaining comfortably seated in a sturdy chair. · For children: Spin & Catch Freeze Game: Children form a safe circle with soft lightweight mini-flags, performing synchronized drop-spins to music and freezing in a dance pose when the music stops. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4-5-6-7-8.
@@ -231,18 +221,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Execute single rifle tosses while maintaining dance footwork..
+NARRATION: You can now: the building the dance of Winterguard.
 NARRATION: Instructional roles within winterguard ensembles are specialized into equipment instructors, dance instructors, drill instructors, and unit directors.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Combine complex sabre catches with contemporary floor spins and group drill choreography. · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Winterguard · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Combine complex sabre catches with contemporary floor spins and group drill choreography..
-NARRATION: Level: Advanced. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Winterguard.
+NARRATION: Level: advanced. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -265,7 +255,6 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Catch in drop-spin or split-hand position catching equipment by key spotter tape
 NARRATION: Step 2: Contemporary dance floor-work transition incorporating lyrical or jazz extensions
-NARRATION: Drill: Spin sabre by the hilt into a double loft toss.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -273,7 +262,6 @@ COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Sabre Blade Catch: Snatching a rotating metal or plastic sabre from mid-air directly by its taped blade.
-NARRATION: Drill: Execute a floor roll during the apex of the sabre flight.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -283,7 +271,6 @@ COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Catch the sabre blade precisely at the designated spotter tape on count 1.
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -291,9 +278,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid poor spatial awareness of surrounding performers while equipment is aloft; avoid spinning without protective electrical tape on heavy wooden equipment ends.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Performers execute seated flag flourishes, hand drop-spins, and rhythmic arm sweeps using lightweight short-pole flags while remaining comfortably seated in a sturdy chair. · For children: Spin & Catch Freeze Game: Children form a safe circle with soft lightweight mini-flags, performing synchronized drop-spins to music and freezing in a dance pose when the music stops.
 MUSIC: silence
-OPTIONS: Seated or supported option: Performers execute seated flag flourishes, hand drop-spins, and rhythmic arm sweeps using lightweight short-pole flags while remaining comfortably seated in a sturdy chair. · For children: Spin & Catch Freeze Game: Children form a safe circle with soft lightweight mini-flags, performing synchronized drop-spins to music and freezing in a dance pose when the music stops. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4-5-6-7-8.
@@ -303,7 +288,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Combine complex sabre catches with contemporary floor spins and group drill choreography..
+NARRATION: You can now: the dancing it fully of Winterguard.
 NARRATION: Derived directly from military color guard flag-bearing traditions and drum and bugle corps visual sections.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

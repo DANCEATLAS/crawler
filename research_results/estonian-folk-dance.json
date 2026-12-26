@@ -154,7 +154,7 @@
    "level_notes": "Beginners focus on the grounded 'flat-foot' feel and basic couple coordination."
   },
   "music_profile": {
-   "tempo_bpm": "80-120",
+   "tempo_bpm": "not described in sources",
    "meter": "3/4 or 2/4",
    "rhythm_pattern": "Steady, grounded pulses with emphasis on the first beat.",
    "instruments": [
@@ -220,31 +220,14 @@
     "A costume maker details the parish-specific embroidery on a skirt.",
     "The final scene: thousands of dancers on the Kalevi Keskstaadion forming a giant sun motif."
    ],
-   "lesson_ladder": [
-    {
-     "level": "The Grounding",
-     "goal": "Master the flat-foot walk",
-     "drills": [
-      "Walking in 3/4 time keeping the heel and toe hitting simultaneously",
-      "Maintaining a level head height while moving (no bouncing)"
-     ]
-    },
-    {
-     "level": "The Connection",
-     "goal": "Basic couple rotation",
-     "drills": [
-      "Closed position hold with steady torso",
-      "Rotating 360 degrees over six counts using flat steps"
-     ]
-    }
-   ],
+   "lesson_ladder": [],
    "visual_motifs": [
     "Geometric patterns from above",
     "Intricate silver brooches",
     "Striped wool skirts in motion",
     "The green grass of the stadium"
    ],
-   "instructor_persona": "A seasoned 'tantsujuht' (dance leader) who emphasizes precision, heritage, and the collective spirit.",
+   "instructor_persona": "",
    "music_cue": "A solo torupill (bagpipe) melody that slowly swells into a full folk orchestra."
   },
   "connections": [
@@ -261,24 +244,7 @@
   ],
   "tradition_status": "living",
   "adaptations": {
-   "seniors": {
-    "seated_version": "Perform the 3/4 rhythmic tapping with feet while seated; arm movements mimic the weaving patterns of the group dances.",
-    "standing_version": "Slowed-down walking steps without rotation to maintain balance.",
-    "tempo_and_range": "Reduced tempo; focus on small, controlled steps.",
-    "counts": "Clear 1-2-3 pulse.",
-    "avoid": [
-     "Rapid rotations",
-     "Backward steps without support"
-    ]
-   },
-   "children": {
-    "game_version": "The 'Kaerajaan' mimicry steps, imitating farm tasks or animals.",
-    "duration_minutes": "15",
-    "counts": "Simple 1-2 or 1-2-3 counts.",
-    "avoid": [
-     "Complex geometric formations requiring high precision"
-    ]
-   },
+   "withheld": "not written: nothing in the sources teaches it",
    "derived": true
   },
   "confidence": 0.95,
@@ -374,5 +340,10 @@
  "unesco_ref": null,
  "unesco_related": null,
  "coords": null,
- "llm_calls": 75
+ "llm_calls": 75,
+ "tempo_check": {
+  "on": "2026-12-26",
+  "stands_in_the_sources": false,
+  "was": "80-120"
+ }
 }

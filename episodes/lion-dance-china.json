@@ -2,7 +2,7 @@
  "slug": "lion-dance-china",
  "name": "Lion Dance",
  "pack_version": "e2",
- "built_at": "2026-12-26T03:48:18Z",
+ "built_at": "2026-12-26T07:57:20Z",
  "researched_at": "2026-12-17T16:35:08Z",
  "qc_score": 10.0,
  "status": "withheld-chapters",
@@ -125,7 +125,7 @@
      "The dance is driven by a loud percussion ensemble.",
      "Central to the musical accompaniment is a large Chinese barrel drum (shigu), played with wooden beaters, accompanied by heavy brass cymbals and gongs.",
      "Listen for the Shigu (Chinese barrel drum), Luogu (cymbals), Gong.",
-     "The pulse is 4/4 at about 110 beats a minute.",
+     "The pulse is 4/4.",
      "A resonant, driving soundscape created by heavy wooden drumstick strikes on a tight hide drumhead, accompanied by sharp brass cymbal crashes and booming gong accents."
     ],
     "on_screen": [
@@ -133,7 +133,10 @@
      "Verified recording — MISSING",
      "Waveform or rhythm-pattern graphic: Syncopated accent patterns led by drum rolls, gong strikes, and rhythmic cymbal clashes"
     ],
-    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original"
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "tempo"
+    ]
    },
    {
     "code": "costume",
@@ -212,7 +215,7 @@
   "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
   "rights_status": "not_assessed",
   "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
-  "tempo_bpm": 110,
+  "tempo_bpm": null,
   "meter": "4/4",
   "rhythm_pattern": "Syncopated accent patterns led by drum rolls, gong strikes, and rhythmic cymbal clashes",
   "instruments": [
@@ -231,7 +234,7 @@
   ],
   "sound_description": "A resonant, driving soundscape created by heavy wooden drumstick strikes on a tight hide drumhead, accompanied by sharp brass cymbal crashes and booming gong accents.",
   "listen_before_composing": [],
-  "prompt": "Original instrumental composition in the musical world of Lion Dance (China). Meter 4/4. Tempo about 110 bpm. Rhythm pattern: Syncopated accent patterns led by drum rolls, gong strikes, and rhythmic cymbal clashes. Instruments: Shigu (Chinese barrel drum), Luogu (cymbals), Gong. Vocal style: Instrumental accompaniment; historical court versions included large vocal choruses.. Form: Sectional and cue-driven, changing rhythm and tempo according to the lion's narrative actions.. Mood: festive, energetic, auspicious, dramatic, percussive. It should sound like this: A resonant, driving soundscape created by heavy wooden drumstick strikes on a tight hide drumhead, accompanied by sharp brass cymbal crashes and booming gong accents. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "prompt": "Original instrumental composition in the musical world of Lion Dance (China). Meter 4/4. Rhythm pattern: Syncopated accent patterns led by drum rolls, gong strikes, and rhythmic cymbal clashes. Instruments: Shigu (Chinese barrel drum), Luogu (cymbals), Gong. Vocal style: Instrumental accompaniment; historical court versions included large vocal choruses.. Form: Sectional and cue-driven, changing rhythm and tempo according to the lion's narrative actions.. Mood: festive, energetic, auspicious, dramatic, percussive. It should sound like this: A resonant, driving soundscape created by heavy wooden drumstick strikes on a tight hide drumhead, accompanied by sharp brass cymbal crashes and booming gong accents. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
   "tracks": [
    {
     "id": "theme",
@@ -247,13 +250,13 @@
     "id": "lesson_slow",
     "use": "chapters: step practice",
     "length_s": 240,
-    "tempo_bpm": 77
+    "tempo_bpm": null
    },
    {
     "id": "lesson_full",
     "use": "chapters: dance it to the music",
     "length_s": 240,
-    "tempo_bpm": 110
+    "tempo_bpm": null
    }
   ],
   "rules": [
@@ -423,6 +426,7 @@
  },
  "teaching_formula": null,
  "gaps": [
+  "tempo (bpm)",
   "a verified recording to listen to"
  ],
  "sources": [
@@ -437,6 +441,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "89204fa4500384d1982faf2778bd938d4ecc80d2266b9c114357cd1c9d88ba21",
+ "input_fingerprint": "edd4868ed7f5bebba9659ffaa0a17f896b0d679b7602b7088026474605be6152",
  "hero_checked": "pass"
 }

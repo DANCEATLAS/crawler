@@ -92,10 +92,10 @@ NARRATION: Sources: 4 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Mastering the basic tala · 13 min
+## Chapter 1 · First steps — the first steps of Yakshagana · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Mastering the basic tala.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Yakshagana.
 NARRATION: Level: beginner. Difficulty of the dance overall: advanced.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
@@ -120,7 +120,6 @@ NEEDS: tempo
 NARRATION: Step 1: Initial beating of the drums (abbara or peetike) for up to an hour
 NARRATION: Step 2: Entry of the characters onto the stage in full costume
 NARRATION: Footwork from the sources: Intricate steps following the tala; includes high-flying jumps and spins.
-NARRATION: Drill: Stepping in time with the maddale beat
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -129,7 +128,6 @@ COUNTS: 1-2-3-start · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Rhythmic footwork following the maddale and chande beats
 NARRATION: Step 4: Dhigina (jumping spins in the air) for vigorous characters
-NARRATION: Drill: Basic hand gestures for 'yes' and 'no' in character
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-2-3-start · repetitions: 3
@@ -138,7 +136,6 @@ COUNTS: 1-2-3-start · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Learning the rhythm of the jaagate gong
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -149,9 +146,7 @@ NARRATION: Teachers of this dance warn against: landing heavily on feet causing 
 NARRATION: Teachers of this dance warn against: losing body balance and grip during turns
 NARRATION: Teachers of this dance warn against: bending knees too much like bharatanatyam
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform as 'Tala Maddale', focusing on the sung verses and hand gestures while seated. · For children: A 'call and response' game where the teacher sings a cue and the child must improvise a movement.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform as 'Tala Maddale', focusing on the sung verses and hand gestures while seated. · For children: A 'call and response' game where the teacher sings a cue and the child must improvise a movement. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-start.
@@ -161,17 +156,17 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Mastering the basic tala.
+NARRATION: You can now: the first steps of Yakshagana.
 NARRATION: Performances are traditionally dusk-to-dawn events held during the dry season (October to April).
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Character movement · 13 min
+## Chapter 2 · Building the dance — the building the dance of Yakshagana · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Character movement.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Yakshagana.
 NARRATION: Level: intermediate. Difficulty of the dance overall: advanced.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
@@ -194,7 +189,6 @@ NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Extempore dialogue delivery in response to the bhagavata's song
-NARRATION: Drill: Practicing the wide stance of the 'hero' role
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -203,7 +197,6 @@ COUNTS: 1-2-3-start · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Dhigina: Jumping spins in the air, often performed continuously.
 NARRATION: Guttu: A specific dance element characteristic of the Tenkutittu style.
-NARRATION: Drill: Coordinating footwork with the chande's rapid tempo
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -213,7 +206,6 @@ COUNTS: 1-2-3-start · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Basic spin techniques
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -224,9 +216,7 @@ NARRATION: Teachers of this dance warn against: landing heavily on feet causing 
 NARRATION: Teachers of this dance warn against: losing body balance and grip during turns
 NARRATION: Teachers of this dance warn against: bending knees too much like bharatanatyam
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform as 'Tala Maddale', focusing on the sung verses and hand gestures while seated. · For children: A 'call and response' game where the teacher sings a cue and the child must improvise a movement.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform as 'Tala Maddale', focusing on the sung verses and hand gestures while seated. · For children: A 'call and response' game where the teacher sings a cue and the child must improvise a movement. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-start.
@@ -236,17 +226,17 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Character movement.
+NARRATION: You can now: the building the dance of Yakshagana.
 NARRATION: Key figures include the poet Parthi Subba (c. 1600), often called the father of Yakshagana; Keremane Shivarama Hegde, the first artist to receive the Rashtrapati Award; and Dr. Kota Shivaram Karanth, who modernized the form.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — The Dhigina and Dialogue · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Yakshagana · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: The Dhigina and Dialogue.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Yakshagana.
 NARRATION: Level: advanced. Difficulty of the dance overall: advanced.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
@@ -270,7 +260,6 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Dhigina (jumping spins in the air) for vigorous characters
 NARRATION: Step 2: Extempore dialogue delivery in response to the bhagavata's song
-NARRATION: Drill: Executing jumping spins (dhiginas) in sequence
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -279,7 +268,6 @@ COUNTS: 1-2-3-start · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Dhigina: Jumping spins in the air, often performed continuously.
 NARRATION: Guttu: A specific dance element characteristic of the Tenkutittu style.
-NARRATION: Drill: Improvising responses to sung story cues
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -289,7 +277,6 @@ COUNTS: 1-2-3-start · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Maintaining character posture for extended durations
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -300,9 +287,7 @@ NARRATION: Teachers of this dance warn against: landing heavily on feet causing 
 NARRATION: Teachers of this dance warn against: losing body balance and grip during turns
 NARRATION: Teachers of this dance warn against: bending knees too much like bharatanatyam
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform as 'Tala Maddale', focusing on the sung verses and hand gestures while seated. · For children: A 'call and response' game where the teacher sings a cue and the child must improvise a movement.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform as 'Tala Maddale', focusing on the sung verses and hand gestures while seated. · For children: A 'call and response' game where the teacher sings a cue and the child must improvise a movement. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-start.
@@ -312,7 +297,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: The Dhigina and Dialogue.
+NARRATION: You can now: the dancing it fully of Yakshagana.
 NARRATION: Yakshagana belongs to a family of traditional Indian theaters including Kathakali (Kerala), Terukoothu (Tamil Nadu), and Veedhinatakam (Andhra Pradesh), though it maintains a distinct musical and linguistic identity.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

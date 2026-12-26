@@ -87,11 +87,11 @@ NARRATION: Sources: 3 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master skirt wing positioning · 13 min
+## Chapter 1 · First steps — the first steps of Cendrawasih · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master skirt wing positioning.
-NARRATION: Level: Beginner. Difficulty of the dance overall: advanced.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Cendrawasih.
+NARRATION: Level: beginner. Difficulty of the dance overall: advanced.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -114,7 +114,6 @@ NEEDS: tempo, meter
 NARRATION: Step 1: Grasp trailing skirt edges with fingertips to extend wings
 NARRATION: Step 2: Rise onto toes (en pointe) while maintaining low core stability
 NARRATION: Footwork from the sources: Includes standing en pointe and light fluttering running steps across the floor.
-NARRATION: Drill: Practice holding and extending silk fabric wings
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 8
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -123,7 +122,6 @@ COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Perform fluttering quick runs to create skirt movement symbolizing flight
 NARRATION: Step 4: Execute responsive flirtatious head turns and glances facing partner
-NARRATION: Drill: Basic bird-like head tilts and eye movements
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
@@ -139,9 +137,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid rigid arm holds that collapse the fabric wings or heavy steps that disrupt the buoyant flight illusion.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform arm wing extensions and head tilts while seated in a supportive chair. · For children: Bird flight game: children hold silk scarves as wings and mimic perching and fluttering.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform arm wing extensions and head tilts while seated in a supportive chair. · For children: Bird flight game: children hold silk scarves as wings and mimic perching and fluttering. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4-5-6-7-8.
@@ -151,18 +147,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master skirt wing positioning.
+NARRATION: You can now: the first steps of Cendrawasih.
 NARRATION: Rooted in the natural world and Balinese cosmology, Cendrawasih draws upon the mythic status of the bird of paradise as manuk dewata—the celestial bird of the gods.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Execute flight locomotion · 13 min
+## Chapter 2 · Building the dance — the building the dance of Cendrawasih · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Execute flight locomotion.
-NARRATION: Level: Intermediate. Difficulty of the dance overall: advanced.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Cendrawasih.
+NARRATION: Level: intermediate. Difficulty of the dance overall: advanced.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -184,7 +180,6 @@ NEEDS: tempo, meter
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Grasp trailing skirt edges with fingertips to extend wings
 NARRATION: Step 2: Rise onto toes (en pointe) while maintaining low core stability
-NARRATION: Drill: Fluttering light runs while keeping wings steady
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 8
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -195,7 +190,6 @@ NARRATION: Step 3: Perform fluttering quick runs to create skirt movement symbol
 NARRATION: Step 4: Execute responsive flirtatious head turns and glances facing partner
 NARRATION: Wing Extension: Holding extended skirt edges to form wide avian wing structures.
 NARRATION: En Pointe Pose: Rising en pointe to represent perching or hovering birds.
-NARRATION: Drill: Responsive partnering flirtation paths
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -212,9 +206,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid rigid arm holds that collapse the fabric wings or heavy steps that disrupt the buoyant flight illusion.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform arm wing extensions and head tilts while seated in a supportive chair. · For children: Bird flight game: children hold silk scarves as wings and mimic perching and fluttering.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform arm wing extensions and head tilts while seated in a supportive chair. · For children: Bird flight game: children hold silk scarves as wings and mimic perching and fluttering. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4-5-6-7-8.
@@ -224,18 +216,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Execute flight locomotion.
+NARRATION: You can now: the building the dance of Cendrawasih.
 NARRATION: Key historic figures associated with Cendrawasih include I Gde Manik, the visionary Buleleng choreographer who created the original 1920s variant, and N. L. N. Swasthi Wijaya Bandem, who fundamentally re-envisioned and canonized the contemporary choreography in 1988.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Integrate en pointe perching and full duet choreography · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Cendrawasih · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Integrate en pointe perching and full duet choreography.
-NARRATION: Level: Advanced. Difficulty of the dance overall: advanced.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Cendrawasih.
+NARRATION: Level: advanced. Difficulty of the dance overall: advanced.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -257,7 +249,6 @@ NEEDS: tempo, meter
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Perform fluttering quick runs to create skirt movement symbolizing flight
 NARRATION: Step 2: Execute responsive flirtatious head turns and glances facing partner
-NARRATION: Drill: Sustained en pointe balances with arm wing shapes
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 8
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -265,7 +256,6 @@ COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Flight Run: Rapid running patterns that cause trailing pink-striped scarves to flutter behind.
-NARRATION: Drill: Full 5-minute performance run-through maintaining heart rate control
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -282,9 +272,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid rigid arm holds that collapse the fabric wings or heavy steps that disrupt the buoyant flight illusion.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform arm wing extensions and head tilts while seated in a supportive chair. · For children: Bird flight game: children hold silk scarves as wings and mimic perching and fluttering.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform arm wing extensions and head tilts while seated in a supportive chair. · For children: Bird flight game: children hold silk scarves as wings and mimic perching and fluttering. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4-5-6-7-8.
@@ -294,7 +282,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Integrate en pointe perching and full duet choreography.
+NARRATION: You can now: the dancing it fully of Cendrawasih.
 NARRATION: Cendrawasih belongs to the tradition of Balinese bird dances, which also includes the Manuk Rawa and Belibis dances.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

@@ -89,11 +89,11 @@ NARRATION: Sources: 2 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master posture and weight balance · 13 min
+## Chapter 1 · First steps — the first steps of Isos Sinasos · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master posture and weight balance.
-NARRATION: Level: Basic. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Isos Sinasos.
+NARRATION: Level: beginner. Difficulty of the dance overall: beginner.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -117,7 +117,6 @@ NEEDS: tempo, meter
 NARRATION: Step 1: Step into paired formation facing partner
 NARRATION: Step 2: Shift weight onto one primary leg
 NARRATION: Footwork from the sources: Identical steps to the Varasos handkerchief and spoon dance.
-NARRATION: Drill: Practice single-leg weight emphasis
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -125,7 +124,6 @@ MUSIC: lesson_slow
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Join three fingers together on each hand to represent the Holy Trinity
 NARRATION: Step 4: Swing waist gently left and right while expressing beat through hands and arms
-NARRATION: Drill: Isolate waist swings left and right
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 
@@ -140,9 +138,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid losing the three-finger gesture or breaking the paired spatial arrangement.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the arm rhythms and Holy Trinity three-finger gesture while seated, gently swaying the waist left and right. · For children: Partner mirror game where children match the Holy Trinity finger gesture and arm sways.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the arm rhythms and Holy Trinity three-finger gesture while seated, gently swaying the waist left and right. · For children: Partner mirror game where children match the Holy Trinity finger gesture and arm sways. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: .
@@ -152,18 +148,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master posture and weight balance.
+NARRATION: You can now: the first steps of Isos Sinasos.
 NARRATION: Isos Sinasos served as a social and communal tradition connecting the village.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Integrate hands and upper body rhythm · 13 min
+## Chapter 2 · Building the dance — the building the dance of Isos Sinasos · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Integrate hands and upper body rhythm.
-NARRATION: Level: Intermediate. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Isos Sinasos.
+NARRATION: Level: intermediate. Difficulty of the dance overall: beginner.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -186,7 +182,6 @@ NEEDS: tempo, meter
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Step into paired formation facing partner
 NARRATION: Step 2: Shift weight onto one primary leg
-NARRATION: Drill: Form Holy Trinity hand gesture
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -195,7 +190,6 @@ MUSIC: lesson_slow
 NARRATION: Step 3: Join three fingers together on each hand to represent the Holy Trinity
 NARRATION: Step 4: Swing waist gently left and right while expressing beat through hands and arms
 NARRATION: Holy Trinity gesture: Joining three fingers together while moving arms to the beat.
-NARRATION: Drill: Synchronise arm movements with basic steps
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -211,9 +205,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid losing the three-finger gesture or breaking the paired spatial arrangement.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the arm rhythms and Holy Trinity three-finger gesture while seated, gently swaying the waist left and right. · For children: Partner mirror game where children match the Holy Trinity finger gesture and arm sways.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the arm rhythms and Holy Trinity three-finger gesture while seated, gently swaying the waist left and right. · For children: Partner mirror game where children match the Holy Trinity finger gesture and arm sways. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: .
@@ -223,18 +215,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Integrate hands and upper body rhythm.
+NARRATION: You can now: the building the dance of Isos Sinasos.
 NARRATION: Kyriakos Vlasiadis is noted for his ethnomusicological research on the songs and dances from Sinasos, published by ERKET.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Pair execution · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Isos Sinasos · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Pair execution.
-NARRATION: Level: Advanced. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Isos Sinasos.
+NARRATION: Level: advanced. Difficulty of the dance overall: beginner.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -257,7 +249,6 @@ NEEDS: tempo, meter
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Join three fingers together on each hand to represent the Holy Trinity
 NARRATION: Step 2: Swing waist gently left and right while expressing beat through hands and arms
-NARRATION: Drill: Perform full sequence with a partner in tempo with communal singing
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -279,9 +270,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid losing the three-finger gesture or breaking the paired spatial arrangement.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the arm rhythms and Holy Trinity three-finger gesture while seated, gently swaying the waist left and right. · For children: Partner mirror game where children match the Holy Trinity finger gesture and arm sways.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the arm rhythms and Holy Trinity three-finger gesture while seated, gently swaying the waist left and right. · For children: Partner mirror game where children match the Holy Trinity finger gesture and arm sways. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: .
@@ -291,7 +280,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Pair execution.
+NARRATION: You can now: the dancing it fully of Isos Sinasos.
 NARRATION: Categorised as a Cappadocian Greek folk dance from Asia Minor, it forms part of the broader family of Anatolian Greek dance traditions.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

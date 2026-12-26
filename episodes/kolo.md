@@ -2,7 +2,7 @@
 
 *Status: draft · built 2026-12-26 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): the hero video's vision check
+**Gaps** (handed to the research queue): tempo (bpm); the hero video's vision check
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)
@@ -47,12 +47,13 @@ MUSIC: diegetic (the video's own sound), underscore under narration
 NARRATION: The music is generally fast-paced and instrumental.
 NARRATION: Primary instruments include the accordion, violin, frula (flute), kaval, and stringed instruments like the tamburica and šargija.
 NARRATION: Listen for the Accordion, Violin, Frula, Tamburica.
-NARRATION: The pulse is 2/4 at about 120 beats a minute.
+NARRATION: The pulse is 2/4.
 NARRATION: A high-energy, driving sound dominated by the rapid bellows-work of the accordion or the piercing trills of the frula flute, supported by rhythmic string accompaniment.
 ON SCREEN: Instrument names on screen as each is mentioned
 ON SCREEN: Listen later: Slavonic Dances, Op. 72, No. 7 — Antonín Dvořák; Mercedes Kolo — Siniša Tufegdžič; Slavonic Dances / Carnival Overture — Antonín Dvořák (1993)
 ON SCREEN: Waveform or rhythm-pattern graphic: Fast, driving eighth or sixteenth note patterns with syncopated accents
 MUSIC: the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original
+NEEDS: tempo
 
 ### 6. The costume and the setting (60 s) · `costume`
 NARRATION: Performers wear regional folk costumes.
@@ -92,11 +93,11 @@ NARRATION: Sources: 5 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the grip and the circle formation · 13 min
+## Chapter 1 · First steps — the first steps of Kolo · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the grip and the circle formation.
-NARRATION: Level: The Link. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Kolo.
+NARRATION: Level: beginner. Difficulty of the dance overall: beginner.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -112,14 +113,14 @@ NARRATION: Count: 1-2, 1-2 (two beats a bar; practice pulse only). The meter is 
 NARRATION: Rhythm pattern: Fast, driving eighth or sixteenth note patterns with syncopated accents.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 84 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Join the circle by grasping the neighbors' hands or waists
 NARRATION: Step 2: Maintain a steady, upright torso with minimal upper body movement
 NARRATION: Footwork from the sources: Small, quick steps; syncopated ornaments; rhythmic stamping in silent variants.
-NARRATION: Drill: Hand-holding vs waist-holding positions
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -128,7 +129,6 @@ COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Execute small, rhythmic steps following the lead dancer (kolovođa)
 NARRATION: Step 4: Incorporate syncopated accents or 'shaking' (drmeš) as the tempo increases
-NARRATION: Drill: Maintaining circle spacing while walking
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
@@ -137,7 +137,6 @@ COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Following the direction of the leader
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -145,30 +144,28 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Excessive arm swinging or torso swaying which breaks the traditional aesthetic.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Dancers sit in a circle and perform the rhythmic foot tapping and side-to-side leg movements while holding hands. · For children: A 'follow the leader' game where the kolovođa chooses different speeds or simple foot patterns for the circle to mimic.
 MUSIC: silence
-OPTIONS: Seated or supported option: Dancers sit in a circle and perform the rhythmic foot tapping and side-to-side leg movements while holding hands. · For children: A 'follow the leader' game where the kolovođa chooses different speeds or simple foot patterns for the circle to mimic. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 120 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the grip and the circle formation.
+NARRATION: You can now: the first steps of Kolo.
 NARRATION: Kolo is performed at major life transitions and communal celebrations, including weddings and religious feasts.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Basic 2/4 footwork · 13 min
+## Chapter 2 · Building the dance — the building the dance of Kolo · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Basic 2/4 footwork.
-NARRATION: Level: The Pulse. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Kolo.
+NARRATION: Level: intermediate. Difficulty of the dance overall: beginner.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -184,13 +181,13 @@ NARRATION: Count: 1-2, 1-2 (two beats a bar; practice pulse only). The meter is 
 NARRATION: Rhythm pattern: Fast, driving eighth or sixteenth note patterns with syncopated accents.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 84 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Join the circle by grasping the neighbors' hands or waists
 NARRATION: Step 2: Maintain a steady, upright torso with minimal upper body movement
-NARRATION: Drill: Small side-steps in rhythm
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -201,7 +198,6 @@ NARRATION: Step 3: Execute small, rhythmic steps following the lead dancer (kolo
 NARRATION: Step 4: Incorporate syncopated accents or 'shaking' (drmeš) as the tempo increases
 NARRATION: Drmeš: A rhythmic shaking or vibrating of the body triggered by rapid footwork.
 NARRATION: Syncopated Step: Ornamental footwork added by experienced dancers to break the basic pulse.
-NARRATION: Drill: Keeping the upper body still while legs move
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -211,7 +207,6 @@ COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: The 'drmeš' shaking technique
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -219,30 +214,28 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Excessive arm swinging or torso swaying which breaks the traditional aesthetic.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Dancers sit in a circle and perform the rhythmic foot tapping and side-to-side leg movements while holding hands. · For children: A 'follow the leader' game where the kolovođa chooses different speeds or simple foot patterns for the circle to mimic.
 MUSIC: silence
-OPTIONS: Seated or supported option: Dancers sit in a circle and perform the rhythmic foot tapping and side-to-side leg movements while holding hands. · For children: A 'follow the leader' game where the kolovođa chooses different speeds or simple foot patterns for the circle to mimic. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).
 NARRATION: Full tempo, the whole sequence, twice. Formation: Circular or linear chains; can expand to dozens of people in a spiral.
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 120 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Basic 2/4 footwork.
+NARRATION: You can now: the building the dance of Kolo.
 NARRATION: Professional ensembles such as 'Kolo' and 'Venac' (Serbia), 'Lado' (Croatia), and 'Tanec' (North Macedonia) are central to its preservation.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Syncopation and speed · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Kolo · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Syncopation and speed.
-NARRATION: Level: The Ornament. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Kolo.
+NARRATION: Level: advanced. Difficulty of the dance overall: beginner.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -258,13 +251,13 @@ NARRATION: Count: 1-2, 1-2 (two beats a bar; practice pulse only). The meter is 
 NARRATION: Rhythm pattern: Fast, driving eighth or sixteenth note patterns with syncopated accents.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 84 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Execute small, rhythmic steps following the lead dancer (kolovođa)
 NARRATION: Step 2: Incorporate syncopated accents or 'shaking' (drmeš) as the tempo increases
-NARRATION: Drill: Adding double-time steps
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -273,7 +266,6 @@ COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Drmeš: A rhythmic shaking or vibrating of the body triggered by rapid footwork.
 NARRATION: Syncopated Step: Ornamental footwork added by experienced dancers to break the basic pulse.
-NARRATION: Drill: Stamping patterns for the silent variant
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -283,7 +275,6 @@ COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Leading the chain as the kolovođa
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -291,19 +282,17 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Excessive arm swinging or torso swaying which breaks the traditional aesthetic.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Dancers sit in a circle and perform the rhythmic foot tapping and side-to-side leg movements while holding hands. · For children: A 'follow the leader' game where the kolovođa chooses different speeds or simple foot patterns for the circle to mimic.
 MUSIC: silence
-OPTIONS: Seated or supported option: Dancers sit in a circle and perform the rhythmic foot tapping and side-to-side leg movements while holding hands. · For children: A 'follow the leader' game where the kolovođa chooses different speeds or simple foot patterns for the circle to mimic. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).
 NARRATION: Full tempo, the whole sequence, twice. Formation: Circular or linear chains; can expand to dozens of people in a spiral.
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 120 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Syncopation and speed.
+NARRATION: You can now: the dancing it fully of Kolo.
 NARRATION: Kolo belongs to the broader family of Balkan circle dances, sharing structural similarities with the Romanian 'hora', Bulgarian 'horo', Macedonian 'oro', and Ukrainian 'kolomyika'.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts
@@ -312,9 +301,9 @@ MUSIC: theme (10 s)
 
 ## Music brief (original, copyright-free)
 
-Original instrumental composition in the musical world of Kolo (Serbia). Meter 2/4. Tempo about 120 bpm. Rhythm pattern: Fast, driving eighth or sixteenth note patterns with syncopated accents. Instruments: Accordion, Violin, Frula, Tamburica, Šargija, Kaval. Vocal style: Generally instrumental; occasionally accompanied by communal singing in specific regions. Form: Repetitive melodic cycles that increase in intensity. Mood: energetic, communal, fast, celebratory. It should sound like this: A high-energy, driving sound dominated by the rapid bellows-work of the accordion or the piercing trills of the frula flute, supported by rhythmic string accompaniment. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
+Original instrumental composition in the musical world of Kolo (Serbia). Meter 2/4. Rhythm pattern: Fast, driving eighth or sixteenth note patterns with syncopated accents. Instruments: Accordion, Violin, Frula, Tamburica, Šargija, Kaval. Vocal style: Generally instrumental; occasionally accompanied by communal singing in specific regions. Form: Repetitive melodic cycles that increase in intensity. Mood: energetic, communal, fast, celebratory. It should sound like this: A high-energy, driving sound dominated by the rapid bellows-work of the accordion or the piercing trills of the frula flute, supported by rhythmic string accompaniment. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
 
-Tracks: theme (cold open and closing, 30 s); underscore (narration bed, low dynamics, 180 s); lesson_slow (chapters: step practice, 240 s, 84 bpm); lesson_full (chapters: dance it to the music, 240 s, 120 bpm)
+Tracks: theme (cold open and closing, 30 s); underscore (narration bed, low dynamics, 180 s); lesson_slow (chapters: step practice, 240 s); lesson_full (chapters: dance it to the music, 240 s)
 
 Listen before composing (never copy): Slavonic Dances, Op. 72, No. 7 — Antonín Dvořák; Mercedes Kolo — Siniša Tufegdžič; Slavonic Dances / Carnival Overture — Antonín Dvořák (1993)
 

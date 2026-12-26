@@ -11,8 +11,8 @@
 ## Episode 1 · Meet Acro dance · 9 min
 
 ### 1. Cold open (35 s) · `hook`
-NARRATION: The Acrobat of Vaudeville.
-NARRATION: This is Acro dance, spanning from the 20th century to the present.
+NARRATION: The Acrobat of Vaudeville
+NARRATION: This is Acro dance. 20th century to present.
 ON SCREEN: Hero video, first 10 seconds (KeqgvrUKRkQ)
 ON SCREEN: Title card: Acro dance · United States and Canada · 20th century to present
 MUSIC: theme (30 s)
@@ -26,7 +26,7 @@ ON SCREEN: Image 1 with attribution
 MUSIC: underscore
 
 ### 3. When it is danced (60 s) · `occasion`
-NARRATION: It is performed in competitive dance, professional theater, and contemporary circus productions like Cirque du Soleil.
+NARRATION: Performers take the stage in competitive dance, professional theater, and contemporary circus productions like Cirque du Soleil.
 NARRATION: Today it remains a living tradition.
 ON SCREEN: Footage: Show Time: On Stage Amazing (https://archive.org/details/PA6096870)
 MUSIC: underscore
@@ -35,7 +35,7 @@ MUSIC: underscore
 NARRATION: Acro dance requires fluid transitions between dance steps and acrobatic tricks.
 NARRATION: It relies on a foundation of ballet, jazz, or contemporary dance.
 NARRATION: Tricks are categorized as solo, partner (adagio), or group (pyramids).
-NARRATION: Watch for the Pitch tuck, Bridge pyramid, and Triple cartwheel.
+NARRATION: Watch for the pitch tuck, bridge pyramid, and triple cartwheel.
 ON SCREEN: Hero video full screen, 30–45 s (KeqgvrUKRkQ)
 ON SCREEN: Captions name each signature move as it appears
 ON SCREEN: Formation: Solo, pair, or group formations; requires fluid transitions across the performance space.
@@ -56,22 +56,22 @@ ON SCREEN: Reconstruction imagery allowed only from the costume notes, labelled 
 MUSIC: underscore
 
 ### 7. The people (60 s) · `people`
-NARRATION: The key figures are Sherman Coates, Tommy Woods, Lulu Coates, and Miriam, known as the acrobatic Tapper.
-NARRATION: It has origins in North America across the US and Canada, and is now practiced globally.
+NARRATION: Sherman Coates, Tommy Woods, Lulu Coates, and Miriam, the acrobatic tapper, shaped this art.
+NARRATION: With origins in North America, it is now practiced globally.
 NARRATION: It evolved from vaudeville variety acts into a modern discipline integrated with ballet and contemporary dance technique.
 ON SCREEN: Names on screen as they are spoken
 ON SCREEN: Variant names as a small list
 MUSIC: underscore
 
 ### 8. Family tree (40 s) · `family`
-NARRATION: Ballet is an influence on acro dance, providing the foundational technique for modern practice.
-NARRATION: Jazz dance is another primary foundation for acro dance movements.
+NARRATION: Ballet provides the foundational technique for modern acro dance.
+NARRATION: Jazz dance serves as another primary foundation for acro dance movements.
 ON SCREEN: Graph: the connections with their relation labels
 MUSIC: underscore
 
 ### 9. Try one step (60 s) · `first_step`
 NARRATION: Before we go, try one step: the press up handstand.
-NARRATION: Next, the cartwheel.
+NARRATION: Now add the cartwheel.
 NARRATION: Count it: 5-6-7-8.
 NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
@@ -84,16 +84,16 @@ NARRATION: Sources: 5 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Understand the importance of form-fitting attire and basic balance. · 13 min
+## Chapter 1 · First steps — the first steps of Acro dance · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 focuses on first steps. Today, understand the importance of form-fitting attire and basic balance.
-NARRATION: The level is beginner, with an overall dance difficulty of advanced.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Acro dance.
+NARRATION: Level: beginner. Difficulty of the dance overall: advanced.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
 ### 2. Body and posture (60 s) · `body`
-NARRATION: Posture is upright and form-fitting, and body lines are emphasized.
+NARRATION: Keep the posture upright and form-fitting; body lines are emphasized.
 ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
@@ -106,25 +106,23 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo, meter
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1 is the press up handstand.
-NARRATION: Step 2 is the cartwheel.
+NARRATION: Step 1: Press up handstand.
+NARRATION: Step 2: Cartwheel.
 NARRATION: Footwork from the sources utilizes jazz shoes or foot thongs for traction and cushioning on hard surfaces.
-NARRATION: The drill focuses on posture alignment.
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 5-6-7-8 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Step 3 is the bridge pyramid.
-NARRATION: The drill focuses on basic balance holds.
+NARRATION: Step 3: Bridge pyramid.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 5-6-7-8 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
-NARRATION: Perform Step A, then Step B, without stopping, starting slowly.
-NARRATION: Now try it at half tempo, then full tempo.
+NARRATION: Combine Step A and Step B without stopping, starting slowly.
+NARRATION: Now move to half tempo, then full tempo.
 NARRATION: The instructor faces you and mirrors, so your right is your right.
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
@@ -145,23 +143,23 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Understand the importance of form-fitting attire and basic balance..
+NARRATION: You can now: the first steps of Acro dance.
 NARRATION: Performed in competitive dance, professional theater, and contemporary circus productions like Cirque du Soleil.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Execute smooth transitions between dance and floor work. · 13 min
+## Chapter 2 · Building the dance — the building the dance of Acro dance · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 focuses on building the dance. Today, execute smooth transitions between dance and floor work.
-NARRATION: The level is intermediate, with an overall dance difficulty of advanced.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Acro dance.
+NARRATION: Level: intermediate. Difficulty of the dance overall: advanced.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
 ### 2. Body and posture (60 s) · `body`
-NARRATION: Posture is upright and form-fitting, and body lines are emphasized.
+NARRATION: Keep the posture upright and form-fitting; body lines are emphasized.
 ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
@@ -174,27 +172,25 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo, meter
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1 is the press up handstand.
-NARRATION: Step 2 is the cartwheel.
-NARRATION: The drill focuses on jazz-based movement transitions.
+NARRATION: Step 1: Press up handstand.
+NARRATION: Step 2: Cartwheel.
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 5-6-7-8 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Step 3 is the bridge pyramid.
-NARRATION: A pitch tuck involves one dancer forming a saddle with hands to propel a partner upward for a rotation.
-NARRATION: A bridge pyramid is a group trick involving multiple dancers forming a pyramid structure.
-NARRATION: The drill focuses on controlled floor work.
+NARRATION: Step 3: Bridge pyramid.
+NARRATION: Pitch tuck: one dancer forms a saddle with hands to propel a partner upward for a rotation.
+NARRATION: Bridge pyramid: a group trick involving multiple dancers forming a pyramid structure.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
 COUNTS: 5-6-7-8 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
-NARRATION: Perform Step A, then Step B, without stopping, starting slowly.
-NARRATION: Now try it at half tempo, then full tempo.
+NARRATION: Combine Step A and Step B without stopping, starting slowly.
+NARRATION: Now move to half tempo, then full tempo.
 NARRATION: The instructor faces you and mirrors, so your right is your right.
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
@@ -215,23 +211,23 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Execute smooth transitions between dance and floor work..
+NARRATION: You can now: the building the dance of Acro dance.
 NARRATION: Sherman Coates, Tommy Woods, Lulu Coates, Miriam (The acrobatic Tapper).
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Integrate complex tricks into a dance sequence. · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Acro dance · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 focuses on dancing it fully. Today, integrate complex tricks into a dance sequence.
-NARRATION: The level is advanced, with an overall dance difficulty of advanced.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Acro dance.
+NARRATION: Level: advanced. Difficulty of the dance overall: advanced.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
 ### 2. Body and posture (60 s) · `body`
-NARRATION: Posture is upright and form-fitting, and body lines are emphasized.
+NARRATION: Keep the posture upright and form-fitting; body lines are emphasized.
 ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
@@ -244,25 +240,23 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo, meter
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1 is the cartwheel.
-NARRATION: Step 2 is the bridge pyramid.
-NARRATION: The drill features the press up handstand.
+NARRATION: Step 1: Cartwheel.
+NARRATION: Step 2: Bridge pyramid.
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 5-6-7-8 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: The triple cartwheel is a group acrobatic movement.
-NARRATION: The drill focuses on partnered adagio elements.
+NARRATION: Triple cartwheel: a group acrobatic movement.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
 COUNTS: 5-6-7-8 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
-NARRATION: Perform Step A, then Step B, without stopping, starting slowly.
-NARRATION: Now try it at half tempo, then full tempo.
+NARRATION: Combine Step A and Step B without stopping, starting slowly.
+NARRATION: Now move to half tempo, then full tempo.
 NARRATION: The instructor faces you and mirrors, so your right is your right.
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
@@ -283,7 +277,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Integrate complex tricks into a dance sequence..
+NARRATION: You can now: the dancing it fully of Acro dance.
 NARRATION: Evolved from vaudeville variety acts into a modern discipline integrated with ballet and contemporary dance technique.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

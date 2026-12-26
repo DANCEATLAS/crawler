@@ -2,7 +2,7 @@
  "slug": "krumping",
  "name": "Krumping",
  "pack_version": "e2",
- "built_at": "2026-12-26T03:48:18Z",
+ "built_at": "2026-12-26T07:57:20Z",
  "researched_at": "2026-12-05T19:09:58Z",
  "qc_score": 9.85,
  "status": "withheld-chapters",
@@ -124,7 +124,7 @@
      "Krumping is danced to upbeat, fast-paced music often referred to as 'Krump Music.' This includes instrumentals with heavy bass and sharp rhythms, such as those produced by the group J-Squad.",
      "The music is designed to push the 'spazz meter'—the level of hype in a session.",
      "Listen for the Drum machine, Synthesizer, Heavy bass.",
-     "The pulse is 4/4 at about 120 beats a minute.",
+     "The pulse is 4/4.",
      "A gritty, bass-heavy electronic sound characterized by rapid-fire percussion and industrial textures that mirror the 'rugged' nature of the dance."
     ],
     "on_screen": [
@@ -132,7 +132,10 @@
      "Listen later: Rize Soundtrack — Flii Stylz; Krumpology — Krump Kings",
      "Waveform or rhythm-pattern graphic: Heavy, aggressive downbeats with sharp, staccato electronic or hip-hop textures."
     ],
-    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original"
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "tempo"
+    ]
    },
    {
     "code": "costume",
@@ -215,7 +218,7 @@
   "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
   "rights_status": "not_assessed",
   "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
-  "tempo_bpm": 120,
+  "tempo_bpm": null,
   "meter": "4/4",
   "rhythm_pattern": "Heavy, aggressive downbeats with sharp, staccato electronic or hip-hop textures.",
   "instruments": [
@@ -236,7 +239,7 @@
    "Rize Soundtrack — Flii Stylz",
    "Krumpology — Krump Kings"
   ],
-  "prompt": "Original instrumental composition in the musical world of Krumping (United States). Meter 4/4. Tempo about 120 bpm. Rhythm pattern: Heavy, aggressive downbeats with sharp, staccato electronic or hip-hop textures.. Instruments: Drum machine, Synthesizer, Heavy bass. Vocal style: Often instrumental; if vocal, includes 'buck talk' or hype shouting.. Form: Repetitive, high-energy loops designed for freestyle.. Mood: Aggressive, Intense, Powerful, Raw. It should sound like this: A gritty, bass-heavy electronic sound characterized by rapid-fire percussion and industrial textures that mirror the 'rugged' nature of the dance. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "prompt": "Original instrumental composition in the musical world of Krumping (United States). Meter 4/4. Rhythm pattern: Heavy, aggressive downbeats with sharp, staccato electronic or hip-hop textures.. Instruments: Drum machine, Synthesizer, Heavy bass. Vocal style: Often instrumental; if vocal, includes 'buck talk' or hype shouting.. Form: Repetitive, high-energy loops designed for freestyle.. Mood: Aggressive, Intense, Powerful, Raw. It should sound like this: A gritty, bass-heavy electronic sound characterized by rapid-fire percussion and industrial textures that mirror the 'rugged' nature of the dance. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
   "tracks": [
    {
     "id": "theme",
@@ -252,13 +255,13 @@
     "id": "lesson_slow",
     "use": "chapters: step practice",
     "length_s": 240,
-    "tempo_bpm": 84
+    "tempo_bpm": null
    },
    {
     "id": "lesson_full",
     "use": "chapters: dance it to the music",
     "length_s": 240,
-    "tempo_bpm": 120
+    "tempo_bpm": null
    }
   ],
   "rules": [
@@ -357,6 +360,7 @@
  },
  "teaching_formula": null,
  "gaps": [
+  "tempo (bpm)",
   "a verified recording to listen to",
   "the hero video's vision check",
   "licensed images (3 needed)"
@@ -372,6 +376,6 @@
  "claims_verified": 7,
  "claims": 7,
  "polished": false,
- "input_fingerprint": "90f7f60f74a499414c78e19ce51e10af9dbbba7199c7801f902a9d5f9cb2b9ee",
+ "input_fingerprint": "61d7cd9335f639f0dfd99a6b6e323e8911b18bf67c508752f46da6d7f5a3f848",
  "hero_checked": null
 }

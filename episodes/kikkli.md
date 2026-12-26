@@ -89,11 +89,11 @@ NARRATION: Sources: 3 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Establish grip and back-lean balance with a partner. · 13 min
+## Chapter 1 · First steps — the first steps of Kikkli · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Establish grip and back-lean balance with a partner..
-NARRATION: Level: Beginner. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Kikkli.
+NARRATION: Level: beginner. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -116,7 +116,6 @@ NEEDS: tempo, meter
 NARRATION: Step 1: Stand face-to-face close to a partner.
 NARRATION: Step 2: Cross arms and interlock hands firmly with the partner.
 NARRATION: Footwork from the sources: Wheeling rapidly and continuously in small circular paths while maintaining counter-balanced weight.
-NARRATION: Drill: Practice crossing arms and locking hands with a partner.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -124,7 +123,6 @@ MUSIC: lesson_slow
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Incline body backward until arms are stretched to maximum length.
 NARRATION: Step 4: Wheel round continuously in rapid circular motions while maintaining balance.
-NARRATION: Drill: Practice leaning backward in a static position to test mutual counterweight.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 
@@ -139,9 +137,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid releasing the hand grip prematurely or losing counter-balance posture during high-speed rotation.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Two seated participants sit face-to-face, hold hands gently, and guide their arms in rhythmic circular patterns. · For children: Children pair up to practice holding crossed hands and seeing how smoothly they can twirl together for short counts.
 MUSIC: silence
-OPTIONS: Seated or supported option: Two seated participants sit face-to-face, hold hands gently, and guide their arms in rhythmic circular patterns. · For children: Children pair up to practice holding crossed hands and seeing how smoothly they can twirl together for short counts. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: .
@@ -151,18 +147,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Establish grip and back-lean balance with a partner..
+NARRATION: You can now: the first steps of Kikkli.
 NARRATION: Kikkli combines dance and sport.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Initiate slow circular wheeling while maintaining counterweight. · 13 min
+## Chapter 2 · Building the dance — the building the dance of Kikkli · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Initiate slow circular wheeling while maintaining counterweight..
-NARRATION: Level: Intermediate. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Kikkli.
+NARRATION: Level: intermediate. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -184,7 +180,6 @@ NEEDS: tempo, meter
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Stand face-to-face close to a partner.
 NARRATION: Step 2: Cross arms and interlock hands firmly with the partner.
-NARRATION: Drill: Take slow continuous steps in a small circle while leaning back.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -193,7 +188,6 @@ MUSIC: lesson_slow
 NARRATION: Step 3: Incline body backward until arms are stretched to maximum length.
 NARRATION: Step 4: Wheel round continuously in rapid circular motions while maintaining balance.
 NARRATION: Interlocked Twirl: Two dancers hold crossed hands, lean back to stretch arms fully, and spin continuously in a tight circle.
-NARRATION: Drill: Maintain equal tension in extended arms during half-speed rotations.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -209,9 +203,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid releasing the hand grip prematurely or losing counter-balance posture during high-speed rotation.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Two seated participants sit face-to-face, hold hands gently, and guide their arms in rhythmic circular patterns. · For children: Children pair up to practice holding crossed hands and seeing how smoothly they can twirl together for short counts.
 MUSIC: silence
-OPTIONS: Seated or supported option: Two seated participants sit face-to-face, hold hands gently, and guide their arms in rhythmic circular patterns. · For children: Children pair up to practice holding crossed hands and seeing how smoothly they can twirl together for short counts. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: .
@@ -221,17 +213,17 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Initiate slow circular wheeling while maintaining counterweight..
+NARRATION: You can now: the building the dance of Kikkli.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Achieve high-speed spinning while responding to rhythmic vocal acceleration. · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Kikkli · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Achieve high-speed spinning while responding to rhythmic vocal acceleration..
-NARRATION: Level: Advanced. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Kikkli.
+NARRATION: Level: advanced. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -253,14 +245,12 @@ NEEDS: tempo, meter
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Incline body backward until arms are stretched to maximum length.
 NARRATION: Step 2: Wheel round continuously in rapid circular motions while maintaining balance.
-NARRATION: Drill: Accelerate circular twirling to match fast hand-clapping tempos.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Interlocked Twirl: Two dancers hold crossed hands, lean back to stretch arms fully, and spin continuously in a tight circle.
-NARRATION: Drill: Maintain balance and firm grip through prolonged fast rotations.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -276,9 +266,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid releasing the hand grip prematurely or losing counter-balance posture during high-speed rotation.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Two seated participants sit face-to-face, hold hands gently, and guide their arms in rhythmic circular patterns. · For children: Children pair up to practice holding crossed hands and seeing how smoothly they can twirl together for short counts.
 MUSIC: silence
-OPTIONS: Seated or supported option: Two seated participants sit face-to-face, hold hands gently, and guide their arms in rhythmic circular patterns. · For children: Children pair up to practice holding crossed hands and seeing how smoothly they can twirl together for short counts. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: .
@@ -288,7 +276,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Achieve high-speed spinning while responding to rhythmic vocal acceleration..
+NARRATION: You can now: the dancing it fully of Kikkli.
 NARRATION: Kikkli is categorized as an Indian folk dance of Punjab and shares stylistic similarities with circular pair dances such as Fugdi.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

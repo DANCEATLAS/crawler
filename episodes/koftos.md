@@ -85,11 +85,11 @@ NARRATION: Sources: 2 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the fast two-measure Syrtos footwork moving laterally. · 13 min
+## Chapter 1 · First steps — the first steps of Koftos · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the fast two-measure Syrtos footwork moving laterally..
-NARRATION: Level: Level 1: Basic Line Step. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Koftos.
+NARRATION: Level: beginner. Difficulty of the dance overall: beginner.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -112,7 +112,6 @@ NEEDS: tempo
 NARRATION: Step 1: Travel laterally using a fast two-measure Syrtos step progression.
 NARRATION: Step 2: Optionally transition movement direction forward and backward or face a partner.
 NARRATION: Footwork from the sources: Two-measure (sta dio) fast Syrtos steps traveling sideways, forward, or backward.
-NARRATION: Drill: Practice the sta dio footwork at slow tempo without music breaks.
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -121,7 +120,6 @@ COUNTS: 1-2-3-4-5-6 up to 22 · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Upon the sudden musical cut, halt movement immediately.
 NARRATION: Step 4: Shout 'Hey!' while simultaneously raising arms, dropping arms, or clapping.
-NARRATION: Drill: Speed up footwork to match the fast Syrtos pulse.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4-5-6 up to 22 · repetitions: 3
@@ -138,9 +136,7 @@ MUSIC: lesson_slow then lesson_full
 NARRATION: Failing to stop when the music cuts; missing the vocal accent.
 NARRATION: Teachers of this dance warn against: putting weight on the right foot too early on the fourth sirtos
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform seated foot-tapping to the fast pulse, lifting arms and clapping with a shout of 'Hey!' on the music stops. · For children: Play as a musical statues game: dance the fast line step while the music plays, and freeze completely while yelling 'Hey!' the instant it stops.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform seated foot-tapping to the fast pulse, lifting arms and clapping with a shout of 'Hey!' on the music stops. · For children: Play as a musical statues game: dance the fast line step while the music plays, and freeze completely while yelling 'Hey!' the instant it stops. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4-5-6 up to 22.
@@ -150,18 +146,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the fast two-measure Syrtos footwork moving laterally..
+NARRATION: You can now: the first steps of Koftos.
 NARRATION: Koftos is a lively social dance.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — React instantly to the music stop. · 13 min
+## Chapter 2 · Building the dance — the building the dance of Koftos · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: React instantly to the music stop..
-NARRATION: Level: Level 2: The Freeze and Shout. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Koftos.
+NARRATION: Level: intermediate. Difficulty of the dance overall: beginner.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -183,7 +179,6 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Travel laterally using a fast two-measure Syrtos step progression.
 NARRATION: Step 2: Optionally transition movement direction forward and backward or face a partner.
-NARRATION: Drill: Practice halting on cue while shouting 'Hey!'.
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -193,7 +188,6 @@ COUNTS: 1-2-3-4-5-6 up to 22 · repetitions: 3
 NARRATION: Step 3: Upon the sudden musical cut, halt movement immediately.
 NARRATION: Step 4: Shout 'Hey!' while simultaneously raising arms, dropping arms, or clapping.
 NARRATION: The Cut (Koftos Stop): Freezing in place during a sudden music break while shouting 'Hey!' and clapping or shifting arm positions.
-NARRATION: Drill: Add arm variations (arms up, down, or clapping) during the freeze.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -211,9 +205,7 @@ MUSIC: lesson_slow then lesson_full
 NARRATION: Failing to stop when the music cuts; missing the vocal accent.
 NARRATION: Teachers of this dance warn against: putting weight on the right foot too early on the fourth sirtos
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform seated foot-tapping to the fast pulse, lifting arms and clapping with a shout of 'Hey!' on the music stops. · For children: Play as a musical statues game: dance the fast line step while the music plays, and freeze completely while yelling 'Hey!' the instant it stops.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform seated foot-tapping to the fast pulse, lifting arms and clapping with a shout of 'Hey!' on the music stops. · For children: Play as a musical statues game: dance the fast line step while the music plays, and freeze completely while yelling 'Hey!' the instant it stops. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4-5-6 up to 22.
@@ -223,17 +215,17 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: React instantly to the music stop..
+NARRATION: You can now: the building the dance of Koftos.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Execute the dance moving forward/backward and with partners. · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Koftos · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Execute the dance moving forward/backward and with partners..
-NARRATION: Level: Level 3: Directional and Partner Variations. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Koftos.
+NARRATION: Level: advanced. Difficulty of the dance overall: beginner.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -255,7 +247,6 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Upon the sudden musical cut, halt movement immediately.
 NARRATION: Step 2: Shout 'Hey!' while simultaneously raising arms, dropping arms, or clapping.
-NARRATION: Drill: Transition the sta dio line forward and backward.
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -263,7 +254,6 @@ COUNTS: 1-2-3-4-5-6 up to 22 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: The Cut (Koftos Stop): Freezing in place during a sudden music break while shouting 'Hey!' and clapping or shifting arm positions.
-NARRATION: Drill: Adapt the holding style to face and respond to a partner during breaks.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -281,9 +271,7 @@ MUSIC: lesson_slow then lesson_full
 NARRATION: Failing to stop when the music cuts; missing the vocal accent.
 NARRATION: Teachers of this dance warn against: putting weight on the right foot too early on the fourth sirtos
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform seated foot-tapping to the fast pulse, lifting arms and clapping with a shout of 'Hey!' on the music stops. · For children: Play as a musical statues game: dance the fast line step while the music plays, and freeze completely while yelling 'Hey!' the instant it stops.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform seated foot-tapping to the fast pulse, lifting arms and clapping with a shout of 'Hey!' on the music stops. · For children: Play as a musical statues game: dance the fast line step while the music plays, and freeze completely while yelling 'Hey!' the instant it stops. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4-5-6 up to 22.
@@ -293,7 +281,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Execute the dance moving forward/backward and with partners..
+NARRATION: You can now: the dancing it fully of Koftos.
 NARRATION: Koftos is classified as a subclass of Greek dance and a faster form within the Syrtos dance family, related in cultural context to Kalamatianos and Sousta.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

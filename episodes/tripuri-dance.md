@@ -2,7 +2,7 @@
 
 *Status: withheld-chapters · built 2026-12-26 · judge 9.85 · 6/6 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): a verified recording to listen to; licensed images (3 needed); notable figures; two or more connections
+**Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; licensed images (3 needed); notable figures; two or more connections
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** none: the teaching of this dance is withheld
@@ -47,12 +47,13 @@ MUSIC: diegetic (the video's own sound), underscore under narration
 NARRATION: Tripuri dances are accompanied by regional indigenous musical instruments.
 NARRATION: Sowing and general folk dances like Goria use drums and flutes.
 NARRATION: Listen for the Khamb drum, Pung, Flute, Sarinda.
-NARRATION: The pulse is 4/4 at about 110 beats a minute.
+NARRATION: The pulse is 4/4.
 NARRATION: A vibrant acoustic blend dominated by the sharp, repetitive crack of bamboo tokka clappers, deep resonant thuds of khamb and pung percussion, melismatically floating bamboo flute melodies, and high-pitched sarinda strings.
 ON SCREEN: Instrument names on screen as each is mentioned
 ON SCREEN: Verified recording — MISSING
 ON SCREEN: Waveform or rhythm-pattern graphic: Rhythmic bamboo clapper striking (tokka) coupled with steady khamb and pung percussion beats that accelerate progressively.
 MUSIC: the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original
+NEEDS: tempo
 
 ### 6. The costume and the setting (60 s) · `costume`
 NARRATION: Dancers perform in outdoor village spaces, hill slopes, places of worship, and temples.
@@ -91,9 +92,9 @@ MUSIC: theme (20 s)
 
 ## Music brief (original, copyright-free)
 
-Original instrumental composition in the musical world of Tripuri dance (India). Meter 4/4. Tempo about 110 bpm. Rhythm pattern: Rhythmic bamboo clapper striking (tokka) coupled with steady khamb and pung percussion beats that accelerate progressively.. Instruments: Khamb drum, Pung, Flute, Sarinda, Tokka (bamboo clapper). Vocal style: Group unison singing by team members accompanying performance.. Form: Strophic rhythmic framework that gradually accelerates in tempo.. Mood: festive, devotional, agrarian, rhythmic, lively. It should sound like this: A vibrant acoustic blend dominated by the sharp, repetitive crack of bamboo tokka clappers, deep resonant thuds of khamb and pung percussion, melismatically floating bamboo flute melodies, and high-pitched sarinda strings. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
+Original instrumental composition in the musical world of Tripuri dance (India). Meter 4/4. Rhythm pattern: Rhythmic bamboo clapper striking (tokka) coupled with steady khamb and pung percussion beats that accelerate progressively.. Instruments: Khamb drum, Pung, Flute, Sarinda, Tokka (bamboo clapper). Vocal style: Group unison singing by team members accompanying performance.. Form: Strophic rhythmic framework that gradually accelerates in tempo.. Mood: festive, devotional, agrarian, rhythmic, lively. It should sound like this: A vibrant acoustic blend dominated by the sharp, repetitive crack of bamboo tokka clappers, deep resonant thuds of khamb and pung percussion, melismatically floating bamboo flute melodies, and high-pitched sarinda strings. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
 
-Tracks: theme (cold open and closing, 30 s); underscore (narration bed, low dynamics, 180 s); lesson_slow (chapters: step practice, 240 s, 77 bpm); lesson_full (chapters: dance it to the music, 240 s, 110 bpm)
+Tracks: theme (cold open and closing, 30 s); underscore (narration bed, low dynamics, 180 s); lesson_slow (chapters: step practice, 240 s); lesson_full (chapters: dance it to the music, 240 s)
 
 Rules: Original composition only — no sampling, no melody of any existing recording, no lyrics from any song. Traditional public-domain tunes may be used only when the profile names them and a public-domain source is on file; otherwise compose new material in the idiom. Keep the proportions true: the meter, the tempo range and the instrument roles the sources describe. Label every generated track with the tool, the date and this brief, so provenance is always clear.
 

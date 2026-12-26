@@ -2,10 +2,10 @@
  "slug": "morris-dance",
  "name": "Morris dance",
  "pack_version": "e2",
- "built_at": "2026-12-26T03:48:18Z",
+ "built_at": "2026-12-26T07:57:20Z",
  "researched_at": "2026-12-08T22:13:42Z",
  "qc_score": 10.0,
- "status": "complete",
+ "status": "draft",
  "release_status": "not_validated",
  "sacred": false,
  "chapters_note": null,
@@ -126,7 +126,7 @@
      "Originally accompanied by a pipe and tabor drum.",
      "Modern music is typically provided by fiddle, melodeon, or accordion.",
      "Listen for the Fiddle, Melodeon, Accordion, Pipe.",
-     "The pulse is 6/8 or 4/4 at about 110 beats a minute.",
+     "The pulse is 6/8 or 4/4.",
      "A bright, percussive sound dominated by the bellows of a melodeon or the sharp notes of a fiddle, punctuated by the constant rhythmic jingling of leg bells and the sharp 'clack' of wooden sticks."
     ],
     "on_screen": [
@@ -134,7 +134,10 @@
      "Listen later: Country Gardens — William Kimber; Grandson of Morris On — Ashley Hutchings (2002)",
      "Waveform or rhythm-pattern graphic: Strongly accented downbeats to match the stepping and bell-ringing."
     ],
-    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original"
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "tempo"
+    ]
    },
    {
     "code": "costume",
@@ -216,16 +219,16 @@
   {
    "chapter": 1,
    "title": "First steps",
-   "goal": "Master the basic double step",
-   "level": "Beginner",
+   "goal": "the first steps of Morris dance",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 1 — First steps. Today: Master the basic double step.",
-      "Level: Beginner. Difficulty of the dance overall: intermediate."
+      "Chapter 1 — First steps. Today: the first steps of Morris dance.",
+      "Level: beginner. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -257,9 +260,12 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 77 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
@@ -268,8 +274,7 @@
      "narration": [
       "Step 1: Rhythmic stepping (often starting on the right foot)",
       "Step 2: Double step (step-step-step-hop)",
-      "Footwork from the sources: Rhythmic stepping, often involving a 'hop-step' or 'double step' (1-2-3-hop).",
-      "Drill: Step-step-step-hop in place"
+      "Footwork from the sources: Rhythmic stepping, often involving a 'hop-step' or 'double step' (1-2-3-hop)."
      ],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); three repetitions",
@@ -285,8 +290,7 @@
      "duration_s": 150,
      "narration": [
       "Step 3: Capers (high-energy jumping steps)",
-      "Step 4: Handkerchief flicking or stick clashing on specific beats",
-      "Drill: Step-step-step-hop moving forward and back"
+      "Step 4: Handkerchief flicking or stick clashing on specific beats"
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo"
@@ -302,8 +306,7 @@
      "narration": [
       "Step A, then Step B, without stopping. Slow first.",
       "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: Coordinating the hop with a bell-shake"
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
      ],
      "on_screen": [
       "Split screen: front view / back view",
@@ -322,14 +325,10 @@
       "Teachers of this dance warn against: lifting your knees up too high"
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Perform arm movements and handkerchief flicks while seated; tap feet rhythmically to simulate stepping. · For children: A 'follow the leader' processional using brightly colored ribbons instead of sticks."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Perform arm movements and handkerchief flicks while seated; tap feet rhythmically to simulate stepping.",
-      "For children: A 'follow the leader' processional using brightly colored ribbons instead of sticks."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -342,7 +341,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 110 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -351,7 +350,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Master the basic double step.",
+      "You can now: the first steps of Morris dance.",
       "Historically linked to seasonal festivities like Whitsun, May Day, and Plough Monday.",
       "Next: Chapter 2."
      ],
@@ -366,16 +365,16 @@
   {
    "chapter": 2,
    "title": "Building the dance",
-   "goal": "Handkerchief and stick coordination",
-   "level": "Intermediate",
+   "goal": "the building the dance of Morris dance",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 2 — Building the dance. Today: Handkerchief and stick coordination.",
-      "Level: Intermediate. Difficulty of the dance overall: intermediate."
+      "Chapter 2 — Building the dance. Today: the building the dance of Morris dance.",
+      "Level: intermediate. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -407,17 +406,19 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 77 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
      "narration": [
-      "Step 1: Figures such as 'Foot Up', 'Half Gyp', and 'Cross Over'",
-      "Drill: The 'up-and-down' handkerchief flick"
+      "Step 1: Figures such as 'Foot Up', 'Half Gyp', and 'Cross Over'"
      ],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); three repetitions",
@@ -433,8 +434,7 @@
      "duration_s": 150,
      "narration": [
       "Caper: A high, exaggerated leap or jump used for emphasis in the music.",
-      "The Lock: In sword dances, the interlocking of blades to form a star or rose shape.",
-      "Drill: Basic stick clashing with a partner on beat 4"
+      "The Lock: In sword dances, the interlocking of blades to form a star or rose shape."
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo",
@@ -451,8 +451,7 @@
      "narration": [
       "Step A, then Step B, without stopping. Slow first.",
       "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: Executing a 'Foot Up' figure in a set of four"
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
      ],
      "on_screen": [
       "Split screen: front view / back view",
@@ -471,14 +470,10 @@
       "Teachers of this dance warn against: lifting your knees up too high"
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Perform arm movements and handkerchief flicks while seated; tap feet rhythmically to simulate stepping. · For children: A 'follow the leader' processional using brightly colored ribbons instead of sticks."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Perform arm movements and handkerchief flicks while seated; tap feet rhythmically to simulate stepping.",
-      "For children: A 'follow the leader' processional using brightly colored ribbons instead of sticks."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -491,7 +486,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 110 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -500,7 +495,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Handkerchief and stick coordination.",
+      "You can now: the building the dance of Morris dance.",
       "Cecil Sharp and Mary Neal were pivotal in the 20th-century revival.",
       "Next: Chapter 3."
      ],
@@ -556,9 +551,12 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 77 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
@@ -618,14 +616,10 @@
       "Teachers of this dance warn against: lifting your knees up too high"
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Perform arm movements and handkerchief flicks while seated; tap feet rhythmically to simulate stepping. · For children: A 'follow the leader' processional using brightly colored ribbons instead of sticks."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Perform arm movements and handkerchief flicks while seated; tap feet rhythmically to simulate stepping.",
-      "For children: A 'follow the leader' processional using brightly colored ribbons instead of sticks."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -638,7 +632,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 110 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -664,7 +658,7 @@
   "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
   "rights_status": "not_assessed",
   "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
-  "tempo_bpm": 110,
+  "tempo_bpm": null,
   "meter": "6/8 or 4/4",
   "rhythm_pattern": "Strongly accented downbeats to match the stepping and bell-ringing.",
   "instruments": [
@@ -687,7 +681,7 @@
    "Country Gardens — William Kimber",
    "Grandson of Morris On — Ashley Hutchings (2002)"
   ],
-  "prompt": "Original instrumental composition in the musical world of Morris dance (United Kingdom). Meter 6/8 or 4/4. Tempo about 110 bpm. Rhythm pattern: Strongly accented downbeats to match the stepping and bell-ringing.. Instruments: Fiddle, Melodeon, Accordion, Pipe, Tabor. Vocal style: Primarily instrumental; occasional folk songs or shouts.. Form: AABB or verse-chorus structures corresponding to dance figures.. Mood: energetic, rhythmic, festive, driving. It should sound like this: A bright, percussive sound dominated by the bellows of a melodeon or the sharp notes of a fiddle, punctuated by the constant rhythmic jingling of leg bells and the sharp 'clack' of wooden sticks. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "prompt": "Original instrumental composition in the musical world of Morris dance (United Kingdom). Meter 6/8 or 4/4. Rhythm pattern: Strongly accented downbeats to match the stepping and bell-ringing.. Instruments: Fiddle, Melodeon, Accordion, Pipe, Tabor. Vocal style: Primarily instrumental; occasional folk songs or shouts.. Form: AABB or verse-chorus structures corresponding to dance figures.. Mood: energetic, rhythmic, festive, driving. It should sound like this: A bright, percussive sound dominated by the bellows of a melodeon or the sharp notes of a fiddle, punctuated by the constant rhythmic jingling of leg bells and the sharp 'clack' of wooden sticks. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
   "tracks": [
    {
     "id": "theme",
@@ -703,13 +697,13 @@
     "id": "lesson_slow",
     "use": "chapters: step practice",
     "length_s": 240,
-    "tempo_bpm": 77
+    "tempo_bpm": null
    },
    {
     "id": "lesson_full",
     "use": "chapters: dance it to the music",
     "length_s": 240,
-    "tempo_bpm": 110
+    "tempo_bpm": null
    }
   ],
   "rules": [
@@ -935,7 +929,9 @@
    }
   ]
  },
- "gaps": [],
+ "gaps": [
+  "tempo (bpm)"
+ ],
  "sources": [
   "https://en.wikipedia.org/wiki/Morris_dance",
   "https://www.wikidata.org/wiki/Q1900271",
@@ -949,6 +945,6 @@
  "claims_verified": 7,
  "claims": 7,
  "polished": false,
- "input_fingerprint": "28f23dace0f0e4f5738241ae8909996911d89aec49bcfcdd9f049d892191fc14",
+ "input_fingerprint": "6f8b83d6356b143b5ce335a1e9e7fdbe42b638eb16b70337bce0dc3877455aba",
  "hero_checked": "pass"
 }

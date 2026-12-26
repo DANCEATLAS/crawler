@@ -2,7 +2,7 @@
  "slug": "gavotte-france",
  "name": "Gavotte",
  "pack_version": "e2",
- "built_at": "2026-12-26T03:48:17Z",
+ "built_at": "2026-12-26T07:57:20Z",
  "researched_at": "2026-12-16T20:12:30Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -125,7 +125,7 @@
      "Musically, it is in 4/4 or 2/2 time with a characteristic half-measure upbeat (two quarter notes).",
      "It typically follows a binary form (A-A-B-B).",
      "Listen for the Harpsichord, Violin, Biniou (bagpipe), Bombarde.",
-     "The pulse is 2/2 or 4/4 at about 72 beats a minute.",
+     "The pulse is 2/2 or 4/4.",
      "A moderate, steady duple pulse characterized by a half-bar lead-in. It often features a 'musette' section with a persistent drone imitating bagpipes."
     ],
     "on_screen": [
@@ -133,7 +133,10 @@
      "Listen later: Gavotte en Rondeau from Partita No. 3 — J.S. Bach; Gavotte Variée in A minor — Jean-Philippe Rameau",
      "Waveform or rhythm-pattern graphic: Two quarter-note upbeat leading to a strong downbeat."
     ],
-    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original"
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "tempo"
+    ]
    },
    {
     "code": "costume",
@@ -218,16 +221,16 @@
   {
    "chapter": 1,
    "title": "First steps",
-   "goal": "Master the half-measure upbeat",
-   "level": "Beginner",
+   "goal": "the first steps of Gavotte",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 1 — First steps. Today: Master the half-measure upbeat.",
-      "Level: Beginner. Difficulty of the dance overall: intermediate."
+      "Chapter 1 — First steps. Today: the first steps of Gavotte.",
+      "Level: beginner. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -259,9 +262,12 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 50 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
@@ -270,8 +276,7 @@
      "narration": [
       "Step 1: Contretemps: Hop on the supporting leg while extending the free leg forward.",
       "Step 2: Step forward on the toes (pointe).",
-      "Footwork from the sources: Small springs and steps on the toes (pointe).",
-      "Drill: Clapping the 3-4-1-2 rhythm"
+      "Footwork from the sources: Small springs and steps on the toes (pointe)."
      ],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 2",
@@ -287,8 +292,7 @@
      "duration_s": 150,
      "narration": [
       "Step 3: Step forward again on the toes.",
-      "Step 4: Assemblé: Jump and land with both feet together in a closed position.",
-      "Drill: Walking the basic four-step double à gauche"
+      "Step 4: Assemblé: Jump and land with both feet together in a closed position."
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo"
@@ -304,8 +308,7 @@
      "narration": [
       "Step A, then Step B, without stopping. Slow first.",
       "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: Adding the 'petit saut' (small hop) on the upbeat"
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
      ],
      "on_screen": [
       "Split screen: front view / back view",
@@ -321,14 +324,10 @@
       "Avoid syncopation (unlike the Bourrée) and maintain the half-measure upbeat timing."
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Perform the 1-2-3-4 foot taps while seated, focusing on the rhythmic upbeat with hand claps. · For children: The 'Kissing Circle' (replaced by a high-five or flower pass) where one couple dances in the middle."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Perform the 1-2-3-4 foot taps while seated, focusing on the rhythmic upbeat with hand claps.",
-      "For children: The 'Kissing Circle' (replaced by a high-five or flower pass) where one couple dances in the middle."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -341,7 +340,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 72 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -350,7 +349,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Master the half-measure upbeat.",
+      "You can now: the first steps of Gavotte.",
       "Originally a social mixer involving kissing, it became a symbol of courtly refinement and later a technical benchmark for professional dancers.",
       "Next: Chapter 2."
      ],
@@ -365,16 +364,16 @@
   {
    "chapter": 2,
    "title": "Building the dance",
-   "goal": "The Baroque Contretemps",
-   "level": "Intermediate",
+   "goal": "the building the dance of Gavotte",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 2 — Building the dance. Today: The Baroque Contretemps.",
-      "Level: Intermediate. Difficulty of the dance overall: intermediate."
+      "Chapter 2 — Building the dance. Today: the building the dance of Gavotte.",
+      "Level: intermediate. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -406,9 +405,12 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 50 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
@@ -416,8 +418,7 @@
      "duration_s": 150,
      "narration": [
       "Step 1: Contretemps: Hop on the supporting leg while extending the free leg forward.",
-      "Step 2: Step forward on the toes (pointe).",
-      "Drill: Practicing the hop-step-step sequence on toes"
+      "Step 2: Step forward on the toes (pointe)."
      ],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 2",
@@ -435,8 +436,7 @@
       "Step 3: Step forward again on the toes.",
       "Step 4: Assemblé: Jump and land with both feet together in a closed position.",
       "Contretemps de gavotte: A hop on one foot while the other extends, followed by two steps on the toes.",
-      "Assemblé: A jumping movement ending with feet together in a closed position.",
-      "Drill: Executing the Assemblé landing with knees slightly bent"
+      "Assemblé: A jumping movement ending with feet together in a closed position."
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo",
@@ -453,8 +453,7 @@
      "narration": [
       "Step A, then Step B, without stopping. Slow first.",
       "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: Combining Contretemps and Assemblé into a full phrase"
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
      ],
      "on_screen": [
       "Split screen: front view / back view",
@@ -470,14 +469,10 @@
       "Avoid syncopation (unlike the Bourrée) and maintain the half-measure upbeat timing."
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Perform the 1-2-3-4 foot taps while seated, focusing on the rhythmic upbeat with hand claps. · For children: The 'Kissing Circle' (replaced by a high-five or flower pass) where one couple dances in the middle."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Perform the 1-2-3-4 foot taps while seated, focusing on the rhythmic upbeat with hand claps.",
-      "For children: The 'Kissing Circle' (replaced by a high-five or flower pass) where one couple dances in the middle."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -490,7 +485,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 72 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -499,7 +494,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: The Baroque Contretemps.",
+      "You can now: the building the dance of Gavotte.",
       "Thoinot Arbeau first described it; Jean-Baptiste Lully popularized it at court; Auguste Vestris gave his name to a famous 18th-century version; Anna Pavlova created a 'Gavotte Renaissance' in the 20th century.",
       "Next: Chapter 3."
      ],
@@ -555,9 +550,12 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 50 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
@@ -614,14 +612,10 @@
       "Avoid syncopation (unlike the Bourrée) and maintain the half-measure upbeat timing."
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Perform the 1-2-3-4 foot taps while seated, focusing on the rhythmic upbeat with hand claps. · For children: The 'Kissing Circle' (replaced by a high-five or flower pass) where one couple dances in the middle."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Perform the 1-2-3-4 foot taps while seated, focusing on the rhythmic upbeat with hand claps.",
-      "For children: The 'Kissing Circle' (replaced by a high-five or flower pass) where one couple dances in the middle."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -634,7 +628,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 72 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -660,7 +654,7 @@
   "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
   "rights_status": "not_assessed",
   "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
-  "tempo_bpm": 72,
+  "tempo_bpm": null,
   "meter": "2/2 or 4/4",
   "rhythm_pattern": "Two quarter-note upbeat leading to a strong downbeat.",
   "instruments": [
@@ -683,7 +677,7 @@
    "Gavotte en Rondeau from Partita No. 3 — J.S. Bach",
    "Gavotte Variée in A minor — Jean-Philippe Rameau"
   ],
-  "prompt": "Original instrumental composition in the musical world of Gavotte (France). Meter 2/2 or 4/4. Tempo about 72 bpm. Rhythm pattern: Two quarter-note upbeat leading to a strong downbeat.. Instruments: Harpsichord, Violin, Biniou (bagpipe), Bombarde, Lute. Vocal style: Often accompanied by a solo singer or group in folk traditions.. Form: Binary (AABB) or Rondeau (ABACA).. Mood: stately, noble, cheerful, moderate. It should sound like this: A moderate, steady duple pulse characterized by a half-bar lead-in. It often features a 'musette' section with a persistent drone imitating bagpipes. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "prompt": "Original instrumental composition in the musical world of Gavotte (France). Meter 2/2 or 4/4. Rhythm pattern: Two quarter-note upbeat leading to a strong downbeat.. Instruments: Harpsichord, Violin, Biniou (bagpipe), Bombarde, Lute. Vocal style: Often accompanied by a solo singer or group in folk traditions.. Form: Binary (AABB) or Rondeau (ABACA).. Mood: stately, noble, cheerful, moderate. It should sound like this: A moderate, steady duple pulse characterized by a half-bar lead-in. It often features a 'musette' section with a persistent drone imitating bagpipes. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
   "tracks": [
    {
     "id": "theme",
@@ -699,13 +693,13 @@
     "id": "lesson_slow",
     "use": "chapters: step practice",
     "length_s": 240,
-    "tempo_bpm": 50
+    "tempo_bpm": null
    },
    {
     "id": "lesson_full",
     "use": "chapters: dance it to the music",
     "length_s": 240,
-    "tempo_bpm": 72
+    "tempo_bpm": null
    }
   ],
   "rules": [
@@ -798,6 +792,7 @@
   ]
  },
  "gaps": [
+  "tempo (bpm)",
   "a verified recording to listen to",
   "licensed images (3 needed)",
   "licensed reference footage"
@@ -816,6 +811,6 @@
  "claims_verified": 7,
  "claims": 7,
  "polished": false,
- "input_fingerprint": "d385fa84aa29f21f95c02562f740b54eb3ab29ddb69f59ef0d77258b169c7679",
+ "input_fingerprint": "e102d2288addf03f45a03787c6cfd77af65274198e3d6729f296ea1da7b56247",
  "hero_checked": "pass"
 }

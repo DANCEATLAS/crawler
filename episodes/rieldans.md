@@ -90,11 +90,11 @@ NARRATION: Sources: 2 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master basic rapid footwork and circle positioning · 13 min
+## Chapter 1 · First steps — the first steps of Rieldans · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master basic rapid footwork and circle positioning.
-NARRATION: Level: Beginner. Difficulty of the dance overall: advanced.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Rieldans.
+NARRATION: Level: beginner. Difficulty of the dance overall: advanced.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -117,7 +117,6 @@ NEEDS: tempo, meter
 NARRATION: Step 1: Frantic dust-kicking footwork at an energetic pace
 NARRATION: Step 2: Bokspring (gamboling) and horse-like trotting or strutting
 NARRATION: Footwork from the sources: Ingenious and frantic footwork designed to kick up dust ('Dans lat die stof so staan'), including trotting, strutting, and cross-knee leg positioning.
-NARRATION: Drill: Rhythmic ground-tapping to fast tempo
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -126,7 +125,6 @@ COUNTS: 1-2-3 · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Vlerksleep courtship gesture using coat panel, arm, or hat to invite partner
 NARRATION: Step 4: Askoek slap placing right foot above left knee and slapping to dust off ash
-NARRATION: Drill: Basic circle walking and trotting patterns
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-2-3 · repetitions: 3
@@ -141,9 +139,7 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 ON SCREEN: Correction withheld until evidence is available
-ON SCREEN: Options card: Seated or supported option: Perform hand-slapping askoek movements and hat-sweeping vlerksleep courtship gestures while seated. · For children: Animal imitation game where children take turns portraying ostriches, meerkats, or horses to the drumbeat.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform hand-slapping askoek movements and hat-sweeping vlerksleep courtship gestures while seated. · For children: Animal imitation game where children take turns portraying ostriches, meerkats, or horses to the drumbeat. (options are derived teaching suggestions, not facts from the sources)
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
@@ -154,18 +150,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master basic rapid footwork and circle positioning.
+NARRATION: You can now: the first steps of Rieldans.
 NARRATION: Originally danced during celebrations after hunting expeditions or good harvests, the rieldans acts as a narrative tool for romance, animal observation, and community solidarity.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Execute signature courtship gestures and prop work · 13 min
+## Chapter 2 · Building the dance — the building the dance of Rieldans · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Execute signature courtship gestures and prop work.
-NARRATION: Level: Intermediate. Difficulty of the dance overall: advanced.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Rieldans.
+NARRATION: Level: intermediate. Difficulty of the dance overall: advanced.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -187,7 +183,6 @@ NEEDS: tempo, meter
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Frantic dust-kicking footwork at an energetic pace
 NARRATION: Step 2: Bokspring (gamboling) and horse-like trotting or strutting
-NARRATION: Drill: Vlerksleep hat sweeps and invitations
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -198,7 +193,6 @@ NARRATION: Step 3: Vlerksleep courtship gesture using coat panel, arm, or hat to
 NARRATION: Step 4: Askoek slap placing right foot above left knee and slapping to dust off ash
 NARRATION: vlerksleep: Courtship gesture using a coat panel, arm, or hat to invite a lady to dance.
 NARRATION: askoek slap: Placing one foot securely above the opposite knee and slapping it to imitate dusting ash off bread.
-NARRATION: Drill: Bokspring hops and animal posture transitions
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -214,9 +208,7 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 ON SCREEN: Correction withheld until evidence is available
-ON SCREEN: Options card: Seated or supported option: Perform hand-slapping askoek movements and hat-sweeping vlerksleep courtship gestures while seated. · For children: Animal imitation game where children take turns portraying ostriches, meerkats, or horses to the drumbeat.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform hand-slapping askoek movements and hat-sweeping vlerksleep courtship gestures while seated. · For children: Animal imitation game where children take turns portraying ostriches, meerkats, or horses to the drumbeat. (options are derived teaching suggestions, not facts from the sources)
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
@@ -227,18 +219,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Execute signature courtship gestures and prop work.
+NARRATION: You can now: the building the dance of Rieldans.
 NARRATION: The Nuwe Graskoue Trappers, a famous rieldans troupe and orchestra from Wupperthal, brought international prominence to the dance in July 2015 at the World Championship of Performing Arts in Los Angeles, winning 14 gold and eight silver medals in the senior dance category, alongside seven silver medals and an open dance trophy won by their musical band.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Perform narrative occupational moves at full speed · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Rieldans · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Perform narrative occupational moves at full speed.
-NARRATION: Level: Advanced. Difficulty of the dance overall: advanced.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Rieldans.
+NARRATION: Level: advanced. Difficulty of the dance overall: advanced.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -260,7 +252,6 @@ NEEDS: tempo, meter
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Vlerksleep courtship gesture using coat panel, arm, or hat to invite partner
 NARRATION: Step 2: Askoek slap placing right foot above left knee and slapping to dust off ash
-NARRATION: Drill: Fast-paced askoek slap execution while balancing
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -268,7 +259,6 @@ COUNTS: 1-2-3 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: bokspring: Gamboling and hopping moves mimicking energetic animal leaps.
-NARRATION: Drill: Full-speed circle improvisation featuring frantic footwork
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -284,9 +274,7 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 ON SCREEN: Correction withheld until evidence is available
-ON SCREEN: Options card: Seated or supported option: Perform hand-slapping askoek movements and hat-sweeping vlerksleep courtship gestures while seated. · For children: Animal imitation game where children take turns portraying ostriches, meerkats, or horses to the drumbeat.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform hand-slapping askoek movements and hat-sweeping vlerksleep courtship gestures while seated. · For children: Animal imitation game where children take turns portraying ostriches, meerkats, or horses to the drumbeat. (options are derived teaching suggestions, not facts from the sources)
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
@@ -297,7 +285,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Perform narrative occupational moves at full speed.
+NARRATION: You can now: the dancing it fully of Rieldans.
 NARRATION: Originating from ancient Khoisan hunter-gatherer campfire traditions, the dance integrated Scottish and Irish reel elements and Western colonial instruments (guitar, violin) while maintaining traditional storytelling, animal mimicry, and working-class heritage.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

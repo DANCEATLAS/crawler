@@ -2,7 +2,7 @@
  "slug": "mitzvah-tantz",
  "name": "Mitzvah tantz",
  "pack_version": "e2",
- "built_at": "2026-12-26T03:48:18Z",
+ "built_at": "2026-12-26T07:57:20Z",
  "researched_at": "2026-11-30T22:57:30Z",
  "qc_score": 9.55,
  "status": "withheld-chapters",
@@ -122,7 +122,7 @@
      "The ritual is accompanied by devotional vocal singing, traditional chanted poems praising the dancer's lineage, and rhythmic hand-clapping by attending relatives.",
      "Instrumental klezmer or Hasidic ensemble music plays continuously, adapting tempo and emotional intensity as leading rabbis and primary family members step forward.",
      "Listen for the Clarinet, Violin, Accordion, Brass.",
-     "The pulse is 2/4 or 4/4 at about 100 beats a minute.",
+     "The pulse is 2/4 or 4/4.",
      "Vocal praising chants transitioning into traditional klezmer wind and string melodies, punctuated by rhythmic clapping from male relatives."
     ],
     "on_screen": [
@@ -130,7 +130,10 @@
      "Verified recording — MISSING",
      "Waveform or rhythm-pattern graphic: Hasidic devotional wedding rhythm with accelerating tempo during circle dances"
     ],
-    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original"
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "tempo"
+    ]
    },
    {
     "code": "costume",
@@ -211,7 +214,7 @@
   "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
   "rights_status": "not_assessed",
   "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
-  "tempo_bpm": 100,
+  "tempo_bpm": null,
   "meter": "2/4 or 4/4",
   "rhythm_pattern": "Hasidic devotional wedding rhythm with accelerating tempo during circle dances",
   "instruments": [
@@ -233,7 +236,7 @@
   ],
   "sound_description": "Vocal praising chants transitioning into traditional klezmer wind and string melodies, punctuated by rhythmic clapping from male relatives.",
   "listen_before_composing": [],
-  "prompt": "Original instrumental composition in the musical world of Mitzvah tantz (Poland, Ukraine, Israel, United States). Meter 2/4 or 4/4. Tempo about 100 bpm. Rhythm pattern: Hasidic devotional wedding rhythm with accelerating tempo during circle dances. Instruments: Clarinet, Violin, Accordion, Brass, Drums, Vocal soloist. Vocal style: Devotional chanting (badchanut) praising individual virtues followed by choral singing. Form: Chanted verse introduction followed by accelerating dance melodies. Mood: solemn, ecstatic, emotional, reverent, joyous. It should sound like this: Vocal praising chants transitioning into traditional klezmer wind and string melodies, punctuated by rhythmic clapping from male relatives. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "prompt": "Original instrumental composition in the musical world of Mitzvah tantz (Poland, Ukraine, Israel, United States). Meter 2/4 or 4/4. Rhythm pattern: Hasidic devotional wedding rhythm with accelerating tempo during circle dances. Instruments: Clarinet, Violin, Accordion, Brass, Drums, Vocal soloist. Vocal style: Devotional chanting (badchanut) praising individual virtues followed by choral singing. Form: Chanted verse introduction followed by accelerating dance melodies. Mood: solemn, ecstatic, emotional, reverent, joyous. It should sound like this: Vocal praising chants transitioning into traditional klezmer wind and string melodies, punctuated by rhythmic clapping from male relatives. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
   "tracks": [
    {
     "id": "theme",
@@ -249,13 +252,13 @@
     "id": "lesson_slow",
     "use": "chapters: step practice",
     "length_s": 240,
-    "tempo_bpm": 70
+    "tempo_bpm": null
    },
    {
     "id": "lesson_full",
     "use": "chapters: dance it to the music",
     "length_s": 240,
-    "tempo_bpm": 100
+    "tempo_bpm": null
    }
   ],
   "rules": [
@@ -326,6 +329,7 @@
  },
  "teaching_formula": null,
  "gaps": [
+  "tempo (bpm)",
   "a verified recording to listen to",
   "licensed images (3 needed)",
   "two or more connections"
@@ -339,6 +343,6 @@
  "claims_verified": 7,
  "claims": 7,
  "polished": false,
- "input_fingerprint": "9ca6376dd00dbc81d8ea487cae6b4539a80e2e8030debd04618d3a8ea1f76764",
+ "input_fingerprint": "e10e1f41ae11eafd1a0135d30c2daeacdb9536f8fc5dd62c3f563b10a3a451cc",
  "hero_checked": "pass"
 }

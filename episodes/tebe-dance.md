@@ -83,11 +83,11 @@ NARRATION: Sources: 3 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the circle formation and basic stomp. · 13 min
+## Chapter 1 · First steps — the first steps of Tebe dance · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the circle formation and basic stomp..
-NARRATION: Level: Beginner. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Tebe dance.
+NARRATION: Level: beginner. Difficulty of the dance overall: beginner.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -109,7 +109,6 @@ NEEDS: tempo, meter
 NARRATION: Step 1: Hold hands with neighbors to form a circle.
 NARRATION: Step 2: Stomp feet in rhythm with the song.
 NARRATION: Footwork from the sources: rhythmic stomping, left-right, forward-backward
-NARRATION: Drill: Form a circle and hold hands.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -117,7 +116,6 @@ MUSIC: lesson_slow
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Execute simultaneous left and right movements.
 NARRATION: Step 4: Execute forward and backward movements.
-NARRATION: Drill: Practice rhythmic stomping to a steady beat.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 
@@ -125,7 +123,6 @@ MUSIC: lesson_slow
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Coordinate left and right steps.
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -143,7 +140,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the circle formation and basic stomp..
+NARRATION: You can now: the first steps of Tebe dance.
 NARRATION: It is performed for weddings, church events, harvest festivals (Ipi Lete, Sama Hare), and to celebrate victories or success.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts

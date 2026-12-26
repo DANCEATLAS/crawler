@@ -92,11 +92,11 @@ NARRATION: Sources: 6 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the core body bounce and basic skank rhythm. · 13 min
+## Chapter 1 · First steps — the first steps of Dancehall · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the core body bounce and basic skank rhythm..
-NARRATION: Level: Old School Foundation. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Dancehall.
+NARRATION: Level: beginner. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -120,7 +120,6 @@ NEEDS: tempo
 NARRATION: Step 1: Core body bounce aligned with the bass rhythm
 NARRATION: Step 2: Skank-inspired footwork stepping to the beat
 NARRATION: Footwork from the sources: Rhythmic stepping inspired by skank and specific named steps that carry narrative meanings
-NARRATION: Drill: Continuous vertical bounce on the beat
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 8
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -128,7 +127,6 @@ COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Named signature steps (e.g., Willie Bounce, Wacky Dip)
-NARRATION: Drill: Basic foot-stepping to reggae riddims
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
@@ -137,16 +135,13 @@ COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Introduction to Mr Bogle's Willie Bounce
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 ON SCREEN: Correction withheld until evidence is available
-ON SCREEN: Options card: Seated or supported option: Performed in a chair focusing on upper body bounce, arm gestures, and rhythm tracking. · For children: A rhythmic movement game where children mirror named steps called out by the instructor in a circle.
 MUSIC: silence
-OPTIONS: Seated or supported option: Performed in a chair focusing on upper body bounce, arm gestures, and rhythm tracking. · For children: A rhythmic movement game where children mirror named steps called out by the instructor in a circle. (options are derived teaching suggestions, not facts from the sources)
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
@@ -157,18 +152,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the core body bounce and basic skank rhythm..
+NARRATION: You can now: the first steps of Dancehall.
 NARRATION: Dancehall functions as a complete way of life, serving as a social, political, and economic medium for lower-class Jamaicans.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Execute intermediate footwork steps with precision. · 13 min
+## Chapter 2 · Building the dance — the building the dance of Dancehall · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Execute intermediate footwork steps with precision..
-NARRATION: Level: Middle School Technique. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Dancehall.
+NARRATION: Level: intermediate. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -191,7 +186,6 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Core body bounce aligned with the bass rhythm
 NARRATION: Step 2: Skank-inspired footwork stepping to the beat
-NARRATION: Drill: Isolating torso and hip movements
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 8
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -201,7 +195,6 @@ COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 NARRATION: Step 3: Named signature steps (e.g., Willie Bounce, Wacky Dip)
 NARRATION: Willie Bounce: Foundational Old School bounce step created by Mr Bogle
 NARRATION: Wacky Dip: Technical Old School step involving rhythmic body control and extension
-NARRATION: Drill: Transitioning between foot patterns
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -211,16 +204,13 @@ COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Maintaining rhythm at increased tempos
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 ON SCREEN: Correction withheld until evidence is available
-ON SCREEN: Options card: Seated or supported option: Performed in a chair focusing on upper body bounce, arm gestures, and rhythm tracking. · For children: A rhythmic movement game where children mirror named steps called out by the instructor in a circle.
 MUSIC: silence
-OPTIONS: Seated or supported option: Performed in a chair focusing on upper body bounce, arm gestures, and rhythm tracking. · For children: A rhythmic movement game where children mirror named steps called out by the instructor in a circle. (options are derived teaching suggestions, not facts from the sources)
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
@@ -231,18 +221,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Execute intermediate footwork steps with precision..
+NARRATION: You can now: the building the dance of Dancehall.
 NARRATION: Key figures in the development of dancehall include deejays and artists such as Yellowman, Shabba Ranks, Beenie Man, Bounty Killer, Sean Paul, Vybz Kartel, Sizzla, and Capleton.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Combine attitude, spatial awareness, and complex step sequences. · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Dancehall · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Combine attitude, spatial awareness, and complex step sequences..
-NARRATION: Level: New School Expression. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Dancehall.
+NARRATION: Level: advanced. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -265,7 +255,6 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Skank-inspired footwork stepping to the beat
 NARRATION: Step 2: Named signature steps (e.g., Willie Bounce, Wacky Dip)
-NARRATION: Drill: Executing dynamic arm gestures
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 8
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -274,7 +263,6 @@ COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Willie Bounce: Foundational Old School bounce step created by Mr Bogle
 NARRATION: Wacky Dip: Technical Old School step involving rhythmic body control and extension
-NARRATION: Drill: Improvising within a street circle format
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -284,16 +272,13 @@ COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Combining style-specific attitude with footwork
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 ON SCREEN: Correction withheld until evidence is available
-ON SCREEN: Options card: Seated or supported option: Performed in a chair focusing on upper body bounce, arm gestures, and rhythm tracking. · For children: A rhythmic movement game where children mirror named steps called out by the instructor in a circle.
 MUSIC: silence
-OPTIONS: Seated or supported option: Performed in a chair focusing on upper body bounce, arm gestures, and rhythm tracking. · For children: A rhythmic movement game where children mirror named steps called out by the instructor in a circle. (options are derived teaching suggestions, not facts from the sources)
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
@@ -304,7 +289,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Combine attitude, spatial awareness, and complex step sequences..
+NARRATION: You can now: the dancing it fully of Dancehall.
 NARRATION: Dancehall descends directly from Jamaican popular music, evolving out of 1970s roots reggae, sound system culture, and early toasting traditions established by pioneers like U-Roy.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

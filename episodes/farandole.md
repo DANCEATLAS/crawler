@@ -95,11 +95,11 @@ NARRATION: Sources: 7 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the rhythmic alternation of skips to a 6/8 compound pulse. · 13 min
+## Chapter 1 · First steps — the first steps of Farandole · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the rhythmic alternation of skips to a 6/8 compound pulse..
-NARRATION: Level: Level 1: The Basic Farandole Skip. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Farandole.
+NARRATION: Level: beginner. Difficulty of the dance overall: beginner.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -122,7 +122,6 @@ NEEDS: tempo
 NARRATION: Step 1: Skip on one foot on the strong beat while holding the opposite foot in the air
 NARRATION: Step 2: Land with both feet together on the weak beat
 NARRATION: Footwork from the sources: Skips at every beat: strong beats land on one foot alternating left and right with the free foot in the air; weak beats land with both feet together; incorporates skipped side steps.
-NARRATION: Drill: Practice hopping on the right foot on beat 1 with left knee raised, landing on both feet together on beat 2.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -131,7 +130,6 @@ COUNTS: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only) · r
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Alternate feet on successive strong beats while travelling forward in chain formation
 NARRATION: Step 4: Execute skipped side steps while maintaining hand, ribbon, or handkerchief hold with adjacent dancers
-NARRATION: Drill: Repeat the pattern hopping on the left foot on beat 3, landing on both feet on beat 4.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only) · repetitions: 3
@@ -140,7 +138,6 @@ COUNTS: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only) · r
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Sustain the alternating skip traveling forward continuously in a straight line.
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -148,9 +145,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Breaking hand or ribbon connections while navigating rapid curves and narrow street turns.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform rhythmic heel taps on strong beats and double foot taps on weak beats to 6/8 music while waving handkerchiefs overhead. · For children: 'Follow the Snake': Children link hands behind a designated leader who navigates around cones, winding into a snail spiral and unrolling.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform rhythmic heel taps on strong beats and double foot taps on weak beats to 6/8 music while waving handkerchiefs overhead. · For children: 'Follow the Snake': Children link hands behind a designated leader who navigates around cones, winding into a snail spiral and unrolling. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only).
@@ -160,18 +155,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the rhythmic alternation of skips to a 6/8 compound pulse..
+NARRATION: You can now: the first steps of Farandole.
 NARRATION: The farandole is performed during patronal feast days and civic celebrations across Provence.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Maintain spacing and tempo while connected in a small group. · 13 min
+## Chapter 2 · Building the dance — the building the dance of Farandole · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Maintain spacing and tempo while connected in a small group..
-NARRATION: Level: Level 2: Chain Link and Side Steps. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Farandole.
+NARRATION: Level: intermediate. Difficulty of the dance overall: beginner.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -192,7 +187,6 @@ NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Duck under uplifted partner arms during arched vault figures
-NARRATION: Drill: Form a three-person line holding hands or ribbons, maintaining the skip without breaking grip.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -201,7 +195,6 @@ COUNTS: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only) · r
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Spiral (snail or cacalaus): The leader coils the continuous line inward into a tight circular labyrinth before winding back out.
 NARRATION: Serpentine under the vault: The chain passes rapidly underneath the uplifted arms of the last couple or intermediate dancers.
-NARRATION: Drill: Integrate skipped side steps to the right and left while keeping line tension.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -211,7 +204,6 @@ COUNTS: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only) · r
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Practice following sudden changes of direction dictated by the front leader.
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -219,9 +211,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Breaking hand or ribbon connections while navigating rapid curves and narrow street turns.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform rhythmic heel taps on strong beats and double foot taps on weak beats to 6/8 music while waving handkerchiefs overhead. · For children: 'Follow the Snake': Children link hands behind a designated leader who navigates around cones, winding into a snail spiral and unrolling.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform rhythmic heel taps on strong beats and double foot taps on weak beats to 6/8 music while waving handkerchiefs overhead. · For children: 'Follow the Snake': Children link hands behind a designated leader who navigates around cones, winding into a snail spiral and unrolling. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only).
@@ -231,18 +221,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Maintain spacing and tempo while connected in a small group..
+NARRATION: You can now: the building the dance of Farandole.
 NARRATION: The leader of the chain, historically an unmarried youth or village abbat-mage, directs figures with a ribboned halberd or flag.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Navigate group geometric figures at speed. · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Farandole · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Navigate group geometric figures at speed..
-NARRATION: Level: Level 3: Serpentine Figures and Arches. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Farandole.
+NARRATION: Level: advanced. Difficulty of the dance overall: beginner.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -264,7 +254,6 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Execute skipped side steps while maintaining hand, ribbon, or handkerchief hold with adjacent dancers
 NARRATION: Step 2: Duck under uplifted partner arms during arched vault figures
-NARRATION: Drill: Coil the chain inward into a spiral formation and unravel without tangling feet.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -273,7 +262,6 @@ COUNTS: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only) · r
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Spiral (snail or cacalaus): The leader coils the continuous line inward into a tight circular labyrinth before winding back out.
 NARRATION: Serpentine under the vault: The chain passes rapidly underneath the uplifted arms of the last couple or intermediate dancers.
-NARRATION: Drill: Lead the file under the uplifted arms of the trailing couple without stopping the skip.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -283,7 +271,6 @@ COUNTS: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only) · r
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Weave through open street obstacles and curves smoothly at allegro tempo.
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -291,9 +278,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Breaking hand or ribbon connections while navigating rapid curves and narrow street turns.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform rhythmic heel taps on strong beats and double foot taps on weak beats to 6/8 music while waving handkerchiefs overhead. · For children: 'Follow the Snake': Children link hands behind a designated leader who navigates around cones, winding into a snail spiral and unrolling.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform rhythmic heel taps on strong beats and double foot taps on weak beats to 6/8 music while waving handkerchiefs overhead. · For children: 'Follow the Snake': Children link hands behind a designated leader who navigates around cones, winding into a snail spiral and unrolling. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only).
@@ -303,7 +288,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Navigate group geometric figures at speed..
+NARRATION: You can now: the dancing it fully of Farandole.
 NARRATION: The farandole shares structural and rhythmic affinities with the gavotte, jig, and tarantella.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

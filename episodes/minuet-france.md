@@ -90,11 +90,11 @@ NARRATION: Sources: 9 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the 3/4 timing. · 13 min
+## Chapter 1 · First steps — the first steps of Minuet · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the 3/4 timing..
-NARRATION: Level: Beginner. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Minuet.
+NARRATION: Level: beginner. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -116,7 +116,6 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NARRATION: Step 1: Reverence (bow) to partner and audience.
 NARRATION: Step 2: Demi-coupé (knee bend) on the upbeat.
 NARRATION: Footwork from the sources: Pas de menuet (four steps over six beats), demi-coupé, pas élevé.
-NARRATION: Drill: Weight shifting to the beat.
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 6
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -125,7 +124,6 @@ COUNTS: 1-2-3-4-5-6 · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Pas de menuet (four steps over six beats).
 NARRATION: Step 4: Z-pattern floor path.
-NARRATION: Drill: Basic demi-coupé practice.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4-5-6 · repetitions: 3
@@ -141,9 +139,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid rushing the tempo; maintain noble posture throughout.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the arm gestures and torso movements while seated. · For children: Z-pattern walking game with music.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the arm gestures and torso movements while seated. · For children: Z-pattern walking game with music. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4-5-6.
@@ -153,18 +149,18 @@ ON SCREEN: Track: lesson_full at 60 bpm
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the 3/4 timing..
+NARRATION: You can now: the first steps of Minuet.
 NARRATION: It served as a ceremonial opening for balls and a staple of theatrical performance.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Execute the Z-pattern. · 13 min
+## Chapter 2 · Building the dance — the building the dance of Minuet · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Execute the Z-pattern..
-NARRATION: Level: Intermediate. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Minuet.
+NARRATION: Level: intermediate. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -184,7 +180,6 @@ MUSIC: lesson_slow (clicks only until the step lands)
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Hand-giving (right, left, both).
-NARRATION: Drill: Walking the Z-path.
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 6
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -193,7 +188,6 @@ COUNTS: 1-2-3-4-5-6 · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Pas de menuet: A sequence of four steps distributed over six beats.
 NARRATION: Z-pattern: Floor path where dancers meet in the middle and move to opposite ends.
-NARRATION: Drill: Partner coordination.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -210,9 +204,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid rushing the tempo; maintain noble posture throughout.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the arm gestures and torso movements while seated. · For children: Z-pattern walking game with music.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the arm gestures and torso movements while seated. · For children: Z-pattern walking game with music. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4-5-6.
@@ -222,18 +214,18 @@ ON SCREEN: Track: lesson_full at 60 bpm
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Execute the Z-pattern..
+NARRATION: You can now: the building the dance of Minuet.
 NARRATION: Jean-Baptiste Lully (composer), Raoul Feuillet (choreographer), Pierre Rameau (dance master), André-Joseph Exaudet (composer).
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Refine the noble style. · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Minuet · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Refine the noble style..
-NARRATION: Level: Advanced. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Minuet.
+NARRATION: Level: advanced. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -254,7 +246,6 @@ MUSIC: lesson_slow (clicks only until the step lands)
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Z-pattern floor path.
 NARRATION: Step 2: Hand-giving (right, left, both).
-NARRATION: Drill: Adding arm carriage.
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 6
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -263,7 +254,6 @@ COUNTS: 1-2-3-4-5-6 · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Pas de menuet: A sequence of four steps distributed over six beats.
 NARRATION: Z-pattern: Floor path where dancers meet in the middle and move to opposite ends.
-NARRATION: Drill: Integrating the reverence.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -280,9 +270,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid rushing the tempo; maintain noble posture throughout.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the arm gestures and torso movements while seated. · For children: Z-pattern walking game with music.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the arm gestures and torso movements while seated. · For children: Z-pattern walking game with music. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4-5-6.
@@ -292,7 +280,7 @@ ON SCREEN: Track: lesson_full at 60 bpm
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Refine the noble style..
+NARRATION: You can now: the dancing it fully of Minuet.
 NARRATION: Derived from the branle de Poitou; influenced the development of the scherzo; evolved into a standard movement in the classical symphony.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

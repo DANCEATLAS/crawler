@@ -81,11 +81,11 @@ NARRATION: Sources: 2 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the 8-count weight transfers in place · 13 min
+## Chapter 1 · First steps — the first steps of Zydeco · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the 8-count weight transfers in place.
-NARRATION: Level: Foundation. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Zydeco.
+NARRATION: Level: beginner. Difficulty of the dance overall: beginner.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -108,7 +108,6 @@ NEEDS: tempo
 NARRATION: Step 1: Step onto the left foot on count 1 and hold weight through count 2 (slow)
 NARRATION: Step 2: Shift weight onto the right foot on count 3 (quick)
 NARRATION: Footwork from the sources: Small sidewise steps, in-place shuffles, and weight shifts structured on an 8-beat rhythm (slow on 1-2, quick on 3, quick on 4; slow on 5-6, quick on 7, quick on 8)
-NARRATION: Drill: Count out loud 'slow, quick, quick' (1-2, 3, 4 and 5-6, 7, 8) while transferring weight from left to right
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -117,7 +116,6 @@ COUNTS: 5-6-7-8 / slow-quick-quick-slow / 1-2-3-4-5-6-7-8 · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Shift weight back onto the left foot on count 4 (quick)
 NARRATION: Step 4: Step onto the right foot on count 5 and hold weight through count 6 (slow)
-NARRATION: Drill: Practice the SPSS step-pause-step-step sequence solo without upper body sway
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 5-6-7-8 / slow-quick-quick-slow / 1-2-3-4-5-6-7-8 · repetitions: 3
@@ -126,7 +124,6 @@ COUNTS: 5-6-7-8 / slow-quick-quick-slow / 1-2-3-4-5-6-7-8 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Maintain a steady, grounded stance with slightly flexed knees
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -136,9 +133,7 @@ NARRATION: Avoid vertical bouncing, jumping, excessive upper-body movement, and 
 NARRATION: Teachers of this dance warn against: leading with shoulders
 NARRATION: Teachers of this dance warn against: hopping instead of shifting weight
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform weight transfers by tapping alternating feet on the floor: left foot taps and holds on counts 1-2, right foot taps on 3, left foot taps on 4, repeating with right foot lead on counts 5-8. · For children: 'Catch the Beat': Children dance the slow-quick-quick pattern and freeze on counts 2 and 6, or shout 'Eat a Beat!' while kicking or tapping their free foot.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform weight transfers by tapping alternating feet on the floor: left foot taps and holds on counts 1-2, right foot taps on 3, left foot taps on 4, repeating with right foot lead on counts 5-8. · For children: 'Catch the Beat': Children dance the slow-quick-quick pattern and freeze on counts 2 and 6, or shout 'Eat a Beat!' while kicking or tapping their free foot. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 5-6-7-8 / slow-quick-quick-slow / 1-2-3-4-5-6-7-8.
@@ -148,18 +143,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the 8-count weight transfers in place.
+NARRATION: You can now: the first steps of Zydeco.
 NARRATION: The dance serves as a social gathering practice and an avenue for personal improvisation and self-expression within Creole culture.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Dance the basic pattern with a partner while moving sideways and turning · 13 min
+## Chapter 2 · Building the dance — the building the dance of Zydeco · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Dance the basic pattern with a partner while moving sideways and turning.
-NARRATION: Level: Partnering and Travel. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Zydeco.
+NARRATION: Level: intermediate. Difficulty of the dance overall: beginner.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -181,7 +176,6 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Shift weight onto the left foot on count 7 (quick)
 NARRATION: Step 2: Shift weight back onto the right foot on count 8 (quick)
-NARRATION: Drill: Connect in partner frame and execute mirrored SPSS weight transfers together
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -190,7 +184,6 @@ COUNTS: 5-6-7-8 / slow-quick-quick-slow / 1-2-3-4-5-6-7-8 · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: SPSS Basic Step: An eight-count basic pattern of step-pause-step-step mirrored across two four-beat segments
 NARRATION: Eat-a-Beat: Syncopated embellishments executed on beats 2 and 6 using unweighted kicks, heel taps, toe taps, flicks, brushes, or supporting-foot twists
-NARRATION: Drill: Incorporate small lateral steps to shuffle gently sideways across the floor
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -200,7 +193,6 @@ COUNTS: 5-6-7-8 / slow-quick-quick-slow / 1-2-3-4-5-6-7-8 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Initiate a steady clockwise rotation over two full 8-count cycles
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -210,9 +202,7 @@ NARRATION: Avoid vertical bouncing, jumping, excessive upper-body movement, and 
 NARRATION: Teachers of this dance warn against: leading with shoulders
 NARRATION: Teachers of this dance warn against: hopping instead of shifting weight
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform weight transfers by tapping alternating feet on the floor: left foot taps and holds on counts 1-2, right foot taps on 3, left foot taps on 4, repeating with right foot lead on counts 5-8. · For children: 'Catch the Beat': Children dance the slow-quick-quick pattern and freeze on counts 2 and 6, or shout 'Eat a Beat!' while kicking or tapping their free foot.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform weight transfers by tapping alternating feet on the floor: left foot taps and holds on counts 1-2, right foot taps on 3, left foot taps on 4, repeating with right foot lead on counts 5-8. · For children: 'Catch the Beat': Children dance the slow-quick-quick pattern and freeze on counts 2 and 6, or shout 'Eat a Beat!' while kicking or tapping their free foot. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 5-6-7-8 / slow-quick-quick-slow / 1-2-3-4-5-6-7-8.
@@ -222,17 +212,17 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Dance the basic pattern with a partner while moving sideways and turning.
+NARRATION: You can now: the building the dance of Zydeco.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Replace pauses on beats 2 and 6 with dynamic rhythmic footwork · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Zydeco · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Replace pauses on beats 2 and 6 with dynamic rhythmic footwork.
-NARRATION: Level: Eat-a-Beat Syncopation. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Zydeco.
+NARRATION: Level: advanced. Difficulty of the dance overall: beginner.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -254,7 +244,6 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Shift weight onto the left foot on count 7 (quick)
 NARRATION: Step 2: Shift weight back onto the right foot on count 8 (quick)
-NARRATION: Drill: Practice dropping weight with a subtle knee bend or butt drop on beats 2 and 6
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -262,7 +251,6 @@ COUNTS: 5-6-7-8 / slow-quick-quick-slow / 1-2-3-4-5-6-7-8 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Pulse / Butt Drop: Bending the knees or dropping the butt on counts 2 and 6 to accent the musical syncopation downward
-NARRATION: Drill: Execute free-foot heel taps and toe taps on counts 2 and 6 during the slow step
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -272,7 +260,6 @@ COUNTS: 5-6-7-8 / slow-quick-quick-slow / 1-2-3-4-5-6-7-8 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Add quick brushes, flicks, and twists into partner rotation without breaking frame
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -282,9 +269,7 @@ NARRATION: Avoid vertical bouncing, jumping, excessive upper-body movement, and 
 NARRATION: Teachers of this dance warn against: leading with shoulders
 NARRATION: Teachers of this dance warn against: hopping instead of shifting weight
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform weight transfers by tapping alternating feet on the floor: left foot taps and holds on counts 1-2, right foot taps on 3, left foot taps on 4, repeating with right foot lead on counts 5-8. · For children: 'Catch the Beat': Children dance the slow-quick-quick pattern and freeze on counts 2 and 6, or shout 'Eat a Beat!' while kicking or tapping their free foot.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform weight transfers by tapping alternating feet on the floor: left foot taps and holds on counts 1-2, right foot taps on 3, left foot taps on 4, repeating with right foot lead on counts 5-8. · For children: 'Catch the Beat': Children dance the slow-quick-quick pattern and freeze on counts 2 and 6, or shout 'Eat a Beat!' while kicking or tapping their free foot. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 5-6-7-8 / slow-quick-quick-slow / 1-2-3-4-5-6-7-8.
@@ -294,7 +279,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Replace pauses on beats 2 and 6 with dynamic rhythmic footwork.
+NARRATION: You can now: the dancing it fully of Zydeco.
 NARRATION: Zydeco evolved from Creole folk dance roots into a distinctive partner dance characterized by a downward feel opposite to swing or ballroom styles.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

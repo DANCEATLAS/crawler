@@ -91,11 +91,11 @@ NARRATION: Sources: 2 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the grounded walking posture and basic arm extensions · 13 min
+## Chapter 1 · First steps — the first steps of Dance in Thailand · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the grounded walking posture and basic arm extensions.
-NARRATION: Level: Level 1 (Foundations). Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Dance in Thailand.
+NARRATION: Level: beginner. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -118,14 +118,12 @@ NEEDS: tempo, meter
 NARRATION: Step 1: Assume balanced stance with controlled torso alignment
 NARRATION: Step 2: Execute slow circular walking march
 NARRATION: Footwork from the sources: Slow circular march in court dance; dynamic combat running and wide stances in Khon martial drama
-NARRATION: Drill: Practice balanced erect posture with soft knees
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Perform deliberate, controlled contortions and extensions of arms and wrists
-NARRATION: Drill: Execute a steady, unhurried walking tempo in a circle
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 
@@ -133,7 +131,6 @@ MUSIC: lesson_slow
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Isolate slow wrist and finger extensions without moving the torso
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -141,9 +138,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid rapid, jerky arm movements in court pieces; maintain smooth, deliberate contortions.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the slow arm contortions, wrist bends, and finger extensions from a stable upright chair. · For children: Play a mirror game imitating slow animal, deity, or warrior poses found in traditional drama.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the slow arm contortions, wrist bends, and finger extensions from a stable upright chair. · For children: Play a mirror game imitating slow animal, deity, or warrior poses found in traditional drama. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: .
@@ -153,18 +148,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the grounded walking posture and basic arm extensions.
+NARRATION: You can now: the first steps of Dance in Thailand.
 NARRATION: Dance served ceremonial, theatrical, and communal roles throughout Thai history.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Integrate torso contortion with continuous marching · 13 min
+## Chapter 2 · Building the dance — the building the dance of Dance in Thailand · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Integrate torso contortion with continuous marching.
-NARRATION: Level: Level 2 (Coordination). Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Dance in Thailand.
+NARRATION: Level: intermediate. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -186,7 +181,6 @@ NEEDS: tempo, meter
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Assume balanced stance with controlled torso alignment
 NARRATION: Step 2: Execute slow circular walking march
-NARRATION: Drill: Coordinate arm bends with deliberate circular walking steps
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -195,7 +189,6 @@ MUSIC: lesson_slow
 NARRATION: Step 3: Perform deliberate, controlled contortions and extensions of arms and wrists
 NARRATION: Slow march round: A deliberate circular progression executed without high jumping, accompanied by continuous arm and body contortions.
 NARRATION: Khon combat posture: High-motion, extravagant martial stances depicting mythic battle between heroes, beasts, and demons.
-NARRATION: Drill: Practice smooth weight transitions between slow foot strikes
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -204,7 +197,6 @@ MUSIC: lesson_slow
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Introduce basic partner spacing in double dance lines
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -212,9 +204,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid rapid, jerky arm movements in court pieces; maintain smooth, deliberate contortions.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the slow arm contortions, wrist bends, and finger extensions from a stable upright chair. · For children: Play a mirror game imitating slow animal, deity, or warrior poses found in traditional drama.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the slow arm contortions, wrist bends, and finger extensions from a stable upright chair. · For children: Play a mirror game imitating slow animal, deity, or warrior poses found in traditional drama. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: .
@@ -224,18 +214,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Integrate torso contortion with continuous marching.
+NARRATION: You can now: the building the dance of Dance in Thailand.
 NARRATION: King Maha Thammaracha I composed the Traibhumikatha in Sukhothai, recording early dance terms.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Execute character-specific stage presence and theatrical tempo shifts · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Dance in Thailand · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Execute character-specific stage presence and theatrical tempo shifts.
-NARRATION: Level: Level 3 (Stylistic Application). Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Dance in Thailand.
+NARRATION: Level: advanced. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -257,7 +247,6 @@ NEEDS: tempo, meter
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Execute slow circular walking march
 NARRATION: Step 2: Perform deliberate, controlled contortions and extensions of arms and wrists
-NARRATION: Drill: Perform slow court rabam sequence with continuous fluid movement
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -265,7 +254,6 @@ MUSIC: lesson_slow
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Slow march round: A deliberate circular progression executed without high jumping, accompanied by continuous arm and body contortions.
 NARRATION: Khon combat posture: High-motion, extravagant martial stances depicting mythic battle between heroes, beasts, and demons.
-NARRATION: Drill: Transition into grounded martial stances inspired by Khon
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -274,7 +262,6 @@ MUSIC: lesson_slow
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Synchronize movements to varied traditional drum cadences
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -282,9 +269,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid rapid, jerky arm movements in court pieces; maintain smooth, deliberate contortions.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the slow arm contortions, wrist bends, and finger extensions from a stable upright chair. · For children: Play a mirror game imitating slow animal, deity, or warrior poses found in traditional drama.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the slow arm contortions, wrist bends, and finger extensions from a stable upright chair. · For children: Play a mirror game imitating slow animal, deity, or warrior poses found in traditional drama. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: .
@@ -294,7 +279,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Execute character-specific stage presence and theatrical tempo shifts.
+NARRATION: You can now: the dancing it fully of Dance in Thailand.
 NARRATION: Thai theatrical dance traces lines of transmission from ancient Indian Natya Shastra traditions and early Dvaravati choreography through the martial traditions of Nanzhao (Fon Joeng) into Sukhothai and Ayutthaya.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

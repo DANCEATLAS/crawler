@@ -198,7 +198,7 @@
    "level_notes": "Beginners can join the circle easily; mastery involves complex syncopation and regional variations."
   },
   "music_profile": {
-   "tempo_bpm": "120",
+   "tempo_bpm": "not described in sources",
    "meter": "2/4",
    "rhythm_pattern": "Fast, driving eighth or sixteenth note patterns with syncopated accents",
    "instruments": [
@@ -287,42 +287,14 @@
     "A professional rehearsal at the 'Kolo' ensemble in Belgrade showing the virtuosity of syncopated steps.",
     "The 'kolovođa' (leader) guiding a spiral of fifty people through a crowded square."
    ],
-   "lesson_ladder": [
-    {
-     "level": "The Link",
-     "goal": "Master the grip and the circle formation",
-     "drills": [
-      "Hand-holding vs waist-holding positions",
-      "Maintaining circle spacing while walking",
-      "Following the direction of the leader"
-     ]
-    },
-    {
-     "level": "The Pulse",
-     "goal": "Basic 2/4 footwork",
-     "drills": [
-      "Small side-steps in rhythm",
-      "Keeping the upper body still while legs move",
-      "The 'drmeš' shaking technique"
-     ]
-    },
-    {
-     "level": "The Ornament",
-     "goal": "Syncopation and speed",
-     "drills": [
-      "Adding double-time steps",
-      "Stamping patterns for the silent variant",
-      "Leading the chain as the kolovođa"
-     ]
-    }
-   ],
+   "lesson_ladder": [],
    "visual_motifs": [
     "Interlocked hands",
     "Embroidered velvet aprons",
     "Dust rising from stamping feet",
     "The circular geometry of the dancers"
    ],
-   "instructor_persona": "A veteran member of a state folklore ensemble, emphasizing precision and communal pride.",
+   "instructor_persona": "",
    "music_cue": "A solo frula melody that is suddenly joined by a high-speed accordion and bass."
   },
   "connections": [
@@ -339,26 +311,7 @@
   ],
   "tradition_status": "living",
   "adaptations": {
-   "seniors": {
-    "seated_version": "Dancers sit in a circle and perform the rhythmic foot tapping and side-to-side leg movements while holding hands.",
-    "standing_version": "Perform at a reduced tempo with hands resting on the backs of chairs for balance.",
-    "tempo_and_range": "Reduce tempo by 50%; limit steps to small lateral shifts.",
-    "counts": "Simple 1-2, 1-2 marching counts.",
-    "avoid": [
-     "Jumps",
-     "Rapid syncopation",
-     "Stamping"
-    ]
-   },
-   "children": {
-    "game_version": "A 'follow the leader' game where the kolovođa chooses different speeds or simple foot patterns for the circle to mimic.",
-    "duration_minutes": "3",
-    "counts": "Basic 4-count phrases.",
-    "avoid": [
-     "Complex syncopation",
-     "Heavy stamping on hard floors"
-    ]
-   },
+   "withheld": "not written: nothing in the sources teaches it",
    "derived": true
   },
   "confidence": 1.0,
@@ -504,5 +457,10 @@
  "unesco_ref": null,
  "unesco_related": null,
  "coords": null,
- "llm_calls": 60
+ "llm_calls": 60,
+ "tempo_check": {
+  "on": "2026-12-26",
+  "stands_in_the_sources": false,
+  "was": "120"
+ }
 }

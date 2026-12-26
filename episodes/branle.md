@@ -94,11 +94,11 @@ NARRATION: Sources: 9 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the Branle Double · 13 min
+## Chapter 1 · First steps — the first steps of Branle · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the Branle Double.
-NARRATION: Level: The Foundation. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Branle.
+NARRATION: Level: beginner. Difficulty of the dance overall: beginner.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -122,7 +122,6 @@ NEEDS: tempo
 NARRATION: Step 1: Step left (pied gauche largy)
 NARRATION: Step 2: Bring right foot near left (pied droit approché)
 NARRATION: Footwork from the sources: Alternating 'largy' (stepping out) and 'approché/joint' (closing) steps. Leftward movement is always more extensive than rightward.
-NARRATION: Drill: Step-close-step-join to the left (4 counts)
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -131,7 +130,6 @@ COUNTS: 4-3-2-1 / step-tap · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Step left again (pied gauche largy)
 NARRATION: Step 4: Join right foot to left without weight change (pied droit joint)
-NARRATION: Drill: Step-close-step-join to the right (4 counts)
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 4-3-2-1 / step-tap · repetitions: 3
@@ -140,7 +138,6 @@ COUNTS: 4-3-2-1 / step-tap · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Continuous circle rotation in a group
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -150,9 +147,7 @@ NARRATION: Avoid moving too far to the right; the dance must progress to the lef
 NARRATION: Teachers of this dance warn against: dancers never move from one place in as much as they make four steps to the left which they cancel by another four steps to the right
 NARRATION: Teachers of this dance warn against: changing partners
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the side-to-side weight shift using the torso and arms while seated, mimicking the 'branler' motion. · For children: The 'Washerwomen's Branle' where children clap hands with partners on specific counts.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the side-to-side weight shift using the torso and arms while seated, mimicking the 'branler' motion. · For children: The 'Washerwomen's Branle' where children clap hands with partners on specific counts. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 4-3-2-1 / step-tap.
@@ -162,18 +157,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the Branle Double.
+NARRATION: You can now: the first steps of Branle.
 NARRATION: The branle served as a social icebreaker, opening balls to establish social hierarchy.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Master the Branle Simple · 13 min
+## Chapter 2 · Building the dance — the building the dance of Branle · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Master the Branle Simple.
-NARRATION: Level: The Shift. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Branle.
+NARRATION: Level: intermediate. Difficulty of the dance overall: beginner.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -196,7 +191,6 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Step right (pied droit largy)
 NARRATION: Step 2: Join left foot to right (pied gauche approché)
-NARRATION: Drill: Double to the left (4 counts)
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -205,7 +199,6 @@ COUNTS: 4-3-2-1 / step-tap · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Pied en l'air: A small kick or hop replacing the final 'joint' step in a sequence.
 NARRATION: Galliard trick: Athletic leaps or capers performed by male dancers in specific variants like Bianca's Brawl.
-NARRATION: Drill: Single to the right (step-join, 2 counts)
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -215,7 +208,6 @@ COUNTS: 4-3-2-1 / step-tap · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Adjusting step size to maintain the circle's shape
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -225,9 +217,7 @@ NARRATION: Avoid moving too far to the right; the dance must progress to the lef
 NARRATION: Teachers of this dance warn against: dancers never move from one place in as much as they make four steps to the left which they cancel by another four steps to the right
 NARRATION: Teachers of this dance warn against: changing partners
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the side-to-side weight shift using the torso and arms while seated, mimicking the 'branler' motion. · For children: The 'Washerwomen's Branle' where children clap hands with partners on specific counts.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the side-to-side weight shift using the torso and arms while seated, mimicking the 'branler' motion. · For children: The 'Washerwomen's Branle' where children clap hands with partners on specific counts. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 4-3-2-1 / step-tap.
@@ -237,18 +227,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the Branle Simple.
+NARRATION: You can now: the building the dance of Branle.
 NARRATION: Thoinot Arbeau (author of Orchesography), Antonius de Arena (early chronicler), Jacques Cordier 'Bocan' (dancing master to royalty), and Louis-Guillaume Pécour (who recorded late versions in notation).
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Add the Burgundian Kick · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Branle · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Add the Burgundian Kick.
-NARRATION: Level: The Ornament. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Branle.
+NARRATION: Level: advanced. Difficulty of the dance overall: beginner.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -271,7 +261,6 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Step right (pied droit largy)
 NARRATION: Step 2: Join left foot to right (pied gauche approché)
-NARRATION: Drill: Replacing the 'join' with a 'pied en l'air'
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -280,7 +269,6 @@ COUNTS: 4-3-2-1 / step-tap · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Pied en l'air: A small kick or hop replacing the final 'joint' step in a sequence.
 NARRATION: Galliard trick: Athletic leaps or capers performed by male dancers in specific variants like Bianca's Brawl.
-NARRATION: Drill: Adding a small hop to every beat (Haut Barrois style)
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -290,7 +278,6 @@ COUNTS: 4-3-2-1 / step-tap · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Coordinating hand claps for the Washerwomen's variant
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -300,9 +287,7 @@ NARRATION: Avoid moving too far to the right; the dance must progress to the lef
 NARRATION: Teachers of this dance warn against: dancers never move from one place in as much as they make four steps to the left which they cancel by another four steps to the right
 NARRATION: Teachers of this dance warn against: changing partners
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the side-to-side weight shift using the torso and arms while seated, mimicking the 'branler' motion. · For children: The 'Washerwomen's Branle' where children clap hands with partners on specific counts.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the side-to-side weight shift using the torso and arms while seated, mimicking the 'branler' motion. · For children: The 'Washerwomen's Branle' where children clap hands with partners on specific counts. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 4-3-2-1 / step-tap.
@@ -312,7 +297,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Add the Burgundian Kick.
+NARRATION: You can now: the dancing it fully of Branle.
 NARRATION: Derived from the medieval carole; influenced the development of the basse danse, the minuet (via Branle de Poitou), and the gavotte (often the conclusion of a branle suite).
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

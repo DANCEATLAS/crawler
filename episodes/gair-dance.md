@@ -91,11 +91,11 @@ NARRATION: Sources: 2 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master basic circle travel and stick strikes · 13 min
+## Chapter 1 · First steps — the first steps of Gair dance · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master basic circle travel and stick strikes.
-NARRATION: Level: Novice. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Gair dance.
+NARRATION: Level: beginner. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -118,7 +118,6 @@ NEEDS: tempo, meter
 NARRATION: Step 1: Form two concentric circles, with women in the inner circle and men in the outer circle
 NARRATION: Step 2: Step rhythmically in a clockwise direction while striking khanda sticks in time with the drums
 NARRATION: Footwork from the sources: Series of intricate pattern steps and directional circle changes
-NARRATION: Drill: Step to a steady drum beat in a clockwise ring
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -126,7 +125,6 @@ MUSIC: lesson_slow
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Reverse direction to travel counter-clockwise around the circle
 NARRATION: Step 4: Execute half-swirl turns to flare the pleated tunic or skirt
-NARRATION: Drill: Synchronize a two-hand stick tap with a partner on the beat
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 
@@ -134,7 +132,6 @@ MUSIC: lesson_slow
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Reverse direction smoothly to travel counter-clockwise
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -142,9 +139,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid careless stick or sword handling that could cause injury during close circular passes.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform stick striking patterns while seated in a circle, coordinating strikes with neighbors on the drum pulse without foot travel. · For children: A rhythmic ring game where children pass or strike lightweight sticks to the dhol beat, changing direction when the drum accent sounds.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform stick striking patterns while seated in a circle, coordinating strikes with neighbors on the drum pulse without foot travel. · For children: A rhythmic ring game where children pass or strike lightweight sticks to the dhol beat, changing direction when the drum accent sounds. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: .
@@ -154,18 +149,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master basic circle travel and stick strikes.
+NARRATION: You can now: the first steps of Gair dance.
 NARRATION: Gair dance is closely associated with major festive occasions, prominently the spring festival of Holi during February and March, as well as Janmashtami.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Incorporate half-swirls and directional switching · 13 min
+## Chapter 2 · Building the dance — the building the dance of Gair dance · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Incorporate half-swirls and directional switching.
-NARRATION: Level: Intermediate. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Gair dance.
+NARRATION: Level: intermediate. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -186,7 +181,6 @@ NEEDS: tempo, meter
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Switch circle layers, moving men into the inner circle and women to the outer ring
-NARRATION: Drill: Execute a controlled half-swirl turn while maintaining foot placement
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -194,7 +188,6 @@ MUSIC: lesson_slow
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Half-swirl: A rotational turning movement that causes the pleated skirts of the tunic to flare outward.
 NARRATION: Khanda striking: Rhythmic beating together of wooden sticks cut from the Gundi tree to determine tempo and invoke martial scenes.
-NARRATION: Drill: Coordinate the half-swirl with an upward stick strike
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -203,7 +196,6 @@ MUSIC: lesson_slow
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Practice concentric circle passing to exchange inner and outer rings
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -211,9 +203,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid careless stick or sword handling that could cause injury during close circular passes.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform stick striking patterns while seated in a circle, coordinating strikes with neighbors on the drum pulse without foot travel. · For children: A rhythmic ring game where children pass or strike lightweight sticks to the dhol beat, changing direction when the drum accent sounds.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform stick striking patterns while seated in a circle, coordinating strikes with neighbors on the drum pulse without foot travel. · For children: A rhythmic ring game where children pass or strike lightweight sticks to the dhol beat, changing direction when the drum accent sounds. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: .
@@ -223,17 +213,17 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Incorporate half-swirls and directional switching.
+NARRATION: You can now: the building the dance of Gair dance.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Perform intricate footwork and martial styling · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Gair dance · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Perform intricate footwork and martial styling.
-NARRATION: Level: Advanced. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Gair dance.
+NARRATION: Level: advanced. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -255,7 +245,6 @@ NEEDS: tempo, meter
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Execute half-swirl turns to flare the pleated tunic or skirt
 NARRATION: Step 2: Switch circle layers, moving men into the inner circle and women to the outer ring
-NARRATION: Drill: Accelerate footwork to complex rhythmic patterns
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -263,7 +252,6 @@ MUSIC: lesson_slow
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Half-swirl: A rotational turning movement that causes the pleated skirts of the tunic to flare outward.
 NARRATION: Khanda striking: Rhythmic beating together of wooden sticks cut from the Gundi tree to determine tempo and invoke martial scenes.
-NARRATION: Drill: Wield dual implements (sword and khanda) with balanced hand control
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -272,7 +260,6 @@ MUSIC: lesson_slow
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Maintain rapid continuous striking throughout dynamic circle swaps
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -280,9 +267,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid careless stick or sword handling that could cause injury during close circular passes.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform stick striking patterns while seated in a circle, coordinating strikes with neighbors on the drum pulse without foot travel. · For children: A rhythmic ring game where children pass or strike lightweight sticks to the dhol beat, changing direction when the drum accent sounds.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform stick striking patterns while seated in a circle, coordinating strikes with neighbors on the drum pulse without foot travel. · For children: A rhythmic ring game where children pass or strike lightweight sticks to the dhol beat, changing direction when the drum accent sounds. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: .
@@ -292,7 +277,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Perform intricate footwork and martial styling.
+NARRATION: You can now: the dancing it fully of Gair dance.
 NARRATION: Gair originated directly from the folk dances of the indigenous Bhil community of Rajasthan, later branching into regional variants like Dandi Gair and Geendad across various communities.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

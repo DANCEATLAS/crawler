@@ -2,7 +2,7 @@
  "slug": "otea",
  "name": "Otea",
  "pack_version": "e2",
- "built_at": "2026-12-26T03:48:18Z",
+ "built_at": "2026-12-26T07:57:20Z",
  "researched_at": "2026-12-25T17:10:12Z",
  "qc_score": 9.65,
  "status": "withheld-chapters",
@@ -124,7 +124,7 @@
      "The dance is performed to percussion only, with no singing or melodic instruments.",
      "The ensemble is led by the to'ere (slit-log drum), which provides the fast, intricate patterns.",
      "Listen for the To'ere (slit-log drum), Pahu (sharkskin drum), Fa'atete (small drum).",
-     "The pulse is 4/4 at about 140 beats a minute.",
+     "The pulse is 4/4.",
      "A dense, high-speed percussive texture dominated by the sharp, wooden 'clack' of the to'ere, grounded by the deep, resonant thud of the pahu."
     ],
     "on_screen": [
@@ -132,7 +132,10 @@
      "Listen later: Iaora Tahiti — Gilles Holande",
      "Waveform or rhythm-pattern graphic: Rapid, syncopated sixteenth-note patterns on the to'ere against a steady pahu beat."
     ],
-    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original"
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "tempo"
+    ]
    },
    {
     "code": "costume",
@@ -213,7 +216,7 @@
   "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
   "rights_status": "not_assessed",
   "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
-  "tempo_bpm": 140,
+  "tempo_bpm": null,
   "meter": "4/4",
   "rhythm_pattern": "Rapid, syncopated sixteenth-note patterns on the to'ere against a steady pahu beat.",
   "instruments": [
@@ -233,7 +236,7 @@
   "listen_before_composing": [
    "Iaora Tahiti — Gilles Holande"
   ],
-  "prompt": "Original instrumental composition in the musical world of Otea (French Polynesia). Meter 4/4. Tempo about 140 bpm. Rhythm pattern: Rapid, syncopated sixteenth-note patterns on the to'ere against a steady pahu beat.. Instruments: To'ere (slit-log drum), Pahu (sharkskin drum), Fa'atete (small drum). Vocal style: None (percussion only). Form: Sectional, following the choreographic figures and thematic shifts.. Mood: energetic, powerful, rhythmic, intense. It should sound like this: A dense, high-speed percussive texture dominated by the sharp, wooden 'clack' of the to'ere, grounded by the deep, resonant thud of the pahu. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "prompt": "Original instrumental composition in the musical world of Otea (French Polynesia). Meter 4/4. Rhythm pattern: Rapid, syncopated sixteenth-note patterns on the to'ere against a steady pahu beat.. Instruments: To'ere (slit-log drum), Pahu (sharkskin drum), Fa'atete (small drum). Vocal style: None (percussion only). Form: Sectional, following the choreographic figures and thematic shifts.. Mood: energetic, powerful, rhythmic, intense. It should sound like this: A dense, high-speed percussive texture dominated by the sharp, wooden 'clack' of the to'ere, grounded by the deep, resonant thud of the pahu. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
   "tracks": [
    {
     "id": "theme",
@@ -249,13 +252,13 @@
     "id": "lesson_slow",
     "use": "chapters: step practice",
     "length_s": 240,
-    "tempo_bpm": 98
+    "tempo_bpm": null
    },
    {
     "id": "lesson_full",
     "use": "chapters: dance it to the music",
     "length_s": 240,
-    "tempo_bpm": 140
+    "tempo_bpm": null
    }
   ],
   "rules": [
@@ -315,6 +318,7 @@
  },
  "teaching_formula": null,
  "gaps": [
+  "tempo (bpm)",
   "a verified recording to listen to",
   "licensed images (3 needed)"
  ],
@@ -326,6 +330,6 @@
  "claims_verified": 5,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "d901e8dee1780b1ffc10aadcfa7abe105283ec44156736e2dfbb9766a38934da",
+ "input_fingerprint": "4b44ffb0c4a2ac7d9a9887f22dcaf210c6223db291bcd7f2ec4d7026088cda70",
  "hero_checked": "pass"
 }

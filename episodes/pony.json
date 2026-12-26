@@ -2,7 +2,7 @@
  "slug": "pony",
  "name": "Pony",
  "pack_version": "e2",
- "built_at": "2026-12-26T03:48:18Z",
+ "built_at": "2026-12-26T07:57:20Z",
  "researched_at": "2026-11-20T18:42:09Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -120,7 +120,7 @@
      "Danced to 1960s R&B and rock and roll tracks featuring a 1&2, 3&4 beat rhythm.",
      "The lyrics of 'Pony Time' feature vocal commands such as 'gee' and 'haw'.",
      "Listen for the electric guitar, bass guitar, drums, vocals.",
-     "The pulse is 4/4 at about 122 beats a minute.",
+     "The pulse is 4/4.",
      "Mid-tempo early 1960s rock and roll driving an accented 1&2, 3&4 beat rhythm, characterized by expressive vocals and rhythmic calls."
     ],
     "on_screen": [
@@ -128,7 +128,10 @@
      "Listen later: Pony Time — Chubby Checker; Pony Time — Don Covay with the Goodtimers; It’s Pony Time — Chubby Checker (1961)",
      "Waveform or rhythm-pattern graphic: 1&2, 3&4 subdivided rhythm"
     ],
-    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original"
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "tempo"
+    ]
    },
    {
     "code": "costume",
@@ -211,16 +214,16 @@
   {
    "chapter": 1,
    "title": "First steps",
-   "goal": "Master the 1&2, 3&4 foot bounce",
-   "level": "Basic Rhythm",
+   "goal": "the first steps of Pony",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 1 — First steps. Today: Master the 1&2, 3&4 foot bounce.",
-      "Level: Basic Rhythm. Difficulty of the dance overall: beginner."
+      "Chapter 1 — First steps. Today: the first steps of Pony.",
+      "Level: beginner. Difficulty of the dance overall: beginner."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -252,9 +255,12 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 85 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
@@ -263,8 +269,7 @@
      "narration": [
       "Step 1: Keep feet comfortably together.",
       "Step 2: Step or hop in place to the rhythmic count of 1&2, 3&4.",
-      "Footwork from the sources: Feet kept comfortably together, moving on counts 1&2, 3&4.",
-      "Drill: Count 1&2, 3&4 aloud while bouncing softly on both feet."
+      "Footwork from the sources: Feet kept comfortably together, moving on counts 1&2, 3&4."
      ],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
@@ -280,8 +285,7 @@
      "duration_s": 150,
      "narration": [
       "Step 3: Imitate riding a horse using optional hand and arm motions.",
-      "Step 4: Maintain a position facing your partner without physical contact.",
-      "Drill: Keep feet comfortably close together while maintaining rhythm."
+      "Step 4: Maintain a position facing your partner without physical contact."
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo"
@@ -315,14 +319,10 @@
       "Teachers of this dance warn against: land on the balls of your feet and don't land on the heel or flat-footed"
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Perform the 1&2, 3&4 rhythm seated in a chair, tapping feet comfortably together while moving arms gently. · For children: Pretend to be galloping ponies around an arena, keeping time with the 1&2, 3&4 beat."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Perform the 1&2, 3&4 rhythm seated in a chair, tapping feet comfortably together while moving arms gently.",
-      "For children: Pretend to be galloping ponies around an arena, keeping time with the 1&2, 3&4 beat."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -335,7 +335,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 122 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -344,7 +344,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Master the 1&2, 3&4 foot bounce.",
+      "You can now: the first steps of Pony.",
       "A 1960s novelty party dance designed for open social dancing, youth gatherings, and rock and roll television showcases.",
       "Next: Chapter 2."
      ],
@@ -359,16 +359,16 @@
   {
    "chapter": 2,
    "title": "Building the dance",
-   "goal": "Add arm motions and non-touch partner facing position",
-   "level": "Upper Body & Motion",
+   "goal": "the building the dance of Pony",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 2 — Building the dance. Today: Add arm motions and non-touch partner facing position.",
-      "Level: Upper Body & Motion. Difficulty of the dance overall: beginner."
+      "Chapter 2 — Building the dance. Today: the building the dance of Pony.",
+      "Level: intermediate. Difficulty of the dance overall: beginner."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -400,17 +400,19 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 85 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
      "narration": [
-      "Step 1: Optionally add turns or chase movements around the dance space.",
-      "Drill: Add hand motions simulating holding reins."
+      "Step 1: Optionally add turns or chase movements around the dance space."
      ],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
@@ -425,8 +427,7 @@
      "title": "Step B — the next layer",
      "duration_s": 150,
      "narration": [
-      "Horse-riding bounce: Rhythmic bounce keeping feet together to look as if riding a horse on beat 1&2, 3&4.",
-      "Drill: Face a partner without touching while staying on beat."
+      "Horse-riding bounce: Rhythmic bounce keeping feet together to look as if riding a horse on beat 1&2, 3&4."
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo",
@@ -461,14 +462,10 @@
       "Teachers of this dance warn against: land on the balls of your feet and don't land on the heel or flat-footed"
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Perform the 1&2, 3&4 rhythm seated in a chair, tapping feet comfortably together while moving arms gently. · For children: Pretend to be galloping ponies around an arena, keeping time with the 1&2, 3&4 beat."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Perform the 1&2, 3&4 rhythm seated in a chair, tapping feet comfortably together while moving arms gently.",
-      "For children: Pretend to be galloping ponies around an arena, keeping time with the 1&2, 3&4 beat."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -481,7 +478,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 122 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -490,7 +487,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Add arm motions and non-touch partner facing position.",
+      "You can now: the building the dance of Pony.",
       "Chubby Checker (who popularized 'Pony Time' in 1961), Don Covay and John Berry (songwriters), and Cindy Wilson of The B-52's (who performed the dance in 1978–1980).",
       "Next: Chapter 3."
      ],
@@ -505,16 +502,16 @@
   {
    "chapter": 3,
    "title": "Dancing it fully",
-   "goal": "Execute turns and chase positions across the floor",
-   "level": "Spatial Movement",
+   "goal": "the dancing it fully of Pony",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 3 — Dancing it fully. Today: Execute turns and chase positions across the floor.",
-      "Level: Spatial Movement. Difficulty of the dance overall: beginner."
+      "Chapter 3 — Dancing it fully. Today: the dancing it fully of Pony.",
+      "Level: advanced. Difficulty of the dance overall: beginner."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -546,9 +543,12 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 85 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
@@ -556,8 +556,7 @@
      "duration_s": 150,
      "narration": [
       "Step 1: Maintain a position facing your partner without physical contact.",
-      "Step 2: Optionally add turns or chase movements around the dance space.",
-      "Drill: Perform full turns while keeping the 1&2, 3&4 bounce."
+      "Step 2: Optionally add turns or chase movements around the dance space."
      ],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
@@ -572,8 +571,7 @@
      "title": "Step B — the next layer",
      "duration_s": 150,
      "narration": [
-      "Horse-riding bounce: Rhythmic bounce keeping feet together to look as if riding a horse on beat 1&2, 3&4.",
-      "Drill: Move around partner in a chase formation."
+      "Horse-riding bounce: Rhythmic bounce keeping feet together to look as if riding a horse on beat 1&2, 3&4."
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo",
@@ -608,14 +606,10 @@
       "Teachers of this dance warn against: land on the balls of your feet and don't land on the heel or flat-footed"
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Perform the 1&2, 3&4 rhythm seated in a chair, tapping feet comfortably together while moving arms gently. · For children: Pretend to be galloping ponies around an arena, keeping time with the 1&2, 3&4 beat."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Perform the 1&2, 3&4 rhythm seated in a chair, tapping feet comfortably together while moving arms gently.",
-      "For children: Pretend to be galloping ponies around an arena, keeping time with the 1&2, 3&4 beat."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -628,7 +622,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 122 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -637,7 +631,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Execute turns and chase positions across the floor.",
+      "You can now: the dancing it fully of Pony.",
       "Emerged from American 1960s rock and roll fad dances following the popularity of the Twist.",
       "You know the dance. Go and dance it with people."
      ],
@@ -654,7 +648,7 @@
   "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
   "rights_status": "not_assessed",
   "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
-  "tempo_bpm": 122,
+  "tempo_bpm": null,
   "meter": "4/4",
   "rhythm_pattern": "1&2, 3&4 subdivided rhythm",
   "instruments": [
@@ -677,7 +671,7 @@
    "Pony Time — Don Covay with the Goodtimers",
    "It’s Pony Time — Chubby Checker (1961)"
   ],
-  "prompt": "Original instrumental composition in the musical world of Pony (United States). Meter 4/4. Tempo about 122 bpm. Rhythm pattern: 1&2, 3&4 subdivided rhythm. Instruments: electric guitar, bass guitar, drums, vocals. Vocal style: Upbeat 1960s R&B/rock and roll vocals with rhythmic calls. Form: Verse-chorus pop structure. Mood: playful, energetic, retro, upbeat. It should sound like this: Mid-tempo early 1960s rock and roll driving an accented 1&2, 3&4 beat rhythm, characterized by expressive vocals and rhythmic calls. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "prompt": "Original instrumental composition in the musical world of Pony (United States). Meter 4/4. Rhythm pattern: 1&2, 3&4 subdivided rhythm. Instruments: electric guitar, bass guitar, drums, vocals. Vocal style: Upbeat 1960s R&B/rock and roll vocals with rhythmic calls. Form: Verse-chorus pop structure. Mood: playful, energetic, retro, upbeat. It should sound like this: Mid-tempo early 1960s rock and roll driving an accented 1&2, 3&4 beat rhythm, characterized by expressive vocals and rhythmic calls. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
   "tracks": [
    {
     "id": "theme",
@@ -693,13 +687,13 @@
     "id": "lesson_slow",
     "use": "chapters: step practice",
     "length_s": 240,
-    "tempo_bpm": 85
+    "tempo_bpm": null
    },
    {
     "id": "lesson_full",
     "use": "chapters: dance it to the music",
     "length_s": 240,
-    "tempo_bpm": 122
+    "tempo_bpm": null
    }
   ],
   "rules": [
@@ -794,6 +788,7 @@
   ]
  },
  "gaps": [
+  "tempo (bpm)",
   "the hero video's vision check",
   "licensed images (3 needed)",
   "licensed reference footage",
@@ -809,6 +804,6 @@
  "claims_verified": 7,
  "claims": 7,
  "polished": false,
- "input_fingerprint": "5c8a07a1e2464ec0eee0416cf8eb27d336c1b1c5c8cd7d96126c5543e05ea617",
+ "input_fingerprint": "039d03cdb8763eb057f207f8bd3c29f974107b1a4100085caa9371f72397131e",
  "hero_checked": "fail"
 }

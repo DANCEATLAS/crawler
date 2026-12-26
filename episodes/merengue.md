@@ -91,11 +91,11 @@ NARRATION: Sources: 8 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the fundamental marching weight shift in 2/4 time with relaxed knee flexion. · 13 min
+## Chapter 1 · First steps — the first steps of Merengue · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the fundamental marching weight shift in 2/4 time with relaxed knee flexion..
-NARRATION: Level: Level 1: The March and Hip Settle. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Merengue.
+NARRATION: Level: beginner. Difficulty of the dance overall: beginner.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -118,7 +118,6 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NARRATION: Step 1: Stand facing partner in closed ballroom hold, knees slightly soft.
 NARRATION: Step 2: Step on the spot or slightly side-to-side on count 1, shifting full weight to the stepping foot.
 NARRATION: Footwork from the sources: One foot marks the beat while the other steps or drags along the floor, executing one step per beat with continuous weight shifts.
-NARRATION: Drill: March in place counting 1-2, 1-2, placing full weight onto the ball and flat of each foot.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -127,7 +126,6 @@ COUNTS: 5-6-7-8 · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Step on the opposite foot on count 2, shifting weight and allowing natural, alternating hip settle.
 NARRATION: Step 4: Maintain a steady marching cadence with one foot marking tempo and the other tracking smoothly along the floor.
-NARRATION: Drill: Soft knee drill: isolate dropping the hip on the straight leg as the opposite knee bends.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 5-6-7-8 · repetitions: 3
@@ -136,7 +134,6 @@ COUNTS: 5-6-7-8 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: March smoothly side to side across 8 counts, dragging the trailing foot lightly.
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -146,9 +143,7 @@ NARRATION: Avoid exaggerated forced hip wiggling disconnected from knee action; 
 NARRATION: Teachers of this dance warn against: hitting each other's legs when bending knees
 NARRATION: Teachers of this dance warn against: letting hand go during turns (spaghetti arms)
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform alternating seated foot stamps or taps on beats 1 and 2, gently swaying the shoulders and ribcage to emulate the hip drop. · For children: The Soldier March Game: Children march in pairs like playful soldiers to the 1-2 beat of the tambora, freezing when the accordion stops.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform alternating seated foot stamps or taps on beats 1 and 2, gently swaying the shoulders and ribcage to emulate the hip drop. · For children: The Soldier March Game: Children march in pairs like playful soldiers to the 1-2 beat of the tambora, freezing when the accordion stops. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 5-6-7-8.
@@ -158,18 +153,18 @@ ON SCREEN: Track: lesson_full at 150 bpm
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the fundamental marching weight shift in 2/4 time with relaxed knee flexion..
+NARRATION: You can now: the first steps of Merengue.
 NARRATION: Merengue serves as the preeminent symbol of Dominican national identity, officially commemorated annually on November 26 as National Merengue Day.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Establish a closed embrace and navigate circular tracks across the floor. · 13 min
+## Chapter 2 · Building the dance — the building the dance of Merengue · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Establish a closed embrace and navigate circular tracks across the floor..
-NARRATION: Level: Level 2: The Partner Hold and Floor Navigation. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Merengue.
+NARRATION: Level: intermediate. Difficulty of the dance overall: beginner.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -190,7 +185,6 @@ MUSIC: lesson_slow (clicks only until the step lands)
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Progress the partnership smoothly in circular paths around the floor without breaking frame.
-NARRATION: Drill: Connect in closed dance frame, synchronizing basic weight shifts together.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -199,7 +193,6 @@ COUNTS: 5-6-7-8 · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Paso básico (Basic March): Continuous weight transfers on every beat (1-2) with a dragging or stepping foot, producing natural lateral hip drop.
 NARRATION: Paseo (Promenade): A stately, relaxed promenade walk performed during the introductory musical phrase.
-NARRATION: Drill: Rotate the partnership slowly clockwise across 8 beats using small stepping increments.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -209,7 +202,6 @@ COUNTS: 5-6-7-8 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Execute a promenade paseo walk forward and backward in tandem.
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -219,9 +211,7 @@ NARRATION: Avoid exaggerated forced hip wiggling disconnected from knee action; 
 NARRATION: Teachers of this dance warn against: hitting each other's legs when bending knees
 NARRATION: Teachers of this dance warn against: letting hand go during turns (spaghetti arms)
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform alternating seated foot stamps or taps on beats 1 and 2, gently swaying the shoulders and ribcage to emulate the hip drop. · For children: The Soldier March Game: Children march in pairs like playful soldiers to the 1-2 beat of the tambora, freezing when the accordion stops.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform alternating seated foot stamps or taps on beats 1 and 2, gently swaying the shoulders and ribcage to emulate the hip drop. · For children: The Soldier March Game: Children march in pairs like playful soldiers to the 1-2 beat of the tambora, freezing when the accordion stops. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 5-6-7-8.
@@ -231,18 +221,18 @@ ON SCREEN: Track: lesson_full at 150 bpm
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Establish a closed embrace and navigate circular tracks across the floor..
+NARRATION: You can now: the building the dance of Merengue.
 NARRATION: Key historical innovators include early 20th-century composer Francisco 'Ñico' Lora, who popularized accordion merengue; Toño Abreu and Hipólito Martínez (composers of 'Caña Brava'); big-band pioneer Luis Alberti (composer of 'Compadre Pedro Juan'); modern típico innovator Tatico Henríquez; combo pioneers Johnny Ventura and Félix del Rosario; and international contemporary stars including Juan Luis Guerra, Wilfrido Vargas, Milly Quezada, and Elvis Crespo.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Maintain rhythm during up-tempo musical shifts and execute gentle closed turns. · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Merengue · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Maintain rhythm during up-tempo musical shifts and execute gentle closed turns..
-NARRATION: Level: Level 3: Jaleo Acceleration and Turns. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Merengue.
+NARRATION: Level: advanced. Difficulty of the dance overall: beginner.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -264,7 +254,6 @@ MUSIC: lesson_slow (clicks only until the step lands)
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Maintain a steady marching cadence with one foot marking tempo and the other tracking smoothly along the floor.
 NARRATION: Step 2: Progress the partnership smoothly in circular paths around the floor without breaking frame.
-NARRATION: Drill: Accelerate marching tempo to match the double-time feel of the tambora quintillo.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -272,7 +261,6 @@ COUNTS: 5-6-7-8 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Lady's Turn / Vuelta cerrada: A synchronized rotational turn for the follower executed over multiple counts while retaining partner hand contact.
-NARRATION: Drill: Lead the partner through a gentle four-count underarm turn without dropping contact.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -282,7 +270,6 @@ COUNTS: 5-6-7-8 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Transition seamlessly between straight basic march and circular turns during the jaleo.
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -292,9 +279,7 @@ NARRATION: Avoid exaggerated forced hip wiggling disconnected from knee action; 
 NARRATION: Teachers of this dance warn against: hitting each other's legs when bending knees
 NARRATION: Teachers of this dance warn against: letting hand go during turns (spaghetti arms)
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform alternating seated foot stamps or taps on beats 1 and 2, gently swaying the shoulders and ribcage to emulate the hip drop. · For children: The Soldier March Game: Children march in pairs like playful soldiers to the 1-2 beat of the tambora, freezing when the accordion stops.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform alternating seated foot stamps or taps on beats 1 and 2, gently swaying the shoulders and ribcage to emulate the hip drop. · For children: The Soldier March Game: Children march in pairs like playful soldiers to the 1-2 beat of the tambora, freezing when the accordion stops. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 5-6-7-8.
@@ -304,7 +289,7 @@ ON SCREEN: Track: lesson_full at 150 bpm
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Maintain rhythm during up-tempo musical shifts and execute gentle closed turns..
+NARRATION: You can now: the dancing it fully of Merengue.
 NARRATION: Merengue descends from 19th-century Caribbean social dance fusions, sharing potential historical ties with the Cuban upa habanera and rural Dominican mangulina while superseding the older tumba.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

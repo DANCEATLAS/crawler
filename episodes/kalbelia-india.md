@@ -2,7 +2,7 @@
 
 *Status: draft · built 2026-12-26 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): a verified recording to listen to
+**Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)
@@ -47,12 +47,13 @@ MUSIC: diegetic (the video's own sound), underscore under narration
 NARRATION: The primary instrument is the poongi (or been), a woodwind made from a dried bottle-gourd with bamboo pipes.
 NARRATION: Percussion is provided by the dholak (drum), khanjari (tambourine), dufli (frame drum), and morchang (jew's harp).
 NARRATION: Listen for the Poongi (Been), Dholak, Khanjari, Dufli.
-NARRATION: The pulse is 4/4 or 2/4 at about 130 beats a minute.
+NARRATION: The pulse is 4/4 or 2/4.
 NARRATION: The sound is dominated by the high-pitched, continuous drone and melody of the poongi, creating a 'snake-charming' atmosphere. This is underpinned by sharp, fast percussion from the khanjari and dholak, which drives the tempo upward.
 ON SCREEN: Instrument names on screen as each is mentioned
 ON SCREEN: Listen later: Kalbelia: Kamla Sallu nath sapera & Party — Kamla Sallu Nath Sapera
 ON SCREEN: Waveform or rhythm-pattern graphic: Driving, repetitive percussion that increases in frequency.
 MUSIC: the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original
+NEEDS: tempo
 
 ### 6. The costume and the setting (60 s) · `costume`
 NARRATION: Dancers wear a black embroidered lehenga (skirt), an angrakhi (upper garment), and an odhani (headcloth).
@@ -91,11 +92,11 @@ NARRATION: Sources: 5 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Mastering the fluid arm undulations. · 13 min
+## Chapter 1 · First steps — the first steps of Kalbelia · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Mastering the fluid arm undulations..
-NARRATION: Level: The Serpent's Breath. Difficulty of the dance overall: advanced.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Kalbelia.
+NARRATION: Level: beginner. Difficulty of the dance overall: advanced.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -111,14 +112,14 @@ NARRATION: Count: 1-2-3-4-5-6-7-8. The meter is 4/4 or 2/4.
 NARRATION: Rhythm pattern: Driving, repetitive percussion that increases in frequency..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 91 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Serpentine undulation of the torso and arms
 NARRATION: Step 2: Slow circular walking to establish the rhythm
 NARRATION: Footwork from the sources: Fast, rhythmic stepping that transitions into rapid pivots on the balls of the feet.
-NARRATION: Drill: Isolated wrist circles
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 8
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -127,7 +128,6 @@ COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Gradual acceleration of footwork in sync with the poongi
 NARRATION: Step 4: Rapid stationary spinning (chakkars) to flare the skirt
-NARRATION: Drill: Wave-like arm extensions
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
@@ -136,7 +136,6 @@ COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Synchronizing arm waves with a 4-count step
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -145,30 +144,28 @@ MUSIC: lesson_slow then lesson_full
 NARRATION: Avoid stiff movements; the dance requires extreme spinal flexibility and balance during high-speed rotation.
 NARRATION: Teachers of this dance warn against: jumping up and down instead of keeping weight on the earth
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Focus on the serpentine arm and hand gestures while seated, mimicking the 'cobra hood' and 'wave' motions. · For children: A 'follow the leader' game where children mimic the 'snake' movements of the lead dancer.
 MUSIC: silence
-OPTIONS: Seated or supported option: Focus on the serpentine arm and hand gestures while seated, mimicking the 'cobra hood' and 'wave' motions. · For children: A 'follow the leader' game where children mimic the 'snake' movements of the lead dancer. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4-5-6-7-8.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 130 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Mastering the fluid arm undulations..
+NARRATION: You can now: the first steps of Kalbelia.
 NARRATION: The dance is performed for social and ceremonial occasions, most notably during Holi, the festival of colors.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Establishing the rhythmic footwork. · 13 min
+## Chapter 2 · Building the dance — the building the dance of Kalbelia · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Establishing the rhythmic footwork..
-NARRATION: Level: The Desert Pulse. Difficulty of the dance overall: advanced.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Kalbelia.
+NARRATION: Level: intermediate. Difficulty of the dance overall: advanced.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -184,12 +181,12 @@ NARRATION: Count: 1-2-3-4-5-6-7-8. The meter is 4/4 or 2/4.
 NARRATION: Rhythm pattern: Driving, repetitive percussion that increases in frequency..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 91 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Acrobatic floor work or backbends (advanced)
-NARRATION: Drill: Basic rhythmic stomping
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 8
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -198,7 +195,6 @@ COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Serpent Whirl: High-speed spinning where the black lehenga flares out like an umbrella.
 NARRATION: Cobra Undulation: Sinuous waving of the arms and torso while moving across the floor.
-NARRATION: Drill: The 'traveling snake' walk
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -208,7 +204,6 @@ COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Coordinating footwork with the khanjari beat
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -217,30 +212,28 @@ MUSIC: lesson_slow then lesson_full
 NARRATION: Avoid stiff movements; the dance requires extreme spinal flexibility and balance during high-speed rotation.
 NARRATION: Teachers of this dance warn against: jumping up and down instead of keeping weight on the earth
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Focus on the serpentine arm and hand gestures while seated, mimicking the 'cobra hood' and 'wave' motions. · For children: A 'follow the leader' game where children mimic the 'snake' movements of the lead dancer.
 MUSIC: silence
-OPTIONS: Seated or supported option: Focus on the serpentine arm and hand gestures while seated, mimicking the 'cobra hood' and 'wave' motions. · For children: A 'follow the leader' game where children mimic the 'snake' movements of the lead dancer. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4-5-6-7-8.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Circular or central performance area; dancers use the space to showcase the expansion of their skirts.
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 130 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Establishing the rhythmic footwork..
+NARRATION: You can now: the building the dance of Kalbelia.
 NARRATION: Dr. Gulabo Sapera is the most prominent figure, awarded the Padma Shri for reviving the dance form and bringing it to global recognition after it was threatened by the ban on snake charming.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Executing the signature spin. · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Kalbelia · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Executing the signature spin..
-NARRATION: Level: The Great Whirl. Difficulty of the dance overall: advanced.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Kalbelia.
+NARRATION: Level: advanced. Difficulty of the dance overall: advanced.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -256,13 +249,13 @@ NARRATION: Count: 1-2-3-4-5-6-7-8. The meter is 4/4 or 2/4.
 NARRATION: Rhythm pattern: Driving, repetitive percussion that increases in frequency..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 91 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Rapid stationary spinning (chakkars) to flare the skirt
 NARRATION: Step 2: Acrobatic floor work or backbends (advanced)
-NARRATION: Drill: Spotting technique for rotation
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 8
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -271,7 +264,6 @@ COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Serpent Whirl: High-speed spinning where the black lehenga flares out like an umbrella.
 NARRATION: Cobra Undulation: Sinuous waving of the arms and torso while moving across the floor.
-NARRATION: Drill: Controlled skirt flaring
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -281,7 +273,6 @@ COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Increasing spin velocity safely
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -290,19 +281,17 @@ MUSIC: lesson_slow then lesson_full
 NARRATION: Avoid stiff movements; the dance requires extreme spinal flexibility and balance during high-speed rotation.
 NARRATION: Teachers of this dance warn against: jumping up and down instead of keeping weight on the earth
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Focus on the serpentine arm and hand gestures while seated, mimicking the 'cobra hood' and 'wave' motions. · For children: A 'follow the leader' game where children mimic the 'snake' movements of the lead dancer.
 MUSIC: silence
-OPTIONS: Seated or supported option: Focus on the serpentine arm and hand gestures while seated, mimicking the 'cobra hood' and 'wave' motions. · For children: A 'follow the leader' game where children mimic the 'snake' movements of the lead dancer. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4-5-6-7-8.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Circular or central performance area; dancers use the space to showcase the expansion of their skirts.
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 130 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Executing the signature spin..
+NARRATION: You can now: the dancing it fully of Kalbelia.
 NARRATION: The Kalbelia belong to the Nath Shaiva sect and are followers of Sage Kanifnath.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts
@@ -311,9 +300,9 @@ MUSIC: theme (10 s)
 
 ## Music brief (original, copyright-free)
 
-Original instrumental composition in the musical world of Kalbelia (India). Meter 4/4 or 2/4. Tempo about 130 bpm. Rhythm pattern: Driving, repetitive percussion that increases in frequency.. Instruments: Poongi (Been), Dholak, Khanjari, Dufli, Morchang, Khuralio. Vocal style: Spontaneously improvised, storytelling, folk-style singing.. Form: Linear acceleration with improvised lyrical verses.. Mood: hypnotic, energetic, plaintive, celebratory. It should sound like this: The sound is dominated by the high-pitched, continuous drone and melody of the poongi, creating a 'snake-charming' atmosphere. This is underpinned by sharp, fast percussion from the khanjari and dholak, which drives the tempo upward. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
+Original instrumental composition in the musical world of Kalbelia (India). Meter 4/4 or 2/4. Rhythm pattern: Driving, repetitive percussion that increases in frequency.. Instruments: Poongi (Been), Dholak, Khanjari, Dufli, Morchang, Khuralio. Vocal style: Spontaneously improvised, storytelling, folk-style singing.. Form: Linear acceleration with improvised lyrical verses.. Mood: hypnotic, energetic, plaintive, celebratory. It should sound like this: The sound is dominated by the high-pitched, continuous drone and melody of the poongi, creating a 'snake-charming' atmosphere. This is underpinned by sharp, fast percussion from the khanjari and dholak, which drives the tempo upward. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
 
-Tracks: theme (cold open and closing, 30 s); underscore (narration bed, low dynamics, 180 s); lesson_slow (chapters: step practice, 240 s, 91 bpm); lesson_full (chapters: dance it to the music, 240 s, 130 bpm)
+Tracks: theme (cold open and closing, 30 s); underscore (narration bed, low dynamics, 180 s); lesson_slow (chapters: step practice, 240 s); lesson_full (chapters: dance it to the music, 240 s)
 
 Listen before composing (never copy): Kalbelia: Kamla Sallu nath sapera & Party — Kamla Sallu Nath Sapera
 

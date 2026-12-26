@@ -2,7 +2,7 @@
  "slug": "french-cancan",
  "name": "French Cancan",
  "pack_version": "e2",
- "built_at": "2026-12-26T03:48:17Z",
+ "built_at": "2026-12-26T07:57:19Z",
  "researched_at": "2026-12-21T19:17:55Z",
  "qc_score": 9.85,
  "status": "draft",
@@ -127,7 +127,7 @@
      "The dance is performed to high-speed 2/4 meter music.",
      "Its most famous piece is Jacques Offenbach's 'Galop infernal' from his 1858 operetta Orphée aux Enfers.",
      "Listen for the cornets, trombones, cymbals, triangles.",
-     "The pulse is 2/4 at about 160 beats a minute.",
+     "The pulse is 2/4.",
      "A breathless, driving gallop propelled by rapid 2/4 brass melodies, clashing cymbals, and sparkling triangles, punctuated at every phrase climax by the shrieks and cheering of the dancers."
     ],
     "on_screen": [
@@ -135,7 +135,10 @@
      "Listen later: Galop infernal (from Orphée aux Enfers) — Jacques Offenbach; Ta-ra-ra Boom-de-ay — Henry Sayers; Sabre Dance (from Gayane) — Aram Khachaturian",
      "Waveform or rhythm-pattern graphic: Rapid galop rhythm with driving eighth-note pulses and sharp downbeat accents."
     ],
-    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original"
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "tempo"
+    ]
    },
    {
     "code": "costume",
@@ -256,9 +259,12 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 112 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
@@ -332,7 +338,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 160 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -397,9 +403,12 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 112 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
@@ -474,7 +483,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 160 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -539,9 +548,12 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 112 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
@@ -617,7 +629,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 160 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -643,7 +655,7 @@
   "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
   "rights_status": "not_assessed",
   "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
-  "tempo_bpm": 160,
+  "tempo_bpm": null,
   "meter": "2/4",
   "rhythm_pattern": "Rapid galop rhythm with driving eighth-note pulses and sharp downbeat accents.",
   "instruments": [
@@ -668,7 +680,7 @@
    "Ta-ra-ra Boom-de-ay — Henry Sayers",
    "Sabre Dance (from Gayane) — Aram Khachaturian"
   ],
-  "prompt": "Original instrumental composition in the musical world of French Cancan (France). Meter 2/4. Tempo about 160 bpm. Rhythm pattern: Rapid galop rhythm with driving eighth-note pulses and sharp downbeat accents.. Instruments: cornets, trombones, cymbals, triangles, orchestral strings. Vocal style: High-pitched enthusiastic screams, yelps, trills, and whistling interjections from the dancers.. Form: Sectional operetta galop and overture structures with accelerating refrains and grand dynamic crescendos.. Mood: exuberant, frantic, theatrical, scandalous, celebratory. It should sound like this: A breathless, driving gallop propelled by rapid 2/4 brass melodies, clashing cymbals, and sparkling triangles, punctuated at every phrase climax by the shrieks and cheering of the dancers. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "prompt": "Original instrumental composition in the musical world of French Cancan (France). Meter 2/4. Rhythm pattern: Rapid galop rhythm with driving eighth-note pulses and sharp downbeat accents.. Instruments: cornets, trombones, cymbals, triangles, orchestral strings. Vocal style: High-pitched enthusiastic screams, yelps, trills, and whistling interjections from the dancers.. Form: Sectional operetta galop and overture structures with accelerating refrains and grand dynamic crescendos.. Mood: exuberant, frantic, theatrical, scandalous, celebratory. It should sound like this: A breathless, driving gallop propelled by rapid 2/4 brass melodies, clashing cymbals, and sparkling triangles, punctuated at every phrase climax by the shrieks and cheering of the dancers. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
   "tracks": [
    {
     "id": "theme",
@@ -684,13 +696,13 @@
     "id": "lesson_slow",
     "use": "chapters: step practice",
     "length_s": 240,
-    "tempo_bpm": 112
+    "tempo_bpm": null
    },
    {
     "id": "lesson_full",
     "use": "chapters: dance it to the music",
     "length_s": 240,
-    "tempo_bpm": 160
+    "tempo_bpm": null
    }
   ],
   "rules": [
@@ -917,6 +929,7 @@
   ]
  },
  "gaps": [
+  "tempo (bpm)",
   "a verified recording to listen to",
   "teaching steps written out"
  ],
@@ -931,6 +944,6 @@
  "claims_verified": 8,
  "claims": 8,
  "polished": false,
- "input_fingerprint": "bf991c13f92219e7f91bc750c5098a18f4c67640b4c60e58edf27644450a9dbb",
+ "input_fingerprint": "0426124b66307a56f73ba1f560c1f7a5eb3753559f7796a36fb16be87cdf756e",
  "hero_checked": "pass"
 }

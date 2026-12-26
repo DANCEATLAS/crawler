@@ -85,11 +85,11 @@ NARRATION: Sources: 3 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master basic simple steps with bent knees. · 13 min
+## Chapter 1 · First steps — the first steps of Eskista · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master basic simple steps with bent knees..
-NARRATION: Level: Beginner. Difficulty of the dance overall: advanced.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Eskista.
+NARRATION: Level: beginner. Difficulty of the dance overall: advanced.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -111,7 +111,6 @@ NEEDS: tempo, meter
 NARRATION: Step 1: Simple foot steps with bent knees
 NARRATION: Step 2: Vertical shoulder and chest rolls/waves
 NARRATION: Footwork from the sources: Relatively small foot movements, often reduced to simple steps.
-NARRATION: Drill: Gentle knee flexion and extension
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -119,7 +118,6 @@ COUNTS: the teacher uses verbal descriptions of the movement rather  · repetiti
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Isolated neck and head movements
-NARRATION: Drill: Basic weight shifts
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: the teacher uses verbal descriptions of the movement rather  · repetitions: 3
@@ -135,9 +133,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Teachers of this dance warn against: moving the neck too much
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Seated upright in a stable chair, focusing exclusively on upper body shoulder rolls and chest movements. · For children: A short mirroring game focusing on shoulder shakes and simple steps.
 MUSIC: silence
-OPTIONS: Seated or supported option: Seated upright in a stable chair, focusing exclusively on upper body shoulder rolls and chest movements. · For children: A short mirroring game focusing on shoulder shakes and simple steps. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: the teacher uses verbal descriptions of the movement rather .
@@ -147,18 +143,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master basic simple steps with bent knees..
+NARRATION: You can now: the first steps of Eskista.
 NARRATION: Eskista serves as a vibrant expression of joy and communal bonding during weddings, celebrations, and gatherings.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Isolate shoulder rolls. · 13 min
+## Chapter 2 · Building the dance — the building the dance of Eskista · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Isolate shoulder rolls..
-NARRATION: Level: Intermediate. Difficulty of the dance overall: advanced.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Eskista.
+NARRATION: Level: intermediate. Difficulty of the dance overall: advanced.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -179,7 +175,6 @@ NEEDS: tempo, meter
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Simple foot steps with bent knees
 NARRATION: Step 2: Vertical shoulder and chest rolls/waves
-NARRATION: Drill: Single shoulder lifts
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -188,7 +183,6 @@ COUNTS: the teacher uses verbal descriptions of the movement rather  · repetiti
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Isolated neck and head movements
 NARRATION: Shoulder and chest wave: Rapid, rhythmic rolling and vertical shaking of the shoulders, chest, head, and neck.
-NARRATION: Drill: Alternating shoulder rolls
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -205,9 +199,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Teachers of this dance warn against: moving the neck too much
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Seated upright in a stable chair, focusing exclusively on upper body shoulder rolls and chest movements. · For children: A short mirroring game focusing on shoulder shakes and simple steps.
 MUSIC: silence
-OPTIONS: Seated or supported option: Seated upright in a stable chair, focusing exclusively on upper body shoulder rolls and chest movements. · For children: A short mirroring game focusing on shoulder shakes and simple steps. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: the teacher uses verbal descriptions of the movement rather .
@@ -217,18 +209,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Isolate shoulder rolls..
+NARRATION: You can now: the building the dance of Eskista.
 NARRATION: Performance groups and artists incorporating Eskista include Ethiopiawinet, Ethiocolor, and Ethiopian rapper Kassmasse.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Combine upper-body waves with chest and neck movement. · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Eskista · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Combine upper-body waves with chest and neck movement..
-NARRATION: Level: Advanced. Difficulty of the dance overall: advanced.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Eskista.
+NARRATION: Level: advanced. Difficulty of the dance overall: advanced.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -249,7 +241,6 @@ NEEDS: tempo, meter
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Vertical shoulder and chest rolls/waves
 NARRATION: Step 2: Isolated neck and head movements
-NARRATION: Drill: Continuous vertical chest waves
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -257,7 +248,6 @@ COUNTS: the teacher uses verbal descriptions of the movement rather  · repetiti
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Shoulder and chest wave: Rapid, rhythmic rolling and vertical shaking of the shoulders, chest, head, and neck.
-NARRATION: Drill: Synchronized head and shoulder isolation
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -274,9 +264,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Teachers of this dance warn against: moving the neck too much
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Seated upright in a stable chair, focusing exclusively on upper body shoulder rolls and chest movements. · For children: A short mirroring game focusing on shoulder shakes and simple steps.
 MUSIC: silence
-OPTIONS: Seated or supported option: Seated upright in a stable chair, focusing exclusively on upper body shoulder rolls and chest movements. · For children: A short mirroring game focusing on shoulder shakes and simple steps. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: the teacher uses verbal descriptions of the movement rather .
@@ -286,7 +274,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Combine upper-body waves with chest and neck movement..
+NARRATION: You can now: the dancing it fully of Eskista.
 NARRATION: Linked culturally and historically to upper-body and shoulder dances across East Africa and regions influenced by historical Semitic migrations, with stylistic parallels found in dances like the Luhya 'amabegha khu mabekha'.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

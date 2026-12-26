@@ -91,11 +91,11 @@ NARRATION: Sources: 3 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the basic rhythm and handclapping. · 13 min
+## Chapter 1 · First steps — the first steps of Mapale · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the basic rhythm and handclapping..
-NARRATION: Level: Beginner. Difficulty of the dance overall: advanced.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Mapale.
+NARRATION: Level: beginner. Difficulty of the dance overall: advanced.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -116,7 +116,6 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Short, rapid steps while moving forward and backward in rows.
 NARRATION: Step 2: Constant handclapping in rhythm with the drums.
-NARRATION: Drill: Clapping to a steady binary beat.
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 8
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -125,7 +124,6 @@ COUNTS: 1-2 · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Individual exhibition movements by men to please partners.
 NARRATION: Step 4: Responsive, eroticized hip and shoulder movements by women.
-NARRATION: Drill: Walking in place with short, quick steps.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-2 · repetitions: 3
@@ -151,18 +149,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the basic rhythm and handclapping..
+NARRATION: You can now: the first steps of Mapale.
 NARRATION: Originally a nocturnal diversion for fishermen after a day's work, the dance now serves as a celebration of Afro-Colombian heritage.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Incorporate hip and shoulder movement. · 13 min
+## Chapter 2 · Building the dance — the building the dance of Mapale · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Incorporate hip and shoulder movement..
-NARRATION: Level: Intermediate. Difficulty of the dance overall: advanced.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Mapale.
+NARRATION: Level: intermediate. Difficulty of the dance overall: advanced.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -183,7 +181,6 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Short, rapid steps while moving forward and backward in rows.
 NARRATION: Step 2: Constant handclapping in rhythm with the drums.
-NARRATION: Drill: Isolated shoulder shaking while maintaining footwork.
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 8
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -193,7 +190,6 @@ COUNTS: 1-2 · repetitions: 3
 NARRATION: Step 3: Individual exhibition movements by men to please partners.
 NARRATION: Step 4: Responsive, eroticized hip and shoulder movements by women.
 NARRATION: Fish-out-of-water: Rapid, strong, and frenetic movements mimicking a fish on land.
-NARRATION: Drill: Hip isolations synced to the tambor alegre.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -220,17 +216,17 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Incorporate hip and shoulder movement..
+NARRATION: You can now: the building the dance of Mapale.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Execute the partner confrontation sequence. · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Mapale · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Execute the partner confrontation sequence..
-NARRATION: Level: Advanced. Difficulty of the dance overall: advanced.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Mapale.
+NARRATION: Level: advanced. Difficulty of the dance overall: advanced.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -251,7 +247,6 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Individual exhibition movements by men to please partners.
 NARRATION: Step 2: Responsive, eroticized hip and shoulder movements by women.
-NARRATION: Drill: Moving forward and backward in a line.
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 8
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -259,7 +254,6 @@ COUNTS: 1-2 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Fish-out-of-water: Rapid, strong, and frenetic movements mimicking a fish on land.
-NARRATION: Drill: Individual exhibition movements.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -286,7 +280,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Execute the partner confrontation sequence..
+NARRATION: You can now: the dancing it fully of Mapale.
 NARRATION: The dance is an Afro-Colombian tradition with roots in the cultural heritage of enslaved Africans, specifically those from Angola.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

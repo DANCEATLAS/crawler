@@ -2,7 +2,7 @@
 
 *Status: withheld-chapters · built 2026-12-26 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): instruments; a verified recording to listen to
+**Gaps** (handed to the research queue): tempo (bpm); instruments; a verified recording to listen to
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** none: the teaching of this dance is withheld
@@ -45,12 +45,13 @@ MUSIC: diegetic (the video's own sound), underscore under narration
 ### 5. Listen (70 s) · `music`
 NARRATION: Kecak relies entirely on human vocalization and uses no traditional musical instruments.
 NARRATION: The rhythmic foundation is provided by a male chorus chanting the syllable 'chak' in complex, interlocking polyrhythms.
-NARRATION: The pulse is Polymetric interlocking voice patterns at about 120 beats a minute.
+NARRATION: The pulse is Polymetric interlocking voice patterns.
 NARRATION: An entirely vocal sonic landscape created by scores of voices chanting percussive 'chak' syllables in complex interlocking rhythms, anchored by a deep vocal pulse and punctuated by dynamic vocal cues and solo melodic singing.
 ON SCREEN: Instrument names on screen as each is mentioned
 ON SCREEN: Listen later: Kecak from Bali — David Lewiston
 ON SCREEN: Waveform or rhythm-pattern graphic: Interlocking 'chak-a-chak-a-chak' polyrhythms with steady 'po-po-po-po' pulse
 MUSIC: the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original
+NEEDS: tempo
 
 ### 6. The costume and the setting (60 s) · `costume`
 NARRATION: The chorus chanters are bare-chested and wear black-and-white checked cloths (poleng) wrapped around their waists, occasionally decorated with red flowers tucked behind their ears.
@@ -90,9 +91,9 @@ MUSIC: theme (20 s)
 
 ## Music brief (original, copyright-free)
 
-Original instrumental composition in the musical world of Kecak (Indonesia). Meter Polymetric interlocking voice patterns. Tempo about 120 bpm. Rhythm pattern: Interlocking 'chak-a-chak-a-chak' polyrhythms with steady 'po-po-po-po' pulse. Vocal style: Percussive vocal chanting, spoken commands, lyrical solo singing, and narrative declamation. Form: Continuous vocal suite accelerating from slow rhythmic chanting to rapid climax. Mood: dramatic, hypnotic, percussive, intense, epic. It should sound like this: An entirely vocal sonic landscape created by scores of voices chanting percussive 'chak' syllables in complex interlocking rhythms, anchored by a deep vocal pulse and punctuated by dynamic vocal cues and solo melodic singing. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
+Original instrumental composition in the musical world of Kecak (Indonesia). Meter Polymetric interlocking voice patterns. Rhythm pattern: Interlocking 'chak-a-chak-a-chak' polyrhythms with steady 'po-po-po-po' pulse. Vocal style: Percussive vocal chanting, spoken commands, lyrical solo singing, and narrative declamation. Form: Continuous vocal suite accelerating from slow rhythmic chanting to rapid climax. Mood: dramatic, hypnotic, percussive, intense, epic. It should sound like this: An entirely vocal sonic landscape created by scores of voices chanting percussive 'chak' syllables in complex interlocking rhythms, anchored by a deep vocal pulse and punctuated by dynamic vocal cues and solo melodic singing. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
 
-Tracks: theme (cold open and closing, 30 s); underscore (narration bed, low dynamics, 180 s); lesson_slow (chapters: step practice, 240 s, 84 bpm); lesson_full (chapters: dance it to the music, 240 s, 120 bpm)
+Tracks: theme (cold open and closing, 30 s); underscore (narration bed, low dynamics, 180 s); lesson_slow (chapters: step practice, 240 s); lesson_full (chapters: dance it to the music, 240 s)
 
 Listen before composing (never copy): Kecak from Bali — David Lewiston
 

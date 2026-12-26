@@ -88,11 +88,11 @@ NARRATION: Sources: 2 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the Sta Tria rhythm · 13 min
+## Chapter 1 · First steps — the first steps of Loulouvikos · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the Sta Tria rhythm.
-NARRATION: Level: 1. Difficulty of the dance overall: advanced.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Loulouvikos.
+NARRATION: Level: beginner. Difficulty of the dance overall: advanced.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -114,7 +114,6 @@ NEEDS: tempo, meter
 NARRATION: Step 1: Walk in a circle using Sta Tria steps
 NARRATION: Step 2: Listen for the chorus cue
 NARRATION: Footwork from the sources: Sta Tria style walking steps followed by squatting while moving.
-NARRATION: Drill: Basic three-step walking pattern in a circle
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -122,7 +121,6 @@ MUSIC: lesson_slow
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Perform deep squats while moving laterally in the circle
 NARRATION: Step 4: Repeat squats up to 20 times
-NARRATION: Drill: Maintaining spacing with other dancers
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 
@@ -137,9 +135,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid losing balance during the squatting sequence or the final pushing phase.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the Sta Tria rhythm with feet while seated; replace deep squats with gentle knee lifts or partial squats while holding a chair. · For children: A 'follow the leader' game where the leader decides when to squat; the pushing at the end is replaced by a 'statue' game.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the Sta Tria rhythm with feet while seated; replace deep squats with gentle knee lifts or partial squats while holding a chair. · For children: A 'follow the leader' game where the leader decides when to squat; the pushing at the end is replaced by a 'statue' game. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: .
@@ -149,18 +145,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the Sta Tria rhythm.
+NARRATION: You can now: the first steps of Loulouvikos.
 NARRATION: It is a playful carnival dance.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — The Squat Transition · 13 min
+## Chapter 2 · Building the dance — the building the dance of Loulouvikos · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: The Squat Transition.
-NARRATION: Level: 2. Difficulty of the dance overall: advanced.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Loulouvikos.
+NARRATION: Level: intermediate. Difficulty of the dance overall: advanced.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -180,7 +176,6 @@ NEEDS: tempo, meter
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Break formation for playful pushing at the song's end
-NARRATION: Drill: Practicing deep squats in place
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -188,7 +183,6 @@ MUSIC: lesson_slow
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Loulouvikos Squats: Performing up to 20 deep squats in succession while maintaining the circle's progression.
 NARRATION: The Fall: A playful pushing match at the end of the dance to see who loses balance.
-NARRATION: Drill: Squatting while taking a side step
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -197,7 +191,6 @@ MUSIC: lesson_slow
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Timing the squat to the start of the chorus
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -205,9 +198,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid losing balance during the squatting sequence or the final pushing phase.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the Sta Tria rhythm with feet while seated; replace deep squats with gentle knee lifts or partial squats while holding a chair. · For children: A 'follow the leader' game where the leader decides when to squat; the pushing at the end is replaced by a 'statue' game.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the Sta Tria rhythm with feet while seated; replace deep squats with gentle knee lifts or partial squats while holding a chair. · For children: A 'follow the leader' game where the leader decides when to squat; the pushing at the end is replaced by a 'statue' game. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: .
@@ -217,17 +208,17 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: The Squat Transition.
+NARRATION: You can now: the building the dance of Loulouvikos.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Endurance and Play · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Loulouvikos · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Endurance and Play.
-NARRATION: Level: 3. Difficulty of the dance overall: advanced.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Loulouvikos.
+NARRATION: Level: advanced. Difficulty of the dance overall: advanced.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -248,7 +239,6 @@ NEEDS: tempo, meter
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Repeat squats up to 20 times
 NARRATION: Step 2: Break formation for playful pushing at the song's end
-NARRATION: Drill: Building up to 20 consecutive squats
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -256,7 +246,6 @@ MUSIC: lesson_slow
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Loulouvikos Squats: Performing up to 20 deep squats in succession while maintaining the circle's progression.
 NARRATION: The Fall: A playful pushing match at the end of the dance to see who loses balance.
-NARRATION: Drill: Safe pushing techniques for the finale
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -272,9 +261,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid losing balance during the squatting sequence or the final pushing phase.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the Sta Tria rhythm with feet while seated; replace deep squats with gentle knee lifts or partial squats while holding a chair. · For children: A 'follow the leader' game where the leader decides when to squat; the pushing at the end is replaced by a 'statue' game.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the Sta Tria rhythm with feet while seated; replace deep squats with gentle knee lifts or partial squats while holding a chair. · For children: A 'follow the leader' game where the leader decides when to squat; the pushing at the end is replaced by a 'statue' game. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: .
@@ -284,7 +271,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Endurance and Play.
+NARRATION: You can now: the dancing it fully of Loulouvikos.
 NARRATION: It is a subclass of Greek dance and shares structural similarities with the Sta Tria family of dances.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

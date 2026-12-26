@@ -2,7 +2,7 @@
  "slug": "dunhuang-dance",
  "name": "Dunhuang dance",
  "pack_version": "e2",
- "built_at": "2026-12-26T03:48:17Z",
+ "built_at": "2026-12-26T07:57:19Z",
  "researched_at": "2026-11-16T20:26:35Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -122,7 +122,7 @@
      "The music is inspired by the musical instruments and music scores found in Dunhuang.",
      "Visual depictions in the murals show lutes (pipa), flutes, and drums, which are replicated in modern performances.",
      "Listen for the Pipa, Dizi (flute), Drums, Zheng (zither).",
-     "The pulse is 4/4 at about 75 beats a minute.",
+     "The pulse is 4/4.",
      "A blend of traditional Chinese pentatonic scales with Central Asian modal influences, characterized by prominent pipa plucking and atmospheric flute melodies."
     ],
     "on_screen": [
@@ -130,7 +130,10 @@
      "Listen later: Rain of Flowers Along the Silk Road Soundtrack — Gansu Dunhuang Art Academy",
      "Waveform or rhythm-pattern graphic: Steady, melodic-driven with occasional syncopated percussion"
     ],
-    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original"
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "tempo"
+    ]
    },
    {
     "code": "costume",
@@ -212,16 +215,16 @@
   {
    "chapter": 1,
    "title": "First steps",
-   "goal": "Mastering the S-Curve",
-   "level": "Beginner",
+   "goal": "the first steps of Dunhuang dance",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 1 — First steps. Today: Mastering the S-Curve.",
-      "Level: Beginner. Difficulty of the dance overall: advanced."
+      "Chapter 1 — First steps. Today: the first steps of Dunhuang dance.",
+      "Level: beginner. Difficulty of the dance overall: advanced."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -253,9 +256,12 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 52 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
@@ -264,8 +270,7 @@
      "narration": [
       "Step 1: S-curve posture (Sanwan) alignment",
       "Step 2: Mudra hand gesture formation",
-      "Footwork from the sources: Soft, gliding steps; often performed on the balls of the feet to suggest weightlessness.",
-      "Drill: Isolating head, ribcage, and hip shifts"
+      "Footwork from the sources: Soft, gliding steps; often performed on the balls of the feet to suggest weightlessness."
      ],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); three repetitions",
@@ -281,8 +286,7 @@
      "duration_s": 150,
      "narration": [
       "Step 3: Ribbon manipulation and waving",
-      "Step 4: Pipa-holding pose (behind the back)",
-      "Drill: Basic 'lotus' hand mudra"
+      "Step 4: Pipa-holding pose (behind the back)"
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo"
@@ -298,8 +302,7 @@
      "narration": [
       "Step A, then Step B, without stopping. Slow first.",
       "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: The 'Silk Road' walk (gliding)"
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
      ],
      "on_screen": [
       "Split screen: front view / back view",
@@ -315,14 +318,10 @@
       "Avoid stiff, vertical postures; the dance requires constant curves and 'soft' joints."
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Focus entirely on the mudras (hand gestures) and upper body S-curves while seated. · For children: 'Statue' game where children must freeze in a pose from a mural when the music stops."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Focus entirely on the mudras (hand gestures) and upper body S-curves while seated.",
-      "For children: 'Statue' game where children must freeze in a pose from a mural when the music stops."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -335,7 +334,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 75 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -344,7 +343,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Mastering the S-Curve.",
+      "You can now: the first steps of Dunhuang dance.",
       "Originally rooted in Buddhist devotion and iconography, modern Dunhuang dance is performed in academic settings and professional shows.",
       "Next: Chapter 2."
      ],
@@ -359,16 +358,16 @@
   {
    "chapter": 2,
    "title": "Building the dance",
-   "goal": "Ribbon and Prop Integration",
-   "level": "Intermediate",
+   "goal": "the building the dance of Dunhuang dance",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 2 — Building the dance. Today: Ribbon and Prop Integration.",
-      "Level: Intermediate. Difficulty of the dance overall: advanced."
+      "Chapter 2 — Building the dance. Today: the building the dance of Dunhuang dance.",
+      "Level: intermediate. Difficulty of the dance overall: advanced."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -400,17 +399,19 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 52 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
      "narration": [
-      "Step 1: Gliding walk to simulate floating",
-      "Drill: Figure-eight ribbon patterns"
+      "Step 1: Gliding walk to simulate floating"
      ],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); three repetitions",
@@ -426,8 +427,7 @@
      "duration_s": 150,
      "narration": [
       "Playing the Pipa Behind the Back: A dancer holds a lute prop behind their head/shoulders while maintaining an S-curve pose.",
-      "Flying Apsara: Leaps and poses that utilize long silk scarves to create the illusion of celestial flight.",
-      "Drill: The 'Pipa behind the back' balance"
+      "Flying Apsara: Leaps and poses that utilize long silk scarves to create the illusion of celestial flight."
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo",
@@ -444,8 +444,7 @@
      "narration": [
       "Step A, then Step B, without stopping. Slow first.",
       "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: Coordinating mudras with hip shifts"
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
      ],
      "on_screen": [
       "Split screen: front view / back view",
@@ -461,14 +460,10 @@
       "Avoid stiff, vertical postures; the dance requires constant curves and 'soft' joints."
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Focus entirely on the mudras (hand gestures) and upper body S-curves while seated. · For children: 'Statue' game where children must freeze in a pose from a mural when the music stops."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Focus entirely on the mudras (hand gestures) and upper body S-curves while seated.",
-      "For children: 'Statue' game where children must freeze in a pose from a mural when the music stops."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -481,7 +476,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 75 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -490,7 +485,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Ribbon and Prop Integration.",
+      "You can now: the building the dance of Dunhuang dance.",
       "Zhang Jigang is a central contemporary choreographer who produced the 'Thousand Hand Guanyin' for the China Disabled Performing Art Troupe.",
       "Next: Chapter 3."
      ],
@@ -505,16 +500,16 @@
   {
    "chapter": 3,
    "title": "Dancing it fully",
-   "goal": "Celestial Expression",
-   "level": "Advanced",
+   "goal": "the dancing it fully of Dunhuang dance",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 3 — Dancing it fully. Today: Celestial Expression.",
-      "Level: Advanced. Difficulty of the dance overall: advanced."
+      "Chapter 3 — Dancing it fully. Today: the dancing it fully of Dunhuang dance.",
+      "Level: advanced. Difficulty of the dance overall: advanced."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -546,9 +541,12 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 52 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
@@ -556,8 +554,7 @@
      "duration_s": 150,
      "narration": [
       "Step 1: Pipa-holding pose (behind the back)",
-      "Step 2: Gliding walk to simulate floating",
-      "Drill: Complex 'Thousand Hand' timing"
+      "Step 2: Gliding walk to simulate floating"
      ],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); three repetitions",
@@ -573,8 +570,7 @@
      "duration_s": 150,
      "narration": [
       "Playing the Pipa Behind the Back: A dancer holds a lute prop behind their head/shoulders while maintaining an S-curve pose.",
-      "Flying Apsara: Leaps and poses that utilize long silk scarves to create the illusion of celestial flight.",
-      "Drill: Aerial leaps with ribbon control"
+      "Flying Apsara: Leaps and poses that utilize long silk scarves to create the illusion of celestial flight."
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo",
@@ -591,8 +587,7 @@
      "narration": [
       "Step A, then Step B, without stopping. Slow first.",
       "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: Expressive facial storytelling (Buddhist serenity)"
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
      ],
      "on_screen": [
       "Split screen: front view / back view",
@@ -608,14 +603,10 @@
       "Avoid stiff, vertical postures; the dance requires constant curves and 'soft' joints."
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Focus entirely on the mudras (hand gestures) and upper body S-curves while seated. · For children: 'Statue' game where children must freeze in a pose from a mural when the music stops."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Focus entirely on the mudras (hand gestures) and upper body S-curves while seated.",
-      "For children: 'Statue' game where children must freeze in a pose from a mural when the music stops."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -628,7 +619,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 75 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -637,7 +628,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Celestial Expression.",
+      "You can now: the dancing it fully of Dunhuang dance.",
       "The dance traces its aesthetic lineage to Indian classical traditions (Natyasastra) and historical Chinese court dances, reconstructed through the lens of 20th-century stage performance.",
       "You know the dance. Go and dance it with people."
      ],
@@ -654,7 +645,7 @@
   "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
   "rights_status": "not_assessed",
   "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
-  "tempo_bpm": 75,
+  "tempo_bpm": null,
   "meter": "4/4",
   "rhythm_pattern": "Steady, melodic-driven with occasional syncopated percussion",
   "instruments": [
@@ -675,7 +666,7 @@
   "listen_before_composing": [
    "Rain of Flowers Along the Silk Road Soundtrack — Gansu Dunhuang Art Academy"
   ],
-  "prompt": "Original instrumental composition in the musical world of Dunhuang dance (China). Meter 4/4. Tempo about 75 bpm. Rhythm pattern: Steady, melodic-driven with occasional syncopated percussion. Instruments: Pipa, Dizi (flute), Drums, Zheng (zither). Vocal style: Often instrumental; if vocal, uses ethereal, high-pitched operatic tones. Mood: Ethereal, Ancient, Majestic, Serene. It should sound like this: A blend of traditional Chinese pentatonic scales with Central Asian modal influences, characterized by prominent pipa plucking and atmospheric flute melodies. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "prompt": "Original instrumental composition in the musical world of Dunhuang dance (China). Meter 4/4. Rhythm pattern: Steady, melodic-driven with occasional syncopated percussion. Instruments: Pipa, Dizi (flute), Drums, Zheng (zither). Vocal style: Often instrumental; if vocal, uses ethereal, high-pitched operatic tones. Mood: Ethereal, Ancient, Majestic, Serene. It should sound like this: A blend of traditional Chinese pentatonic scales with Central Asian modal influences, characterized by prominent pipa plucking and atmospheric flute melodies. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
   "tracks": [
    {
     "id": "theme",
@@ -691,13 +682,13 @@
     "id": "lesson_slow",
     "use": "chapters: step practice",
     "length_s": 240,
-    "tempo_bpm": 52
+    "tempo_bpm": null
    },
    {
     "id": "lesson_full",
     "use": "chapters: dance it to the music",
     "length_s": 240,
-    "tempo_bpm": 75
+    "tempo_bpm": null
    }
   ],
   "rules": [
@@ -834,6 +825,7 @@
   ]
  },
  "gaps": [
+  "tempo (bpm)",
   "a verified recording to listen to",
   "licensed reference footage"
  ],
@@ -844,6 +836,6 @@
  "claims_verified": 7,
  "claims": 7,
  "polished": false,
- "input_fingerprint": "c485d9be95fe262b319761033aa91ee81c64c95a26be043cff6cf5f012f1efa3",
+ "input_fingerprint": "d29f263bffbb121323b2a860d25e160a164fa40e0b2462cf91aa1cb2e1c6e028",
  "hero_checked": "pass"
 }

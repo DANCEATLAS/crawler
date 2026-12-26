@@ -89,11 +89,11 @@ NARRATION: Sources: 3 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the strict, upright mountain posture and basic downward stomp. · 13 min
+## Chapter 1 · First steps — the first steps of Kazbeguri · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the strict, upright mountain posture and basic downward stomp..
-NARRATION: Level: Foundations. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Kazbeguri.
+NARRATION: Level: beginner. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -115,7 +115,6 @@ NEEDS: tempo, meter
 NARRATION: Step 1: Upright, strict postural setup with shoulders set and core braced
 NARRATION: Step 2: Rhythmic, percussive downward foot stomps onto the flat or ball of the foot
 NARRATION: Footwork from the sources: Vigorous, percussive foot stomping executed in black boots.
-NARRATION: Drill: Stand in neutral mountain stance with rigid spine and level eye line
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -123,7 +122,6 @@ COUNTS: 1-2-3-4 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Dynamic directional changes driven by vigorous, synchronized pacing
-NARRATION: Drill: Single-count heavy downward foot stomps alternating right and left
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4 · repetitions: 3
@@ -132,7 +130,6 @@ COUNTS: 1-2-3-4 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Sustained 8-count marching drill maintaining strict upper-body stillness
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -142,9 +139,7 @@ NARRATION: Avoid loose, casual posture, soft unaccented stepping, or modern thea
 NARRATION: Teachers of this dance warn against: yumşaq olmamalıdır
 NARRATION: Teachers of this dance warn against: əllər bu qaydada olmamalıdır
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the rhythmic stomps from a sturdy armless chair, lifting the foot 2 to 4 inches before tapping firmly into the floor while holding an upright mountain posture. · For children: Play 'Mountain Blizzard Freeze', where dancers stomp rhythmically to imitate walking through mountain snow and must freeze in strict posture whenever the drum stops.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the rhythmic stomps from a sturdy armless chair, lifting the foot 2 to 4 inches before tapping firmly into the floor while holding an upright mountain posture. · For children: Play 'Mountain Blizzard Freeze', where dancers stomp rhythmically to imitate walking through mountain snow and must freeze in strict posture whenever the drum stops. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4.
@@ -154,18 +149,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the strict, upright mountain posture and basic downward stomp..
+NARRATION: You can now: the first steps of Kazbeguri.
 NARRATION: Kazbeguri carries the symbolic and aesthetic meaning of endurance against a rough mountain environment.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Synchronize vigorous stomping sequences with drum cadences. · 13 min
+## Chapter 2 · Building the dance — the building the dance of Kazbeguri · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Synchronize vigorous stomping sequences with drum cadences..
-NARRATION: Level: Rhythm and Impact. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Kazbeguri.
+NARRATION: Level: intermediate. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -186,7 +181,6 @@ NEEDS: tempo, meter
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Upright, strict postural setup with shoulders set and core braced
 NARRATION: Step 2: Rhythmic, percussive downward foot stomps onto the flat or ball of the foot
-NARRATION: Drill: Double stomp cadence on alternating feet
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -195,7 +189,6 @@ COUNTS: 1-2-3-4 · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Dynamic directional changes driven by vigorous, synchronized pacing
 NARRATION: Foot Stomping: Forceful, percussive strikes into the floor imitating the rugged, cold alpine terrain.
-NARRATION: Drill: Forward traveling stomp sequence across four counts
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -205,7 +198,6 @@ COUNTS: 1-2-3-4 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Abrupt halt and freeze drill on the eighth count
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -215,9 +207,7 @@ NARRATION: Avoid loose, casual posture, soft unaccented stepping, or modern thea
 NARRATION: Teachers of this dance warn against: yumşaq olmamalıdır
 NARRATION: Teachers of this dance warn against: əllər bu qaydada olmamalıdır
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the rhythmic stomps from a sturdy armless chair, lifting the foot 2 to 4 inches before tapping firmly into the floor while holding an upright mountain posture. · For children: Play 'Mountain Blizzard Freeze', where dancers stomp rhythmically to imitate walking through mountain snow and must freeze in strict posture whenever the drum stops.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the rhythmic stomps from a sturdy armless chair, lifting the foot 2 to 4 inches before tapping firmly into the floor while holding an upright mountain posture. · For children: Play 'Mountain Blizzard Freeze', where dancers stomp rhythmically to imitate walking through mountain snow and must freeze in strict posture whenever the drum stops. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4.
@@ -227,18 +217,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Synchronize vigorous stomping sequences with drum cadences..
+NARRATION: You can now: the building the dance of Kazbeguri.
 NARRATION: The broad staging and international projection of Georgian folk dances, including the mountain repertoire, were popularized by Iliko Sukhishvili and Nino Ramishvili, founders of the Sukhishvili Georgian National Ballet in 1945.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Execute continuous high-vigor stepping while preserving strict physical uniformity. · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Kazbeguri · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Execute continuous high-vigor stepping while preserving strict physical uniformity..
-NARRATION: Level: Ensemble Drive. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Kazbeguri.
+NARRATION: Level: advanced. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -259,7 +249,6 @@ NEEDS: tempo, meter
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Rhythmic, percussive downward foot stomps onto the flat or ball of the foot
 NARRATION: Step 2: Dynamic directional changes driven by vigorous, synchronized pacing
-NARRATION: Drill: Continuous rhythmic stomping combinations across 16 counts
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -267,7 +256,6 @@ COUNTS: 1-2-3-4 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Foot Stomping: Forceful, percussive strikes into the floor imitating the rugged, cold alpine terrain.
-NARRATION: Drill: Synchronized line transitions maintaining strict spacing
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -277,7 +265,6 @@ COUNTS: 1-2-3-4 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Full-speed rehearsal with live percussion and bagpipe drone simulation
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -287,9 +274,7 @@ NARRATION: Avoid loose, casual posture, soft unaccented stepping, or modern thea
 NARRATION: Teachers of this dance warn against: yumşaq olmamalıdır
 NARRATION: Teachers of this dance warn against: əllər bu qaydada olmamalıdır
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the rhythmic stomps from a sturdy armless chair, lifting the foot 2 to 4 inches before tapping firmly into the floor while holding an upright mountain posture. · For children: Play 'Mountain Blizzard Freeze', where dancers stomp rhythmically to imitate walking through mountain snow and must freeze in strict posture whenever the drum stops.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the rhythmic stomps from a sturdy armless chair, lifting the foot 2 to 4 inches before tapping firmly into the floor while holding an upright mountain posture. · For children: Play 'Mountain Blizzard Freeze', where dancers stomp rhythmically to imitate walking through mountain snow and must freeze in strict posture whenever the drum stops. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4.
@@ -299,7 +284,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Execute continuous high-vigor stepping while preserving strict physical uniformity..
+NARRATION: You can now: the dancing it fully of Kazbeguri.
 NARRATION: Part of the ancient lineage of Georgian folk dancing, which traces to pre-Christian ritual practices documented in archaeological finds like those of Trialeti and Armatsikhe, later refined through medieval court patronage and 20th-century national stage choreographies.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

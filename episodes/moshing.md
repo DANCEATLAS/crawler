@@ -2,7 +2,7 @@
 
 *Status: draft · built 2026-12-26 · judge 10.0 · 6/7 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): licensed reference footage
+**Gaps** (handed to the research queue): tempo (bpm); licensed reference footage
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)
@@ -45,12 +45,13 @@ MUSIC: diegetic (the video's own sound), underscore under narration
 NARRATION: Originally performed to hardcore punk and thrash metal featuring fast tempos and distorted guitars.
 NARRATION: The music often includes 'mosh parts'—slower, heavier sections designed for slamming.
 NARRATION: Listen for the Electric guitar, Bass guitar, Drums, Synthesizers (in EDM variants).
-NARRATION: The pulse is 4/4 at about 170 beats a minute.
+NARRATION: The pulse is 4/4.
 NARRATION: A wall of distorted sound characterized by high-gain guitars and rapid-fire percussion, punctuated by sudden shifts to slower, crushing rhythmic sections known as breakdowns.
 ON SCREEN: Instrument names on screen as each is mentioned
 ON SCREEN: Listen later: Milano Mosh — Stormtroopers of Death; Caught in a Mosh — Anthrax; Slam — Onyx
 ON SCREEN: Waveform or rhythm-pattern graphic: Aggressive, driving eighth notes with syncopated breakdowns
 MUSIC: the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original
+NEEDS: tempo
 
 ### 6. The costume and the setting (60 s) · `costume`
 NARRATION: Danced in the 'pit' area of live music venues.
@@ -90,11 +91,11 @@ NARRATION: Sources: 6 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the vertical pogo and basic pit awareness · 13 min
+## Chapter 1 · First steps — the first steps of moshing · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the vertical pogo and basic pit awareness.
-NARRATION: Level: The Foundation. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 1 — First steps. Today: the first steps of moshing.
+NARRATION: Level: beginner. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -110,14 +111,14 @@ NARRATION: Count: 5-6-7-8. The meter is 4/4.
 NARRATION: Rhythm pattern: Aggressive, driving eighth notes with syncopated breakdowns.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 118 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Pogo: Jump vertically with arms at sides
 NARRATION: Step 2: HB Strut: Walk in a circular path while swinging arms horizontally
 NARRATION: Footwork from the sources: Running, jumping, or crossing steps (two-step)
-NARRATION: Drill: Vertical jumping in place to a 160 BPM beat
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -126,7 +127,6 @@ COUNTS: 5-6-7-8 · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Two-step: Cross one leg over the other in a rhythmic running motion
 NARRATION: Step 4: Circle Pit: Run at high speed following the counter-clockwise flow of the crowd
-NARRATION: Drill: The 'Brace': Practicing a low-stance with arms up for protection
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 5-6-7-8 · repetitions: 3
@@ -135,7 +135,6 @@ COUNTS: 5-6-7-8 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Peripheral scanning: Moving in a crowd without losing balance
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -144,30 +143,28 @@ MUSIC: lesson_slow then lesson_full
 NARRATION: Avoid wearing jewelry or glasses; do not target the head or neck; do not leave a fallen person on the ground.
 NARRATION: Teachers of this dance warn against: closing eyes while headbanging
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Seated pogo: Rhythmic toe-tapping and gentle shoulder shrugging to the beat. · For children: The 'Bubble Pit': Children move in a circle and 'bounce' off imaginary bubbles without touching each other.
 MUSIC: silence
-OPTIONS: Seated or supported option: Seated pogo: Rhythmic toe-tapping and gentle shoulder shrugging to the beat. · For children: The 'Bubble Pit': Children move in a circle and 'bounce' off imaginary bubbles without touching each other. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 5-6-7-8.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 170 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the vertical pogo and basic pit awareness.
+NARRATION: You can now: the first steps of moshing.
 NARRATION: Moshing is a form of fan feedback and collective energy release.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Navigate the Circle Pit and the Two-Step · 13 min
+## Chapter 2 · Building the dance — the building the dance of moshing · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Navigate the Circle Pit and the Two-Step.
-NARRATION: Level: The Flow. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of moshing.
+NARRATION: Level: intermediate. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -183,13 +180,13 @@ NARRATION: Count: 5-6-7-8. The meter is 4/4.
 NARRATION: Rhythm pattern: Aggressive, driving eighth notes with syncopated breakdowns.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 118 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Pogo: Jump vertically with arms at sides
 NARRATION: Step 2: HB Strut: Walk in a circular path while swinging arms horizontally
-NARRATION: Drill: Counter-clockwise jogging in a tight circle
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -200,7 +197,6 @@ NARRATION: Step 3: Two-step: Cross one leg over the other in a rhythmic running 
 NARRATION: Step 4: Circle Pit: Run at high speed following the counter-clockwise flow of the crowd
 NARRATION: Windmilling: Swinging both arms in large, rapid circles
 NARRATION: Two-step: A rhythmic step where legs cross over each other in a running motion
-NARRATION: Drill: The Two-Step: Crossing the right leg over left on beat 1, left over right on beat 3
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -210,7 +206,6 @@ COUNTS: 5-6-7-8 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: The Windmill: Controlled arm rotation without losing footwork rhythm
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -219,30 +214,28 @@ MUSIC: lesson_slow then lesson_full
 NARRATION: Avoid wearing jewelry or glasses; do not target the head or neck; do not leave a fallen person on the ground.
 NARRATION: Teachers of this dance warn against: closing eyes while headbanging
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Seated pogo: Rhythmic toe-tapping and gentle shoulder shrugging to the beat. · For children: The 'Bubble Pit': Children move in a circle and 'bounce' off imaginary bubbles without touching each other.
 MUSIC: silence
-OPTIONS: Seated or supported option: Seated pogo: Rhythmic toe-tapping and gentle shoulder shrugging to the beat. · For children: The 'Bubble Pit': Children move in a circle and 'bounce' off imaginary bubbles without touching each other. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 5-6-7-8.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Circular (circle pit) or linear (wall of death) within a confined 'pit'
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 170 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Navigate the Circle Pit and the Two-Step.
+NARRATION: You can now: the building the dance of moshing.
 NARRATION: Sid Vicious (credited with inventing the pogo); Mike Marine (credited with the Huntington Beach Strut); H.R. of Bad Brains (source of the term 'mosh'); Scott Ian of Anthrax (popularized the term in metal).
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Safe collision and the Wall of Death · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of moshing · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Safe collision and the Wall of Death.
-NARRATION: Level: The Interaction. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of moshing.
+NARRATION: Level: advanced. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -258,13 +251,13 @@ NARRATION: Count: 5-6-7-8. The meter is 4/4.
 NARRATION: Rhythm pattern: Aggressive, driving eighth notes with syncopated breakdowns.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 118 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Two-step: Cross one leg over the other in a rhythmic running motion
 NARRATION: Step 2: Circle Pit: Run at high speed following the counter-clockwise flow of the crowd
-NARRATION: Drill: The 'Shoulder Check': Absorbing impact using the upper arm/shoulder
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -272,7 +265,6 @@ COUNTS: 5-6-7-8 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Floor punching: Bending low and striking toward the ground with fists
-NARRATION: Drill: The 'Pick-Up': A drill for spotting a fallen partner and lifting them instantly
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -282,7 +274,6 @@ COUNTS: 5-6-7-8 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: The Charge: Timing a forward run to a musical cue
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -291,19 +282,17 @@ MUSIC: lesson_slow then lesson_full
 NARRATION: Avoid wearing jewelry or glasses; do not target the head or neck; do not leave a fallen person on the ground.
 NARRATION: Teachers of this dance warn against: closing eyes while headbanging
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Seated pogo: Rhythmic toe-tapping and gentle shoulder shrugging to the beat. · For children: The 'Bubble Pit': Children move in a circle and 'bounce' off imaginary bubbles without touching each other.
 MUSIC: silence
-OPTIONS: Seated or supported option: Seated pogo: Rhythmic toe-tapping and gentle shoulder shrugging to the beat. · For children: The 'Bubble Pit': Children move in a circle and 'bounce' off imaginary bubbles without touching each other. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 5-6-7-8.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Circular (circle pit) or linear (wall of death) within a confined 'pit'
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 170 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Safe collision and the Wall of Death.
+NARRATION: You can now: the dancing it fully of moshing.
 NARRATION: Descended from the British Pogo (1976).
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts
@@ -312,9 +301,9 @@ MUSIC: theme (10 s)
 
 ## Music brief (original, copyright-free)
 
-Original instrumental composition in the musical world of moshing (United States). Meter 4/4. Tempo about 170 bpm. Rhythm pattern: Aggressive, driving eighth notes with syncopated breakdowns. Instruments: Electric guitar, Bass guitar, Drums, Synthesizers (in EDM variants). Vocal style: Shouted, screamed, or aggressive rapping. Form: Verse-chorus with a distinct 'mosh part' or breakdown section. Mood: aggressive, energetic, anarchic, cathartic. It should sound like this: A wall of distorted sound characterized by high-gain guitars and rapid-fire percussion, punctuated by sudden shifts to slower, crushing rhythmic sections known as breakdowns. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
+Original instrumental composition in the musical world of moshing (United States). Meter 4/4. Rhythm pattern: Aggressive, driving eighth notes with syncopated breakdowns. Instruments: Electric guitar, Bass guitar, Drums, Synthesizers (in EDM variants). Vocal style: Shouted, screamed, or aggressive rapping. Form: Verse-chorus with a distinct 'mosh part' or breakdown section. Mood: aggressive, energetic, anarchic, cathartic. It should sound like this: A wall of distorted sound characterized by high-gain guitars and rapid-fire percussion, punctuated by sudden shifts to slower, crushing rhythmic sections known as breakdowns. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
 
-Tracks: theme (cold open and closing, 30 s); underscore (narration bed, low dynamics, 180 s); lesson_slow (chapters: step practice, 240 s, 118 bpm); lesson_full (chapters: dance it to the music, 240 s, 170 bpm)
+Tracks: theme (cold open and closing, 30 s); underscore (narration bed, low dynamics, 180 s); lesson_slow (chapters: step practice, 240 s); lesson_full (chapters: dance it to the music, 240 s)
 
 Listen before composing (never copy): Milano Mosh — Stormtroopers of Death; Caught in a Mosh — Anthrax; Slam — Onyx; Speak English or Die — Stormtroopers of Death (1985); Caught in a Mosh: BBC Live in Concert — Anthrax (2007); Slam — Onyx (1993)
 

@@ -87,11 +87,11 @@ NARRATION: Sources: 7 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the basic posture and rhythm. · 13 min
+## Chapter 1 · First steps — the first steps of Hornpipe · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the basic posture and rhythm..
-NARRATION: Level: Beginner. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Hornpipe.
+NARRATION: Level: beginner. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -113,7 +113,6 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NARRATION: Step 1: Shuffle: A quick brush of the ball of the foot forward and back.
 NARRATION: Step 2: Stamp: A firm strike of the full foot on the floor.
 NARRATION: Footwork from the sources: Rapid, percussive steps using hard shoes.
-NARRATION: Drill: Practice standing with folded arms.
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 2
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -121,7 +120,6 @@ COUNTS: 5-6-7-8 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Turn: A rotation on the balls of the feet while maintaining posture.
-NARRATION: Drill: Learn the 4/4 count.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 5-6-7-8 · repetitions: 3
@@ -130,7 +128,6 @@ COUNTS: 5-6-7-8 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Basic foot stamps to the beat.
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -140,9 +137,7 @@ NARRATION: Excessive movement of the upper body or arms.
 NARRATION: Teachers of this dance warn against: dropping the heel instead of staying on the top of the foot
 NARRATION: Teachers of this dance warn against: no limp fish (letting the foot go limp during treble)
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform footwork while seated, focusing on rhythmic tapping. · For children: Mime ship actions like rope-hauling to music.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform footwork while seated, focusing on rhythmic tapping. · For children: Mime ship actions like rope-hauling to music. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 5-6-7-8.
@@ -152,7 +147,7 @@ ON SCREEN: Track: lesson_full at 94 bpm
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the basic posture and rhythm..
+NARRATION: You can now: the first steps of Hornpipe.
 NARRATION: Used for exercise, theater entertainment, and competitive step dancing.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
@@ -211,9 +206,7 @@ NARRATION: Excessive movement of the upper body or arms.
 NARRATION: Teachers of this dance warn against: dropping the heel instead of staying on the top of the foot
 NARRATION: Teachers of this dance warn against: no limp fish (letting the foot go limp during treble)
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform footwork while seated, focusing on rhythmic tapping. · For children: Mime ship actions like rope-hauling to music.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform footwork while seated, focusing on rhythmic tapping. · For children: Mime ship actions like rope-hauling to music. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 5-6-7-8.
@@ -281,9 +274,7 @@ NARRATION: Excessive movement of the upper body or arms.
 NARRATION: Teachers of this dance warn against: dropping the heel instead of staying on the top of the foot
 NARRATION: Teachers of this dance warn against: no limp fish (letting the foot go limp during treble)
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform footwork while seated, focusing on rhythmic tapping. · For children: Mime ship actions like rope-hauling to music.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform footwork while seated, focusing on rhythmic tapping. · For children: Mime ship actions like rope-hauling to music. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 5-6-7-8.

@@ -90,11 +90,11 @@ NARRATION: Sources: 8 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the closed embrace and basic shuffle · 13 min
+## Chapter 1 · First steps — the first steps of Balboa · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the closed embrace and basic shuffle.
-NARRATION: Level: Beginner. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Balboa.
+NARRATION: Level: beginner. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -117,7 +117,6 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NARRATION: Step 1: 1-2: Weight shift back and side
 NARRATION: Step 2: 3-4: Tap or hold
 NARRATION: Footwork from the sources: Shuffle or slide, 8-count structure
-NARRATION: Drill: Pulse in place
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -126,7 +125,6 @@ COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: 5-6: Weight shift forward
 NARRATION: Step 4: 7-8: Tap or hold
-NARRATION: Drill: Weight shift drills
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
@@ -135,7 +133,6 @@ COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Basic 8-count shuffle
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -146,9 +143,7 @@ NARRATION: Teachers of this dance warn against: not starting the direction chang
 NARRATION: Teachers of this dance warn against: starting walking with feet instead of leaning with the upper body/head
 NARRATION: Teachers of this dance warn against: doing large steps
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform rhythmic weight shifts and upper body connection while seated. · For children: Mirroring game focusing on rhythmic shuffling.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform rhythmic weight shifts and upper body connection while seated. · For children: Mirroring game focusing on rhythmic shuffling. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4-5-6-7-8.
@@ -158,18 +153,18 @@ ON SCREEN: Track: lesson_full at 215 bpm
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the closed embrace and basic shuffle.
+NARRATION: You can now: the first steps of Balboa.
 NARRATION: Balboa is a social dance, historically used in crowded venues to allow for movement in tight spaces.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Transition between Pure Bal and Bal-Swing · 13 min
+## Chapter 2 · Building the dance — the building the dance of Balboa · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Transition between Pure Bal and Bal-Swing.
-NARRATION: Level: Intermediate. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Balboa.
+NARRATION: Level: intermediate. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -191,7 +186,6 @@ MUSIC: lesson_slow (clicks only until the step lands)
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: 1-2: Weight shift back and side
 NARRATION: Step 2: 3-4: Tap or hold
-NARRATION: Drill: Throwout technique
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -202,7 +196,6 @@ NARRATION: Step 3: 5-6: Weight shift forward
 NARRATION: Step 4: 7-8: Tap or hold
 NARRATION: Throwout: Transition from closed to open position
 NARRATION: Come around: Rotational movement in closed position
-NARRATION: Drill: Come around rotation
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -222,9 +215,7 @@ NARRATION: Teachers of this dance warn against: not starting the direction chang
 NARRATION: Teachers of this dance warn against: starting walking with feet instead of leaning with the upper body/head
 NARRATION: Teachers of this dance warn against: doing large steps
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform rhythmic weight shifts and upper body connection while seated. · For children: Mirroring game focusing on rhythmic shuffling.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform rhythmic weight shifts and upper body connection while seated. · For children: Mirroring game focusing on rhythmic shuffling. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4-5-6-7-8.
@@ -234,18 +225,18 @@ ON SCREEN: Track: lesson_full at 215 bpm
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Transition between Pure Bal and Bal-Swing.
+NARRATION: You can now: the building the dance of Balboa.
 NARRATION: Maxie Dorf, Willie Desatoff, Anne Mills, Hal Takier, Marge Takier, Ed Thompson, and Inez Thompson.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — High-tempo rhythmic variation · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Balboa · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: High-tempo rhythmic variation.
-NARRATION: Level: Advanced. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Balboa.
+NARRATION: Level: advanced. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -267,7 +258,6 @@ MUSIC: lesson_slow (clicks only until the step lands)
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: 5-6: Weight shift forward
 NARRATION: Step 2: 7-8: Tap or hold
-NARRATION: Drill: Paddles
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -275,7 +265,6 @@ COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Paddles: Stationary weight shifts around a standing leg
-NARRATION: Drill: Ad-lib footwork
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -295,9 +284,7 @@ NARRATION: Teachers of this dance warn against: not starting the direction chang
 NARRATION: Teachers of this dance warn against: starting walking with feet instead of leaning with the upper body/head
 NARRATION: Teachers of this dance warn against: doing large steps
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform rhythmic weight shifts and upper body connection while seated. · For children: Mirroring game focusing on rhythmic shuffling.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform rhythmic weight shifts and upper body connection while seated. · For children: Mirroring game focusing on rhythmic shuffling. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4-5-6-7-8.
@@ -307,7 +294,7 @@ ON SCREEN: Track: lesson_full at 215 bpm
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: High-tempo rhythmic variation.
+NARRATION: You can now: the dancing it fully of Balboa.
 NARRATION: Balboa is a member of the swing dance family, sharing historical roots with the Charleston and other regional California swing styles.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

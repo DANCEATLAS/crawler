@@ -93,11 +93,11 @@ NARRATION: Sources: 3 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master upright posture and basic half-toe gliding steps · 13 min
+## Chapter 1 · First steps — the first steps of Circassian dance · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master upright posture and basic half-toe gliding steps.
-NARRATION: Level: Beginner. Difficulty of the dance overall: advanced.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Circassian dance.
+NARRATION: Level: beginner. Difficulty of the dance overall: advanced.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -121,7 +121,6 @@ NEEDS: tempo
 NARRATION: Step 1: Glide smoothly on half-toes for Qafa steps
 NARRATION: Step 2: Execute counter-clockwise circular progression for Wuj mass formations
 NARRATION: Footwork from the sources: Gliding on half-toes for women; high toe-dancing in leather boots, small agile leaps, and fast shuffles for men
-NARRATION: Drill: Spine and shoulder alignment drills
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 8
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -130,7 +129,6 @@ COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Rise onto the tips of toes in leather boots for male display variations
 NARRATION: Step 4: Perform do-za-do figure passing partners on the left side
-NARRATION: Drill: Half-toe weight shifting exercises
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
@@ -139,7 +137,6 @@ COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Basic Qafa forward and backward steps
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -148,9 +145,7 @@ MUSIC: lesson_slow then lesson_full
 NARRATION: Overt emotional displays, breaking upright posture, and unwanted physical touching between partners in traditional Qafa
 NARRATION: Teachers of this dance warn against: doing steps in a relaxed way instead of with force and fixed posture
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Seated upper-body posture drills focusing on arm positioning and graceful hand phrasing while seated upright. · For children: Interactive circle tracking game mimicking the Wuj counter-clockwise movement and partner greeting bows.
 MUSIC: silence
-OPTIONS: Seated or supported option: Seated upper-body posture drills focusing on arm positioning and graceful hand phrasing while seated upright. · For children: Interactive circle tracking game mimicking the Wuj counter-clockwise movement and partner greeting bows. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4-5-6-7-8.
@@ -160,18 +155,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master upright posture and basic half-toe gliding steps.
+NARRATION: You can now: the first steps of Circassian dance.
 NARRATION: Circassians perform these dances at national festivals, weddings, and cultural celebrations.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Execute partner tracking and introductory arm positioning · 13 min
+## Chapter 2 · Building the dance — the building the dance of Circassian dance · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Execute partner tracking and introductory arm positioning.
-NARRATION: Level: Intermediate. Difficulty of the dance overall: advanced.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Circassian dance.
+NARRATION: Level: intermediate. Difficulty of the dance overall: advanced.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -194,7 +189,6 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Glide smoothly on half-toes for Qafa steps
 NARRATION: Step 2: Execute counter-clockwise circular progression for Wuj mass formations
-NARRATION: Drill: Do-za-do passing drill
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 8
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -205,7 +199,6 @@ NARRATION: Step 3: Rise onto the tips of toes in leather boots for male display 
 NARRATION: Step 4: Perform do-za-do figure passing partners on the left side
 NARRATION: Zakladka: Sword-dodging and martial display movement performed with hands behind the back
 NARRATION: Qafa step: Smooth, gliding movement executed on the half-toes
-NARRATION: Drill: Chest-level arm folding and finger positioning
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -215,7 +208,6 @@ COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Counter-clockwise circle progression
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -224,9 +216,7 @@ MUSIC: lesson_slow then lesson_full
 NARRATION: Overt emotional displays, breaking upright posture, and unwanted physical touching between partners in traditional Qafa
 NARRATION: Teachers of this dance warn against: doing steps in a relaxed way instead of with force and fixed posture
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Seated upper-body posture drills focusing on arm positioning and graceful hand phrasing while seated upright. · For children: Interactive circle tracking game mimicking the Wuj counter-clockwise movement and partner greeting bows.
 MUSIC: silence
-OPTIONS: Seated or supported option: Seated upper-body posture drills focusing on arm positioning and graceful hand phrasing while seated upright. · For children: Interactive circle tracking game mimicking the Wuj counter-clockwise movement and partner greeting bows. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4-5-6-7-8.
@@ -236,18 +226,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Execute partner tracking and introductory arm positioning.
+NARRATION: You can now: the building the dance of Circassian dance.
 NARRATION: Historical analysts include Khan-Girey, who documented 19th-century competition dances.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Attempt male toe-balance endurance and rhythmic foot shuffles · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Circassian dance · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Attempt male toe-balance endurance and rhythmic foot shuffles.
-NARRATION: Level: Advanced. Difficulty of the dance overall: advanced.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Circassian dance.
+NARRATION: Level: advanced. Difficulty of the dance overall: advanced.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -270,7 +260,6 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Rise onto the tips of toes in leather boots for male display variations
 NARRATION: Step 2: Perform do-za-do figure passing partners on the left side
-NARRATION: Drill: Half-toe boot balancing drills
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 8
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -278,7 +267,6 @@ COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Do-za-do: Opening figure where partners pass each other on the left side to present themselves
-NARRATION: Drill: Tlleperush rhythm foot-tap coordination (1&2..3&4)
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -288,7 +276,6 @@ COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Zakladka posture maintenance with hands behind the back
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -297,9 +284,7 @@ MUSIC: lesson_slow then lesson_full
 NARRATION: Overt emotional displays, breaking upright posture, and unwanted physical touching between partners in traditional Qafa
 NARRATION: Teachers of this dance warn against: doing steps in a relaxed way instead of with force and fixed posture
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Seated upper-body posture drills focusing on arm positioning and graceful hand phrasing while seated upright. · For children: Interactive circle tracking game mimicking the Wuj counter-clockwise movement and partner greeting bows.
 MUSIC: silence
-OPTIONS: Seated or supported option: Seated upper-body posture drills focusing on arm positioning and graceful hand phrasing while seated upright. · For children: Interactive circle tracking game mimicking the Wuj counter-clockwise movement and partner greeting bows. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4-5-6-7-8.
@@ -309,7 +294,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Attempt male toe-balance endurance and rhythmic foot shuffles.
+NARRATION: You can now: the dancing it fully of Circassian dance.
 NARRATION: Circassian dance shares historical lineage with broader North Caucasian traditions and has significantly influenced neighboring groups, most notably shaping the development of Cossack dance.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

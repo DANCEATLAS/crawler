@@ -91,11 +91,11 @@ NARRATION: Sources: 6 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the basic close-embrace weight shift · 13 min
+## Chapter 1 · First steps — the first steps of Zouk · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the basic close-embrace weight shift.
-NARRATION: Level: Beginner. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Zouk.
+NARRATION: Level: beginner. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -118,7 +118,6 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NARRATION: Step 1: Lead wraps right arm tightly around follower's upper back while follower drapes left arm over lead's shoulder.
 NARRATION: Step 2: Maintain continuous upper-body contact while shifting weight smoothly side to side.
 NARRATION: Footwork from the sources: Smooth, small weight-shifting steps keeping close contact with the floor.
-NARRATION: Drill: Practice side-to-side weight shifts keeping feet grounded.
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 1
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -127,7 +126,6 @@ COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Execute subtle, fluid hip movements (dehanchement) matching the underlying percussive pulse.
 NARRATION: Step 4: Incorporate distinct structural cuts, pauses, and rhythmic strikes as dictated by the drum track.
-NARRATION: Drill: Isolate smooth hip movement while maintaining chest contact.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
@@ -143,9 +141,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid pulling apart from the partner embrace or stiffening the hips.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform gentle side-to-side torso weight shifts and upper-body hip isolations in rhythm while seated. · For children: Carnival Freeze Dance: children dance solo ('zouker') to fast zouk béton beats and freeze whenever the percussive breaks stop.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform gentle side-to-side torso weight shifts and upper-body hip isolations in rhythm while seated. · For children: Carnival Freeze Dance: children dance solo ('zouker') to fast zouk béton beats and freeze whenever the percussive breaks stop. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).
@@ -155,18 +151,18 @@ ON SCREEN: Track: lesson_full at 132 bpm
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the basic close-embrace weight shift.
+NARRATION: You can now: the first steps of Zouk.
 NARRATION: Originally, zouk lyrics tackled themes of political and cultural domination by France, serving as an assertion of Antillean identity rendered in Antillean Creole.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Coordinate partner communication and pauses · 13 min
+## Chapter 2 · Building the dance — the building the dance of Zouk · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Coordinate partner communication and pauses.
-NARRATION: Level: Intermediate. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Zouk.
+NARRATION: Level: intermediate. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -188,7 +184,6 @@ MUSIC: lesson_slow (clicks only until the step lands)
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Lead wraps right arm tightly around follower's upper back while follower drapes left arm over lead's shoulder.
 NARRATION: Step 2: Maintain continuous upper-body contact while shifting weight smoothly side to side.
-NARRATION: Drill: Lead and follow rhythm changes and musical cuts.
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 1
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -198,7 +193,6 @@ COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
 NARRATION: Step 3: Execute subtle, fluid hip movements (dehanchement) matching the underlying percussive pulse.
 NARRATION: Step 4: Incorporate distinct structural cuts, pauses, and rhythmic strikes as dictated by the drum track.
 NARRATION: Zouker: Energetic body shaking and hip oscillation.
-NARRATION: Drill: Execute close turns while maintaining upper-body connection.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -215,9 +209,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid pulling apart from the partner embrace or stiffening the hips.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform gentle side-to-side torso weight shifts and upper-body hip isolations in rhythm while seated. · For children: Carnival Freeze Dance: children dance solo ('zouker') to fast zouk béton beats and freeze whenever the percussive breaks stop.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform gentle side-to-side torso weight shifts and upper-body hip isolations in rhythm while seated. · For children: Carnival Freeze Dance: children dance solo ('zouker') to fast zouk béton beats and freeze whenever the percussive breaks stop. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).
@@ -227,7 +219,7 @@ ON SCREEN: Track: lesson_full at 132 bpm
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Coordinate partner communication and pauses.
+NARRATION: You can now: the building the dance of Zouk.
 NARRATION: Pierre-Édouard Décimus, Georges Décimus, and Jacob Desvarieux stand as the foundational architects of zouk through their creation of Kassav'.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
@@ -283,9 +275,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid pulling apart from the partner embrace or stiffening the hips.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform gentle side-to-side torso weight shifts and upper-body hip isolations in rhythm while seated. · For children: Carnival Freeze Dance: children dance solo ('zouker') to fast zouk béton beats and freeze whenever the percussive breaks stop.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform gentle side-to-side torso weight shifts and upper-body hip isolations in rhythm while seated. · For children: Carnival Freeze Dance: children dance solo ('zouker') to fast zouk béton beats and freeze whenever the percussive breaks stop. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).

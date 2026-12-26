@@ -24,7 +24,7 @@
   ],
   "rhythm": "Asymmetrical 9-beat meter (9/4 or 9/8, counted as 2+2+2+3 or 3+2+2+2)",
   "meter": "9/8 or 9/4",
-  "tempo": "60-140 BPM depending on variant (Ağır vs Kıvrak)",
+  "tempo": "not described in sources",
   "counted_steps_from_lessons": [
    {
     "name": "Üçleme",
@@ -103,11 +103,10 @@
  },
  "next": {
   "entry": {
-   "score": 67,
+   "score": 62,
    "because": [
     "its profile says of its difficulty: intermediate",
     "no partner is needed",
-    "its music can be as slow as 60 beats a minute",
     "a lesson was found",
     "its steps are on record with counts",
     "its page holds everything on the starting line"
@@ -131,8 +130,7 @@
     "ready": true,
     "why": [
      "listed as related on Zeybek's page",
-     "same family of dances",
-     "tempos that overlap"
+     "same family of dances"
     ]
    },
    {
@@ -145,21 +143,21 @@
     ]
    },
    {
-    "slug": "suleiman-aga",
-    "name": "Suleiman Aga",
-    "ready": false,
-    "why": [
-     "same country",
-     "same family of dances",
-     "tempos that overlap"
-    ]
-   },
-   {
     "slug": "raqs-sharqi",
     "name": "Raqs Sharqi",
     "ready": false,
     "why": [
      "listed as related on Zeybek's page"
+    ]
+   },
+   {
+    "slug": "bar",
+    "name": "Bar",
+    "ready": false,
+    "why": [
+     "same country",
+     "same family of dances",
+     "shared instruments: davul, zurna"
     ]
    }
   ]
@@ -167,8 +165,8 @@
  "care": {
   "taught": true,
   "where_it_belongs": "Historically associated with male warrior gatherings, band encampments, and martial celebration, the Zeybek carries explicit cultural meanings of heroism, honor, integrity, and self-reliance. While originally tied to rural outlaws and freedom fighters, the dan",
-  "seated_version": "Perform the arm extensions and open hand gestures at shoulder level from a chair, swaying torso to the 9-beat count",
-  "seated_version_is": "proposed by the writer of the profile from the dance's description; no teacher's lesson and no published source stands behind it; not to be offered as advice"
+  "seated_version": null,
+  "seated_version_is": "none is held: no lesson made for seated dancers was looked for yet, and what the writer of a profile proposed by itself is carried for no dance"
  },
  "held": {
   "film": {
@@ -256,15 +254,6 @@
      "core.counted_steps_from_lessons"
     ]
    },
-   "tempo": {
-    "grade": "one",
-    "kinds": [
-     "words"
-    ],
-    "grades": [
-     "core.tempo"
-    ]
-   },
    "instruments": {
     "grade": "one",
     "kinds": [
@@ -294,7 +283,7 @@
    "otherwise": 0,
    "read": 0,
    "not_compared": 1,
-   "one": 12
+   "one": 11
   }
  },
  "more": "d/zeybek.json",

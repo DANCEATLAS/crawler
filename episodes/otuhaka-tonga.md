@@ -93,10 +93,10 @@ NARRATION: Sources: 2 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the seated posture and basic rhythm · 13 min
+## Chapter 1 · First steps — the first steps of 'Otuhaka · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the seated posture and basic rhythm.
+NARRATION: Chapter 1 — First steps. Today: the first steps of 'Otuhaka.
 NARRATION: Level: beginner. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
@@ -120,7 +120,6 @@ NEEDS: tempo, meter
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Sit cross-legged on the ground in a semi-circular formation
 NARRATION: Step 2: Perform rhythmic arm gestures (haka) in synchronization with the percussion
-NARRATION: Drill: Practice sitting cross-legged with a straight but relaxed spine
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -128,7 +127,6 @@ MUSIC: lesson_slow
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Incorporate subtle head tilts to accent the arm movements
 NARRATION: Step 4: Maintain a steady torso with slight rhythmic swaying
-NARRATION: Drill: Clap the basic tafua beat (1-2-1-2)
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 
@@ -136,7 +134,6 @@ MUSIC: lesson_slow
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Synchronize a simple side-to-side head tilt with the beat
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -144,9 +141,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid standing or using modern Tongan gestures not prescribed by the specific tradition being performed.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: The dance is natively seated, making it ideal for seniors. · For children: A 'follow the leader' game where children mimic the 'haka' of a central 'chief'.
 MUSIC: silence
-OPTIONS: Seated or supported option: The dance is natively seated, making it ideal for seniors. · For children: A 'follow the leader' game where children mimic the 'haka' of a central 'chief'. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: .
@@ -156,17 +151,17 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the seated posture and basic rhythm.
+NARRATION: You can now: the first steps of 'Otuhaka.
 NARRATION: Originally a ritual of homage and a royal wake-up call, the 'otuhaka now serves as a formal display of Tongan heritage.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Execute basic arm gestures (haka) · 13 min
+## Chapter 2 · Building the dance — the building the dance of 'Otuhaka · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Execute basic arm gestures (haka).
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of 'Otuhaka.
 NARRATION: Level: intermediate. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
@@ -189,14 +184,12 @@ NEEDS: tempo, meter
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Transition from percussion-only movements to sung-chorus movements
-NARRATION: Drill: Learn the 'row' movement: extending arms forward in unison
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Haka: The collective term for the prescribed arm movements that form the core of the dance.
-NARRATION: Drill: Practice the subtle wrist flick at the end of a gesture
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -205,7 +198,6 @@ MUSIC: lesson_slow
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Coordinate arm movements with the sung chorus verses
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -213,9 +205,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid standing or using modern Tongan gestures not prescribed by the specific tradition being performed.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: The dance is natively seated, making it ideal for seniors. · For children: A 'follow the leader' game where children mimic the 'haka' of a central 'chief'.
 MUSIC: silence
-OPTIONS: Seated or supported option: The dance is natively seated, making it ideal for seniors. · For children: A 'follow the leader' game where children mimic the 'haka' of a central 'chief'. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: .
@@ -225,17 +215,17 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Execute basic arm gestures (haka).
+NARRATION: You can now: the building the dance of 'Otuhaka.
 NARRATION: The people of Lapaha are cited as the traditional guardians of the 'otuhaka.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Perform a full sequence with traditional nuances · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of 'Otuhaka · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Perform a full sequence with traditional nuances.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of 'Otuhaka.
 NARRATION: Level: advanced. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
@@ -259,14 +249,12 @@ NEEDS: tempo, meter
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Maintain a steady torso with slight rhythmic swaying
 NARRATION: Step 2: Transition from percussion-only movements to sung-chorus movements
-NARRATION: Drill: Memorize a sequence of 4-5 prescribed haka
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Haka: The collective term for the prescribed arm movements that form the core of the dance.
-NARRATION: Drill: Maintain the half-circle formation spatial awareness
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -275,7 +263,6 @@ MUSIC: lesson_slow
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Integrate the body accents without losing the seated stability
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -283,9 +270,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid standing or using modern Tongan gestures not prescribed by the specific tradition being performed.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: The dance is natively seated, making it ideal for seniors. · For children: A 'follow the leader' game where children mimic the 'haka' of a central 'chief'.
 MUSIC: silence
-OPTIONS: Seated or supported option: The dance is natively seated, making it ideal for seniors. · For children: A 'follow the leader' game where children mimic the 'haka' of a central 'chief'. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: .
@@ -295,7 +280,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Perform a full sequence with traditional nuances.
+NARRATION: You can now: the dancing it fully of 'Otuhaka.
 NARRATION: The 'otuhaka is the direct ancestor of the mā'ulu'ulu.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

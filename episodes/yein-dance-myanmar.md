@@ -82,11 +82,11 @@ NARRATION: Sources: 2 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Mastering the basic rhythmic step · 13 min
+## Chapter 1 · First steps — the first steps of Yein · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Mastering the basic rhythmic step.
-NARRATION: Level: 1. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Yein.
+NARRATION: Level: beginner. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -109,7 +109,6 @@ NEEDS: tempo, meter
 NARRATION: Step 1: Synchronized head tilt to the beat
 NARRATION: Step 2: Coordinated waist rotation
 NARRATION: Footwork from the sources: Synchronous stepping to the beats of music
-NARRATION: Drill: Stepping to the drum beat
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -117,7 +116,6 @@ MUSIC: lesson_slow
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Rhythmic foot stepping in unison
 NARRATION: Step 4: Stylized hand gestures following the hsaing waing rhythm
-NARRATION: Drill: Maintaining equal spacing in a line
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 
@@ -132,9 +130,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Individual improvisation or breaking the unison of the group.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Focus on the synchronized head and hand gestures while seated in rows. · For children: The 'Mirror Game' where children must match the leader's movements exactly to stay in the 'troupe'.
 MUSIC: silence
-OPTIONS: Seated or supported option: Focus on the synchronized head and hand gestures while seated in rows. · For children: The 'Mirror Game' where children must match the leader's movements exactly to stay in the 'troupe'. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: .
@@ -144,18 +140,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Mastering the basic rhythmic step.
+NARRATION: You can now: the first steps of Yein.
 NARRATION: Yein is a staple of major festivals in Myanmar, particularly the Thingyan water festival, serving as a display of communal harmony and discipline.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Coordinating upper body unison · 13 min
+## Chapter 2 · Building the dance — the building the dance of Yein · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Coordinating upper body unison.
-NARRATION: Level: 2. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Yein.
+NARRATION: Level: intermediate. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -177,7 +173,6 @@ NEEDS: tempo, meter
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Synchronized head tilt to the beat
 NARRATION: Step 2: Coordinated waist rotation
-NARRATION: Drill: Synchronized head tilts
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -186,7 +181,6 @@ MUSIC: lesson_slow
 NARRATION: Step 3: Rhythmic foot stepping in unison
 NARRATION: Step 4: Stylized hand gestures following the hsaing waing rhythm
 NARRATION: Synchronized Head Movement: Dancers move their heads in perfect timing with the orchestra's beat.
-NARRATION: Drill: Matching hand gesture heights
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -202,9 +196,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Individual improvisation or breaking the unison of the group.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Focus on the synchronized head and hand gestures while seated in rows. · For children: The 'Mirror Game' where children must match the leader's movements exactly to stay in the 'troupe'.
 MUSIC: silence
-OPTIONS: Seated or supported option: Focus on the synchronized head and hand gestures while seated in rows. · For children: The 'Mirror Game' where children must match the leader's movements exactly to stay in the 'troupe'. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: .
@@ -214,17 +206,17 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Coordinating upper body unison.
+NARRATION: You can now: the building the dance of Yein.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Full group integration · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Yein · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Full group integration.
-NARRATION: Level: 3. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Yein.
+NARRATION: Level: advanced. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -246,14 +238,12 @@ NEEDS: tempo, meter
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Rhythmic foot stepping in unison
 NARRATION: Step 2: Stylized hand gestures following the hsaing waing rhythm
-NARRATION: Drill: Performing the sequence without looking at neighbors
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Synchronized Head Movement: Dancers move their heads in perfect timing with the orchestra's beat.
-NARRATION: Drill: Adjusting timing to the hsaing waing's tempo shifts
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -269,9 +259,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Individual improvisation or breaking the unison of the group.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Focus on the synchronized head and hand gestures while seated in rows. · For children: The 'Mirror Game' where children must match the leader's movements exactly to stay in the 'troupe'.
 MUSIC: silence
-OPTIONS: Seated or supported option: Focus on the synchronized head and hand gestures while seated in rows. · For children: The 'Mirror Game' where children must match the leader's movements exactly to stay in the 'troupe'. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: .
@@ -281,7 +269,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Full group integration.
+NARRATION: You can now: the dancing it fully of Yein.
 NARRATION: The dance traces its lineage from ancient spirit dances (nat aka) through the Konbaung era's earth circle dances (myewaing aka) to modern festival synchronized forms.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

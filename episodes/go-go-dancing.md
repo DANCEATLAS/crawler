@@ -84,11 +84,11 @@ NARRATION: Sources: 5 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Learn basic 1960s steps · 13 min
+## Chapter 1 · First steps — the first steps of go-go dancing · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Learn basic 1960s steps.
-NARRATION: Level: Beginner. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 1 — First steps. Today: the first steps of go-go dancing.
+NARRATION: Level: beginner. Difficulty of the dance overall: beginner.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -109,14 +109,12 @@ NEEDS: tempo, meter
 NARRATION: Step 1: Hully Gully
 NARRATION: Step 2: Hitch Hike
 NARRATION: Footwork from the sources: Twist, Monkey, Watusi, Hully Gully, Hitch Hike
-NARRATION: Drill: Twist practice
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Drill: Monkey step drill
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
@@ -135,9 +133,7 @@ NARRATION: Teachers of this dance warn against: dancing only to one genre of mus
 NARRATION: Teachers of this dance warn against: falling off platforms or boxes due to lack of spatial awareness
 NARRATION: Teachers of this dance warn against: looking bored or upset
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Arm movements and torso twists performed while seated. · For children: Freeze dance game using 1960s music.
 MUSIC: silence
-OPTIONS: Seated or supported option: Arm movements and torso twists performed while seated. · For children: Freeze dance game using 1960s music. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4-5-6-7-8.
@@ -147,7 +143,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Learn basic 1960s steps.
+NARRATION: You can now: the first steps of go-go dancing.
 NARRATION: Originally intended to entertain nightclub patrons and encourage dancing, the role has evolved into performance art for festivals and raves.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
@@ -203,9 +199,7 @@ NARRATION: Teachers of this dance warn against: dancing only to one genre of mus
 NARRATION: Teachers of this dance warn against: falling off platforms or boxes due to lack of spatial awareness
 NARRATION: Teachers of this dance warn against: looking bored or upset
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Arm movements and torso twists performed while seated. · For children: Freeze dance game using 1960s music.
 MUSIC: silence
-OPTIONS: Seated or supported option: Arm movements and torso twists performed while seated. · For children: Freeze dance game using 1960s music. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4-5-6-7-8.
@@ -271,9 +265,7 @@ NARRATION: Teachers of this dance warn against: dancing only to one genre of mus
 NARRATION: Teachers of this dance warn against: falling off platforms or boxes due to lack of spatial awareness
 NARRATION: Teachers of this dance warn against: looking bored or upset
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Arm movements and torso twists performed while seated. · For children: Freeze dance game using 1960s music.
 MUSIC: silence
-OPTIONS: Seated or supported option: Arm movements and torso twists performed while seated. · For children: Freeze dance game using 1960s music. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4-5-6-7-8.

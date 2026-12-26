@@ -2,7 +2,7 @@
 
 *Status: withheld-chapters · built 2026-12-26 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): a verified recording to listen to; the hero video's vision check
+**Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; the hero video's vision check
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** none: the teaching of this dance is withheld
@@ -46,12 +46,13 @@ MUSIC: diegetic (the video's own sound), underscore under narration
 NARRATION: The dance is strictly performed to Odissi music, an independent classical music tradition governed by distinct ragas and talas.
 NARRATION: Key rhythmic cycles (talas) include Ekatali, Khemata, Rupaka, Tripata, Jhampa, Jati Tala, Adatali, Matha, Aditala, Sarimana, and Kuduka.
 NARRATION: Listen for the Mardala (pakhawaj), Flute, Violin, Sitar.
-NARRATION: The pulse is Varies by tala (e.g., Ekatali, Rupaka, Tripata, Aditala) at about 110 beats a minute.
+NARRATION: The pulse is Varies by tala (e.g., Ekatali, Rupaka, Tripata, Aditala).
 NARRATION: Melodic Odissi ragas sung in Sanskrit or Odia accompanied by flute and string instruments, driven by rhythmic percussion patterns on the mardala and crisp foot-bell resonance.
 ON SCREEN: Instrument names on screen as each is mentioned
 ON SCREEN: Verified recording — MISSING
 ON SCREEN: Waveform or rhythm-pattern graphic: Strict classical Odissi tala structures featuring progressive accelerations (crescendo) in Pallavi sections.
 MUSIC: the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original
+NEEDS: tempo
 
 ### 6. The costume and the setting (60 s) · `costume`
 NARRATION: Historically performed inside temple sanctums and the Nata-mandapa (hall of dance), modern Odissi is presented on theatrical stages as well as traditional temple courtyards.
@@ -90,9 +91,9 @@ MUSIC: theme (20 s)
 
 ## Music brief (original, copyright-free)
 
-Original instrumental composition in the musical world of Odissi (India). Meter Varies by tala (e.g., Ekatali, Rupaka, Tripata, Aditala). Tempo about 110 bpm. Rhythm pattern: Strict classical Odissi tala structures featuring progressive accelerations (crescendo) in Pallavi sections.. Instruments: Mardala (pakhawaj), Flute, Violin, Sitar, Manjira (cymbals). Vocal style: Classical Odissi vocal singing in Odia and Sanskrit, emphasizing classical ragas.. Form: Sequential structure progressing from devotional hymns to rhythmic non-melodic percussion and lyrical poetic verses.. Mood: devotional, lyrical, sensuous, rhythmic, serene. It should sound like this: Melodic Odissi ragas sung in Sanskrit or Odia accompanied by flute and string instruments, driven by rhythmic percussion patterns on the mardala and crisp foot-bell resonance. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
+Original instrumental composition in the musical world of Odissi (India). Meter Varies by tala (e.g., Ekatali, Rupaka, Tripata, Aditala). Rhythm pattern: Strict classical Odissi tala structures featuring progressive accelerations (crescendo) in Pallavi sections.. Instruments: Mardala (pakhawaj), Flute, Violin, Sitar, Manjira (cymbals). Vocal style: Classical Odissi vocal singing in Odia and Sanskrit, emphasizing classical ragas.. Form: Sequential structure progressing from devotional hymns to rhythmic non-melodic percussion and lyrical poetic verses.. Mood: devotional, lyrical, sensuous, rhythmic, serene. It should sound like this: Melodic Odissi ragas sung in Sanskrit or Odia accompanied by flute and string instruments, driven by rhythmic percussion patterns on the mardala and crisp foot-bell resonance. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
 
-Tracks: theme (cold open and closing, 30 s); underscore (narration bed, low dynamics, 180 s); lesson_slow (chapters: step practice, 240 s, 77 bpm); lesson_full (chapters: dance it to the music, 240 s, 110 bpm)
+Tracks: theme (cold open and closing, 30 s); underscore (narration bed, low dynamics, 180 s); lesson_slow (chapters: step practice, 240 s); lesson_full (chapters: dance it to the music, 240 s)
 
 Rules: Original composition only — no sampling, no melody of any existing recording, no lyrics from any song. Traditional public-domain tunes may be used only when the profile names them and a public-domain source is on file; otherwise compose new material in the idiom. Keep the proportions true: the meter, the tempo range and the instrument roles the sources describe. Label every generated track with the tool, the date and this brief, so provenance is always clear.
 

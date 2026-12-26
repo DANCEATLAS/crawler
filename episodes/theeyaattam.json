@@ -2,7 +2,7 @@
  "slug": "theeyaattam",
  "name": "Theeyaattam",
  "pack_version": "e2",
- "built_at": "2026-12-26T03:48:19Z",
+ "built_at": "2026-12-26T07:57:21Z",
  "researched_at": "2026-11-23T21:52:01Z",
  "qc_score": 9.85,
  "status": "withheld-chapters",
@@ -125,7 +125,7 @@
      "Music accompanies every phase following the floor painting.",
      "Songs blend old Malayalam and Tamil texts set to endemic Kerala tunes, classical Sopanam ragas, and Carnatic melodic structures.",
      "Listen for the chenda, para, ilathalam.",
-     "The pulse is Flexible metric cycles changing from slow devotional invocations to rapid drum pulses at about 110 beats a minute.",
+     "The pulse is Flexible metric cycles changing from slow devotional invocations to rapid drum pulses.",
      "Resonant, deep drum beats from para and chenda interspersed with the bright metallic clatter of ilathalam cymbals, accompanied by archaic vocal chants in Sopanam ragas."
     ],
     "on_screen": [
@@ -133,7 +133,10 @@
      "Verified recording — MISSING",
      "Waveform or rhythm-pattern graphic: Accelerating circular beats driven by chenda, para, and ilathalam"
     ],
-    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original"
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "tempo"
+    ]
    },
    {
     "code": "costume",
@@ -214,7 +217,7 @@
   "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
   "rights_status": "not_assessed",
   "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
-  "tempo_bpm": 110,
+  "tempo_bpm": null,
   "meter": "Flexible metric cycles changing from slow devotional invocations to rapid drum pulses",
   "rhythm_pattern": "Accelerating circular beats driven by chenda, para, and ilathalam",
   "instruments": [
@@ -233,7 +236,7 @@
   ],
   "sound_description": "Resonant, deep drum beats from para and chenda interspersed with the bright metallic clatter of ilathalam cymbals, accompanied by archaic vocal chants in Sopanam ragas.",
   "listen_before_composing": [],
-  "prompt": "Original instrumental composition in the musical world of Theeyaattam (India). Meter Flexible metric cycles changing from slow devotional invocations to rapid drum pulses. Tempo about 110 bpm. Rhythm pattern: Accelerating circular beats driven by chenda, para, and ilathalam. Instruments: chenda, para, ilathalam. Vocal style: Stylized vocal recitation in old Malayalam and Tamil, Sopanam style and Carnatic ragas. Form: Sequential ritual structure: invocatory songs (Kottum Pattum), narrative Thottam recitation, drum accompaniment to Koothu, and accelerating trance percussion for Velichchappaadu. Mood: devotional, sacred, intense, rhythmic, trance-inducing. It should sound like this: Resonant, deep drum beats from para and chenda interspersed with the bright metallic clatter of ilathalam cymbals, accompanied by archaic vocal chants in Sopanam ragas. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "prompt": "Original instrumental composition in the musical world of Theeyaattam (India). Meter Flexible metric cycles changing from slow devotional invocations to rapid drum pulses. Rhythm pattern: Accelerating circular beats driven by chenda, para, and ilathalam. Instruments: chenda, para, ilathalam. Vocal style: Stylized vocal recitation in old Malayalam and Tamil, Sopanam style and Carnatic ragas. Form: Sequential ritual structure: invocatory songs (Kottum Pattum), narrative Thottam recitation, drum accompaniment to Koothu, and accelerating trance percussion for Velichchappaadu. Mood: devotional, sacred, intense, rhythmic, trance-inducing. It should sound like this: Resonant, deep drum beats from para and chenda interspersed with the bright metallic clatter of ilathalam cymbals, accompanied by archaic vocal chants in Sopanam ragas. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
   "tracks": [
    {
     "id": "theme",
@@ -249,13 +252,13 @@
     "id": "lesson_slow",
     "use": "chapters: step practice",
     "length_s": 240,
-    "tempo_bpm": 77
+    "tempo_bpm": null
    },
    {
     "id": "lesson_full",
     "use": "chapters: dance it to the music",
     "length_s": 240,
-    "tempo_bpm": 110
+    "tempo_bpm": null
    }
   ],
   "rules": [
@@ -318,6 +321,7 @@
  },
  "teaching_formula": null,
  "gaps": [
+  "tempo (bpm)",
   "a verified recording to listen to",
   "licensed images (3 needed)",
   "licensed reference footage"
@@ -329,6 +333,6 @@
  "claims_verified": 7,
  "claims": 7,
  "polished": false,
- "input_fingerprint": "d2b00bc10acb07819b697a98a2e0fac4d674476d4619bf607490bf9d3fbc4958",
+ "input_fingerprint": "ed1fc74bf2918a6ec026e9d28fb1390ed403842fdede06478f26b7aface91111",
  "hero_checked": "pass"
 }

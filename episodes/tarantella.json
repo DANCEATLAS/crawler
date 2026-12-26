@@ -2,7 +2,7 @@
  "slug": "tarantella",
  "name": "Tarantella",
  "pack_version": "e2",
- "built_at": "2026-12-26T03:48:19Z",
+ "built_at": "2026-12-26T07:57:21Z",
  "researched_at": "2026-12-10T01:10:02Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -126,7 +126,7 @@
      "The primary instrument is the tambourine (tamburello or tammorra), which provides a driving, irregular, or frantic beat.",
      "Melodic accompaniment includes the mandolin, guitar, accordion, and occasionally the zampogna (bagpipes) or lyra.",
      "Listen for the Tambourine, Mandolin, Guitar, Accordion.",
-     "The pulse is 6/8 at about 140 beats a minute.",
+     "The pulse is 6/8.",
      "A driving, percussive sound dominated by the rapid-fire shaking and striking of tambourines, overlaid with bright, staccato mandolin or accordion melodies."
     ],
     "on_screen": [
@@ -134,7 +134,10 @@
      "Listen later: La Danza — Gioachino Rossini; Pizzica enregistrée à Galatone — Alan Lomax (1954)",
      "Waveform or rhythm-pattern graphic: Continuous triplets with heavy accents on the first beat of each measure."
     ],
-    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original"
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "tempo"
+    ]
    },
    {
     "code": "costume",
@@ -220,16 +223,16 @@
   {
    "chapter": 1,
    "title": "First steps",
-   "goal": "Master the basic skipping step",
-   "level": "1",
+   "goal": "the first steps of Tarantella",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 1 — First steps. Today: Master the basic skipping step.",
-      "Level: 1. Difficulty of the dance overall: intermediate."
+      "Chapter 1 — First steps. Today: the first steps of Tarantella.",
+      "Level: beginner. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -261,9 +264,12 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 98 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
@@ -272,8 +278,7 @@
      "narration": [
       "Step 1: Step on right foot",
       "Step 2: Cross left foot raised in front",
-      "Footwork from the sources: Characterized by 'skipping steps' (a step followed by a hop) and stationary steps where one leg is raised and crossed in front.",
-      "Drill: Step-hop in place to a slow 6/8 count"
+      "Footwork from the sources: Characterized by 'skipping steps' (a step followed by a hop) and stationary steps where one leg is raised and crossed in front."
      ],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
@@ -289,8 +294,7 @@
      "duration_s": 150,
      "narration": [
       "Step 3: Hop on right foot",
-      "Step 4: Repeat on opposite side",
-      "Drill: 8 skips forward, 8 skips back"
+      "Step 4: Repeat on opposite side"
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo"
@@ -306,8 +310,7 @@
      "narration": [
       "Step A, then Step B, without stopping. Slow first.",
       "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: Maintaining posture while arms are raised"
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
      ],
      "on_screen": [
       "Split screen: front view / back view",
@@ -323,14 +326,10 @@
       "Avoid physical contact with partners unless specified by a modern regional variant; do not lose the triplet feel of the 6/8 meter."
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Perform the 'step-hop' rhythm using heel taps and knee lifts while seated; use hand-clapping to mimic the tambourine. · For children: A 'freeze dance' where children skip in a circle and must stop or change direction when the tambourine stops."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Perform the 'step-hop' rhythm using heel taps and knee lifts while seated; use hand-clapping to mimic the tambourine.",
-      "For children: A 'freeze dance' where children skip in a circle and must stop or change direction when the tambourine stops."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -343,7 +342,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 140 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -352,7 +351,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Master the basic skipping step.",
+      "You can now: the first steps of Tarantella.",
       "The dance serves multiple roles: a therapeutic 'emergency therapy' for psychological or physical distress, a courtship ritual between couples, and a communal celebration for religious holidays like the feast of Saints Peter and Paul.",
       "Next: Chapter 2."
      ],
@@ -367,16 +366,16 @@
   {
    "chapter": 2,
    "title": "Building the dance",
-   "goal": "Directional changes and turns",
-   "level": "2",
+   "goal": "the building the dance of Tarantella",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 2 — Building the dance. Today: Directional changes and turns.",
-      "Level: 2. Difficulty of the dance overall: intermediate."
+      "Chapter 2 — Building the dance. Today: the building the dance of Tarantella.",
+      "Level: intermediate. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -408,9 +407,12 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 98 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
@@ -418,8 +420,7 @@
      "duration_s": 150,
      "narration": [
       "Step 1: Execute 8 skipping steps (step-hop) advancing",
-      "Step 2: Execute 8 skipping steps backward",
-      "Drill: Clockwise circle skipping"
+      "Step 2: Execute 8 skipping steps backward"
      ],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
@@ -435,8 +436,7 @@
      "duration_s": 150,
      "narration": [
       "Skipping Step: A hop preceded by a step, danced staccato.",
-      "The Duel: A competitive interaction where the dancer tries to outlast the drummer's speed.",
-      "Drill: Rapid direction switch on a musical cue"
+      "The Duel: A competitive interaction where the dancer tries to outlast the drummer's speed."
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo",
@@ -453,8 +453,7 @@
      "narration": [
       "Step A, then Step B, without stopping. Slow first.",
       "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: Four hops on one leg while turning"
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
      ],
      "on_screen": [
       "Split screen: front view / back view",
@@ -470,14 +469,10 @@
       "Avoid physical contact with partners unless specified by a modern regional variant; do not lose the triplet feel of the 6/8 meter."
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Perform the 'step-hop' rhythm using heel taps and knee lifts while seated; use hand-clapping to mimic the tambourine. · For children: A 'freeze dance' where children skip in a circle and must stop or change direction when the tambourine stops."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Perform the 'step-hop' rhythm using heel taps and knee lifts while seated; use hand-clapping to mimic the tambourine.",
-      "For children: A 'freeze dance' where children skip in a circle and must stop or change direction when the tambourine stops."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -490,7 +485,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 140 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -499,7 +494,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Directional changes and turns.",
+      "You can now: the building the dance of Tarantella.",
       "Key traditional groups include Canzoniere Grecanico Salentino and Officina Zoé.",
       "Next: Chapter 3."
      ],
@@ -514,16 +509,16 @@
   {
    "chapter": 3,
    "title": "Dancing it fully",
-   "goal": "The Courtship Duel",
-   "level": "3",
+   "goal": "the dancing it fully of Tarantella",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 3 — Dancing it fully. Today: The Courtship Duel.",
-      "Level: 3. Difficulty of the dance overall: intermediate."
+      "Chapter 3 — Dancing it fully. Today: the dancing it fully of Tarantella.",
+      "Level: advanced. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -555,9 +550,12 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 98 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
@@ -565,8 +563,7 @@
      "duration_s": 150,
      "narration": [
       "Step 1: Execute 8 skipping steps (step-hop) advancing",
-      "Step 2: Execute 8 skipping steps backward",
-      "Drill: Facing a partner without contact"
+      "Step 2: Execute 8 skipping steps backward"
      ],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
@@ -582,8 +579,7 @@
      "duration_s": 150,
      "narration": [
       "Skipping Step: A hop preceded by a step, danced staccato.",
-      "The Duel: A competitive interaction where the dancer tries to outlast the drummer's speed.",
-      "Drill: Advancing and retreating while playing imaginary castanets"
+      "The Duel: A competitive interaction where the dancer tries to outlast the drummer's speed."
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo",
@@ -600,8 +596,7 @@
      "narration": [
       "Step A, then Step B, without stopping. Slow first.",
       "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: Increasing tempo to 'prestissimo' while maintaining the step-hop"
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
      ],
      "on_screen": [
       "Split screen: front view / back view",
@@ -617,14 +612,10 @@
       "Avoid physical contact with partners unless specified by a modern regional variant; do not lose the triplet feel of the 6/8 meter."
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Perform the 'step-hop' rhythm using heel taps and knee lifts while seated; use hand-clapping to mimic the tambourine. · For children: A 'freeze dance' where children skip in a circle and must stop or change direction when the tambourine stops."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Perform the 'step-hop' rhythm using heel taps and knee lifts while seated; use hand-clapping to mimic the tambourine.",
-      "For children: A 'freeze dance' where children skip in a circle and must stop or change direction when the tambourine stops."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -637,7 +628,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 140 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -646,7 +637,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: The Courtship Duel.",
+      "You can now: the dancing it fully of Tarantella.",
       "The Neapolitan version is theorized to be a 15th-century fusion of the Spanish Fandango and the Moresque 'ballo di sfessartia'.",
       "You know the dance. Go and dance it with people."
      ],
@@ -663,7 +654,7 @@
   "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
   "rights_status": "not_assessed",
   "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
-  "tempo_bpm": 140,
+  "tempo_bpm": null,
   "meter": "6/8",
   "rhythm_pattern": "Continuous triplets with heavy accents on the first beat of each measure.",
   "instruments": [
@@ -687,7 +678,7 @@
    "La Danza — Gioachino Rossini",
    "Pizzica enregistrée à Galatone — Alan Lomax (1954)"
   ],
-  "prompt": "Original instrumental composition in the musical world of Tarantella (Italy). Meter 6/8. Tempo about 140 bpm. Rhythm pattern: Continuous triplets with heavy accents on the first beat of each measure.. Instruments: Tambourine, Mandolin, Guitar, Accordion, Castanets. Vocal style: High-energy, often improvised lyrics, sometimes featuring a central singer.. Form: Binary form with alternating minor and major sections.. Mood: frenetic, upbeat, agitated, joyful, therapeutic. It should sound like this: A driving, percussive sound dominated by the rapid-fire shaking and striking of tambourines, overlaid with bright, staccato mandolin or accordion melodies. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "prompt": "Original instrumental composition in the musical world of Tarantella (Italy). Meter 6/8. Rhythm pattern: Continuous triplets with heavy accents on the first beat of each measure.. Instruments: Tambourine, Mandolin, Guitar, Accordion, Castanets. Vocal style: High-energy, often improvised lyrics, sometimes featuring a central singer.. Form: Binary form with alternating minor and major sections.. Mood: frenetic, upbeat, agitated, joyful, therapeutic. It should sound like this: A driving, percussive sound dominated by the rapid-fire shaking and striking of tambourines, overlaid with bright, staccato mandolin or accordion melodies. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
   "tracks": [
    {
     "id": "theme",
@@ -703,13 +694,13 @@
     "id": "lesson_slow",
     "use": "chapters: step practice",
     "length_s": 240,
-    "tempo_bpm": 98
+    "tempo_bpm": null
    },
    {
     "id": "lesson_full",
     "use": "chapters: dance it to the music",
     "length_s": 240,
-    "tempo_bpm": 140
+    "tempo_bpm": null
    }
   ],
   "rules": [
@@ -843,6 +834,7 @@
   ]
  },
  "gaps": [
+  "tempo (bpm)",
   "a verified recording to listen to",
   "licensed images (3 needed)"
  ],
@@ -860,6 +852,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "986523e394591ed7708f257cba13ca0a27ff2809ad159fc94f3f8ef934723c4e",
+ "input_fingerprint": "a0f275bebe2529f5c61a1abd781ed323e86bd9442b4967118c439aa485cfc54c",
  "hero_checked": "pass"
 }

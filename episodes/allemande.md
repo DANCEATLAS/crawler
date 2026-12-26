@@ -94,11 +94,11 @@ NARRATION: Sources: 8 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the Renaissance three-step forward cadence with a suspended grève · 13 min
+## Chapter 1 · First steps — the first steps of Allemande · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the Renaissance three-step forward cadence with a suspended grève.
-NARRATION: Level: Level 1: The Processional Walk. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Allemande.
+NARRATION: Level: beginner. Difficulty of the dance overall: beginner.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -122,7 +122,6 @@ NEEDS: tempo
 NARRATION: Step 1: Pas du gaulche: Step forward onto the left foot
 NARRATION: Step 2: Pas du droit: Step forward onto the right foot
 NARRATION: Footwork from the sources: Three deliberate walking steps forward or backward followed by a grève (raising the unweighted foot in the air without a jump)
-NARRATION: Drill: Practice three walking steps starting on the left foot, halting on count 4
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -131,7 +130,6 @@ COUNTS: count the 2/2, 2/4, or 4/4 (Renaissance and Baroque); 3/4 or 3/8 (late 1
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Pas du gaulche: Step forward onto the left foot again
 NARRATION: Step 4: Greve droicte: Raise the right foot into the air without jumping (pied en l'air)
-NARRATION: Drill: Add the controlled front leg lift (pied en l'air) on count 4 without leaping
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: count the 2/2, 2/4, or 4/4 (Renaissance and Baroque); 3/4 or 3/8 (late 18th-century German variants) bar out loud, then in pairs of bars · repetitions: 3
@@ -140,7 +138,6 @@ COUNTS: count the 2/2, 2/4, or 4/4 (Renaissance and Baroque); 3/4 or 3/8 (late 1
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Repeat moving backward on duple counts
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -151,9 +148,7 @@ NARRATION: Teachers of this dance warn against: not giving enough weight on the 
 NARRATION: Teachers of this dance warn against: noodle arms and wrist issues
 NARRATION: Teachers of this dance warn against: taking up too much space in a tight hall with elbows out
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the three-count forward leg extensions and foot lifts while seated in an upright chair, maintaining posture and gentle arm clasping with a partner. · For children: The Partner Thief game based on Arbeau's description: dancers process in a long line, and on a drum signal, an extra dancer tags in to steal a partner while everyone matches the step-step-step-kick pattern.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the three-count forward leg extensions and foot lifts while seated in an upright chair, maintaining posture and gentle arm clasping with a partner. · For children: The Partner Thief game based on Arbeau's description: dancers process in a long line, and on a drum signal, an extra dancer tags in to steal a partner while everyone matches the step-step-step-kick pattern. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: count the 2/2, 2/4, or 4/4 (Renaissance and Baroque); 3/4 or 3/8 (late 18th-century German variants) bar out loud, then in pairs of bars.
@@ -163,18 +158,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the Renaissance three-step forward cadence with a suspended grève.
+NARRATION: You can now: the first steps of Allemande.
 NARRATION: In sixteenth-century courtly gatherings, the processional allemande functioned as an orderly display of couples, balancing solemnity with playful social tensions; Arbeau noted that young men would occasionally snatch partners from one another mid-dance.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Execute the partner turn and backward travel in line formation · 13 min
+## Chapter 2 · Building the dance — the building the dance of Allemande · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Execute the partner turn and backward travel in line formation.
-NARRATION: Level: Level 2: The Column and Reversal. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Allemande.
+NARRATION: Level: intermediate. Difficulty of the dance overall: beginner.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -197,7 +192,6 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Pas du droit: Step forward onto the right foot
 NARRATION: Step 2: Pas du gaulche: Step forward onto the left foot
-NARRATION: Drill: Walk four measures holding inside hands in couple formation
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -208,7 +202,6 @@ NARRATION: Step 3: Pas du droit: Step forward onto the right foot again
 NARRATION: Step 4: Greve gaulche: Raise the left foot into the air without jumping
 NARRATION: Greve (Pied en l'air): Lifting the free leg forward into the air on the fourth beat without a springing hop
 NARRATION: Allemande Courante Hop: Adding small hops beneath the steps during the lively third musical section
-NARRATION: Drill: Perform a four-count half turn facing partner to reverse line direction
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -218,7 +211,6 @@ COUNTS: count the 2/2, 2/4, or 4/4 (Renaissance and Baroque); 3/4 or 3/8 (late 1
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Maintain uniform spacing behind the lead couple down the hall
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -229,9 +221,7 @@ NARRATION: Teachers of this dance warn against: not giving enough weight on the 
 NARRATION: Teachers of this dance warn against: noodle arms and wrist issues
 NARRATION: Teachers of this dance warn against: taking up too much space in a tight hall with elbows out
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the three-count forward leg extensions and foot lifts while seated in an upright chair, maintaining posture and gentle arm clasping with a partner. · For children: The Partner Thief game based on Arbeau's description: dancers process in a long line, and on a drum signal, an extra dancer tags in to steal a partner while everyone matches the step-step-step-kick pattern.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the three-count forward leg extensions and foot lifts while seated in an upright chair, maintaining posture and gentle arm clasping with a partner. · For children: The Partner Thief game based on Arbeau's description: dancers process in a long line, and on a drum signal, an extra dancer tags in to steal a partner while everyone matches the step-step-step-kick pattern. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: count the 2/2, 2/4, or 4/4 (Renaissance and Baroque); 3/4 or 3/8 (late 18th-century German variants) bar out loud, then in pairs of bars.
@@ -241,18 +231,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Execute the partner turn and backward travel in line formation.
+NARRATION: You can now: the building the dance of Allemande.
 NARRATION: Key dance masters who documented the allemande include Thoinot Arbeau (1588–1589), Guillaume-Louis Pecour (1702), Simon Guillaume (1769), and Dubois of the Académie Royale de Musique.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Integrate the springing hops of Arbeau's third section · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Allemande · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Integrate the springing hops of Arbeau's third section.
-NARRATION: Level: Level 3: The Sautillante Variation. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Allemande.
+NARRATION: Level: advanced. Difficulty of the dance overall: beginner.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -275,7 +265,6 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Pas du droit: Step forward onto the right foot again
 NARRATION: Step 2: Greve gaulche: Raise the left foot into the air without jumping
-NARRATION: Drill: Add gentle springing hops to each walking step
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -283,7 +272,6 @@ COUNTS: count the 2/2, 2/4, or 4/4 (Renaissance and Baroque); 3/4 or 3/8 (late 1
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Tour d'Allemande: Eighteenth-century arm intertwining figure where partners pass under clasped hands
-NARRATION: Drill: Execute the hopped grève with light elevation
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -293,7 +281,6 @@ COUNTS: count the 2/2, 2/4, or 4/4 (Renaissance and Baroque); 3/4 or 3/8 (late 1
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Transition seamlessly from smooth walking to springing steps when the music changes
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -304,9 +291,7 @@ NARRATION: Teachers of this dance warn against: not giving enough weight on the 
 NARRATION: Teachers of this dance warn against: noodle arms and wrist issues
 NARRATION: Teachers of this dance warn against: taking up too much space in a tight hall with elbows out
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the three-count forward leg extensions and foot lifts while seated in an upright chair, maintaining posture and gentle arm clasping with a partner. · For children: The Partner Thief game based on Arbeau's description: dancers process in a long line, and on a drum signal, an extra dancer tags in to steal a partner while everyone matches the step-step-step-kick pattern.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the three-count forward leg extensions and foot lifts while seated in an upright chair, maintaining posture and gentle arm clasping with a partner. · For children: The Partner Thief game based on Arbeau's description: dancers process in a long line, and on a drum signal, an extra dancer tags in to steal a partner while everyone matches the step-step-step-kick pattern. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: count the 2/2, 2/4, or 4/4 (Renaissance and Baroque); 3/4 or 3/8 (late 18th-century German variants) bar out loud, then in pairs of bars.
@@ -316,7 +301,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Integrate the springing hops of Arbeau's third section.
+NARRATION: You can now: the dancing it fully of Allemande.
 NARRATION: The Renaissance processional allemande connects historically to sixteenth-century court entries and basse danse traditions.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

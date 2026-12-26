@@ -93,11 +93,11 @@ NARRATION: Sources: 3 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Feel the basic salegy rhythm and bounce · 13 min
+## Chapter 1 · First steps — the first steps of Salegy · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Feel the basic salegy rhythm and bounce.
-NARRATION: Level: Beginner. Difficulty of the dance overall: Beginner to intermediate for basic steps; advanced for polyrhythmic hand clapping and vocal interaction.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Salegy.
+NARRATION: Level: beginner. Difficulty of the dance overall: Beginner to intermediate for basic steps; advanced for polyrhythmic hand clapping and vocal interaction.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -120,7 +120,6 @@ NEEDS: tempo
 NARRATION: Step 1: Begin with a steady bounce matching the rapid 6/8 or 12/4 rhythm
 NARRATION: Step 2: Incorporate foot taps or steps on accented beats (3rd or 7th)
 NARRATION: Footwork from the sources: Foot taps or steps on accented beats (3rd or 7th) within a rapid 6/8 or 12/4 meter
-NARRATION: Drill: Bounce steadily to 6/8 rhythm
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -129,7 +128,6 @@ COUNTS: 5-6-7-8 · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Add hand clapping in polyrhythmic patterns during folaka section
 NARRATION: Step 4: Practice call-and-response vocal phrases if singing
-NARRATION: Drill: Step on accented beats (3rd and 7th)
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 5-6-7-8 · repetitions: 3
@@ -138,7 +136,6 @@ COUNTS: 5-6-7-8 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Simple hand clapping on downbeats
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -146,9 +143,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid attempting sacred or ritual versions of antsa without cultural permission
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Seated bounce to rhythm with hand clapping on downbeats · For children: Call-and-response clapping game with simple stepping
 MUSIC: silence
-OPTIONS: Seated or supported option: Seated bounce to rhythm with hand clapping on downbeats · For children: Call-and-response clapping game with simple stepping (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 5-6-7-8.
@@ -158,18 +153,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Feel the basic salegy rhythm and bounce.
+NARRATION: You can now: the first steps of Salegy.
 NARRATION: Salegy is performed at social celebrations, nightclubs, and parties throughout Madagascar.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Add polyrhythmic hand clapping and call-and-response vocals · 13 min
+## Chapter 2 · Building the dance — the building the dance of Salegy · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Add polyrhythmic hand clapping and call-and-response vocals.
-NARRATION: Level: Intermediate. Difficulty of the dance overall: Beginner to intermediate for basic steps; advanced for polyrhythmic hand clapping and vocal interaction.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Salegy.
+NARRATION: Level: intermediate. Difficulty of the dance overall: Beginner to intermediate for basic steps; advanced for polyrhythmic hand clapping and vocal interaction.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -190,7 +185,6 @@ NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Women may perform mbiwy hand rhythms alongside footwork
-NARRATION: Drill: Practice folaka hand clapping patterns
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -199,7 +193,6 @@ COUNTS: 5-6-7-8 · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Folaka hand clapping: Intricate polyrhythmic hand clapping during the instrumental folaka section to encourage energetic dancing
 NARRATION: Mbiwy dance: A traditional women's dance involving specific hand rhythms called rombo manofo, performed in northern Madagascar and Mayotte
-NARRATION: Drill: Respond vocally to simple call phrases
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -209,7 +202,6 @@ COUNTS: 5-6-7-8 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Coordinate foot taps with hand rhythms
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -217,9 +209,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid attempting sacred or ritual versions of antsa without cultural permission
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Seated bounce to rhythm with hand clapping on downbeats · For children: Call-and-response clapping game with simple stepping
 MUSIC: silence
-OPTIONS: Seated or supported option: Seated bounce to rhythm with hand clapping on downbeats · For children: Call-and-response clapping game with simple stepping (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 5-6-7-8.
@@ -229,18 +219,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Add polyrhythmic hand clapping and call-and-response vocals.
+NARRATION: You can now: the building the dance of Salegy.
 NARRATION: Eusèbe Jaojoby is known as the 'King of Salegy' and a pioneer of the genre.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Perform full salegy dance with intricate rhythms and group interaction · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Salegy · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Perform full salegy dance with intricate rhythms and group interaction.
-NARRATION: Level: Advanced. Difficulty of the dance overall: Beginner to intermediate for basic steps; advanced for polyrhythmic hand clapping and vocal interaction.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Salegy.
+NARRATION: Level: advanced. Difficulty of the dance overall: Beginner to intermediate for basic steps; advanced for polyrhythmic hand clapping and vocal interaction.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -262,7 +252,6 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Practice call-and-response vocal phrases if singing
 NARRATION: Step 2: Women may perform mbiwy hand rhythms alongside footwork
-NARRATION: Drill: Master complex polyrhythmic clapping
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -271,7 +260,6 @@ COUNTS: 5-6-7-8 · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Folaka hand clapping: Intricate polyrhythmic hand clapping during the instrumental folaka section to encourage energetic dancing
 NARRATION: Mbiwy dance: A traditional women's dance involving specific hand rhythms called rombo manofo, performed in northern Madagascar and Mayotte
-NARRATION: Drill: Lead call-and-response singing
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -281,7 +269,6 @@ COUNTS: 5-6-7-8 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Integrate mbiwy hand rhythms (for women)
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -289,9 +276,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid attempting sacred or ritual versions of antsa without cultural permission
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Seated bounce to rhythm with hand clapping on downbeats · For children: Call-and-response clapping game with simple stepping
 MUSIC: silence
-OPTIONS: Seated or supported option: Seated bounce to rhythm with hand clapping on downbeats · For children: Call-and-response clapping game with simple stepping (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 5-6-7-8.
@@ -301,7 +286,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Perform full salegy dance with intricate rhythms and group interaction.
+NARRATION: You can now: the dancing it fully of Salegy.
 NARRATION: Salegy descends from the traditional antsa music of Betsimisaraka and Tsimihety peoples, itself rooted in Sub-Saharan African folk traditions.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

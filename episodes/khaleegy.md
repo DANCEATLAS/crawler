@@ -91,11 +91,11 @@ NARRATION: Sources: 3 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the shuffling step and posture · 13 min
+## Chapter 1 · First steps — the first steps of Khaleegy · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the shuffling step and posture.
-NARRATION: Level: 1. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Khaleegy.
+NARRATION: Level: beginner. Difficulty of the dance overall: beginner.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -118,7 +118,6 @@ NEEDS: tempo, meter
 NARRATION: Step 1: Slow shuffling step while moving in a row
 NARRATION: Step 2: Rhythmic hair sway (side to side or circular)
 NARRATION: Footwork from the sources: Slow, shuffling fashion
-NARRATION: Drill: Stationary hip hold while shifting weight
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -127,7 +126,6 @@ COUNTS: 1-2-3 · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Thobe undulation (lifting the fabric to mimic waves)
 NARRATION: Step 4: Hand gestures (mimicking fish or turtles)
-NARRATION: Drill: Slow forward shuffle in a straight line
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-2-3 · repetitions: 3
@@ -136,7 +134,6 @@ COUNTS: 1-2-3 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Coordinating the shuffle with a basic 2-count clap
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -147,9 +144,7 @@ NARRATION: Teachers of this dance warn against: not getting the beat of the khal
 NARRATION: Teachers of this dance warn against: tensing body
 NARRATION: Teachers of this dance warn against: hurting neck
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the hair sways and hand gestures while seated, focusing on the upper body and thobe manipulation. · For children: A 'follow the leader' game where children mimic different sea creatures using their hands.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the hair sways and hand gestures while seated, focusing on the upper body and thobe manipulation. · For children: A 'follow the leader' game where children mimic different sea creatures using their hands. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3.
@@ -159,18 +154,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the shuffling step and posture.
+NARRATION: You can now: the first steps of Khaleegy.
 NARRATION: Khaleegy is performed at weddings and social events to express happiness and celebration.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Hair and head movement · 13 min
+## Chapter 2 · Building the dance — the building the dance of Khaleegy · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Hair and head movement.
-NARRATION: Level: 2. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Khaleegy.
+NARRATION: Level: intermediate. Difficulty of the dance overall: beginner.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -192,7 +187,6 @@ NEEDS: tempo, meter
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Slow shuffling step while moving in a row
 NARRATION: Step 2: Rhythmic hair sway (side to side or circular)
-NARRATION: Drill: Side-to-side neck tilts in rhythm
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -203,7 +197,6 @@ NARRATION: Step 3: Thobe undulation (lifting the fabric to mimic waves)
 NARRATION: Step 4: Hand gestures (mimicking fish or turtles)
 NARRATION: Hair Sway: Moving long hair from side to side, back and forth, or in circles
 NARRATION: Wave Undulation: Moving the thobe fabric to create figures resembling sea waves
-NARRATION: Drill: Controlled circular hair tosses
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -213,7 +206,6 @@ COUNTS: 1-2-3 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Combining hair sways with the shuffling step
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -224,9 +216,7 @@ NARRATION: Teachers of this dance warn against: not getting the beat of the khal
 NARRATION: Teachers of this dance warn against: tensing body
 NARRATION: Teachers of this dance warn against: hurting neck
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the hair sways and hand gestures while seated, focusing on the upper body and thobe manipulation. · For children: A 'follow the leader' game where children mimic different sea creatures using their hands.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the hair sways and hand gestures while seated, focusing on the upper body and thobe manipulation. · For children: A 'follow the leader' game where children mimic different sea creatures using their hands. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3.
@@ -236,17 +226,17 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Hair and head movement.
+NARRATION: You can now: the building the dance of Khaleegy.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Costume manipulation and gestures · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Khaleegy · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Costume manipulation and gestures.
-NARRATION: Level: 3. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Khaleegy.
+NARRATION: Level: advanced. Difficulty of the dance overall: beginner.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -268,7 +258,6 @@ NEEDS: tempo, meter
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Thobe undulation (lifting the fabric to mimic waves)
 NARRATION: Step 2: Hand gestures (mimicking fish or turtles)
-NARRATION: Drill: Lifting the thobe edges to create wave motions
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -277,7 +266,6 @@ COUNTS: 1-2-3 · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Hair Sway: Moving long hair from side to side, back and forth, or in circles
 NARRATION: Wave Undulation: Moving the thobe fabric to create figures resembling sea waves
-NARRATION: Drill: Executing the 'fish' and 'turtle' hand gestures
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -287,7 +275,6 @@ COUNTS: 1-2-3 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Interpreting song lyrics through facial expression and gesture
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -298,9 +285,7 @@ NARRATION: Teachers of this dance warn against: not getting the beat of the khal
 NARRATION: Teachers of this dance warn against: tensing body
 NARRATION: Teachers of this dance warn against: hurting neck
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the hair sways and hand gestures while seated, focusing on the upper body and thobe manipulation. · For children: A 'follow the leader' game where children mimic different sea creatures using their hands.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the hair sways and hand gestures while seated, focusing on the upper body and thobe manipulation. · For children: A 'follow the leader' game where children mimic different sea creatures using their hands. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3.
@@ -310,7 +295,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Costume manipulation and gestures.
+NARRATION: You can now: the dancing it fully of Khaleegy.
 NARRATION: Khaleegy is a subclass of Middle Eastern folk dance.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

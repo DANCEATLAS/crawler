@@ -2,7 +2,7 @@
 
 *Status: draft · built 2026-12-26 · judge 9.25 · 7/7 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): a verified recording to listen to; licensed images (3 needed); licensed reference footage
+**Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; licensed images (3 needed); licensed reference footage
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)
@@ -47,12 +47,13 @@ MUSIC: diegetic (the video's own sound), underscore under narration
 NARRATION: The music is defined by a 6/8 time signature and the use of the Güiro, a scraper instrument that produces a ratchet-like sound.
 NARRATION: It is often performed by folk ensembles and is a key component of the 'Mexican Hat Dance' medley.
 NARRATION: Listen for the Güiro, Violin, Trumpet, Guitar.
-NARRATION: The pulse is 6/8 at about 120 beats a minute.
+NARRATION: The pulse is 6/8.
 NARRATION: A bright, driving 6/8 melody characterized by the prominent, rhythmic rasping sound of the Güiro scraper and brassy mariachi-style accents.
 ON SCREEN: Instrument names on screen as each is mentioned
 ON SCREEN: Verified recording — MISSING
 ON SCREEN: Waveform or rhythm-pattern graphic: Continuous eighth notes with emphasis on the 1 and 4
 MUSIC: the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original
+NEEDS: tempo
 
 ### 6. The costume and the setting (60 s) · `costume`
 NARRATION: Performed in festive settings such as schools and celebrations.
@@ -91,11 +92,11 @@ NARRATION: Sources: 3 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the basic heel-switch · 13 min
+## Chapter 1 · First steps — the first steps of La Raspa · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the basic heel-switch.
-NARRATION: Level: The Scrape. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 1 — First steps. Today: the first steps of La Raspa.
+NARRATION: Level: beginner. Difficulty of the dance overall: beginner.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -111,14 +112,14 @@ NARRATION: Count: 1-2-3-4-5-6-7-8 / y se acabó. The meter is 6/8.
 NARRATION: Rhythm pattern: Continuous eighth notes with emphasis on the 1 and 4.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 84 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Jump and extend the right heel forward while leaning slightly back.
 NARRATION: Step 2: Jump and switch, extending the left heel forward.
 NARRATION: Footwork from the sources: Alternating heel-forward jumps (bleking steps) in a 'quick-quick-slow' or '1-2-3' rhythm.
-NARRATION: Drill: Slow motion heel touches without the jump
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -127,7 +128,6 @@ COUNTS: 1-2-3-4-5-6-7-8 / y se acabó · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Jump and switch back to the right heel.
 NARRATION: Step 4: Pause or clap on the final beat of the sequence.
-NARRATION: Drill: Rhythmic clapping to the 6/8 beat
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4-5-6-7-8 / y se acabó · repetitions: 3
@@ -136,7 +136,6 @@ COUNTS: 1-2-3-4-5-6-7-8 / y se acabó · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: The '1-2-3' jump-switch sequence
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -144,30 +143,28 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Leaning too far forward, which disrupts the 'scraping' aesthetic and balance.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the heel-thrusts while seated, extending legs forward alternately to the rhythm. · For children: The 'Chicken Scratch' game: dancers must mimic a chicken's movements during the scraping part.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the heel-thrusts while seated, extending legs forward alternately to the rhythm. · For children: The 'Chicken Scratch' game: dancers must mimic a chicken's movements during the scraping part. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4-5-6-7-8 / y se acabó.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 120 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the basic heel-switch.
+NARRATION: You can now: the first steps of La Raspa.
 NARRATION: La Raspa is a celebratory dance used for social gatherings.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Coordinate with a partner · 13 min
+## Chapter 2 · Building the dance — the building the dance of La Raspa · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Coordinate with a partner.
-NARRATION: Level: The Spin. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of La Raspa.
+NARRATION: Level: intermediate. Difficulty of the dance overall: beginner.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -183,12 +180,12 @@ NARRATION: Count: 1-2-3-4-5-6-7-8 / y se acabó. The meter is 6/8.
 NARRATION: Rhythm pattern: Continuous eighth notes with emphasis on the 1 and 4.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 84 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Link elbows with a partner and skip in a circle during the chorus.
-NARRATION: Drill: Elbow-link positioning
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -196,7 +193,6 @@ COUNTS: 1-2-3-4-5-6-7-8 / y se acabó · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: The Scraping Step: A rhythmic jump-kick where the heel touches the floor in front of the body.
-NARRATION: Drill: Clockwise and counter-clockwise skipping
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -206,7 +202,6 @@ COUNTS: 1-2-3-4-5-6-7-8 / y se acabó · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Transitioning from footwork to the spin
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -214,30 +209,28 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Leaning too far forward, which disrupts the 'scraping' aesthetic and balance.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the heel-thrusts while seated, extending legs forward alternately to the rhythm. · For children: The 'Chicken Scratch' game: dancers must mimic a chicken's movements during the scraping part.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the heel-thrusts while seated, extending legs forward alternately to the rhythm. · For children: The 'Chicken Scratch' game: dancers must mimic a chicken's movements during the scraping part. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4-5-6-7-8 / y se acabó.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Danced in pairs or a communal circle; requires enough space for elbow-link spinning.
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 120 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Coordinate with a partner.
+NARRATION: You can now: the building the dance of La Raspa.
 NARRATION: Specific individual creators are not named in sources, but the dance was popularized internationally after 1950, spreading through social dance circles in Europe.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Full dance sequence · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of La Raspa · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Full dance sequence.
-NARRATION: Level: The Celebration. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of La Raspa.
+NARRATION: Level: advanced. Difficulty of the dance overall: beginner.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -253,13 +246,13 @@ NARRATION: Count: 1-2-3-4-5-6-7-8 / y se acabó. The meter is 6/8.
 NARRATION: Rhythm pattern: Continuous eighth notes with emphasis on the 1 and 4.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 84 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Pause or clap on the final beat of the sequence.
 NARRATION: Step 2: Link elbows with a partner and skip in a circle during the chorus.
-NARRATION: Drill: Combining 4 sets of scrapes with 1 spin
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -267,7 +260,6 @@ COUNTS: 1-2-3-4-5-6-7-8 / y se acabó · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: The Scraping Step: A rhythmic jump-kick where the heel touches the floor in front of the body.
-NARRATION: Drill: Maintaining tempo through the transition
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -277,7 +269,6 @@ COUNTS: 1-2-3-4-5-6-7-8 / y se acabó · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Adding traditional arm flourishes
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -285,19 +276,17 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Leaning too far forward, which disrupts the 'scraping' aesthetic and balance.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the heel-thrusts while seated, extending legs forward alternately to the rhythm. · For children: The 'Chicken Scratch' game: dancers must mimic a chicken's movements during the scraping part.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the heel-thrusts while seated, extending legs forward alternately to the rhythm. · For children: The 'Chicken Scratch' game: dancers must mimic a chicken's movements during the scraping part. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4-5-6-7-8 / y se acabó.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Danced in pairs or a communal circle; requires enough space for elbow-link spinning.
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 120 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Full dance sequence.
+NARRATION: You can now: the dancing it fully of La Raspa.
 NARRATION: Subclass of Mexican folk dance; potentially influenced by or related to the European 'Wechselhupftanz' (alternating jump dance) tradition.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts
@@ -306,9 +295,9 @@ MUSIC: theme (10 s)
 
 ## Music brief (original, copyright-free)
 
-Original instrumental composition in the musical world of La Raspa (Mexico). Meter 6/8. Tempo about 120 bpm. Rhythm pattern: Continuous eighth notes with emphasis on the 1 and 4. Instruments: Güiro, Violin, Trumpet, Guitar, Vihuela. Vocal style: Usually instrumental; occasional rhythmic shouts. Form: A-B (Scraping section followed by a melodic chorus). Mood: playful, energetic, festive, rhythmic. It should sound like this: A bright, driving 6/8 melody characterized by the prominent, rhythmic rasping sound of the Güiro scraper and brassy mariachi-style accents. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
+Original instrumental composition in the musical world of La Raspa (Mexico). Meter 6/8. Rhythm pattern: Continuous eighth notes with emphasis on the 1 and 4. Instruments: Güiro, Violin, Trumpet, Guitar, Vihuela. Vocal style: Usually instrumental; occasional rhythmic shouts. Form: A-B (Scraping section followed by a melodic chorus). Mood: playful, energetic, festive, rhythmic. It should sound like this: A bright, driving 6/8 melody characterized by the prominent, rhythmic rasping sound of the Güiro scraper and brassy mariachi-style accents. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
 
-Tracks: theme (cold open and closing, 30 s); underscore (narration bed, low dynamics, 180 s); lesson_slow (chapters: step practice, 240 s, 84 bpm); lesson_full (chapters: dance it to the music, 240 s, 120 bpm)
+Tracks: theme (cold open and closing, 30 s); underscore (narration bed, low dynamics, 180 s); lesson_slow (chapters: step practice, 240 s); lesson_full (chapters: dance it to the music, 240 s)
 
 Rules: Original composition only — no sampling, no melody of any existing recording, no lyrics from any song. Traditional public-domain tunes may be used only when the profile names them and a public-domain source is on file; otherwise compose new material in the idiom. Keep the proportions true: the meter, the tempo range and the instrument roles the sources describe. Label every generated track with the tool, the date and this brief, so provenance is always clear.
 

@@ -90,11 +90,11 @@ NARRATION: Sources: 6 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the basic handkerchief wave · 13 min
+## Chapter 1 · First steps — the first steps of Cueca · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the basic handkerchief wave.
-NARRATION: Level: Beginner. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Cueca.
+NARRATION: Level: beginner. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -117,7 +117,6 @@ NEEDS: tempo
 NARRATION: Step 1: Approach the partner and offer an arm.
 NARRATION: Step 2: Walk in a circular path.
 NARRATION: Footwork from the sources: Circular figures, turns, and half-turns
-NARRATION: Drill: Holding the handkerchief correctly
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -126,7 +125,6 @@ COUNTS: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only) · r
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Wave the handkerchief in the right hand.
 NARRATION: Step 4: Perform turns and half-turns.
-NARRATION: Drill: Simple wrist rotations
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only) · repetitions: 3
@@ -135,7 +133,6 @@ COUNTS: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only) · r
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Walking in a circle while waving
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -143,9 +140,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Physical contact between partners
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Seated handkerchief waving and upper body movement · For children: Handkerchief tag or follow-the-leader circle game
 MUSIC: silence
-OPTIONS: Seated or supported option: Seated handkerchief waving and upper body movement · For children: Handkerchief tag or follow-the-leader circle game (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only).
@@ -155,7 +150,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the basic handkerchief wave.
+NARRATION: You can now: the first steps of Cueca.
 NARRATION: It is central to the Fiestas Patrias in September.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
@@ -210,9 +205,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Physical contact between partners
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Seated handkerchief waving and upper body movement · For children: Handkerchief tag or follow-the-leader circle game
 MUSIC: silence
-OPTIONS: Seated or supported option: Seated handkerchief waving and upper body movement · For children: Handkerchief tag or follow-the-leader circle game (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only).
@@ -278,9 +271,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Physical contact between partners
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Seated handkerchief waving and upper body movement · For children: Handkerchief tag or follow-the-leader circle game
 MUSIC: silence
-OPTIONS: Seated or supported option: Seated handkerchief waving and upper body movement · For children: Handkerchief tag or follow-the-leader circle game (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only).

@@ -2,7 +2,7 @@
 
 *Status: draft · built 2026-12-26 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): licensed reference footage
+**Gaps** (handed to the research queue): tempo (bpm); licensed reference footage
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)
@@ -47,12 +47,13 @@ MUSIC: diegetic (the video's own sound), underscore under narration
 NARRATION: The music is built on the clave rhythm (3-2 or 2-3).
 NARRATION: Key instruments include the tres (a three-course guitar), bongo, maracas, claves, and double bass.
 NARRATION: Listen for the Tres, Bongo, Claves, Maracas.
-NARRATION: The pulse is 4/4 at about 80 beats a minute.
+NARRATION: The pulse is 4/4.
 NARRATION: A mid-tempo blend of plucked strings (tres) and sharp percussion (bongo/claves). It features a distinct 'tumbao' bass line that anticipates the downbeat and a call-and-response vocal section that builds energy.
 ON SCREEN: Instrument names on screen as each is mentioned
 ON SCREEN: Listen later: Chan Chan — Buena Vista Social Club; Échale Salsita — Septeto Nacional; Son de la Loma — Trío Matamoros
 ON SCREEN: Waveform or rhythm-pattern graphic: Clave (3-2 or 2-3) with syncopated bass (tumbao)
 MUSIC: the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original
+NEEDS: tempo
 
 ### 6. The costume and the setting (60 s) · `costume`
 NARRATION: Originally performed at rural 'guateques' (parties), it moved to urban 'solares' (tenements) and eventually to refined dance halls and international ballrooms.
@@ -92,11 +93,11 @@ NARRATION: Sources: 6 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Finding the Clave · 13 min
+## Chapter 1 · First steps — the first steps of Son Cubano · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Finding the Clave.
-NARRATION: Level: 1. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Son Cubano.
+NARRATION: Level: beginner. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -112,14 +113,14 @@ NARRATION: Count: 5-6-7-8 / and-1-and-2. The meter is 4/4.
 NARRATION: Rhythm pattern: Clave (3-2 or 2-3) with syncopated bass (tumbao).
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 56 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Wait for the first beat of the measure (the 'silent' beat 1)
 NARRATION: Step 2: Step on beat 2
 NARRATION: Footwork from the sources: Steps are taken on beats 2, 3, and 4. The feet stay close to the floor, emphasizing a grounded connection.
-NARRATION: Drill: Clapping the 3-2 clave rhythm
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -128,7 +129,6 @@ COUNTS: 5-6-7-8 / and-1-and-2 · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Step on beat 3
 NARRATION: Step 4: Step on beat 4
-NARRATION: Drill: Walking to the beat while identifying the '1'
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 5-6-7-8 / and-1-and-2 · repetitions: 3
@@ -137,7 +137,6 @@ COUNTS: 5-6-7-8 / and-1-and-2 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: The 'Freeze on 1' drill
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -147,30 +146,28 @@ NARRATION: Stepping on the 1 (the downbeat); excessive upper body tension; large
 NARRATION: Teachers of this dance warn against: losing posture when moving forward
 NARRATION: Teachers of this dance warn against: slacking in the upper body and head bounce
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the 2-3-4 foot taps while seated, focusing on the rhythmic 'pause' on 1. · For children: The 'Clave Clap' game: children must freeze like statues whenever the '1' beat occurs.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the 2-3-4 foot taps while seated, focusing on the rhythmic 'pause' on 1. · For children: The 'Clave Clap' game: children must freeze like statues whenever the '1' beat occurs. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 5-6-7-8 / and-1-and-2.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 80 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Finding the Clave.
+NARRATION: You can now: the first steps of Son Cubano.
 NARRATION: Son is considered the 'mother of all rhythms' in Cuba and a symbol of national identity.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — The Basic Step · 13 min
+## Chapter 2 · Building the dance — the building the dance of Son Cubano · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: The Basic Step.
-NARRATION: Level: 2. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Son Cubano.
+NARRATION: Level: intermediate. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -186,12 +183,12 @@ NARRATION: Count: 5-6-7-8 / and-1-and-2. The meter is 4/4.
 NARRATION: Rhythm pattern: Clave (3-2 or 2-3) with syncopated bass (tumbao).
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 56 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Pause on the following beat 1
-NARRATION: Drill: Stepping on 2-3-4 in place
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -200,7 +197,6 @@ COUNTS: 5-6-7-8 / and-1-and-2 · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Contratiempo: The fundamental timing of stepping on 2-3-4 and pausing on 1.
 NARRATION: Montuno section: The part of the dance where movements become more rhythmic and expressive as the music intensifies.
-NARRATION: Drill: Side-to-side basic on 2-3-4
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -210,7 +206,6 @@ COUNTS: 5-6-7-8 / and-1-and-2 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Maintaining the frame with a partner
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -220,30 +215,28 @@ NARRATION: Stepping on the 1 (the downbeat); excessive upper body tension; large
 NARRATION: Teachers of this dance warn against: losing posture when moving forward
 NARRATION: Teachers of this dance warn against: slacking in the upper body and head bounce
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the 2-3-4 foot taps while seated, focusing on the rhythmic 'pause' on 1. · For children: The 'Clave Clap' game: children must freeze like statues whenever the '1' beat occurs.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the 2-3-4 foot taps while seated, focusing on the rhythmic 'pause' on 1. · For children: The 'Clave Clap' game: children must freeze like statues whenever the '1' beat occurs. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 5-6-7-8 / and-1-and-2.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Couples move together in a small circular or linear space; not a 'traveling' dance like the waltz.
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 80 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: The Basic Step.
+NARRATION: You can now: the building the dance of Son Cubano.
 NARRATION: Key figures include Miguel Matamoros (Trío Matamoros), Ignacio Piñeiro (Septeto Nacional), Arsenio Rodríguez (who modernized the conjunto), and Beny Moré (the 'Bárbaro del Ritmo').
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Cuban Motion · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Son Cubano · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Cuban Motion.
-NARRATION: Level: 3. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Son Cubano.
+NARRATION: Level: advanced. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -259,13 +252,13 @@ NARRATION: Count: 5-6-7-8 / and-1-and-2. The meter is 4/4.
 NARRATION: Rhythm pattern: Clave (3-2 or 2-3) with syncopated bass (tumbao).
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 56 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Step on beat 4
 NARRATION: Step 2: Pause on the following beat 1
-NARRATION: Drill: Isolating hip movement during the 2-3-4 steps
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -274,7 +267,6 @@ COUNTS: 5-6-7-8 / and-1-and-2 · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Contratiempo: The fundamental timing of stepping on 2-3-4 and pausing on 1.
 NARRATION: Montuno section: The part of the dance where movements become more rhythmic and expressive as the music intensifies.
-NARRATION: Drill: Subtle torso leads in closed position
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -284,7 +276,6 @@ COUNTS: 5-6-7-8 / and-1-and-2 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Transitioning from the 'Largo' to the 'Montuno' energy
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -294,19 +285,17 @@ NARRATION: Stepping on the 1 (the downbeat); excessive upper body tension; large
 NARRATION: Teachers of this dance warn against: losing posture when moving forward
 NARRATION: Teachers of this dance warn against: slacking in the upper body and head bounce
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the 2-3-4 foot taps while seated, focusing on the rhythmic 'pause' on 1. · For children: The 'Clave Clap' game: children must freeze like statues whenever the '1' beat occurs.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the 2-3-4 foot taps while seated, focusing on the rhythmic 'pause' on 1. · For children: The 'Clave Clap' game: children must freeze like statues whenever the '1' beat occurs. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 5-6-7-8 / and-1-and-2.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Couples move together in a small circular or linear space; not a 'traveling' dance like the waltz.
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 80 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Cuban Motion.
+NARRATION: You can now: the dancing it fully of Son Cubano.
 NARRATION: Son is the direct ancestor of Salsa, Mambo, and Cha-cha-cha.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts
@@ -315,9 +304,9 @@ MUSIC: theme (10 s)
 
 ## Music brief (original, copyright-free)
 
-Original instrumental composition in the musical world of Son Cubano (Cuba). Meter 4/4. Tempo about 80 bpm. Rhythm pattern: Clave (3-2 or 2-3) with syncopated bass (tumbao). Instruments: Tres, Bongo, Claves, Maracas, Double bass, Trumpet, Guitar. Vocal style: Call-and-response (coro-pregón) with improvisational 'sonear'. Form: Two-part structure: a narrative 'largo' followed by a repetitive 'montuno'. Mood: syncopated, elegant, rhythmic, nostalgic, sensual. It should sound like this: A mid-tempo blend of plucked strings (tres) and sharp percussion (bongo/claves). It features a distinct 'tumbao' bass line that anticipates the downbeat and a call-and-response vocal section that builds energy. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
+Original instrumental composition in the musical world of Son Cubano (Cuba). Meter 4/4. Rhythm pattern: Clave (3-2 or 2-3) with syncopated bass (tumbao). Instruments: Tres, Bongo, Claves, Maracas, Double bass, Trumpet, Guitar. Vocal style: Call-and-response (coro-pregón) with improvisational 'sonear'. Form: Two-part structure: a narrative 'largo' followed by a repetitive 'montuno'. Mood: syncopated, elegant, rhythmic, nostalgic, sensual. It should sound like this: A mid-tempo blend of plucked strings (tres) and sharp percussion (bongo/claves). It features a distinct 'tumbao' bass line that anticipates the downbeat and a call-and-response vocal section that builds energy. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
 
-Tracks: theme (cold open and closing, 30 s); underscore (narration bed, low dynamics, 180 s); lesson_slow (chapters: step practice, 240 s, 56 bpm); lesson_full (chapters: dance it to the music, 240 s, 80 bpm)
+Tracks: theme (cold open and closing, 30 s); underscore (narration bed, low dynamics, 180 s); lesson_slow (chapters: step practice, 240 s); lesson_full (chapters: dance it to the music, 240 s)
 
 Listen before composing (never copy): Chan Chan — Buena Vista Social Club; Échale Salsita — Septeto Nacional; Son de la Loma — Trío Matamoros; Buena Vista Social Club — Buena Vista Social Club (1997); Grandes Éxitos — Trío Matamoros (2013)
 

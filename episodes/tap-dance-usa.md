@@ -90,11 +90,11 @@ NARRATION: Sources: 7 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master basic weight-shifting and single-sound foot strikes. · 13 min
+## Chapter 1 · First steps — the first steps of Tap dance · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master basic weight-shifting and single-sound foot strikes..
-NARRATION: Level: Beginner. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Tap dance.
+NARRATION: Level: beginner. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -118,7 +118,6 @@ NEEDS: tempo, meter
 NARRATION: Step 1: Heel drop
 NARRATION: Step 2: Toe drop
 NARRATION: Footwork from the sources: Precise strikes using heels and toes with metal taps, executing brushes, shuffles, flaps, and time steps.
-NARRATION: Drill: Heel drops on count
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -126,7 +125,6 @@ COUNTS: 5-6-7-8 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Ball change
-NARRATION: Drill: Toe drops with balanced posture
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 5-6-7-8 · repetitions: 3
@@ -135,7 +133,6 @@ COUNTS: 5-6-7-8 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Single brush forward drills
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -145,9 +142,7 @@ NARRATION: Teachers of this dance warn against: tensing up the ankles
 NARRATION: Teachers of this dance warn against: swinging the leg back too far
 NARRATION: Teachers of this dance warn against: shuffling and then stepping instead of doing a flap
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Seated rhythm tapping focusing on heel and toe drops using the floor or portable soundboards. · For children: Call-and-response rhythm matching games where children copy simple foot stomp patterns.
 MUSIC: silence
-OPTIONS: Seated or supported option: Seated rhythm tapping focusing on heel and toe drops using the floor or portable soundboards. · For children: Call-and-response rhythm matching games where children copy simple foot stomp patterns. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 5-6-7-8.
@@ -157,18 +152,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master basic weight-shifting and single-sound foot strikes..
+NARRATION: You can now: the first steps of Tap dance.
 NARRATION: Tap dance is performed in commercial theaters, film productions, competitive showcases, and annual celebrations such as National Tap Dance Day in the United States, celebrated on May 25 in honor of Bill Robinson's birthday.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Combine brushes and steps into standard two-sound combinations. · 13 min
+## Chapter 2 · Building the dance — the building the dance of Tap dance · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Combine brushes and steps into standard two-sound combinations..
-NARRATION: Level: Intermediate. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Tap dance.
+NARRATION: Level: intermediate. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -191,7 +186,6 @@ NEEDS: tempo, meter
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Heel drop
 NARRATION: Step 2: Toe drop
-NARRATION: Drill: Clean execution of shuffles
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -201,7 +195,6 @@ COUNTS: 5-6-7-8 · repetitions: 3
 NARRATION: Step 3: Ball change
 NARRATION: Shuffle: A brush forward followed by a brush backward using the same foot.
 NARRATION: Flap: A brush forward followed by a step onto the ball of the foot with a weight shift.
-NARRATION: Drill: Basic flap weight transfers
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -211,7 +204,6 @@ COUNTS: 5-6-7-8 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Shuffle ball change integration
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -221,9 +213,7 @@ NARRATION: Teachers of this dance warn against: tensing up the ankles
 NARRATION: Teachers of this dance warn against: swinging the leg back too far
 NARRATION: Teachers of this dance warn against: shuffling and then stepping instead of doing a flap
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Seated rhythm tapping focusing on heel and toe drops using the floor or portable soundboards. · For children: Call-and-response rhythm matching games where children copy simple foot stomp patterns.
 MUSIC: silence
-OPTIONS: Seated or supported option: Seated rhythm tapping focusing on heel and toe drops using the floor or portable soundboards. · For children: Call-and-response rhythm matching games where children copy simple foot stomp patterns. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 5-6-7-8.
@@ -233,18 +223,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Combine brushes and steps into standard two-sound combinations..
+NARRATION: You can now: the building the dance of Tap dance.
 NARRATION: Key historical and modern figures include Master Juba (William Henry Lane), Bill "Bojangles" Robinson, the Nicholas Brothers (Fayard and Harold), John "Bubbles" Sublett, Fred Astaire, Gene Kelly, Sammy Davis Jr., Gregory Hines, Savion Glover, Brenda Bufalino, Dianne Walker, and Michelle Dorrance.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Execute complex rhythm patterns and syncopated time steps. · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Tap dance · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Execute complex rhythm patterns and syncopated time steps..
-NARRATION: Level: Advanced. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Tap dance.
+NARRATION: Level: advanced. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -267,7 +257,6 @@ NEEDS: tempo, meter
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Toe drop
 NARRATION: Step 2: Ball change
-NARRATION: Drill: Single and double time steps
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -276,7 +265,6 @@ COUNTS: 5-6-7-8 · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Time Step: An umbrella term for an established combination of steps following a specific recurring jazz rhythm.
 NARRATION: Wing: A movement where the working foot brushes outward along the floor and strikes the tap on the return.
-NARRATION: Drill: Cramp roll sequences
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -286,7 +274,6 @@ COUNTS: 5-6-7-8 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: A cappella improvisation phrasing
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -296,9 +283,7 @@ NARRATION: Teachers of this dance warn against: tensing up the ankles
 NARRATION: Teachers of this dance warn against: swinging the leg back too far
 NARRATION: Teachers of this dance warn against: shuffling and then stepping instead of doing a flap
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Seated rhythm tapping focusing on heel and toe drops using the floor or portable soundboards. · For children: Call-and-response rhythm matching games where children copy simple foot stomp patterns.
 MUSIC: silence
-OPTIONS: Seated or supported option: Seated rhythm tapping focusing on heel and toe drops using the floor or portable soundboards. · For children: Call-and-response rhythm matching games where children copy simple foot stomp patterns. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 5-6-7-8.
@@ -308,7 +293,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Execute complex rhythm patterns and syncopated time steps..
+NARRATION: You can now: the dancing it fully of Tap dance.
 NARRATION: Tap dance descends from a direct lineage uniting Central African percussive dances like the djouba with European footwork traditions including the Irish jig, reel, and Welsh clog, which later co-evolved alongside jazz music and Lindy Hop.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

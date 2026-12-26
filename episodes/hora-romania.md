@@ -2,7 +2,7 @@
 
 *Status: draft · built 2026-12-26 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): a verified recording to listen to
+**Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)
@@ -46,12 +46,13 @@ MUSIC: diegetic (the video's own sound), underscore under narration
 NARRATION: Accompaniment is provided by live instrumental ensembles featuring the cymbalom, accordion, violin, viola, double bass, saxophone, trumpet, and pan pipes.
 NARRATION: Musicians frequently play continuous melodies that transition seamlessly over 10 to 15 minutes, allowing dancers to sustain their momentum throughout large public gatherings.
 NARRATION: Listen for the cymbalom, accordion, violin, viola.
-NARRATION: The pulse is 2/4 or 3/8 at about 125 beats a minute.
+NARRATION: The pulse is 2/4 or 3/8.
 NARRATION: Bright ensemble sound led by violin, pan pipes, or accordion playing lively melodies over rhythmic cymbalom and bass backing.
 ON SCREEN: Instrument names on screen as each is mentioned
 ON SCREEN: Verified recording — MISSING
 ON SCREEN: Waveform or rhythm-pattern graphic: Steady rhythmic pulses driving step-together-step patterns with accentuation on forward steps.
 MUSIC: the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original
+NEEDS: tempo
 
 ### 6. The costume and the setting (60 s) · `costume`
 NARRATION: The dance is performed in open village squares, community halls, urban boulevards, and wedding reception venues.
@@ -90,11 +91,11 @@ NARRATION: Sources: 6 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the core step sequence · 13 min
+## Chapter 1 · First steps — the first steps of Hora · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the core step sequence.
-NARRATION: Level: Beginner. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Hora.
+NARRATION: Level: beginner. Difficulty of the dance overall: beginner.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -110,14 +111,14 @@ NARRATION: Count: 1-2-3-4. The meter is 2/4 or 3/8.
 NARRATION: Rhythm pattern: Steady rhythmic pulses driving step-together-step patterns with accentuation on forward steps..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 87 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Step right foot forward diagonally to the left.
 NARRATION: Step 2: Step left foot forward to follow the right foot.
 NARRATION: Footwork from the sources: Sequence of three steps forward diagonally or sideways followed by one step back.
-NARRATION: Drill: Practice three steps forward diagonally left and one step back in place.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -126,7 +127,6 @@ COUNTS: 1-2-3-4 · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Step right foot forward once more.
 NARRATION: Step 4: Step left foot back to complete the sequence.
-NARRATION: Drill: Maintain rhythm while joining hands in a stationary group circle.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4 · repetitions: 3
@@ -135,7 +135,6 @@ COUNTS: 1-2-3-4 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Rotate the circle counterclockwise using steady light steps.
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -144,19 +143,17 @@ MUSIC: lesson_slow then lesson_full
 NARRATION: Avoid pulling back against adjacent dancers or breaking the continuous line.
 NARRATION: Teachers of this dance warn against: starting with left instead of right after closing with left
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform step motions seated by tapping right foot forward three times and left foot back once while holding hands in a seated circle. · For children: 'Follow the Leader Spiral' where children form a human chain that winds into a coil and unwinds without breaking hands.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform step motions seated by tapping right foot forward three times and left foot back once while holding hands in a seated circle. · For children: 'Follow the Leader Spiral' where children form a human chain that winds into a coil and unwinds without breaking hands. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 125 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the core step sequence.
+NARRATION: You can now: the first steps of Hora.
 NARRATION: The hora marks major life transitions and civic events, including weddings, christenings, name-days, national holidays, and New Year's celebrations.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
@@ -183,8 +180,9 @@ NARRATION: Count: 1-2-3-4. The meter is 2/4 or 3/8.
 NARRATION: Rhythm pattern: Steady rhythmic pulses driving step-together-step patterns with accentuation on forward steps..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 87 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Step right foot forward diagonally to the left.
@@ -215,15 +213,13 @@ MUSIC: lesson_slow then lesson_full
 NARRATION: Avoid pulling back against adjacent dancers or breaking the continuous line.
 NARRATION: Teachers of this dance warn against: starting with left instead of right after closing with left
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform step motions seated by tapping right foot forward three times and left foot back once while holding hands in a seated circle. · For children: 'Follow the Leader Spiral' where children form a human chain that winds into a coil and unwinds without breaking hands.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform step motions seated by tapping right foot forward three times and left foot back once while holding hands in a seated circle. · For children: 'Follow the Leader Spiral' where children form a human chain that winds into a coil and unwinds without breaking hands. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Large concentric circles or winding line moving clockwise or counterclockwise across the floor.
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 125 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
@@ -254,8 +250,9 @@ NARRATION: Count: 1-2-3-4. The meter is 2/4 or 3/8.
 NARRATION: Rhythm pattern: Steady rhythmic pulses driving step-together-step patterns with accentuation on forward steps..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 87 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Step right foot forward once more.
@@ -284,15 +281,13 @@ MUSIC: lesson_slow then lesson_full
 NARRATION: Avoid pulling back against adjacent dancers or breaking the continuous line.
 NARRATION: Teachers of this dance warn against: starting with left instead of right after closing with left
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform step motions seated by tapping right foot forward three times and left foot back once while holding hands in a seated circle. · For children: 'Follow the Leader Spiral' where children form a human chain that winds into a coil and unwinds without breaking hands.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform step motions seated by tapping right foot forward three times and left foot back once while holding hands in a seated circle. · For children: 'Follow the Leader Spiral' where children form a human chain that winds into a coil and unwinds without breaking hands. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Large concentric circles or winding line moving clockwise or counterclockwise across the floor.
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 125 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
@@ -305,9 +300,9 @@ MUSIC: theme (10 s)
 
 ## Music brief (original, copyright-free)
 
-Original instrumental composition in the musical world of Hora (Romania). Meter 2/4 or 3/8. Tempo about 125 bpm. Rhythm pattern: Steady rhythmic pulses driving step-together-step patterns with accentuation on forward steps.. Instruments: cymbalom, accordion, violin, viola, double bass, saxophone, trumpet, pan pipes. Vocal style: Communal singing along with instrumental accompaniment.. Form: Continuous strophic melodies repeating with increasing intensity and tempo.. Mood: joyful, communal, festive, energetic. It should sound like this: Bright ensemble sound led by violin, pan pipes, or accordion playing lively melodies over rhythmic cymbalom and bass backing. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
+Original instrumental composition in the musical world of Hora (Romania). Meter 2/4 or 3/8. Rhythm pattern: Steady rhythmic pulses driving step-together-step patterns with accentuation on forward steps.. Instruments: cymbalom, accordion, violin, viola, double bass, saxophone, trumpet, pan pipes. Vocal style: Communal singing along with instrumental accompaniment.. Form: Continuous strophic melodies repeating with increasing intensity and tempo.. Mood: joyful, communal, festive, energetic. It should sound like this: Bright ensemble sound led by violin, pan pipes, or accordion playing lively melodies over rhythmic cymbalom and bass backing. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
 
-Tracks: theme (cold open and closing, 30 s); underscore (narration bed, low dynamics, 180 s); lesson_slow (chapters: step practice, 240 s, 87 bpm); lesson_full (chapters: dance it to the music, 240 s, 125 bpm)
+Tracks: theme (cold open and closing, 30 s); underscore (narration bed, low dynamics, 180 s); lesson_slow (chapters: step practice, 240 s); lesson_full (chapters: dance it to the music, 240 s)
 
 Rules: Original composition only — no sampling, no melody of any existing recording, no lyrics from any song. Traditional public-domain tunes may be used only when the profile names them and a public-domain source is on file; otherwise compose new material in the idiom. Keep the proportions true: the meter, the tempo range and the instrument roles the sources describe. Label every generated track with the tool, the date and this brief, so provenance is always clear.
 

@@ -283,7 +283,7 @@
    "level_notes": "Beginners start with basic stepping and simple figures like the 'Foot Up' before moving to complex stick-clashing or sword-interlocking."
   },
   "music_profile": {
-   "tempo_bpm": "110",
+   "tempo_bpm": "not described in sources",
    "meter": "6/8 or 4/4",
    "rhythm_pattern": "Strongly accented downbeats to match the stepping and bell-ringing.",
    "instruments": [
@@ -368,33 +368,14 @@
     "A breakdown of the regional styles: the clogs of the North West vs. the sticks of the Cotswolds.",
     "The modern global community: Morris sides in the US, Finland, and Hong Kong."
    ],
-   "lesson_ladder": [
-    {
-     "level": "Beginner",
-     "goal": "Master the basic double step",
-     "drills": [
-      "Step-step-step-hop in place",
-      "Step-step-step-hop moving forward and back",
-      "Coordinating the hop with a bell-shake"
-     ]
-    },
-    {
-     "level": "Intermediate",
-     "goal": "Handkerchief and stick coordination",
-     "drills": [
-      "The 'up-and-down' handkerchief flick",
-      "Basic stick clashing with a partner on beat 4",
-      "Executing a 'Foot Up' figure in a set of four"
-     ]
-    }
-   ],
+   "lesson_ladder": [],
    "visual_motifs": [
     "Close-up of bells jingling on a moving shin",
     "Handkerchiefs snapping against a blue sky",
     "Wooden sticks splintering during a vigorous clash",
     "Clogs striking cobblestones in a processional"
    ],
-   "instructor_persona": "A seasoned 'Squire' of a Morris side, wearing a tattered top hat and baldrick, blending historical authority with a sense of fun.",
+   "instructor_persona": "",
    "music_cue": "A solo fiddle playing 'Country Gardens' that gradually builds into a full band with melodeon and drums."
   },
   "connections": [
@@ -411,27 +392,7 @@
   ],
   "tradition_status": "living",
   "adaptations": {
-   "seniors": {
-    "seated_version": "Perform arm movements and handkerchief flicks while seated; tap feet rhythmically to simulate stepping.",
-    "standing_version": "Reduce the height of the hop; use a chair for balance during figures.",
-    "tempo_and_range": "Slow the music tempo; limit the range of travel in figures.",
-    "counts": "Focus on a simple 1-2-3-4 march count.",
-    "avoid": [
-     "Capers",
-     "High jumps",
-     "Rapid pivoting"
-    ]
-   },
-   "children": {
-    "game_version": "A 'follow the leader' processional using brightly colored ribbons instead of sticks.",
-    "duration_minutes": "15",
-    "counts": "Simple 1-2-3-hop counts.",
-    "avoid": [
-     "Heavy clogs",
-     "Metal swords",
-     "Complex interlocking figures"
-    ]
-   },
+   "withheld": "not written: nothing in the sources teaches it",
    "derived": true
   },
   "confidence": 1.0,
@@ -628,5 +589,10 @@
  "unesco_ref": null,
  "unesco_related": null,
  "coords": null,
- "llm_calls": 58
+ "llm_calls": 58,
+ "tempo_check": {
+  "on": "2026-12-26",
+  "stands_in_the_sources": false,
+  "was": "110"
+ }
 }

@@ -2,7 +2,7 @@
 
 *Status: draft · built 2026-12-26 · judge 9.65 · 8/8 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): a verified recording to listen to; licensed images (3 needed); licensed reference footage; the origins & history section; the occasions & meaning section; the how-it-is-danced section; the music & instruments section; the costume & setting section; notable figures; lineage; two or more connections
+**Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; licensed images (3 needed); licensed reference footage; the origins & history section; the occasions & meaning section; the how-it-is-danced section; the music & instruments section; the costume & setting section; notable figures; lineage; two or more connections
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)
@@ -39,13 +39,13 @@ NEEDS: how_it_is_danced
 
 ### 5. Listen (70 s) · `music`
 NARRATION: Listen for the janggu, buk.
-NARRATION: The pulse is Flexible dynamic meter based on traditional jangdan patterns at about 100 beats a minute.
+NARRATION: The pulse is Flexible dynamic meter based on traditional jangdan patterns.
 NARRATION: Clear vocal solos alternating with a full women's chorus chanting 'ganggangsullae', underlaid by the deep resonant strike of the buk barrel drum and dynamic rhythmic patterns played on the hourglass-shaped janggu drum.
 ON SCREEN: Instrument names on screen as each is mentioned
 ON SCREEN: Verified recording — MISSING
 ON SCREEN: Waveform or rhythm-pattern graphic: Jangdan progression: jinyangjo (slow), jungmori/jungjungmori (moderate), jajinmori (fast)
 MUSIC: the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original
-NEEDS: music_and_instruments
+NEEDS: music_and_instruments, tempo
 
 ### 6. The costume and the setting (60 s) · `costume`
 ON SCREEN: Image gallery: 2 licensed images with attribution
@@ -79,11 +79,11 @@ NARRATION: Sources: 6 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the correct hand joining technique and heel-first walking step in a moving circle. · 13 min
+## Chapter 1 · First steps — the first steps of Ganggangsullae · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the correct hand joining technique and heel-first walking step in a moving circle..
-NARRATION: Level: Step 1: The Circle Hand Grip and Heel Step. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Ganggangsullae.
+NARRATION: Level: beginner. Difficulty of the dance overall: beginner.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -99,14 +99,14 @@ NARRATION: Count: count the Flexible dynamic meter based on traditional jangdan 
 NARRATION: Rhythm pattern: Jangdan progression: jinyangjo (slow), jungmori/jungjungmori (moderate), jajinmori (fast).
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 70 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Form a circular chain holding hands with right hand palm down, left hand palm up.
 NARRATION: Step 2: Walk counterclockwise (wonmu) starting with the heel landing first on each step.
 NARRATION: Footwork from the sources: Heel-first contact during slow walking phases; knee-lifting steps with narrow leg stance during fast running phases
-NARRATION: Drill: Practice linking hands: right hand palm down, left hand palm up.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -115,7 +115,6 @@ COUNTS: count the Flexible dynamic meter based on traditional jangdan patterns b
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Accelerate step into a light run raising knees high while keeping legs close together.
 NARRATION: Step 4: Perform line-break game movements such as passing through paired arm gates.
-NARRATION: Drill: Walk in place emphasizing heel-to-toe foot rolling.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: count the Flexible dynamic meter based on traditional jangdan patterns bar out loud, then in pairs of bars · repetitions: 3
@@ -124,7 +123,6 @@ COUNTS: count the Flexible dynamic meter based on traditional jangdan patterns b
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Circle walk in unison while chanting the response 'ganggangsullae'.
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -132,29 +130,27 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid stepping flat-footed or on toes during slow walks; avoid widening leg stance during fast running.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform call-and-response vocal refrains while seated in a circle, holding hands and swaying side to side to the jangdan rhythm. · For children: Play the 'gatekeeper play' and 'catching the mouse' interlude games as circle tag and tunnel games.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform call-and-response vocal refrains while seated in a circle, holding hands and swaying side to side to the jangdan rhythm. · For children: Play the 'gatekeeper play' and 'catching the mouse' interlude games as circle tag and tunnel games. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: count the Flexible dynamic meter based on traditional jangdan patterns bar out loud, then in pairs of bars.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 100 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the correct hand joining technique and heel-first walking step in a moving circle..
+NARRATION: You can now: the first steps of Ganggangsullae.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Transition smoothly across the three core tempos (jinyangjo, jungmori, jajinmori). · 13 min
+## Chapter 2 · Building the dance — the building the dance of Ganggangsullae · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Transition smoothly across the three core tempos (jinyangjo, jungmori, jajinmori)..
-NARRATION: Level: Step 2: Rhythmic Acceleration. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Ganggangsullae.
+NARRATION: Level: intermediate. Difficulty of the dance overall: beginner.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -170,13 +166,13 @@ NARRATION: Count: count the Flexible dynamic meter based on traditional jangdan 
 NARRATION: Rhythm pattern: Jangdan progression: jinyangjo (slow), jungmori/jungjungmori (moderate), jajinmori (fast).
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 70 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Form a circular chain holding hands with right hand palm down, left hand palm up.
 NARRATION: Step 2: Walk counterclockwise (wonmu) starting with the heel landing first on each step.
-NARRATION: Drill: Slow walking rotation during jinyangjo phase.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -187,7 +183,6 @@ NARRATION: Step 3: Accelerate step into a light run raising knees high while kee
 NARRATION: Step 4: Perform line-break game movements such as passing through paired arm gates.
 NARRATION: Wonmu: Primary circular group rotation holding hands counterclockwise.
 NARRATION: Giwa balbgi: Stomping roof tiles vignette where one dancer walks across the waist-level backs of bent dancers supported by two guides.
-NARRATION: Drill: Increase tempo to moderate step matching jungmori drum beat.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -197,7 +192,6 @@ COUNTS: count the Flexible dynamic meter based on traditional jangdan patterns b
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Transition to high-knee fast run with close leg stance during jajinmori.
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -205,29 +199,27 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid stepping flat-footed or on toes during slow walks; avoid widening leg stance during fast running.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform call-and-response vocal refrains while seated in a circle, holding hands and swaying side to side to the jangdan rhythm. · For children: Play the 'gatekeeper play' and 'catching the mouse' interlude games as circle tag and tunnel games.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform call-and-response vocal refrains while seated in a circle, holding hands and swaying side to side to the jangdan rhythm. · For children: Play the 'gatekeeper play' and 'catching the mouse' interlude games as circle tag and tunnel games. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: count the Flexible dynamic meter based on traditional jangdan patterns bar out loud, then in pairs of bars.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Large primary circle (wonmu) moving counterclockwise or clockwise, transitioning to spiral shapes, small sub-circles, parallel lines, and back to a full circle
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 100 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Transition smoothly across the three core tempos (jinyangjo, jungmori, jajinmori)..
+NARRATION: You can now: the building the dance of Ganggangsullae.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Execute traditional group game shapes like gatekeeper play. · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Ganggangsullae · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Execute traditional group game shapes like gatekeeper play..
-NARRATION: Level: Step 3: Interlude Vignette Formations. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Ganggangsullae.
+NARRATION: Level: advanced. Difficulty of the dance overall: beginner.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -243,13 +235,13 @@ NARRATION: Count: count the Flexible dynamic meter based on traditional jangdan 
 NARRATION: Rhythm pattern: Jangdan progression: jinyangjo (slow), jungmori/jungjungmori (moderate), jajinmori (fast).
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 70 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Accelerate step into a light run raising knees high while keeping legs close together.
 NARRATION: Step 2: Perform line-break game movements such as passing through paired arm gates.
-NARRATION: Drill: Form two-person raised arm gates (deongdeokgungsi).
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -257,7 +249,6 @@ COUNTS: count the Flexible dynamic meter based on traditional jangdan patterns b
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Deongdeokgungsi: Gatekeeper play where two dancers form an arched hand gate for a moving line to pass through.
-NARRATION: Drill: Dancers pass through in single file, sequentially reconstructing the gate line.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -267,7 +258,6 @@ COUNTS: count the Flexible dynamic meter based on traditional jangdan patterns b
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Re-form outer circle smoothly into full wonmu rotation.
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -275,19 +265,17 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid stepping flat-footed or on toes during slow walks; avoid widening leg stance during fast running.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform call-and-response vocal refrains while seated in a circle, holding hands and swaying side to side to the jangdan rhythm. · For children: Play the 'gatekeeper play' and 'catching the mouse' interlude games as circle tag and tunnel games.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform call-and-response vocal refrains while seated in a circle, holding hands and swaying side to side to the jangdan rhythm. · For children: Play the 'gatekeeper play' and 'catching the mouse' interlude games as circle tag and tunnel games. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: count the Flexible dynamic meter based on traditional jangdan patterns bar out loud, then in pairs of bars.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Large primary circle (wonmu) moving counterclockwise or clockwise, transitioning to spiral shapes, small sub-circles, parallel lines, and back to a full circle
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 100 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Execute traditional group game shapes like gatekeeper play..
+NARRATION: You can now: the dancing it fully of Ganggangsullae.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
@@ -295,9 +283,9 @@ MUSIC: theme (10 s)
 
 ## Music brief (original, copyright-free)
 
-Original instrumental composition in the musical world of Ganggangsullae (South Korea). Meter Flexible dynamic meter based on traditional jangdan patterns. Tempo about 100 bpm. Rhythm pattern: Jangdan progression: jinyangjo (slow), jungmori/jungjungmori (moderate), jajinmori (fast). Instruments: janggu, buk. Vocal style: Call-and-response (maegineun-sori lead voice answered by banneun-sori chorus). Form: Continuous accelerating strophic refrain cycles with solo vocal improvisation and collective response. Mood: festive, communal, expressive, accelerating, joyous. It should sound like this: Clear vocal solos alternating with a full women's chorus chanting 'ganggangsullae', underlaid by the deep resonant strike of the buk barrel drum and dynamic rhythmic patterns played on the hourglass-shaped janggu drum. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
+Original instrumental composition in the musical world of Ganggangsullae (South Korea). Meter Flexible dynamic meter based on traditional jangdan patterns. Rhythm pattern: Jangdan progression: jinyangjo (slow), jungmori/jungjungmori (moderate), jajinmori (fast). Instruments: janggu, buk. Vocal style: Call-and-response (maegineun-sori lead voice answered by banneun-sori chorus). Form: Continuous accelerating strophic refrain cycles with solo vocal improvisation and collective response. Mood: festive, communal, expressive, accelerating, joyous. It should sound like this: Clear vocal solos alternating with a full women's chorus chanting 'ganggangsullae', underlaid by the deep resonant strike of the buk barrel drum and dynamic rhythmic patterns played on the hourglass-shaped janggu drum. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
 
-Tracks: theme (cold open and closing, 30 s); underscore (narration bed, low dynamics, 180 s); lesson_slow (chapters: step practice, 240 s, 70 bpm); lesson_full (chapters: dance it to the music, 240 s, 100 bpm)
+Tracks: theme (cold open and closing, 30 s); underscore (narration bed, low dynamics, 180 s); lesson_slow (chapters: step practice, 240 s); lesson_full (chapters: dance it to the music, 240 s)
 
 Rules: Original composition only — no sampling, no melody of any existing recording, no lyrics from any song. Traditional public-domain tunes may be used only when the profile names them and a public-domain source is on file; otherwise compose new material in the idiom. Keep the proportions true: the meter, the tempo range and the instrument roles the sources describe. Label every generated track with the tool, the date and this brief, so provenance is always clear.
 

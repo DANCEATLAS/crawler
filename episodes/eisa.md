@@ -2,7 +2,7 @@
 
 *Status: withheld-chapters · built 2026-12-26 · judge 9.5 · 6/7 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): a verified recording to listen to; the hero video's vision check
+**Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; the hero video's vision check
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** none: the teaching of this dance is withheld
@@ -47,12 +47,13 @@ MUSIC: diegetic (the video's own sound), underscore under narration
 NARRATION: The primary accompaniment is the sanshin (a three-stringed lute) and three types of drums: the large ōdaiko barrel drum, the medium shimedaiko, and the small hand-held paarankuu.
 NARRATION: Performers also use yotsutake (bamboo castanets) and small hand gongs.
 NARRATION: Listen for the Sanshin, Ōdaiko, Shimedaiko, Paarankuu.
-NARRATION: The pulse is 4/4 at about 110 beats a minute.
+NARRATION: The pulse is 4/4.
 NARRATION: A driving percussive core of multiple drum sizes layered with the bright, percussive pluck of the sanshin and collective vocal chanting.
 ON SCREEN: Instrument names on screen as each is mentioned
 ON SCREEN: Listen later: Mirukumunari — Hidekatsu
 ON SCREEN: Waveform or rhythm-pattern graphic: Strong downbeats punctuated by rapid drum rolls and syncopated sanshin melodies
 MUSIC: the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original
+NEEDS: tempo
 
 ### 6. The costume and the setting (60 s) · `costume`
 NARRATION: Performers wear brightly colored vests, leggings, and a characteristic knotted turban.
@@ -92,9 +93,9 @@ MUSIC: theme (20 s)
 
 ## Music brief (original, copyright-free)
 
-Original instrumental composition in the musical world of Eisa (Japan). Meter 4/4. Tempo about 110 bpm. Rhythm pattern: Strong downbeats punctuated by rapid drum rolls and syncopated sanshin melodies. Instruments: Sanshin, Ōdaiko, Shimedaiko, Paarankuu, Yotsutake, Hand gongs. Vocal style: Chanted nembutsu or folk singing with rhythmic exclamations (kakegoe). Form: Strophic songs often beginning with traditional chants and transitioning into faster folk or pop melodies. Mood: percussive, energetic, ancestral, celebratory. It should sound like this: A driving percussive core of multiple drum sizes layered with the bright, percussive pluck of the sanshin and collective vocal chanting. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
+Original instrumental composition in the musical world of Eisa (Japan). Meter 4/4. Rhythm pattern: Strong downbeats punctuated by rapid drum rolls and syncopated sanshin melodies. Instruments: Sanshin, Ōdaiko, Shimedaiko, Paarankuu, Yotsutake, Hand gongs. Vocal style: Chanted nembutsu or folk singing with rhythmic exclamations (kakegoe). Form: Strophic songs often beginning with traditional chants and transitioning into faster folk or pop melodies. Mood: percussive, energetic, ancestral, celebratory. It should sound like this: A driving percussive core of multiple drum sizes layered with the bright, percussive pluck of the sanshin and collective vocal chanting. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
 
-Tracks: theme (cold open and closing, 30 s); underscore (narration bed, low dynamics, 180 s); lesson_slow (chapters: step practice, 240 s, 77 bpm); lesson_full (chapters: dance it to the music, 240 s, 110 bpm)
+Tracks: theme (cold open and closing, 30 s); underscore (narration bed, low dynamics, 180 s); lesson_slow (chapters: step practice, 240 s); lesson_full (chapters: dance it to the music, 240 s)
 
 Listen before composing (never copy): Mirukumunari — Hidekatsu
 

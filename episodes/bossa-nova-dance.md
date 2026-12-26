@@ -88,11 +88,11 @@ NARRATION: Sources: 6 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the soft-knee lateral weight transfer and subtle hip movement · 13 min
+## Chapter 1 · First steps — the first steps of Bossa Nova (dance) · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the soft-knee lateral weight transfer and subtle hip movement.
-NARRATION: Level: Level 1: The Sway. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Bossa Nova (dance).
+NARRATION: Level: beginner. Difficulty of the dance overall: beginner.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -116,7 +116,6 @@ NEEDS: tempo
 NARRATION: Step 1: Step forward on soft knee
 NARRATION: Step 2: Tap opposite foot
 NARRATION: Footwork from the sources: Smooth 8-beat progression: forward step, tap, back step, step together (or weight replace), repeating on opposite foot; box step variations.
-NARRATION: Drill: Side-to-side gentle weight transfers on softened knees
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -125,7 +124,6 @@ COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Step back onto supporting leg
 NARRATION: Step 4: Step together (or replace weight)
-NARRATION: Drill: Synchronizing waist-level arm drift with hip sways
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
@@ -134,7 +132,6 @@ COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Adding light finger clicks on the offbeat
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -142,9 +139,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid stiff, locked knees or forceful swinging movements, which destroy the calm, gentle side-to-side sway.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the 8-beat pattern with seated foot taps and heel touches while practicing lateral torso sways and waist-level hand waves. · For children: A rhythm game of 'Mirror the Sway' where dancers freeze their finger snaps when the guitar stops strumming.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the 8-beat pattern with seated foot taps and heel touches while practicing lateral torso sways and waist-level hand waves. · For children: A rhythm game of 'Mirror the Sway' where dancers freeze their finger snaps when the guitar stops strumming. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).
@@ -154,18 +149,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the soft-knee lateral weight transfer and subtle hip movement.
+NARRATION: You can now: the first steps of Bossa Nova (dance).
 NARRATION: Conceived as a 1960s commercial ballroom and social fad dance, it provided a casual, low-impact way for social dancers to move to popular bossa nova records and nightclub sets.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Execute the forward-tap-back-together footwork cleanly · 13 min
+## Chapter 2 · Building the dance — the building the dance of Bossa Nova (dance) · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Execute the forward-tap-back-together footwork cleanly.
-NARRATION: Level: Level 2: The 8-Beat Basic. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Bossa Nova (dance).
+NARRATION: Level: intermediate. Difficulty of the dance overall: beginner.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -188,7 +183,6 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Repeat sequence starting on the opposite foot
 NARRATION: Step 2: Incorporate rumba box step or slow samba walk styling
-NARRATION: Drill: Forward step followed by a gentle foot tap in place
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -197,7 +191,6 @@ COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Bossa 8-Beat Basic: Step forward, tap, step back, step together, repeating on alternating feet.
 NARRATION: Waistline Wave and Snap: Resting one arm across the stomach while waving the other arm laterally at waist level with a finger click.
-NARRATION: Drill: Retreating back step and closing feet together
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -207,7 +200,6 @@ COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Repeating the full 8-count sequence beginning on the opposite foot
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -215,9 +207,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid stiff, locked knees or forceful swinging movements, which destroy the calm, gentle side-to-side sway.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the 8-beat pattern with seated foot taps and heel touches while practicing lateral torso sways and waist-level hand waves. · For children: A rhythm game of 'Mirror the Sway' where dancers freeze their finger snaps when the guitar stops strumming.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the 8-beat pattern with seated foot taps and heel touches while practicing lateral torso sways and waist-level hand waves. · For children: A rhythm game of 'Mirror the Sway' where dancers freeze their finger snaps when the guitar stops strumming. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).
@@ -227,18 +217,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Execute the forward-tap-back-together footwork cleanly.
+NARRATION: You can now: the building the dance of Bossa Nova (dance).
 NARRATION: Joe Lanza is cited as the creator of the ballroom fad dance style.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Integrate rumba box and two-step figures into bossa styling · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Bossa Nova (dance) · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Integrate rumba box and two-step figures into bossa styling.
-NARRATION: Level: Level 3: Ballroom Adaptations. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Bossa Nova (dance).
+NARRATION: Level: advanced. Difficulty of the dance overall: beginner.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -261,7 +251,6 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Repeat sequence starting on the opposite foot
 NARRATION: Step 2: Incorporate rumba box step or slow samba walk styling
-NARRATION: Drill: Executing a rumba box with relaxed knees and bossa sways
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -269,7 +258,6 @@ COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Bossa Box Step: A classic ballroom rumba box adapted to relaxed knees and syncopated sideways sway.
-NARRATION: Drill: Practicing the solo arm-on-belly gesture while walking
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -279,7 +267,6 @@ COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Partner dancing in open and closed frame with smooth weight replacements
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -287,9 +274,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid stiff, locked knees or forceful swinging movements, which destroy the calm, gentle side-to-side sway.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the 8-beat pattern with seated foot taps and heel touches while practicing lateral torso sways and waist-level hand waves. · For children: A rhythm game of 'Mirror the Sway' where dancers freeze their finger snaps when the guitar stops strumming.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the 8-beat pattern with seated foot taps and heel touches while practicing lateral torso sways and waist-level hand waves. · For children: A rhythm game of 'Mirror the Sway' where dancers freeze their finger snaps when the guitar stops strumming. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).
@@ -299,7 +284,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Integrate rumba box and two-step figures into bossa styling.
+NARRATION: You can now: the dancing it fully of Bossa Nova (dance).
 NARRATION: The dance derives its kinetic elements from American rumba box steps, slow samba walks, and nightclub two-step movements, overlaid onto the syncopated rhythmic structure of Brazilian bossa nova music.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

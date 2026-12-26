@@ -93,11 +93,11 @@ NARRATION: Sources: 2 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the side foot taps in rhythm. · 13 min
+## Chapter 1 · First steps — the first steps of Bunny hop (dance) · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the side foot taps in rhythm..
-NARRATION: Level: Step 1: Tap Sequence. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Bunny hop (dance).
+NARRATION: Level: beginner. Difficulty of the dance overall: beginner.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -121,7 +121,6 @@ NEEDS: tempo
 NARRATION: Step 1: Tap the right foot on the floor twice.
 NARRATION: Step 2: Tap the left foot on the floor twice.
 NARRATION: Footwork from the sources: Two right foot taps, two left foot taps, single hop forward, single hop backward, three hops forward.
-NARRATION: Drill: Practice two right foot taps on count.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -130,7 +129,6 @@ COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Hop forward with both feet together once.
 NARRATION: Step 4: Hop backward with both feet together once.
-NARRATION: Drill: Practice two left foot taps on count.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
@@ -139,7 +137,6 @@ COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Combine right and left tap sequences seamlessly.
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -147,9 +144,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Breaking line contact or hopping out of synchronization with the lead dancer.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform double right foot taps and double left foot taps while seated, followed by forward and backward arm presses or gentle heel lifts. · For children: Follow-the-leader bunny game where children hold hands or shoulders in a line while mimicking rabbit ears.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform double right foot taps and double left foot taps while seated, followed by forward and backward arm presses or gentle heel lifts. · For children: Follow-the-leader bunny game where children hold hands or shoulders in a line while mimicking rabbit ears. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).
@@ -159,18 +154,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the side foot taps in rhythm..
+NARRATION: You can now: the first steps of Bunny hop (dance).
 NARRATION: The bunny hop serves as a recreational novelty group dance intended for social entertainment, party celebrations, and mass participation events.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Execute the directional jumps safely. · 13 min
+## Chapter 2 · Building the dance — the building the dance of Bunny hop (dance) · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Execute the directional jumps safely..
-NARRATION: Level: Step 2: Hop Sequence. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Bunny hop (dance).
+NARRATION: Level: intermediate. Difficulty of the dance overall: beginner.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -192,7 +187,6 @@ NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Hop forward with both feet together three times.
-NARRATION: Drill: Single two-footed hop forward and single hop backward.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -201,7 +195,6 @@ COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Double right tap: Tapping the right foot twice to the side or floor.
 NARRATION: Double left tap: Tapping the left foot twice to the side or floor.
-NARRATION: Drill: Three consecutive small forward hops.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -211,7 +204,6 @@ COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Combine single forward, single backward, and triple forward hops.
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -219,9 +211,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Breaking line contact or hopping out of synchronization with the lead dancer.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform double right foot taps and double left foot taps while seated, followed by forward and backward arm presses or gentle heel lifts. · For children: Follow-the-leader bunny game where children hold hands or shoulders in a line while mimicking rabbit ears.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform double right foot taps and double left foot taps while seated, followed by forward and backward arm presses or gentle heel lifts. · For children: Follow-the-leader bunny game where children hold hands or shoulders in a line while mimicking rabbit ears. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).
@@ -231,18 +221,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Execute the directional jumps safely..
+NARRATION: You can now: the building the dance of Bunny hop (dance).
 NARRATION: Ray Anthony co-wrote and recorded the defining 1952 single that established the dance nationwide.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Dance the complete routine in a moving line formation. · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Bunny hop (dance) · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Dance the complete routine in a moving line formation..
-NARRATION: Level: Step 3: Full Conga Line. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Bunny hop (dance).
+NARRATION: Level: advanced. Difficulty of the dance overall: beginner.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -265,7 +255,6 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Hop backward with both feet together once.
 NARRATION: Step 2: Hop forward with both feet together three times.
-NARRATION: Drill: Align in a single file holding hips of the lead dancer.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -273,7 +262,6 @@ COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Triple forward hop: Three consecutive two-footed hops moving forward in line.
-NARRATION: Drill: Execute the full sequence to Ray Anthony's recording.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -283,7 +271,6 @@ COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Navigate spatial directional changes led by the front line dancer.
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -291,9 +278,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Breaking line contact or hopping out of synchronization with the lead dancer.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform double right foot taps and double left foot taps while seated, followed by forward and backward arm presses or gentle heel lifts. · For children: Follow-the-leader bunny game where children hold hands or shoulders in a line while mimicking rabbit ears.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform double right foot taps and double left foot taps while seated, followed by forward and backward arm presses or gentle heel lifts. · For children: Follow-the-leader bunny game where children hold hands or shoulders in a line while mimicking rabbit ears. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).
@@ -303,7 +288,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Dance the complete routine in a moving line formation..
+NARRATION: You can now: the dancing it fully of Bunny hop (dance).
 NARRATION: The bunny hop is structured as a variation on the conga line form.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

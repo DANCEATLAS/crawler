@@ -2,7 +2,7 @@
 
 *Status: draft · built 2026-12-26 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): a verified recording to listen to; a hero video; licensed images (3 needed); licensed reference footage; two or more connections
+**Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; a hero video; licensed images (3 needed); licensed reference footage; two or more connections
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)
@@ -46,12 +46,13 @@ MUSIC: diegetic (the video's own sound), underscore under narration
 NARRATION: The set is danced to two primary musical forms: reels and jigs.
 NARRATION: Figures 1, 2, 3, and 5 are reels, while Figure 4 is a jig.
 NARRATION: Listen for the Fiddle, Button Accordion, Concertina, Uilleann Pipes.
-NARRATION: The pulse is 4/4 and 6/8 at about 115 beats a minute.
+NARRATION: The pulse is 4/4 and 6/8.
 NARRATION: The music consists of driving Irish reels and jigs. The reels provide a steady 4/4 pulse for four of the five figures, while the fourth figure shifts to a 6/8 jig rhythm. The sound is characterized by the melodic interplay of traditional Irish instruments over a consistent tempo suitable for set dancing.
 ON SCREEN: Instrument names on screen as each is mentioned
 ON SCREEN: Listen later: The Magic of Irish Set Dancing Volume 2 — Connie Ryan (Instructional)
 ON SCREEN: Waveform or rhythm-pattern graphic: 1-2-123 for reels; rising jig step for jigs
 MUSIC: the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original
+NEEDS: tempo
 
 ### 6. The costume and the setting (60 s) · `costume`
 NARRATION: In modern practice, the dance is performed in casual or semi-formal attire suitable for social dancing.
@@ -92,11 +93,11 @@ NARRATION: Sources: 2 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the 1-2-123 step · 13 min
+## Chapter 1 · First steps — the first steps of South Galway Set · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the 1-2-123 step.
-NARRATION: Level: Basics. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 1 — First steps. Today: the first steps of South Galway Set.
+NARRATION: Level: beginner. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -112,14 +113,14 @@ NARRATION: Count: 1-2-3-4 then 5-6-7-8 (eight counts, two bars). The meter is 4/
 NARRATION: Rhythm pattern: 1-2-123 for reels; rising jig step for jigs.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 80 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Advance: Forward 1-2-123
 NARRATION: Step 2: Retire: Back 1-2-123
 NARRATION: Footwork from the sources: Danced quite flat with some lift; little or no battering. Advance and retire: 1-2-123.
-NARRATION: Drill: Walking the square formation
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -128,7 +129,6 @@ COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Up jig step (Figure 4)
 NARRATION: Step 4: Flat reel step with lift
-NARRATION: Drill: Advance and retire on the spot
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
@@ -137,7 +137,6 @@ COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Coordinating the 1-2-123 with a partner
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -145,30 +144,28 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid heavy battering; do not over-exaggerate the lift compared to the Clare style.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the 1-2-123 rhythm with feet while seated, mimicking the advance and retire with arm movements. · For children: A 'follow the leader' game where children mimic the 'Tops' and 'Sides' movements.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the 1-2-123 rhythm with feet while seated, mimicking the advance and retire with arm movements. · For children: A 'follow the leader' game where children mimic the 'Tops' and 'Sides' movements. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 115 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the 1-2-123 step.
+NARRATION: You can now: the first steps of South Galway Set.
 NARRATION: As a social set dance, it is performed at céilís, set dancing workshops, and traditional music festivals.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Differentiate Reel and Jig steps · 13 min
+## Chapter 2 · Building the dance — the building the dance of South Galway Set · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Differentiate Reel and Jig steps.
-NARRATION: Level: Rhythm. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of South Galway Set.
+NARRATION: Level: intermediate. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -184,13 +181,13 @@ NARRATION: Count: 1-2-3-4 then 5-6-7-8 (eight counts, two bars). The meter is 4/
 NARRATION: Rhythm pattern: 1-2-123 for reels; rising jig step for jigs.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 80 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Advance: Forward 1-2-123
 NARRATION: Step 2: Retire: Back 1-2-123
-NARRATION: Drill: Reel step timing (4/4)
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -201,7 +198,6 @@ NARRATION: Step 3: Up jig step (Figure 4)
 NARRATION: Step 4: Flat reel step with lift
 NARRATION: Up jig step: A rising step used specifically in the jig figure (Figure 4).
 NARRATION: Advance and Retire: Moving forward and back using the 1-2-123 step pattern.
-NARRATION: Drill: The 'up' jig step lift (6/8)
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -211,7 +207,6 @@ COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Switching between flat steps and rising steps
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -219,19 +214,17 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid heavy battering; do not over-exaggerate the lift compared to the Clare style.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the 1-2-123 rhythm with feet while seated, mimicking the advance and retire with arm movements. · For children: A 'follow the leader' game where children mimic the 'Tops' and 'Sides' movements.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the 1-2-123 rhythm with feet while seated, mimicking the advance and retire with arm movements. · For children: A 'follow the leader' game where children mimic the 'Tops' and 'Sides' movements. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).
 NARRATION: Full tempo, the whole sequence, twice. Formation: Square set; 1st Tops back to band, 2nd Tops opposite, 1st Sides to the left of 1st Tops.
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 115 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Differentiate Reel and Jig steps.
+NARRATION: You can now: the building the dance of South Galway Set.
 NARRATION: Connie Ryan is a central figure in the preservation of this set, having included it in his instructional video series.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
@@ -258,8 +251,9 @@ NARRATION: Count: 1-2-3-4 then 5-6-7-8 (eight counts, two bars). The meter is 4/
 NARRATION: Rhythm pattern: 1-2-123 for reels; rising jig step for jigs.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 80 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Up jig step (Figure 4)
@@ -288,15 +282,13 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid heavy battering; do not over-exaggerate the lift compared to the Clare style.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the 1-2-123 rhythm with feet while seated, mimicking the advance and retire with arm movements. · For children: A 'follow the leader' game where children mimic the 'Tops' and 'Sides' movements.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the 1-2-123 rhythm with feet while seated, mimicking the advance and retire with arm movements. · For children: A 'follow the leader' game where children mimic the 'Tops' and 'Sides' movements. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).
 NARRATION: Full tempo, the whole sequence, twice. Formation: Square set; 1st Tops back to band, 2nd Tops opposite, 1st Sides to the left of 1st Tops.
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 115 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
@@ -309,9 +301,9 @@ MUSIC: theme (10 s)
 
 ## Music brief (original, copyright-free)
 
-Original instrumental composition in the musical world of South Galway Set (Ireland). Meter 4/4 and 6/8. Tempo about 115 bpm. Rhythm pattern: 1-2-123 for reels; rising jig step for jigs. Instruments: Fiddle, Button Accordion, Concertina, Uilleann Pipes. Form: AABB or multi-part reels and jigs. Mood: lively, social, rhythmic, steady. It should sound like this: The music consists of driving Irish reels and jigs. The reels provide a steady 4/4 pulse for four of the five figures, while the fourth figure shifts to a 6/8 jig rhythm. The sound is characterized by the melodic interplay of traditional Irish instruments over a consistent tempo suitable for set dancing. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
+Original instrumental composition in the musical world of South Galway Set (Ireland). Meter 4/4 and 6/8. Rhythm pattern: 1-2-123 for reels; rising jig step for jigs. Instruments: Fiddle, Button Accordion, Concertina, Uilleann Pipes. Form: AABB or multi-part reels and jigs. Mood: lively, social, rhythmic, steady. It should sound like this: The music consists of driving Irish reels and jigs. The reels provide a steady 4/4 pulse for four of the five figures, while the fourth figure shifts to a 6/8 jig rhythm. The sound is characterized by the melodic interplay of traditional Irish instruments over a consistent tempo suitable for set dancing. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
 
-Tracks: theme (cold open and closing, 30 s); underscore (narration bed, low dynamics, 180 s); lesson_slow (chapters: step practice, 240 s, 80 bpm); lesson_full (chapters: dance it to the music, 240 s, 115 bpm)
+Tracks: theme (cold open and closing, 30 s); underscore (narration bed, low dynamics, 180 s); lesson_slow (chapters: step practice, 240 s); lesson_full (chapters: dance it to the music, 240 s)
 
 Listen before composing (never copy): The Magic of Irish Set Dancing Volume 2 — Connie Ryan (Instructional)
 

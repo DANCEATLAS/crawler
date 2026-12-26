@@ -2,7 +2,7 @@
  "slug": "frevo",
  "name": "Frevo",
  "pack_version": "e2",
- "built_at": "2026-12-26T03:48:17Z",
+ "built_at": "2026-12-26T07:57:19Z",
  "researched_at": "2026-12-08T22:18:08Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -123,7 +123,7 @@
     "narration": [
      "Instrumentation varies by style: 'Frevo-de-rua' uses brass (trumpets, trombones, saxophones) and marching percussion (snare, surdo); 'Frevo-de-bloco' features strings (guitars, banjos); 'Frevo-de-trio' uses electric guitars and bass.",
      "Listen for the Trumpet, Trombone, Saxophone, Tuba.",
-     "The pulse is 2/4 at about 150 beats a minute.",
+     "The pulse is 2/4.",
      "A high-energy brass-led sound characterized by rapid-fire staccato notes, loud fanfares, and a driving marching percussion that creates a 'boiling' atmosphere."
     ],
     "on_screen": [
@@ -131,7 +131,10 @@
      "Listen later: Vassourinhas — Matias da Rocha; Evocação nº 1 — Bloco Batutas de São José",
      "Waveform or rhythm-pattern graphic: Highly syncopated, binary marching rhythm with rapid brass flourishes"
     ],
-    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original"
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "tempo"
+    ]
    },
    {
     "code": "costume",
@@ -217,16 +220,16 @@
   {
    "chapter": 1,
    "title": "First steps",
-   "goal": "Master the basic bounce and umbrella balance",
-   "level": "Beginner",
+   "goal": "the first steps of Frevo",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 1 — First steps. Today: Master the basic bounce and umbrella balance.",
-      "Level: Beginner. Difficulty of the dance overall: advanced."
+      "Chapter 1 — First steps. Today: the first steps of Frevo.",
+      "Level: beginner. Difficulty of the dance overall: advanced."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -258,9 +261,12 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 105 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
@@ -269,8 +275,7 @@
      "narration": [
       "Step 1: Hold a small umbrella in one hand for balance",
       "Step 2: Execute rapid, syncopated leg movements in a semi-squatting position",
-      "Footwork from the sources: Fast, coordinated leg movements including kicks, flexions, and rapid weight shifts",
-      "Drill: Marching in place to a 2/4 beat"
+      "Footwork from the sources: Fast, coordinated leg movements including kicks, flexions, and rapid weight shifts"
      ],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); three repetitions",
@@ -286,8 +291,7 @@
      "duration_s": 150,
      "narration": [
       "Step 3: Perform deep knee flexions (crouching) while maintaining the rhythm",
-      "Step 4: Incorporate high jumps or acrobatic leaps",
-      "Drill: Holding the umbrella while shifting weight"
+      "Step 4: Incorporate high jumps or acrobatic leaps"
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo"
@@ -303,8 +307,7 @@
      "narration": [
       "Step A, then Step B, without stopping. Slow first.",
       "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: Basic low-squat bounce"
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
      ],
      "on_screen": [
       "Split screen: front view / back view",
@@ -320,14 +323,10 @@
       "Avoid using heavy or large umbrellas; avoid stiff upright posture which hinders balance"
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Perform rhythmic foot tapping and umbrella arm movements while seated in a sturdy chair. · For children: Umbrella Relay: Pass the umbrella between legs while moving to the music."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Perform rhythmic foot tapping and umbrella arm movements while seated in a sturdy chair.",
-      "For children: Umbrella Relay: Pass the umbrella between legs while moving to the music."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -340,7 +339,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 150 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -349,7 +348,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Master the basic bounce and umbrella balance.",
+      "You can now: the first steps of Frevo.",
       "Primarily a Carnival tradition, Frevo represents Pernambucan identity and resistance.",
       "Next: Chapter 2."
      ],
@@ -364,16 +363,16 @@
   {
    "chapter": 2,
    "title": "Building the dance",
-   "goal": "Introduce leg flexions and umbrella passes",
-   "level": "Intermediate",
+   "goal": "the building the dance of Frevo",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 2 — Building the dance. Today: Introduce leg flexions and umbrella passes.",
-      "Level: Intermediate. Difficulty of the dance overall: advanced."
+      "Chapter 2 — Building the dance. Today: the building the dance of Frevo.",
+      "Level: intermediate. Difficulty of the dance overall: advanced."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -405,17 +404,19 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 105 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
      "narration": [
-      "Step 1: Swing the umbrella from hand to hand or pass it under the legs",
-      "Drill: Passing the umbrella under one leg while hopping"
+      "Step 1: Swing the umbrella from hand to hand or pass it under the legs"
      ],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); three repetitions",
@@ -431,8 +432,7 @@
      "duration_s": 150,
      "narration": [
       "Umbrella swing: Swinging the small umbrella and passing it hand-to-hand while executing steps",
-      "Capoeira disguise: Acrobatic movements derived from martial arts, disguised as dance steps",
-      "Drill: Rapid alternating kicks (tesoura)"
+      "Capoeira disguise: Acrobatic movements derived from martial arts, disguised as dance steps"
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo",
@@ -449,8 +449,7 @@
      "narration": [
       "Step A, then Step B, without stopping. Slow first.",
       "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: Deep knee bends in rhythm"
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
      ],
      "on_screen": [
       "Split screen: front view / back view",
@@ -466,14 +465,10 @@
       "Avoid using heavy or large umbrellas; avoid stiff upright posture which hinders balance"
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Perform rhythmic foot tapping and umbrella arm movements while seated in a sturdy chair. · For children: Umbrella Relay: Pass the umbrella between legs while moving to the music."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Perform rhythmic foot tapping and umbrella arm movements while seated in a sturdy chair.",
-      "For children: Umbrella Relay: Pass the umbrella between legs while moving to the music."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -486,7 +481,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 150 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -495,7 +490,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Introduce leg flexions and umbrella passes.",
+      "You can now: the building the dance of Frevo.",
       "Master Nascimento do Passo added over 100 movements and founded the first school.",
       "Next: Chapter 3."
      ],
@@ -510,16 +505,16 @@
   {
    "chapter": 3,
    "title": "Dancing it fully",
-   "goal": "Acrobatic jumps and speed",
-   "level": "Advanced",
+   "goal": "the dancing it fully of Frevo",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 3 — Dancing it fully. Today: Acrobatic jumps and speed.",
-      "Level: Advanced. Difficulty of the dance overall: advanced."
+      "Chapter 3 — Dancing it fully. Today: the dancing it fully of Frevo.",
+      "Level: advanced. Difficulty of the dance overall: advanced."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -551,9 +546,12 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 105 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
@@ -561,8 +559,7 @@
      "duration_s": 150,
      "narration": [
       "Step 1: Incorporate high jumps or acrobatic leaps",
-      "Step 2: Swing the umbrella from hand to hand or pass it under the legs",
-      "Drill: High jumps with mid-air leg tucks"
+      "Step 2: Swing the umbrella from hand to hand or pass it under the legs"
      ],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); three repetitions",
@@ -578,8 +575,7 @@
      "duration_s": 150,
      "narration": [
       "Umbrella swing: Swinging the small umbrella and passing it hand-to-hand while executing steps",
-      "Capoeira disguise: Acrobatic movements derived from martial arts, disguised as dance steps",
-      "Drill: Umbrella tosses and catches"
+      "Capoeira disguise: Acrobatic movements derived from martial arts, disguised as dance steps"
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo",
@@ -596,8 +592,7 @@
      "narration": [
       "Step A, then Step B, without stopping. Slow first.",
       "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: Full-speed improvisation to 'Vassourinhas'"
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
      ],
      "on_screen": [
       "Split screen: front view / back view",
@@ -613,14 +608,10 @@
       "Avoid using heavy or large umbrellas; avoid stiff upright posture which hinders balance"
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Perform rhythmic foot tapping and umbrella arm movements while seated in a sturdy chair. · For children: Umbrella Relay: Pass the umbrella between legs while moving to the music."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Perform rhythmic foot tapping and umbrella arm movements while seated in a sturdy chair.",
-      "For children: Umbrella Relay: Pass the umbrella between legs while moving to the music."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -633,7 +624,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 150 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -642,7 +633,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Acrobatic jumps and speed.",
+      "You can now: the dancing it fully of Frevo.",
       "Frevo is a fusion of European polka, marching music, and Brazilian tango (maxixe), heavily influenced by the movements and defensive tactics of capoeira.",
       "You know the dance. Go and dance it with people."
      ],
@@ -659,7 +650,7 @@
   "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
   "rights_status": "not_assessed",
   "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
-  "tempo_bpm": 150,
+  "tempo_bpm": null,
   "meter": "2/4",
   "rhythm_pattern": "Highly syncopated, binary marching rhythm with rapid brass flourishes",
   "instruments": [
@@ -684,7 +675,7 @@
    "Vassourinhas — Matias da Rocha",
    "Evocação nº 1 — Bloco Batutas de São José"
   ],
-  "prompt": "Original instrumental composition in the musical world of Frevo (Brazil). Meter 2/4. Tempo about 150 bpm. Rhythm pattern: Highly syncopated, binary marching rhythm with rapid brass flourishes. Instruments: Trumpet, Trombone, Saxophone, Tuba, Snare drum, Surdo, Bass drum. Vocal style: Energetic, choral singing in 'frevo-de-bloco' or solo in 'frevo-canção'. Form: Sectional, often alternating between brass fanfares and melodic bridges. Mood: boiling, frenetic, euphoric, vigorous. It should sound like this: A high-energy brass-led sound characterized by rapid-fire staccato notes, loud fanfares, and a driving marching percussion that creates a 'boiling' atmosphere. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "prompt": "Original instrumental composition in the musical world of Frevo (Brazil). Meter 2/4. Rhythm pattern: Highly syncopated, binary marching rhythm with rapid brass flourishes. Instruments: Trumpet, Trombone, Saxophone, Tuba, Snare drum, Surdo, Bass drum. Vocal style: Energetic, choral singing in 'frevo-de-bloco' or solo in 'frevo-canção'. Form: Sectional, often alternating between brass fanfares and melodic bridges. Mood: boiling, frenetic, euphoric, vigorous. It should sound like this: A high-energy brass-led sound characterized by rapid-fire staccato notes, loud fanfares, and a driving marching percussion that creates a 'boiling' atmosphere. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
   "tracks": [
    {
     "id": "theme",
@@ -700,13 +691,13 @@
     "id": "lesson_slow",
     "use": "chapters: step practice",
     "length_s": 240,
-    "tempo_bpm": 105
+    "tempo_bpm": null
    },
    {
     "id": "lesson_full",
     "use": "chapters: dance it to the music",
     "length_s": 240,
-    "tempo_bpm": 150
+    "tempo_bpm": null
    }
   ],
   "rules": [
@@ -879,6 +870,7 @@
   ]
  },
  "gaps": [
+  "tempo (bpm)",
   "a verified recording to listen to",
   "licensed images (3 needed)"
  ],
@@ -894,6 +886,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "0b1d623291d09b4cd4da92e2c582d7a296440143955b753d0003fc68365ad384",
+ "input_fingerprint": "44036e690285deb4e286ef89ce67a89bca2548c23b86f59caa8b103841498ed6",
  "hero_checked": "pass"
 }

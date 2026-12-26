@@ -92,11 +92,11 @@ NARRATION: Sources: 6 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the grounded four-to-the-floor bounce and basic gluteal lock · 13 min
+## Chapter 1 · First steps — the first steps of Kuduro · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the grounded four-to-the-floor bounce and basic gluteal lock.
-NARRATION: Level: Level 1: Stance and Pulse. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Kuduro.
+NARRATION: Level: beginner. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -119,7 +119,6 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NARRATION: Step 1: Drop into a grounded, low stance with rigid core and gluteal contraction
 NARRATION: Step 2: Execute rapid staccato chest and pelvic isolations over a four-to-the-floor beat
 NARRATION: Footwork from the sources: Asymmetrical weight shifts, limping steps, rapid foot stomps, and floor knee-drops
-NARRATION: Drill: Four-count grounded knee bounce keeping torso upright
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -128,7 +127,6 @@ COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Perform pop-and-lock arm extensions alternating with abrupt pauses
 NARRATION: Step 4: Shift weight using deliberate asymmetrical, limping footwork simulating debility
-NARRATION: Drill: Gluteal isolation pulse on counts 1, 2, 3, 4
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
@@ -137,7 +135,6 @@ COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Synchronizing weight shifts with the first two hits of the tresillo snare
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -145,9 +142,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Do not treat debility movements as caricature; perform them with precise technique and cultural respect for post-war survival
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform chest pops, rhythmic shoulder isolations, and four-count hand claps while seated firmly in an armless chair. · For children: Freeze cypher: Children dance in a circle and freeze into rigid 'cu duro' robot poses whenever the music abruptly halts.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform chest pops, rhythmic shoulder isolations, and four-count hand claps while seated firmly in an armless chair. · For children: Freeze cypher: Children dance in a circle and freeze into rigid 'cu duro' robot poses whenever the music abruptly halts. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).
@@ -157,18 +152,18 @@ ON SCREEN: Track: lesson_full at 134 bpm
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the grounded four-to-the-floor bounce and basic gluteal lock.
+NARRATION: You can now: the first steps of Kuduro.
 NARRATION: Kuduro functions as an open communal platform for social commentary, coping with adversity, and asserting spatial agency in marginalized urban areas.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Integrate pop-and-lock arms with erratic torso pauses · 13 min
+## Chapter 2 · Building the dance — the building the dance of Kuduro · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Integrate pop-and-lock arms with erratic torso pauses.
-NARRATION: Level: Level 2: Isolations and Staccato Breaks. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Kuduro.
+NARRATION: Level: intermediate. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -189,7 +184,6 @@ MUSIC: lesson_slow (clicks only until the step lands)
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Drop onto one or both knees for floor-level crawls before rebounding upward
-NARRATION: Drill: Alternating angular arm extensions on odd counts with holds on even counts
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -198,7 +192,6 @@ COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Cu Duro Glute Lock: Rigid pelvic hold with tightened buttocks and staccato hip articulations
 NARRATION: Amputee Simulation Step: Theatrical limping footwork and asymmetrical torso shifts mimicking debility
-NARRATION: Drill: Asymmetrical step-limp drill across an 8-count progression
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -208,7 +201,6 @@ COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Rapid chest contraction and head isolation combos
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -216,9 +208,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Do not treat debility movements as caricature; perform them with precise technique and cultural respect for post-war survival
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform chest pops, rhythmic shoulder isolations, and four-count hand claps while seated firmly in an armless chair. · For children: Freeze cypher: Children dance in a circle and freeze into rigid 'cu duro' robot poses whenever the music abruptly halts.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform chest pops, rhythmic shoulder isolations, and four-count hand claps while seated firmly in an armless chair. · For children: Freeze cypher: Children dance in a circle and freeze into rigid 'cu duro' robot poses whenever the music abruptly halts. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).
@@ -228,18 +218,18 @@ ON SCREEN: Track: lesson_full at 134 bpm
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Integrate pop-and-lock arms with erratic torso pauses.
+NARRATION: You can now: the building the dance of Kuduro.
 NARRATION: Key pioneers include Tony Amado, regarded as the creator and 'King of Kuduro,' and MC Sebem, credited with establishing vocal toasting in the genre.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Execute explosive level changes and safe knee-drop crawls · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Kuduro · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Execute explosive level changes and safe knee-drop crawls.
-NARRATION: Level: Level 3: Cypher Transitions and Floorwork. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Kuduro.
+NARRATION: Level: advanced. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -261,7 +251,6 @@ MUSIC: lesson_slow (clicks only until the step lands)
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Shift weight using deliberate asymmetrical, limping footwork simulating debility
 NARRATION: Step 2: Drop onto one or both knees for floor-level crawls before rebounding upward
-NARRATION: Drill: Standing staccato phrase transitioning into a controlled knee descent
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -269,7 +258,6 @@ COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Knee Crawl Drop: Sudden descent onto the knees followed by low-level crawling across the performance area
-NARRATION: Drill: Low-level crawl across four counts with immediate rebound
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -279,7 +267,6 @@ COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Solo 16-count improvisation within a simulated street circle
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -287,9 +274,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Do not treat debility movements as caricature; perform them with precise technique and cultural respect for post-war survival
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform chest pops, rhythmic shoulder isolations, and four-count hand claps while seated firmly in an armless chair. · For children: Freeze cypher: Children dance in a circle and freeze into rigid 'cu duro' robot poses whenever the music abruptly halts.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform chest pops, rhythmic shoulder isolations, and four-count hand claps while seated firmly in an armless chair. · For children: Freeze cypher: Children dance in a circle and freeze into rigid 'cu duro' robot poses whenever the music abruptly halts. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).
@@ -299,7 +284,7 @@ ON SCREEN: Track: lesson_full at 134 bpm
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Execute explosive level changes and safe knee-drop crawls.
+NARRATION: You can now: the dancing it fully of Kuduro.
 NARRATION: Kuduro evolved out of traditional Angolan semba, carnival music, and street breakdance, cross-pollinated with Caribbean soca and zouk béton alongside Western electronic house and techno.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

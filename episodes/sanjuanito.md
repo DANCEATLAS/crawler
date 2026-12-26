@@ -94,11 +94,11 @@ NARRATION: Sources: 3 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Internalize the 2/4 binary beat · 13 min
+## Chapter 1 · First steps — the first steps of Sanjuanito · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Internalize the 2/4 binary beat.
-NARRATION: Level: The Pulse. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Sanjuanito.
+NARRATION: Level: beginner. Difficulty of the dance overall: beginner.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -120,7 +120,6 @@ NEEDS: tempo
 NARRATION: Step 1: Step forward on the beat in a 2/4 pulse
 NARRATION: Step 2: Maintain a slight bounce in the knees to reflect the binary rhythm
 NARRATION: Footwork from the sources: Rhythmic stepping in 2/4 time; indigenous versions involve circling musicians
-NARRATION: Drill: Marching in place to a steady 2/4 drum beat
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 8
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -129,7 +128,6 @@ COUNTS: 1-2-3-4-5-6-7-8 and 1-2-3 1-2-3 · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: In indigenous versions, join the circular formation moving counter-clockwise
 NARRATION: Step 4: In mestizo versions, coordinate steps with a partner in a festive manner
-NARRATION: Drill: Adding a slight knee bounce on every downbeat
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4-5-6-7-8 and 1-2-3 1-2-3 · repetitions: 3
@@ -145,9 +143,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid confusing it with the Colombian Sanjuanero, which is a distinct 3/4 or 6/8 bambuco.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the 2/4 pulse using rhythmic foot taps and hand claps while seated. · For children: A 'follow the leader' circle dance where the leader changes the height of the bounce.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the 2/4 pulse using rhythmic foot taps and hand claps while seated. · For children: A 'follow the leader' circle dance where the leader changes the height of the bounce. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4-5-6-7-8 and 1-2-3 1-2-3.
@@ -157,18 +153,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Internalize the 2/4 binary beat.
+NARRATION: You can now: the first steps of Sanjuanito.
 NARRATION: Sanjuanito is a vehicle for expressing faith, love, and indigenous identity.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Master the communal formation · 13 min
+## Chapter 2 · Building the dance — the building the dance of Sanjuanito · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Master the communal formation.
-NARRATION: Level: The Circle. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Sanjuanito.
+NARRATION: Level: intermediate. Difficulty of the dance overall: beginner.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -189,7 +185,6 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Step forward on the beat in a 2/4 pulse
 NARRATION: Step 2: Maintain a slight bounce in the knees to reflect the binary rhythm
-NARRATION: Drill: Walking in a circle while maintaining the 2/4 step
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 8
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -199,7 +194,6 @@ COUNTS: 1-2-3-4-5-6-7-8 and 1-2-3 1-2-3 · repetitions: 3
 NARRATION: Step 3: In indigenous versions, join the circular formation moving counter-clockwise
 NARRATION: Step 4: In mestizo versions, coordinate steps with a partner in a festive manner
 NARRATION: The Ritual Circle: Dancers move in a communal circle around the instrumentalists during Inti Raymi.
-NARRATION: Drill: Coordinating the step with a neighbor's rhythm
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -216,9 +210,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid confusing it with the Colombian Sanjuanero, which is a distinct 3/4 or 6/8 bambuco.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the 2/4 pulse using rhythmic foot taps and hand claps while seated. · For children: A 'follow the leader' circle dance where the leader changes the height of the bounce.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the 2/4 pulse using rhythmic foot taps and hand claps while seated. · For children: A 'follow the leader' circle dance where the leader changes the height of the bounce. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4-5-6-7-8 and 1-2-3 1-2-3.
@@ -228,7 +220,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the communal formation.
+NARRATION: You can now: the building the dance of Sanjuanito.
 NARRATION: The genre's modern popularity was propelled by artists such as Angel Guaraca and Bayronn Caicedo.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
@@ -283,9 +275,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid confusing it with the Colombian Sanjuanero, which is a distinct 3/4 or 6/8 bambuco.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the 2/4 pulse using rhythmic foot taps and hand claps while seated. · For children: A 'follow the leader' circle dance where the leader changes the height of the bounce.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the 2/4 pulse using rhythmic foot taps and hand claps while seated. · For children: A 'follow the leader' circle dance where the leader changes the height of the bounce. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4-5-6-7-8 and 1-2-3 1-2-3.

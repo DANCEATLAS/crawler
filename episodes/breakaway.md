@@ -89,11 +89,11 @@ NARRATION: Sources: 3 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the syncopated Two-step · 13 min
+## Chapter 1 · First steps — the first steps of Breakaway · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the syncopated Two-step.
-NARRATION: Level: Beginner. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Breakaway.
+NARRATION: Level: beginner. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -117,7 +117,6 @@ NEEDS: tempo
 NARRATION: Step 1: Syncopated Two-step foundation
 NARRATION: Step 2: The Break: Partner release into solo space
 NARRATION: Footwork from the sources: Originally a syncopated Two-step; involves quick, rhythmic weight shifts.
-NARRATION: Drill: Basic Two-step rhythm
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -126,7 +125,6 @@ COUNTS: 5-6-7-and-1-2-3-4-5-6 · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: The Pursuit: Lead follows follow with arms akimbo
 NARRATION: Step 4: Reconnection: Returning to closed or open handhold
-NARRATION: Drill: Adding syncopation to the step
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 5-6-7-and-1-2-3-4-5-6 · repetitions: 3
@@ -135,7 +133,6 @@ COUNTS: 5-6-7-and-1-2-3-4-5-6 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Maintaining the pulse solo
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -143,9 +140,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid rigid ballroom posture; the dance requires the 'swing' feel and syncopation.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Focus on upper body syncopation and 'arms akimbo' gestures while seated. · For children: A game of 'Tag' using the Coquette pursuit step.
 MUSIC: silence
-OPTIONS: Seated or supported option: Focus on upper body syncopation and 'arms akimbo' gestures while seated. · For children: A game of 'Tag' using the Coquette pursuit step. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 5-6-7-and-1-2-3-4-5-6.
@@ -155,18 +150,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the syncopated Two-step.
+NARRATION: You can now: the first steps of Breakaway.
 NARRATION: The Breakaway represented a shift toward individual expression within partner dancing.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — The Breakaway Mechanic · 13 min
+## Chapter 2 · Building the dance — the building the dance of Breakaway · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: The Breakaway Mechanic.
-NARRATION: Level: Intermediate. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Breakaway.
+NARRATION: Level: intermediate. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -189,7 +184,6 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Syncopated Two-step foundation
 NARRATION: Step 2: The Break: Partner release into solo space
-NARRATION: Drill: Closed position to open release
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -200,7 +194,6 @@ NARRATION: Step 3: The Pursuit: Lead follows follow with arms akimbo
 NARRATION: Step 4: Reconnection: Returning to closed or open handhold
 NARRATION: The Break: The moment partners release their hold to dance individually.
 NARRATION: The Coquette: The lady escapes solo while the gent pursues with arms akimbo.
-NARRATION: Drill: Solo improvisation for 8 counts
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -210,7 +203,6 @@ COUNTS: 5-6-7-and-1-2-3-4-5-6 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: The 'Arms Akimbo' pursuit
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -218,9 +210,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid rigid ballroom posture; the dance requires the 'swing' feel and syncopation.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Focus on upper body syncopation and 'arms akimbo' gestures while seated. · For children: A game of 'Tag' using the Coquette pursuit step.
 MUSIC: silence
-OPTIONS: Seated or supported option: Focus on upper body syncopation and 'arms akimbo' gestures while seated. · For children: A game of 'Tag' using the Coquette pursuit step. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 5-6-7-and-1-2-3-4-5-6.
@@ -230,7 +220,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: The Breakaway Mechanic.
+NARRATION: You can now: the building the dance of Breakaway.
 NARRATION: Shorty George (George Snowden) is the most prominent figure, credited with the 1927 transition from Breakaway to Lindy Hop.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
@@ -288,9 +278,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid rigid ballroom posture; the dance requires the 'swing' feel and syncopation.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Focus on upper body syncopation and 'arms akimbo' gestures while seated. · For children: A game of 'Tag' using the Coquette pursuit step.
 MUSIC: silence
-OPTIONS: Seated or supported option: Focus on upper body syncopation and 'arms akimbo' gestures while seated. · For children: A game of 'Tag' using the Coquette pursuit step. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 5-6-7-and-1-2-3-4-5-6.

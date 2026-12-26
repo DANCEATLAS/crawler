@@ -1,57 +1,7 @@
 {
   "candidate_material": {
-    "adaptations": {
-      "children": {
-        "avoid": [
-          "Heavy ghungroo (use fewer bells)",
-          "Complex Persian poetry",
-          "Long periods of static posture"
-        ],
-        "counts": "Onomatopoeic bols (e.g., 'Dig-dig-thei') to make rhythm fun.",
-        "duration_minutes": "15",
-        "game_version": "A 'Statue' game where children perform spins and must freeze perfectly on the 'Sam' beat."
-      },
-      "derived": true,
-      "seniors": {
-        "avoid": [
-          "Chakkars (spins)",
-          "Rapid tatkar",
-          "Strenuous jumps"
-        ],
-        "counts": "Simple 4-beat or 8-beat cycles.",
-        "seated_version": "Focus on 'Abhinaya' (facial expressions) and 'Mudras' (hand gestures) while seated, performing the storytelling aspect of the dance.",
-        "standing_version": "Slow-tempo 'Thàth' movements focusing on wrist and neck grace without rapid spins.",
-        "tempo_and_range": "Maintain Vilambit lay (slow tempo); limit foot strikes to gentle taps."
-      }
-    },
-    "interaction_profile": {
-      "feedback_rules": [],
-      "learning_units": [],
-      "prerequisites": [],
-      "social_formats": []
-    },
-    "movement_profile": {
-      "arms_and_hands": "Fluid, circular movements starting from the wrist; use of mudras like 'arala' and 'pataka'.",
-      "difficulty": "advanced",
-      "footwork": "Flat-footed strikes (tatkar), heel spins (chakkars), and variations using the toe or side of the foot.",
-      "formation_and_space": "Soloist occupies the center stage; uses diagonals and corners for 'tukras' (short compositions).",
-      "hips_and_torso": "The torso remains largely static or moves with subtle, graceful bends; no heavy hip movement.",
-      "levels_and_jumps": "Primarily upright; includes occasional small jumps or 'utplavana' in specific gharanas.",
-      "partnering": "Usually solo; in duos, dancers may engage in 'jugalbandi' (rhythmic competition).",
-      "posture": "Vertical and straight-backed; legs are kept straight during footwork.",
-      "signature_moves": [
-        {
-          "description": "A rapid spin on the heel, often performed in sets of 5, 9, or 15.",
-          "name": "Chakkar"
-        },
-        {
-          "description": "The foundational footwork where the dancer produces distinct sounds from the ghungroo.",
-          "name": "Tatkar"
-        }
-      ],
-      "tempo_feel": "A gradual, mathematical acceleration from stillness to extreme velocity.",
-      "what_to_avoid": "Avoid excessive hip swaying or bending the knees deeply (unlike Bharatanatyam)."
-    },
+    "interaction_profile": {},
+    "movement_profile": {},
     "music_profile": {
       "instruments": [
         "Tabla",
@@ -77,24 +27,13 @@
       ],
       "rhythm_pattern": "Complex subdivisions including triplets and quintuplets against a steady cycle.",
       "sound_description": "A dialogue between the percussive strikes of the dancer's ankle bells and the tabla, supported by the melodic drone of the sarangi or harmonium.",
-      "tempo_bpm": "60–240",
+      "tempo_bpm": "not described in sources",
       "vocal_style": "Hindustani classical; includes Thumri, Bhajan, and Ghazal."
     },
-    "teaching": {
-      "basic_steps": [
-        "Uttaptti: Standing straight with feet in a 'V' shape, heels together, arms horizontal and bent at the elbow.",
-        "Tatkar: Basic rhythmic footwork striking the floor with the flat of the foot.",
-        "Thàth: Slow, graceful movements of the wrists, neck, and eyebrows to begin the pure dance.",
-        "Chakkar: Rapid spins performed on the heel of the foot.",
-        "Sam: The final beat of a composition where the dancer arrives at a static, statuesque pose."
-      ],
-      "formation": "Primarily a solo dance, though modern choreographies include group formations.",
-      "level_notes": "Beginners focus on 'tatkar' (footwork) for several minutes to build leg strength and clarity of sound from the bells.",
-      "rhythm": "Based on the 'tala' (rhythmic cycle), typically starting in Vilambit (slow) and progressing to Drut (fast)."
-    }
+    "teaching": {}
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "678da1e4522105a6a7b1783d08408e32bfc21cfbbdebe5e5aef857ea5616b651",
+  "fingerprint": "1139e1f4f63d57dc45ea87700230639341cd9af3c057e58d9eca4c185f962a8c",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -118,6 +57,7 @@
       "Two musically reviewed choices with composition AND recording rights for intended uses"
     ],
     "video": [
+      "Timestamped movement and teaching evidence with observation limits",
       "Compare independent teachers/variants; preserve unique methods",
       "Investigate: What is the precise heel-to-toe strike sequence for a 'chakkarwala tukra' in the Jaipur style? Evidence needed: https://es.wikipedia.org/wiki/Kathak"
     ]
@@ -170,16 +110,5 @@
     "https://archive.org/details/kathakdance00cent"
   ],
   "state": "teaching_withheld",
-  "video_evidence": [
-    {
-      "file": "pedagogy/videos/UxqM-izkrzE.json",
-      "status": "candidate_unreviewed",
-      "url": "https://www.youtube.com/watch?v=UxqM-izkrzE"
-    },
-    {
-      "file": "pedagogy/videos/fI2uOMzJMu0.json",
-      "status": "candidate_unreviewed",
-      "url": "https://www.youtube.com/watch?v=fI2uOMzJMu0"
-    }
-  ]
+  "video_evidence": []
 }

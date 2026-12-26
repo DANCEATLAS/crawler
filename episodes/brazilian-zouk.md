@@ -90,11 +90,11 @@ NARRATION: Sources: 3 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the Basic Step and Lateral · 13 min
+## Chapter 1 · First steps — the first steps of Brazilian Zouk · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the Basic Step and Lateral.
-NARRATION: Level: 1. Difficulty of the dance overall: advanced.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Brazilian Zouk.
+NARRATION: Level: beginner. Difficulty of the dance overall: advanced.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -117,7 +117,6 @@ NEEDS: tempo, meter
 NARRATION: Step 1: Basic step (Passo básico)
 NARRATION: Step 2: Viradinha
 NARRATION: Footwork from the sources: Defined by patterns such as the 'Basic', 'Lateral', and 'Viradinha' in the Rio style.
-NARRATION: Drill: Weight transfer on the Zouk beat
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -125,7 +124,6 @@ COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Elástico
-NARRATION: Drill: Linear basic step in closed position
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
@@ -134,7 +132,6 @@ COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Lateral step side-to-side
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -145,9 +142,7 @@ NARRATION: Teachers of this dance warn against: lifting the arm up too high duri
 NARRATION: Teachers of this dance warn against: dropping the hand instead of keeping connection
 NARRATION: Teachers of this dance warn against: leading the follower forward instead of sideways
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Focus on upper body isolations and rhythmic arm movements while seated, avoiding any head tilts. · For children: A 'follow the leader' game focusing on the 'Elástico' (elastic) step to understand tension and connection.
 MUSIC: silence
-OPTIONS: Seated or supported option: Focus on upper body isolations and rhythmic arm movements while seated, avoiding any head tilts. · For children: A 'follow the leader' game focusing on the 'Elástico' (elastic) step to understand tension and connection. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4-5-6-7-8.
@@ -157,18 +152,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the Basic Step and Lateral.
+NARRATION: You can now: the first steps of Brazilian Zouk.
 NARRATION: Primarily a social and competitive dance.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Introduction to Body Isolations · 13 min
+## Chapter 2 · Building the dance — the building the dance of Brazilian Zouk · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Introduction to Body Isolations.
-NARRATION: Level: 2. Difficulty of the dance overall: advanced.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Brazilian Zouk.
+NARRATION: Level: intermediate. Difficulty of the dance overall: advanced.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -190,7 +185,6 @@ NEEDS: tempo, meter
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Basic step (Passo básico)
 NARRATION: Step 2: Viradinha
-NARRATION: Drill: Chest isolations (side-to-side and circular)
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -200,7 +194,6 @@ COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 NARRATION: Step 3: Elástico
 NARRATION: Off-axis head movements: The follower's head and upper body are led in circular or whip-like motions while tilted away from the vertical axis.
 NARRATION: Viradinha: A specific basic pattern used in the Traditional Rio style.
-NARRATION: Drill: Leading a Viradinha
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -210,7 +203,6 @@ COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Maintaining connection through the Elástico
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -221,9 +213,7 @@ NARRATION: Teachers of this dance warn against: lifting the arm up too high duri
 NARRATION: Teachers of this dance warn against: dropping the hand instead of keeping connection
 NARRATION: Teachers of this dance warn against: leading the follower forward instead of sideways
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Focus on upper body isolations and rhythmic arm movements while seated, avoiding any head tilts. · For children: A 'follow the leader' game focusing on the 'Elástico' (elastic) step to understand tension and connection.
 MUSIC: silence
-OPTIONS: Seated or supported option: Focus on upper body isolations and rhythmic arm movements while seated, avoiding any head tilts. · For children: A 'follow the leader' game focusing on the 'Elástico' (elastic) step to understand tension and connection. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4-5-6-7-8.
@@ -233,18 +223,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Introduction to Body Isolations.
+NARRATION: You can now: the building the dance of Brazilian Zouk.
 NARRATION: Key pioneers include Adilio Porto, Renata Peçanha, and Jaime Aroxa.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Off-Axis Fundamentals · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Brazilian Zouk · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Off-Axis Fundamentals.
-NARRATION: Level: 3. Difficulty of the dance overall: advanced.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Brazilian Zouk.
+NARRATION: Level: advanced. Difficulty of the dance overall: advanced.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -266,7 +256,6 @@ NEEDS: tempo, meter
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Viradinha
 NARRATION: Step 2: Elástico
-NARRATION: Drill: Counter-balance weight sharing
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -275,7 +264,6 @@ COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Off-axis head movements: The follower's head and upper body are led in circular or whip-like motions while tilted away from the vertical axis.
 NARRATION: Viradinha: A specific basic pattern used in the Traditional Rio style.
-NARRATION: Drill: Basic head tilt preparation
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -285,7 +273,6 @@ COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Controlled circular head movement
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -296,9 +283,7 @@ NARRATION: Teachers of this dance warn against: lifting the arm up too high duri
 NARRATION: Teachers of this dance warn against: dropping the hand instead of keeping connection
 NARRATION: Teachers of this dance warn against: leading the follower forward instead of sideways
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Focus on upper body isolations and rhythmic arm movements while seated, avoiding any head tilts. · For children: A 'follow the leader' game focusing on the 'Elástico' (elastic) step to understand tension and connection.
 MUSIC: silence
-OPTIONS: Seated or supported option: Focus on upper body isolations and rhythmic arm movements while seated, avoiding any head tilts. · For children: A 'follow the leader' game focusing on the 'Elástico' (elastic) step to understand tension and connection. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4-5-6-7-8.
@@ -308,7 +293,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Off-Axis Fundamentals.
+NARRATION: You can now: the dancing it fully of Brazilian Zouk.
 NARRATION: Brazilian Zouk is a subclass of Lambada and was inspired by the movement vocabulary of Lambada adapted to Caribbean Zouk rhythms.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

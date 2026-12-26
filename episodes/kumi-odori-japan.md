@@ -93,11 +93,11 @@ NARRATION: Sources: 3 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Cultivate a grounded center and execute basic forward sliding locomotion without heel lifting. · 13 min
+## Chapter 1 · First steps — the first steps of Kumi Odori · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Cultivate a grounded center and execute basic forward sliding locomotion without heel lifting..
-NARRATION: Level: Level 1: The Centered Gliding Walk. Difficulty of the dance overall: advanced.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Kumi Odori.
+NARRATION: Level: beginner. Difficulty of the dance overall: advanced.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -121,7 +121,6 @@ NEEDS: tempo, meter
 NARRATION: Step 1: Suri-ashi (gliding walk): glide the feet across the floor smoothly without lifting the heels sharply
 NARRATION: Step 2: Me-sen (eye lead): shift the gaze deliberately toward the intended direction before the head turns
 NARRATION: Footwork from the sources: Characteristic gliding walk where feet slide seamlessly across the stage floor without bouncing or sharp lifting.
-NARRATION: Drill: Stand in balanced kamae stance with weight dropped into the thighs.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -129,7 +128,6 @@ MUSIC: lesson_slow
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Kubi-furi (head turn): turn the head following the line established by the eyes with restrained, slow timing
 NARRATION: Step 4: Kamae (centered stance): settle weight into a low, balanced posture with absolute upper-body stillness
-NARRATION: Drill: Slow forward weight transfer keeping both soles parallel to the floor.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 
@@ -137,7 +135,6 @@ MUSIC: lesson_slow
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Continuous linear gliding walk across a smooth wooden surface for eight continuous counts.
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -145,9 +142,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Overtly rapid movements, broad theatrical posturing, exaggerated facial expressions, and lifting feet off the floor.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the upper-body choreography from a firm chair: maintain upright torso stillness, execute stylized symbolic arm gestures, and practice the eye-led head turns without foot movement. · For children: Play 'The Shadow Walker': children practice moving across a line like ghosts whose feet never leave the floor, freezing instantly when the sanshin pulse stops.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the upper-body choreography from a firm chair: maintain upright torso stillness, execute stylized symbolic arm gestures, and practice the eye-led head turns without foot movement. · For children: Play 'The Shadow Walker': children practice moving across a line like ghosts whose feet never leave the floor, freezing instantly when the sanshin pulse stops. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: .
@@ -157,18 +152,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Cultivate a grounded center and execute basic forward sliding locomotion without heel lifting..
+NARRATION: You can now: the first steps of Kumi Odori.
 NARRATION: Originally mounted as an act of diplomatic court protocol for Chinese investiture missions, kumi odori embodied Confucian virtues of moderation, filial piety, and civic order.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Synchronize gaze direction with head turns and upper-body orientation. · 13 min
+## Chapter 2 · Building the dance — the building the dance of Kumi Odori · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Synchronize gaze direction with head turns and upper-body orientation..
-NARRATION: Level: Level 2: Direction and the Eye Lead. Difficulty of the dance overall: advanced.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Kumi Odori.
+NARRATION: Level: intermediate. Difficulty of the dance overall: advanced.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -191,7 +186,6 @@ NEEDS: tempo, meter
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Suri-ashi (gliding walk): glide the feet across the floor smoothly without lifting the heels sharply
 NARRATION: Step 2: Me-sen (eye lead): shift the gaze deliberately toward the intended direction before the head turns
-NARRATION: Drill: Fixed-point gaze drill: eyes shift to a lateral target two counts before head begins to turn.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -201,7 +195,6 @@ NARRATION: Step 3: Kubi-furi (head turn): turn the head following the line estab
 NARRATION: Step 4: Kamae (centered stance): settle weight into a low, balanced posture with absolute upper-body stillness
 NARRATION: Gliding walk: A slow, seamless sliding step across the floor considered one of the most demanding technical fundamentals.
 NARRATION: Michiyuki: A stylized travel dance integrated into the dramatic sequence to represent a character journeying between locales.
-NARRATION: Drill: Head rotation drill: slow neck rotation matching the gaze alignment in three slow counts.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -210,7 +203,6 @@ MUSIC: lesson_slow
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Integrated walk and turn: combining a direction change with eye lead while maintaining sliding footwork.
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -218,9 +210,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Overtly rapid movements, broad theatrical posturing, exaggerated facial expressions, and lifting feet off the floor.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the upper-body choreography from a firm chair: maintain upright torso stillness, execute stylized symbolic arm gestures, and practice the eye-led head turns without foot movement. · For children: Play 'The Shadow Walker': children practice moving across a line like ghosts whose feet never leave the floor, freezing instantly when the sanshin pulse stops.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the upper-body choreography from a firm chair: maintain upright torso stillness, execute stylized symbolic arm gestures, and practice the eye-led head turns without foot movement. · For children: Play 'The Shadow Walker': children practice moving across a line like ghosts whose feet never leave the floor, freezing instantly when the sanshin pulse stops. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: .
@@ -230,18 +220,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Synchronize gaze direction with head turns and upper-body orientation..
+NARRATION: You can now: the building the dance of Kumi Odori.
 NARRATION: Key historical figures include founder Tamagusuku Chokun (1684–1734), who established the canonical five plays; Tasato Chochoku (1703–1773), who authored Manzai tekiuchi; and nineteenth-century court dancer Amuru Pechin.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Execute a short michiyuki (travel sequence) phrase maintaining complete facial composure. · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Kumi Odori · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Execute a short michiyuki (travel sequence) phrase maintaining complete facial composure..
-NARRATION: Level: Level 3: Narrative Restraint and Gesture. Difficulty of the dance overall: advanced.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Kumi Odori.
+NARRATION: Level: advanced. Difficulty of the dance overall: advanced.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -264,14 +254,12 @@ NEEDS: tempo, meter
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Kubi-furi (head turn): turn the head following the line established by the eyes with restrained, slow timing
 NARRATION: Step 2: Kamae (centered stance): settle weight into a low, balanced posture with absolute upper-body stillness
-NARRATION: Drill: Sustained posture hold while breathing evenly through the diaphragm.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Eye-led head turn: A micro-movement where the gaze focuses and leads the turn of the head to communicate subtle dramatic intention.
-NARRATION: Drill: Execution of stylized symbolic hand movement without moving the shoulders.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -280,7 +268,6 @@ MUSIC: lesson_slow
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: A full four-measure phrase integrating gliding walk, head turn, and hand placement in wagin/kyogin rhythm.
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -288,9 +275,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Overtly rapid movements, broad theatrical posturing, exaggerated facial expressions, and lifting feet off the floor.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the upper-body choreography from a firm chair: maintain upright torso stillness, execute stylized symbolic arm gestures, and practice the eye-led head turns without foot movement. · For children: Play 'The Shadow Walker': children practice moving across a line like ghosts whose feet never leave the floor, freezing instantly when the sanshin pulse stops.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the upper-body choreography from a firm chair: maintain upright torso stillness, execute stylized symbolic arm gestures, and practice the eye-led head turns without foot movement. · For children: Play 'The Shadow Walker': children practice moving across a line like ghosts whose feet never leave the floor, freezing instantly when the sanshin pulse stops. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: .
@@ -300,7 +285,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Execute a short michiyuki (travel sequence) phrase maintaining complete facial composure..
+NARRATION: You can now: the dancing it fully of Kumi Odori.
 NARRATION: Amuru Pechin (last ukwanshin performer, 1866) -> Kin Ryojin (1873–1936) -> Kin Ryosho (1908–1993) -> contemporary practitioners of the Dento Kumi Odori Hozonkai; parallel lineage through Genzo Tamagusuku -> Noho Miyagi -> students at Okinawa Prefectural University of Arts.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

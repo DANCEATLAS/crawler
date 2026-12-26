@@ -2,7 +2,7 @@
  "slug": "tripuri-dance",
  "name": "Tripuri dance",
  "pack_version": "e2",
- "built_at": "2026-12-26T03:48:19Z",
+ "built_at": "2026-12-26T07:57:21Z",
  "researched_at": "2026-11-22T17:32:53Z",
  "qc_score": 9.85,
  "status": "withheld-chapters",
@@ -123,7 +123,7 @@
      "Tripuri dances are accompanied by regional indigenous musical instruments.",
      "Sowing and general folk dances like Goria use drums and flutes.",
      "Listen for the Khamb drum, Pung, Flute, Sarinda.",
-     "The pulse is 4/4 at about 110 beats a minute.",
+     "The pulse is 4/4.",
      "A vibrant acoustic blend dominated by the sharp, repetitive crack of bamboo tokka clappers, deep resonant thuds of khamb and pung percussion, melismatically floating bamboo flute melodies, and high-pitched sarinda strings."
     ],
     "on_screen": [
@@ -131,7 +131,10 @@
      "Verified recording — MISSING",
      "Waveform or rhythm-pattern graphic: Rhythmic bamboo clapper striking (tokka) coupled with steady khamb and pung percussion beats that accelerate progressively."
     ],
-    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original"
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "tempo"
+    ]
    },
    {
     "code": "costume",
@@ -214,7 +217,7 @@
   "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
   "rights_status": "not_assessed",
   "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
-  "tempo_bpm": 110,
+  "tempo_bpm": null,
   "meter": "4/4",
   "rhythm_pattern": "Rhythmic bamboo clapper striking (tokka) coupled with steady khamb and pung percussion beats that accelerate progressively.",
   "instruments": [
@@ -235,7 +238,7 @@
   ],
   "sound_description": "A vibrant acoustic blend dominated by the sharp, repetitive crack of bamboo tokka clappers, deep resonant thuds of khamb and pung percussion, melismatically floating bamboo flute melodies, and high-pitched sarinda strings.",
   "listen_before_composing": [],
-  "prompt": "Original instrumental composition in the musical world of Tripuri dance (India). Meter 4/4. Tempo about 110 bpm. Rhythm pattern: Rhythmic bamboo clapper striking (tokka) coupled with steady khamb and pung percussion beats that accelerate progressively.. Instruments: Khamb drum, Pung, Flute, Sarinda, Tokka (bamboo clapper). Vocal style: Group unison singing by team members accompanying performance.. Form: Strophic rhythmic framework that gradually accelerates in tempo.. Mood: festive, devotional, agrarian, rhythmic, lively. It should sound like this: A vibrant acoustic blend dominated by the sharp, repetitive crack of bamboo tokka clappers, deep resonant thuds of khamb and pung percussion, melismatically floating bamboo flute melodies, and high-pitched sarinda strings. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "prompt": "Original instrumental composition in the musical world of Tripuri dance (India). Meter 4/4. Rhythm pattern: Rhythmic bamboo clapper striking (tokka) coupled with steady khamb and pung percussion beats that accelerate progressively.. Instruments: Khamb drum, Pung, Flute, Sarinda, Tokka (bamboo clapper). Vocal style: Group unison singing by team members accompanying performance.. Form: Strophic rhythmic framework that gradually accelerates in tempo.. Mood: festive, devotional, agrarian, rhythmic, lively. It should sound like this: A vibrant acoustic blend dominated by the sharp, repetitive crack of bamboo tokka clappers, deep resonant thuds of khamb and pung percussion, melismatically floating bamboo flute melodies, and high-pitched sarinda strings. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
   "tracks": [
    {
     "id": "theme",
@@ -251,13 +254,13 @@
     "id": "lesson_slow",
     "use": "chapters: step practice",
     "length_s": 240,
-    "tempo_bpm": 77
+    "tempo_bpm": null
    },
    {
     "id": "lesson_full",
     "use": "chapters: dance it to the music",
     "length_s": 240,
-    "tempo_bpm": 110
+    "tempo_bpm": null
    }
   ],
   "rules": [
@@ -328,6 +331,7 @@
  },
  "teaching_formula": null,
  "gaps": [
+  "tempo (bpm)",
   "a verified recording to listen to",
   "licensed images (3 needed)",
   "notable figures",
@@ -340,6 +344,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "6fd52e6e5ac0a44df831f66893ea908a9498c92288539eec1d431685306e380e",
+ "input_fingerprint": "93c7cc5dafa07d638ade05d07ee3501ac39c81873447a33f952d7056d2ed3fd8",
  "hero_checked": "pass"
 }

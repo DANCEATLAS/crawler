@@ -88,11 +88,11 @@ NARRATION: Sources: 2 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the outer circle role · 13 min
+## Chapter 1 · First steps — the first steps of Suscia · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the outer circle role.
-NARRATION: Level: Level 1. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Suscia.
+NARRATION: Level: beginner. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -116,7 +116,6 @@ NEEDS: tempo, meter
 NARRATION: Step 1: Form a wide outer circle with all participants except one active central couple.
 NARRATION: Step 2: The central male and female couple hop continuously in close proximity in a circular path.
 NARRATION: Footwork from the sources: Continuous hopping in circular paths.
-NARRATION: Drill: Practice rhythmic handclapping to acoustic drum beats.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -124,7 +123,6 @@ MUSIC: lesson_slow
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Perform bodily pantomime (e.g., body scratching) matched to the song's verse narrative.
 NARRATION: Step 4: An outer circle member approaches, taps the active dancer of the same gender, and takes their place in the center.
-NARRATION: Drill: Learn the call-and-response vocal refrain for 'Formiga que doi e jiquitaia'.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 
@@ -139,9 +137,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Do not remain in the center indefinitely; honor the tag-in turn-taking system from the outer ring.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Participants sit in a circle, performing the rhythmic handclapping, singing chorus lines, and executing upper-body ant-scratching gestures in time with the drums. · For children: The 'Jiquitaia Ant Tag' game: children form a ring, and when the lead singer calls out 'jiquitaia!', the central pair must freeze and scratch before tapping the next classmate to jump in.
 MUSIC: silence
-OPTIONS: Seated or supported option: Participants sit in a circle, performing the rhythmic handclapping, singing chorus lines, and executing upper-body ant-scratching gestures in time with the drums. · For children: The 'Jiquitaia Ant Tag' game: children form a ring, and when the lead singer calls out 'jiquitaia!', the central pair must freeze and scratch before tapping the next classmate to jump in. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: .
@@ -151,18 +147,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the outer circle role.
+NARRATION: You can now: the first steps of Suscia.
 NARRATION: The dance is primarily performed during religious celebrations, particularly the monthlong festival of the Festa do Divino Espírito Santo.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Central partner hopping · 13 min
+## Chapter 2 · Building the dance — the building the dance of Suscia · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Central partner hopping.
-NARRATION: Level: Level 2. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Suscia.
+NARRATION: Level: intermediate. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -185,7 +181,6 @@ NEEDS: tempo, meter
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Form a wide outer circle with all participants except one active central couple.
 NARRATION: Step 2: The central male and female couple hop continuously in close proximity in a circular path.
-NARRATION: Drill: Execute continuous light hopping while moving in a circular path with a partner.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -195,7 +190,6 @@ NARRATION: Step 3: Perform bodily pantomime (e.g., body scratching) matched to t
 NARRATION: Step 4: An outer circle member approaches, taps the active dancer of the same gender, and takes their place in the center.
 NARRATION: Jiquitaia Scratch: Dancers scratch their arms and body in rhythm to mimic being bitten by swarms of jiquitaia ants.
 NARRATION: Tap-In Swap: An outer circle dancer taps an inner dancer on the shoulder to instantly replace them in the circle.
-NARRATION: Drill: Maintain close proximity while navigating spatial awareness.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -211,9 +205,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Do not remain in the center indefinitely; honor the tag-in turn-taking system from the outer ring.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Participants sit in a circle, performing the rhythmic handclapping, singing chorus lines, and executing upper-body ant-scratching gestures in time with the drums. · For children: The 'Jiquitaia Ant Tag' game: children form a ring, and when the lead singer calls out 'jiquitaia!', the central pair must freeze and scratch before tapping the next classmate to jump in.
 MUSIC: silence
-OPTIONS: Seated or supported option: Participants sit in a circle, performing the rhythmic handclapping, singing chorus lines, and executing upper-body ant-scratching gestures in time with the drums. · For children: The 'Jiquitaia Ant Tag' game: children form a ring, and when the lead singer calls out 'jiquitaia!', the central pair must freeze and scratch before tapping the next classmate to jump in. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: .
@@ -223,17 +215,17 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Central partner hopping.
+NARRATION: You can now: the building the dance of Suscia.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Pantomime and dynamic tap-in · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Suscia · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Pantomime and dynamic tap-in.
-NARRATION: Level: Level 3. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Suscia.
+NARRATION: Level: advanced. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -256,7 +248,6 @@ NEEDS: tempo, meter
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Perform bodily pantomime (e.g., body scratching) matched to the song's verse narrative.
 NARRATION: Step 2: An outer circle member approaches, taps the active dancer of the same gender, and takes their place in the center.
-NARRATION: Drill: Integrate upper-body scratching gestures into footwork hopping.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -264,7 +255,6 @@ MUSIC: lesson_slow
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Jiquitaia Scratch: Dancers scratch their arms and body in rhythm to mimic being bitten by swarms of jiquitaia ants.
 NARRATION: Tap-In Swap: An outer circle dancer taps an inner dancer on the shoulder to instantly replace them in the circle.
-NARRATION: Drill: Execute fluid tap-in transitions from the outer loop into the dance center.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -280,9 +270,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Do not remain in the center indefinitely; honor the tag-in turn-taking system from the outer ring.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Participants sit in a circle, performing the rhythmic handclapping, singing chorus lines, and executing upper-body ant-scratching gestures in time with the drums. · For children: The 'Jiquitaia Ant Tag' game: children form a ring, and when the lead singer calls out 'jiquitaia!', the central pair must freeze and scratch before tapping the next classmate to jump in.
 MUSIC: silence
-OPTIONS: Seated or supported option: Participants sit in a circle, performing the rhythmic handclapping, singing chorus lines, and executing upper-body ant-scratching gestures in time with the drums. · For children: The 'Jiquitaia Ant Tag' game: children form a ring, and when the lead singer calls out 'jiquitaia!', the central pair must freeze and scratch before tapping the next classmate to jump in. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: .
@@ -292,7 +280,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Pantomime and dynamic tap-in.
+NARRATION: You can now: the dancing it fully of Suscia.
 NARRATION: Rooted in 18th and 19th-century Afro-Brazilian slave culture and quilombo resistance traditions in central Brazil, Suscia continues today under civic preservation programs sponsored by the state government of Tocantins.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

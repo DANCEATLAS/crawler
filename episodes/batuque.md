@@ -94,11 +94,11 @@ NARRATION: Sources: 4 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Internalize the basic 2-beat downbeat and body sway · 13 min
+## Chapter 1 · First steps — the first steps of Batuque · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Internalize the basic 2-beat downbeat and body sway.
-NARRATION: Level: Level 1: The Galion Walk. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Batuque.
+NARRATION: Level: beginner. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -121,7 +121,6 @@ NEEDS: tempo
 NARRATION: Step 1: Stand in the center of the terreru with a panu tied around the hips.
 NARRATION: Step 2: Execute the galion phase by swaying the body gently while shifting weight between alternate legs on the downbeat.
 NARRATION: Footwork from the sources: Alternate stepping of the legs marking the downbeat during the first movement; grounded foot placement supporting rapid knee flexions in the second movement
-NARRATION: Drill: Step right foot on downbeat 1, step left foot on downbeat 2.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -130,7 +129,6 @@ COUNTS: dois para lá, dois para cá / um para lá, um para cá · repetitions: 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Upon the shift to txabéta, soften the knees into an athletic stance.
 NARRATION: Step 4: Perform da ku tornu: rapidly flex and release the knees to drive rhythmic oscillation through the hips.
-NARRATION: Drill: Add gentle torso swaying over the alternating steps.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: dois para lá, dois para cá / um para lá, um para cá · repetitions: 3
@@ -139,7 +137,6 @@ COUNTS: dois para lá, dois para cá / um para lá, um para cá · repetitions: 
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Coordinate the walk to a 6/8 vocal call-and-response tempo.
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -149,9 +146,7 @@ NARRATION: Avoid stiffening the knees or attempting to swivel the hips without a
 NARRATION: Teachers of this dance warn against: tensing the upper body
 NARRATION: Teachers of this dance warn against: holding breath and getting tired quickly
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the galion sway seated upright in a chair, shifting weight across the sit bones; during the txabéta, pulse the heels gently against the floor to articulate the hip movement without stressing joints. · For children: Circle switch game: children sit in a circle clapping 2-beat pulses while one child dances in the center; when the leader calls 'txabéta!', the dancer shakes their panu sash until tagging a replacement.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the galion sway seated upright in a chair, shifting weight across the sit bones; during the txabéta, pulse the heels gently against the floor to articulate the hip movement without stressing joints. · For children: Circle switch game: children sit in a circle clapping 2-beat pulses while one child dances in the center; when the leader calls 'txabéta!', the dancer shakes their panu sash until tagging a replacement. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: dois para lá, dois para cá / um para lá, um para cá.
@@ -161,18 +156,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Internalize the basic 2-beat downbeat and body sway.
+NARRATION: You can now: the first steps of Batuque.
 NARRATION: In earlier centuries, batuque held specific social, ritual, and ceremonial importance.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Master the knee flexions that power pelvic oscillation · 13 min
+## Chapter 2 · Building the dance — the building the dance of Batuque · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Master the knee flexions that power pelvic oscillation.
-NARRATION: Level: Level 2: The Knee Pump. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Batuque.
+NARRATION: Level: intermediate. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -194,7 +189,6 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Stand in the center of the terreru with a panu tied around the hips.
 NARRATION: Step 2: Execute the galion phase by swaying the body gently while shifting weight between alternate legs on the downbeat.
-NARRATION: Drill: Assume a grounded parallel stance with soft knees.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -205,7 +199,6 @@ NARRATION: Step 3: Upon the shift to txabéta, soften the knees into an athletic
 NARRATION: Step 4: Perform da ku tornu: rapidly flex and release the knees to drive rhythmic oscillation through the hips.
 NARRATION: galion movement: Initial body swaying with alternating leg weight transfers pacing the downbeat.
 NARRATION: da ku tornu: Dynamic pelvic and hip oscillation generated through rapid, repetitive knee flexions.
-NARRATION: Drill: Perform continuous rapid knee bends without moving the upper torso.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -215,7 +208,6 @@ COUNTS: dois para lá, dois para cá / um para lá, um para cá · repetitions: 
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Tie a cloth (panu) around the hips to monitor pelvic vibration.
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -225,9 +217,7 @@ NARRATION: Avoid stiffening the knees or attempting to swivel the hips without a
 NARRATION: Teachers of this dance warn against: tensing the upper body
 NARRATION: Teachers of this dance warn against: holding breath and getting tired quickly
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the galion sway seated upright in a chair, shifting weight across the sit bones; during the txabéta, pulse the heels gently against the floor to articulate the hip movement without stressing joints. · For children: Circle switch game: children sit in a circle clapping 2-beat pulses while one child dances in the center; when the leader calls 'txabéta!', the dancer shakes their panu sash until tagging a replacement.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the galion sway seated upright in a chair, shifting weight across the sit bones; during the txabéta, pulse the heels gently against the floor to articulate the hip movement without stressing joints. · For children: Circle switch game: children sit in a circle clapping 2-beat pulses while one child dances in the center; when the leader calls 'txabéta!', the dancer shakes their panu sash until tagging a replacement. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: dois para lá, dois para cá / um para lá, um para cá.
@@ -237,18 +227,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the knee flexions that power pelvic oscillation.
+NARRATION: You can now: the building the dance of Batuque.
 NARRATION: Key historic and modern practitioners include singer Nácia Gomes, whose lyrics highlighted the hardships of rural life, and the late composer Orlando Pantera, who led the genre's artistic revival in the 1990s alongside composers Tcheka and Vadú.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Execute the full txabéta transition and sustained hip oscillation · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Batuque · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Execute the full txabéta transition and sustained hip oscillation.
-NARRATION: Level: Level 3: The Da Ku Tornu Climax. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Batuque.
+NARRATION: Level: advanced. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -270,7 +260,6 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Upon the shift to txabéta, soften the knees into an athletic stance.
 NARRATION: Step 2: Perform da ku tornu: rapidly flex and release the knees to drive rhythmic oscillation through the hips.
-NARRATION: Drill: Transition on cue from the slow galion sway to the rapid knee pump.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -279,7 +268,6 @@ COUNTS: dois para lá, dois para cá / um para lá, um para cá · repetitions: 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: galion movement: Initial body swaying with alternating leg weight transfers pacing the downbeat.
 NARRATION: da ku tornu: Dynamic pelvic and hip oscillation generated through rapid, repetitive knee flexions.
-NARRATION: Drill: Sustain the da ku tornu across an extended 16-count polyrhythmic flurry.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -289,7 +277,6 @@ COUNTS: dois para lá, dois para cá / um para lá, um para cá · repetitions: 
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Step into and exit the center circle smoothly while keeping time.
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -299,9 +286,7 @@ NARRATION: Avoid stiffening the knees or attempting to swivel the hips without a
 NARRATION: Teachers of this dance warn against: tensing the upper body
 NARRATION: Teachers of this dance warn against: holding breath and getting tired quickly
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the galion sway seated upright in a chair, shifting weight across the sit bones; during the txabéta, pulse the heels gently against the floor to articulate the hip movement without stressing joints. · For children: Circle switch game: children sit in a circle clapping 2-beat pulses while one child dances in the center; when the leader calls 'txabéta!', the dancer shakes their panu sash until tagging a replacement.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the galion sway seated upright in a chair, shifting weight across the sit bones; during the txabéta, pulse the heels gently against the floor to articulate the hip movement without stressing joints. · For children: Circle switch game: children sit in a circle clapping 2-beat pulses while one child dances in the center; when the leader calls 'txabéta!', the dancer shakes their panu sash until tagging a replacement. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: dois para lá, dois para cá / um para lá, um para cá.
@@ -311,7 +296,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Execute the full txabéta transition and sustained hip oscillation.
+NARRATION: You can now: the dancing it fully of Batuque.
 NARRATION: Batuque developed as a Creole adaptation of continental African dances during the early colonial settlement of the Cape Verde archipelago.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

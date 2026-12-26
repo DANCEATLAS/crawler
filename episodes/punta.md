@@ -92,11 +92,11 @@ NARRATION: Sources: 5 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Learn basic duple-meter step and upper-body stillness · 13 min
+## Chapter 1 · First steps — the first steps of Punta · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Learn basic duple-meter step and upper-body stillness.
-NARRATION: Level: Beginner. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Punta.
+NARRATION: Level: beginner. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -119,7 +119,6 @@ NEEDS: tempo
 NARRATION: Step 1: Man and woman face each other inside a circle of spectators
 NARRATION: Step 2: Maintain a motionless upper torso while shifting weight
 NARRATION: Footwork from the sources: rapid movements of the feet
-NARRATION: Drill: Maintain motionless upper torso while shifting weight
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -127,7 +126,6 @@ COUNTS: 1-2-1-2 / 7-y-1-2 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Execute rapid movements of the feet and shaking of the hips and buttocks
-NARRATION: Drill: Basic foot taps to duple rhythm
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-2-1-2 / 7-y-1-2 · repetitions: 3
@@ -136,7 +134,6 @@ COUNTS: 1-2-1-2 / 7-y-1-2 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Gentle hip swaying
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -146,9 +143,7 @@ NARRATION: Teachers of this dance warn against: exagerar el movimiento de cadera
 NARRATION: Teachers of this dance warn against: llevar todo el peso del cuerpo
 NARRATION: Teachers of this dance warn against: moverse demasiado arriba
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Seated rhythmic weight shifts and upper-body stationary posture practice. · For children: Circle game of call-and-response and gentle stepping without intense courtship themes.
 MUSIC: silence
-OPTIONS: Seated or supported option: Seated rhythmic weight shifts and upper-body stationary posture practice. · For children: Circle game of call-and-response and gentle stepping without intense courtship themes. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-1-2 / 7-y-1-2.
@@ -158,18 +153,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Learn basic duple-meter step and upper-body stillness.
+NARRATION: You can now: the first steps of Punta.
 NARRATION: Punta bridges joy and sorrow, serving as an antidote to pain and a celebration of life.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Isolate rapid hip and buttock movement · 13 min
+## Chapter 2 · Building the dance — the building the dance of Punta · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Isolate rapid hip and buttock movement.
-NARRATION: Level: Intermediate. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Punta.
+NARRATION: Level: intermediate. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -191,7 +186,6 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Man and woman face each other inside a circle of spectators
 NARRATION: Step 2: Maintain a motionless upper torso while shifting weight
-NARRATION: Drill: Isolate lower-body shaking
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -200,7 +194,6 @@ COUNTS: 1-2-1-2 / 7-y-1-2 · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Execute rapid movements of the feet and shaking of the hips and buttocks
 NARRATION: Courtship Pursuit: Man and woman alternate pursuing and retreating from each other in the ring.
-NARRATION: Drill: Partner pursuit and retreat patterns
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -210,7 +203,6 @@ COUNTS: 1-2-1-2 / 7-y-1-2 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Responding to call-and-response cues
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -220,9 +212,7 @@ NARRATION: Teachers of this dance warn against: exagerar el movimiento de cadera
 NARRATION: Teachers of this dance warn against: llevar todo el peso del cuerpo
 NARRATION: Teachers of this dance warn against: moverse demasiado arriba
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Seated rhythmic weight shifts and upper-body stationary posture practice. · For children: Circle game of call-and-response and gentle stepping without intense courtship themes.
 MUSIC: silence
-OPTIONS: Seated or supported option: Seated rhythmic weight shifts and upper-body stationary posture practice. · For children: Circle game of call-and-response and gentle stepping without intense courtship themes. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-1-2 / 7-y-1-2.
@@ -232,7 +222,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Isolate rapid hip and buttock movement.
+NARRATION: You can now: the building the dance of Punta.
 NARRATION: Key figures include Pen Cayetano, who introduced punta rock in 1978; musician Andy Palacio; community figures like Juan M. Sambula; elder Rutilia Figueroa; and anthropologists Nancie Gonzales, Virginia Kearns, and Cynthia Chamberlain Bianchi.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
@@ -290,9 +280,7 @@ NARRATION: Teachers of this dance warn against: exagerar el movimiento de cadera
 NARRATION: Teachers of this dance warn against: llevar todo el peso del cuerpo
 NARRATION: Teachers of this dance warn against: moverse demasiado arriba
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Seated rhythmic weight shifts and upper-body stationary posture practice. · For children: Circle game of call-and-response and gentle stepping without intense courtship themes.
 MUSIC: silence
-OPTIONS: Seated or supported option: Seated rhythmic weight shifts and upper-body stationary posture practice. · For children: Circle game of call-and-response and gentle stepping without intense courtship themes. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-1-2 / 7-y-1-2.

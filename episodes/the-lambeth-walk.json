@@ -2,7 +2,7 @@
  "slug": "the-lambeth-walk",
  "name": "The Lambeth Walk",
  "pack_version": "e2",
- "built_at": "2026-12-26T03:48:19Z",
+ "built_at": "2026-12-26T07:57:21Z",
  "researched_at": "2026-12-11T03:27:13Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -122,7 +122,7 @@
     "duration_s": 70,
     "narration": [
      "Listen for the Trumpet, Trombone, Clarinet, Saxophone.",
-     "The pulse is 2/4 or 4/4 at about 122 beats a minute.",
+     "The pulse is 2/4 or 4/4.",
      "A theatrical swing arrangement characterized by bright brass fanfares, bouncy walking rhythm in the rhythm section, and an iconic vocal chorus ending with an abrupt stop and a collective shout of 'Oi!'."
     ],
     "on_screen": [
@@ -132,7 +132,8 @@
     ],
     "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
     "needs": [
-     "music_and_instruments"
+     "music_and_instruments",
+     "tempo"
     ]
    },
    {
@@ -215,16 +216,16 @@
   {
    "chapter": 1,
    "title": "First steps",
-   "goal": "Master the rhythmic walking strut",
-   "level": "Level 1: The Strut",
+   "goal": "the first steps of The Lambeth Walk",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 1 — First steps. Today: Master the rhythmic walking strut.",
-      "Level: Level 1: The Strut. Difficulty of the dance overall: beginner."
+      "Chapter 1 — First steps. Today: the first steps of The Lambeth Walk.",
+      "Level: beginner. Difficulty of the dance overall: beginner."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -256,9 +257,12 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 85 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
@@ -267,8 +271,7 @@
      "narration": [
       "Step 1: Walk forward in rhythm with a swaggering stride, swinging arms opposite to footwork.",
       "Step 2: Pause walking motion and turn to face forward or partner at the end of the musical phrase.",
-      "Footwork from the sources: Rhythmic strolling forward steps in 4-beat or 8-beat walking phrases, stepping heel-to-toe with a bouncy weight shift.",
-      "Drill: Practice walking in tempo with a relaxed, bouncing heel-toe stride."
+      "Footwork from the sources: Rhythmic strolling forward steps in 4-beat or 8-beat walking phrases, stepping heel-to-toe with a bouncy weight shift."
      ],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); three repetitions",
@@ -283,8 +286,7 @@
      "title": "Step B — the next layer",
      "duration_s": 150,
      "narration": [
-      "Step 3: Hitch right thumb over shoulder while shouting 'Oi!' on the final beat.",
-      "Drill: Add natural arm swings and shoulder movement to build swagger."
+      "Step 3: Hitch right thumb over shoulder while shouting 'Oi!' on the final beat."
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo"
@@ -316,14 +318,10 @@
       "Stiff posture, formal rigid ballroom frame, or omitting the final thumb hitch and vocal call."
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Perform rhythmic marching feet while seated, swinging arms to the tempo and performing the shoulder thumb hitch on the chorus tag. · For children: 'Follow the Cockney Leader': Children line up behind a leader, strutting in rhythm and competing to give the loudest 'Oi!' on cue."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Perform rhythmic marching feet while seated, swinging arms to the tempo and performing the shoulder thumb hitch on the chorus tag.",
-      "For children: 'Follow the Cockney Leader': Children line up behind a leader, strutting in rhythm and competing to give the loudest 'Oi!' on cue."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -336,7 +334,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 122 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -345,7 +343,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Master the rhythmic walking strut.",
+      "You can now: the first steps of The Lambeth Walk.",
       "Next: Chapter 2."
      ],
      "on_screen": [
@@ -359,16 +357,16 @@
   {
    "chapter": 2,
    "title": "Building the dance",
-   "goal": "Establish partner promenade positioning",
-   "level": "Level 2: Promenade Alignment",
+   "goal": "the building the dance of The Lambeth Walk",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 2 — Building the dance. Today: Establish partner promenade positioning.",
-      "Level: Level 2: Promenade Alignment. Difficulty of the dance overall: beginner."
+      "Chapter 2 — Building the dance. Today: the building the dance of The Lambeth Walk.",
+      "Level: intermediate. Difficulty of the dance overall: beginner."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -400,9 +398,12 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 85 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
@@ -410,8 +411,7 @@
      "duration_s": 150,
      "narration": [
       "Step 1: Walk forward in rhythm with a swaggering stride, swinging arms opposite to footwork.",
-      "Step 2: Pause walking motion and turn to face forward or partner at the end of the musical phrase.",
-      "Drill: Link inner arms with a partner and walk side-by-side around the room."
+      "Step 2: Pause walking motion and turn to face forward or partner at the end of the musical phrase."
      ],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); three repetitions",
@@ -428,8 +428,7 @@
      "narration": [
       "Step 3: Hitch right thumb over shoulder while shouting 'Oi!' on the final beat.",
       "Cockney Strut: An exaggerated, swaggering stroll forward in rhythmic time.",
-      "The Oi! Tag: Halting the walk to hitch a thumb over the shoulder accompanied by a loud vocal call.",
-      "Drill: Coordinate forward movement along a circle or line of dance."
+      "The Oi! Tag: Halting the walk to hitch a thumb over the shoulder accompanied by a loud vocal call."
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo",
@@ -462,14 +461,10 @@
       "Stiff posture, formal rigid ballroom frame, or omitting the final thumb hitch and vocal call."
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Perform rhythmic marching feet while seated, swinging arms to the tempo and performing the shoulder thumb hitch on the chorus tag. · For children: 'Follow the Cockney Leader': Children line up behind a leader, strutting in rhythm and competing to give the loudest 'Oi!' on cue."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Perform rhythmic marching feet while seated, swinging arms to the tempo and performing the shoulder thumb hitch on the chorus tag.",
-      "For children: 'Follow the Cockney Leader': Children line up behind a leader, strutting in rhythm and competing to give the loudest 'Oi!' on cue."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -482,7 +477,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 122 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -491,7 +486,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Establish partner promenade positioning.",
+      "You can now: the building the dance of The Lambeth Walk.",
       "Next: Chapter 3."
      ],
      "on_screen": [
@@ -505,16 +500,16 @@
   {
    "chapter": 3,
    "title": "Dancing it fully",
-   "goal": "Perform the signature chorus tag",
-   "level": "Level 3: The Chorus Tag",
+   "goal": "the dancing it fully of The Lambeth Walk",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 3 — Dancing it fully. Today: Perform the signature chorus tag.",
-      "Level: Level 3: The Chorus Tag. Difficulty of the dance overall: beginner."
+      "Chapter 3 — Dancing it fully. Today: the dancing it fully of The Lambeth Walk.",
+      "Level: advanced. Difficulty of the dance overall: beginner."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -546,9 +541,12 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 85 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
@@ -556,8 +554,7 @@
      "duration_s": 150,
      "narration": [
       "Step 1: Pause walking motion and turn to face forward or partner at the end of the musical phrase.",
-      "Step 2: Hitch right thumb over shoulder while shouting 'Oi!' on the final beat.",
-      "Drill: Practice stopping abruptly on the musical cue."
+      "Step 2: Hitch right thumb over shoulder while shouting 'Oi!' on the final beat."
      ],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); three repetitions",
@@ -573,8 +570,7 @@
      "duration_s": 150,
      "narration": [
       "Cockney Strut: An exaggerated, swaggering stroll forward in rhythmic time.",
-      "The Oi! Tag: Halting the walk to hitch a thumb over the shoulder accompanied by a loud vocal call.",
-      "Drill: Execute the thumb hitch over the shoulder paired with a unison shout of 'Oi!'."
+      "The Oi! Tag: Halting the walk to hitch a thumb over the shoulder accompanied by a loud vocal call."
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo",
@@ -607,14 +603,10 @@
       "Stiff posture, formal rigid ballroom frame, or omitting the final thumb hitch and vocal call."
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Perform rhythmic marching feet while seated, swinging arms to the tempo and performing the shoulder thumb hitch on the chorus tag. · For children: 'Follow the Cockney Leader': Children line up behind a leader, strutting in rhythm and competing to give the loudest 'Oi!' on cue."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Perform rhythmic marching feet while seated, swinging arms to the tempo and performing the shoulder thumb hitch on the chorus tag.",
-      "For children: 'Follow the Cockney Leader': Children line up behind a leader, strutting in rhythm and competing to give the loudest 'Oi!' on cue."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -627,7 +619,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 122 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -636,7 +628,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Perform the signature chorus tag.",
+      "You can now: the dancing it fully of The Lambeth Walk.",
       "You know the dance. Go and dance it with people."
      ],
      "on_screen": [
@@ -652,7 +644,7 @@
   "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
   "rights_status": "not_assessed",
   "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
-  "tempo_bpm": 122,
+  "tempo_bpm": null,
   "meter": "2/4 or 4/4",
   "rhythm_pattern": "Medium-tempo swing strut with a heavy downbeat landing on the final chorus tag",
   "instruments": [
@@ -678,7 +670,7 @@
    "The Lambeth Walk — Duke Ellington and His Orchestra",
    "The Lambeth Walk — Quintette du Haut Club de France (Django Reinhardt, Stéphane Grappelli)"
   ],
-  "prompt": "Original instrumental composition in the musical world of The Lambeth Walk (United Kingdom). Meter 2/4 or 4/4. Tempo about 122 bpm. Rhythm pattern: Medium-tempo swing strut with a heavy downbeat landing on the final chorus tag. Instruments: Trumpet, Trombone, Clarinet, Saxophone, Piano, Double bass, Drums. Vocal style: Bright, jaunty ensemble singing culminating in a unison spoken shout. Form: Standard 32-bar show tune verse-chorus form. Mood: jaunty, upbeat, playful, cockney, swaggering. It should sound like this: A theatrical swing arrangement characterized by bright brass fanfares, bouncy walking rhythm in the rhythm section, and an iconic vocal chorus ending with an abrupt stop and a collective shout of 'Oi!'. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "prompt": "Original instrumental composition in the musical world of The Lambeth Walk (United Kingdom). Meter 2/4 or 4/4. Rhythm pattern: Medium-tempo swing strut with a heavy downbeat landing on the final chorus tag. Instruments: Trumpet, Trombone, Clarinet, Saxophone, Piano, Double bass, Drums. Vocal style: Bright, jaunty ensemble singing culminating in a unison spoken shout. Form: Standard 32-bar show tune verse-chorus form. Mood: jaunty, upbeat, playful, cockney, swaggering. It should sound like this: A theatrical swing arrangement characterized by bright brass fanfares, bouncy walking rhythm in the rhythm section, and an iconic vocal chorus ending with an abrupt stop and a collective shout of 'Oi!'. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
   "tracks": [
    {
     "id": "theme",
@@ -694,13 +686,13 @@
     "id": "lesson_slow",
     "use": "chapters: step practice",
     "length_s": 240,
-    "tempo_bpm": 85
+    "tempo_bpm": null
    },
    {
     "id": "lesson_full",
     "use": "chapters: dance it to the music",
     "length_s": 240,
-    "tempo_bpm": 122
+    "tempo_bpm": null
    }
   ],
   "rules": [
@@ -805,6 +797,7 @@
   ]
  },
  "gaps": [
+  "tempo (bpm)",
   "a verified recording to listen to",
   "licensed images (3 needed)",
   "licensed reference footage",
@@ -825,6 +818,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "22c64ee9fc27a1c6ef918f0ed02131195226643a5ac01d35e747a22be0b23999",
+ "input_fingerprint": "fc171c0a0aa60b637bda66564f7711a6610914e7d293f9f71a07a1fdf19271db",
  "hero_checked": "pass"
 }

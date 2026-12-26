@@ -2,7 +2,7 @@
 
 *Status: draft · built 2026-12-26 · judge 9.25 · 7/7 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): a verified recording to listen to; licensed images (3 needed); licensed reference footage
+**Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; licensed images (3 needed); licensed reference footage
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)
@@ -47,12 +47,13 @@ MUSIC: diegetic (the video's own sound), underscore under narration
 NARRATION: The music is dominated by the lyre and violin, which are played microtonally using string bending to reach intervals in modes like Rast, Ussak, and Beyati.
 NARRATION: Accompanying instruments include the laouto, tsampouna (bagpipe), and souravli.
 NARRATION: Listen for the Lyre, Violin, Laouto, Tsampouna.
-NARRATION: The pulse is Varies (2/4, 7/8, 8/8) at about 115 beats a minute.
+NARRATION: The pulse is Varies (2/4, 7/8, 8/8).
 NARRATION: A bright, fluid sound dominated by microtonal violin or lyre melodies over the rhythmic, percussive strumming of the laouto. The use of modes like Rast and Beyati gives it a distinct Eastern Mediterranean character.
 ON SCREEN: Instrument names on screen as each is mentioned
 ON SCREEN: Listen later: Nisiotika — Mariza Koch; Ta Nisiotika — Yiannis Parios
 ON SCREEN: Waveform or rhythm-pattern graphic: Syncopated island rhythms with strong accents on the first beat
 MUSIC: the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original
+NEEDS: tempo
 
 ### 6. The costume and the setting (60 s) · `costume`
 NARRATION: Dances are traditionally performed in village squares or during island festivals (panigiria).
@@ -94,11 +95,11 @@ NARRATION: Sources: 2 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the basic Syrtos rhythm · 13 min
+## Chapter 1 · First steps — the first steps of Nisiotika · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the basic Syrtos rhythm.
-NARRATION: Level: 1. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Nisiotika.
+NARRATION: Level: beginner. Difficulty of the dance overall: beginner.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -114,14 +115,14 @@ NARRATION: Count: count the Varies (2/4, 7/8, 8/8) bar out loud, then in pairs o
 NARRATION: Rhythm pattern: Syncopated island rhythms with strong accents on the first beat.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 80 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Identify the specific island dance (e.g., Syrtos or Ballos)
 NARRATION: Step 2: Join the chain or line formation, typically holding hands
 NARRATION: Footwork from the sources: Varies from gliding steps (Syrtos) to energetic hops (Pidikhtos)
-NARRATION: Drill: Side-step right, cross left behind, side-step right, lift left
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -130,7 +131,6 @@ COUNTS: count the Varies (2/4, 7/8, 8/8) bar out loud, then in pairs of bars · 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Follow the lead dancer's rhythmic pattern, usually a three-step or four-step sequence
 NARRATION: Step 4: In partner dances like Ballos, face the partner and mirror movements
-NARRATION: Drill: Walking to the beat of the laouto
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: count the Varies (2/4, 7/8, 8/8) bar out loud, then in pairs of bars · repetitions: 3
@@ -139,7 +139,6 @@ COUNTS: count the Varies (2/4, 7/8, 8/8) bar out loud, then in pairs of bars · 
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Maintaining the hand-hold tension in the circle
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -147,30 +146,28 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Heavy, stomping steps; the movement should feel 'floating' like a boat on water.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the rhythmic hand-clapping and arm-waving patterns of the Ballos while seated. · For children: The 'Follow the Captain' game where children mimic the lead dancer's improvisations in a Syrtos line.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the rhythmic hand-clapping and arm-waving patterns of the Ballos while seated. · For children: The 'Follow the Captain' game where children mimic the lead dancer's improvisations in a Syrtos line. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: count the Varies (2/4, 7/8, 8/8) bar out loud, then in pairs of bars.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 115 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the basic Syrtos rhythm.
+NARRATION: You can now: the first steps of Nisiotika.
 NARRATION: Nisiotika are performed at weddings, religious festivals, and social gatherings.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Introduce island-specific styling · 13 min
+## Chapter 2 · Building the dance — the building the dance of Nisiotika · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Introduce island-specific styling.
-NARRATION: Level: 2. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Nisiotika.
+NARRATION: Level: intermediate. Difficulty of the dance overall: beginner.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -186,12 +183,12 @@ NARRATION: Count: count the Varies (2/4, 7/8, 8/8) bar out loud, then in pairs o
 NARRATION: Rhythm pattern: Syncopated island rhythms with strong accents on the first beat.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 80 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Incorporate light, springing steps for 'Pidikhtos' style variants
-NARRATION: Drill: Adding the 'island bounce' to the knees
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -199,7 +196,6 @@ COUNTS: count the Varies (2/4, 7/8, 8/8) bar out loud, then in pairs of bars · 
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Mihanikos step: A limping, stiff-legged movement mimicking a diver with decompression sickness
-NARRATION: Drill: Practicing the micro-hops of the Pidikhtos
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -209,7 +205,6 @@ COUNTS: count the Varies (2/4, 7/8, 8/8) bar out loud, then in pairs of bars · 
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Coordinating head turns with the lead dancer
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -217,30 +212,28 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Heavy, stomping steps; the movement should feel 'floating' like a boat on water.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the rhythmic hand-clapping and arm-waving patterns of the Ballos while seated. · For children: The 'Follow the Captain' game where children mimic the lead dancer's improvisations in a Syrtos line.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the rhythmic hand-clapping and arm-waving patterns of the Ballos while seated. · For children: The 'Follow the Captain' game where children mimic the lead dancer's improvisations in a Syrtos line. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: count the Varies (2/4, 7/8, 8/8) bar out loud, then in pairs of bars.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Open circles moving counter-clockwise or facing partner pairs
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 115 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Introduce island-specific styling.
+NARRATION: You can now: the building the dance of Nisiotika.
 NARRATION: Key figures include Mariza Koch, credited with the 1970s revival, and the Konitopoulos family (Giorgos, Vangelis, Eirini, Nasia, and Stella).
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Partner interaction in Ballos · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Nisiotika · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Partner interaction in Ballos.
-NARRATION: Level: 3. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Nisiotika.
+NARRATION: Level: advanced. Difficulty of the dance overall: beginner.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -256,13 +249,13 @@ NARRATION: Count: count the Varies (2/4, 7/8, 8/8) bar out loud, then in pairs o
 NARRATION: Rhythm pattern: Syncopated island rhythms with strong accents on the first beat.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 80 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: In partner dances like Ballos, face the partner and mirror movements
 NARRATION: Step 2: Incorporate light, springing steps for 'Pidikhtos' style variants
-NARRATION: Drill: The approach and retreat steps facing a partner
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -270,7 +263,6 @@ COUNTS: count the Varies (2/4, 7/8, 8/8) bar out loud, then in pairs of bars · 
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Mihanikos step: A limping, stiff-legged movement mimicking a diver with decompression sickness
-NARRATION: Drill: The 'handkerchief turn' where partners rotate
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -280,7 +272,6 @@ COUNTS: count the Varies (2/4, 7/8, 8/8) bar out loud, then in pairs of bars · 
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Improvising small flourishes within the 2/4 meter
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -288,19 +279,17 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Heavy, stomping steps; the movement should feel 'floating' like a boat on water.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the rhythmic hand-clapping and arm-waving patterns of the Ballos while seated. · For children: The 'Follow the Captain' game where children mimic the lead dancer's improvisations in a Syrtos line.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the rhythmic hand-clapping and arm-waving patterns of the Ballos while seated. · For children: The 'Follow the Captain' game where children mimic the lead dancer's improvisations in a Syrtos line. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: count the Varies (2/4, 7/8, 8/8) bar out loud, then in pairs of bars.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Open circles moving counter-clockwise or facing partner pairs
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 115 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Partner interaction in Ballos.
+NARRATION: You can now: the dancing it fully of Nisiotika.
 NARRATION: Nisiotika is a subclass of Greek folk dance and Ionian Islands folk music.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts
@@ -309,9 +298,9 @@ MUSIC: theme (10 s)
 
 ## Music brief (original, copyright-free)
 
-Original instrumental composition in the musical world of Nisiotika (Greece). Meter Varies (2/4, 7/8, 8/8). Tempo about 115 bpm. Rhythm pattern: Syncopated island rhythms with strong accents on the first beat. Instruments: Lyre, Violin, Laouto, Tsampouna, Souravli. Vocal style: Clear, high-pitched, often featuring melismatic ornamentation. Form: Strophic songs with instrumental interludes (taximia). Mood: joyful, maritime, nostalgic, energetic. It should sound like this: A bright, fluid sound dominated by microtonal violin or lyre melodies over the rhythmic, percussive strumming of the laouto. The use of modes like Rast and Beyati gives it a distinct Eastern Mediterranean character. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
+Original instrumental composition in the musical world of Nisiotika (Greece). Meter Varies (2/4, 7/8, 8/8). Rhythm pattern: Syncopated island rhythms with strong accents on the first beat. Instruments: Lyre, Violin, Laouto, Tsampouna, Souravli. Vocal style: Clear, high-pitched, often featuring melismatic ornamentation. Form: Strophic songs with instrumental interludes (taximia). Mood: joyful, maritime, nostalgic, energetic. It should sound like this: A bright, fluid sound dominated by microtonal violin or lyre melodies over the rhythmic, percussive strumming of the laouto. The use of modes like Rast and Beyati gives it a distinct Eastern Mediterranean character. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
 
-Tracks: theme (cold open and closing, 30 s); underscore (narration bed, low dynamics, 180 s); lesson_slow (chapters: step practice, 240 s, 80 bpm); lesson_full (chapters: dance it to the music, 240 s, 115 bpm)
+Tracks: theme (cold open and closing, 30 s); underscore (narration bed, low dynamics, 180 s); lesson_slow (chapters: step practice, 240 s); lesson_full (chapters: dance it to the music, 240 s)
 
 Listen before composing (never copy): Nisiotika — Mariza Koch; Ta Nisiotika — Yiannis Parios
 

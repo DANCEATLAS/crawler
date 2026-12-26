@@ -88,11 +88,11 @@ NARRATION: Sources: 6 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master static right angles and basic wrist articulation. · 13 min
+## Chapter 1 · First steps — the first steps of Tutting (dance) · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master static right angles and basic wrist articulation..
-NARRATION: Level: Level 1: The 90-Degree Frame. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Tutting (dance).
+NARRATION: Level: beginner. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -115,7 +115,6 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NARRATION: Step 1: Set upright posture with feet shoulder-width apart and chest lifted
 NARRATION: Step 2: Raise both forearms to create strict 90-degree right angles at the elbows and wrists
 NARRATION: Footwork from the sources: Standing base maintaining balance; complex footwork is secondary to upper-body hand, wrist, and arm positioning.
-NARRATION: Drill: Elbow alignment check against a 90-degree wall frame
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -124,7 +123,6 @@ COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Form the 'pharaoh' signature pose framing the head or chest with horizontal and vertical forearm lines
 NARRATION: Step 4: Shift wrist angles sharply on the backbeat, forming a closed square or geometric box
-NARRATION: Drill: Wrist hinges maintaining flat palm planes on counts 1, 2, 3, 4
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
@@ -133,7 +131,6 @@ COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Holding the static 'pharaoh' pose for 8 steady counts
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -141,9 +138,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Slanted, non-perpendicular angles, soft wrist bends, and losing rhythm during fast transitions.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform all arm, wrist, and finger tutting sequences while comfortably seated upright in an armless chair. · For children: Play 'Shape Shifter' where dancers freeze their arms into squares, triangles, or Egyptian statues whenever the music stops.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform all arm, wrist, and finger tutting sequences while comfortably seated upright in an armless chair. · For children: Play 'Shape Shifter' where dancers freeze their arms into squares, triangles, or Egyptian statues whenever the music stops. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).
@@ -153,18 +148,18 @@ ON SCREEN: Track: lesson_full at 105 bpm
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master static right angles and basic wrist articulation..
+NARRATION: You can now: the first steps of Tutting (dance).
 NARRATION: Originally developed for social exchange, talent shows, and competitive battles where dancers aim to outperform rivals through improvisation, illusion, and visual precision.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Connect two arms to form continuous closing and opening boxes. · 13 min
+## Chapter 2 · Building the dance — the building the dance of Tutting (dance) · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Connect two arms to form continuous closing and opening boxes..
-NARRATION: Level: Level 2: The Geometric Box. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Tutting (dance).
+NARRATION: Level: intermediate. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -185,7 +180,6 @@ MUSIC: lesson_slow (clicks only until the step lands)
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Transition arms sequentially between right-angled configurations in time with the snare hit
-NARRATION: Drill: Upper and lower arm parallel matching drills
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -194,7 +188,6 @@ COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Pharaoh: Right-angled upper body framing gesture with wrists and elbows bent in imitation of Ancient Egyptian pictorial figures.
 NARRATION: Box Formation: Aligning two forearms and hands to enclose a neat geometric rectangle or square.
-NARRATION: Drill: Four-count box slide and lock
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -204,7 +197,6 @@ COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Transitioning between three distinct angular levels on the backbeat
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -212,9 +204,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Slanted, non-perpendicular angles, soft wrist bends, and losing rhythm during fast transitions.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform all arm, wrist, and finger tutting sequences while comfortably seated upright in an armless chair. · For children: Play 'Shape Shifter' where dancers freeze their arms into squares, triangles, or Egyptian statues whenever the music stops.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform all arm, wrist, and finger tutting sequences while comfortably seated upright in an armless chair. · For children: Play 'Shape Shifter' where dancers freeze their arms into squares, triangles, or Egyptian statues whenever the music stops. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).
@@ -224,18 +214,18 @@ ON SCREEN: Track: lesson_full at 105 bpm
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Connect two arms to form continuous closing and opening boxes..
+NARRATION: You can now: the building the dance of Tutting (dance).
 NARRATION: Pioneering poppers who integrate tutting and related funk styles include Boogaloo Sam (Sam Solomon), Boogaloo Shrimp (Michael Chambers), Popin' Pete, Mr. Wiggles, Suga Pop, Salah Benlemqawanssa, Skeeter Rabbit, Slim Boogie, Mr. Animation, and Poppin John.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Integrate rapid shifts and basic finger tutting geometry. · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Tutting (dance) · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Integrate rapid shifts and basic finger tutting geometry..
-NARRATION: Level: Level 3: Micro-Speed and Finger Precision. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Tutting (dance).
+NARRATION: Level: advanced. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -257,7 +247,6 @@ MUSIC: lesson_slow (clicks only until the step lands)
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Shift wrist angles sharply on the backbeat, forming a closed square or geometric box
 NARRATION: Step 2: Transition arms sequentially between right-angled configurations in time with the snare hit
-NARRATION: Drill: Finger-box square creation drill using thumbs and index fingers
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -265,7 +254,6 @@ COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Finger Tutting: Sub-style isolating individual fingers and joints into miniature geometric boxes and angles.
-NARRATION: Drill: Alternating large arm boxes with miniature finger tuts across 8 counts
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -275,7 +263,6 @@ COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Freestyle angular improvisation within a 100 bpm funk groove
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -283,9 +270,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Slanted, non-perpendicular angles, soft wrist bends, and losing rhythm during fast transitions.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform all arm, wrist, and finger tutting sequences while comfortably seated upright in an armless chair. · For children: Play 'Shape Shifter' where dancers freeze their arms into squares, triangles, or Egyptian statues whenever the music stops.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform all arm, wrist, and finger tutting sequences while comfortably seated upright in an armless chair. · For children: Play 'Shape Shifter' where dancers freeze their arms into squares, triangles, or Egyptian statues whenever the music stops. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).
@@ -295,7 +280,7 @@ ON SCREEN: Track: lesson_full at 105 bpm
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Integrate rapid shifts and basic finger tutting geometry..
+NARRATION: You can now: the dancing it fully of Tutting (dance).
 NARRATION: Rooted in the Oakland boogaloo cultural movement, pantomime influences (such as Robert Shields' robotic isolations), and the California funk styles propagated by the Electric Boogaloos; it influenced modern hip hop, liquid dance, digits, and turfing.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

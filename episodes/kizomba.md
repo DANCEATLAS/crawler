@@ -2,7 +2,7 @@
 
 *Status: draft · built 2026-12-26 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): a verified recording to listen to; the hero video's vision check; licensed images (3 needed)
+**Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; the hero video's vision check; licensed images (3 needed)
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)
@@ -45,12 +45,13 @@ MUSIC: diegetic (the video's own sound), underscore under narration
 NARRATION: Kizomba music is built on a 4/4 time signature defined by a distinct electronic percussion pulse known as the batida.
 NARRATION: The rhythmic structure features a strong primary strike on beat 1, followed by two syncopated lighter taps before beat 2, and a fourth softer syncopated strike.
 NARRATION: Listen for the Electronic drum machine, Synthesizer, Electric bass, Surdo drum.
-NARRATION: The pulse is 4/4 at about 95 beats a minute.
+NARRATION: The pulse is 4/4.
 NARRATION: A slow, insistent 4/4 electronic rhythm dominated by a prominent synthetic bass drum beat on 1, light syncopated hi-hat taps, warm synth pads, clean rhythm guitar chords, and smooth Portuguese vocal melodies.
 ON SCREEN: Instrument names on screen as each is mentioned
 ON SCREEN: Listen later: Fila da Goda — Landrick; Não Me Toca — Anselmo Ralph; Rebound Chick — Nelson Freitas
 ON SCREEN: Waveform or rhythm-pattern graphic: Batida pulse: Heavy beat on 1, syncopated soft double tap leading to beat 2, syncopated soft fourth tap
 MUSIC: the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original
+NEEDS: tempo
 
 ### 6. The costume and the setting (60 s) · `costume`
 NARRATION: Traditionally danced at informal social events, family weddings, and street gatherings such as Kizomba Na Rua in Luanda, Kizomba requires no specialized costume beyond neat social attire allowing fluid leg movement.
@@ -92,11 +93,11 @@ NARRATION: Sources: 6 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master frame connection and basic 2-tempo and 3-tempo walking steps · 13 min
+## Chapter 1 · First steps — the first steps of Kizomba · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master frame connection and basic 2-tempo and 3-tempo walking steps.
-NARRATION: Level: Beginner. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Kizomba.
+NARRATION: Level: beginner. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -112,14 +113,14 @@ NARRATION: Count: 1-2-3-4-5-6-7-8. The meter is 4/4.
 NARRATION: Rhythm pattern: Batida pulse: Heavy beat on 1, syncopated soft double tap leading to beat 2, syncopated soft fourth tap.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 66 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: 2-tempo basic (marqua): Step side left, tap/close right foot; step side right, tap/close left foot
 NARRATION: Step 2: 3-tempo basic: Step side, step back/in place, tap/close feet maintaining smooth torso transfer
 NARRATION: Footwork from the sources: Grounded gliding steps executed on odd counts (3 or 5 tempos) or basic 2-tempo transfers; heels touch floor smoothly with subtle weight shifts
-NARRATION: Drill: Solo weight transfers matching the 4/4 batida beat
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -128,7 +129,6 @@ COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Saída garçon (5 counts): Leader steps forward out of the dance line to the left on count 1-2, reconnecting on counts 3-5
 NARRATION: Step 4: Saída fille (5 counts): Follower steps forward and exits the dance line to the leader's right across 4-5 counts before returning
-NARRATION: Drill: Partner frame lock practice focusing on torso guidance
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
@@ -137,7 +137,6 @@ COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Basic 2-tempo marqua side-to-side step exercise
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -148,30 +147,28 @@ NARRATION: Teachers of this dance warn against: bringing your heels up
 NARRATION: Teachers of this dance warn against: bringing the balls of your feet up
 NARRATION: Teachers of this dance warn against: pushing your bum out
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Seated in a comfortable chair, seniors tap feet to the 4/4 batida tempo (1, 2, 3, 4) while maintaining gentle upper-body posture and performing smooth side-to-side ribcage and arm sways with a partner. · For children: Follow-the-Leader rhythmic game: children form partner pairs and copy simple 2-step side taps and forward caminadas in time with a fun drumbeat.
 MUSIC: silence
-OPTIONS: Seated or supported option: Seated in a comfortable chair, seniors tap feet to the 4/4 batida tempo (1, 2, 3, 4) while maintaining gentle upper-body posture and performing smooth side-to-side ribcage and arm sways with a partner. · For children: Follow-the-Leader rhythmic game: children form partner pairs and copy simple 2-step side taps and forward caminadas in time with a fun drumbeat. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4-5-6-7-8.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 95 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master frame connection and basic 2-tempo and 3-tempo walking steps.
+NARRATION: You can now: the first steps of Kizomba.
 NARRATION: Derived from the Kimbundu word for 'party', Kizomba embodies warmth, intimacy, and non-verbal communication between partners.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Execute smooth saídas and rhythmic weight transitions · 13 min
+## Chapter 2 · Building the dance — the building the dance of Kizomba · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Execute smooth saídas and rhythmic weight transitions.
-NARRATION: Level: Intermediate. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Kizomba.
+NARRATION: Level: intermediate. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -187,13 +184,13 @@ NARRATION: Count: 1-2-3-4-5-6-7-8. The meter is 4/4.
 NARRATION: Rhythm pattern: Batida pulse: Heavy beat on 1, syncopated soft double tap leading to beat 2, syncopated soft fourth tap.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 66 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Vírgula: Executed quarter turns with weight transfers and syncopated tap (marqua) to achieve half or full rotations
 NARRATION: Step 2: Tarraxa stance: Stationary hip articulation matching low-frequency musical pauses without walking steps
-NARRATION: Drill: 5-count Saída Fille entry and exit stepping drill
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -202,7 +199,6 @@ COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Marqua (2-Tempo Basic): Side-to-side weight transfer ending in a grounded tap with feet joined before reversing direction
 NARRATION: Saída Fille: A 5-count walking sequence where the follower is guided out of the main dance line to the side before stepping back into frame
-NARRATION: Drill: 5-count Saída Garçon out-of-line footwork drill
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -212,7 +208,6 @@ COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Ginga hip figure-8 continuous walking exercises for followers
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -223,30 +218,28 @@ NARRATION: Teachers of this dance warn against: bringing your heels up
 NARRATION: Teachers of this dance warn against: bringing the balls of your feet up
 NARRATION: Teachers of this dance warn against: pushing your bum out
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Seated in a comfortable chair, seniors tap feet to the 4/4 batida tempo (1, 2, 3, 4) while maintaining gentle upper-body posture and performing smooth side-to-side ribcage and arm sways with a partner. · For children: Follow-the-Leader rhythmic game: children form partner pairs and copy simple 2-step side taps and forward caminadas in time with a fun drumbeat.
 MUSIC: silence
-OPTIONS: Seated or supported option: Seated in a comfortable chair, seniors tap feet to the 4/4 batida tempo (1, 2, 3, 4) while maintaining gentle upper-body posture and performing smooth side-to-side ribcage and arm sways with a partner. · For children: Follow-the-Leader rhythmic game: children form partner pairs and copy simple 2-step side taps and forward caminadas in time with a fun drumbeat. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4-5-6-7-8.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Closed partner position progressing smoothly along a circular or linear dance line, with occasional side-by-side saídas
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 95 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Execute smooth saídas and rhythmic weight transitions.
+NARRATION: You can now: the building the dance of Kizomba.
 NARRATION: Prominent figures include musical creator Eduardo Paím, early semba dance pioneers Mateus Pele do Zangado, João Cometa, Joana Perna Mbunco, Jack Rumba, and Bel do Samba, as well as percussionist Bibi 'o rei da passada'.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Integrate turning vírgulas, circular corridinho, and stationary tarraxa musicality · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Kizomba · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Integrate turning vírgulas, circular corridinho, and stationary tarraxa musicality.
-NARRATION: Level: Advanced. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Kizomba.
+NARRATION: Level: advanced. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -262,13 +255,13 @@ NARRATION: Count: 1-2-3-4-5-6-7-8. The meter is 4/4.
 NARRATION: Rhythm pattern: Batida pulse: Heavy beat on 1, syncopated soft double tap leading to beat 2, syncopated soft fourth tap.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 66 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Vírgula: Executed quarter turns with weight transfers and syncopated tap (marqua) to achieve half or full rotations
 NARRATION: Step 2: Tarraxa stance: Stationary hip articulation matching low-frequency musical pauses without walking steps
-NARRATION: Drill: Vírgula quarter-turn combination with syncopated tap stops
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -277,7 +270,6 @@ COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Ginga: Continuous figure-eight hip rotation performed by female dancers during forward and backward caminadas
 NARRATION: Tarraxa: Stationary body frame articulation marking low-frequency bass hits during drumless musical bridges
-NARRATION: Drill: Corridinho circular path movement keeping upper frame steady
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -287,7 +279,6 @@ COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Tarraxa hip articulation transitions during drumless musical breaks
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -298,19 +289,17 @@ NARRATION: Teachers of this dance warn against: bringing your heels up
 NARRATION: Teachers of this dance warn against: bringing the balls of your feet up
 NARRATION: Teachers of this dance warn against: pushing your bum out
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Seated in a comfortable chair, seniors tap feet to the 4/4 batida tempo (1, 2, 3, 4) while maintaining gentle upper-body posture and performing smooth side-to-side ribcage and arm sways with a partner. · For children: Follow-the-Leader rhythmic game: children form partner pairs and copy simple 2-step side taps and forward caminadas in time with a fun drumbeat.
 MUSIC: silence
-OPTIONS: Seated or supported option: Seated in a comfortable chair, seniors tap feet to the 4/4 batida tempo (1, 2, 3, 4) while maintaining gentle upper-body posture and performing smooth side-to-side ribcage and arm sways with a partner. · For children: Follow-the-Leader rhythmic game: children form partner pairs and copy simple 2-step side taps and forward caminadas in time with a fun drumbeat. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4-5-6-7-8.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Closed partner position progressing smoothly along a circular or linear dance line, with occasional side-by-side saídas
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 95 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Integrate turning vírgulas, circular corridinho, and stationary tarraxa musicality.
+NARRATION: You can now: the dancing it fully of Kizomba.
 NARRATION: Kizomba stems from Angolan semba, semba lento, kilapanga, and earlier party dances such as caduque and rebita, fused with Antillean zouk percussion.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts
@@ -319,9 +308,9 @@ MUSIC: theme (10 s)
 
 ## Music brief (original, copyright-free)
 
-Original instrumental composition in the musical world of Kizomba (Angola). Meter 4/4. Tempo about 95 bpm. Rhythm pattern: Batida pulse: Heavy beat on 1, syncopated soft double tap leading to beat 2, syncopated soft fourth tap. Instruments: Electronic drum machine, Synthesizer, Electric bass, Surdo drum, Hi-hat cymbal (prato de choque), Rhythm guitar. Vocal style: Smooth, romantic, melismatic lead vocals sung primarily in Angolan Portuguese or Cape Verdean Creole. Form: Intro without heavy drum, verse-chorus structure over repeating 8-bar batida cycles, musical break/bridge with muted drum beat. Mood: romantic, sensuous, insistent, smooth, warm. It should sound like this: A slow, insistent 4/4 electronic rhythm dominated by a prominent synthetic bass drum beat on 1, light syncopated hi-hat taps, warm synth pads, clean rhythm guitar chords, and smooth Portuguese vocal melodies. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
+Original instrumental composition in the musical world of Kizomba (Angola). Meter 4/4. Rhythm pattern: Batida pulse: Heavy beat on 1, syncopated soft double tap leading to beat 2, syncopated soft fourth tap. Instruments: Electronic drum machine, Synthesizer, Electric bass, Surdo drum, Hi-hat cymbal (prato de choque), Rhythm guitar. Vocal style: Smooth, romantic, melismatic lead vocals sung primarily in Angolan Portuguese or Cape Verdean Creole. Form: Intro without heavy drum, verse-chorus structure over repeating 8-bar batida cycles, musical break/bridge with muted drum beat. Mood: romantic, sensuous, insistent, smooth, warm. It should sound like this: A slow, insistent 4/4 electronic rhythm dominated by a prominent synthetic bass drum beat on 1, light syncopated hi-hat taps, warm synth pads, clean rhythm guitar chords, and smooth Portuguese vocal melodies. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
 
-Tracks: theme (cold open and closing, 30 s); underscore (narration bed, low dynamics, 180 s); lesson_slow (chapters: step practice, 240 s, 66 bpm); lesson_full (chapters: dance it to the music, 240 s, 95 bpm)
+Tracks: theme (cold open and closing, 30 s); underscore (narration bed, low dynamics, 180 s); lesson_slow (chapters: step practice, 240 s); lesson_full (chapters: dance it to the music, 240 s)
 
 Listen before composing (never copy): Fila da Goda — Landrick; Não Me Toca — Anselmo Ralph; Rebound Chick — Nelson Freitas
 

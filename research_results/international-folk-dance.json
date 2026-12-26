@@ -116,7 +116,7 @@
    "level_notes": "Most clubs are open to the public and require no experience; master teachers provide tiered instruction."
   },
   "music_profile": {
-   "tempo_bpm": "60-160",
+   "tempo_bpm": "not described in sources",
    "meter": "Variable",
    "rhythm_pattern": "Varies from steady polkas to additive Balkan rhythms.",
    "instruments": [
@@ -202,42 +202,14 @@
     "A night at The Intersection coffeehouse in 1960s Los Angeles.",
     "The modern-day Stockton Folk Dance Camp, showing generations dancing together."
    ],
-   "lesson_ladder": [
-    {
-     "level": "The Circle",
-     "goal": "Master the basic 'V' hold and counter-clockwise walk.",
-     "drills": [
-      "Walking to a steady 2/4 beat",
-      "Maintaining equal spacing in the circle",
-      "Simple side-close steps"
-     ]
-    },
-    {
-     "level": "The Grapevine",
-     "goal": "Learn the fundamental cross-step used in many cultures.",
-     "drills": [
-      "Slow cross-front, side, cross-back",
-      "Increasing speed to match a Balkan rhythm",
-      "Adding the 'W' hand hold"
-     ]
-    },
-    {
-     "level": "The Rhythm Shift",
-     "goal": "Transition between different ethnic styles.",
-     "drills": [
-      "Switching from a 2/4 polka to a 7/8 Balkan step",
-      "Changing posture from upright to grounded",
-      "Learning a short Israeli choreographed sequence"
-     ]
-    }
-   ],
+   "lesson_ladder": [],
    "visual_motifs": [
     "Interlocked hands in a long line",
     "Spinning couples in Scandinavian dress",
     "Dust rising from a gym floor",
     "A vintage accordion player"
    ],
-   "instructor_persona": "An elder 'master teacher' with a deep knowledge of global history and a welcoming, communal spirit.",
+   "instructor_persona": "",
    "music_cue": "A medley transitioning from a Swedish fiddle tune to a Bulgarian brass band."
   },
   "connections": [
@@ -259,27 +231,7 @@
   ],
   "tradition_status": "living",
   "adaptations": {
-   "seniors": {
-    "seated_version": "Perform hand-hold patterns and rhythmic foot tapping while seated in a circle.",
-    "standing_version": "Focus on slow-tempo circle walks with stable hand-hold support.",
-    "tempo_and_range": "Reduce tempo by 20%; limit cross-over steps to avoid tripping.",
-    "counts": "Use clear 1-2, 1-2-3 vocal cues.",
-    "avoid": [
-     "Rapid pivots",
-     "Jumps",
-     "High-impact stamps"
-    ]
-   },
-   "children": {
-    "game_version": "A 'follow the leader' circle where the leader changes the ethnic style every minute.",
-    "duration_minutes": "20",
-    "counts": "Simplified 4-count phrases.",
-    "avoid": [
-     "Complex odd meters",
-     "Long periods of instruction",
-     "Strict posture requirements"
-    ]
-   },
+   "withheld": "not written: nothing in the sources teaches it",
    "derived": true
   },
   "confidence": 1.0,
@@ -447,5 +399,10 @@
  "unesco_ref": null,
  "unesco_related": null,
  "coords": null,
- "llm_calls": 39
+ "llm_calls": 39,
+ "tempo_check": {
+  "on": "2026-12-26",
+  "stands_in_the_sources": false,
+  "was": "60-160"
+ }
 }

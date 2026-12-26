@@ -94,11 +94,11 @@ NARRATION: Sources: 4 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — The Heartbeat · 13 min
+## Chapter 1 · First steps — the first steps of Bullerengue · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: The Heartbeat.
-NARRATION: Level: 1. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Bullerengue.
+NARRATION: Level: beginner. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -122,7 +122,6 @@ NEEDS: tempo
 NARRATION: Step 1: Maintain an upright, vertical posture.
 NARRATION: Step 2: Execute short, shuffling steps (paso corto) similar to cumbia.
 NARRATION: Footwork from the sources: Short steps (paso corto) similar to cumbia, maintaining contact with the ground.
-NARRATION: Drill: Clapping on the off-beat with the chorus
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 8
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -131,7 +130,6 @@ COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Clap hands high in the air in synchronization with the chorus.
 NARRATION: Step 4: Grasp the edges of the pollerón skirt to create flowing waves.
-NARRATION: Drill: Finding the steady pulse of the llamador
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
@@ -148,9 +146,7 @@ MUSIC: lesson_slow then lesson_full
 NARRATION: Avoid excessive torso swaying or disconnected arm movements; the dance must remain grounded.
 NARRATION: Teachers of this dance warn against: la falda nunca se toma de la punta
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the call-and-response singing and handclaps while seated; use upper body swaying to mimic skirt work. · For children: A 'follow the leader' line where children mimic the cantadora's calls and the lead dancer's skirt movements.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the call-and-response singing and handclaps while seated; use upper body swaying to mimic skirt work. · For children: A 'follow the leader' line where children mimic the cantadora's calls and the lead dancer's skirt movements. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4-5-6-7-8.
@@ -160,18 +156,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: The Heartbeat.
+NARRATION: You can now: the first steps of Bullerengue.
 NARRATION: Originally a rite of passage for young women, it now serves as a celebration of Afro-descendant identity and fertility.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — The Grounded Step · 13 min
+## Chapter 2 · Building the dance — the building the dance of Bullerengue · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: The Grounded Step.
-NARRATION: Level: 2. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Bullerengue.
+NARRATION: Level: intermediate. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -193,7 +189,6 @@ NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Perform circular figures symbolizing fertility offerings.
-NARRATION: Drill: The 'paso corto' shuffle
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 8
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -201,7 +196,6 @@ COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Manejo de pollerón: Using the wide skirt to create visual figures representing fertility.
-NARRATION: Drill: Maintaining the upright 'erguida' posture while moving
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -219,9 +213,7 @@ MUSIC: lesson_slow then lesson_full
 NARRATION: Avoid excessive torso swaying or disconnected arm movements; the dance must remain grounded.
 NARRATION: Teachers of this dance warn against: la falda nunca se toma de la punta
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the call-and-response singing and handclaps while seated; use upper body swaying to mimic skirt work. · For children: A 'follow the leader' line where children mimic the cantadora's calls and the lead dancer's skirt movements.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the call-and-response singing and handclaps while seated; use upper body swaying to mimic skirt work. · For children: A 'follow the leader' line where children mimic the cantadora's calls and the lead dancer's skirt movements. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4-5-6-7-8.
@@ -231,18 +223,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: The Grounded Step.
+NARRATION: You can now: the building the dance of Bullerengue.
 NARRATION: Key figures include Petrona Martínez, Totó la Momposina, Graciela Salgado, Irene Martínez, Etelvina Maldonado, and Ceferina Banquez.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — The Pollerón · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Bullerengue · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: The Pollerón.
-NARRATION: Level: 3. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Bullerengue.
+NARRATION: Level: advanced. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -265,7 +257,6 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Grasp the edges of the pollerón skirt to create flowing waves.
 NARRATION: Step 2: Perform circular figures symbolizing fertility offerings.
-NARRATION: Drill: Coordinated skirt waves with the footwork
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 8
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -273,7 +264,6 @@ COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Manejo de pollerón: Using the wide skirt to create visual figures representing fertility.
-NARRATION: Drill: Basic circular floor patterns
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -291,9 +281,7 @@ MUSIC: lesson_slow then lesson_full
 NARRATION: Avoid excessive torso swaying or disconnected arm movements; the dance must remain grounded.
 NARRATION: Teachers of this dance warn against: la falda nunca se toma de la punta
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the call-and-response singing and handclaps while seated; use upper body swaying to mimic skirt work. · For children: A 'follow the leader' line where children mimic the cantadora's calls and the lead dancer's skirt movements.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the call-and-response singing and handclaps while seated; use upper body swaying to mimic skirt work. · For children: A 'follow the leader' line where children mimic the cantadora's calls and the lead dancer's skirt movements. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4-5-6-7-8.
@@ -303,7 +291,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: The Pollerón.
+NARRATION: You can now: the dancing it fully of Bullerengue.
 NARRATION: Bullerengue is a foundational 'baile cantado' that has influenced other Caribbean rhythms like cumbia.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

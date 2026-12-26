@@ -172,7 +172,7 @@
    "level_notes": "Levels range from Beginner (D-class) to Amateur/Professional (S-class)."
   },
   "music_profile": {
-   "tempo_bpm": "26-62 bpm (varies by dance)",
+   "tempo_bpm": "not described in sources",
    "meter": "Varies by dance (e.g., 3/4 for Waltz, 4/4 for Cha-Cha)",
    "rhythm_pattern": "Strictly defined by the specific dance style.",
    "instruments": [
@@ -236,23 +236,13 @@
     "The inclusion of Para dancesport.",
     "A look at the training required for competition."
    ],
-   "lesson_ladder": [
-    {
-     "level": "Beginner",
-     "goal": "Master basic posture and weight transfer.",
-     "drills": [
-      "Spine alignment",
-      "Basic step rhythm",
-      "Weight shifting"
-     ]
-    }
-   ],
+   "lesson_ladder": [],
    "visual_motifs": [
     "Tails and flowing dresses",
     "The geometry of the dance floor",
     "Heart rate monitors"
    ],
-   "instructor_persona": "Professional competitive dancer and coach.",
+   "instructor_persona": "",
    "music_cue": "Upbeat, rhythmic ballroom track."
   },
   "connections": [
@@ -264,24 +254,7 @@
   ],
   "tradition_status": "living",
   "adaptations": {
-   "seniors": {
-    "seated_version": "Para dancesport categories allow for wheelchair participation.",
-    "standing_version": "Reduced tempo and range of motion.",
-    "tempo_and_range": "Lowered intensity.",
-    "counts": "Simplified.",
-    "avoid": [
-     "High-impact jumps",
-     "Extreme spinal rotation"
-    ]
-   },
-   "children": {
-    "game_version": "Simplified rhythm games.",
-    "duration_minutes": "Shortened rounds.",
-    "counts": "Simplified.",
-    "avoid": [
-     "Complex technical lifts"
-    ]
-   },
+   "withheld": "not written: nothing in the sources teaches it",
    "derived": true
   },
   "confidence": 1.0,
@@ -437,5 +410,10 @@
  "unesco_ref": null,
  "unesco_related": null,
  "coords": null,
- "llm_calls": 84
+ "llm_calls": 84,
+ "tempo_check": {
+  "on": "2026-12-26",
+  "stands_in_the_sources": false,
+  "was": "26-62 bpm (varies by dance)"
+ }
 }

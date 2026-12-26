@@ -93,11 +93,11 @@ NARRATION: Sources: 5 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the basic serpentine wrist wave and circular step rhythm · 13 min
+## Chapter 1 · First steps — the first steps of Kalbelia · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the basic serpentine wrist wave and circular step rhythm.
-NARRATION: Level: Beginner. Difficulty of the dance overall: advanced.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Kalbelia.
+NARRATION: Level: beginner. Difficulty of the dance overall: advanced.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -121,7 +121,6 @@ NEEDS: tempo
 NARRATION: Step 1: Circular stepping pattern in sync with the dholak and khanjari beats
 NARRATION: Step 2: Serpentine wrist undulation and body sways imitating snake movement
 NARRATION: Footwork from the sources: Fast circular steps and foot taps accelerating into rapid stationary twirling
-NARRATION: Drill: Practice lateral wrist undulations to 4/4 percussion count
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -129,7 +128,6 @@ COUNTS: count the Duple or quadruple pulse accelerating rapidly bar out loud, th
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Accelerating continuous central twirls causing the lehenga skirt to flare outward
-NARRATION: Drill: Step-touch in a circle keeping upper body fluid
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: count the Duple or quadruple pulse accelerating rapidly bar out loud, then in pairs of bars · repetitions: 3
@@ -145,9 +143,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid rigid torso posturing or sudden halts during spin acceleration.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Seated torso undulations and serpentine arm/wrist gestures performed to percussion beats. · For children: Snake Charmer Freeze Game: Children move like serpents during music and spin when the drum speeds up, freezing when the poongi stops.
 MUSIC: silence
-OPTIONS: Seated or supported option: Seated torso undulations and serpentine arm/wrist gestures performed to percussion beats. · For children: Snake Charmer Freeze Game: Children move like serpents during music and spin when the drum speeds up, freezing when the poongi stops. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: count the Duple or quadruple pulse accelerating rapidly bar out loud, then in pairs of bars.
@@ -157,18 +153,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the basic serpentine wrist wave and circular step rhythm.
+NARRATION: You can now: the first steps of Kalbelia.
 NARRATION: Kalbelia is performed as a joyful celebration during major cultural festivals, such as Holi (the festival of colors), as well as weddings and community gatherings.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Coordinate torso sways with accelerating footwork turns · 13 min
+## Chapter 2 · Building the dance — the building the dance of Kalbelia · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Coordinate torso sways with accelerating footwork turns.
-NARRATION: Level: Intermediate. Difficulty of the dance overall: advanced.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Kalbelia.
+NARRATION: Level: intermediate. Difficulty of the dance overall: advanced.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -191,7 +187,6 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Circular stepping pattern in sync with the dholak and khanjari beats
 NARRATION: Step 2: Serpentine wrist undulation and body sways imitating snake movement
-NARRATION: Drill: Practice progressive turning on two feet
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -201,7 +196,6 @@ COUNTS: count the Duple or quadruple pulse accelerating rapidly bar out loud, th
 NARRATION: Step 3: Accelerating continuous central twirls causing the lehenga skirt to flare outward
 NARRATION: Skirt Flare Spin: Continuous high-speed turning that expands the mirror-embroidered lehenga into a flat rotating disk.
 NARRATION: Serpentine Wave: Sinuous side-to-side torso and hand motion replicating snake movement.
-NARRATION: Drill: Torso twisting while sustaining continuous step patterns
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -218,9 +212,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid rigid torso posturing or sudden halts during spin acceleration.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Seated torso undulations and serpentine arm/wrist gestures performed to percussion beats. · For children: Snake Charmer Freeze Game: Children move like serpents during music and spin when the drum speeds up, freezing when the poongi stops.
 MUSIC: silence
-OPTIONS: Seated or supported option: Seated torso undulations and serpentine arm/wrist gestures performed to percussion beats. · For children: Snake Charmer Freeze Game: Children move like serpents during music and spin when the drum speeds up, freezing when the poongi stops. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: count the Duple or quadruple pulse accelerating rapidly bar out loud, then in pairs of bars.
@@ -230,18 +222,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Coordinate torso sways with accelerating footwork turns.
+NARRATION: You can now: the building the dance of Kalbelia.
 NARRATION: Dr. Gulabo Sapera is the most prominent figure associated with Kalbelia dance.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Execute high-speed continuous twirls and acrobatic bends · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Kalbelia · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Execute high-speed continuous twirls and acrobatic bends.
-NARRATION: Level: Advanced. Difficulty of the dance overall: advanced.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Kalbelia.
+NARRATION: Level: advanced. Difficulty of the dance overall: advanced.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -264,7 +256,6 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Serpentine wrist undulation and body sways imitating snake movement
 NARRATION: Step 2: Accelerating continuous central twirls causing the lehenga skirt to flare outward
-NARRATION: Drill: Sustained spinning technique focusing on skirt extension
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -273,7 +264,6 @@ COUNTS: count the Duple or quadruple pulse accelerating rapidly bar out loud, th
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Skirt Flare Spin: Continuous high-speed turning that expands the mirror-embroidered lehenga into a flat rotating disk.
 NARRATION: Serpentine Wave: Sinuous side-to-side torso and hand motion replicating snake movement.
-NARRATION: Drill: Acrobatic backbend entry and recovery drills
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -290,9 +280,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid rigid torso posturing or sudden halts during spin acceleration.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Seated torso undulations and serpentine arm/wrist gestures performed to percussion beats. · For children: Snake Charmer Freeze Game: Children move like serpents during music and spin when the drum speeds up, freezing when the poongi stops.
 MUSIC: silence
-OPTIONS: Seated or supported option: Seated torso undulations and serpentine arm/wrist gestures performed to percussion beats. · For children: Snake Charmer Freeze Game: Children move like serpents during music and spin when the drum speeds up, freezing when the poongi stops. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: count the Duple or quadruple pulse accelerating rapidly bar out loud, then in pairs of bars.
@@ -302,7 +290,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Execute high-speed continuous twirls and acrobatic bends.
+NARRATION: You can now: the dancing it fully of Kalbelia.
 NARRATION: The tradition traces its spiritual lineage to Kanlipar, the 12th disciple of Guru Gorakhnath, and Sage Kanifnath of the Nath Shaiva tradition.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

@@ -2,6 +2,8 @@
 
 *Status: withheld-chapters · built 2026-12-26 · judge 9.5 · 6/6 claims verified · narration assembled from the profile*
 
+**Gaps** (handed to the research queue): tempo (bpm)
+
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** none: the teaching of this dance is withheld
 **Say it:** Limbo (dance)
@@ -43,12 +45,13 @@ MUSIC: diegetic (the video's own sound), underscore under narration
 NARRATION: Limbo performance relies on Afro-Caribbean drum patterns, calypso rhythms, and soca arrangements.
 NARRATION: In Jamaica during the 1950s, limbo mento tracks were structured around clave rhythms.
 NARRATION: Listen for the Steelpan drums, Hand drums, Percussion.
-NARRATION: The pulse is 4/4 at about 100 beats a minute.
+NARRATION: The pulse is 4/4.
 NARRATION: Bright steelpan melodies and driven Afro-Caribbean hand drum syncopation anchored by steady percussion, frequently accompanied by call-and-response chants.
 ON SCREEN: Instrument names on screen as each is mentioned
 ON SCREEN: Listen later: Limbo Rock — Chubby Checker; Limbo Break — Brigo (Samuel Abrahams); Limbo — Lord Tickler and Calypsonians
 ON SCREEN: Waveform or rhythm-pattern graphic: Afro-Caribbean calypso beat or Jamaican mento clave rhythm.
 MUSIC: the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original
+NEEDS: tempo
 
 ### 6. The costume and the setting (60 s) · `costume`
 NARRATION: Limbo is performed on stage, in community spaces during Trinidadian Carnival, at the Prime Minister's Best Village Competition, in skating rinks, and on resort grounds.
@@ -88,9 +91,9 @@ MUSIC: theme (20 s)
 
 ## Music brief (original, copyright-free)
 
-Original instrumental composition in the musical world of Limbo (dance) (Trinidad and Tobago). Meter 4/4. Tempo about 100 bpm. Rhythm pattern: Afro-Caribbean calypso beat or Jamaican mento clave rhythm.. Instruments: Steelpan drums, Hand drums, Percussion. Vocal style: Upbeat call-and-response vocal chants and lively calypso singing.. Form: Strophic song structure with repeating rhythmic chorus sections.. Mood: festive, energetic, rhythmic, playful. It should sound like this: Bright steelpan melodies and driven Afro-Caribbean hand drum syncopation anchored by steady percussion, frequently accompanied by call-and-response chants. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
+Original instrumental composition in the musical world of Limbo (dance) (Trinidad and Tobago). Meter 4/4. Rhythm pattern: Afro-Caribbean calypso beat or Jamaican mento clave rhythm.. Instruments: Steelpan drums, Hand drums, Percussion. Vocal style: Upbeat call-and-response vocal chants and lively calypso singing.. Form: Strophic song structure with repeating rhythmic chorus sections.. Mood: festive, energetic, rhythmic, playful. It should sound like this: Bright steelpan melodies and driven Afro-Caribbean hand drum syncopation anchored by steady percussion, frequently accompanied by call-and-response chants. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
 
-Tracks: theme (cold open and closing, 30 s); underscore (narration bed, low dynamics, 180 s); lesson_slow (chapters: step practice, 240 s, 70 bpm); lesson_full (chapters: dance it to the music, 240 s, 100 bpm)
+Tracks: theme (cold open and closing, 30 s); underscore (narration bed, low dynamics, 180 s); lesson_slow (chapters: step practice, 240 s); lesson_full (chapters: dance it to the music, 240 s)
 
 Listen before composing (never copy): Limbo Rock — Chubby Checker; Limbo Break — Brigo (Samuel Abrahams); Limbo — Lord Tickler and Calypsonians; Limbo — Denzil Laing & the Wrigglers; Limbo Rock — Chubby Checker (1962)
 

@@ -79,11 +79,11 @@ NARRATION: Sources: 4 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the polyrhythmic clapping rhythm and basic lower stance. · 13 min
+## Chapter 1 · First steps — the first steps of Mbende Jerusarema · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the polyrhythmic clapping rhythm and basic lower stance..
-NARRATION: Level: Beginner. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Mbende Jerusarema.
+NARRATION: Level: beginner. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -107,7 +107,6 @@ NEEDS: tempo
 NARRATION: Step 1: Assume a deep crouched posture with feet grounded.
 NARRATION: Step 2: Jerk both arms rhythmically while stepping in place.
 NARRATION: Footwork from the sources: Forceful right leg ground kicking combined with minimal complex stamping, focusing instead on rapid position changes.
-NARRATION: Drill: Practice matching wooden clapper timing with handclaps.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -116,7 +115,6 @@ COUNTS: count the polyrhythmic bar out loud, then in pairs of bars · repetition
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Vigorously kick the ground with the right leg to strike the soil.
 NARRATION: Step 4: Execute acrobatic waist-shaking and sensual hip rotation in sync with the polyrhythmic drumming.
-NARRATION: Drill: Hold a low crouched stance while keeping the torso fluid.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: count the polyrhythmic bar out loud, then in pairs of bars · repetitions: 3
@@ -132,9 +130,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid relying on complex foot stamping, as the style centers on hip, pelvic, and arm dynamics.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the arm jerking motions and polyrhythmic wooden block handclapping while seated in a sturdy chair. · For children: The Burrowing Mole game where children imitate fast-running moles using arm jerks and light foot taps to the drumbeat.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the arm jerking motions and polyrhythmic wooden block handclapping while seated in a sturdy chair. · For children: The Burrowing Mole game where children imitate fast-running moles using arm jerks and light foot taps to the drumbeat. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: count the polyrhythmic bar out loud, then in pairs of bars.
@@ -144,17 +140,17 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the polyrhythmic clapping rhythm and basic lower stance..
+NARRATION: You can now: the first steps of Mbende Jerusarema.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Execute the mole kick and arm jerking combination. · 13 min
+## Chapter 2 · Building the dance — the building the dance of Mbende Jerusarema · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Execute the mole kick and arm jerking combination..
-NARRATION: Level: Intermediate. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Mbende Jerusarema.
+NARRATION: Level: intermediate. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -176,7 +172,6 @@ NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Advance toward a partner and complete the phrase with a direct pelvic thrust.
-NARRATION: Drill: Jerk arms rhythmically while maintaining a crouch.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -185,7 +180,6 @@ COUNTS: count the polyrhythmic bar out loud, then in pairs of bars · repetition
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Mole Kick: Crouching low while jerking both arms and forcefully kicking the ground with the right leg.
 NARRATION: Pelvic Thrust: An intense, sensual forward pelvic motion executed by paired dancers facing one another.
-NARRATION: Drill: Execute right-leg ground kicks on driving accents.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -202,9 +196,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid relying on complex foot stamping, as the style centers on hip, pelvic, and arm dynamics.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the arm jerking motions and polyrhythmic wooden block handclapping while seated in a sturdy chair. · For children: The Burrowing Mole game where children imitate fast-running moles using arm jerks and light foot taps to the drumbeat.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the arm jerking motions and polyrhythmic wooden block handclapping while seated in a sturdy chair. · For children: The Burrowing Mole game where children imitate fast-running moles using arm jerks and light foot taps to the drumbeat. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: count the polyrhythmic bar out loud, then in pairs of bars.
@@ -214,17 +206,17 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Execute the mole kick and arm jerking combination..
+NARRATION: You can now: the building the dance of Mbende Jerusarema.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Combine waist-shaking with partner pelvic thrust timing. · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Mbende Jerusarema · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Combine waist-shaking with partner pelvic thrust timing..
-NARRATION: Level: Advanced. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Mbende Jerusarema.
+NARRATION: Level: advanced. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -247,7 +239,6 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Execute acrobatic waist-shaking and sensual hip rotation in sync with the polyrhythmic drumming.
 NARRATION: Step 2: Advance toward a partner and complete the phrase with a direct pelvic thrust.
-NARRATION: Drill: Isolate rapid waist-shaking transitions.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -256,7 +247,6 @@ COUNTS: count the polyrhythmic bar out loud, then in pairs of bars · repetition
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Mole Kick: Crouching low while jerking both arms and forcefully kicking the ground with the right leg.
 NARRATION: Pelvic Thrust: An intense, sensual forward pelvic motion executed by paired dancers facing one another.
-NARRATION: Drill: Coordinate the explosive climax thrust opposite a partner.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -273,9 +263,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid relying on complex foot stamping, as the style centers on hip, pelvic, and arm dynamics.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the arm jerking motions and polyrhythmic wooden block handclapping while seated in a sturdy chair. · For children: The Burrowing Mole game where children imitate fast-running moles using arm jerks and light foot taps to the drumbeat.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the arm jerking motions and polyrhythmic wooden block handclapping while seated in a sturdy chair. · For children: The Burrowing Mole game where children imitate fast-running moles using arm jerks and light foot taps to the drumbeat. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: count the polyrhythmic bar out loud, then in pairs of bars.
@@ -285,7 +273,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Combine waist-shaking with partner pelvic thrust timing..
+NARRATION: You can now: the dancing it fully of Mbende Jerusarema.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card

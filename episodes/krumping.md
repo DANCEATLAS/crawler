@@ -2,7 +2,7 @@
 
 *Status: withheld-chapters · built 2026-12-26 · judge 9.85 · 7/7 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): a verified recording to listen to; the hero video's vision check; licensed images (3 needed)
+**Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; the hero video's vision check; licensed images (3 needed)
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** none: the teaching of this dance is withheld
@@ -47,12 +47,13 @@ MUSIC: diegetic (the video's own sound), underscore under narration
 NARRATION: Krumping is danced to upbeat, fast-paced music often referred to as 'Krump Music.' This includes instrumentals with heavy bass and sharp rhythms, such as those produced by the group J-Squad.
 NARRATION: The music is designed to push the 'spazz meter'—the level of hype in a session.
 NARRATION: Listen for the Drum machine, Synthesizer, Heavy bass.
-NARRATION: The pulse is 4/4 at about 120 beats a minute.
+NARRATION: The pulse is 4/4.
 NARRATION: A gritty, bass-heavy electronic sound characterized by rapid-fire percussion and industrial textures that mirror the 'rugged' nature of the dance.
 ON SCREEN: Instrument names on screen as each is mentioned
 ON SCREEN: Listen later: Rize Soundtrack — Flii Stylz; Krumpology — Krump Kings
 ON SCREEN: Waveform or rhythm-pattern graphic: Heavy, aggressive downbeats with sharp, staccato electronic or hip-hop textures.
 MUSIC: the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original
+NEEDS: tempo
 
 ### 6. The costume and the setting (60 s) · `costume`
 NARRATION: Originally performed in the streets of South Central LA, Krumping is now found in 'Battle Zones' (organized competitions) and dance studios.
@@ -94,9 +95,9 @@ MUSIC: theme (20 s)
 
 ## Music brief (original, copyright-free)
 
-Original instrumental composition in the musical world of Krumping (United States). Meter 4/4. Tempo about 120 bpm. Rhythm pattern: Heavy, aggressive downbeats with sharp, staccato electronic or hip-hop textures.. Instruments: Drum machine, Synthesizer, Heavy bass. Vocal style: Often instrumental; if vocal, includes 'buck talk' or hype shouting.. Form: Repetitive, high-energy loops designed for freestyle.. Mood: Aggressive, Intense, Powerful, Raw. It should sound like this: A gritty, bass-heavy electronic sound characterized by rapid-fire percussion and industrial textures that mirror the 'rugged' nature of the dance. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
+Original instrumental composition in the musical world of Krumping (United States). Meter 4/4. Rhythm pattern: Heavy, aggressive downbeats with sharp, staccato electronic or hip-hop textures.. Instruments: Drum machine, Synthesizer, Heavy bass. Vocal style: Often instrumental; if vocal, includes 'buck talk' or hype shouting.. Form: Repetitive, high-energy loops designed for freestyle.. Mood: Aggressive, Intense, Powerful, Raw. It should sound like this: A gritty, bass-heavy electronic sound characterized by rapid-fire percussion and industrial textures that mirror the 'rugged' nature of the dance. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
 
-Tracks: theme (cold open and closing, 30 s); underscore (narration bed, low dynamics, 180 s); lesson_slow (chapters: step practice, 240 s, 84 bpm); lesson_full (chapters: dance it to the music, 240 s, 120 bpm)
+Tracks: theme (cold open and closing, 30 s); underscore (narration bed, low dynamics, 180 s); lesson_slow (chapters: step practice, 240 s); lesson_full (chapters: dance it to the music, 240 s)
 
 Listen before composing (never copy): Rize Soundtrack — Flii Stylz; Krumpology — Krump Kings
 

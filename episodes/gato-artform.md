@@ -92,11 +92,11 @@ NARRATION: Sources: 5 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master spatial paths and timing calls · 13 min
+## Chapter 1 · First steps — the first steps of Gato (artform) · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master spatial paths and timing calls.
-NARRATION: Level: Beginner. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Gato (artform).
+NARRATION: Level: beginner. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -120,7 +120,6 @@ NEEDS: tempo
 NARRATION: Step 1: Vuelta entera (full circle around partner space in 8 bars)
 NARRATION: Step 2: Giro (small individual turn in 4 bars)
 NARRATION: Footwork from the sources: Rhythmic strikes and pirouettes (zapateo) performed during dedicated 8-bar sections, paired with travelling floor patterns during circular figures
-NARRATION: Drill: Practice the 8-bar Vuelta Entera circular floor path
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 5
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -129,7 +128,6 @@ COUNTS: 1-2-3 · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Zapateo (man's percussive footwork) and Zarandeo (woman's skirt swaying) over 8 bars
 NARRATION: Step 4: Media vuelta (half circle to switch places in 4 bars)
-NARRATION: Drill: Practice responding immediately to the spoken calls of Adentro and Aura
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-2-3 · repetitions: 3
@@ -147,9 +145,7 @@ NARRATION: Avoid physical contact; maintain the open partner space and respond a
 NARRATION: Teachers of this dance warn against: incorrect weight transfer during the basic step
 NARRATION: Teachers of this dance warn against: improper foot placement during the zapateo
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the 8-bar Vuelta Entera using seated upper-body circular sways, and replace full zapateo floor strikes with seated alternate heel taps. · For children: The Cat and Mouse Chase: Children dance in facing pairs, taking turns playing the 'cat' during the zapateo count while listening for the shouted command '¡Adentro!' to switch positions.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the 8-bar Vuelta Entera using seated upper-body circular sways, and replace full zapateo floor strikes with seated alternate heel taps. · For children: The Cat and Mouse Chase: Children dance in facing pairs, taking turns playing the 'cat' during the zapateo count while listening for the shouted command '¡Adentro!' to switch positions. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3.
@@ -159,18 +155,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master spatial paths and timing calls.
+NARRATION: You can now: the first steps of Gato (artform).
 NARRATION: Unlike urban tango, the gato is a quintessential provincial folk dance of the Argentine countryside.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Execute core partner dynamics · 13 min
+## Chapter 2 · Building the dance — the building the dance of Gato (artform) · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Execute core partner dynamics.
-NARRATION: Level: Intermediate. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Gato (artform).
+NARRATION: Level: intermediate. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -192,7 +188,6 @@ NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Giro final (concluding turn into final position in 4 bars)
-NARRATION: Drill: Practice 8-bar basic Zapateo footwork patterns for men
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 5
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -201,7 +196,6 @@ COUNTS: 1-2-3 · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Vuelta entera: An 8-bar full circular path danced around partner.
 NARRATION: Zapateo y Zarandeo: An 8-bar section featuring the man's rhythmic shoe strikes and the woman's expressive skirt swaying.
-NARRATION: Drill: Practice 8-bar Zarandeo skirt movements and sways for women
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -220,9 +214,7 @@ NARRATION: Avoid physical contact; maintain the open partner space and respond a
 NARRATION: Teachers of this dance warn against: incorrect weight transfer during the basic step
 NARRATION: Teachers of this dance warn against: improper foot placement during the zapateo
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the 8-bar Vuelta Entera using seated upper-body circular sways, and replace full zapateo floor strikes with seated alternate heel taps. · For children: The Cat and Mouse Chase: Children dance in facing pairs, taking turns playing the 'cat' during the zapateo count while listening for the shouted command '¡Adentro!' to switch positions.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the 8-bar Vuelta Entera using seated upper-body circular sways, and replace full zapateo floor strikes with seated alternate heel taps. · For children: The Cat and Mouse Chase: Children dance in facing pairs, taking turns playing the 'cat' during the zapateo count while listening for the shouted command '¡Adentro!' to switch positions. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3.
@@ -232,17 +224,17 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Execute core partner dynamics.
+NARRATION: You can now: the building the dance of Gato (artform).
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Full structural assembly with lyric pauses · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Gato (artform) · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Full structural assembly with lyric pauses.
-NARRATION: Level: Advanced. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Gato (artform).
+NARRATION: Level: advanced. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -265,7 +257,6 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Media vuelta (half circle to switch places in 4 bars)
 NARRATION: Step 2: Giro final (concluding turn into final position in 4 bars)
-NARRATION: Drill: Combine the complete sequence (Vuelta, Giro, Zapateo/Zarandeo, Media Vuelta, Giro Final)
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 5
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -274,7 +265,6 @@ COUNTS: 1-2-3 · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Media vuelta: A 4-bar half-circle path that changes spatial positions.
 NARRATION: Giro final: A 4-bar closing turn executed upon the call of Aura.
-NARRATION: Drill: Integrate live vocal pauses and rapid dynamic pirouettes
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -293,9 +283,7 @@ NARRATION: Avoid physical contact; maintain the open partner space and respond a
 NARRATION: Teachers of this dance warn against: incorrect weight transfer during the basic step
 NARRATION: Teachers of this dance warn against: improper foot placement during the zapateo
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the 8-bar Vuelta Entera using seated upper-body circular sways, and replace full zapateo floor strikes with seated alternate heel taps. · For children: The Cat and Mouse Chase: Children dance in facing pairs, taking turns playing the 'cat' during the zapateo count while listening for the shouted command '¡Adentro!' to switch positions.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the 8-bar Vuelta Entera using seated upper-body circular sways, and replace full zapateo floor strikes with seated alternate heel taps. · For children: The Cat and Mouse Chase: Children dance in facing pairs, taking turns playing the 'cat' during the zapateo count while listening for the shouted command '¡Adentro!' to switch positions. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3.
@@ -305,7 +293,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Full structural assembly with lyric pauses.
+NARRATION: You can now: the dancing it fully of Gato (artform).
 NARRATION: Influenced by picaresque Spanish rhythms and flamenco combined with indigenous Inca dance traditions, the gato developed in northern Argentina before spreading across the Argentine Pampas, Bolivia, Chile, Paraguay, and Uruguay.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

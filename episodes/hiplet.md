@@ -90,11 +90,11 @@ NARRATION: Sources: 3 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master fundamental ballet alignment and pointe stability · 13 min
+## Chapter 1 · First steps — the first steps of Hiplet · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master fundamental ballet alignment and pointe stability.
-NARRATION: Level: Foundation. Difficulty of the dance overall: advanced.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Hiplet.
+NARRATION: Level: beginner. Difficulty of the dance overall: advanced.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -118,7 +118,6 @@ NEEDS: tempo
 NARRATION: Step 1: Traditional pointe preparation and ankle warm-up
 NARRATION: Step 2: Off-center relevé balance
 NARRATION: Footwork from the sources: Ballet en pointe work combined with sharp urban foot shifts and syncopated floor contact
-NARRATION: Drill: Standard barre relevé exercises
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -127,7 +126,6 @@ COUNTS: 5-6-7-8 · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Rhythmic pointe tapping to syncopated beats
 NARRATION: Step 4: Hip isolations while en pointe
-NARRATION: Drill: Ankle strengthening drills
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 5-6-7-8 · repetitions: 3
@@ -136,7 +134,6 @@ COUNTS: 5-6-7-8 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Core stability retention en pointe
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -144,9 +141,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Attempting Hiplet en pointe without years of prior ballet technical preparation and ankle conditioning.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform hip-hop arm isolations and seated foot ankle-points to syncopated rhythms while fully supported. · For children: Rhythmic freeze-dance game matching hip-hop arm angles and flat-foot relevés to musical beats.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform hip-hop arm isolations and seated foot ankle-points to syncopated rhythms while fully supported. · For children: Rhythmic freeze-dance game matching hip-hop arm angles and flat-foot relevés to musical beats. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 5-6-7-8.
@@ -156,18 +151,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master fundamental ballet alignment and pointe stability.
+NARRATION: You can now: the first steps of Hiplet.
 NARRATION: Hiplet serves as a contemporary vehicle for dancers of color—predominantly young Black dancers between 12 and 16 years old—to engage with pointe work while expressing their urban culture and personal identity within a field that historically lacked diversity.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Introduce torso isolations while en pointe · 13 min
+## Chapter 2 · Building the dance — the building the dance of Hiplet · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Introduce torso isolations while en pointe.
-NARRATION: Level: Fusion. Difficulty of the dance overall: advanced.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Hiplet.
+NARRATION: Level: intermediate. Difficulty of the dance overall: advanced.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -189,7 +184,6 @@ NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Sharp directional torso angles combined with footwork
-NARRATION: Drill: Pointe balance with gentle hip isolations
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -198,7 +192,6 @@ COUNTS: 5-6-7-8 · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Pointe hip isolation: Isolating hip movements while standing en pointe.
 NARRATION: Off-center relevé: Rising en pointe while shifting the spine and upper body away from traditional vertical alignment.
-NARRATION: Drill: Off-axis spinal tilts en pointe
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -215,9 +208,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Attempting Hiplet en pointe without years of prior ballet technical preparation and ankle conditioning.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform hip-hop arm isolations and seated foot ankle-points to syncopated rhythms while fully supported. · For children: Rhythmic freeze-dance game matching hip-hop arm angles and flat-foot relevés to musical beats.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform hip-hop arm isolations and seated foot ankle-points to syncopated rhythms while fully supported. · For children: Rhythmic freeze-dance game matching hip-hop arm angles and flat-foot relevés to musical beats. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 5-6-7-8.
@@ -227,18 +218,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Introduce torso isolations while en pointe.
+NARRATION: You can now: the building the dance of Hiplet.
 NARRATION: Homer Hans Bryant is the founder of the Chicago Multi-Cultural Dance Center and creator of Hiplet.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Execute full syncopated Hiplet choreography · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Hiplet · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Execute full syncopated Hiplet choreography.
-NARRATION: Level: Performance. Difficulty of the dance overall: advanced.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Hiplet.
+NARRATION: Level: advanced. Difficulty of the dance overall: advanced.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -261,7 +252,6 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Hip isolations while en pointe
 NARRATION: Step 2: Sharp directional torso angles combined with footwork
-NARRATION: Drill: Rhythmic pointe tapping to hip-hop tracks
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -270,7 +260,6 @@ COUNTS: 5-6-7-8 · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Pointe hip isolation: Isolating hip movements while standing en pointe.
 NARRATION: Off-center relevé: Rising en pointe while shifting the spine and upper body away from traditional vertical alignment.
-NARRATION: Drill: Combination of sharp arm angles and pointe footwork
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -287,9 +276,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Attempting Hiplet en pointe without years of prior ballet technical preparation and ankle conditioning.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform hip-hop arm isolations and seated foot ankle-points to syncopated rhythms while fully supported. · For children: Rhythmic freeze-dance game matching hip-hop arm angles and flat-foot relevés to musical beats.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform hip-hop arm isolations and seated foot ankle-points to syncopated rhythms while fully supported. · For children: Rhythmic freeze-dance game matching hip-hop arm angles and flat-foot relevés to musical beats. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 5-6-7-8.
@@ -299,7 +286,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Execute full syncopated Hiplet choreography.
+NARRATION: You can now: the dancing it fully of Hiplet.
 NARRATION: Evolved from classical ballet and hip-hop/African dance fusions, drawing a direct lineage from Homer Hans Bryant's 1992/1994 "Rap Ballet" to the formal coining of Hiplet in 2009 at the Chicago Multi-Cultural Dance Center.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

@@ -92,11 +92,11 @@ NARRATION: Sources: 4 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the binary pulse while playing the castagnette in a standing position · 13 min
+## Chapter 1 · First steps — the first steps of Tammurriata · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the binary pulse while playing the castagnette in a standing position.
-NARRATION: Level: Novice. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Tammurriata.
+NARRATION: Level: beginner. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -120,7 +120,6 @@ NEEDS: tempo
 NARRATION: Step 1: Frontal stance with continuous castagnette clacking to establish binary pulse
 NARRATION: Step 2: Lateral step-close shifting facing the partner during the frontal section
 NARRATION: Footwork from the sources: Ground-oriented walking steps, position exchanges during the passata, stepping rotations during vutade, and deep knee flexion
-NARRATION: Drill: Stand grounded and articulate a two-count binary rhythm with wooden castagnette in each hand
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -129,7 +128,6 @@ COUNTS: count the Strictly binary (4/4 or 2/4), with localized triplet subdivisi
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Passata crossing step past the partner to exchange positions
 NARRATION: Step 4: Controgiro counter-turning step transitioning away from rotation
-NARRATION: Drill: Walk forward and backward in two counts maintaining steady upper-arm carriage
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: count the Strictly binary (4/4 or 2/4), with localized triplet subdivision in Pimontese style bar out loud, then in pairs of bars · repetitions: 3
@@ -138,7 +136,6 @@ COUNTS: count the Strictly binary (4/4 or 2/4), with localized triplet subdivisi
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Face a partner at a two-meter distance and maintain binary castagnette clacks in unison
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -146,9 +143,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid dancing solo; avoid triple-meter generic tarantella hops; avoid abandoning the continuous castagnette rhythm.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform rhythmic clicking of castagnette while seated upright, matching the binary pulse and raising arms laterally during vutata cues. · For children: The Tammorra Freeze-Turn: Children dance in pairs facing each other clacking rhythm sticks until the teacher hits a loud drum stroke, prompting a quick turn and freeze.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform rhythmic clicking of castagnette while seated upright, matching the binary pulse and raising arms laterally during vutata cues. · For children: The Tammorra Freeze-Turn: Children dance in pairs facing each other clacking rhythm sticks until the teacher hits a loud drum stroke, prompting a quick turn and freeze. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: count the Strictly binary (4/4 or 2/4), with localized triplet subdivision in Pimontese style bar out loud, then in pairs of bars.
@@ -158,18 +153,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the binary pulse while playing the castagnette in a standing position.
+NARRATION: You can now: the first steps of Tammurriata.
 NARRATION: The dance serves as a devotional and communal ritual closely bound to local religious calendars.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Execute the frontal approach and passata crossing · 13 min
+## Chapter 2 · Building the dance — the building the dance of Tammurriata · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Execute the frontal approach and passata crossing.
-NARRATION: Level: Intermediate. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Tammurriata.
+NARRATION: Level: intermediate. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -191,7 +186,6 @@ NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Vutata rotation figure turning closely linked or adjacent upon the drum strike accent
-NARRATION: Drill: Step forward in four binary counts to close distance with partner (parte frontale)
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -200,7 +194,6 @@ COUNTS: count the Strictly binary (4/4 or 2/4), with localized triplet subdivisi
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Vutata: A rapid rotational turn executed in close proximity or lightly linked, triggered precisely by a forceful accent on the tammorra.
 NARRATION: Passata: A forward crossing figure where partners pass by each other to swap spatial orientation.
-NARRATION: Drill: Perform the passata crossing past the partner's right shoulder without dropping castagnette tempo
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -210,7 +203,6 @@ COUNTS: count the Strictly binary (4/4 or 2/4), with localized triplet subdivisi
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Incorporate low leg bends (piegamenti) while stepping through the basic measure
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -218,9 +210,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid dancing solo; avoid triple-meter generic tarantella hops; avoid abandoning the continuous castagnette rhythm.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform rhythmic clicking of castagnette while seated upright, matching the binary pulse and raising arms laterally during vutata cues. · For children: The Tammorra Freeze-Turn: Children dance in pairs facing each other clacking rhythm sticks until the teacher hits a loud drum stroke, prompting a quick turn and freeze.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform rhythmic clicking of castagnette while seated upright, matching the binary pulse and raising arms laterally during vutata cues. · For children: The Tammorra Freeze-Turn: Children dance in pairs facing each other clacking rhythm sticks until the teacher hits a loud drum stroke, prompting a quick turn and freeze. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: count the Strictly binary (4/4 or 2/4), with localized triplet subdivision in Pimontese style bar out loud, then in pairs of bars.
@@ -230,18 +220,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Execute the frontal approach and passata crossing.
+NARRATION: You can now: the building the dance of Tammurriata.
 NARRATION: The dance is sustained by collective community paranze (traditional groups of musicians and dancers) specific to each locality, including the historical paranze of Giugliano, the paranza of the Vesuviano-Sommese area, and regional traditional vocalists who transmit local modal repertoire, such as the historic vocal traditions documented around Pimonte.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Execute the vutata rotation on cue with percussion accents · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Tammurriata · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Execute the vutata rotation on cue with percussion accents.
-NARRATION: Level: Advanced. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Tammurriata.
+NARRATION: Level: advanced. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -264,7 +254,6 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Controgiro counter-turning step transitioning away from rotation
 NARRATION: Step 2: Vutata rotation figure turning closely linked or adjacent upon the drum strike accent
-NARRATION: Drill: Identify the percussive heavy stroke ('botta di tamburo') in continuous drum rhythm
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -273,7 +262,6 @@ COUNTS: count the Strictly binary (4/4 or 2/4), with localized triplet subdivisi
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Controgiro: A reverse counter-rotation figure breaking or balancing the circular momentum.
 NARRATION: Oscillazione del bacino: Rhythmic swaying and oscillatory movement of the pelvis characteristic of the Nocerino style.
-NARRATION: Drill: Perform a tight 360-degree vutata spin either close-partnered or joined on the exact beat accent
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -283,7 +271,6 @@ COUNTS: count the Strictly binary (4/4 or 2/4), with localized triplet subdivisi
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Sequence frontal stepping, controgiro counter-turn, and spontaneous vutata in continuous couple dialogue
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -291,9 +278,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid dancing solo; avoid triple-meter generic tarantella hops; avoid abandoning the continuous castagnette rhythm.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform rhythmic clicking of castagnette while seated upright, matching the binary pulse and raising arms laterally during vutata cues. · For children: The Tammorra Freeze-Turn: Children dance in pairs facing each other clacking rhythm sticks until the teacher hits a loud drum stroke, prompting a quick turn and freeze.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform rhythmic clicking of castagnette while seated upright, matching the binary pulse and raising arms laterally during vutata cues. · For children: The Tammorra Freeze-Turn: Children dance in pairs facing each other clacking rhythm sticks until the teacher hits a loud drum stroke, prompting a quick turn and freeze. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: count the Strictly binary (4/4 or 2/4), with localized triplet subdivision in Pimontese style bar out loud, then in pairs of bars.
@@ -303,7 +288,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Execute the vutata rotation on cue with percussion accents.
+NARRATION: You can now: the dancing it fully of Tammurriata.
 NARRATION: Categorized within the broader family of the southern Italian tarantella ('tarantella meridionale'), the tammurriata forms an autonomous sub-branch defined by strict binary rhythm, couple-only performance, and reliance on the tammorra and castagnette, contrasting with Apulian forms like the pizzica or Calabrian sonu a ballu.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

@@ -1,6 +1,8 @@
 # Haka — episode pack
 
-*Status: complete · built 2026-12-26 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-26 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
+
+**Gaps** (handed to the research queue): tempo (bpm)
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)
@@ -44,12 +46,13 @@ MUSIC: diegetic (the video's own sound), underscore under narration
 NARRATION: The primary instrument is the human body and voice.
 NARRATION: Performance consists of rhythmically shouted or chanted songs (waiata).
 NARRATION: Listen for the Human voice, Hands (body percussion), Feet (stamping).
-NARRATION: The pulse is 4/4 at about 120 beats a minute.
+NARRATION: The pulse is 4/4.
 NARRATION: A percussive wall of sound created by deep-chested vocal chants, sharp hand-to-thigh slaps, and the resonant thud of collective foot stamping.
 ON SCREEN: Instrument names on screen as each is mentioned
 ON SCREEN: Listen later: Poi E — Pātea Māori Club; Poi-E — Pātea Māori Club (1983)
 ON SCREEN: Waveform or rhythm-pattern graphic: Heavy downbeats on 1 and 3, with vocal syncopation on the 'and' of beats.
 MUSIC: the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original
+NEEDS: tempo
 
 ### 6. The costume and the setting (60 s) · `costume`
 NARRATION: Traditional performances often involve Māori dress such as the piupiu (flax skirt).
@@ -89,11 +92,11 @@ NARRATION: Sources: 7 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — The Foundation of Mana · 13 min
+## Chapter 1 · First steps — the first steps of Haka · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: The Foundation of Mana.
-NARRATION: Level: 1. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Haka.
+NARRATION: Level: beginner. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -109,14 +112,14 @@ NARRATION: Count: 1-2-3-4 then 5-6-7-8 (eight counts, two bars). The meter is 4/
 NARRATION: Rhythm pattern: Heavy downbeats on 1 and 3, with vocal syncopation on the 'and' of beats..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 84 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Stand in a wide, stable stance with knees bent (parua).
 NARRATION: Step 2: Wiri: Tremble the hands rapidly to represent the shimmering summer air.
 NARRATION: Footwork from the sources: Vigorous rhythmic stamping (takahi). In the peruperu variant, high jumps with legs tucked under the body.
-NARRATION: Drill: The Parua: Finding the wide, low-center-of-gravity stance.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -125,7 +128,6 @@ COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Pāpaki: Slap the hands against the thighs and chest in a sharp, rhythmic pulse.
 NARRATION: Step 4: Takahi: Stamp the right foot (or both) rhythmically against the ground.
-NARRATION: Drill: The Wiri: Mastering the rapid trembling of the hands.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
@@ -134,7 +136,6 @@ COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: The Takahi: Rhythmic right-foot stamping in 4/4 time.
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -142,30 +143,28 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid 'parodying' gestures or performing the whetero (tongue protrusion) if female; avoid lack of facial intensity as the face is central to the message.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the wiri (hand trembling) and pāpaki (thigh slapping) while seated in a firm chair. · For children: The 'Tāne-rore' game: children must 'shimmer' their hands whenever the 'sun' (teacher) looks at them.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the wiri (hand trembling) and pāpaki (thigh slapping) while seated in a firm chair. · For children: The 'Tāne-rore' game: children must 'shimmer' their hands whenever the 'sun' (teacher) looks at them. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 120 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: The Foundation of Mana.
+NARRATION: You can now: the first steps of Haka.
 NARRATION: Haka is performed for welcoming guests (haka pōwhiri), funerals (waiata tangi), celebrating achievements, and intimidating adversaries (peruperu).
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — The Body as Instrument · 13 min
+## Chapter 2 · Building the dance — the building the dance of Haka · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: The Body as Instrument.
-NARRATION: Level: 2. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Haka.
+NARRATION: Level: intermediate. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -181,12 +180,12 @@ NARRATION: Count: 1-2-3-4 then 5-6-7-8 (eight counts, two bars). The meter is 4/
 NARRATION: Rhythm pattern: Heavy downbeats on 1 and 3, with vocal syncopation on the 'and' of beats..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 84 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Pūkana: Open the eyes wide, showing the whites to express intensity.
-NARRATION: Drill: Chest and thigh slapping (pāpaki) in sync with the stamp.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -195,7 +194,6 @@ COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Pūkana: Facial expression involving widening the eyes to show the whites.
 NARRATION: Whetero: Protruding the tongue (men only) as a sign of defiance.
-NARRATION: Drill: Coordinating the 'Ka Mate' chant with physical accents.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -205,7 +203,6 @@ COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Breath control: Projecting the voice from the diaphragm.
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -213,30 +210,28 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid 'parodying' gestures or performing the whetero (tongue protrusion) if female; avoid lack of facial intensity as the face is central to the message.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the wiri (hand trembling) and pāpaki (thigh slapping) while seated in a firm chair. · For children: The 'Tāne-rore' game: children must 'shimmer' their hands whenever the 'sun' (teacher) looks at them.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the wiri (hand trembling) and pāpaki (thigh slapping) while seated in a firm chair. · For children: The 'Tāne-rore' game: children must 'shimmer' their hands whenever the 'sun' (teacher) looks at them. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).
 NARRATION: Full tempo, the whole sequence, twice. Formation: Performers stand in ranks (kapa), usually in a stationary block, though some variants involve sideways jumping.
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 120 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: The Body as Instrument.
+NARRATION: You can now: the building the dance of Haka.
 NARRATION: Te Rauparaha (1760s–1849), the Ngāti Toa chief who composed 'Ka Mate'; Tāne-rore, the mythological progenitor; Hana-Rawhiti Maipi-Clarke, who led a haka in Parliament in 2024.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — The Spirit of the Face · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Haka · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: The Spirit of the Face.
-NARRATION: Level: 3. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Haka.
+NARRATION: Level: advanced. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -252,13 +247,13 @@ NARRATION: Count: 1-2-3-4 then 5-6-7-8 (eight counts, two bars). The meter is 4/
 NARRATION: Rhythm pattern: Heavy downbeats on 1 and 3, with vocal syncopation on the 'and' of beats..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 84 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Takahi: Stamp the right foot (or both) rhythmically against the ground.
 NARRATION: Step 2: Pūkana: Open the eyes wide, showing the whites to express intensity.
-NARRATION: Drill: Pūkana: Eye widening without losing focus.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -266,7 +261,6 @@ COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Wiri: Rapid quivering of the hands representing the shimmering heat of Tāne-rore.
-NARRATION: Drill: Whetero (for men): Controlled tongue protrusion.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -276,7 +270,6 @@ COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Full sequence: Combining chant, percussion, and facial intensity.
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -284,19 +277,17 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid 'parodying' gestures or performing the whetero (tongue protrusion) if female; avoid lack of facial intensity as the face is central to the message.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the wiri (hand trembling) and pāpaki (thigh slapping) while seated in a firm chair. · For children: The 'Tāne-rore' game: children must 'shimmer' their hands whenever the 'sun' (teacher) looks at them.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the wiri (hand trembling) and pāpaki (thigh slapping) while seated in a firm chair. · For children: The 'Tāne-rore' game: children must 'shimmer' their hands whenever the 'sun' (teacher) looks at them. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).
 NARRATION: Full tempo, the whole sequence, twice. Formation: Performers stand in ranks (kapa), usually in a stationary block, though some variants involve sideways jumping.
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 120 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: The Spirit of the Face.
+NARRATION: You can now: the dancing it fully of Haka.
 NARRATION: Derived from Proto-Polynesian 'saka'.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts
@@ -305,9 +296,9 @@ MUSIC: theme (10 s)
 
 ## Music brief (original, copyright-free)
 
-Original instrumental composition in the musical world of Haka (New Zealand). Meter 4/4. Tempo about 120 bpm. Rhythm pattern: Heavy downbeats on 1 and 3, with vocal syncopation on the 'and' of beats.. Instruments: Human voice, Hands (body percussion), Feet (stamping). Vocal style: Rhythmically shouted, guttural chanting; often call-and-response between leader and group.. Form: Strophic with a lead caller (kaitataki) initiating phrases.. Mood: fierce, defiant, unified, intense, celebratory. It should sound like this: A percussive wall of sound created by deep-chested vocal chants, sharp hand-to-thigh slaps, and the resonant thud of collective foot stamping. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
+Original instrumental composition in the musical world of Haka (New Zealand). Meter 4/4. Rhythm pattern: Heavy downbeats on 1 and 3, with vocal syncopation on the 'and' of beats.. Instruments: Human voice, Hands (body percussion), Feet (stamping). Vocal style: Rhythmically shouted, guttural chanting; often call-and-response between leader and group.. Form: Strophic with a lead caller (kaitataki) initiating phrases.. Mood: fierce, defiant, unified, intense, celebratory. It should sound like this: A percussive wall of sound created by deep-chested vocal chants, sharp hand-to-thigh slaps, and the resonant thud of collective foot stamping. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
 
-Tracks: theme (cold open and closing, 30 s); underscore (narration bed, low dynamics, 180 s); lesson_slow (chapters: step practice, 240 s, 84 bpm); lesson_full (chapters: dance it to the music, 240 s, 120 bpm)
+Tracks: theme (cold open and closing, 30 s); underscore (narration bed, low dynamics, 180 s); lesson_slow (chapters: step practice, 240 s); lesson_full (chapters: dance it to the music, 240 s)
 
 Listen before composing (never copy): Poi E — Pātea Māori Club; Poi-E — Pātea Māori Club (1983)
 

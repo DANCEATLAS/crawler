@@ -91,11 +91,11 @@ NARRATION: Sources: 5 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master basic 6/8 accent timing on the stressed second beat · 13 min
+## Chapter 1 · First steps — the first steps of Zapateado (Spain) · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master basic 6/8 accent timing on the stressed second beat.
-NARRATION: Level: Beginner. Difficulty of the dance overall: advanced.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Zapateado (Spain).
+NARRATION: Level: beginner. Difficulty of the dance overall: advanced.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -117,7 +117,6 @@ NEEDS: tempo
 NARRATION: Step 1: Taconeado (heel tapping against the floor)
 NARRATION: Step 2: Simple foot taps matching clear guitar tones
 NARRATION: Footwork from the sources: Gracious tapping and rapid heel strikes (taconeado) building from simple taps to complex percussive patterns.
-NARRATION: Drill: Tap rhythm on floor marking two primary beats in 6/8
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -125,7 +124,6 @@ COUNTS: 1-2-3 / 7-and-1 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Rapid percussive heel-toe accents on stressed second beats
-NARRATION: Drill: Emphasise heavy heel strike on beat two
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-2-3 / 7-and-1 · repetitions: 3
@@ -153,18 +151,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master basic 6/8 accent timing on the stressed second beat.
+NARRATION: You can now: the first steps of Zapateado (Spain).
 NARRATION: Zapateado is performed as a display of technical footwork virtuosity in folk, flamenco, and concert hall settings.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Execute clean heel taps (taconeado) in unison with guitar strumming · 13 min
+## Chapter 2 · Building the dance — the building the dance of Zapateado (Spain) · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Execute clean heel taps (taconeado) in unison with guitar strumming.
-NARRATION: Level: Intermediate. Difficulty of the dance overall: advanced.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Zapateado (Spain).
+NARRATION: Level: intermediate. Difficulty of the dance overall: advanced.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -185,7 +183,6 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Taconeado (heel tapping against the floor)
 NARRATION: Step 2: Simple foot taps matching clear guitar tones
-NARRATION: Drill: Alternate heel and toe taps building rhythmic density
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -194,7 +191,6 @@ COUNTS: 1-2-3 / 7-and-1 · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Rapid percussive heel-toe accents on stressed second beats
 NARRATION: Taconeado: Rapid percussive heel tapping demonstrating foot agility.
-NARRATION: Drill: Perform simple repeated melodic footwork combinations
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -223,18 +219,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Execute clean heel taps (taconeado) in unison with guitar strumming.
+NARRATION: You can now: the building the dance of Zapateado (Spain).
 NARRATION: Famous figures associated with Spanish zapateado include classical violinist Pablo de Sarasate, acclaimed flamenco dancer Carmen Amaya, and legendary flamenco guitarists Sabicas and Paco de Lucía.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Build rapid complex footwork variations over a repeated theme · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Zapateado (Spain) · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Build rapid complex footwork variations over a repeated theme.
-NARRATION: Level: Advanced. Difficulty of the dance overall: advanced.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Zapateado (Spain).
+NARRATION: Level: advanced. Difficulty of the dance overall: advanced.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -255,7 +251,6 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Simple foot taps matching clear guitar tones
 NARRATION: Step 2: Rapid percussive heel-toe accents on stressed second beats
-NARRATION: Drill: High-speed taconeado accenting syncopated guitar phrases
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -263,7 +258,6 @@ COUNTS: 1-2-3 / 7-and-1 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Taconeado: Rapid percussive heel tapping demonstrating foot agility.
-NARRATION: Drill: Dynamic volume control from soft toe taps to thunderous heel strikes
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -292,7 +286,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Build rapid complex footwork variations over a repeated theme.
+NARRATION: You can now: the dancing it fully of Zapateado (Spain).
 NARRATION: Classified as a subclass of Zapateo, Spanish zapateado forms a fundamental branch of Andalusian music and dance history.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

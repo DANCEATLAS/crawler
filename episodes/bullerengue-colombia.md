@@ -94,11 +94,11 @@ NARRATION: Sources: 4 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the Pulse · 13 min
+## Chapter 1 · First steps — the first steps of Bullerengue · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the Pulse.
-NARRATION: Level: 1. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Bullerengue.
+NARRATION: Level: beginner. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -122,7 +122,6 @@ NEEDS: tempo
 NARRATION: Step 1: Maintain an upright, dignified posture
 NARRATION: Step 2: Execute short, rhythmic steps similar to a basic cumbia walk
 NARRATION: Footwork from the sources: Short steps (paso corto) similar to cumbia.
-NARRATION: Drill: Clapping on the beat of the llamador
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -131,7 +130,6 @@ COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Raise hands to chest or head level for rhythmic clapping
 NARRATION: Step 4: Manipulate the pollerona (skirt) with fluid arm movements to create waves or 'fertility' figures
-NARRATION: Drill: The basic 'paso corto' walk
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
@@ -140,7 +138,6 @@ COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Coordinating the clap with the step
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -148,9 +145,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid excessive torso swaying; the dignity of the posture is paramount.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Focus on the 'palmoteo' (clapping) and upper body rhythmic swaying while seated. · For children: A 'call and response' game where children must mimic the lead dancer's skirt figures.
 MUSIC: silence
-OPTIONS: Seated or supported option: Focus on the 'palmoteo' (clapping) and upper body rhythmic swaying while seated. · For children: A 'call and response' game where children must mimic the lead dancer's skirt figures. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).
@@ -160,18 +155,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the Pulse.
+NARRATION: You can now: the first steps of Bullerengue.
 NARRATION: Historically a puberty rite, it is now performed at festivals like the National Bullerengue Festival in Puerto Escondido and María La Baja.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Skirt and Spirit · 13 min
+## Chapter 2 · Building the dance — the building the dance of Bullerengue · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Skirt and Spirit.
-NARRATION: Level: 2. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Bullerengue.
+NARRATION: Level: intermediate. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -193,7 +188,6 @@ NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Engage in the call-and-response by singing the chorus while dancing
-NARRATION: Drill: Lifting and waving the pollera in time
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -202,7 +196,6 @@ COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Manejo de pollera: Using the large skirt to create rhythmic figures symbolizing fertility.
 NARRATION: Palmoteo: Continuous rhythmic handclapping with hands held high.
-NARRATION: Drill: Maintaining the upright posture while moving
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -212,7 +205,6 @@ COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Responding to the vocal call with the chorus line
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -220,9 +212,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid excessive torso swaying; the dignity of the posture is paramount.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Focus on the 'palmoteo' (clapping) and upper body rhythmic swaying while seated. · For children: A 'call and response' game where children must mimic the lead dancer's skirt figures.
 MUSIC: silence
-OPTIONS: Seated or supported option: Focus on the 'palmoteo' (clapping) and upper body rhythmic swaying while seated. · For children: A 'call and response' game where children must mimic the lead dancer's skirt figures. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).
@@ -232,18 +222,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Skirt and Spirit.
+NARRATION: You can now: the building the dance of Bullerengue.
 NARRATION: Key figures include 'The Queen of Bullerengue' Petrona Martínez, Totó la Momposina, Graciela Salgado, Irene Martínez, Etelvina Maldonado, and Ceferina Banquez.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Rhythmic Variation · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Bullerengue · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Rhythmic Variation.
-NARRATION: Level: 3. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Bullerengue.
+NARRATION: Level: advanced. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -266,7 +256,6 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Manipulate the pollerona (skirt) with fluid arm movements to create waves or 'fertility' figures
 NARRATION: Step 2: Engage in the call-and-response by singing the chorus while dancing
-NARRATION: Drill: Transitioning from Sentao to Chalupa tempo
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -275,7 +264,6 @@ COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Manejo de pollera: Using the large skirt to create rhythmic figures symbolizing fertility.
 NARRATION: Palmoteo: Continuous rhythmic handclapping with hands held high.
-NARRATION: Drill: Improvising skirt figures during the 'alegre' solos
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -285,7 +273,6 @@ COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Leading a call-and-response verse
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -293,9 +280,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid excessive torso swaying; the dignity of the posture is paramount.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Focus on the 'palmoteo' (clapping) and upper body rhythmic swaying while seated. · For children: A 'call and response' game where children must mimic the lead dancer's skirt figures.
 MUSIC: silence
-OPTIONS: Seated or supported option: Focus on the 'palmoteo' (clapping) and upper body rhythmic swaying while seated. · For children: A 'call and response' game where children must mimic the lead dancer's skirt figures. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).
@@ -305,7 +290,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Rhythmic Variation.
+NARRATION: You can now: the dancing it fully of Bullerengue.
 NARRATION: Bullerengue is a foundational 'baile cantado' that shares rhythmic roots with cumbia and other Afro-Caribbean genres.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

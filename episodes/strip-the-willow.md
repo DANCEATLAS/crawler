@@ -2,7 +2,7 @@
 
 *Status: draft · built 2026-12-26 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): a verified recording to listen to; licensed images (3 needed); licensed reference footage; two or more connections
+**Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; licensed images (3 needed); licensed reference footage; two or more connections
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)
@@ -42,12 +42,13 @@ MUSIC: diegetic (the video's own sound), underscore under narration
 ### 5. Listen (70 s) · `music`
 NARRATION: Accompanied by traditional tunes such as 'Drops of Brandy', played on accordion, fiddle, and ceilidh band instruments in energetic compound metre.
 NARRATION: Listen for the Fiddle, Accordion, Tin whistle, Piano.
-NARRATION: The pulse is 9/8 or 6/8 at about 120 beats a minute.
+NARRATION: The pulse is 9/8 or 6/8.
 NARRATION: Energetic, driving accordion and fiddle jigs playing continuous compound-meter melodies like 'Drops of Brandy'.
 ON SCREEN: Instrument names on screen as each is mentioned
 ON SCREEN: Verified recording — MISSING
 ON SCREEN: Waveform or rhythm-pattern graphic: Continuous driving compound jig pulse
 MUSIC: the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original
+NEEDS: tempo
 
 ### 6. The costume and the setting (60 s) · `costume`
 NARRATION: danced in everyday modern social wear or traditional Scottish attire like kilts in community halls, ballrooms, and ceilidh venues.
@@ -84,11 +85,11 @@ NARRATION: Sources: 2 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master partner elbow spin for 16 counts · 13 min
+## Chapter 1 · First steps — the first steps of Strip the willow · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master partner elbow spin for 16 counts.
-NARRATION: Level: Basic. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Strip the willow.
+NARRATION: Level: beginner. Difficulty of the dance overall: beginner.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -104,14 +105,14 @@ NARRATION: Count: count the 9/8 or 6/8 bar out loud, then in pairs of bars. The 
 NARRATION: Rhythm pattern: Continuous driving compound jig pulse.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 84 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Top couple link right arms and spin in the center for 16 beats.
 NARRATION: Step 2: Lady turns line dancer anti-clockwise with left arm, then partner clockwise with right arm.
 NARRATION: Footwork from the sources: Skip-change step or relaxed rhythmic walking turn step
-NARRATION: Drill: Practice linking right elbows and spinning in place for 16 beats
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -135,30 +136,28 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Pulling forcefully on partner arms or losing count of arm alternations
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform alternating right and left arm links with seated side partners at reduced tempo. · For children: Run the weaving line game where children high-five alternating side partners down the track.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform alternating right and left arm links with seated side partners at reduced tempo. · For children: Run the weaving line game where children high-five alternating side partners down the track. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: count the 9/8 or 6/8 bar out loud, then in pairs of bars.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 120 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master partner elbow spin for 16 counts.
+NARRATION: You can now: the first steps of Strip the willow.
 NARRATION: Performed at ceilidhs, weddings, and social gatherings as an inclusive, high-energy group celebration.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Execute single-person stripping down a 4-couple set · 13 min
+## Chapter 2 · Building the dance — the building the dance of Strip the willow · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Execute single-person stripping down a 4-couple set.
-NARRATION: Level: Intermediate. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Strip the willow.
+NARRATION: Level: intermediate. Difficulty of the dance overall: beginner.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -174,13 +173,13 @@ NARRATION: Count: count the 9/8 or 6/8 bar out loud, then in pairs of bars. The 
 NARRATION: Rhythm pattern: Continuous driving compound jig pulse.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 84 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Top couple link right arms and spin in the center for 16 beats.
 NARRATION: Step 2: Lady turns line dancer anti-clockwise with left arm, then partner clockwise with right arm.
-NARRATION: Drill: Practice alternating left elbow turn with line dancer and right elbow turn with partner
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -206,30 +205,28 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Pulling forcefully on partner arms or losing count of arm alternations
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform alternating right and left arm links with seated side partners at reduced tempo. · For children: Run the weaving line game where children high-five alternating side partners down the track.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform alternating right and left arm links with seated side partners at reduced tempo. · For children: Run the weaving line game where children high-five alternating side partners down the track. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: count the 9/8 or 6/8 bar out loud, then in pairs of bars.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Longways set facing partner across a parallel aisle
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 120 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Execute single-person stripping down a 4-couple set.
+NARRATION: You can now: the building the dance of Strip the willow.
 NARRATION: David Young (1734 manuscript transcriber) and Francis O'Neill (1907 music collector).
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Execute full joint stripping down the set simultaneously · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Strip the willow · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Execute full joint stripping down the set simultaneously.
-NARRATION: Level: Advanced. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Strip the willow.
+NARRATION: Level: advanced. Difficulty of the dance overall: beginner.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -245,13 +242,13 @@ NARRATION: Count: count the 9/8 or 6/8 bar out loud, then in pairs of bars. The 
 NARRATION: Rhythm pattern: Continuous driving compound jig pulse.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 84 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Gentleman turns line dancer anti-clockwise with left arm, then partner clockwise with right arm.
 NARRATION: Step 2: Both partners simultaneously turn line dancers anti-clockwise and each other clockwise down the set.
-NARRATION: Drill: Both partners strip down opposing lines simultaneously without colliding in the aisle
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -275,19 +272,17 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Pulling forcefully on partner arms or losing count of arm alternations
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform alternating right and left arm links with seated side partners at reduced tempo. · For children: Run the weaving line game where children high-five alternating side partners down the track.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform alternating right and left arm links with seated side partners at reduced tempo. · For children: Run the weaving line game where children high-five alternating side partners down the track. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: count the 9/8 or 6/8 bar out loud, then in pairs of bars.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Longways set facing partner across a parallel aisle
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 120 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Execute full joint stripping down the set simultaneously.
+NARRATION: You can now: the dancing it fully of Strip the willow.
 NARRATION: Part of the Scottish country dance and longways folk set lineage.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts
@@ -296,9 +291,9 @@ MUSIC: theme (10 s)
 
 ## Music brief (original, copyright-free)
 
-Original instrumental composition in the musical world of Strip the willow (Scotland). Meter 9/8 or 6/8. Tempo about 120 bpm. Rhythm pattern: Continuous driving compound jig pulse. Instruments: Fiddle, Accordion, Tin whistle, Piano. Vocal style: Instrumental dance music, occasionally accompanied by caller prompts or vocal shouts. Form: AABB repeating structure adjusted to set length. Mood: Exhilarating, Joyful, Rhythmic, Social. It should sound like this: Energetic, driving accordion and fiddle jigs playing continuous compound-meter melodies like 'Drops of Brandy'. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
+Original instrumental composition in the musical world of Strip the willow (Scotland). Meter 9/8 or 6/8. Rhythm pattern: Continuous driving compound jig pulse. Instruments: Fiddle, Accordion, Tin whistle, Piano. Vocal style: Instrumental dance music, occasionally accompanied by caller prompts or vocal shouts. Form: AABB repeating structure adjusted to set length. Mood: Exhilarating, Joyful, Rhythmic, Social. It should sound like this: Energetic, driving accordion and fiddle jigs playing continuous compound-meter melodies like 'Drops of Brandy'. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
 
-Tracks: theme (cold open and closing, 30 s); underscore (narration bed, low dynamics, 180 s); lesson_slow (chapters: step practice, 240 s, 84 bpm); lesson_full (chapters: dance it to the music, 240 s, 120 bpm)
+Tracks: theme (cold open and closing, 30 s); underscore (narration bed, low dynamics, 180 s); lesson_slow (chapters: step practice, 240 s); lesson_full (chapters: dance it to the music, 240 s)
 
 Rules: Original composition only — no sampling, no melody of any existing recording, no lyrics from any song. Traditional public-domain tunes may be used only when the profile names them and a public-domain source is on file; otherwise compose new material in the idiom. Keep the proportions true: the meter, the tempo range and the instrument roles the sources describe. Label every generated track with the tool, the date and this brief, so provenance is always clear.
 

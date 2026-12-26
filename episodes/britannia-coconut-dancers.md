@@ -93,11 +93,11 @@ NARRATION: Sources: 2 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master basic body percussion with bobbin nuts · 13 min
+## Chapter 1 · First steps — the first steps of Britannia Coconut Dancers · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master basic body percussion with bobbin nuts.
-NARRATION: Level: Beginner. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Britannia Coconut Dancers.
+NARRATION: Level: beginner. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -121,7 +121,6 @@ NEEDS: tempo, meter
 NARRATION: Step 1: Cock a hand to the ear as if listening
 NARRATION: Step 2: Wag a finger at fellow dancers
 NARRATION: Footwork from the sources: Rkythmic clog stamping while moving in circles and advancing along processional routes.
-NARRATION: Drill: Practice striking wrist nuts against waist nuts in tempo
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -129,7 +128,6 @@ MUSIC: lesson_slow
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Stamp black clogs firmly on the ground while moving in circles
 NARRATION: Step 4: Tap hand nuts against knee nuts and waist nuts in rhythm
-NARRATION: Drill: Practice striking hand nuts against knee nuts while stationary
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 
@@ -144,9 +142,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid striking nuts off-beat or disrupting the processional line led by the whipper-in.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform seated hand nut to waist nut percussive taps while keeping foot taps light. · For children: Interactive percussive rhythm game focusing on hand-to-knee nut tapping and garland waving.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform seated hand nut to waist nut percussive taps while keeping foot taps light. · For children: Interactive percussive rhythm game focusing on hand-to-knee nut tapping and garland waving. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: .
@@ -156,18 +152,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master basic body percussion with bobbin nuts.
+NARRATION: You can now: the first steps of Britannia Coconut Dancers.
 NARRATION: The main performance occurs every Easter Saturday across a 7-mile (11 km) route through Bacup and surrounding areas.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Combine clog stamping with nut-tapping · 13 min
+## Chapter 2 · Building the dance — the building the dance of Britannia Coconut Dancers · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Combine clog stamping with nut-tapping.
-NARRATION: Level: Intermediate. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Britannia Coconut Dancers.
+NARRATION: Level: intermediate. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -189,7 +185,6 @@ NEEDS: tempo, meter
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Weave bent floral garlands/wands into geometric patterns
-NARRATION: Drill: Execute basic clog stamp steps while tapping hand-to-knee rhythm
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -197,7 +192,6 @@ MUSIC: lesson_slow
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Ear Listening and Finger Wag: Opening pantomime gesture cocking a hand to the ear followed by wagging a finger at fellow dancers.
 NARRATION: Nut Tapping: Dextrous percussive striking of hand-held bobbin nuts against waist and knee nuts.
-NARRATION: Drill: Perform circular spatial shifts while keeping percussive time
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -213,9 +207,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid striking nuts off-beat or disrupting the processional line led by the whipper-in.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform seated hand nut to waist nut percussive taps while keeping foot taps light. · For children: Interactive percussive rhythm game focusing on hand-to-knee nut tapping and garland waving.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform seated hand nut to waist nut percussive taps while keeping foot taps light. · For children: Interactive percussive rhythm game focusing on hand-to-knee nut tapping and garland waving. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: .
@@ -225,18 +217,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Combine clog stamping with nut-tapping.
+NARRATION: You can now: the building the dance of Britannia Coconut Dancers.
 NARRATION: Abraham Spencer (1842–1918) was a co-founder in 1857 at age 15.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Full processional routine with garland weaving · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Britannia Coconut Dancers · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Full processional routine with garland weaving.
-NARRATION: Level: Advanced. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Britannia Coconut Dancers.
+NARRATION: Level: advanced. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -259,14 +251,12 @@ NEEDS: tempo, meter
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Tap hand nuts against knee nuts and waist nuts in rhythm
 NARRATION: Step 2: Weave bent floral garlands/wands into geometric patterns
-NARRATION: Drill: Integrate listening/finger-wagging opening gesture into step pattern
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Garland Weaving: Weaving bent wands covered in red, white, and blue rosettes into simple geometric patterns.
-NARRATION: Drill: Execute bent garland weaving patterns in synchronization with seven other dancers
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -282,9 +272,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid striking nuts off-beat or disrupting the processional line led by the whipper-in.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform seated hand nut to waist nut percussive taps while keeping foot taps light. · For children: Interactive percussive rhythm game focusing on hand-to-knee nut tapping and garland waving.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform seated hand nut to waist nut percussive taps while keeping foot taps light. · For children: Interactive percussive rhythm game focusing on hand-to-knee nut tapping and garland waving. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: .
@@ -294,7 +282,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Full processional routine with garland weaving.
+NARRATION: You can now: the dancing it fully of Britannia Coconut Dancers.
 NARRATION: Traced from 17th-century Cornish mining lore to the 1857 Tunstead Mill Nutters in Rossendale valley, passing in the 1920s to workers at the Britannia Mill in Bacup.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

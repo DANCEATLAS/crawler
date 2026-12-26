@@ -2,7 +2,7 @@
  "slug": "gumboot",
  "name": "Gumboot",
  "pack_version": "e2",
- "built_at": "2026-12-26T03:48:17Z",
+ "built_at": "2026-12-26T07:57:20Z",
  "researched_at": "2026-12-13T01:52:22Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -126,7 +126,7 @@
      "Originally performed entirely acapella using only idiophones—the dancers' own bodies and rubber boots—the genre later incorporated vocal chants in isiZulu, Sesotho, and isiXhosa.",
      "Over the decades, accompanying ensembles evolved to include acoustic guitar, accordion, and violin.",
      "Listen for the Idiophones (rubber boots, body slaps), Ankle bells / bottle caps, Acoustic guitar, Accordion.",
-     "The pulse is 4/4 at about 120 beats a minute.",
+     "The pulse is 4/4.",
      "A sharp, heavy metallic and rubberized acoustic texture created by syncopated open-palm boot slaps, ringing ankle bells, and grounded heel thuds, frequently underlaid by acoustic guitar or vocal harmonies."
     ],
     "on_screen": [
@@ -134,7 +134,10 @@
      "Listen later: Gumboot Guitar: Zulu Street Guitar Music from South Africa — Janet Topp Fargion and Albert Nene; Gumboots — Paul Simon featuring Boyoyo Boys",
      "Waveform or rhythm-pattern graphic: Syncopated polyrhythmic stamping combined with off-beat hand slaps and ankle bell accents."
     ],
-    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original"
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "tempo"
+    ]
    },
    {
     "code": "costume",
@@ -219,16 +222,16 @@
   {
    "chapter": 1,
    "title": "First steps",
-   "goal": "Master basic grounded stamps and single boot slaps.",
-   "level": "Beginner",
+   "goal": "the first steps of Gumboot",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 1 — First steps. Today: Master basic grounded stamps and single boot slaps..",
-      "Level: Beginner. Difficulty of the dance overall: intermediate."
+      "Chapter 1 — First steps. Today: the first steps of Gumboot.",
+      "Level: beginner. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -260,9 +263,12 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 84 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
@@ -271,8 +277,7 @@
      "narration": [
       "Step 1: Stomp right heel firmly onto the floor to sound the heavy boot rubber.",
       "Step 2: Slap the outer right boot calf with the open palm of the right hand.",
-      "Footwork from the sources: Stomping, heel strikes, and weight shifts executing precise syncopated patterns in rubber boots.",
-      "Drill: Alternating heel stamps on 4/4 counts."
+      "Footwork from the sources: Stomping, heel strikes, and weight shifts executing precise syncopated patterns in rubber boots."
      ],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); three repetitions",
@@ -288,8 +293,7 @@
      "duration_s": 150,
      "narration": [
       "Step 3: Slap the inner left boot ankle with the left hand while standing on the right leg.",
-      "Step 4: Execute a synchronized double stomp (right-left) to establish a baseline meter.",
-      "Drill: Right-hand slap to right boot calf on count 2 and 4."
+      "Step 4: Execute a synchronized double stomp (right-left) to establish a baseline meter."
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo"
@@ -305,8 +309,7 @@
      "narration": [
       "Step A, then Step B, without stopping. Slow first.",
       "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: Combining alternating stomps with single-hand calf slaps."
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
      ],
      "on_screen": [
       "Split screen: front view / back view",
@@ -322,14 +325,10 @@
       "Avoid striking knees directly or performing without proper footwear/padding to prevent impact injuries."
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Perform hand slaps against thighs and calves while seated in a supportive chair, executing light heel taps on the floor. · For children: Call-and-response rhythm game where children copy pattern slaps made by the leader on their boots."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Perform hand slaps against thighs and calves while seated in a supportive chair, executing light heel taps on the floor.",
-      "For children: Call-and-response rhythm game where children copy pattern slaps made by the leader on their boots."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -342,7 +341,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 120 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -351,7 +350,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Master basic grounded stamps and single boot slaps..",
+      "You can now: the first steps of Gumboot.",
       "What began as a survival mechanism and subterranean secret language grew into a vehicle for social commentary, solidarity, and cultural expression.",
       "Next: Chapter 2."
      ],
@@ -366,16 +365,16 @@
   {
    "chapter": 2,
    "title": "Building the dance",
-   "goal": "Execute syncopated polyrhythms using double boot slaps.",
-   "level": "Intermediate",
+   "goal": "the building the dance of Gumboot",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 2 — Building the dance. Today: Execute syncopated polyrhythms using double boot slaps..",
-      "Level: Intermediate. Difficulty of the dance overall: intermediate."
+      "Chapter 2 — Building the dance. Today: the building the dance of Gumboot.",
+      "Level: intermediate. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -407,9 +406,12 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 84 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
@@ -417,8 +419,7 @@
      "duration_s": 150,
      "narration": [
       "Step 1: Stomp right heel firmly onto the floor to sound the heavy boot rubber.",
-      "Step 2: Slap the outer right boot calf with the open palm of the right hand.",
-      "Drill: Inner and outer boot slap combinations."
+      "Step 2: Slap the outer right boot calf with the open palm of the right hand."
      ],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); three repetitions",
@@ -436,8 +437,7 @@
       "Step 3: Slap the inner left boot ankle with the left hand while standing on the right leg.",
       "Step 4: Execute a synchronized double stomp (right-left) to establish a baseline meter.",
       "Boot Slap: Striking the outer or inner side of the rubber boot with an open palm to produce a loud popping sound.",
-      "Chain Stamp: Heavy grounded heel strike designed to vibrate ankle-attached bells or bottle caps.",
-      "Drill: Call-and-response clapping and boot tapping routines."
+      "Chain Stamp: Heavy grounded heel strike designed to vibrate ankle-attached bells or bottle caps."
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo",
@@ -470,14 +470,10 @@
       "Avoid striking knees directly or performing without proper footwear/padding to prevent impact injuries."
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Perform hand slaps against thighs and calves while seated in a supportive chair, executing light heel taps on the floor. · For children: Call-and-response rhythm game where children copy pattern slaps made by the leader on their boots."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Perform hand slaps against thighs and calves while seated in a supportive chair, executing light heel taps on the floor.",
-      "For children: Call-and-response rhythm game where children copy pattern slaps made by the leader on their boots."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -490,7 +486,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 120 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -499,7 +495,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Execute syncopated polyrhythms using double boot slaps..",
+      "You can now: the building the dance of Gumboot.",
       "Zenzi Mbuli directed the Rishile Gumboot Dancers of Soweto, who toured Europe and North America with their stage production.",
       "Next: Chapter 3."
      ],
@@ -514,16 +510,16 @@
   {
    "chapter": 3,
    "title": "Dancing it fully",
-   "goal": "Perform full speed group choreographies with vocal lead calls.",
-   "level": "Advanced",
+   "goal": "the dancing it fully of Gumboot",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 3 — Dancing it fully. Today: Perform full speed group choreographies with vocal lead calls..",
-      "Level: Advanced. Difficulty of the dance overall: intermediate."
+      "Chapter 3 — Dancing it fully. Today: the dancing it fully of Gumboot.",
+      "Level: advanced. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -555,9 +551,12 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 84 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
@@ -565,8 +564,7 @@
      "duration_s": 150,
      "narration": [
       "Step 1: Slap the inner left boot ankle with the left hand while standing on the right leg.",
-      "Step 2: Execute a synchronized double stomp (right-left) to establish a baseline meter.",
-      "Drill: Mid-air double boot slap jumps."
+      "Step 2: Execute a synchronized double stomp (right-left) to establish a baseline meter."
      ],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); three repetitions",
@@ -582,8 +580,7 @@
      "duration_s": 150,
      "narration": [
       "Boot Slap: Striking the outer or inner side of the rubber boot with an open palm to produce a loud popping sound.",
-      "Chain Stamp: Heavy grounded heel strike designed to vibrate ankle-attached bells or bottle caps.",
-      "Drill: Fast tempo parody marching and percussive break sequences."
+      "Chain Stamp: Heavy grounded heel strike designed to vibrate ankle-attached bells or bottle caps."
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo",
@@ -616,14 +613,10 @@
       "Avoid striking knees directly or performing without proper footwear/padding to prevent impact injuries."
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Perform hand slaps against thighs and calves while seated in a supportive chair, executing light heel taps on the floor. · For children: Call-and-response rhythm game where children copy pattern slaps made by the leader on their boots."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Perform hand slaps against thighs and calves while seated in a supportive chair, executing light heel taps on the floor.",
-      "For children: Call-and-response rhythm game where children copy pattern slaps made by the leader on their boots."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -636,7 +629,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 120 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -645,7 +638,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Perform full speed group choreographies with vocal lead calls..",
+      "You can now: the dancing it fully of Gumboot.",
       "Derived from traditional Southern African dance forms brought by migrant workers to the mines, gumboot influenced modern percussive step traditions, township jive (mbaqanga), and international percussive arts platforms such as World of Step.",
       "You know the dance. Go and dance it with people."
      ],
@@ -662,7 +655,7 @@
   "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
   "rights_status": "not_assessed",
   "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
-  "tempo_bpm": 120,
+  "tempo_bpm": null,
   "meter": "4/4",
   "rhythm_pattern": "Syncopated polyrhythmic stamping combined with off-beat hand slaps and ankle bell accents.",
   "instruments": [
@@ -686,7 +679,7 @@
    "Gumboot Guitar: Zulu Street Guitar Music from South Africa — Janet Topp Fargion and Albert Nene",
    "Gumboots — Paul Simon featuring Boyoyo Boys"
   ],
-  "prompt": "Original instrumental composition in the musical world of Gumboot (South Africa). Meter 4/4. Tempo about 120 bpm. Rhythm pattern: Syncopated polyrhythmic stamping combined with off-beat hand slaps and ankle bell accents.. Instruments: Idiophones (rubber boots, body slaps), Ankle bells / bottle caps, Acoustic guitar, Accordion, Violin. Vocal style: Group call-and-response chants sung in isiZulu, Sesotho, or isiXhosa.. Form: Sectional call-and-response led by a lead caller, interspersed with percussive break routines.. Mood: percussive, energetic, defiant, rhythmic, joyful. It should sound like this: A sharp, heavy metallic and rubberized acoustic texture created by syncopated open-palm boot slaps, ringing ankle bells, and grounded heel thuds, frequently underlaid by acoustic guitar or vocal harmonies. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "prompt": "Original instrumental composition in the musical world of Gumboot (South Africa). Meter 4/4. Rhythm pattern: Syncopated polyrhythmic stamping combined with off-beat hand slaps and ankle bell accents.. Instruments: Idiophones (rubber boots, body slaps), Ankle bells / bottle caps, Acoustic guitar, Accordion, Violin. Vocal style: Group call-and-response chants sung in isiZulu, Sesotho, or isiXhosa.. Form: Sectional call-and-response led by a lead caller, interspersed with percussive break routines.. Mood: percussive, energetic, defiant, rhythmic, joyful. It should sound like this: A sharp, heavy metallic and rubberized acoustic texture created by syncopated open-palm boot slaps, ringing ankle bells, and grounded heel thuds, frequently underlaid by acoustic guitar or vocal harmonies. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
   "tracks": [
    {
     "id": "theme",
@@ -702,13 +695,13 @@
     "id": "lesson_slow",
     "use": "chapters: step practice",
     "length_s": 240,
-    "tempo_bpm": 84
+    "tempo_bpm": null
    },
    {
     "id": "lesson_full",
     "use": "chapters: dance it to the music",
     "length_s": 240,
-    "tempo_bpm": 120
+    "tempo_bpm": null
    }
   ],
   "rules": [
@@ -819,6 +812,7 @@
   ]
  },
  "gaps": [
+  "tempo (bpm)",
   "a verified recording to listen to",
   "the hero video's vision check",
   "licensed images (3 needed)",
@@ -834,6 +828,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "7b8e64a2e5010279909f73da6085877a1be6f29550b41422fe9dfc35001c9eda",
+ "input_fingerprint": "2e638870df2c70197dc35327b5c2f98b3d83a4a5cdab25856ae5b0117c4b679c",
  "hero_checked": null
 }

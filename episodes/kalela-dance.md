@@ -89,11 +89,11 @@ NARRATION: Sources: 3 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the synchronized forward and backward drill stepping in a line · 13 min
+## Chapter 1 · First steps — the first steps of Kalela dance · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the synchronized forward and backward drill stepping in a line.
-NARRATION: Level: Level 1: Formation & Line Step. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Kalela dance.
+NARRATION: Level: beginner. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -114,7 +114,6 @@ NEEDS: tempo, meter
 NARRATION: Step 1: Form parallel lines in groups of two or three ranks facing the central drum station
 NARRATION: Step 2: Advance forward in drill-step synchronization matching the drum cadence
 NARRATION: Footwork from the sources: Rhythmic stepping moving forwards and backwards in line formation
-NARRATION: Drill: Establish posture in a two-line rank facing a focal marker
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -122,7 +121,6 @@ MUSIC: lesson_slow
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Step backward in unison while maintaining straight rank alignment
 NARRATION: Step 4: Lead dancers execute guiding paths and circular walking patterns around the central drums
-NARRATION: Drill: Step forward four counts in strict sync, pause, and step backward four counts
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 
@@ -130,7 +128,6 @@ MUSIC: lesson_slow
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Maintain lateral line spacing while moving forward and backward
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -138,9 +135,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Breaking line alignment, crowding the central drummers, or interrupting the lead singer's call
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the forward-and-back cadence with seated foot tapping while maintaining upper-body alignment and participating in choral call-and-response singing. · For children: Play 'March the Lines', where children form two lines, stepping forward and backward on the big drum beat and freezing when the small drum plays alone.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the forward-and-back cadence with seated foot tapping while maintaining upper-body alignment and participating in choral call-and-response singing. · For children: Play 'March the Lines', where children form two lines, stepping forward and backward on the big drum beat and freezing when the small drum plays alone. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: .
@@ -150,18 +145,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the synchronized forward and backward drill stepping in a line.
+NARRATION: You can now: the first steps of Kalela dance.
 NARRATION: Originally integrated into miners' leisure and community gatherings, Kalela is performed at the Chief's Palace during traditional ceremonies, harvest celebrations, funerals, weddings, and national or state functions.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Integrate call-and-response vocal support while stepping · 13 min
+## Chapter 2 · Building the dance — the building the dance of Kalela dance · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Integrate call-and-response vocal support while stepping.
-NARRATION: Level: Level 2: Singing with Movement. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Kalela dance.
+NARRATION: Level: intermediate. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -180,7 +175,6 @@ NEEDS: tempo, meter
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Chant and sing chorus responses in support of the lead vocalist during movement cycles
-NARRATION: Drill: Practice vocal call responses stationary on drum accents
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -188,7 +182,6 @@ MUSIC: lesson_slow
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Forward-backward drill line step: Linear rank progression advancing and retreating to drum counts in coordinated lines
 NARRATION: Drum-orbit lead guide: Circling movement executed by lead dancers around the two big drums and one small drum
-NARRATION: Drill: Execute the forward-backward line drill while chanting vocal refrains
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -197,7 +190,6 @@ MUSIC: lesson_slow
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Synchronize stepping transitions to vocal cue changes from a lead singer
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -205,9 +197,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Breaking line alignment, crowding the central drummers, or interrupting the lead singer's call
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the forward-and-back cadence with seated foot tapping while maintaining upper-body alignment and participating in choral call-and-response singing. · For children: Play 'March the Lines', where children form two lines, stepping forward and backward on the big drum beat and freezing when the small drum plays alone.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the forward-and-back cadence with seated foot tapping while maintaining upper-body alignment and participating in choral call-and-response singing. · For children: Play 'March the Lines', where children form two lines, stepping forward and backward on the big drum beat and freezing when the small drum plays alone. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: .
@@ -217,17 +207,17 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Integrate call-and-response vocal support while stepping.
+NARRATION: You can now: the building the dance of Kalela dance.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Guide formation flow and circle the central percussion · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Kalela dance · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Guide formation flow and circle the central percussion.
-NARRATION: Level: Level 3: Lead Dancer Pathways. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Kalela dance.
+NARRATION: Level: advanced. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -247,7 +237,6 @@ NEEDS: tempo, meter
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Lead dancers execute guiding paths and circular walking patterns around the central drums
 NARRATION: Step 2: Chant and sing chorus responses in support of the lead vocalist during movement cycles
-NARRATION: Drill: Navigate circular perimeter paths around a central percussion point
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -255,7 +244,6 @@ MUSIC: lesson_slow
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Forward-backward drill line step: Linear rank progression advancing and retreating to drum counts in coordinated lines
 NARRATION: Drum-orbit lead guide: Circling movement executed by lead dancers around the two big drums and one small drum
-NARRATION: Drill: Signal rank movement shifts while dancing around the drums
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -264,7 +252,6 @@ MUSIC: lesson_slow
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Lead the ensemble transition between advancing, retreating, and circle focus
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -272,9 +259,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Breaking line alignment, crowding the central drummers, or interrupting the lead singer's call
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the forward-and-back cadence with seated foot tapping while maintaining upper-body alignment and participating in choral call-and-response singing. · For children: Play 'March the Lines', where children form two lines, stepping forward and backward on the big drum beat and freezing when the small drum plays alone.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the forward-and-back cadence with seated foot tapping while maintaining upper-body alignment and participating in choral call-and-response singing. · For children: Play 'March the Lines', where children form two lines, stepping forward and backward on the big drum beat and freezing when the small drum plays alone. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: .
@@ -284,7 +269,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Guide formation flow and circle the central percussion.
+NARRATION: You can now: the dancing it fully of Kalela dance.
 NARRATION: Kalela belongs to the category of colonial-era militaristic mimes alongside Mganda, Malipenga, and Fwemba.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

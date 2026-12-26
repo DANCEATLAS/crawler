@@ -2,7 +2,7 @@
  "slug": "eisa-okinawa",
  "name": "Eisa",
  "pack_version": "e2",
- "built_at": "2026-12-26T03:48:17Z",
+ "built_at": "2026-12-26T07:57:19Z",
  "researched_at": "2026-12-18T16:59:25Z",
  "qc_score": 9.85,
  "status": "withheld-chapters",
@@ -124,7 +124,7 @@
      "The musical foundation features lead singers playing the sanshin (Okinawan three-stringed lute) accompanied by vocal chants.",
      "Dancers provide their own percussion using three types of taiko drums: the large barrel odaiko, the cord-bound medium shimedaiko, and the small hand-held paarankuu.",
      "Listen for the sanshin, ōdaiko, shimedaiko, paarankuu.",
-     "The pulse is 2/4 or 4/4 at about 122 beats a minute.",
+     "The pulse is 2/4 or 4/4.",
      "Bright, metallic sanshin strumming over thunderous low odaiko thuds and crisp paarankuu hand-drum strikes, layered with high-energy unison vocal chants."
     ],
     "on_screen": [
@@ -132,7 +132,10 @@
      "Listen later: Mirukumunari — Hidekatsu; Mamauya Ninbuchi — Traditional Okinawan Youth Associations",
      "Waveform or rhythm-pattern graphic: Steady quarter-note drum strikes punctuated by syncopated vocal calls and sanshin off-beat strums."
     ],
-    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original"
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "tempo"
+    ]
    },
    {
     "code": "costume",
@@ -210,7 +213,7 @@
   "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
   "rights_status": "not_assessed",
   "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
-  "tempo_bpm": 122,
+  "tempo_bpm": null,
   "meter": "2/4 or 4/4",
   "rhythm_pattern": "Steady quarter-note drum strikes punctuated by syncopated vocal calls and sanshin off-beat strums.",
   "instruments": [
@@ -234,7 +237,7 @@
    "Mirukumunari — Hidekatsu",
    "Mamauya Ninbuchi — Traditional Okinawan Youth Associations"
   ],
-  "prompt": "Original instrumental composition in the musical world of Eisa (Japan). Meter 2/4 or 4/4. Tempo about 122 bpm. Rhythm pattern: Steady quarter-note drum strikes punctuated by syncopated vocal calls and sanshin off-beat strums.. Instruments: sanshin, ōdaiko, shimedaiko, paarankuu, yotsutake. Vocal style: Resonant call-and-response chanting with rhythmic exclamations ('Eisa Eisa Hiyargaesa').. Form: Strophic folk song structure beginning with traditional nembutsu chants followed by mid-to-fast tempo Ryukyuan melodies.. Mood: festive, reverent, energetic, rhythmic, communal. It should sound like this: Bright, metallic sanshin strumming over thunderous low odaiko thuds and crisp paarankuu hand-drum strikes, layered with high-energy unison vocal chants. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "prompt": "Original instrumental composition in the musical world of Eisa (Japan). Meter 2/4 or 4/4. Rhythm pattern: Steady quarter-note drum strikes punctuated by syncopated vocal calls and sanshin off-beat strums.. Instruments: sanshin, ōdaiko, shimedaiko, paarankuu, yotsutake. Vocal style: Resonant call-and-response chanting with rhythmic exclamations ('Eisa Eisa Hiyargaesa').. Form: Strophic folk song structure beginning with traditional nembutsu chants followed by mid-to-fast tempo Ryukyuan melodies.. Mood: festive, reverent, energetic, rhythmic, communal. It should sound like this: Bright, metallic sanshin strumming over thunderous low odaiko thuds and crisp paarankuu hand-drum strikes, layered with high-energy unison vocal chants. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
   "tracks": [
    {
     "id": "theme",
@@ -250,13 +253,13 @@
     "id": "lesson_slow",
     "use": "chapters: step practice",
     "length_s": 240,
-    "tempo_bpm": 85
+    "tempo_bpm": null
    },
    {
     "id": "lesson_full",
     "use": "chapters: dance it to the music",
     "length_s": 240,
-    "tempo_bpm": 122
+    "tempo_bpm": null
    }
   ],
   "rules": [
@@ -358,6 +361,7 @@
  },
  "teaching_formula": null,
  "gaps": [
+  "tempo (bpm)",
   "a verified recording to listen to"
  ],
  "sources": [
@@ -368,6 +372,6 @@
  "claims_verified": 7,
  "claims": 7,
  "polished": false,
- "input_fingerprint": "03586e51a22e2c6dae03d126938f969d00db5fe810733f8d508550ee8b3ef48d",
+ "input_fingerprint": "847837dcf6a69e8b29f7c6004295ad00477832f372b9f38b12f9d34afe2b4bc0",
  "hero_checked": "pass"
 }

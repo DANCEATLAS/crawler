@@ -2,7 +2,7 @@
  "slug": "saman",
  "name": "Saman",
  "pack_version": "e2",
- "built_at": "2026-12-26T03:48:19Z",
+ "built_at": "2026-12-26T07:57:21Z",
  "researched_at": "2026-12-12T03:20:39Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -125,7 +125,7 @@
      "Traditional Saman is performed without musical instruments, relying on body percussion and singing.",
      "The dancers sing verses (syair) in the Gayo language.",
      "Listen for the Body percussion, Human voice.",
-     "The pulse is 4/4 or 2/4 at about 80 beats a minute.",
+     "The pulse is 4/4 or 2/4.",
      "A percussive soundscape created entirely by the human body, featuring sharp claps, hollow chest thumps, and rhythmic chanting in the Gayo language."
     ],
     "on_screen": [
@@ -133,7 +133,10 @@
      "Listen later: Saman Dance — Indonesia Students' Group in University of Malaya",
      "Waveform or rhythm-pattern graphic: Rapid, syncopated body percussion strikes"
     ],
-    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original"
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "tempo"
+    ]
    },
    {
     "code": "costume",
@@ -214,16 +217,16 @@
   {
    "chapter": 1,
    "title": "First steps",
-   "goal": "Master the seated posture and basic clap",
-   "level": "The Foundation",
+   "goal": "the first steps of Saman",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 1 — First steps. Today: Master the seated posture and basic clap.",
-      "Level: The Foundation. Difficulty of the dance overall: advanced."
+      "Chapter 1 — First steps. Today: the first steps of Saman.",
+      "Level: beginner. Difficulty of the dance overall: advanced."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -255,9 +258,12 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 56 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
@@ -266,8 +272,7 @@
      "narration": [
       "Step 1: Sit in seiza position (kneeling on heels) in a tight shoulder-to-shoulder line",
       "Step 2: Perform rhythmic hand claps in front of the chest",
-      "Footwork from the sources: Static seated position; no footwork described in sources",
-      "Drill: Seiza sitting endurance (3 minutes)"
+      "Footwork from the sources: Static seated position; no footwork described in sources"
      ],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); three repetitions",
@@ -283,8 +288,7 @@
      "duration_s": 150,
      "narration": [
       "Step 3: Alternating chest slaps and thigh slaps using both hands",
-      "Step 4: Sway the torso left and right in synchronization with the row",
-      "Drill: Synchronized chest-clap-thigh sequence at 60 BPM"
+      "Step 4: Sway the torso left and right in synchronization with the row"
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo"
@@ -300,8 +304,7 @@
      "narration": [
       "Step A, then Step B, without stopping. Slow first.",
       "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: Eye contact with the 'syekh' while maintaining rhythm"
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
      ],
      "on_screen": [
       "Split screen: front view / back view",
@@ -317,14 +320,10 @@
       "Breaking the line's synchronization; moving out of time with the syekh's lead"
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Perform in a standard chair to avoid knee strain from the seiza position. · For children: A 'follow the leader' game where children mimic the syekh's claps."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Perform in a standard chair to avoid knee strain from the seiza position.",
-      "For children: A 'follow the leader' game where children mimic the syekh's claps."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -337,7 +336,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 80 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -346,7 +345,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Master the seated posture and basic clap.",
+      "You can now: the first steps of Saman.",
       "Saman is used to celebrate important occasions and cement relationships between village groups.",
       "Next: Chapter 2."
      ],
@@ -361,16 +360,16 @@
   {
    "chapter": 2,
    "title": "Building the dance",
-   "goal": "Introduce torso swaying and alternating patterns",
-   "level": "The Ripple",
+   "goal": "the building the dance of Saman",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 2 — Building the dance. Today: Introduce torso swaying and alternating patterns.",
-      "Level: The Ripple. Difficulty of the dance overall: advanced."
+      "Chapter 2 — Building the dance. Today: the building the dance of Saman.",
+      "Level: intermediate. Difficulty of the dance overall: advanced."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -402,17 +401,19 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 56 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
      "narration": [
-      "Step 1: Click fingers and slap the ground in front of the knees",
-      "Drill: Left-right torso sway in 4 counts"
+      "Step 1: Click fingers and slap the ground in front of the knees"
      ],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); three repetitions",
@@ -427,8 +428,7 @@
      "title": "Step B — the next layer",
      "duration_s": 150,
      "narration": [
-      "Thousand Hands: Rapidly alternating arm movements that create a visual ripple effect across the line",
-      "Drill: Alternating chest slaps (Left hand, then Right hand)"
+      "Thousand Hands: Rapidly alternating arm movements that create a visual ripple effect across the line"
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo",
@@ -445,8 +445,7 @@
      "narration": [
       "Step A, then Step B, without stopping. Slow first.",
       "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: Coordinated finger clicks on the off-beat"
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
      ],
      "on_screen": [
       "Split screen: front view / back view",
@@ -462,14 +461,10 @@
       "Breaking the line's synchronization; moving out of time with the syekh's lead"
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Perform in a standard chair to avoid knee strain from the seiza position. · For children: A 'follow the leader' game where children mimic the syekh's claps."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Perform in a standard chair to avoid knee strain from the seiza position.",
-      "For children: A 'follow the leader' game where children mimic the syekh's claps."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -482,7 +477,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 80 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -491,7 +486,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Introduce torso swaying and alternating patterns.",
+      "You can now: the building the dance of Saman.",
       "Syekh Saman is the central historical figure, credited with developing the dance into its current form for religious preaching.",
       "Next: Chapter 3."
      ],
@@ -506,16 +501,16 @@
   {
    "chapter": 3,
    "title": "Dancing it fully",
-   "goal": "Execute the full sequence at high speed",
-   "level": "The Acceleration",
+   "goal": "the dancing it fully of Saman",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 3 — Dancing it fully. Today: Execute the full sequence at high speed.",
-      "Level: The Acceleration. Difficulty of the dance overall: advanced."
+      "Chapter 3 — Dancing it fully. Today: the dancing it fully of Saman.",
+      "Level: advanced. Difficulty of the dance overall: advanced."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -547,9 +542,12 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 56 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
@@ -557,8 +555,7 @@
      "duration_s": 150,
      "narration": [
       "Step 1: Sway the torso left and right in synchronization with the row",
-      "Step 2: Click fingers and slap the ground in front of the knees",
-      "Drill: Tempo ramp-up from 80 to 140 BPM"
+      "Step 2: Click fingers and slap the ground in front of the knees"
      ],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); three repetitions",
@@ -573,8 +570,7 @@
      "title": "Step B — the next layer",
      "duration_s": 150,
      "narration": [
-      "Thousand Hands: Rapidly alternating arm movements that create a visual ripple effect across the line",
-      "Drill: Ground-slap integration without losing posture"
+      "Thousand Hands: Rapidly alternating arm movements that create a visual ripple effect across the line"
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo",
@@ -591,8 +587,7 @@
      "narration": [
       "Step A, then Step B, without stopping. Slow first.",
       "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: Full 5-minute endurance run with the group"
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
      ],
      "on_screen": [
       "Split screen: front view / back view",
@@ -608,14 +603,10 @@
       "Breaking the line's synchronization; moving out of time with the syekh's lead"
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Perform in a standard chair to avoid knee strain from the seiza position. · For children: A 'follow the leader' game where children mimic the syekh's claps."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Perform in a standard chair to avoid knee strain from the seiza position.",
-      "For children: A 'follow the leader' game where children mimic the syekh's claps."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -628,7 +619,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 80 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -637,7 +628,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Execute the full sequence at high speed.",
+      "You can now: the dancing it fully of Saman.",
       "Saman is a subclass of Indonesian dance and a primary cultural expression of the Gayo people.",
       "You know the dance. Go and dance it with people."
      ],
@@ -654,7 +645,7 @@
   "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
   "rights_status": "not_assessed",
   "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
-  "tempo_bpm": 80,
+  "tempo_bpm": null,
   "meter": "4/4 or 2/4",
   "rhythm_pattern": "Rapid, syncopated body percussion strikes",
   "instruments": [
@@ -673,7 +664,7 @@
   "listen_before_composing": [
    "Saman Dance — Indonesia Students' Group in University of Malaya"
   ],
-  "prompt": "Original instrumental composition in the musical world of Saman (Indonesia). Meter 4/4 or 2/4. Tempo about 80 bpm. Rhythm pattern: Rapid, syncopated body percussion strikes. Instruments: Body percussion, Human voice. Vocal style: Choral singing of verses (syair) led by a soloist (syekh). Form: Call and response between leader and group with accelerating sections. Mood: energetic, synchronized, spiritual, communal. It should sound like this: A percussive soundscape created entirely by the human body, featuring sharp claps, hollow chest thumps, and rhythmic chanting in the Gayo language. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "prompt": "Original instrumental composition in the musical world of Saman (Indonesia). Meter 4/4 or 2/4. Rhythm pattern: Rapid, syncopated body percussion strikes. Instruments: Body percussion, Human voice. Vocal style: Choral singing of verses (syair) led by a soloist (syekh). Form: Call and response between leader and group with accelerating sections. Mood: energetic, synchronized, spiritual, communal. It should sound like this: A percussive soundscape created entirely by the human body, featuring sharp claps, hollow chest thumps, and rhythmic chanting in the Gayo language. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
   "tracks": [
    {
     "id": "theme",
@@ -689,13 +680,13 @@
     "id": "lesson_slow",
     "use": "chapters: step practice",
     "length_s": 240,
-    "tempo_bpm": 56
+    "tempo_bpm": null
    },
    {
     "id": "lesson_full",
     "use": "chapters: dance it to the music",
     "length_s": 240,
-    "tempo_bpm": 80
+    "tempo_bpm": null
    }
   ],
   "rules": [
@@ -823,6 +814,7 @@
   "steps_as_taught": []
  },
  "gaps": [
+  "tempo (bpm)",
   "a verified recording to listen to",
   "the hero video's vision check",
   "licensed reference footage"
@@ -838,6 +830,6 @@
  "claims_verified": 6,
  "claims": 7,
  "polished": false,
- "input_fingerprint": "dd618172e44675e4bd6125ced9a1ce747122edcfbb3200e9caacd8eef042c3e6",
+ "input_fingerprint": "9f22532886e1785c72e867f01fe5afb34947749a9cf872e1bd09ee520d9fe7e2",
  "hero_checked": null
 }

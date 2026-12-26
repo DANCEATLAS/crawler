@@ -91,11 +91,11 @@ NARRATION: Sources: 2 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the Foundation · 13 min
+## Chapter 1 · First steps — the first steps of Flexing · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the Foundation.
-NARRATION: Level: 1. Difficulty of the dance overall: advanced.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Flexing.
+NARRATION: Level: beginner. Difficulty of the dance overall: advanced.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -119,7 +119,6 @@ NEEDS: tempo, meter
 NARRATION: Step 1: Grooving: Establish a rhythmic flow based on Jamaican dancehall movements.
 NARRATION: Step 2: Gliding: Practice hand and foot placement to create the illusion of air walking.
 NARRATION: Footwork from the sources: Gliding involves precise foot placement to create sliding and floating illusions.
-NARRATION: Drill: Basic Grooving to a dancehall beat
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -128,7 +127,6 @@ COUNTS: 5-6-7-8 · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Pausing: Move in discrete increments to mimic a frame-by-frame film effect.
 NARRATION: Step 4: Connecting: Create geometric patterns with arms and hands (K'nect'N).
-NARRATION: Drill: Introduction to the 'Volume' riddim rhythm
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 5-6-7-8 · repetitions: 3
@@ -137,7 +135,6 @@ COUNTS: 5-6-7-8 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Simple hand-placement for Gliding
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -148,9 +145,7 @@ NARRATION: Teachers of this dance warn against: being too muscled
 NARRATION: Teachers of this dance warn against: not being double jointed
 NARRATION: Teachers of this dance warn against: not being warmed up
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Focus on 'Connecting' (K'nect'N) and 'Hat Tricks' using arm and hand geometry while seated. · For children: A 'Freeze Dance' variation using the 'Pauzn' technique to mimic a broken robot.
 MUSIC: silence
-OPTIONS: Seated or supported option: Focus on 'Connecting' (K'nect'N) and 'Hat Tricks' using arm and hand geometry while seated. · For children: A 'Freeze Dance' variation using the 'Pauzn' technique to mimic a broken robot. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 5-6-7-8.
@@ -160,18 +155,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the Foundation.
+NARRATION: You can now: the first steps of Flexing.
 NARRATION: Flexing serves as both a competitive street dance and a form of personal expression.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Illusion and Geometry · 13 min
+## Chapter 2 · Building the dance — the building the dance of Flexing · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Illusion and Geometry.
-NARRATION: Level: 2. Difficulty of the dance overall: advanced.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Flexing.
+NARRATION: Level: intermediate. Difficulty of the dance overall: advanced.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -193,7 +188,6 @@ NEEDS: tempo, meter
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Get Lo: Transition from standing to floor-based movements.
-NARRATION: Drill: Pauzn: moving in 4-count increments with sharp stops
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -202,7 +196,6 @@ COUNTS: 5-6-7-8 · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Bone-breaking: Rhythmic contortionist movement involving joint manipulation.
 NARRATION: Pauzn: Discrete movement similar to a movie watched frame by frame.
-NARRATION: Drill: K'nect'N: creating 90-degree angles with the arms
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -212,7 +205,6 @@ COUNTS: 5-6-7-8 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Basic Hat Trick flips
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -223,9 +215,7 @@ NARRATION: Teachers of this dance warn against: being too muscled
 NARRATION: Teachers of this dance warn against: not being double jointed
 NARRATION: Teachers of this dance warn against: not being warmed up
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Focus on 'Connecting' (K'nect'N) and 'Hat Tricks' using arm and hand geometry while seated. · For children: A 'Freeze Dance' variation using the 'Pauzn' technique to mimic a broken robot.
 MUSIC: silence
-OPTIONS: Seated or supported option: Focus on 'Connecting' (K'nect'N) and 'Hat Tricks' using arm and hand geometry while seated. · For children: A 'Freeze Dance' variation using the 'Pauzn' technique to mimic a broken robot. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 5-6-7-8.
@@ -235,18 +225,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Illusion and Geometry.
+NARRATION: You can now: the building the dance of Flexing.
 NARRATION: Key figures include founders Rocky and Sandra Cummings, and influential dancers such as Saalim 'Storyboard P' Muslim, Bones the Machine, DJ Aaron, and Adedamola 'Ringmaster Nugget' Orisagbemi.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Advanced Levels · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Flexing · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Advanced Levels.
-NARRATION: Level: 3. Difficulty of the dance overall: advanced.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Flexing.
+NARRATION: Level: advanced. Difficulty of the dance overall: advanced.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -269,7 +259,6 @@ NEEDS: tempo, meter
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Connecting: Create geometric patterns with arms and hands (K'nect'N).
 NARRATION: Step 2: Get Lo: Transition from standing to floor-based movements.
-NARRATION: Drill: Get Lo: transitioning to the floor while maintaining rhythm
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -277,7 +266,6 @@ COUNTS: 5-6-7-8 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: GlidN: The illusion of air walking, sliding, and floating.
-NARRATION: Drill: Combining Gliding with Pauzn
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -287,7 +275,6 @@ COUNTS: 5-6-7-8 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Safe introduction to contortionist arm movements
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -298,9 +285,7 @@ NARRATION: Teachers of this dance warn against: being too muscled
 NARRATION: Teachers of this dance warn against: not being double jointed
 NARRATION: Teachers of this dance warn against: not being warmed up
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Focus on 'Connecting' (K'nect'N) and 'Hat Tricks' using arm and hand geometry while seated. · For children: A 'Freeze Dance' variation using the 'Pauzn' technique to mimic a broken robot.
 MUSIC: silence
-OPTIONS: Seated or supported option: Focus on 'Connecting' (K'nect'N) and 'Hat Tricks' using arm and hand geometry while seated. · For children: A 'Freeze Dance' variation using the 'Pauzn' technique to mimic a broken robot. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 5-6-7-8.
@@ -310,7 +295,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Advanced Levels.
+NARRATION: You can now: the dancing it fully of Flexing.
 NARRATION: Flexing is a direct descendant of the Jamaican style Bruk Up.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

@@ -2,7 +2,7 @@
  "slug": "raqs-baladi-egypt",
  "name": "Baladi (Raqs Baladi)",
  "pack_version": "e2",
- "built_at": "2026-12-26T03:48:19Z",
+ "built_at": "2026-12-26T07:57:21Z",
  "researched_at": "2026-12-20T16:24:25Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -127,7 +127,7 @@
      "Baladi music relies on structured improvisation between lead instruments and percussion.",
      "A central performance format is the baladi taqsim (or ashra baladi), which begins with an unmetered instrumental solo by an accordion, saxophone, or ney flute, followed by call-and-response exchanges with the tabla drummer.",
      "Listen for the Tabla (Darbuka), Accordion, Saxophone, Ney.",
-     "The pulse is 4/4 at about 107 beats a minute.",
+     "The pulse is 4/4.",
      "A rich Middle Eastern texture built on a prominent tabla drum beating 4/4 Masmoudi Sogheir accents, accompanied by solo accordion or saxophone melodies that alternate between expressive, unmetered improvisations and rhythmic call-and-response phrases."
     ],
     "on_screen": [
@@ -135,7 +135,10 @@
      "Listen later: That il Shibbak — Traditional Egyptian; Hassan ya Koulli — Traditional Egyptian",
      "Waveform or rhythm-pattern graphic: Masmoudi Sogheir (D-D---T-D---T---), Maqsoum, Saiidi"
     ],
-    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original"
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "tempo"
+    ]
    },
    {
     "code": "costume",
@@ -218,16 +221,16 @@
   {
    "chapter": 1,
    "title": "First steps",
-   "goal": "Master grounded posture and basic 4/4 Masmoudi Sogheir rhythm recognition.",
-   "level": "Beginner",
+   "goal": "the first steps of Baladi (Raqs Baladi)",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 1 — First steps. Today: Master grounded posture and basic 4/4 Masmoudi Sogheir rhythm recognition..",
-      "Level: Beginner. Difficulty of the dance overall: intermediate."
+      "Chapter 1 — First steps. Today: the first steps of Baladi (Raqs Baladi).",
+      "Level: beginner. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -259,9 +262,12 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 74 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
@@ -270,8 +276,7 @@
      "narration": [
       "Step 1: Stand with knees softly bent, weight grounded through both feet.",
       "Step 2: Execute heavy vertical hip drops by contracting the lateral waist while keeping shoulders level.",
-      "Footwork from the sources: Stationary foot positioning with small weight shifts and short steps within tight spatial boundaries.",
-      "Drill: Practice standing with soft knees and shifting weight slowly without lifting heels."
+      "Footwork from the sources: Stationary foot positioning with small weight shifts and short steps within tight spatial boundaries."
      ],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
@@ -287,8 +292,7 @@
      "duration_s": 150,
      "narration": [
       "Step 3: Isolate pelvic tilts forward and backward in time with the primary drum beats.",
-      "Step 4: Perform small stationary hip shimmies without raising arms high above the head.",
-      "Drill: Clap the Dum-Dum-Tek-Dum-Tek drum beats in tempo."
+      "Step 4: Perform small stationary hip shimmies without raising arms high above the head."
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo"
@@ -323,14 +327,10 @@
       "Teachers of this dance warn against: weak ankles"
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Perform isolated hip lifts, torso tilts, and shoulder shimmies while seated firmly in a supportive chair. · For children: Rhythm Freeze Game: children dance heavy hip drops during the accordion music and freeze instantly on the tabla stops."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Perform isolated hip lifts, torso tilts, and shoulder shimmies while seated firmly in a supportive chair.",
-      "For children: Rhythm Freeze Game: children dance heavy hip drops during the accordion music and freeze instantly on the tabla stops."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -343,7 +343,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 107 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -352,7 +352,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Master grounded posture and basic 4/4 Masmoudi Sogheir rhythm recognition..",
+      "You can now: the first steps of Baladi (Raqs Baladi).",
       "Baladi is danced socially by women at informal home gatherings, family celebrations, and community events.",
       "Next: Chapter 2."
      ],
@@ -367,16 +367,16 @@
   {
    "chapter": 2,
    "title": "Building the dance",
-   "goal": "Isolate vertical hip drops to drum accents while keeping torso steady.",
-   "level": "Intermediate",
+   "goal": "the building the dance of Baladi (Raqs Baladi)",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 2 — Building the dance. Today: Isolate vertical hip drops to drum accents while keeping torso steady..",
-      "Level: Intermediate. Difficulty of the dance overall: intermediate."
+      "Chapter 2 — Building the dance. Today: the building the dance of Baladi (Raqs Baladi).",
+      "Level: intermediate. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -408,9 +408,12 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 74 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
@@ -418,8 +421,7 @@
      "duration_s": 150,
      "narration": [
       "Step 1: Stand with knees softly bent, weight grounded through both feet.",
-      "Step 2: Execute heavy vertical hip drops by contracting the lateral waist while keeping shoulders level.",
-      "Drill: Execute single hip drops on beats 1 and 2 of the Masmoudi Sogheir rhythm."
+      "Step 2: Execute heavy vertical hip drops by contracting the lateral waist while keeping shoulders level."
      ],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
@@ -437,8 +439,7 @@
       "Step 3: Isolate pelvic tilts forward and backward in time with the primary drum beats.",
       "Step 4: Perform small stationary hip shimmies without raising arms high above the head.",
       "Baladi Hip Drop: A heavy vertical drop of one hip accentuating the dominant Dum beat of the tabla.",
-      "Baladi Taqsim Shimmy: A continuous, earthy hip shimmy executed while stationary during slow melodic accordion passages.",
-      "Drill: Layer a relaxed stationary shimmy over slow accordion melodies."
+      "Baladi Taqsim Shimmy: A continuous, earthy hip shimmy executed while stationary during slow melodic accordion passages."
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo",
@@ -474,14 +475,10 @@
       "Teachers of this dance warn against: weak ankles"
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Perform isolated hip lifts, torso tilts, and shoulder shimmies while seated firmly in a supportive chair. · For children: Rhythm Freeze Game: children dance heavy hip drops during the accordion music and freeze instantly on the tabla stops."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Perform isolated hip lifts, torso tilts, and shoulder shimmies while seated firmly in a supportive chair.",
-      "For children: Rhythm Freeze Game: children dance heavy hip drops during the accordion music and freeze instantly on the tabla stops."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -494,7 +491,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 107 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -503,7 +500,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Isolate vertical hip drops to drum accents while keeping torso steady..",
+      "You can now: the building the dance of Baladi (Raqs Baladi).",
       "Fifi Abdou is widely recognized as one of the definitive 20th-century Egyptian bellydance legends associated with the authentic Baladi performance style.",
       "Next: Chapter 3."
      ],
@@ -518,16 +515,16 @@
   {
    "chapter": 3,
    "title": "Dancing it fully",
-   "goal": "Improvise fluently through a full Baladi Taqsim musical progression.",
-   "level": "Advanced",
+   "goal": "the dancing it fully of Baladi (Raqs Baladi)",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 3 — Dancing it fully. Today: Improvise fluently through a full Baladi Taqsim musical progression..",
-      "Level: Advanced. Difficulty of the dance overall: intermediate."
+      "Chapter 3 — Dancing it fully. Today: the dancing it fully of Baladi (Raqs Baladi).",
+      "Level: advanced. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -559,9 +556,12 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 74 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
@@ -569,8 +569,7 @@
      "duration_s": 150,
      "narration": [
       "Step 1: Isolate pelvic tilts forward and backward in time with the primary drum beats.",
-      "Step 2: Perform small stationary hip shimmies without raising arms high above the head.",
-      "Drill: Respond to accordion call-and-response sections with alternating accents."
+      "Step 2: Perform small stationary hip shimmies without raising arms high above the head."
      ],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
@@ -586,8 +585,7 @@
      "duration_s": 150,
      "narration": [
       "Baladi Hip Drop: A heavy vertical drop of one hip accentuating the dominant Dum beat of the tabla.",
-      "Baladi Taqsim Shimmy: A continuous, earthy hip shimmy executed while stationary during slow melodic accordion passages.",
-      "Drill: Accelerate movement seamlessly into the fast staccato off-beat tet section."
+      "Baladi Taqsim Shimmy: A continuous, earthy hip shimmy executed while stationary during slow melodic accordion passages."
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo",
@@ -623,14 +621,10 @@
       "Teachers of this dance warn against: weak ankles"
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Perform isolated hip lifts, torso tilts, and shoulder shimmies while seated firmly in a supportive chair. · For children: Rhythm Freeze Game: children dance heavy hip drops during the accordion music and freeze instantly on the tabla stops."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Perform isolated hip lifts, torso tilts, and shoulder shimmies while seated firmly in a supportive chair.",
-      "For children: Rhythm Freeze Game: children dance heavy hip drops during the accordion music and freeze instantly on the tabla stops."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -643,7 +637,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 107 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -652,7 +646,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Improvise fluently through a full Baladi Taqsim musical progression..",
+      "You can now: the dancing it fully of Baladi (Raqs Baladi).",
       "Raqs Baladi originated from ancient and traditional rural Egyptian village dances.",
       "You know the dance. Go and dance it with people."
      ],
@@ -669,7 +663,7 @@
   "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
   "rights_status": "not_assessed",
   "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
-  "tempo_bpm": 107,
+  "tempo_bpm": null,
   "meter": "4/4",
   "rhythm_pattern": "Masmoudi Sogheir (D-D---T-D---T---), Maqsoum, Saiidi",
   "instruments": [
@@ -695,7 +689,7 @@
    "That il Shibbak — Traditional Egyptian",
    "Hassan ya Koulli — Traditional Egyptian"
   ],
-  "prompt": "Original instrumental composition in the musical world of Baladi (Raqs Baladi) (Egypt). Meter 4/4. Tempo about 107 bpm. Rhythm pattern: Masmoudi Sogheir (D-D---T-D---T---), Maqsoum, Saiidi. Instruments: Tabla (Darbuka), Accordion, Saxophone, Ney, Mizmar, Rubaba, Sagat. Vocal style: Optional solo vocal verses or non-verbal melodic calls in traditional verse-chorus format. Form: Structured baladi taqsim progression: instrumental solo, call-and-response, slow rhythmic section, accelerating sections, Saidi insertion, and fast off-beat tet finale. Mood: grounded, melancholic, expressive, improvisational, rustic. It should sound like this: A rich Middle Eastern texture built on a prominent tabla drum beating 4/4 Masmoudi Sogheir accents, accompanied by solo accordion or saxophone melodies that alternate between expressive, unmetered improvisations and rhythmic call-and-response phrases. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "prompt": "Original instrumental composition in the musical world of Baladi (Raqs Baladi) (Egypt). Meter 4/4. Rhythm pattern: Masmoudi Sogheir (D-D---T-D---T---), Maqsoum, Saiidi. Instruments: Tabla (Darbuka), Accordion, Saxophone, Ney, Mizmar, Rubaba, Sagat. Vocal style: Optional solo vocal verses or non-verbal melodic calls in traditional verse-chorus format. Form: Structured baladi taqsim progression: instrumental solo, call-and-response, slow rhythmic section, accelerating sections, Saidi insertion, and fast off-beat tet finale. Mood: grounded, melancholic, expressive, improvisational, rustic. It should sound like this: A rich Middle Eastern texture built on a prominent tabla drum beating 4/4 Masmoudi Sogheir accents, accompanied by solo accordion or saxophone melodies that alternate between expressive, unmetered improvisations and rhythmic call-and-response phrases. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
   "tracks": [
    {
     "id": "theme",
@@ -711,13 +705,13 @@
     "id": "lesson_slow",
     "use": "chapters: step practice",
     "length_s": 240,
-    "tempo_bpm": 74
+    "tempo_bpm": null
    },
    {
     "id": "lesson_full",
     "use": "chapters: dance it to the music",
     "length_s": 240,
-    "tempo_bpm": 107
+    "tempo_bpm": null
    }
   ],
   "rules": [
@@ -881,6 +875,7 @@
   ]
  },
  "gaps": [
+  "tempo (bpm)",
   "a verified recording to listen to",
   "two or more connections"
  ],
@@ -893,6 +888,6 @@
  "claims_verified": 7,
  "claims": 7,
  "polished": false,
- "input_fingerprint": "734750a36947afecb0871488cf24cb62294ff8f78e99cc70fdcb279a3e80022a",
+ "input_fingerprint": "edb5c1b24937dac502aa26c3c27b118d3922c8968ad803a0933deb5531f8ec12",
  "hero_checked": "pass"
 }

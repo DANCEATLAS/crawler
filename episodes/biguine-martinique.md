@@ -96,11 +96,11 @@ NARRATION: Sources: 3 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the cinquillo-tresillo rhythm · 13 min
+## Chapter 1 · First steps — the first steps of Biguine (Martinique) · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the cinquillo-tresillo rhythm.
-NARRATION: Level: The Pulse. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Biguine (Martinique).
+NARRATION: Level: beginner. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -123,7 +123,6 @@ NEEDS: tempo
 NARRATION: Step 1: Partner connection in closed ballroom hold
 NARRATION: Step 2: Side-to-side rhythmic sway following the tibwa pattern
 NARRATION: Footwork from the sources: Derived from 19th-century French ballroom steps like the polka, adapted to syncopated rhythms.
-NARRATION: Drill: Clapping the tibwa pattern
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 8
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -132,7 +131,6 @@ COUNTS: 1-2-3-4 / 5-6-7-8 · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Polka-influenced traveling steps
 NARRATION: Step 4: Improvised flourishes guided by the clarinet melody
-NARRATION: Drill: Stepping on the 'one' and 'three' while maintaining the pulse
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4 / 5-6-7-8 · repetitions: 3
@@ -141,7 +139,6 @@ COUNTS: 1-2-3-4 / 5-6-7-8 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Weight shifts in place to the rhythm
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -150,9 +147,7 @@ MUSIC: lesson_slow then lesson_full
 NARRATION: Avoid stiff, purely European ballroom posture; the dance requires the 'bélé' rhythmic bounce.
 NARRATION: Teachers of this dance warn against: standing up too straight without enough bounce or hip relaxation
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Focus on the 'chacha' hand movements and upper body rhythmic swaying to the tibwa pulse. · For children: A 'follow the leader' call-and-response game mimicking the 'biguine vidé' street style.
 MUSIC: silence
-OPTIONS: Seated or supported option: Focus on the 'chacha' hand movements and upper body rhythmic swaying to the tibwa pulse. · For children: A 'follow the leader' call-and-response game mimicking the 'biguine vidé' street style. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4 / 5-6-7-8.
@@ -162,18 +157,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the cinquillo-tresillo rhythm.
+NARRATION: You can now: the first steps of Biguine (Martinique).
 NARRATION: Biguine is performed during social balls, cultural festivals, and the annual carnival.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Basic partner movement · 13 min
+## Chapter 2 · Building the dance — the building the dance of Biguine (Martinique) · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Basic partner movement.
-NARRATION: Level: The Connection. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Biguine (Martinique).
+NARRATION: Level: intermediate. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -195,7 +190,6 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Partner connection in closed ballroom hold
 NARRATION: Step 2: Side-to-side rhythmic sway following the tibwa pattern
-NARRATION: Drill: Establishing the closed ballroom hold
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 8
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -205,7 +199,6 @@ COUNTS: 1-2-3-4 / 5-6-7-8 · repetitions: 3
 NARRATION: Step 3: Polka-influenced traveling steps
 NARRATION: Step 4: Improvised flourishes guided by the clarinet melody
 NARRATION: Biguine Vidé Jump Up: Energetic individual jumping and rhythmic movement during carnival processions.
-NARRATION: Drill: Basic side-step in unison
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -215,7 +208,6 @@ COUNTS: 1-2-3-4 / 5-6-7-8 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: The 'biguine sway' in the hips while traveling
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -224,9 +216,7 @@ MUSIC: lesson_slow then lesson_full
 NARRATION: Avoid stiff, purely European ballroom posture; the dance requires the 'bélé' rhythmic bounce.
 NARRATION: Teachers of this dance warn against: standing up too straight without enough bounce or hip relaxation
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Focus on the 'chacha' hand movements and upper body rhythmic swaying to the tibwa pulse. · For children: A 'follow the leader' call-and-response game mimicking the 'biguine vidé' street style.
 MUSIC: silence
-OPTIONS: Seated or supported option: Focus on the 'chacha' hand movements and upper body rhythmic swaying to the tibwa pulse. · For children: A 'follow the leader' call-and-response game mimicking the 'biguine vidé' street style. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4 / 5-6-7-8.
@@ -236,18 +226,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Basic partner movement.
+NARRATION: You can now: the building the dance of Biguine (Martinique).
 NARRATION: Key historical figures include clarinetist Alexandre Stellio and musician Sam Castandet, who popularized the genre in Paris.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Carnival energy · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Biguine (Martinique) · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Carnival energy.
-NARRATION: Level: The Vidé. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Biguine (Martinique).
+NARRATION: Level: advanced. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -269,7 +259,6 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Polka-influenced traveling steps
 NARRATION: Step 2: Improvised flourishes guided by the clarinet melody
-NARRATION: Drill: Transitioning from couple dance to individual 'jump up'
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 8
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -277,7 +266,6 @@ COUNTS: 1-2-3-4 / 5-6-7-8 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Biguine Vidé Jump Up: Energetic individual jumping and rhythmic movement during carnival processions.
-NARRATION: Drill: Call-and-response vocalizing while dancing
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -287,7 +275,6 @@ COUNTS: 1-2-3-4 / 5-6-7-8 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: High-tempo rhythmic footwork
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -296,9 +283,7 @@ MUSIC: lesson_slow then lesson_full
 NARRATION: Avoid stiff, purely European ballroom posture; the dance requires the 'bélé' rhythmic bounce.
 NARRATION: Teachers of this dance warn against: standing up too straight without enough bounce or hip relaxation
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Focus on the 'chacha' hand movements and upper body rhythmic swaying to the tibwa pulse. · For children: A 'follow the leader' call-and-response game mimicking the 'biguine vidé' street style.
 MUSIC: silence
-OPTIONS: Seated or supported option: Focus on the 'chacha' hand movements and upper body rhythmic swaying to the tibwa pulse. · For children: A 'follow the leader' call-and-response game mimicking the 'biguine vidé' street style. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4 / 5-6-7-8.
@@ -308,7 +293,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Carnival energy.
+NARRATION: You can now: the dancing it fully of Biguine (Martinique).
 NARRATION: Biguine is a descendant of West African bélé and European polka.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

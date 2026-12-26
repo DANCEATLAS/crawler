@@ -2,7 +2,7 @@
 
 *Status: draft · built 2026-12-26 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): a verified recording to listen to; licensed images (3 needed)
+**Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; licensed images (3 needed)
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)
@@ -47,12 +47,13 @@ MUSIC: diegetic (the video's own sound), underscore under narration
 NARRATION: Schottische music is written in binary or quaternary meter with a steady, moderately paced tempo that is slower than a standard polka.
 NARRATION: In standard ballroom arrangements, brass, woodwinds, and piano provide the accompaniment.
 NARRATION: Listen for the accordion, guitar, barrel organ, brass.
-NARRATION: The pulse is 2/4 or 4/4 at about 95 beats a minute.
+NARRATION: The pulse is 2/4 or 4/4.
 NARRATION: Binary dance music driven by regular accordion or brass accents, featuring clear four-bar phrasing with a polka-like pulse slightly relaxed in tempo.
 ON SCREEN: Instrument names on screen as each is mentioned
 ON SCREEN: Listen later: Madrid, Madrid, Madrid — Agustín Lara; Any Rags — Thomas S. Allen
 ON SCREEN: Waveform or rhythm-pattern graphic: Dotted or steady eighth-note patterns with accented quarter-note bar endings
 MUSIC: the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original
+NEEDS: tempo
 
 ### 6. The costume and the setting (60 s) · `costume`
 NARRATION: Ballroom performers in the Victorian era wore formal evening dresses and tailcoats.
@@ -93,11 +94,11 @@ NARRATION: Sources: 8 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the side-close-side-hop pattern · 13 min
+## Chapter 1 · First steps — the first steps of Schottische · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the side-close-side-hop pattern.
-NARRATION: Level: Beginner. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Schottische.
+NARRATION: Level: beginner. Difficulty of the dance overall: beginner.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -113,14 +114,14 @@ NARRATION: Count: 5-6-7-8. The meter is 2/4 or 4/4.
 NARRATION: Rhythm pattern: Dotted or steady eighth-note patterns with accented quarter-note bar endings.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 66 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Side-close-side-hop to the left (leader)
 NARRATION: Step 2: Side-close-side-hop to the right (leader)
 NARRATION: Footwork from the sources: Side-close-side step followed by a hop; four pivoting turning steps on alternating feet
-NARRATION: Drill: Practice lateral steps solo to binary count
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -128,7 +129,6 @@ COUNTS: 5-6-7-8 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Four hopping pivot steps turning clockwise as a couple
-NARRATION: Drill: Add small hop on count 4
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 5-6-7-8 · repetitions: 3
@@ -137,7 +137,6 @@ COUNTS: 5-6-7-8 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Partner up in closed hold
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -147,19 +146,17 @@ NARRATION: Over-hopping on hard surfaces; losing partner connection during tight
 NARRATION: Teachers of this dance warn against: pulling back too hard on the lady's arm
 NARRATION: Teachers of this dance warn against: crowding the dance floor
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform side-to-side steps while seated, tapping feet on counts 1-3 and lifting the knee slightly on count 4. · For children: Hop-along circle game where partners freeze on the fourth count.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform side-to-side steps while seated, tapping feet on counts 1-3 and lifting the knee slightly on count 4. · For children: Hop-along circle game where partners freeze on the fourth count. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 5-6-7-8.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 95 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the side-close-side-hop pattern.
+NARRATION: You can now: the first steps of Schottische.
 NARRATION: Originally created as a salon fashion during the Bohemian folk-dance boom, the schottische transitioned into a widespread folk tradition.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
@@ -186,8 +183,9 @@ NARRATION: Count: 5-6-7-8. The meter is 2/4 or 4/4.
 NARRATION: Rhythm pattern: Dotted or steady eighth-note patterns with accented quarter-note bar endings.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 66 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Side-close-side-hop to the left (leader)
@@ -218,15 +216,13 @@ NARRATION: Over-hopping on hard surfaces; losing partner connection during tight
 NARRATION: Teachers of this dance warn against: pulling back too hard on the lady's arm
 NARRATION: Teachers of this dance warn against: crowding the dance floor
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform side-to-side steps while seated, tapping feet on counts 1-3 and lifting the knee slightly on count 4. · For children: Hop-along circle game where partners freeze on the fourth count.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform side-to-side steps while seated, tapping feet on counts 1-3 and lifting the knee slightly on count 4. · For children: Hop-along circle game where partners freeze on the fourth count. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 5-6-7-8.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Couples moving counterclockwise around a room or rotating on a spot
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 95 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
@@ -257,8 +253,9 @@ NARRATION: Count: 5-6-7-8. The meter is 2/4 or 4/4.
 NARRATION: Rhythm pattern: Dotted or steady eighth-note patterns with accented quarter-note bar endings.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 66 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Side-close-side-hop to the right (leader)
@@ -288,15 +285,13 @@ NARRATION: Over-hopping on hard surfaces; losing partner connection during tight
 NARRATION: Teachers of this dance warn against: pulling back too hard on the lady's arm
 NARRATION: Teachers of this dance warn against: crowding the dance floor
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform side-to-side steps while seated, tapping feet on counts 1-3 and lifting the knee slightly on count 4. · For children: Hop-along circle game where partners freeze on the fourth count.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform side-to-side steps while seated, tapping feet on counts 1-3 and lifting the knee slightly on count 4. · For children: Hop-along circle game where partners freeze on the fourth count. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 5-6-7-8.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Couples moving counterclockwise around a room or rotating on a spot
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 95 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
@@ -309,9 +304,9 @@ MUSIC: theme (10 s)
 
 ## Music brief (original, copyright-free)
 
-Original instrumental composition in the musical world of Schottische (Czechia). Meter 2/4 or 4/4. Tempo about 95 bpm. Rhythm pattern: Dotted or steady eighth-note patterns with accented quarter-note bar endings. Instruments: accordion, guitar, barrel organ, brass, woodwinds. Vocal style: Instrumental dance music, occasionally accompanied by social yelps or vocal calls. Form: Four-bar symmetrical phrases arranged in repeating sections. Mood: bouncy, spirited, rhythmic, lively. It should sound like this: Binary dance music driven by regular accordion or brass accents, featuring clear four-bar phrasing with a polka-like pulse slightly relaxed in tempo. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
+Original instrumental composition in the musical world of Schottische (Czechia). Meter 2/4 or 4/4. Rhythm pattern: Dotted or steady eighth-note patterns with accented quarter-note bar endings. Instruments: accordion, guitar, barrel organ, brass, woodwinds. Vocal style: Instrumental dance music, occasionally accompanied by social yelps or vocal calls. Form: Four-bar symmetrical phrases arranged in repeating sections. Mood: bouncy, spirited, rhythmic, lively. It should sound like this: Binary dance music driven by regular accordion or brass accents, featuring clear four-bar phrasing with a polka-like pulse slightly relaxed in tempo. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
 
-Tracks: theme (cold open and closing, 30 s); underscore (narration bed, low dynamics, 180 s); lesson_slow (chapters: step practice, 240 s, 66 bpm); lesson_full (chapters: dance it to the music, 240 s, 95 bpm)
+Tracks: theme (cold open and closing, 30 s); underscore (narration bed, low dynamics, 180 s); lesson_slow (chapters: step practice, 240 s); lesson_full (chapters: dance it to the music, 240 s)
 
 Listen before composing (never copy): Madrid, Madrid, Madrid — Agustín Lara; Any Rags — Thomas S. Allen
 

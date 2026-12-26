@@ -92,11 +92,11 @@ NARRATION: Sources: 9 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master basic spatial stepping patterns in triple meter. · 13 min
+## Chapter 1 · First steps — the first steps of Courante · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master basic spatial stepping patterns in triple meter..
-NARRATION: Level: Beginner. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Courante.
+NARRATION: Level: beginner. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -119,7 +119,6 @@ NEEDS: tempo
 NARRATION: Step 1: Simple to the left: Step left to the left side, close right foot to left foot.
 NARRATION: Step 2: Simple to the right: Step right to the right side, close left foot to right foot.
 NARRATION: Footwork from the sources: Sprung running and jumping steps, step-hops (pas sauté), and simple and double side-to-side or forward progressions.
-NARRATION: Drill: Practice simple à gauche and simple à droite step-closes on beat.
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 2
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -128,7 +127,6 @@ COUNTS: 1-2-3-4 and 1-2-3-4 · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Double to the left: Step left to the left side, close right foot, step left to the left side, close right foot to left foot.
 NARRATION: Step 4: Pas sauté step-hop: Spring on the supporting foot while advancing the free foot forward or sideways.
-NARRATION: Drill: Execute double à gauche traveling sequences across the floor.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4 and 1-2-3-4 · repetitions: 3
@@ -145,9 +143,7 @@ MUSIC: lesson_slow then lesson_full
 NARRATION: Avoid heavy, flat-footed landings or uncontrolled torso twisting.
 NARRATION: Teachers of this dance warn against: bending legs when up on the demi point
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform simple side-to-side tap sequences and double tapping steps while seated upright in a chair to triple-meter counting. · For children: 'Run and Pause': Children take small running steps in triple rhythm and freeze in courtly posture on cadential beats.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform simple side-to-side tap sequences and double tapping steps while seated upright in a chair to triple-meter counting. · For children: 'Run and Pause': Children take small running steps in triple rhythm and freeze in courtly posture on cadential beats. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4 and 1-2-3-4.
@@ -157,18 +153,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master basic spatial stepping patterns in triple meter..
+NARRATION: You can now: the first steps of Courante.
 NARRATION: Originally a flirtatious court pairing characterized by galantry, the courante served as a demonstration of physical agility and aristocratic grace.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Integrate sprung hops and light elevations into traveling steps. · 13 min
+## Chapter 2 · Building the dance — the building the dance of Courante · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Integrate sprung hops and light elevations into traveling steps..
-NARRATION: Level: Intermediate. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Courante.
+NARRATION: Level: intermediate. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -190,7 +186,6 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Simple to the left: Step left to the left side, close right foot to left foot.
 NARRATION: Step 2: Simple to the right: Step right to the right side, close left foot to right foot.
-NARRATION: Drill: Practice pas sauté step-hop timing in 3/4 meter.
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 2
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -201,7 +196,6 @@ NARRATION: Step 3: Double to the left: Step left to the left side, close right f
 NARRATION: Step 4: Pas sauté step-hop: Spring on the supporting foot while advancing the free foot forward or sideways.
 NARRATION: Simple à gauche: Step left to the left side and bring the right foot joint.
 NARRATION: Double à gauche: Step left, close right, step left, and close right foot to complete a traveling triple step.
-NARRATION: Drill: Combine simples and doubles with continuous forward momentum.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -219,9 +213,7 @@ MUSIC: lesson_slow then lesson_full
 NARRATION: Avoid heavy, flat-footed landings or uncontrolled torso twisting.
 NARRATION: Teachers of this dance warn against: bending legs when up on the demi point
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform simple side-to-side tap sequences and double tapping steps while seated upright in a chair to triple-meter counting. · For children: 'Run and Pause': Children take small running steps in triple rhythm and freeze in courtly posture on cadential beats.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform simple side-to-side tap sequences and double tapping steps while seated upright in a chair to triple-meter counting. · For children: 'Run and Pause': Children take small running steps in triple rhythm and freeze in courtly posture on cadential beats. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4 and 1-2-3-4.
@@ -231,18 +223,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Integrate sprung hops and light elevations into traveling steps..
+NARRATION: You can now: the building the dance of Courante.
 NARRATION: Key historical figures who documented or developed the courante include dance theorists Thoinot Arbeau and Cesare Negri, along with music theorists Johann Mattheson and Johann Gottfried Walther.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Perform complex French metric variations and cadential hemiolas. · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Courante · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Perform complex French metric variations and cadential hemiolas..
-NARRATION: Level: Advanced. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Courante.
+NARRATION: Level: advanced. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -264,7 +256,6 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Double to the left: Step left to the left side, close right foot, step left to the left side, close right foot to left foot.
 NARRATION: Step 2: Pas sauté step-hop: Spring on the supporting foot while advancing the free foot forward or sideways.
-NARRATION: Drill: Execute step sequences shifting accents between 3/2 and 6/4 meters.
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 2
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -272,7 +263,6 @@ COUNTS: 1-2-3-4 and 1-2-3-4 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Pas sauté: Step onto one foot while executing a light hop on the supporting leg.
-NARRATION: Drill: Perform complete binary suite reconstructions with ornamentation.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -290,9 +280,7 @@ MUSIC: lesson_slow then lesson_full
 NARRATION: Avoid heavy, flat-footed landings or uncontrolled torso twisting.
 NARRATION: Teachers of this dance warn against: bending legs when up on the demi point
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform simple side-to-side tap sequences and double tapping steps while seated upright in a chair to triple-meter counting. · For children: 'Run and Pause': Children take small running steps in triple rhythm and freeze in courtly posture on cadential beats.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform simple side-to-side tap sequences and double tapping steps while seated upright in a chair to triple-meter counting. · For children: 'Run and Pause': Children take small running steps in triple rhythm and freeze in courtly posture on cadential beats. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4 and 1-2-3-4.
@@ -302,7 +290,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Perform complex French metric variations and cadential hemiolas..
+NARRATION: You can now: the dancing it fully of Courante.
 NARRATION: The courante emerged alongside late Renaissance court dances such as the galliard and volt, replacing older social dances as ballrooms favored lighter running steps.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

@@ -2,7 +2,7 @@
  "slug": "murga",
  "name": "Murga",
  "pack_version": "e2",
- "built_at": "2026-12-26T03:48:18Z",
+ "built_at": "2026-12-26T07:57:20Z",
  "researched_at": "2026-12-10T00:17:11Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -125,7 +125,7 @@
      "Murga music is driven by a distinctive percussion trio derived from military bands: the bombo (a shallow bass drum hung horizontally at the waist), the redoblante (snare drum), and platillos de entrechoque (hand-held clash cymbals, introduced in 1915).",
      "In Argentine murga, whistles are ubiquitous, setting musical tempos and cueing choreographic shifts.",
      "Listen for the Bombo (shallow bass drum worn at waist), Redoblante (snare drum), Platillos de entrechoque (hand clash cymbals), Whistle (sifflet / silbato).",
-     "The pulse is 4/4 or 2/4 at about 110 beats a minute.",
+     "The pulse is 4/4 or 2/4.",
      "A wall of brassy hand cymbals clashes over a dry, crackling military snare roll and the deep, resonant pulse of a waist-hung bass drum. In Uruguay, this rhythmic battery underpins a piercing choir of up to seventeen voices singing in loud, nasal five-part harmony. In Argentina, high-pitched referee whistles cut through the drum cascade as street crowds chant."
     ],
     "on_screen": [
@@ -133,7 +133,10 @@
      "Listen later: El Matador — Los Fabulosos Cadillacs; Saludo Araca La Cana 1937 — Araca La Cana; La Murga de Panamá — Héctor Lavoe and Willie Colón",
      "Waveform or rhythm-pattern graphic: Driving marcha camión rhythm accented with syncopated cymbal crashes and continuous snare rolls."
     ],
-    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original"
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "tempo"
+    ]
    },
    {
     "code": "costume",
@@ -216,16 +219,16 @@
   {
    "chapter": 1,
    "title": "First steps",
-   "goal": "Master the basic rhythmic march and drum-responsive pulse.",
-   "level": "Level 1: Fundamentals",
+   "goal": "the first steps of Murga",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 1 — First steps. Today: Master the basic rhythmic march and drum-responsive pulse..",
-      "Level: Level 1: Fundamentals. Difficulty of the dance overall: intermediate."
+      "Chapter 1 — First steps. Today: the first steps of Murga.",
+      "Level: beginner. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -257,9 +260,12 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 77 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
@@ -268,8 +274,7 @@
      "narration": [
       "Step 1: Marching corso step: rhythmic bouncing forward walk along the parade line in sync with the bombo pulse.",
       "Step 2: Grotesque parodic contortion: comedic torso bending and shoulder rolling mocking aristocratic formal posture.",
-      "Footwork from the sources: Rhythmic, bouncing marching steps shifting into quick, agile springing footwork during drum breaks.",
-      "Drill: Count the basic 4/4 pulse matching the bombo bass beat."
+      "Footwork from the sources: Rhythmic, bouncing marching steps shifting into quick, agile springing footwork during drum breaks."
      ],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); three repetitions",
@@ -285,8 +290,7 @@
      "duration_s": 150,
      "narration": [
       "Step 3: Matanza prep: rapid feet rebounds in place maintaining tempo with the redoblante snare roll.",
-      "Step 4: The matanza leap: explosive vertical jump into the air with limbs extended, landing softly back on the balls of the feet.",
-      "Drill: Perform the parading corso walk with rhythmic knee bounce."
+      "Step 4: The matanza leap: explosive vertical jump into the air with limbs extended, landing softly back on the balls of the feet."
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo"
@@ -302,8 +306,7 @@
      "narration": [
       "Step A, then Step B, without stopping. Slow first.",
       "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: Incorporate hand clapping on cymbal off-beats."
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
      ],
      "on_screen": [
       "Split screen: front view / back view",
@@ -319,14 +322,10 @@
       "Avoid stiff, rigid military posture without comedic exaggeration; do not land heavily on heels during matanza leaps."
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Perform rhythmic marching stomps seated in an armless chair while mirroring upper-body comedic gestures and arm sweeps to the cymbal rhythm. · For children: 'Carnival Parade & Statue Jump': children march in a silly costume parade making funny faces, freezing on whistle blows and jumping high on the cymbal crash."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Perform rhythmic marching stomps seated in an armless chair while mirroring upper-body comedic gestures and arm sweeps to the cymbal rhythm.",
-      "For children: 'Carnival Parade & Statue Jump': children march in a silly costume parade making funny faces, freezing on whistle blows and jumping high on the cymbal crash."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -339,7 +338,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 110 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -348,7 +347,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Master the basic rhythmic march and drum-responsive pulse..",
+      "You can now: the first steps of Murga.",
       "Traditionally staged during carnival season between late January and early March, murga today extends throughout the year into political protests, sports celebrations, neighborhood workshops, and street festivals.",
       "Next: Chapter 2."
      ],
@@ -363,16 +362,16 @@
   {
    "chapter": 2,
    "title": "Building the dance",
-   "goal": "Incorporate parodic posture and comedic character gestures.",
-   "level": "Level 2: Theatrical Styling",
+   "goal": "the building the dance of Murga",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 2 — Building the dance. Today: Incorporate parodic posture and comedic character gestures..",
-      "Level: Level 2: Theatrical Styling. Difficulty of the dance overall: intermediate."
+      "Chapter 2 — Building the dance. Today: the building the dance of Murga.",
+      "Level: intermediate. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -404,9 +403,12 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 77 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
@@ -414,8 +416,7 @@
      "duration_s": 150,
      "narration": [
       "Step 1: Marching corso step: rhythmic bouncing forward walk along the parade line in sync with the bombo pulse.",
-      "Step 2: Grotesque parodic contortion: comedic torso bending and shoulder rolling mocking aristocratic formal posture.",
-      "Drill: Practice exaggerated shoulder rolls and upper-torso caricatures."
+      "Step 2: Grotesque parodic contortion: comedic torso bending and shoulder rolling mocking aristocratic formal posture."
      ],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); three repetitions",
@@ -433,8 +434,7 @@
       "Step 3: Matanza prep: rapid feet rebounds in place maintaining tempo with the redoblante snare roll.",
       "Step 4: The matanza leap: explosive vertical jump into the air with limbs extended, landing softly back on the balls of the feet.",
       "Matanza: High-energy airborne leap executed at the climax of the dance sequence over driving drum rolls.",
-      "Grotesque verrenkung: Comedic parodic posture contorting the torso and limbs in caricature of high-society manners.",
-      "Drill: Coordinate whistle-cue stops and directional transitions."
+      "Grotesque verrenkung: Comedic parodic posture contorting the torso and limbs in caricature of high-society manners."
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo",
@@ -451,8 +451,7 @@
      "narration": [
       "Step A, then Step B, without stopping. Slow first.",
       "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: Execute fast footwork shuffles in place to snare rolls."
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
      ],
      "on_screen": [
       "Split screen: front view / back view",
@@ -468,14 +467,10 @@
       "Avoid stiff, rigid military posture without comedic exaggeration; do not land heavily on heels during matanza leaps."
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Perform rhythmic marching stomps seated in an armless chair while mirroring upper-body comedic gestures and arm sweeps to the cymbal rhythm. · For children: 'Carnival Parade & Statue Jump': children march in a silly costume parade making funny faces, freezing on whistle blows and jumping high on the cymbal crash."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Perform rhythmic marching stomps seated in an armless chair while mirroring upper-body comedic gestures and arm sweeps to the cymbal rhythm.",
-      "For children: 'Carnival Parade & Statue Jump': children march in a silly costume parade making funny faces, freezing on whistle blows and jumping high on the cymbal crash."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -488,7 +483,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 110 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -497,7 +492,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Incorporate parodic posture and comedic character gestures..",
+      "You can now: the building the dance of Murga.",
       "Pioneering Uruguayan figure José 'Pepino' Ministeri helped define murguero costuming and rhythmic instrumentation by introducing the bombo, cymbal, and snare drum format.",
       "Next: Chapter 3."
      ],
@@ -512,16 +507,16 @@
   {
    "chapter": 3,
    "title": "Dancing it fully",
-   "goal": "Execute the climactic leaps safely with full energy.",
-   "level": "Level 3: The Matanza Climax",
+   "goal": "the dancing it fully of Murga",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 3 — Dancing it fully. Today: Execute the climactic leaps safely with full energy..",
-      "Level: Level 3: The Matanza Climax. Difficulty of the dance overall: intermediate."
+      "Chapter 3 — Dancing it fully. Today: the dancing it fully of Murga.",
+      "Level: advanced. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -553,9 +548,12 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 77 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
@@ -563,8 +561,7 @@
      "duration_s": 150,
      "narration": [
       "Step 1: Matanza prep: rapid feet rebounds in place maintaining tempo with the redoblante snare roll.",
-      "Step 2: The matanza leap: explosive vertical jump into the air with limbs extended, landing softly back on the balls of the feet.",
-      "Drill: Drill explosive upward spring mechanics using arm swings."
+      "Step 2: The matanza leap: explosive vertical jump into the air with limbs extended, landing softly back on the balls of the feet."
      ],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); three repetitions",
@@ -580,8 +577,7 @@
      "duration_s": 150,
      "narration": [
       "Matanza: High-energy airborne leap executed at the climax of the dance sequence over driving drum rolls.",
-      "Grotesque verrenkung: Comedic parodic posture contorting the torso and limbs in caricature of high-society manners.",
-      "Drill: Practice soft ball-of-foot shock-absorbing landings."
+      "Grotesque verrenkung: Comedic parodic posture contorting the torso and limbs in caricature of high-society manners."
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo",
@@ -598,8 +594,7 @@
      "narration": [
       "Step A, then Step B, without stopping. Slow first.",
       "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: Chain the continuous marching stride directly into the vertical matanza leap."
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
      ],
      "on_screen": [
       "Split screen: front view / back view",
@@ -615,14 +610,10 @@
       "Avoid stiff, rigid military posture without comedic exaggeration; do not land heavily on heels during matanza leaps."
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Perform rhythmic marching stomps seated in an armless chair while mirroring upper-body comedic gestures and arm sweeps to the cymbal rhythm. · For children: 'Carnival Parade & Statue Jump': children march in a silly costume parade making funny faces, freezing on whistle blows and jumping high on the cymbal crash."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Perform rhythmic marching stomps seated in an armless chair while mirroring upper-body comedic gestures and arm sweeps to the cymbal rhythm.",
-      "For children: 'Carnival Parade & Statue Jump': children march in a silly costume parade making funny faces, freezing on whistle blows and jumping high on the cymbal crash."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -635,7 +626,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 110 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -644,7 +635,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Execute the climactic leaps safely with full energy..",
+      "You can now: the dancing it fully of Murga.",
       "Murga draws its heritage from the Spanish chirigota and zarzuela of Cádiz, intertwining with the Afro-Rioplatense rhythmic traditions of candombe and nineteenth-century black carnival comparsas.",
       "You know the dance. Go and dance it with people."
      ],
@@ -661,7 +652,7 @@
   "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
   "rights_status": "not_assessed",
   "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
-  "tempo_bpm": 110,
+  "tempo_bpm": null,
   "meter": "4/4 or 2/4",
   "rhythm_pattern": "Driving marcha camión rhythm accented with syncopated cymbal crashes and continuous snare rolls.",
   "instruments": [
@@ -685,7 +676,7 @@
    "Saludo Araca La Cana 1937 — Araca La Cana",
    "La Murga de Panamá — Héctor Lavoe and Willie Colón"
   ],
-  "prompt": "Original instrumental composition in the musical world of Murga (Uruguay, Argentina). Meter 4/4 or 2/4. Tempo about 110 bpm. Rhythm pattern: Driving marcha camión rhythm accented with syncopated cymbal crashes and continuous snare rolls.. Instruments: Bombo (shallow bass drum worn at waist), Redoblante (snare drum), Platillos de entrechoque (hand clash cymbals), Whistle (sifflet / silbato). Vocal style: Nasal, loud, unvarying volume polyphony performed in up to five vocal parts.. Form: Theatrical suite structured in three main parts: saludo (presentation/entrance), cuplés (satirical vignettes), and retirada or despedida (exit song).. Mood: Satirical, Festive, Cathartic, Defiant, Boisterous. It should sound like this: A wall of brassy hand cymbals clashes over a dry, crackling military snare roll and the deep, resonant pulse of a waist-hung bass drum. In Uruguay, this rhythmic battery underpins a piercing choir of up to seventeen voices singing in loud, nasal five-part harmony. In Argentina, high-pitched referee whistles cut through the drum cascade as street crowds chant. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "prompt": "Original instrumental composition in the musical world of Murga (Uruguay, Argentina). Meter 4/4 or 2/4. Rhythm pattern: Driving marcha camión rhythm accented with syncopated cymbal crashes and continuous snare rolls.. Instruments: Bombo (shallow bass drum worn at waist), Redoblante (snare drum), Platillos de entrechoque (hand clash cymbals), Whistle (sifflet / silbato). Vocal style: Nasal, loud, unvarying volume polyphony performed in up to five vocal parts.. Form: Theatrical suite structured in three main parts: saludo (presentation/entrance), cuplés (satirical vignettes), and retirada or despedida (exit song).. Mood: Satirical, Festive, Cathartic, Defiant, Boisterous. It should sound like this: A wall of brassy hand cymbals clashes over a dry, crackling military snare roll and the deep, resonant pulse of a waist-hung bass drum. In Uruguay, this rhythmic battery underpins a piercing choir of up to seventeen voices singing in loud, nasal five-part harmony. In Argentina, high-pitched referee whistles cut through the drum cascade as street crowds chant. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
   "tracks": [
    {
     "id": "theme",
@@ -701,13 +692,13 @@
     "id": "lesson_slow",
     "use": "chapters: step practice",
     "length_s": 240,
-    "tempo_bpm": 77
+    "tempo_bpm": null
    },
    {
     "id": "lesson_full",
     "use": "chapters: dance it to the music",
     "length_s": 240,
-    "tempo_bpm": 110
+    "tempo_bpm": null
    }
   ],
   "rules": [
@@ -818,6 +809,7 @@
   "steps_as_taught": []
  },
  "gaps": [
+  "tempo (bpm)",
   "a verified recording to listen to"
  ],
  "sources": [
@@ -831,6 +823,6 @@
  "claims_verified": 8,
  "claims": 8,
  "polished": false,
- "input_fingerprint": "6a058fce00755b79feb7a2500201c5182ba340c36d3ae2406bdc126fe032863c",
+ "input_fingerprint": "18d4b7eafd8b1b520dd57ada70a4e2823e5f1221692f04456faa70aa6e348007",
  "hero_checked": "pass"
 }

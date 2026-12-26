@@ -93,11 +93,11 @@ NARRATION: Sources: 2 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the low-gravity Kalari posture. · 13 min
+## Chapter 1 · First steps — the first steps of Parichamuttukali · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the low-gravity Kalari posture..
-NARRATION: Level: The Stance. Difficulty of the dance overall: advanced.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Parichamuttukali.
+NARRATION: Level: beginner. Difficulty of the dance overall: advanced.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -121,7 +121,6 @@ NEEDS: tempo, meter
 NARRATION: Step 1: Assume a low Kalarippayattu-style stance with knees bent and back straight.
 NARRATION: Step 2: Hold the sword in the dominant hand and the shield in the other.
 NARRATION: Footwork from the sources: Stepping patterns that maintain a circular path while allowing for lunges and retreats.
-NARRATION: Drill: Static hold in the wide-legged stance for 30 seconds.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -129,7 +128,6 @@ MUSIC: lesson_slow
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Step forward into the circle, clashing the shield against the partner's or the next dancer's shield.
 NARRATION: Step 4: Execute a rhythmic retreat while maintaining the circular formation.
-NARRATION: Drill: Shifting weight from left to right without raising the head level.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 
@@ -137,7 +135,6 @@ MUSIC: lesson_slow
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Basic forward lunge while holding an imaginary shield.
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -145,9 +142,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid breaking the radial symmetry or losing timing with the shield clashes, which can lead to injury.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the shield-clashing movements while seated in a circle, focusing on arm extensions and rhythmic timing. · For children: A 'follow the leader' game where children mimic the Asan's shield strikes in a circle.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the shield-clashing movements while seated in a circle, focusing on arm extensions and rhythmic timing. · For children: A 'follow the leader' game where children mimic the Asan's shield strikes in a circle. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: .
@@ -157,18 +152,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the low-gravity Kalari posture..
+NARRATION: You can now: the first steps of Parichamuttukali.
 NARRATION: Historically performed as a religious offering, it is now a centerpiece of Syrian Christian entertainment.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Synchronize shield strikes with the beat. · 13 min
+## Chapter 2 · Building the dance — the building the dance of Parichamuttukali · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Synchronize shield strikes with the beat..
-NARRATION: Level: The Clash. Difficulty of the dance overall: advanced.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Parichamuttukali.
+NARRATION: Level: intermediate. Difficulty of the dance overall: advanced.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -190,7 +185,6 @@ NEEDS: tempo, meter
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Perform a synchronized strike of the sword against the shield on the designated beat.
-NARRATION: Drill: Clapping hands in the 'muttuka' rhythm (1-2, 1-2-3).
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -198,7 +192,6 @@ MUSIC: lesson_slow
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Paricha Muttuka: The core action of clashing shields together in time with the music.
 NARRATION: Kalari Steps: Martial lunges and stances adapted from Kalarippayattu combat.
-NARRATION: Drill: Walking in a circle while clashing shields on every second beat.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -207,7 +200,6 @@ MUSIC: lesson_slow
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Practicing the 'mock' strike—stopping the sword just before impact.
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -215,9 +207,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid breaking the radial symmetry or losing timing with the shield clashes, which can lead to injury.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the shield-clashing movements while seated in a circle, focusing on arm extensions and rhythmic timing. · For children: A 'follow the leader' game where children mimic the Asan's shield strikes in a circle.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the shield-clashing movements while seated in a circle, focusing on arm extensions and rhythmic timing. · For children: A 'follow the leader' game where children mimic the Asan's shield strikes in a circle. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: .
@@ -227,18 +217,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Synchronize shield strikes with the beat..
+NARRATION: You can now: the building the dance of Parichamuttukali.
 NARRATION: The central figure in any performance is the Asan, the chief or teacher who leads the singing, chimes the bells, and directs the choreography.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Maintain radial symmetry at high speed. · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Parichamuttukali · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Maintain radial symmetry at high speed..
-NARRATION: Level: The Circle. Difficulty of the dance overall: advanced.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Parichamuttukali.
+NARRATION: Level: advanced. Difficulty of the dance overall: advanced.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -261,7 +251,6 @@ NEEDS: tempo, meter
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Execute a rhythmic retreat while maintaining the circular formation.
 NARRATION: Step 2: Perform a synchronized strike of the sword against the shield on the designated beat.
-NARRATION: Drill: Group rotation at a walking pace.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -269,7 +258,6 @@ MUSIC: lesson_slow
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Paricha Muttuka: The core action of clashing shields together in time with the music.
 NARRATION: Kalari Steps: Martial lunges and stances adapted from Kalarippayattu combat.
-NARRATION: Drill: Executing a synchronized turn-and-clash with the person behind.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -278,7 +266,6 @@ MUSIC: lesson_slow
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Full-speed run-through of a 1-minute sequence.
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -286,9 +273,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid breaking the radial symmetry or losing timing with the shield clashes, which can lead to injury.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the shield-clashing movements while seated in a circle, focusing on arm extensions and rhythmic timing. · For children: A 'follow the leader' game where children mimic the Asan's shield strikes in a circle.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the shield-clashing movements while seated in a circle, focusing on arm extensions and rhythmic timing. · For children: A 'follow the leader' game where children mimic the Asan's shield strikes in a circle. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: .
@@ -298,7 +283,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Maintain radial symmetry at high speed..
+NARRATION: You can now: the dancing it fully of Parichamuttukali.
 NARRATION: Parichamuttukali is closely related to Margam Kali, another Christian dance form of Kerala.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

@@ -90,11 +90,11 @@ NARRATION: Sources: 7 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Execute the fundamental révérence, branle, and pas simples. · 13 min
+## Chapter 1 · First steps — the first steps of Basse danse · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Execute the fundamental révérence, branle, and pas simples..
-NARRATION: Level: Level 1: The Core Motifs. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Basse danse.
+NARRATION: Level: beginner. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -117,7 +117,6 @@ NEEDS: tempo
 NARRATION: Step 1: Révérence (R): Solemn bow or curtsy taking place over one measure, beginning on the left foot.
 NARRATION: Step 2: Branle (b): Step left shifting weight, then close right foot back to left with a slight torso oscillation in 6/4 time.
 NARRATION: Footwork from the sources: Gliding or walking steps along the floor, executing simple steps, doubles, backward démarches on the toes, and sideways branles.
-NARRATION: Drill: Perform the opening révérence bow over one complete measure.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -126,7 +125,6 @@ COUNTS: the teacher uses step abbreviations (r, b, ss, d) rather tha · repetiti
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Pas simples (ss): Two steps taken in sequence—step forward left and close right, then step forward right and close left.
 NARRATION: Step 4: Pas double (d): Three walking steps forward (left, right, left) and join the right foot to the left, spanning 3/2 time.
-NARRATION: Drill: Practice the lateral branle step to the left with gentle body oscillation.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: the teacher uses step abbreviations (r, b, ss, d) rather tha · repetitions: 3
@@ -135,7 +133,6 @@ COUNTS: the teacher uses step abbreviations (r, b, ss, d) rather tha · repetiti
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Drill the pas simples pair stepping forward left-close, right-close.
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -144,9 +141,7 @@ MUSIC: lesson_slow then lesson_full
 NARRATION: Any leaping, hopping, or jumping off the ground, which violates the defining low quality of the dance.
 NARRATION: Teachers of this dance warn against: walking heel-toe
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform seated weight shifts, extending feet forward left then right for simples, tapping heel forward three counts for doubles, and swaying the torso gently side to side for the branle. · For children: The Royal Glide Game: Dancers imagine carrying a glass of water on their head and must travel across the room without spilling a drop, freezing instantly into a royal bow whenever the music pauses.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform seated weight shifts, extending feet forward left then right for simples, tapping heel forward three counts for doubles, and swaying the torso gently side to side for the branle. · For children: The Royal Glide Game: Dancers imagine carrying a glass of water on their head and must travel across the room without spilling a drop, freezing instantly into a royal bow whenever the music pauses. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: the teacher uses step abbreviations (r, b, ss, d) rather tha.
@@ -156,18 +151,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Execute the fundamental révérence, branle, and pas simples..
+NARRATION: You can now: the first steps of Basse danse.
 NARRATION: The basse danse served as a dignified ceremonial entrance dance for European aristocratic balls.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Master the forward double step and backward shifting reprise. · 13 min
+## Chapter 2 · Building the dance — the building the dance of Basse danse · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Master the forward double step and backward shifting reprise..
-NARRATION: Level: Level 2: The Double and the Démarche. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Basse danse.
+NARRATION: Level: intermediate. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -188,7 +183,6 @@ NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Démarche or Reprise (r): Step back with the right foot on the ball/toe, shift weight forward, then shift weight back to initial position.
-NARRATION: Drill: Execute three progressive walking steps forward (pas double) closing on four.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -197,7 +191,6 @@ COUNTS: the teacher uses step abbreviations (r, b, ss, d) rather tha · repetiti
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Révérence: Formal opening or closing bow executed over one full measure starting with the left foot.
 NARRATION: Branle: Lateral two-step to the left with an oscillating body sway across two motions in 6/4 feel.
-NARRATION: Drill: Drill the démarche stepping back on the right toe and shifting weight forward and back.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -207,7 +200,6 @@ COUNTS: the teacher uses step abbreviations (r, b, ss, d) rather tha · repetiti
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Combine two simples and one double in continuous 6-beat phrasing.
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -216,9 +208,7 @@ MUSIC: lesson_slow then lesson_full
 NARRATION: Any leaping, hopping, or jumping off the ground, which violates the defining low quality of the dance.
 NARRATION: Teachers of this dance warn against: walking heel-toe
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform seated weight shifts, extending feet forward left then right for simples, tapping heel forward three counts for doubles, and swaying the torso gently side to side for the branle. · For children: The Royal Glide Game: Dancers imagine carrying a glass of water on their head and must travel across the room without spilling a drop, freezing instantly into a royal bow whenever the music pauses.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform seated weight shifts, extending feet forward left then right for simples, tapping heel forward three counts for doubles, and swaying the torso gently side to side for the branle. · For children: The Royal Glide Game: Dancers imagine carrying a glass of water on their head and must travel across the room without spilling a drop, freezing instantly into a royal bow whenever the music pauses. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: the teacher uses step abbreviations (r, b, ss, d) rather tha.
@@ -228,18 +218,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the forward double step and backward shifting reprise..
+NARRATION: You can now: the building the dance of Basse danse.
 NARRATION: Key historical figures who recorded and codified the basse danse include Italian masters Domenico da Piacenza, Guglielmo Ebreo da Pesaro, and Antonio Cornazzano; French printer Michel de Toulouze; legal poet Antonius Arena; royal music printer Pierre Attaingnant; and cleric Thoinot Arbeau, whose 1589 'Orchésographie' recorded its late structure.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Dance a complete grande mesure sequence in procession with a partner. · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Basse danse · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Dance a complete grande mesure sequence in procession with a partner..
-NARRATION: Level: Level 3: Full Mesure Sequences. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Basse danse.
+NARRATION: Level: advanced. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -261,7 +251,6 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Pas double (d): Three walking steps forward (left, right, left) and join the right foot to the left, spanning 3/2 time.
 NARRATION: Step 2: Démarche or Reprise (r): Step back with the right foot on the ball/toe, shift weight forward, then shift weight back to initial position.
-NARRATION: Drill: Rehearse the five consecutive pas doubles of the grande mesure entry.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -270,7 +259,6 @@ COUNTS: the teacher uses step abbreviations (r, b, ss, d) rather tha · repetiti
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Démarche (Reprise): Backward step on the toe followed by a forward and backward weight shift across three motions.
 NARRATION: Pas double: Three progressive walking steps forward followed by closing the feet together.
-NARRATION: Drill: Execute the triple démarche sequence (rrr) with controlled balance.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -280,7 +268,6 @@ COUNTS: the teacher uses step abbreviations (r, b, ss, d) rather tha · repetiti
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Perform the complete phrase: R b ss ddddd ss rrr b in partner alignment.
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -289,9 +276,7 @@ MUSIC: lesson_slow then lesson_full
 NARRATION: Any leaping, hopping, or jumping off the ground, which violates the defining low quality of the dance.
 NARRATION: Teachers of this dance warn against: walking heel-toe
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform seated weight shifts, extending feet forward left then right for simples, tapping heel forward three counts for doubles, and swaying the torso gently side to side for the branle. · For children: The Royal Glide Game: Dancers imagine carrying a glass of water on their head and must travel across the room without spilling a drop, freezing instantly into a royal bow whenever the music pauses.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform seated weight shifts, extending feet forward left then right for simples, tapping heel forward three counts for doubles, and swaying the torso gently side to side for the branle. · For children: The Royal Glide Game: Dancers imagine carrying a glass of water on their head and must travel across the room without spilling a drop, freezing instantly into a royal bow whenever the music pauses. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: the teacher uses step abbreviations (r, b, ss, d) rather tha.
@@ -301,7 +286,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Dance a complete grande mesure sequence in procession with a partner..
+NARRATION: You can now: the dancing it fully of Basse danse.
 NARRATION: Serving as the late medieval predecessor to the Renaissance pavane, the basse danse pioneered the aristocratic processional couple suite.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

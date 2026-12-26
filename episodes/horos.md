@@ -91,11 +91,11 @@ NARRATION: Sources: 2 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master steady traveling steps in an open line formation with proper weight distribution. · 13 min
+## Chapter 1 · First steps — the first steps of Horos · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master steady traveling steps in an open line formation with proper weight distribution..
-NARRATION: Level: Level 1: Grounded Line Foundations. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Horos.
+NARRATION: Level: beginner. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -116,7 +116,6 @@ NEEDS: tempo, meter
 NARRATION: Step 1: Join the open communal line by arranging in the designated social order, commonly organized by age.
 NARRATION: Step 2: Follow the steady traveling pulse established by the group, maintaining connection as the line winds through the space.
 NARRATION: Footwork from the sources: Varies from slow, heavy, deliberate steps in Epirus and Thessaly to light, jumping steps in Crete and the Aegean, two-step combinations (Dipodia), and sharp footwork in Pontic forms.
-NARRATION: Drill: Practice rhythmic walking in a curving line maintaining equal spacing with adjacent dancers.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -125,7 +124,6 @@ COUNTS: 1-2-3-4 / 1-2 / 1-2-3-4-5-6-7 · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Step with deliberate weight into the ground, adapting step height to regional style (grounded and heavy for mainland; light and jumpy for island forms).
 NARRATION: Step 4: Allow the line leader at the head of the chain to initiate improvised turns, variations, or tempo shifts while supporting dancers maintain the base cadence.
-NARRATION: Drill: Execute the ancient Dipodia two-step pacing across slow four-count phrases.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4 / 1-2 / 1-2-3-4-5-6-7 · repetitions: 3
@@ -134,7 +132,6 @@ COUNTS: 1-2-3-4 / 1-2 / 1-2-3-4-5-6-7 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Shift from flat footfalls to slow, balanced weight transfers characteristic of mainland styles.
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -142,9 +139,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Disrupting the traditional line order determined by age or local custom, such as stepping ahead of senior dancers or violating gender-specific line leads.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the rhythmic traveling step patterns and foot taps while seated in a chair, mimicking the heavy foot placements of mainland dances to maintain communal coordination. · For children: Follow-the-leader chain game where children organize strictly by age or height, taking turns as the front leader to improvise small hops or steps while the line follows.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the rhythmic traveling step patterns and foot taps while seated in a chair, mimicking the heavy foot placements of mainland dances to maintain communal coordination. · For children: Follow-the-leader chain game where children organize strictly by age or height, taking turns as the front leader to improvise small hops or steps while the line follows. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4 / 1-2 / 1-2-3-4-5-6-7.
@@ -154,18 +149,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master steady traveling steps in an open line formation with proper weight distribution..
+NARRATION: You can now: the first steps of Horos.
 NARRATION: Traditional Greek dance fulfills an essential social function by gathering communities together at decisive moments of the agricultural and religious calendar—such as Easter, grape harvests, and patronal feasts—as well as individual family rites like weddings.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Differentiate between heavy mainland balance and light island buoyancy. · 13 min
+## Chapter 2 · Building the dance — the building the dance of Horos · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Differentiate between heavy mainland balance and light island buoyancy..
-NARRATION: Level: Level 2: Regional Stylistic Transitions. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Horos.
+NARRATION: Level: intermediate. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -185,7 +180,6 @@ NEEDS: tempo, meter
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Join the open communal line by arranging in the designated social order, commonly organized by age.
 NARRATION: Step 2: Follow the steady traveling pulse established by the group, maintaining connection as the line winds through the space.
-NARRATION: Drill: Perform sustained slow steps requiring one-leg balance as seen in Epirus and Thessaly.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -196,7 +190,6 @@ NARRATION: Step 3: Step with deliberate weight into the ground, adapting step he
 NARRATION: Step 4: Allow the line leader at the head of the chain to initiate improvised turns, variations, or tempo shifts while supporting dancers maintain the base cadence.
 NARRATION: Line Leader Improvisation: The head dancer at the front of the Peloponnesian, Epirote, or Thessalian line performs solo improvised figures while the line maintains the foundational steps.
 NARRATION: Dipodia: An ancient two-step or two-footer rhythmic traveling movement.
-NARRATION: Drill: Transition into the light, jumpy footwork and cardiovascular pacing of Crete and the Aegean.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -206,7 +199,6 @@ COUNTS: 1-2-3-4 / 1-2 / 1-2-3-4-5-6-7 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Practice accelerating tempos, starting slow and building speed in the Macedonian pattern.
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -214,9 +206,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Disrupting the traditional line order determined by age or local custom, such as stepping ahead of senior dancers or violating gender-specific line leads.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the rhythmic traveling step patterns and foot taps while seated in a chair, mimicking the heavy foot placements of mainland dances to maintain communal coordination. · For children: Follow-the-leader chain game where children organize strictly by age or height, taking turns as the front leader to improvise small hops or steps while the line follows.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the rhythmic traveling step patterns and foot taps while seated in a chair, mimicking the heavy foot placements of mainland dances to maintain communal coordination. · For children: Follow-the-leader chain game where children organize strictly by age or height, taking turns as the front leader to improvise small hops or steps while the line follows. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4 / 1-2 / 1-2-3-4-5-6-7.
@@ -226,18 +216,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Differentiate between heavy mainland balance and light island buoyancy..
+NARRATION: You can now: the building the dance of Horos.
 NARRATION: Classical writers Plato, Aristotle, Plutarch, and Lucian documented the philosophical and social roles of ancient Greek dance.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Execute sharp Pontic rhythms and line-leader improvisations. · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Horos · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Execute sharp Pontic rhythms and line-leader improvisations..
-NARRATION: Level: Level 3: Lead and Martial Execution. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Horos.
+NARRATION: Level: advanced. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -257,7 +247,6 @@ NEEDS: tempo, meter
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Step with deliberate weight into the ground, adapting step height to regional style (grounded and heavy for mainland; light and jumpy for island forms).
 NARRATION: Step 2: Allow the line leader at the head of the chain to initiate improvised turns, variations, or tempo shifts while supporting dancers maintain the base cadence.
-NARRATION: Drill: Execute crisp, sharp footwork drills following the cadence of the Pontian lyra.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -265,7 +254,6 @@ COUNTS: 1-2-3-4 / 1-2 / 1-2-3-4-5-6-7 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Strobilos: An ancient Greek whirling dance movement.
-NARRATION: Drill: Lead the line through spatial curves while maintaining the underlying group rhythm.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -275,7 +263,6 @@ COUNTS: 1-2-3-4 / 1-2 / 1-2-3-4-5-6-7 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Improvise front-of-line figures while keeping timing with the musical accompaniment.
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -283,9 +270,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Disrupting the traditional line order determined by age or local custom, such as stepping ahead of senior dancers or violating gender-specific line leads.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the rhythmic traveling step patterns and foot taps while seated in a chair, mimicking the heavy foot placements of mainland dances to maintain communal coordination. · For children: Follow-the-leader chain game where children organize strictly by age or height, taking turns as the front leader to improvise small hops or steps while the line follows.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the rhythmic traveling step patterns and foot taps while seated in a chair, mimicking the heavy foot placements of mainland dances to maintain communal coordination. · For children: Follow-the-leader chain game where children organize strictly by age or height, taking turns as the front leader to improvise small hops or steps while the line follows. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4 / 1-2 / 1-2-3-4-5-6-7.
@@ -295,7 +280,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Execute sharp Pontic rhythms and line-leader improvisations..
+NARRATION: You can now: the dancing it fully of Horos.
 NARRATION: Greek dance traces an unbroken lineage from ancient Greek ritual, choral, and military traditions through Byzantine forms like Hasapiko and regional ethnic communities (including Arvanites, Aromanians, and Sarakatsani) into modern village practices and international diaspora competitions.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

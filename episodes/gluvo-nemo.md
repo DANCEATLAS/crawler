@@ -88,11 +88,11 @@ NARRATION: Sources: 2 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the belt-hold · 13 min
+## Chapter 1 · First steps — the first steps of Gluvo-nemo · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the belt-hold.
-NARRATION: Level: 1. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Gluvo-nemo.
+NARRATION: Level: beginner. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -116,7 +116,6 @@ NEEDS: tempo
 NARRATION: Step 1: Form a half-circle with other dancers
 NARRATION: Step 2: Reach for the belts of neighbors, crossing left arm over the right
 NARRATION: Footwork from the sources: Rhythmic steps in a 2/4 meter
-NARRATION: Drill: Practice crossing the left arm over the right to find the neighbor's belt
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -125,7 +124,6 @@ COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Listen for the collective rhythm of the chest coins
 NARRATION: Step 4: Step in a 2/4 meter, ensuring the coins strike on the beat
-NARRATION: Drill: Maintain a consistent distance in the half-circle
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
@@ -141,9 +139,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Breaking the silence with vocalization or losing the rhythmic pulse of the coins.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the belt-hold while seated in a semi-circle, using rhythmic torso sways and heel taps to create the coin sound. · For children: The 'Follow the Sound' game: one child leads the rhythm with their 'coins' (bells) and others must match it exactly in silence.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the belt-hold while seated in a semi-circle, using rhythmic torso sways and heel taps to create the coin sound. · For children: The 'Follow the Sound' game: one child leads the rhythm with their 'coins' (bells) and others must match it exactly in silence. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).
@@ -153,18 +149,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the belt-hold.
+NARRATION: You can now: the first steps of Gluvo-nemo.
 NARRATION: Gluvo-nemo is a display of rhythmic synchronization and communal identity among women in the Radika river region.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Internalize the 2/4 rhythm · 13 min
+## Chapter 2 · Building the dance — the building the dance of Gluvo-nemo · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Internalize the 2/4 rhythm.
-NARRATION: Level: 2. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Gluvo-nemo.
+NARRATION: Level: intermediate. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -187,7 +183,6 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Form a half-circle with other dancers
 NARRATION: Step 2: Reach for the belts of neighbors, crossing left arm over the right
-NARRATION: Drill: Step in place to a 2/4 count without music
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -197,7 +192,6 @@ COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
 NARRATION: Step 3: Listen for the collective rhythm of the chest coins
 NARRATION: Step 4: Step in a 2/4 meter, ensuring the coins strike on the beat
 NARRATION: Belt-hold chain: Dancers link by gripping the belts of those beside them, left arm over right.
-NARRATION: Drill: Synchronize footfalls with a partner
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -214,9 +208,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Breaking the silence with vocalization or losing the rhythmic pulse of the coins.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the belt-hold while seated in a semi-circle, using rhythmic torso sways and heel taps to create the coin sound. · For children: The 'Follow the Sound' game: one child leads the rhythm with their 'coins' (bells) and others must match it exactly in silence.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the belt-hold while seated in a semi-circle, using rhythmic torso sways and heel taps to create the coin sound. · For children: The 'Follow the Sound' game: one child leads the rhythm with their 'coins' (bells) and others must match it exactly in silence. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).
@@ -226,17 +218,17 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Internalize the 2/4 rhythm.
+NARRATION: You can now: the building the dance of Gluvo-nemo.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — The Percussive Step · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Gluvo-nemo · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: The Percussive Step.
-NARRATION: Level: 3. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Gluvo-nemo.
+NARRATION: Level: advanced. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -259,7 +251,6 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Listen for the collective rhythm of the chest coins
 NARRATION: Step 2: Step in a 2/4 meter, ensuring the coins strike on the beat
-NARRATION: Drill: Execute steps with enough torso movement to engage the chest ornaments
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -267,7 +258,6 @@ COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Belt-hold chain: Dancers link by gripping the belts of those beside them, left arm over right.
-NARRATION: Drill: Maintain the rhythm purely through the sound of the group
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -284,9 +274,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Breaking the silence with vocalization or losing the rhythmic pulse of the coins.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the belt-hold while seated in a semi-circle, using rhythmic torso sways and heel taps to create the coin sound. · For children: The 'Follow the Sound' game: one child leads the rhythm with their 'coins' (bells) and others must match it exactly in silence.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the belt-hold while seated in a semi-circle, using rhythmic torso sways and heel taps to create the coin sound. · For children: The 'Follow the Sound' game: one child leads the rhythm with their 'coins' (bells) and others must match it exactly in silence. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).
@@ -296,7 +284,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: The Percussive Step.
+NARRATION: You can now: the dancing it fully of Gluvo-nemo.
 NARRATION: It is a subclass of the Macedonian oro.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

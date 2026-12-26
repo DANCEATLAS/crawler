@@ -157,15 +157,15 @@
    "day": "2026-12-25"
   },
   {
-   "lines": 1350,
-   "by_hand": 608,
+   "lines": 1360,
+   "by_hand": 614,
    "by_the_machine": 16,
-   "questions": 819,
+   "questions": 833,
    "questions_by_the_machine": 97,
-   "ties": 1154,
+   "ties": 1168,
    "hold": 12,
    "do_not_fit": 38,
-   "the_owner_said": 181,
+   "the_owner_said": 182,
    "day": "2026-12-26"
   }
  ],
@@ -370,7 +370,7 @@
   "C7.1": "nightly",
   "C7.2": "nothing",
   "C7.3": "nightly",
-  "C7.4": "partial",
+  "C7.4": "nightly",
   "C8": "nothing",
   "C9": "paper",
   "C10": "nothing",
@@ -389,7 +389,7 @@
   "O10": "nothing",
   "N1": "partial",
   "N1.9": "nightly",
-  "N1.10": "partial",
+  "N1.10": "nightly",
   "N1.1": "partial",
   "N.hole.J8": "gap",
   "N1.2": "partial",
@@ -1504,6 +1504,16 @@
   "T.topic.what_learners_find_hard_in_a_dance_class": "partial",
   "T.topic.what_learners_say_helped_them_learn_to_dance": "partial",
   "T.topic.why_learners_stop_coming_to_dance_classes": "nothing",
+  "C7.5": "paper",
+  "C7.6": "paper",
+  "A11.24": "paper",
+  "A11.25": "paper",
+  "A11.26": "nothing",
+  "O14.26": "paper",
+  "N.hole.J61": "gap",
+  "N.hole.J62": "gap",
+  "N.hole.J63": "gap",
+  "N.hole.J64": "gap",
   "P5.m1": "unknown",
   "T12.m1": "unknown",
   "T12.m2": "unknown",
@@ -1522,76 +1532,6 @@
   "M11.m1": "unknown"
  },
  "moved": [
-  {
-   "day": "2026-12-13",
-   "id": "N.hole.J10",
-   "how": "new",
-   "to": "gap",
-   "by": "what the machine counts"
-  },
-  {
-   "day": "2026-12-13",
-   "id": "F8",
-   "how": "worse",
-   "from": "paper",
-   "to": "nothing"
-  },
-  {
-   "day": "2026-12-13",
-   "id": "F8.1",
-   "how": "new",
-   "to": "nothing",
-   "by": "a session"
-  },
-  {
-   "day": "2026-12-13",
-   "id": "N.hole.J9",
-   "how": "new",
-   "to": "gap",
-   "by": "what the machine counts"
-  },
-  {
-   "day": "2026-12-13",
-   "id": "L9.m1",
-   "how": "new",
-   "to": "unknown",
-   "by": "the machine's proposal"
-  },
-  {
-   "day": "2026-12-13",
-   "id": "L9.m2",
-   "how": "new",
-   "to": "unknown",
-   "by": "the machine's proposal"
-  },
-  {
-   "day": "2026-12-13",
-   "id": "B3.m1",
-   "how": "new",
-   "to": "unknown",
-   "by": "the machine's proposal"
-  },
-  {
-   "day": "2026-12-13",
-   "id": "B3.m2",
-   "how": "new",
-   "to": "unknown",
-   "by": "the machine's proposal"
-  },
-  {
-   "day": "2026-12-13",
-   "id": "B3.m3",
-   "how": "new",
-   "to": "unknown",
-   "by": "the machine's proposal"
-  },
-  {
-   "day": "2026-12-13",
-   "id": "L9.m3",
-   "how": "new",
-   "to": "unknown",
-   "by": "the machine's proposal"
-  },
   {
    "day": "2026-12-13",
    "id": "L9.m4",
@@ -5693,6 +5633,90 @@
    "how": "better",
    "from": "partial",
    "to": "nightly"
+  },
+  {
+   "day": "2026-12-26",
+   "id": "C7.4",
+   "how": "better",
+   "from": "partial",
+   "to": "nightly"
+  },
+  {
+   "day": "2026-12-26",
+   "id": "N1.10",
+   "how": "better",
+   "from": "partial",
+   "to": "nightly"
+  },
+  {
+   "day": "2026-12-26",
+   "id": "C7.5",
+   "how": "new",
+   "to": "paper",
+   "by": "a session"
+  },
+  {
+   "day": "2026-12-26",
+   "id": "C7.6",
+   "how": "new",
+   "to": "paper",
+   "by": "a session"
+  },
+  {
+   "day": "2026-12-26",
+   "id": "A11.24",
+   "how": "new",
+   "to": "paper",
+   "by": "a session"
+  },
+  {
+   "day": "2026-12-26",
+   "id": "A11.25",
+   "how": "new",
+   "to": "paper",
+   "by": "a session"
+  },
+  {
+   "day": "2026-12-26",
+   "id": "A11.26",
+   "how": "new",
+   "to": "nothing",
+   "by": "a session"
+  },
+  {
+   "day": "2026-12-26",
+   "id": "O14.26",
+   "how": "new",
+   "to": "paper",
+   "by": "a session"
+  },
+  {
+   "day": "2026-12-26",
+   "id": "N.hole.J61",
+   "how": "new",
+   "to": "gap",
+   "by": "what the machine counts"
+  },
+  {
+   "day": "2026-12-26",
+   "id": "N.hole.J62",
+   "how": "new",
+   "to": "gap",
+   "by": "what the machine counts"
+  },
+  {
+   "day": "2026-12-26",
+   "id": "N.hole.J63",
+   "how": "new",
+   "to": "gap",
+   "by": "what the machine counts"
+  },
+  {
+   "day": "2026-12-26",
+   "id": "N.hole.J64",
+   "how": "new",
+   "to": "gap",
+   "by": "what the machine counts"
   }
  ]
 }

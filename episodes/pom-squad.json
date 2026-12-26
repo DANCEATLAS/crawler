@@ -2,7 +2,7 @@
  "slug": "pom-squad",
  "name": "Pom Squad",
  "pack_version": "e2",
- "built_at": "2026-12-26T03:48:18Z",
+ "built_at": "2026-12-26T07:57:20Z",
  "researched_at": "2026-12-10T00:54:22Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -124,7 +124,7 @@
     "duration_s": 70,
     "narration": [
      "Listen for the Recorded electronic production, Drums, Synthesizers.",
-     "The pulse is 4/4 at about 130 beats a minute.",
+     "The pulse is 4/4.",
      "High-energy commercial pop or hip-hop track medleys structured around crisp 8-count musical cues tailored for precision routines."
     ],
     "on_screen": [
@@ -134,7 +134,8 @@
     ],
     "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
     "needs": [
-     "music_and_instruments"
+     "music_and_instruments",
+     "tempo"
     ]
    },
    {
@@ -214,16 +215,16 @@
   {
    "chapter": 1,
    "title": "First steps",
-   "goal": "Master precise pom placement and basic waist-level kicks.",
-   "level": "Beginner",
+   "goal": "the first steps of Pom Squad",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 1 — First steps. Today: Master precise pom placement and basic waist-level kicks..",
-      "Level: Beginner. Difficulty of the dance overall: advanced."
+      "Chapter 1 — First steps. Today: the first steps of Pom Squad.",
+      "Level: beginner. Difficulty of the dance overall: advanced."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -255,9 +256,12 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 91 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
@@ -266,8 +270,7 @@
      "narration": [
       "Step 1: High Kick",
       "Step 2: Fan Kick",
-      "Footwork from the sources: High kicks, fan kicks, low kicks, waist kicks, fouetté turns, and leap takeoffs.",
-      "Drill: 8-count arm position drills holding poms"
+      "Footwork from the sources: High kicks, fan kicks, low kicks, waist kicks, fouetté turns, and leap takeoffs."
      ],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); three repetitions",
@@ -283,8 +286,7 @@
      "duration_s": 150,
      "narration": [
       "Step 3: Toe Touch Jump",
-      "Step 4: Fouetté Turn Combination",
-      "Drill: Waist kick line progression"
+      "Step 4: Fouetté Turn Combination"
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo"
@@ -316,14 +318,10 @@
       "Lack of arm sharpness, broken alignment in lines, out-of-sync kicks."
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Perform seated arm routines with pom-poms following 8-count rhythms. · For children: Follow-the-leader pom routines focusing on sharp motion matching."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Perform seated arm routines with pom-poms following 8-count rhythms.",
-      "For children: Follow-the-leader pom routines focusing on sharp motion matching."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -336,7 +334,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 130 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -345,7 +343,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Master precise pom placement and basic waist-level kicks..",
+      "You can now: the first steps of Pom Squad.",
       "Next: Chapter 2."
      ],
      "on_screen": [
@@ -359,16 +357,16 @@
   {
    "chapter": 2,
    "title": "Building the dance",
-   "goal": "Execute high kicklines with synchronized timing.",
-   "level": "Intermediate",
+   "goal": "the building the dance of Pom Squad",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 2 — Building the dance. Today: Execute high kicklines with synchronized timing..",
-      "Level: Intermediate. Difficulty of the dance overall: advanced."
+      "Chapter 2 — Building the dance. Today: the building the dance of Pom Squad.",
+      "Level: intermediate. Difficulty of the dance overall: advanced."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -400,17 +398,19 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 91 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
      "narration": [
-      "Step 1: Switch Leap",
-      "Drill: High kick single-line drills"
+      "Step 1: Switch Leap"
      ],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); three repetitions",
@@ -426,8 +426,7 @@
      "duration_s": 150,
      "narration": [
       "Kickline: Dancers stand in a single line executing a series of high, low, and fan kicks in exact unison.",
-      "Fouetté Turn Combination: Technical turning series executed simultaneously by team members.",
-      "Drill: Fan kick mechanical breakdowns"
+      "Fouetté Turn Combination: Technical turning series executed simultaneously by team members."
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo",
@@ -460,14 +459,10 @@
       "Lack of arm sharpness, broken alignment in lines, out-of-sync kicks."
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Perform seated arm routines with pom-poms following 8-count rhythms. · For children: Follow-the-leader pom routines focusing on sharp motion matching."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Perform seated arm routines with pom-poms following 8-count rhythms.",
-      "For children: Follow-the-leader pom routines focusing on sharp motion matching."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -480,7 +475,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 130 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -489,7 +484,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Execute high kicklines with synchronized timing..",
+      "You can now: the building the dance of Pom Squad.",
       "Next: Chapter 3."
      ],
      "on_screen": [
@@ -503,16 +498,16 @@
   {
    "chapter": 3,
    "title": "Dancing it fully",
-   "goal": "Integrate turning combinations and dynamic formation changes.",
-   "level": "Advanced",
+   "goal": "the dancing it fully of Pom Squad",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 3 — Dancing it fully. Today: Integrate turning combinations and dynamic formation changes..",
-      "Level: Advanced. Difficulty of the dance overall: advanced."
+      "Chapter 3 — Dancing it fully. Today: the dancing it fully of Pom Squad.",
+      "Level: advanced. Difficulty of the dance overall: advanced."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -544,9 +539,12 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 91 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
@@ -554,8 +552,7 @@
      "duration_s": 150,
      "narration": [
       "Step 1: Fouetté Turn Combination",
-      "Step 2: Switch Leap",
-      "Drill: Fouetté turn line drills"
+      "Step 2: Switch Leap"
      ],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); three repetitions",
@@ -571,8 +568,7 @@
      "duration_s": 150,
      "narration": [
       "Kickline: Dancers stand in a single line executing a series of high, low, and fan kicks in exact unison.",
-      "Fouetté Turn Combination: Technical turning series executed simultaneously by team members.",
-      "Drill: Fast-tempo spatial transition execution"
+      "Fouetté Turn Combination: Technical turning series executed simultaneously by team members."
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo",
@@ -605,14 +601,10 @@
       "Lack of arm sharpness, broken alignment in lines, out-of-sync kicks."
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Perform seated arm routines with pom-poms following 8-count rhythms. · For children: Follow-the-leader pom routines focusing on sharp motion matching."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Perform seated arm routines with pom-poms following 8-count rhythms.",
-      "For children: Follow-the-leader pom routines focusing on sharp motion matching."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -625,7 +617,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 130 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -634,7 +626,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Integrate turning combinations and dynamic formation changes..",
+      "You can now: the dancing it fully of Pom Squad.",
       "You know the dance. Go and dance it with people."
      ],
      "on_screen": [
@@ -650,7 +642,7 @@
   "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
   "rights_status": "not_assessed",
   "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
-  "tempo_bpm": 130,
+  "tempo_bpm": null,
   "meter": "4/4",
   "rhythm_pattern": "Driving 4/4 pop, hip hop, or march beats emphasizing clear 8-count phrases.",
   "instruments": [
@@ -668,7 +660,7 @@
   ],
   "sound_description": "High-energy commercial pop or hip-hop track medleys structured around crisp 8-count musical cues tailored for precision routines.",
   "listen_before_composing": [],
-  "prompt": "Original instrumental composition in the musical world of Pom Squad (United States). Meter 4/4. Tempo about 130 bpm. Rhythm pattern: Driving 4/4 pop, hip hop, or march beats emphasizing clear 8-count phrases.. Instruments: Recorded electronic production, Drums, Synthesizers. Vocal style: Recorded commercial vocals or squad cheers. Form: Edited competitive medley. Mood: energetic, precise, high-octane, spirited. It should sound like this: High-energy commercial pop or hip-hop track medleys structured around crisp 8-count musical cues tailored for precision routines. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "prompt": "Original instrumental composition in the musical world of Pom Squad (United States). Meter 4/4. Rhythm pattern: Driving 4/4 pop, hip hop, or march beats emphasizing clear 8-count phrases.. Instruments: Recorded electronic production, Drums, Synthesizers. Vocal style: Recorded commercial vocals or squad cheers. Form: Edited competitive medley. Mood: energetic, precise, high-octane, spirited. It should sound like this: High-energy commercial pop or hip-hop track medleys structured around crisp 8-count musical cues tailored for precision routines. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
   "tracks": [
    {
     "id": "theme",
@@ -684,13 +676,13 @@
     "id": "lesson_slow",
     "use": "chapters: step practice",
     "length_s": 240,
-    "tempo_bpm": 91
+    "tempo_bpm": null
    },
    {
     "id": "lesson_full",
     "use": "chapters: dance it to the music",
     "length_s": 240,
-    "tempo_bpm": 130
+    "tempo_bpm": null
    }
   ],
   "rules": [
@@ -826,6 +818,7 @@
   ]
  },
  "gaps": [
+  "tempo (bpm)",
   "a verified recording to listen to",
   "the origins & history section",
   "the occasions & meaning section",
@@ -842,6 +835,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "60d6a3de7901f6980ce0c055dd94401759c75e92127783d3be2e5be605bd55aa",
+ "input_fingerprint": "9a61e8a7f8e408761690e0745825d5b7dbfb65074e1def24570d76adc3889799",
  "hero_checked": "pass"
 }

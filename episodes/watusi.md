@@ -90,11 +90,11 @@ NARRATION: Sources: 3 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Establish posture and knee flex · 13 min
+## Chapter 1 · First steps — the first steps of Watusi · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Establish posture and knee flex.
-NARRATION: Level: Basic Stance. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Watusi.
+NARRATION: Level: beginner. Difficulty of the dance overall: beginner.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -117,7 +117,6 @@ NEEDS: tempo
 NARRATION: Step 1: Stand with knees slightly flexed and head aligned with upper torso.
 NARRATION: Step 2: Hold arms nearly straight with palms flat and aligned.
 NARRATION: Footwork from the sources: One or two small rhythmic steps forward and backward, or standing stationary simulating feet in sand.
-NARRATION: Drill: Practice slight knee bending while holding upper torso upright.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -143,9 +142,7 @@ NARRATION: Excessive waist bending or losing flat palm alignment.
 NARRATION: Teachers of this dance warn against: not tucking arms into ribs
 NARRATION: Teachers of this dance warn against: not adding enough shoulder movement
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform alternating vertical arm pumps with flat palms while seated upright in a chair. · For children: Play sand-stepping game where dancers simulate moving through deep sand while pumping arms.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform alternating vertical arm pumps with flat palms while seated upright in a chair. · For children: Play sand-stepping game where dancers simulate moving through deep sand while pumping arms. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-and-2-and-3-and-4-and-5-and-6-and-7-and-8.
@@ -155,18 +152,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Establish posture and knee flex.
+NARRATION: You can now: the first steps of Watusi.
 NARRATION: As a popular fad dance, the Watusi functioned primarily as recreational social dance entertainment for youth and teenagers during the early to mid-1960s.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Master alternating vertical arm motion · 13 min
+## Chapter 2 · Building the dance — the building the dance of Watusi · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Master alternating vertical arm motion.
-NARRATION: Level: Arm Trajectory. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Watusi.
+NARRATION: Level: intermediate. Difficulty of the dance overall: beginner.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -188,7 +185,6 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Stand with knees slightly flexed and head aligned with upper torso.
 NARRATION: Step 2: Hold arms nearly straight with palms flat and aligned.
-NARRATION: Drill: Pump straight arms vertically with flat aligned palms.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -216,9 +212,7 @@ NARRATION: Excessive waist bending or losing flat palm alignment.
 NARRATION: Teachers of this dance warn against: not tucking arms into ribs
 NARRATION: Teachers of this dance warn against: not adding enough shoulder movement
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform alternating vertical arm pumps with flat palms while seated upright in a chair. · For children: Play sand-stepping game where dancers simulate moving through deep sand while pumping arms.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform alternating vertical arm pumps with flat palms while seated upright in a chair. · For children: Play sand-stepping game where dancers simulate moving through deep sand while pumping arms. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-and-2-and-3-and-4-and-5-and-6-and-7-and-8.
@@ -228,18 +222,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master alternating vertical arm motion.
+NARRATION: You can now: the building the dance of Watusi.
 NARRATION: Key musical figures linked to the dance's popularity include vocal group The Orlons, singer Chubby Checker, Latin jazz musician Ray Barretto, and Mexican vocalist Julissa.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Combine arm motion with small steps · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Watusi · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Combine arm motion with small steps.
-NARRATION: Level: Rhythmic Micro-Stepping. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Watusi.
+NARRATION: Level: advanced. Difficulty of the dance overall: beginner.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -261,7 +255,6 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Alternate moving arms up and down in a vertical motion.
 NARRATION: Step 2: Optionally step forward and backward one or two small rhythmic steps.
-NARRATION: Drill: Take 1-2 small rhythmic steps forward and back while pumping arms.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -287,9 +280,7 @@ NARRATION: Excessive waist bending or losing flat palm alignment.
 NARRATION: Teachers of this dance warn against: not tucking arms into ribs
 NARRATION: Teachers of this dance warn against: not adding enough shoulder movement
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform alternating vertical arm pumps with flat palms while seated upright in a chair. · For children: Play sand-stepping game where dancers simulate moving through deep sand while pumping arms.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform alternating vertical arm pumps with flat palms while seated upright in a chair. · For children: Play sand-stepping game where dancers simulate moving through deep sand while pumping arms. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-and-2-and-3-and-4-and-5-and-6-and-7-and-8.
@@ -299,7 +290,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Combine arm motion with small steps.
+NARRATION: You can now: the dancing it fully of Watusi.
 NARRATION: The Watusi is an American 1960s solo craze dance.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

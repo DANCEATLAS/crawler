@@ -88,10 +88,10 @@ NARRATION: Sources: 10 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Establish posture and the five basic foot positions · 13 min
+## Chapter 1 · First steps — the first steps of Ballet · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Establish posture and the five basic foot positions.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Ballet.
 NARRATION: Level: beginner. Difficulty of the dance overall: advanced.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
@@ -115,7 +115,6 @@ NEEDS: tempo, meter
 NARRATION: Step 1: first through fifth positions of the feet
 NARRATION: Step 2: port de bras
 NARRATION: Footwork from the sources: Codified footwork using five major positions, fast footwork, pointe work for ballerinas.
-NARRATION: Drill: Standing upright against alignment
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 8
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -123,7 +122,6 @@ COUNTS: 8-7-6-5-4-3-2-1 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: épaulement
-NARRATION: Drill: Practicing the five codified foot positions
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 8-7-6-5-4-3-2-1 · repetitions: 3
@@ -132,7 +130,6 @@ COUNTS: 8-7-6-5-4-3-2-1 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Basic port de bras arm movements
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -143,9 +140,7 @@ NARRATION: Teachers of this dance warn against: elbows drooping
 NARRATION: Teachers of this dance warn against: shoulders stressed
 NARRATION: Teachers of this dance warn against: hula dancing with hips
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Seated upper body port de bras and posture alignment exercises. · For children: Creative movement and non-demanding pre-ballet classes focusing on spatial awareness.
 MUSIC: silence
-OPTIONS: Seated or supported option: Seated upper body port de bras and posture alignment exercises. · For children: Creative movement and non-demanding pre-ballet classes focusing on spatial awareness. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 8-7-6-5-4-3-2-1.
@@ -155,7 +150,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Establish posture and the five basic foot positions.
+NARRATION: You can now: the first steps of Ballet.
 NARRATION: Early court ballets served as royal spectacles to display political power, prestige, and aristocratic grace during weddings and celebrations.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
@@ -215,9 +210,7 @@ NARRATION: Teachers of this dance warn against: elbows drooping
 NARRATION: Teachers of this dance warn against: shoulders stressed
 NARRATION: Teachers of this dance warn against: hula dancing with hips
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Seated upper body port de bras and posture alignment exercises. · For children: Creative movement and non-demanding pre-ballet classes focusing on spatial awareness.
 MUSIC: silence
-OPTIONS: Seated or supported option: Seated upper body port de bras and posture alignment exercises. · For children: Creative movement and non-demanding pre-ballet classes focusing on spatial awareness. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 8-7-6-5-4-3-2-1.
@@ -286,9 +279,7 @@ NARRATION: Teachers of this dance warn against: elbows drooping
 NARRATION: Teachers of this dance warn against: shoulders stressed
 NARRATION: Teachers of this dance warn against: hula dancing with hips
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Seated upper body port de bras and posture alignment exercises. · For children: Creative movement and non-demanding pre-ballet classes focusing on spatial awareness.
 MUSIC: silence
-OPTIONS: Seated or supported option: Seated upper body port de bras and posture alignment exercises. · For children: Creative movement and non-demanding pre-ballet classes focusing on spatial awareness. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 8-7-6-5-4-3-2-1.

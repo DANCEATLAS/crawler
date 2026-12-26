@@ -2,7 +2,7 @@
  "slug": "lurish-dances",
  "name": "Lurish dances",
  "pack_version": "e2",
- "built_at": "2026-12-26T03:48:18Z",
+ "built_at": "2026-12-26T07:57:20Z",
  "researched_at": "2026-11-21T17:38:57Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -126,7 +126,7 @@
      "Lurish dance relies heavily on traditional wind and percussion instruments, such as the karnâ horn, drums, strike instruments, and fiddles (often referred to as tochmal music).",
      "The drum and horn accompaniment regulates the progressive speed of Čupi dances, accelerating from the slow tempo of Sangin-Samâ into the rapid beat of Dopâ.",
      "Listen for the karnâ, sorna, drum, fiddle.",
-     "The pulse is 4/4 or 2/4 at about 105 beats a minute.",
+     "The pulse is 4/4 or 2/4.",
      "A driving combination of resonant outdoor horn calls (karnâ), melodic fiddle lines, and heavy drum strikes that steadily build in speed to propel circle dancers."
     ],
     "on_screen": [
@@ -134,7 +134,10 @@
      "Verified recording — MISSING",
      "Waveform or rhythm-pattern graphic: Slow steady pulse accelerating into rapid driving drum strikes."
     ],
-    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original"
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "tempo"
+    ]
    },
    {
     "code": "costume",
@@ -220,16 +223,16 @@
   {
    "chapter": 1,
    "title": "First steps",
-   "goal": "Master the Sangin-Samâ footwork pattern.",
-   "level": "Beginner",
+   "goal": "the first steps of Lurish dances",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 1 — First steps. Today: Master the Sangin-Samâ footwork pattern..",
-      "Level: Beginner. Difficulty of the dance overall: intermediate."
+      "Chapter 1 — First steps. Today: the first steps of Lurish dances.",
+      "Level: beginner. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -261,9 +264,12 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 73 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
@@ -272,8 +278,7 @@
      "narration": [
       "Step 1: Cross the right foot over the left foot.",
       "Step 2: Take two steps forward.",
-      "Footwork from the sources: Right foot crosses left, two steps forward, left toe touch to side, stepping forward right-left-right with knee flexion.",
-      "Drill: Practice right-across-left cross steps in place."
+      "Footwork from the sources: Right foot crosses left, two steps forward, left toe touch to side, stepping forward right-left-right with knee flexion."
      ],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); three repetitions",
@@ -289,8 +294,7 @@
      "duration_s": 150,
      "narration": [
       "Step 3: Touch the tip of the left toe to the ground.",
-      "Step 4: Bring the left foot beside the right foot.",
-      "Drill: Add two steps forward and the left toe touch."
+      "Step 4: Bring the left foot beside the right foot."
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo"
@@ -306,8 +310,7 @@
      "narration": [
       "Step A, then Step B, without stopping. Slow first.",
       "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: Hold arms bent at elbow with pinky finger engagement."
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
      ],
      "on_screen": [
       "Split screen: front view / back view",
@@ -323,14 +326,10 @@
       "Avoid breaking the locked hand-holding line in Čupi; in Čubâzi, strikes must never target above the knee."
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Perform the arm bends and hand/scarf waving movements while seated in a chair, executing simplified forward toe taps. · For children: Play a leader-follower game led by a designated 'Sarčupi' who changes scarf movement patterns on drum cues."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Perform the arm bends and hand/scarf waving movements while seated in a chair, executing simplified forward toe taps.",
-      "For children: Play a leader-follower game led by a designated 'Sarčupi' who changes scarf movement patterns on drum cues."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -343,7 +342,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 105 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -352,7 +351,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Master the Sangin-Samâ footwork pattern..",
+      "You can now: the first steps of Lurish dances.",
       "Dances are performed for life-cycle events, seasonal work, and ritual commemorations.",
       "Next: Chapter 2."
      ],
@@ -367,16 +366,16 @@
   {
    "chapter": 2,
    "title": "Building the dance",
-   "goal": "Execute tempo transitions from Sepâ to Dopâ.",
-   "level": "Intermediate",
+   "goal": "the building the dance of Lurish dances",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 2 — Building the dance. Today: Execute tempo transitions from Sepâ to Dopâ..",
-      "Level: Intermediate. Difficulty of the dance overall: intermediate."
+      "Chapter 2 — Building the dance. Today: the building the dance of Lurish dances.",
+      "Level: intermediate. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -408,17 +407,19 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 73 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
      "narration": [
-      "Step 1: Transition into three forward steps starting with the right foot (Sepâ phase).",
-      "Drill: Three-step acceleration forward starting right foot."
+      "Step 1: Transition into three forward steps starting with the right foot (Sepâ phase)."
      ],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); three repetitions",
@@ -434,153 +435,7 @@
      "duration_s": 150,
      "narration": [
       "Sangin-Samâ step: Cross right foot over left, step forward twice, touch left toe to ground, and align feet.",
-      "Sepâ step: Three forward steps starting on the right foot followed by knee flexion.",
-      "Drill: Knee flex synchronization with a partner."
-     ],
-     "on_screen": [
-      "Instructor front and back view; slow, then half tempo",
-      "Name of the signature move on screen"
-     ],
-     "music": "lesson_slow",
-     "counts": "1-2-3-4 then 5-6-7-8 (eight counts, two bars)",
-     "repetitions": 3
-    },
-    {
-     "code": "combine",
-     "title": "Put it together",
-     "duration_s": 120,
-     "narration": [
-      "Step A, then Step B, without stopping. Slow first.",
-      "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: Waving scarves rhythmically in both hands."
-     ],
-     "on_screen": [
-      "Split screen: front view / back view",
-      "Tempo label changes: slow → half → full"
-     ],
-     "music": "lesson_slow then lesson_full"
-    },
-    {
-     "code": "mistakes",
-     "title": "Common mistakes and what to avoid",
-     "duration_s": 60,
-     "narration": [
-      "Avoid breaking the locked hand-holding line in Čupi; in Čubâzi, strikes must never target above the knee."
-     ],
-     "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Perform the arm bends and hand/scarf waving movements while seated in a chair, executing simplified forward toe taps. · For children: Play a leader-follower game led by a designated 'Sarčupi' who changes scarf movement patterns on drum cues."
-     ],
-     "music": "silence",
-     "options": [
-      "Seated or supported option: Perform the arm bends and hand/scarf waving movements while seated in a chair, executing simplified forward toe taps.",
-      "For children: Play a leader-follower game led by a designated 'Sarčupi' who changes scarf movement patterns on drum cues."
-     ],
-     "derived_note": "options are derived teaching suggestions, not facts from the sources"
-    },
-    {
-     "code": "music_run",
-     "title": "Dance it to the music",
-     "duration_s": 120,
-     "narration": [
-      "Count-in: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).",
-      "Full tempo, the whole sequence, twice. Formation: Circular chain lead by a Sarčupi, moving counter-clockwise or in place; or paired central dueling space."
-     ],
-     "on_screen": [
-      "Wide shot, instructor and two students",
-      "Track: lesson_full at 105 bpm"
-     ],
-     "music": "lesson_full"
-    },
-    {
-     "code": "close",
-     "title": "Recap",
-     "duration_s": 40,
-     "narration": [
-      "You can now: Execute tempo transitions from Sepâ to Dopâ..",
-      "Next: Chapter 3."
-     ],
-     "on_screen": [
-      "Recap card with the counts",
-      "Next chapter card"
-     ],
-     "music": "theme (10 s)"
-    }
-   ]
-  },
-  {
-   "chapter": 3,
-   "title": "Dancing it fully",
-   "goal": "Perform the Čubâzi defense leap.",
-   "level": "Advanced",
-   "scenes": [
-    {
-     "code": "welcome",
-     "title": "Welcome",
-     "duration_s": 45,
-     "narration": [
-      "Chapter 3 — Dancing it fully. Today: Perform the Čubâzi defense leap..",
-      "Level: Advanced. Difficulty of the dance overall: intermediate."
-     ],
-     "on_screen": [
-      "Instructor front view, name of the chapter, the three things you will learn"
-     ],
-     "music": "theme (10 s) then silence"
-    },
-    {
-     "code": "body",
-     "title": "Body and posture",
-     "duration_s": 60,
-     "narration": [
-      "Upright, shoulder-to-shoulder contact in circular lines with elbows bent.",
-      "Pinky fingers linked at shoulder height, or waving colorful scarves held in both hands.",
-      "Controlled torso following directional step movements."
-     ],
-     "on_screen": [
-      "Instructor front then side view; freeze-frame on validated posture"
-     ],
-     "music": "silence"
-    },
-    {
-     "code": "count",
-     "title": "Count and rhythm",
-     "duration_s": 60,
-     "narration": [
-      "Count: 1-2-3-4 then 5-6-7-8 (eight counts, two bars). The meter is 4/4 or 2/4.",
-      "Rhythm pattern: Slow steady pulse accelerating into rapid driving drum strikes..",
-      "Clap it first, then step it in place."
-     ],
-     "on_screen": [
-      "Counts on screen, flashing on the beat",
-      "Metronome at 73 bpm"
-     ],
-     "music": "lesson_slow (clicks only until the step lands)"
-    },
-    {
-     "code": "step_a",
-     "title": "Step A — slowly",
-     "duration_s": 150,
-     "narration": [
-      "Step 1: Bring the left foot beside the right foot.",
-      "Step 2: Transition into three forward steps starting with the right foot (Sepâ phase).",
-      "Drill: Timed vertical leaps to dodge low horizontal stick sweeps."
-     ],
-     "on_screen": [
-      "Instructor front view, then back view (student's perspective); three repetitions",
-      "Counts on screen"
-     ],
-     "music": "lesson_slow",
-     "counts": "1-2-3-4 then 5-6-7-8 (eight counts, two bars)",
-     "repetitions": 3
-    },
-    {
-     "code": "step_b",
-     "title": "Step B — the next layer",
-     "duration_s": 150,
-     "narration": [
-      "Čubâzi leap: High vertical jump performed by a defender to dodge a stick strike aimed below the knees.",
-      "Drill: Maintaining stance and balance upon landing."
+      "Sepâ step: Three forward steps starting on the right foot followed by knee flexion."
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo",
@@ -613,14 +468,10 @@
       "Avoid breaking the locked hand-holding line in Čupi; in Čubâzi, strikes must never target above the knee."
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Perform the arm bends and hand/scarf waving movements while seated in a chair, executing simplified forward toe taps. · For children: Play a leader-follower game led by a designated 'Sarčupi' who changes scarf movement patterns on drum cues."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Perform the arm bends and hand/scarf waving movements while seated in a chair, executing simplified forward toe taps.",
-      "For children: Play a leader-follower game led by a designated 'Sarčupi' who changes scarf movement patterns on drum cues."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -633,7 +484,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 105 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -642,7 +493,148 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Perform the Čubâzi defense leap..",
+      "You can now: the building the dance of Lurish dances.",
+      "Next: Chapter 3."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "title": "Dancing it fully",
+   "goal": "the dancing it fully of Lurish dances",
+   "level": null,
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 3 — Dancing it fully. Today: the dancing it fully of Lurish dances.",
+      "Level: advanced. Difficulty of the dance overall: intermediate."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Upright, shoulder-to-shoulder contact in circular lines with elbows bent.",
+      "Pinky fingers linked at shoulder height, or waving colorful scarves held in both hands.",
+      "Controlled torso following directional step movements."
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2-3-4 then 5-6-7-8 (eight counts, two bars). The meter is 4/4 or 2/4.",
+      "Rhythm pattern: Slow steady pulse accelerating into rapid driving drum strikes..",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Bring the left foot beside the right foot.",
+      "Step 2: Transition into three forward steps starting with the right foot (Sepâ phase)."
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); three repetitions",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-4 then 5-6-7-8 (eight counts, two bars)",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Čubâzi leap: High vertical jump performed by a defender to dodge a stick strike aimed below the knees."
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-4 then 5-6-7-8 (eight counts, two bars)",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid breaking the locked hand-holding line in Čupi; in Čubâzi, strikes must never target above the knee."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction"
+     ],
+     "music": "silence",
+     "options": [],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).",
+      "Full tempo, the whole sequence, twice. Formation: Circular chain lead by a Sarčupi, moving counter-clockwise or in place; or paired central dueling space."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: the dancing it fully of Lurish dances.",
       "Lurish dances represent an unbroken tradition passed down through generations across Lur-inhabited regions, with iconographic roots traceable to first-millennium BC Luristan bronzes and prehistoric Iranian plateau petroglyphs.",
       "You know the dance. Go and dance it with people."
      ],
@@ -659,7 +651,7 @@
   "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
   "rights_status": "not_assessed",
   "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
-  "tempo_bpm": 105,
+  "tempo_bpm": null,
   "meter": "4/4 or 2/4",
   "rhythm_pattern": "Slow steady pulse accelerating into rapid driving drum strikes.",
   "instruments": [
@@ -678,7 +670,7 @@
   ],
   "sound_description": "A driving combination of resonant outdoor horn calls (karnâ), melodic fiddle lines, and heavy drum strikes that steadily build in speed to propel circle dancers.",
   "listen_before_composing": [],
-  "prompt": "Original instrumental composition in the musical world of Lurish dances (Iran). Meter 4/4 or 2/4. Tempo about 105 bpm. Rhythm pattern: Slow steady pulse accelerating into rapid driving drum strikes.. Instruments: karnâ, sorna, drum, fiddle. Vocal style: Audience cheering, screaming, and whistling accompanying instrumental music.. Form: Sectional acceleration continuum transitioning from Sangin-Samâ to Sepâ, Dopâ, and returning to Sangin-Samâ.. Mood: festive, vibrant, energetic, heroic. It should sound like this: A driving combination of resonant outdoor horn calls (karnâ), melodic fiddle lines, and heavy drum strikes that steadily build in speed to propel circle dancers. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "prompt": "Original instrumental composition in the musical world of Lurish dances (Iran). Meter 4/4 or 2/4. Rhythm pattern: Slow steady pulse accelerating into rapid driving drum strikes.. Instruments: karnâ, sorna, drum, fiddle. Vocal style: Audience cheering, screaming, and whistling accompanying instrumental music.. Form: Sectional acceleration continuum transitioning from Sangin-Samâ to Sepâ, Dopâ, and returning to Sangin-Samâ.. Mood: festive, vibrant, energetic, heroic. It should sound like this: A driving combination of resonant outdoor horn calls (karnâ), melodic fiddle lines, and heavy drum strikes that steadily build in speed to propel circle dancers. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
   "tracks": [
    {
     "id": "theme",
@@ -694,13 +686,13 @@
     "id": "lesson_slow",
     "use": "chapters: step practice",
     "length_s": 240,
-    "tempo_bpm": 73
+    "tempo_bpm": null
    },
    {
     "id": "lesson_full",
     "use": "chapters: dance it to the music",
     "length_s": 240,
-    "tempo_bpm": 105
+    "tempo_bpm": null
    }
   ],
   "rules": [
@@ -765,6 +757,7 @@
   "steps_as_taught": []
  },
  "gaps": [
+  "tempo (bpm)",
   "a verified recording to listen to",
   "a hero video",
   "licensed images (3 needed)",
@@ -782,6 +775,6 @@
  "claims_verified": 7,
  "claims": 7,
  "polished": false,
- "input_fingerprint": "cf1b4b46f9b4e73babc16bc9cfc3e5badf1d70865f18750f525829c3b7fc23a7",
+ "input_fingerprint": "2e6906b1edf798ff04ac2d39ce6efe11ded4aa31404fbdbfd15ca84c0aa500c5",
  "hero_checked": null
 }

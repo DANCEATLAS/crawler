@@ -2,7 +2,7 @@
 
 *Status: draft · built 2026-12-26 · judge 10.0 · 8/8 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): a verified recording to listen to; licensed images (3 needed); licensed reference footage; two or more connections
+**Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; licensed images (3 needed); licensed reference footage; two or more connections
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)
@@ -45,12 +45,13 @@ MUSIC: diegetic (the video's own sound), underscore under narration
 NARRATION: Music is driven by a dance master who beats a wooden slit drum (lali or fali).
 NARRATION: Additional instruments documented include the utete and matracas (clappers/rattles).
 NARRATION: Listen for the Lali (or fali slit drum), Utete (jaw harp), Matracas (rattles/clappers).
-NARRATION: The pulse is Duple or simple repetitive meter governed by drum pulses at about 70 beats a minute.
+NARRATION: The pulse is Duple or simple repetitive meter governed by drum pulses.
 NARRATION: A rhythmic wooden slit-drum pulse anchors a resonant, multi-vocal group chorus chanting archaic Polynesian verses, steadily increasing in tempo from a measured pace to a driving, high-energy climax.
 ON SCREEN: Instrument names on screen as each is mentioned
 ON SCREEN: Verified recording — MISSING
 ON SCREEN: Waveform or rhythm-pattern graphic: Steady wood-block slit drum strokes building in frequency and intensity
 MUSIC: the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original
+NEEDS: tempo
 
 ### 6. The costume and the setting (60 s) · `costume`
 NARRATION: Dancers wear a large sheet of ngatu (tapa bark cloth) wrapped around the body from the chest down to the ankles.
@@ -90,11 +91,11 @@ NARRATION: Sources: 3 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master paki paddle rotations and basic posture · 13 min
+## Chapter 1 · First steps — the first steps of Me'etu'upaki · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master paki paddle rotations and basic posture.
-NARRATION: Level: Beginner. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Me'etu'upaki.
+NARRATION: Level: beginner. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -110,14 +111,14 @@ NARRATION: Count: count the Duple or simple repetitive meter governed by drum pu
 NARRATION: Rhythm pattern: Steady wood-block slit drum strokes building in frequency and intensity.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 49 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Hold the paki paddle firmly with hand position centered.
 NARRATION: Step 2: Execute subtle head tilt paired with planted leg stance.
 NARRATION: Footwork from the sources: Stepping patterns supporting row realignment and sudden formation shifts.
-NARRATION: Drill: Practice wrist rotations holding the paddle.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -126,7 +127,6 @@ COUNTS: count the Duple or simple repetitive meter governed by drum pulses bar o
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Rotate paddle smoothly around axis without rowing motion.
 NARRATION: Step 4: Shift paddle left and right in high and low planes.
-NARRATION: Drill: Shift paddle side to side while keeping torso grounded.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: count the Duple or simple repetitive meter governed by drum pulses bar out loud, then in pairs of bars · repetitions: 3
@@ -135,7 +135,6 @@ COUNTS: count the Duple or simple repetitive meter governed by drum pulses bar o
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Add subtle head tilts matching the paddle position.
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -143,30 +142,28 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid swinging the paki like a boat oar or rowing implement.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform paddle rotations, side-to-side movements, and subtle head tilts while seated in a chair. · For children: 'Paddle Navigator': Children hold small light props, follow line leaders, and spread out across the room before matching back into straight rows when the drum accelerates.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform paddle rotations, side-to-side movements, and subtle head tilts while seated in a chair. · For children: 'Paddle Navigator': Children hold small light props, follow line leaders, and spread out across the room before matching back into straight rows when the drum accelerates. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: count the Duple or simple repetitive meter governed by drum pulses bar out loud, then in pairs of bars.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 70 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master paki paddle rotations and basic posture.
+NARRATION: You can now: the first steps of Me'etu'upaki.
 NARRATION: Historically reserved for major events of national significance and royal diplomatic protocol, the me'etu'upaki is performed today during community gatherings and village ceremonies throughout Tonga.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Execute step pattern and line realignment · 13 min
+## Chapter 2 · Building the dance — the building the dance of Me'etu'upaki · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Execute step pattern and line realignment.
-NARRATION: Level: Intermediate. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Me'etu'upaki.
+NARRATION: Level: intermediate. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -182,13 +179,13 @@ NARRATION: Count: count the Duple or simple repetitive meter governed by drum pu
 NARRATION: Rhythm pattern: Steady wood-block slit drum strokes building in frequency and intensity.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 49 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Step out of unified row into spatial dispersal while continuing paddle rotations.
 NARRATION: Step 2: Re-align into strict single or double row formation on vocal cue.
-NARRATION: Drill: Step in rhythm to steady lali drum pulses.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -197,7 +194,6 @@ COUNTS: count the Duple or simple repetitive meter governed by drum pulses bar o
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Paki twirl: Rotating the small wooden paddle in hand without executing rowing actions.
 NARRATION: Row dispersion: Breaking from a straight line into multi-directional floor patterns before reforming unison rows.
-NARRATION: Drill: Transition from static stance to lateral stepping while twirling.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -207,7 +203,6 @@ COUNTS: count the Duple or simple repetitive meter governed by drum pulses bar o
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Practice line formation checks with group members.
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -215,30 +210,28 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid swinging the paki like a boat oar or rowing implement.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform paddle rotations, side-to-side movements, and subtle head tilts while seated in a chair. · For children: 'Paddle Navigator': Children hold small light props, follow line leaders, and spread out across the room before matching back into straight rows when the drum accelerates.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform paddle rotations, side-to-side movements, and subtle head tilts while seated in a chair. · For children: 'Paddle Navigator': Children hold small light props, follow line leaders, and spread out across the room before matching back into straight rows when the drum accelerates. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: count the Duple or simple repetitive meter governed by drum pulses bar out loud, then in pairs of bars.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Starts in single or double lines, breaking into complex spatial movements across the floor, then returning to unified lines.
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 70 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Execute step pattern and line realignment.
+NARRATION: You can now: the building the dance of Me'etu'upaki.
 NARRATION: Captain James Cook provided early 18th-century written documentation of the dance.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Full performance with tempo acceleration · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Me'etu'upaki · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Full performance with tempo acceleration.
-NARRATION: Level: Advanced. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Me'etu'upaki.
+NARRATION: Level: advanced. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -254,13 +247,13 @@ NARRATION: Count: count the Duple or simple repetitive meter governed by drum pu
 NARRATION: Rhythm pattern: Steady wood-block slit drum strokes building in frequency and intensity.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 49 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Step out of unified row into spatial dispersal while continuing paddle rotations.
 NARRATION: Step 2: Re-align into strict single or double row formation on vocal cue.
-NARRATION: Drill: Execute full formation breakdown and re-alignment.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -269,7 +262,6 @@ COUNTS: count the Duple or simple repetitive meter governed by drum pulses bar o
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Paki twirl: Rotating the small wooden paddle in hand without executing rowing actions.
 NARRATION: Row dispersion: Breaking from a straight line into multi-directional floor patterns before reforming unison rows.
-NARRATION: Drill: Maintain clear paddle technique during peak acceleration.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -279,7 +271,6 @@ COUNTS: count the Duple or simple repetitive meter governed by drum pulses bar o
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Integrate choral singing accents into movement execution.
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -287,19 +278,17 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid swinging the paki like a boat oar or rowing implement.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform paddle rotations, side-to-side movements, and subtle head tilts while seated in a chair. · For children: 'Paddle Navigator': Children hold small light props, follow line leaders, and spread out across the room before matching back into straight rows when the drum accelerates.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform paddle rotations, side-to-side movements, and subtle head tilts while seated in a chair. · For children: 'Paddle Navigator': Children hold small light props, follow line leaders, and spread out across the room before matching back into straight rows when the drum accelerates. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: count the Duple or simple repetitive meter governed by drum pulses bar out loud, then in pairs of bars.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Starts in single or double lines, breaking into complex spatial movements across the floor, then returning to unified lines.
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 70 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Full performance with tempo acceleration.
+NARRATION: You can now: the dancing it fully of Me'etu'upaki.
 NARRATION: Rooted in the ancient imperial maritime heritage of the Tu'i Tonga empire, with strong linguistic and structural lineage shared across 'Uvea (Wallis Island) and Futuna.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts
@@ -308,9 +297,9 @@ MUSIC: theme (10 s)
 
 ## Music brief (original, copyright-free)
 
-Original instrumental composition in the musical world of Me'etu'upaki (Tonga). Meter Duple or simple repetitive meter governed by drum pulses. Tempo about 70 bpm. Rhythm pattern: Steady wood-block slit drum strokes building in frequency and intensity. Instruments: Lali (or fali slit drum), Utete (jaw harp), Matracas (rattles/clappers). Vocal style: Group chorus chanting in archaic Futunan and pre-Tongan 'Uvean verses. Form: Multi-verse choral strophes accompanied by accelerating slit drum beats. Mood: Stately, Accelerating, Rhythmic, Ceremonial. It should sound like this: A rhythmic wooden slit-drum pulse anchors a resonant, multi-vocal group chorus chanting archaic Polynesian verses, steadily increasing in tempo from a measured pace to a driving, high-energy climax. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
+Original instrumental composition in the musical world of Me'etu'upaki (Tonga). Meter Duple or simple repetitive meter governed by drum pulses. Rhythm pattern: Steady wood-block slit drum strokes building in frequency and intensity. Instruments: Lali (or fali slit drum), Utete (jaw harp), Matracas (rattles/clappers). Vocal style: Group chorus chanting in archaic Futunan and pre-Tongan 'Uvean verses. Form: Multi-verse choral strophes accompanied by accelerating slit drum beats. Mood: Stately, Accelerating, Rhythmic, Ceremonial. It should sound like this: A rhythmic wooden slit-drum pulse anchors a resonant, multi-vocal group chorus chanting archaic Polynesian verses, steadily increasing in tempo from a measured pace to a driving, high-energy climax. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
 
-Tracks: theme (cold open and closing, 30 s); underscore (narration bed, low dynamics, 180 s); lesson_slow (chapters: step practice, 240 s, 49 bpm); lesson_full (chapters: dance it to the music, 240 s, 70 bpm)
+Tracks: theme (cold open and closing, 30 s); underscore (narration bed, low dynamics, 180 s); lesson_slow (chapters: step practice, 240 s); lesson_full (chapters: dance it to the music, 240 s)
 
 Rules: Original composition only — no sampling, no melody of any existing recording, no lyrics from any song. Traditional public-domain tunes may be used only when the profile names them and a public-domain source is on file; otherwise compose new material in the idiom. Keep the proportions true: the meter, the tempo range and the instrument roles the sources describe. Label every generated track with the tool, the date and this brief, so provenance is always clear.
 

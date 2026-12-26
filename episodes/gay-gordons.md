@@ -92,11 +92,11 @@ NARRATION: Sources: 2 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the forward and backward march steps in circle formation · 13 min
+## Chapter 1 · First steps — the first steps of Gay Gordons · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the forward and backward march steps in circle formation.
-NARRATION: Level: Beginner. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Gay Gordons.
+NARRATION: Level: beginner. Difficulty of the dance overall: beginner.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -118,7 +118,6 @@ NEEDS: tempo
 NARRATION: Step 1: Walk forward anti-clockwise in circle for four bars in allemande hold
 NARRATION: Step 2: Pivot to face clockwise and walk backwards for four bars
 NARRATION: Footwork from the sources: Walking and marching steps forward and backward
-NARRATION: Drill: Practice marching four bars forward anti-clockwise
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -126,7 +125,6 @@ COUNTS: 1-2-3-4 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Turn lady under arm and set or progress to next partner between bars 12 and 13
-NARRATION: Drill: Practice pivoting and walking backwards for four bars
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4 · repetitions: 3
@@ -143,9 +141,7 @@ MUSIC: lesson_slow then lesson_full
 NARRATION: Teachers of this dance warn against: starting on the wrong foot
 NARRATION: Teachers of this dance warn against: getting mixed up with hands and twisted round in the wrong way
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the arm positioning (allemande hold frame) and seated marching foot taps to the 2/4 meter. · For children: Create a musical statues variant where children march in couples and must switch partners when the music pauses.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the arm positioning (allemande hold frame) and seated marching foot taps to the 2/4 meter. · For children: Create a musical statues variant where children march in couples and must switch partners when the music pauses. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4.
@@ -155,18 +151,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the forward and backward march steps in circle formation.
+NARRATION: You can now: the first steps of Gay Gordons.
 NARRATION: The Gay Gordons functions primarily as an accessible, social dance designed for community gathering and participation.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Integrate the allemande hold and lady turn · 13 min
+## Chapter 2 · Building the dance — the building the dance of Gay Gordons · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Integrate the allemande hold and lady turn.
-NARRATION: Level: Intermediate. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Gay Gordons.
+NARRATION: Level: intermediate. Difficulty of the dance overall: beginner.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -187,7 +183,6 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Walk forward anti-clockwise in circle for four bars in allemande hold
 NARRATION: Step 2: Pivot to face clockwise and walk backwards for four bars
-NARRATION: Drill: Hold allemande position with partner while maintaining timing
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -197,7 +192,6 @@ COUNTS: 1-2-3-4 · repetitions: 3
 NARRATION: Step 3: Turn lady under arm and set or progress to next partner between bars 12 and 13
 NARRATION: Allemande hold march: Couples hold hands in allemande position while marching anti-clockwise.
 NARRATION: Progressive shift: Ladies move to the partner ahead in the circle between bars 12-13.
-NARRATION: Drill: Practice turning lady under the gentleman's arm
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -215,9 +209,7 @@ MUSIC: lesson_slow then lesson_full
 NARRATION: Teachers of this dance warn against: starting on the wrong foot
 NARRATION: Teachers of this dance warn against: getting mixed up with hands and twisted round in the wrong way
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the arm positioning (allemande hold frame) and seated marching foot taps to the 2/4 meter. · For children: Create a musical statues variant where children march in couples and must switch partners when the music pauses.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the arm positioning (allemande hold frame) and seated marching foot taps to the 2/4 meter. · For children: Create a musical statues variant where children march in couples and must switch partners when the music pauses. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4.
@@ -227,18 +219,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Integrate the allemande hold and lady turn.
+NARRATION: You can now: the building the dance of Gay Gordons.
 NARRATION: Key figures associated with the dance include Scottish composer and fiddler James Scott Skinner, who published its iconic tune around 1890, and bandleader Jimmy Shand, who popularized the music with his 1942 recording.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Execute the progressive partner change seamlessly · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Gay Gordons · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Execute the progressive partner change seamlessly.
-NARRATION: Level: Advanced. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Gay Gordons.
+NARRATION: Level: advanced. Difficulty of the dance overall: beginner.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -259,7 +251,6 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Pivot to face clockwise and walk backwards for four bars
 NARRATION: Step 2: Turn lady under arm and set or progress to next partner between bars 12 and 13
-NARRATION: Drill: Time the shift between bars 12 and 13 to join the next partner ahead
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -285,9 +276,7 @@ MUSIC: lesson_slow then lesson_full
 NARRATION: Teachers of this dance warn against: starting on the wrong foot
 NARRATION: Teachers of this dance warn against: getting mixed up with hands and twisted round in the wrong way
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the arm positioning (allemande hold frame) and seated marching foot taps to the 2/4 meter. · For children: Create a musical statues variant where children march in couples and must switch partners when the music pauses.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the arm positioning (allemande hold frame) and seated marching foot taps to the 2/4 meter. · For children: Create a musical statues variant where children march in couples and must switch partners when the music pauses. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4.
@@ -297,7 +286,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Execute the progressive partner change seamlessly.
+NARRATION: You can now: the dancing it fully of Gay Gordons.
 NARRATION: The Gay Gordons belongs to the broader tradition of Scottish country dancing.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

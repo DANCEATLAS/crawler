@@ -2,7 +2,7 @@
  "slug": "haitian-dance",
  "name": "Haitian dance",
  "pack_version": "e2",
- "built_at": "2026-12-26T03:48:17Z",
+ "built_at": "2026-12-26T07:57:20Z",
  "researched_at": "2026-11-09T20:14:58Z",
  "qc_score": 8.75,
  "status": "withheld-chapters",
@@ -124,7 +124,7 @@
      "Haitian dance music features a mix of African-derived rhythms and European instrumentation.",
      "Méringue uses string instruments like guitar and banjo, saxophone, trap drums, and Congo drums.",
      "Listen for the drums (Rada, Petro, Congo), guitar, banjo, saxophone.",
-     "The pulse is Mostly duple (2/4 or 4/4), with polyrhythmic layering in Vodou music at about 90 beats a minute.",
+     "The pulse is Mostly duple (2/4 or 4/4), with polyrhythmic layering in Vodou music.",
      "A layered soundscape combining steady, syncopated drum rhythms with melodic string and horn instruments; vocals alternate between chant-like spiritual calls and lyrical melodies; mood shifts from calm and fluid in ritual dances to energetic and celebratory in social dances."
     ],
     "on_screen": [
@@ -132,7 +132,10 @@
      "Listen later: Rara Festival Music — Various; Kompa Classics — Nemours Jean-Baptiste; Vodou Ritual Drumming — Traditional Haitian",
      "Waveform or rhythm-pattern graphic: Syncopated drum patterns with call-and-response vocals; Rada uses calm, steady beats; Petro uses aggressive, sharp rhythms"
     ],
-    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original"
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "tempo"
+    ]
    },
    {
     "code": "costume",
@@ -213,7 +216,7 @@
   "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
   "rights_status": "not_assessed",
   "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
-  "tempo_bpm": 90,
+  "tempo_bpm": null,
   "meter": "Mostly duple (2/4 or 4/4), with polyrhythmic layering in Vodou music",
   "rhythm_pattern": "Syncopated drum patterns with call-and-response vocals; Rada uses calm, steady beats; Petro uses aggressive, sharp rhythms",
   "instruments": [
@@ -245,7 +248,7 @@
    "RAM — RAM",
    "Ram. — Ram (2016)"
   ],
-  "prompt": "Original instrumental composition in the musical world of Haitian dance (Haiti). Meter Mostly duple (2/4 or 4/4), with polyrhythmic layering in Vodou music. Tempo about 90 bpm. Rhythm pattern: Syncopated drum patterns with call-and-response vocals; Rada uses calm, steady beats; Petro uses aggressive, sharp rhythms. Instruments: drums (Rada, Petro, Congo), guitar, banjo, saxophone, trap drums, maracas, bamboo trumpets (vaksen), bells. Vocal style: Call-and-response singing, chants, and spiritual invocations in Vodou dances; melodic vocals in Méringue and Kompa. Form: Orchestral arrangements for Méringue; ensemble drumming and chanting for Vodou; band and electric instruments for Kompa. Mood: expressive, nostalgic, fiery, spiritual, celebratory, resistant. It should sound like this: A layered soundscape combining steady, syncopated drum rhythms with melodic string and horn instruments; vocals alternate between chant-like spiritual calls and lyrical melodies; mood shifts from calm and fluid in ritual dances to energetic and celebratory in social dances. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "prompt": "Original instrumental composition in the musical world of Haitian dance (Haiti). Meter Mostly duple (2/4 or 4/4), with polyrhythmic layering in Vodou music. Rhythm pattern: Syncopated drum patterns with call-and-response vocals; Rada uses calm, steady beats; Petro uses aggressive, sharp rhythms. Instruments: drums (Rada, Petro, Congo), guitar, banjo, saxophone, trap drums, maracas, bamboo trumpets (vaksen), bells. Vocal style: Call-and-response singing, chants, and spiritual invocations in Vodou dances; melodic vocals in Méringue and Kompa. Form: Orchestral arrangements for Méringue; ensemble drumming and chanting for Vodou; band and electric instruments for Kompa. Mood: expressive, nostalgic, fiery, spiritual, celebratory, resistant. It should sound like this: A layered soundscape combining steady, syncopated drum rhythms with melodic string and horn instruments; vocals alternate between chant-like spiritual calls and lyrical melodies; mood shifts from calm and fluid in ritual dances to energetic and celebratory in social dances. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
   "tracks": [
    {
     "id": "theme",
@@ -261,13 +264,13 @@
     "id": "lesson_slow",
     "use": "chapters: step practice",
     "length_s": 240,
-    "tempo_bpm": 62
+    "tempo_bpm": null
    },
    {
     "id": "lesson_full",
     "use": "chapters: dance it to the music",
     "length_s": 240,
-    "tempo_bpm": 90
+    "tempo_bpm": null
    }
   ],
   "rules": [
@@ -394,7 +397,9 @@
   ]
  },
  "teaching_formula": null,
- "gaps": [],
+ "gaps": [
+  "tempo (bpm)"
+ ],
  "sources": [
   "https://en.wikipedia.org/wiki/Dance_in_Haiti",
   "https://www.wikidata.org/wiki/Q125268369"
@@ -402,6 +407,6 @@
  "claims_verified": 6,
  "claims": 7,
  "polished": false,
- "input_fingerprint": "74a842841f3c0006c9aef7fd71e46a7c780c579c3d8c5dbf40589a6bdfac1bf1",
+ "input_fingerprint": "412f69e594f6392f28254f4b145195493bb08bee37c80d9201d47920b784ab39",
  "hero_checked": "pass"
 }

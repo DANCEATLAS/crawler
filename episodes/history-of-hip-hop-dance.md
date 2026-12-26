@@ -2,7 +2,7 @@
 
 *Status: draft · built 2026-12-26 · judge 9.85 · 7/7 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): a hero video
+**Gaps** (handed to the research queue): tempo (bpm); a hero video
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)
@@ -46,12 +46,13 @@ MUSIC: diegetic (the video's own sound), underscore under narration
 NARRATION: The dance was originally performed to funk and soul records, specifically the 'breaks' where the melody drops out and the rhythm section dominates.
 NARRATION: DJ Kool Herc used two turntables to loop these breaks.
 NARRATION: Listen for the Turntables, Drum machine, Bass guitar, Synthesizer.
-NARRATION: The pulse is 4/4 at about 90 beats a minute.
+NARRATION: The pulse is 4/4.
 NARRATION: The sound is characterized by the 'break'—a section of a song where the melody drops out, leaving only the drums and bass to drive the rhythm. It is repetitive, percussive, and designed to keep the dancer in a continuous groove.
 ON SCREEN: Instrument names on screen as each is mentioned
 ON SCREEN: Listen later: Get on the Good Foot — James Brown; Dancing Machine — The Jackson 5; (Hey You) The Rock Steady Crew — The Rock Steady Crew (1983)
 ON SCREEN: Waveform or rhythm-pattern graphic: Heavy emphasis on the breakbeat; repetitive percussion loops.
 MUSIC: the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original
+NEEDS: tempo
 
 ### 6. The costume and the setting (60 s) · `costume`
 NARRATION: Hip-hop dance is not studio-derived; it originated in urban neighborhoods, living rooms, hallways, and parties.
@@ -92,11 +93,11 @@ NARRATION: Sources: 2 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Finding the breakbeat · 13 min
+## Chapter 1 · First steps — the first steps of History of hip-hop dance · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Finding the breakbeat.
-NARRATION: Level: The Groove. Difficulty of the dance overall: advanced.
+NARRATION: Chapter 1 — First steps. Today: the first steps of History of hip-hop dance.
+NARRATION: Level: beginner. Difficulty of the dance overall: advanced.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -112,14 +113,14 @@ NARRATION: Count: 1-2-3-4 then 5-6-7-8 (eight counts, two bars). The meter is 4/
 NARRATION: Rhythm pattern: Heavy emphasis on the breakbeat; repetitive percussion loops..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 62 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Toprock (standing footwork to establish rhythm)
 NARRATION: Step 2: The Lock (freezing in a specific position with a slight bounce)
 NARRATION: Footwork from the sources: Varies from the rhythmic shuffles of uprock to the complex floor patterns of downrock.
-NARRATION: Drill: Two-step toprock
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -128,7 +129,6 @@ COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: The Pop (quick muscle contraction and relaxation)
 NARRATION: Step 4: Downrock (floor-based footwork using hands for support)
-NARRATION: Drill: Finding the 'one' in a funk loop
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
@@ -137,7 +137,6 @@ COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Basic bounce
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -145,30 +144,28 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid physical contact with opponents during battles; avoid touching the ground with the back in certain traditional styles unless performing a specific move.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Focus on upper body 'locking' gestures and rhythmic arm 'pops' while seated. · For children: Musical Statues using 'The Lock'—freeze when the music stops.
 MUSIC: silence
-OPTIONS: Seated or supported option: Focus on upper body 'locking' gestures and rhythmic arm 'pops' while seated. · For children: Musical Statues using 'The Lock'—freeze when the music stops. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 90 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Finding the breakbeat.
+NARRATION: You can now: the first steps of History of hip-hop dance.
 NARRATION: The dance served as a form of social expression and, in the case of uprock, a way to moderate gang violence by settling turf disputes through dance battles.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Introduction to Locking and Popping · 13 min
+## Chapter 2 · Building the dance — the building the dance of History of hip-hop dance · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Introduction to Locking and Popping.
-NARRATION: Level: The Freeze. Difficulty of the dance overall: advanced.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of History of hip-hop dance.
+NARRATION: Level: intermediate. Difficulty of the dance overall: advanced.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -184,12 +181,12 @@ NARRATION: Count: 1-2-3-4 then 5-6-7-8 (eight counts, two bars). The meter is 4/
 NARRATION: Rhythm pattern: Heavy emphasis on the breakbeat; repetitive percussion loops..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 62 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Freeze (holding a balanced, often acrobatic pose)
-NARRATION: Drill: The wrist roll and lock
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -198,7 +195,6 @@ COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: The Lock: A sudden freeze in a position, usually with the arms, before continuing movement.
 NARRATION: Windmill: A power move where the dancer rolls their torso on the floor while spinning their legs in a V-shape.
-NARRATION: Drill: Isolating the chest pop
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -208,7 +204,6 @@ COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: The 'point' gesture
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -216,30 +211,28 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid physical contact with opponents during battles; avoid touching the ground with the back in certain traditional styles unless performing a specific move.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Focus on upper body 'locking' gestures and rhythmic arm 'pops' while seated. · For children: Musical Statues using 'The Lock'—freeze when the music stops.
 MUSIC: silence
-OPTIONS: Seated or supported option: Focus on upper body 'locking' gestures and rhythmic arm 'pops' while seated. · For children: Musical Statues using 'The Lock'—freeze when the music stops. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).
 NARRATION: Full tempo, the whole sequence, twice. Formation: The cypher (circle) is the primary spatial arrangement for battles and improvisation.
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 90 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Introduction to Locking and Popping.
+NARRATION: You can now: the building the dance of History of hip-hop dance.
 NARRATION: Key figures include DJ Kool Herc (the breakbeat), Don Campbell (locking), Boogaloo Sam (popping/boogaloo), and Richard 'Crazy Legs' Colón (Rock Steady Crew).
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Basic Downrock · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of History of hip-hop dance · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Basic Downrock.
-NARRATION: Level: The Floor. Difficulty of the dance overall: advanced.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of History of hip-hop dance.
+NARRATION: Level: advanced. Difficulty of the dance overall: advanced.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -255,13 +248,13 @@ NARRATION: Count: 1-2-3-4 then 5-6-7-8 (eight counts, two bars). The meter is 4/
 NARRATION: Rhythm pattern: Heavy emphasis on the breakbeat; repetitive percussion loops..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 62 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Downrock (floor-based footwork using hands for support)
 NARRATION: Step 2: Freeze (holding a balanced, often acrobatic pose)
-NARRATION: Drill: The 6-step pattern
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -270,7 +263,6 @@ COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: The Lock: A sudden freeze in a position, usually with the arms, before continuing movement.
 NARRATION: Windmill: A power move where the dancer rolls their torso on the floor while spinning their legs in a V-shape.
-NARRATION: Drill: Baby freeze balance
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -280,7 +272,6 @@ COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Transitioning from top to bottom
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -288,19 +279,17 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid physical contact with opponents during battles; avoid touching the ground with the back in certain traditional styles unless performing a specific move.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Focus on upper body 'locking' gestures and rhythmic arm 'pops' while seated. · For children: Musical Statues using 'The Lock'—freeze when the music stops.
 MUSIC: silence
-OPTIONS: Seated or supported option: Focus on upper body 'locking' gestures and rhythmic arm 'pops' while seated. · For children: Musical Statues using 'The Lock'—freeze when the music stops. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).
 NARRATION: Full tempo, the whole sequence, twice. Formation: The cypher (circle) is the primary spatial arrangement for battles and improvisation.
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 90 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Basic Downrock.
+NARRATION: You can now: the dancing it fully of History of hip-hop dance.
 NARRATION: Influences include James Brown's dance style, 1970s martial arts films (Kung Fu), gymnastics, tap dance, Lindy hop, and salsa.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts
@@ -309,9 +298,9 @@ MUSIC: theme (10 s)
 
 ## Music brief (original, copyright-free)
 
-Original instrumental composition in the musical world of History of hip-hop dance (United States). Meter 4/4. Tempo about 90 bpm. Rhythm pattern: Heavy emphasis on the breakbeat; repetitive percussion loops.. Instruments: Turntables, Drum machine, Bass guitar, Synthesizer. Vocal style: Rapping, MCing, or instrumental with occasional vocal shouts.. Form: Loop-based; extended instrumental breaks.. Mood: energetic, rhythmic, aggressive, funky. It should sound like this: The sound is characterized by the 'break'—a section of a song where the melody drops out, leaving only the drums and bass to drive the rhythm. It is repetitive, percussive, and designed to keep the dancer in a continuous groove. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
+Original instrumental composition in the musical world of History of hip-hop dance (United States). Meter 4/4. Rhythm pattern: Heavy emphasis on the breakbeat; repetitive percussion loops.. Instruments: Turntables, Drum machine, Bass guitar, Synthesizer. Vocal style: Rapping, MCing, or instrumental with occasional vocal shouts.. Form: Loop-based; extended instrumental breaks.. Mood: energetic, rhythmic, aggressive, funky. It should sound like this: The sound is characterized by the 'break'—a section of a song where the melody drops out, leaving only the drums and bass to drive the rhythm. It is repetitive, percussive, and designed to keep the dancer in a continuous groove. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
 
-Tracks: theme (cold open and closing, 30 s); underscore (narration bed, low dynamics, 180 s); lesson_slow (chapters: step practice, 240 s, 62 bpm); lesson_full (chapters: dance it to the music, 240 s, 90 bpm)
+Tracks: theme (cold open and closing, 30 s); underscore (narration bed, low dynamics, 180 s); lesson_slow (chapters: step practice, 240 s); lesson_full (chapters: dance it to the music, 240 s)
 
 Listen before composing (never copy): Get on the Good Foot — James Brown; Dancing Machine — The Jackson 5; (Hey You) The Rock Steady Crew — The Rock Steady Crew (1983)
 

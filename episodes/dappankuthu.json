@@ -2,7 +2,7 @@
  "slug": "dappankuthu",
  "name": "Dappankuthu",
  "pack_version": "e2",
- "built_at": "2026-12-26T03:48:17Z",
+ "built_at": "2026-12-26T07:57:19Z",
  "researched_at": "2026-11-17T20:04:22Z",
  "qc_score": 9.85,
  "status": "draft",
@@ -124,7 +124,7 @@
      "The primary instrument is the parai, a drum played with a wooden stick.",
      "Other essential instruments include the urumee drum and occasionally a customized Nadaswaram trumpet.",
      "Listen for the Parai (frame drum), Urumee (double-headed drum), Nadaswaram (trumpet), TamaTe (tambourine).",
-     "The pulse is 6/8 at about 140 beats a minute.",
+     "The pulse is 6/8.",
      "A thunderous, driving percussion-heavy sound dominated by the sharp crack of the parai drum played with sticks. It features complex 6/8 rhythms that create a relentless, high-energy pulse, often punctuated by sharp trumpet blasts and vocal shouts."
     ],
     "on_screen": [
@@ -132,7 +132,10 @@
      "Listen later: Boyz — M.I.A.; SIRENS — Travis Scott; Kala — M.I.A. (2007)",
      "Waveform or rhythm-pattern graphic: Layered percussion with a heavy emphasis on the downbeat of the 6/8 cycle."
     ],
-    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original"
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "tempo"
+    ]
    },
    {
     "code": "costume",
@@ -218,16 +221,16 @@
   {
    "chapter": 1,
    "title": "First steps",
-   "goal": "Internalize the 6/8 rhythm",
-   "level": "The Pulse",
+   "goal": "the first steps of Dappankuthu",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 1 — First steps. Today: Internalize the 6/8 rhythm.",
-      "Level: The Pulse. Difficulty of the dance overall: beginner."
+      "Chapter 1 — First steps. Today: the first steps of Dappankuthu.",
+      "Level: beginner. Difficulty of the dance overall: beginner."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -259,9 +262,12 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 98 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
@@ -270,8 +276,7 @@
      "narration": [
       "Step 1: Hitch the lungi above the knees and secure it.",
       "Step 2: Adopt a wide, low-center-of-gravity stance.",
-      "Footwork from the sources: Informal and improvisational; focuses on rhythmic weight shifts and rapid stepping.",
-      "Drill: Clapping the 6/8 beat with the parai recording"
+      "Footwork from the sources: Informal and improvisational; focuses on rhythmic weight shifts and rapid stepping."
      ],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
@@ -287,8 +292,7 @@
      "duration_s": 150,
      "narration": [
       "Step 3: Execute rhythmic footwork following the 6/8 parai beat.",
-      "Step 4: Incorporate the tongue-fold facial expression at regular intervals.",
-      "Drill: Marching in place to the downbeat"
+      "Step 4: Incorporate the tongue-fold facial expression at regular intervals."
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo"
@@ -304,8 +308,7 @@
      "narration": [
       "Step A, then Step B, without stopping. Slow first.",
       "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: Basic side-to-side weight shifts"
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
      ],
      "on_screen": [
       "Split screen: front view / back view",
@@ -323,14 +326,10 @@
       "Teachers of this dance warn against: not keeping feet wide open"
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Perform the rhythmic arm movements and hand claps while seated, focusing on the 6/8 pulse. · For children: A 'follow the leader' game where children mimic the improvisational steps and facial expressions."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Perform the rhythmic arm movements and hand claps while seated, focusing on the 6/8 pulse.",
-      "For children: A 'follow the leader' game where children mimic the improvisational steps and facial expressions."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -343,7 +342,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 140 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -352,7 +351,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Internalize the 6/8 rhythm.",
+      "You can now: the first steps of Dappankuthu.",
       "While often seen as a secular street dance or cinematic performance, it has sacred applications in the Male Mahadeshwara hills, where it is performed as an offering to the deity.",
       "Next: Chapter 2."
      ],
@@ -367,16 +366,16 @@
   {
    "chapter": 2,
    "title": "Building the dance",
-   "goal": "Master the grounded posture",
-   "level": "The Lungi Stance",
+   "goal": "the building the dance of Dappankuthu",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 2 — Building the dance. Today: Master the grounded posture.",
-      "Level: The Lungi Stance. Difficulty of the dance overall: beginner."
+      "Chapter 2 — Building the dance. Today: the building the dance of Dappankuthu.",
+      "Level: intermediate. Difficulty of the dance overall: beginner."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -408,17 +407,19 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 98 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
      "narration": [
-      "Step 1: Coordinate arm movements with the rhythmic whistling of the crowd.",
-      "Drill: Practicing the low-knee bend stance"
+      "Step 1: Coordinate arm movements with the rhythmic whistling of the crowd."
      ],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
@@ -434,8 +435,7 @@
      "duration_s": 150,
      "narration": [
       "Tongue Fold: Folding the tongue over the front teeth and displaying it rhythmically.",
-      "Lungi Hitch: Lifting the lungi and tucking it at the waist to expose the knees for movement.",
-      "Drill: Simulating the lungi hitch for leg freedom"
+      "Lungi Hitch: Lifting the lungi and tucking it at the waist to expose the knees for movement."
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo",
@@ -452,8 +452,7 @@
      "narration": [
       "Step A, then Step B, without stopping. Slow first.",
       "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: Rhythmic stepping while maintaining a low center"
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
      ],
      "on_screen": [
       "Split screen: front view / back view",
@@ -471,14 +470,10 @@
       "Teachers of this dance warn against: not keeping feet wide open"
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Perform the rhythmic arm movements and hand claps while seated, focusing on the 6/8 pulse. · For children: A 'follow the leader' game where children mimic the improvisational steps and facial expressions."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Perform the rhythmic arm movements and hand claps while seated, focusing on the 6/8 pulse.",
-      "For children: A 'follow the leader' game where children mimic the improvisational steps and facial expressions."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -491,7 +486,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 140 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -500,7 +495,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Master the grounded posture.",
+      "You can now: the building the dance of Dappankuthu.",
       "Composer Ilaiyaraaja is a central figure for popularizing the genre in the 1970s.",
       "Next: Chapter 3."
      ],
@@ -515,16 +510,16 @@
   {
    "chapter": 3,
    "title": "Dancing it fully",
-   "goal": "Add character and flair",
-   "level": "The Expression",
+   "goal": "the dancing it fully of Dappankuthu",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 3 — Dancing it fully. Today: Add character and flair.",
-      "Level: The Expression. Difficulty of the dance overall: beginner."
+      "Chapter 3 — Dancing it fully. Today: the dancing it fully of Dappankuthu.",
+      "Level: advanced. Difficulty of the dance overall: beginner."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -556,9 +551,12 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 98 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
@@ -566,8 +564,7 @@
      "duration_s": 150,
      "narration": [
       "Step 1: Incorporate the tongue-fold facial expression at regular intervals.",
-      "Step 2: Coordinate arm movements with the rhythmic whistling of the crowd.",
-      "Drill: Practicing the tongue-fold facial expression"
+      "Step 2: Coordinate arm movements with the rhythmic whistling of the crowd."
      ],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
@@ -583,8 +580,7 @@
      "duration_s": 150,
      "narration": [
       "Tongue Fold: Folding the tongue over the front teeth and displaying it rhythmically.",
-      "Lungi Hitch: Lifting the lungi and tucking it at the waist to expose the knees for movement.",
-      "Drill: Coordinating arm swings with footwork"
+      "Lungi Hitch: Lifting the lungi and tucking it at the waist to expose the knees for movement."
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo",
@@ -601,8 +597,7 @@
      "narration": [
       "Step A, then Step B, without stopping. Slow first.",
       "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: Improvising a 30-second sequence to a fast track"
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
      ],
      "on_screen": [
       "Split screen: front view / back view",
@@ -620,14 +615,10 @@
       "Teachers of this dance warn against: not keeping feet wide open"
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Perform the rhythmic arm movements and hand claps while seated, focusing on the 6/8 pulse. · For children: A 'follow the leader' game where children mimic the improvisational steps and facial expressions."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Perform the rhythmic arm movements and hand claps while seated, focusing on the 6/8 pulse.",
-      "For children: A 'follow the leader' game where children mimic the improvisational steps and facial expressions."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -640,7 +631,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 140 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -649,7 +640,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Add character and flair.",
+      "You can now: the dancing it fully of Dappankuthu.",
       "Dappankuthu is a subclass of Indian folk dance.",
       "You know the dance. Go and dance it with people."
      ],
@@ -666,7 +657,7 @@
   "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
   "rights_status": "not_assessed",
   "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
-  "tempo_bpm": 140,
+  "tempo_bpm": null,
   "meter": "6/8",
   "rhythm_pattern": "Layered percussion with a heavy emphasis on the downbeat of the 6/8 cycle.",
   "instruments": [
@@ -692,7 +683,7 @@
    "Kala — M.I.A. (2007)",
    "UTOPIA — Travis Scott (2023)"
   ],
-  "prompt": "Original instrumental composition in the musical world of Dappankuthu (India). Meter 6/8. Tempo about 140 bpm. Rhythm pattern: Layered percussion with a heavy emphasis on the downbeat of the 6/8 cycle.. Instruments: Parai (frame drum), Urumee (double-headed drum), Nadaswaram (trumpet), TamaTe (tambourine), Daf (frame drum). Vocal style: Gaana style, often energetic and rhythmic rather than melodic.. Form: Cyclical percussive loops with layered instrumental entries.. Mood: energetic, raw, percussive, celebratory, urban. It should sound like this: A thunderous, driving percussion-heavy sound dominated by the sharp crack of the parai drum played with sticks. It features complex 6/8 rhythms that create a relentless, high-energy pulse, often punctuated by sharp trumpet blasts and vocal shouts. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "prompt": "Original instrumental composition in the musical world of Dappankuthu (India). Meter 6/8. Rhythm pattern: Layered percussion with a heavy emphasis on the downbeat of the 6/8 cycle.. Instruments: Parai (frame drum), Urumee (double-headed drum), Nadaswaram (trumpet), TamaTe (tambourine), Daf (frame drum). Vocal style: Gaana style, often energetic and rhythmic rather than melodic.. Form: Cyclical percussive loops with layered instrumental entries.. Mood: energetic, raw, percussive, celebratory, urban. It should sound like this: A thunderous, driving percussion-heavy sound dominated by the sharp crack of the parai drum played with sticks. It features complex 6/8 rhythms that create a relentless, high-energy pulse, often punctuated by sharp trumpet blasts and vocal shouts. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
   "tracks": [
    {
     "id": "theme",
@@ -708,13 +699,13 @@
     "id": "lesson_slow",
     "use": "chapters: step practice",
     "length_s": 240,
-    "tempo_bpm": 98
+    "tempo_bpm": null
    },
    {
     "id": "lesson_full",
     "use": "chapters: dance it to the music",
     "length_s": 240,
-    "tempo_bpm": 140
+    "tempo_bpm": null
    }
   ],
   "rules": [
@@ -854,6 +845,7 @@
   ]
  },
  "gaps": [
+  "tempo (bpm)",
   "licensed images (3 needed)",
   "licensed reference footage"
  ],
@@ -864,6 +856,6 @@
  "claims_verified": 7,
  "claims": 7,
  "polished": false,
- "input_fingerprint": "b00419b2fe530a10beb9b75237cccfa11e45e9dcbb282c63256fdb960c8e8510",
+ "input_fingerprint": "2b4ab408d54d3e46366e96e92e0fa8b7dc2996547f2a1814a91b6f03cbd8377f",
  "hero_checked": "pass"
 }

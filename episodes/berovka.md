@@ -86,11 +86,11 @@ NARRATION: Sources: 2 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master posture and line cohesion in a half-circle. · 13 min
+## Chapter 1 · First steps — the first steps of Berovka · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master posture and line cohesion in a half-circle..
-NARRATION: Level: Foundations. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Berovka.
+NARRATION: Level: beginner. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -113,7 +113,6 @@ NEEDS: tempo
 NARRATION: Step 1: Form an open half-circle while holding hands with neighboring dancers.
 NARRATION: Step 2: Rise onto the half-feet (balls of the feet) to establish a lifted posture.
 NARRATION: Footwork from the sources: Fast steps danced on the half-feet combined with frequent vertical jumps.
-NARRATION: Drill: Join hands in an open half-circle and practice steady walking on the balls of the feet.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -122,7 +121,6 @@ COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Execute rapid travel steps along the curve of the half-circle in 2/4 time.
 NARRATION: Step 4: Incorporate light, springing vertical jumps off the half-feet while maintaining line connection.
-NARRATION: Drill: Hold the half-foot stance while clapping to a 2/4 rhythm.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
@@ -131,7 +129,6 @@ COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Perform slow sideward travel steps keeping hands level.
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -139,9 +136,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Dropping flat onto the heels or breaking hand contact in the curve.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform heel-to-toe and ball-of-foot taps seated in a chair along with light seated knee-lifts to a steady 2/4 beat while holding adjacent hands or keeping arms outstretched. · For children: Form a curving train holding hands, challenging dancers to stay up on their tiptoes like birds and jump together every time the bagpipe trills.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform heel-to-toe and ball-of-foot taps seated in a chair along with light seated knee-lifts to a steady 2/4 beat while holding adjacent hands or keeping arms outstretched. · For children: Form a curving train holding hands, challenging dancers to stay up on their tiptoes like birds and jump together every time the bagpipe trills. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).
@@ -151,17 +146,17 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master posture and line cohesion in a half-circle..
+NARRATION: You can now: the first steps of Berovka.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Introduce the fast tempo and vertical springs. · 13 min
+## Chapter 2 · Building the dance — the building the dance of Berovka · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Introduce the fast tempo and vertical springs..
-NARRATION: Level: Rhythm and Elevation. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Berovka.
+NARRATION: Level: intermediate. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -183,7 +178,6 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Form an open half-circle while holding hands with neighboring dancers.
 NARRATION: Step 2: Rise onto the half-feet (balls of the feet) to establish a lifted posture.
-NARRATION: Drill: Practice small ankle bounces in place on counts 1 and 2 of 2/4 meter.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -193,7 +187,6 @@ COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
 NARRATION: Step 3: Execute rapid travel steps along the curve of the half-circle in 2/4 time.
 NARRATION: Step 4: Incorporate light, springing vertical jumps off the half-feet while maintaining line connection.
 NARRATION: Half-foot spring: Rapid step on the balls of the feet followed immediately by a light jump.
-NARRATION: Drill: Coordinate step-spring sequences moving laterally along the circle.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -203,7 +196,6 @@ COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Increase tempo up to brisk performance speed.
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -211,9 +203,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Dropping flat onto the heels or breaking hand contact in the curve.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform heel-to-toe and ball-of-foot taps seated in a chair along with light seated knee-lifts to a steady 2/4 beat while holding adjacent hands or keeping arms outstretched. · For children: Form a curving train holding hands, challenging dancers to stay up on their tiptoes like birds and jump together every time the bagpipe trills.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform heel-to-toe and ball-of-foot taps seated in a chair along with light seated knee-lifts to a steady 2/4 beat while holding adjacent hands or keeping arms outstretched. · For children: Form a curving train holding hands, challenging dancers to stay up on their tiptoes like birds and jump together every time the bagpipe trills. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).
@@ -223,18 +213,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Introduce the fast tempo and vertical springs..
+NARRATION: You can now: the building the dance of Berovka.
 NARRATION: Mihailo Dimovski documented the dance in his 1977 publication.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Perform the complete sequence with continuous jumps. · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Berovka · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Perform the complete sequence with continuous jumps..
-NARRATION: Level: Full Dance Execution. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Berovka.
+NARRATION: Level: advanced. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -256,7 +246,6 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Execute rapid travel steps along the curve of the half-circle in 2/4 time.
 NARRATION: Step 2: Incorporate light, springing vertical jumps off the half-feet while maintaining line connection.
-NARRATION: Drill: Execute full-speed steps on the half-feet over repeated 2/4 bars.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -264,7 +253,6 @@ COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Half-foot spring: Rapid step on the balls of the feet followed immediately by a light jump.
-NARRATION: Drill: Integrate full jumps without dropping line tension.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -274,7 +262,6 @@ COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Run the complete continuous oro to bagpipe accompaniment.
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -282,9 +269,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Dropping flat onto the heels or breaking hand contact in the curve.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform heel-to-toe and ball-of-foot taps seated in a chair along with light seated knee-lifts to a steady 2/4 beat while holding adjacent hands or keeping arms outstretched. · For children: Form a curving train holding hands, challenging dancers to stay up on their tiptoes like birds and jump together every time the bagpipe trills.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform heel-to-toe and ball-of-foot taps seated in a chair along with light seated knee-lifts to a steady 2/4 beat while holding adjacent hands or keeping arms outstretched. · For children: Form a curving train holding hands, challenging dancers to stay up on their tiptoes like birds and jump together every time the bagpipe trills. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).
@@ -294,7 +279,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Perform the complete sequence with continuous jumps..
+NARRATION: You can now: the dancing it fully of Berovka.
 NARRATION: Berovka is classified within the wider tradition of Macedonian folk dances (oro), specifically rooted in the regional folklore of Berovo in Maleševo.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

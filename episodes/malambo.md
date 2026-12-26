@@ -92,11 +92,11 @@ NARRATION: Sources: 4 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the basic zapateado rhythm. · 13 min
+## Chapter 1 · First steps — the first steps of Malambo · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the basic zapateado rhythm..
-NARRATION: Level: Beginner. Difficulty of the dance overall: advanced.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Malambo.
+NARRATION: Level: beginner. Difficulty of the dance overall: advanced.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -119,7 +119,6 @@ NEEDS: tempo
 NARRATION: Step 1: Zapateado: Stomping the floor with the feet.
 NARRATION: Step 2: Cepillado: Brushing or scrubbing the floor with the foot.
 NARRATION: Footwork from the sources: Zapateados (stomping) and cepillados (brushing/scrubbing).
-NARRATION: Drill: Practice simple rhythmic stomping to a 6/8 beat.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -128,7 +127,6 @@ COUNTS: 1-2-3-1-2 · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Repique: A rapid, sharp sound made by the feet to transition between sequences.
 NARRATION: Step 4: Ida y vuelta: Executing a sequence with one foot, then repeating it with the other.
-NARRATION: Drill: Learn the difference between a stomp and a brush.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-2-3-1-2 · repetitions: 3
@@ -144,9 +142,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid losing balance or posture; in historical contexts, avoid tripping or knocking over objects like knives or candles.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Focus on rhythmic foot tapping while seated to maintain the 6/8 beat. · For children: A rhythm-matching game where children mirror the instructor's simple foot patterns.
 MUSIC: silence
-OPTIONS: Seated or supported option: Focus on rhythmic foot tapping while seated to maintain the 6/8 beat. · For children: A rhythm-matching game where children mirror the instructor's simple foot patterns. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-1-2.
@@ -156,18 +152,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the basic zapateado rhythm..
+NARRATION: You can now: the first steps of Malambo.
 NARRATION: Malambo is a competitive art form centered on technical skill, strength, and endurance.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Execute a basic mudanza. · 13 min
+## Chapter 2 · Building the dance — the building the dance of Malambo · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Execute a basic mudanza..
-NARRATION: Level: Intermediate. Difficulty of the dance overall: advanced.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Malambo.
+NARRATION: Level: intermediate. Difficulty of the dance overall: advanced.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -189,7 +185,6 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Zapateado: Stomping the floor with the feet.
 NARRATION: Step 2: Cepillado: Brushing or scrubbing the floor with the foot.
-NARRATION: Drill: Combine stomps and brushes into a 4-count sequence.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -200,7 +195,6 @@ NARRATION: Step 3: Repique: A rapid, sharp sound made by the feet to transition 
 NARRATION: Step 4: Ida y vuelta: Executing a sequence with one foot, then repeating it with the other.
 NARRATION: Mudanza: A unique combination of basic foot movements.
 NARRATION: Repique: A rapid foot sound signaling the end of a sequence.
-NARRATION: Drill: Practice the ida y vuelta transition.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -217,9 +211,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid losing balance or posture; in historical contexts, avoid tripping or knocking over objects like knives or candles.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Focus on rhythmic foot tapping while seated to maintain the 6/8 beat. · For children: A rhythm-matching game where children mirror the instructor's simple foot patterns.
 MUSIC: silence
-OPTIONS: Seated or supported option: Focus on rhythmic foot tapping while seated to maintain the 6/8 beat. · For children: A rhythm-matching game where children mirror the instructor's simple foot patterns. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-1-2.
@@ -229,18 +221,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Execute a basic mudanza..
+NARRATION: You can now: the building the dance of Malambo.
 NARRATION: Ivana Carrazco and Jose Luis Baez (founders of the National Women's Malambo Championship), Ventura Lynch (first to publish musical versions), and troupes like Malevo and Legión.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Perform a full sequence with a repique. · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Malambo · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Perform a full sequence with a repique..
-NARRATION: Level: Advanced. Difficulty of the dance overall: advanced.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Malambo.
+NARRATION: Level: advanced. Difficulty of the dance overall: advanced.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -262,7 +254,6 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Repique: A rapid, sharp sound made by the feet to transition between sequences.
 NARRATION: Step 2: Ida y vuelta: Executing a sequence with one foot, then repeating it with the other.
-NARRATION: Drill: Integrate the repique transition.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -271,7 +262,6 @@ COUNTS: 1-2-3-1-2 · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Mudanza: A unique combination of basic foot movements.
 NARRATION: Repique: A rapid foot sound signaling the end of a sequence.
-NARRATION: Drill: Maintain posture while increasing tempo.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -288,9 +278,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid losing balance or posture; in historical contexts, avoid tripping or knocking over objects like knives or candles.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Focus on rhythmic foot tapping while seated to maintain the 6/8 beat. · For children: A rhythm-matching game where children mirror the instructor's simple foot patterns.
 MUSIC: silence
-OPTIONS: Seated or supported option: Focus on rhythmic foot tapping while seated to maintain the 6/8 beat. · For children: A rhythm-matching game where children mirror the instructor's simple foot patterns. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-1-2.
@@ -300,7 +288,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Perform a full sequence with a repique..
+NARRATION: You can now: the dancing it fully of Malambo.
 NARRATION: An Argentine folk dance rooted in the rural gaucho traditions of the Pampas, with historical influence from the Banda Oriental region.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

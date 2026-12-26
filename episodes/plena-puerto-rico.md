@@ -2,7 +2,7 @@
 
 *Status: draft · built 2026-12-26 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): licensed images (3 needed); two or more connections
+**Gaps** (handed to the research queue): tempo (bpm); licensed images (3 needed); two or more connections
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)
@@ -47,12 +47,13 @@ MUSIC: diegetic (the video's own sound), underscore under narration
 NARRATION: Plena music relies on a distinct rhythmic foundation set in 2/4 meter.
 NARRATION: The primary instruments are a set of three handheld frame drums called panderetas or panderos, which lack metal jingles and feature stretched hides (traditionally goatskin) over round wooden frames.
 NARRATION: Listen for the Panderetas (seguidora, punteador, requinto), Güiro, Cuatro, Guitar.
-NARRATION: The pulse is 2/4 at about 100 beats a minute.
+NARRATION: The pulse is 2/4.
 NARRATION: A crisp, portable percussion texture defined by three jingle-less handheld frame drums (panderetas) playing layered low, medium, and high rhythms alongside a dry, scraping güiro pattern, punctuated by call-and-response vocal harmonies.
 ON SCREEN: Instrument names on screen as each is mentioned
 ON SCREEN: Listen later: El Bombón de Elena — Ismael Rivera and Rafael Cortijo; Para Todos Ustedes — Los Pleneros de la 21; Para todos ustedes — Los Pleneros de la 21 (2005)
 ON SCREEN: Waveform or rhythm-pattern graphic: Continuous 2/4 pulse marked by seguidora frame drum and güiro rasp, topped by syncopated requinto improvisations.
 MUSIC: the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original
+NEEDS: tempo
 
 ### 6. The costume and the setting (60 s) · `costume`
 NARRATION: Plena is performed in casual street clothes during spontaneous public gatherings as well as traditional folk garments during festive parades.
@@ -93,11 +94,11 @@ NARRATION: Sources: 6 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the 2/4 rhythmic pulse · 13 min
+## Chapter 1 · First steps — the first steps of Plena · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the 2/4 rhythmic pulse.
-NARRATION: Level: Basic. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Plena.
+NARRATION: Level: beginner. Difficulty of the dance overall: beginner.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -113,14 +114,14 @@ NARRATION: Count: 1-2, 1-2 (two beats a bar; practice pulse only). The meter is 
 NARRATION: Rhythm pattern: Continuous 2/4 pulse marked by seguidora frame drum and güiro rasp, topped by syncopated requinto improvisations..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 70 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Step right foot to side on count 1
 NARRATION: Step 2: Close left foot to right on count 2
 NARRATION: Footwork from the sources: Rhythmic side-to-side side steps matching the 2/4 pulse.
-NARRATION: Drill: Clap along to the güiro rasp pattern in 2/4 time
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -129,7 +130,6 @@ COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Step left foot to side on count 1
 NARRATION: Step 4: Close right foot to left on count 2
-NARRATION: Drill: Practice side-to-side weight transfer steps on counts 1 and 2
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
@@ -145,19 +145,17 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Do not attempt drumming-dancer solo dialogues like in Bomba; plena is a communal partner step.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform side-to-side step taps while seated in a chair, keeping time to 2/4 frame drum pulse. · For children: 'Musical Newspaper': Children form a circle, side-stepping to the 2/4 rhythm, and freeze to act out news headlines when the requinto drum solos.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform side-to-side step taps while seated in a chair, keeping time to 2/4 frame drum pulse. · For children: 'Musical Newspaper': Children form a circle, side-stepping to the 2/4 rhythm, and freeze to act out news headlines when the requinto drum solos. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 100 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the 2/4 rhythmic pulse.
+NARRATION: You can now: the first steps of Plena.
 NARRATION: Historically a vital channel for working-class empowerment and political parody, plena serves both as social commentary and public celebration.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
@@ -184,8 +182,9 @@ NARRATION: Count: 1-2, 1-2 (two beats a bar; practice pulse only). The meter is 
 NARRATION: Rhythm pattern: Continuous 2/4 pulse marked by seguidora frame drum and güiro rasp, topped by syncopated requinto improvisations..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 70 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Step right foot to side on count 1
@@ -215,15 +214,13 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Do not attempt drumming-dancer solo dialogues like in Bomba; plena is a communal partner step.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform side-to-side step taps while seated in a chair, keeping time to 2/4 frame drum pulse. · For children: 'Musical Newspaper': Children form a circle, side-stepping to the 2/4 rhythm, and freeze to act out news headlines when the requinto drum solos.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform side-to-side step taps while seated in a chair, keeping time to 2/4 frame drum pulse. · For children: 'Musical Newspaper': Children form a circle, side-stepping to the 2/4 rhythm, and freeze to act out news headlines when the requinto drum solos. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).
 NARRATION: Full tempo, the whole sequence, twice. Formation: Couples moving in place or drifting socially within a informal crowd circle.
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 100 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
@@ -254,8 +251,9 @@ NARRATION: Count: 1-2, 1-2 (two beats a bar; practice pulse only). The meter is 
 NARRATION: Rhythm pattern: Continuous 2/4 pulse marked by seguidora frame drum and güiro rasp, topped by syncopated requinto improvisations..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 70 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Step left foot to side on count 1
@@ -283,15 +281,13 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Do not attempt drumming-dancer solo dialogues like in Bomba; plena is a communal partner step.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform side-to-side step taps while seated in a chair, keeping time to 2/4 frame drum pulse. · For children: 'Musical Newspaper': Children form a circle, side-stepping to the 2/4 rhythm, and freeze to act out news headlines when the requinto drum solos.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform side-to-side step taps while seated in a chair, keeping time to 2/4 frame drum pulse. · For children: 'Musical Newspaper': Children form a circle, side-stepping to the 2/4 rhythm, and freeze to act out news headlines when the requinto drum solos. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).
 NARRATION: Full tempo, the whole sequence, twice. Formation: Couples moving in place or drifting socially within a informal crowd circle.
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 100 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
@@ -304,9 +300,9 @@ MUSIC: theme (10 s)
 
 ## Music brief (original, copyright-free)
 
-Original instrumental composition in the musical world of Plena (Puerto Rico). Meter 2/4. Tempo about 100 bpm. Rhythm pattern: Continuous 2/4 pulse marked by seguidora frame drum and güiro rasp, topped by syncopated requinto improvisations.. Instruments: Panderetas (seguidora, punteador, requinto), Güiro, Cuatro, Guitar, Accordion, Maracas. Vocal style: Antiphonal call-and-response lead soloist with chorus in octosyllabic verse.. Form: Verse-chorus call and response (soloist leads, chorus responds).. Mood: festive, satirical, rhythmic, communal. It should sound like this: A crisp, portable percussion texture defined by three jingle-less handheld frame drums (panderetas) playing layered low, medium, and high rhythms alongside a dry, scraping güiro pattern, punctuated by call-and-response vocal harmonies. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
+Original instrumental composition in the musical world of Plena (Puerto Rico). Meter 2/4. Rhythm pattern: Continuous 2/4 pulse marked by seguidora frame drum and güiro rasp, topped by syncopated requinto improvisations.. Instruments: Panderetas (seguidora, punteador, requinto), Güiro, Cuatro, Guitar, Accordion, Maracas. Vocal style: Antiphonal call-and-response lead soloist with chorus in octosyllabic verse.. Form: Verse-chorus call and response (soloist leads, chorus responds).. Mood: festive, satirical, rhythmic, communal. It should sound like this: A crisp, portable percussion texture defined by three jingle-less handheld frame drums (panderetas) playing layered low, medium, and high rhythms alongside a dry, scraping güiro pattern, punctuated by call-and-response vocal harmonies. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
 
-Tracks: theme (cold open and closing, 30 s); underscore (narration bed, low dynamics, 180 s); lesson_slow (chapters: step practice, 240 s, 70 bpm); lesson_full (chapters: dance it to the music, 240 s, 100 bpm)
+Tracks: theme (cold open and closing, 30 s); underscore (narration bed, low dynamics, 180 s); lesson_slow (chapters: step practice, 240 s); lesson_full (chapters: dance it to the music, 240 s)
 
 Listen before composing (never copy): El Bombón de Elena — Ismael Rivera and Rafael Cortijo; Para Todos Ustedes — Los Pleneros de la 21; Para todos ustedes — Los Pleneros de la 21 (2005); DeBÍ TiRAR MáS FOToS — Bad Bunny (2025)
 

@@ -2,7 +2,7 @@
 
 *Status: draft · built 2026-12-26 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): a verified recording to listen to
+**Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)
@@ -47,12 +47,13 @@ MUSIC: diegetic (the video's own sound), underscore under narration
 NARRATION: The standard melody was composed by Jesús González Rubio in the 19th century.
 NARRATION: It is a medley of different 'sones' (sounds) and rhythms, including zapateado, waltz, and polka.
 NARRATION: Listen for the Violin, Guitar, Harp, Guitarrón.
-NARRATION: The pulse is Mixed (6/8, 3/4, 2/4) at about 120 beats a minute.
+NARRATION: The pulse is Mixed (6/8, 3/4, 2/4).
 NARRATION: A bright, energetic medley that shifts from driving 6/8 zapateado rhythms to lyrical waltzes and bouncy polkas, characterized by the sharp staccato of violins and the deep resonance of the guitarrón.
 ON SCREEN: Instrument names on screen as each is mentioned
 ON SCREEN: Listen later: Jarabe Tapatío — Mariachi Vargas de Tecalitlán
 ON SCREEN: Waveform or rhythm-pattern graphic: Alternating zapateado, waltz, and polka rhythms
 MUSIC: the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original
+NEEDS: tempo
 
 ### 6. The costume and the setting (60 s) · `costume`
 NARRATION: Women wear the 'china poblana' outfit, featuring a heavily embroidered skirt with patriotic motifs and a blouse.
@@ -92,11 +93,11 @@ NARRATION: Sources: 6 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Basic Zapateado · 13 min
+## Chapter 1 · First steps — the first steps of Jarabe Tapatio · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Basic Zapateado.
-NARRATION: Level: 1. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Jarabe Tapatio.
+NARRATION: Level: beginner. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -112,14 +113,14 @@ NARRATION: Count: 1-2-3-4-5-6-7-8. The meter is Mixed (6/8, 3/4, 2/4).
 NARRATION: Rhythm pattern: Alternating zapateado, waltz, and polka rhythms.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 84 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Zapateado: Rhythmic heel and toe striking against the floor
 NARRATION: Step 2: The Invitation: The man approaches the woman with flirtatious steps
 NARRATION: Footwork from the sources: Intricate zapateado (heel-toe striking); dancers hammer the rhythm onto the floor.
-NARRATION: Drill: Single heel strikes in 6/8 time
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 8
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -128,7 +129,6 @@ COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: The Rejection: The woman turns away while maintaining rhythmic footwork
 NARRATION: Step 4: The Hat Toss: The man places his sombrero on the floor
-NARRATION: Drill: Alternating toe-heel patterns
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
@@ -137,7 +137,6 @@ COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Maintaining an upright posture while moving feet
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -147,30 +146,28 @@ NARRATION: Avoid slouching; do not step on the hat itself; ensure zapateado is c
 NARRATION: Teachers of this dance warn against: incorrect foot placement
 NARRATION: Teachers of this dance warn against: timing issues
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform zapateado rhythms with feet while seated; use hand fans or small cloths to mimic skirt movements. · For children: A 'don't touch the hat' game where children dance around sombreros without tripping.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform zapateado rhythms with feet while seated; use hand fans or small cloths to mimic skirt movements. · For children: A 'don't touch the hat' game where children dance around sombreros without tripping. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4-5-6-7-8.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 120 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Basic Zapateado.
+NARRATION: You can now: the first steps of Jarabe Tapatio.
 NARRATION: Originally a courtship ritual, it now serves as a symbol of Mexican national unity.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — The Courtship Path · 13 min
+## Chapter 2 · Building the dance — the building the dance of Jarabe Tapatio · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: The Courtship Path.
-NARRATION: Level: 2. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Jarabe Tapatio.
+NARRATION: Level: intermediate. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -186,13 +183,13 @@ NARRATION: Count: 1-2-3-4-5-6-7-8. The meter is Mixed (6/8, 3/4, 2/4).
 NARRATION: Rhythm pattern: Alternating zapateado, waltz, and polka rhythms.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 84 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: The Brim Walk: Dancers step carefully around the edge of the hat
 NARRATION: Step 2: The Leg Over: The man swings his leg over the woman as she bends to the hat
-NARRATION: Drill: Skirt manipulation for women
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 8
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -202,7 +199,6 @@ COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 NARRATION: Step 3: The Diana: A triumphant march to conclude the dance
 NARRATION: The Hat Dance: Stepping flirtatiously around the brim of a sombrero placed on the floor.
 NARRATION: The Leg Swing: The man passes his leg over the woman's head as she stoops to pick up the hat.
-NARRATION: Drill: Hands-behind-back posture for men
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -212,7 +208,6 @@ COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Circular displacement around a central marker
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -222,30 +217,28 @@ NARRATION: Avoid slouching; do not step on the hat itself; ensure zapateado is c
 NARRATION: Teachers of this dance warn against: incorrect foot placement
 NARRATION: Teachers of this dance warn against: timing issues
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform zapateado rhythms with feet while seated; use hand fans or small cloths to mimic skirt movements. · For children: A 'don't touch the hat' game where children dance around sombreros without tripping.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform zapateado rhythms with feet while seated; use hand fans or small cloths to mimic skirt movements. · For children: A 'don't touch the hat' game where children dance around sombreros without tripping. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4-5-6-7-8.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Circular displacements around a central point (the hat) and linear advances/retreats.
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 120 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: The Courtship Path.
+NARRATION: You can now: the building the dance of Jarabe Tapatio.
 NARRATION: Jesús González Rubio composed the standard melody; Felipa Lopez choreographed the modern standard version in the 1920s; Anna Pavlova popularized it internationally by performing it en pointe in 1919.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — The Sombrero Sequence · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Jarabe Tapatio · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: The Sombrero Sequence.
-NARRATION: Level: 3. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Jarabe Tapatio.
+NARRATION: Level: advanced. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -261,13 +254,13 @@ NARRATION: Count: 1-2-3-4-5-6-7-8. The meter is Mixed (6/8, 3/4, 2/4).
 NARRATION: Rhythm pattern: Alternating zapateado, waltz, and polka rhythms.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 84 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: The Leg Over: The man swings his leg over the woman as she bends to the hat
 NARRATION: Step 2: The Diana: A triumphant march to conclude the dance
-NARRATION: Drill: Stepping around the brim without touching the hat
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 8
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -276,7 +269,6 @@ COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: The Hat Dance: Stepping flirtatiously around the brim of a sombrero placed on the floor.
 NARRATION: The Leg Swing: The man passes his leg over the woman's head as she stoops to pick up the hat.
-NARRATION: Drill: The stoop and leg-over coordination
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -286,7 +278,6 @@ COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: The final 'Diana' march and hat-kiss pose
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -296,19 +287,17 @@ NARRATION: Avoid slouching; do not step on the hat itself; ensure zapateado is c
 NARRATION: Teachers of this dance warn against: incorrect foot placement
 NARRATION: Teachers of this dance warn against: timing issues
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform zapateado rhythms with feet while seated; use hand fans or small cloths to mimic skirt movements. · For children: A 'don't touch the hat' game where children dance around sombreros without tripping.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform zapateado rhythms with feet while seated; use hand fans or small cloths to mimic skirt movements. · For children: A 'don't touch the hat' game where children dance around sombreros without tripping. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4-5-6-7-8.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Circular displacements around a central point (the hat) and linear advances/retreats.
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 120 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: The Sombrero Sequence.
+NARRATION: You can now: the dancing it fully of Jarabe Tapatio.
 NARRATION: Descended from Spanish colonial dances like the zambra and jarabe gitano; influenced by the jota aragonesa; it has influenced modern Mexican folkloric ballet and remains a core part of the 'charro' culture.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts
@@ -317,9 +306,9 @@ MUSIC: theme (10 s)
 
 ## Music brief (original, copyright-free)
 
-Original instrumental composition in the musical world of Jarabe Tapatio (Mexico). Meter Mixed (6/8, 3/4, 2/4). Tempo about 120 bpm. Rhythm pattern: Alternating zapateado, waltz, and polka rhythms. Instruments: Violin, Guitar, Harp, Guitarrón, Trumpet. Vocal style: Often instrumental, but can include traditional coplas. Form: Medley of various sones and aires. Mood: festive, patriotic, flirtatious, triumphant. It should sound like this: A bright, energetic medley that shifts from driving 6/8 zapateado rhythms to lyrical waltzes and bouncy polkas, characterized by the sharp staccato of violins and the deep resonance of the guitarrón. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
+Original instrumental composition in the musical world of Jarabe Tapatio (Mexico). Meter Mixed (6/8, 3/4, 2/4). Rhythm pattern: Alternating zapateado, waltz, and polka rhythms. Instruments: Violin, Guitar, Harp, Guitarrón, Trumpet. Vocal style: Often instrumental, but can include traditional coplas. Form: Medley of various sones and aires. Mood: festive, patriotic, flirtatious, triumphant. It should sound like this: A bright, energetic medley that shifts from driving 6/8 zapateado rhythms to lyrical waltzes and bouncy polkas, characterized by the sharp staccato of violins and the deep resonance of the guitarrón. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
 
-Tracks: theme (cold open and closing, 30 s); underscore (narration bed, low dynamics, 180 s); lesson_slow (chapters: step practice, 240 s, 84 bpm); lesson_full (chapters: dance it to the music, 240 s, 120 bpm)
+Tracks: theme (cold open and closing, 30 s); underscore (narration bed, low dynamics, 180 s); lesson_slow (chapters: step practice, 240 s); lesson_full (chapters: dance it to the music, 240 s)
 
 Listen before composing (never copy): Jarabe Tapatío — Mariachi Vargas de Tecalitlán
 

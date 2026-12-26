@@ -136,7 +136,7 @@
    "level_notes": "The music is described as 'complicated' and requires high concentration to follow the irregular puncta lengths."
   },
   "music_profile": {
-   "tempo_bpm": "120",
+   "tempo_bpm": "not described in sources",
    "meter": "3/4 or 6/8",
    "rhythm_pattern": "Succession of repeated notes with varying puncta lengths",
    "instruments": [
@@ -216,33 +216,14 @@
     "A reconstruction of the 'stamping' motion in a medieval hall, contrasting it with the stationary 'stantipes' theory.",
     "The episode concludes with a performance of 'Tre Fontane', showing the transition from dance to virtuosic concert music."
    ],
-   "lesson_ladder": [
-    {
-     "level": "Beginner",
-     "goal": "Master the Punctum Rhythm",
-     "drills": [
-      "Step in a steady triple meter (1-2-3)",
-      "Identify the 'open' vs 'closed' musical endings by ear",
-      "Practice a simple stamp on the first beat of every bar"
-     ]
-    },
-    {
-     "level": "Intermediate",
-     "goal": "The Stantipes Balance",
-     "drills": [
-      "Practice moving one foot while keeping the other stationary",
-      "Execute a small leap on the 'ouvert' ending to signal a repeat",
-      "Coordinate steps with the irregular phrase lengths of a 13th-century punctum"
-     ]
-    }
-   ],
+   "lesson_ladder": [],
    "visual_motifs": [
     "Illuminated manuscripts (Douce 308, Chansonnier du Roi)",
     "The vielle (bowed string instrument)",
     "Stone floors of a medieval great hall",
     "The contrast between 'open' and 'closed' musical notation"
    ],
-   "instructor_persona": "A medieval musicologist-dancer who treats the dance as a rhythmic puzzle to be solved.",
+   "instructor_persona": "",
    "music_cue": "Kalenda Maya performed on vielle and hand drums."
   },
   "connections": [
@@ -259,26 +240,7 @@
   ],
   "tradition_status": "revived",
   "adaptations": {
-   "seniors": {
-    "seated_version": "Focus on rhythmic hand-clapping or foot-tapping to the triple meter while seated.",
-    "standing_version": "Gentle weight shifts between feet instead of vigorous stamping or leaps.",
-    "tempo_and_range": "Reduce tempo by 20% to allow for balance during the irregular puncta.",
-    "counts": "Simple 1-2-3 counts.",
-    "avoid": [
-     "Leaps",
-     "Vigorous stamping",
-     "Rapid pivots"
-    ]
-   },
-   "children": {
-    "game_version": "A 'Musical Statues' variant where children must freeze on the 'clos' ending and hop on the 'ouvert' ending.",
-    "duration_minutes": "15",
-    "counts": "1-2-3, 1-2-3",
-    "avoid": [
-     "Complex polyphonic listening",
-     "Extended stationary periods"
-    ]
-   },
+   "withheld": "not written: nothing in the sources teaches it",
    "derived": true
   },
   "confidence": 0.9,
@@ -392,5 +354,10 @@
  "unesco_ref": null,
  "unesco_related": null,
  "coords": null,
- "llm_calls": 65
+ "llm_calls": 65,
+ "tempo_check": {
+  "on": "2026-12-26",
+  "stands_in_the_sources": false,
+  "was": "120"
+ }
 }

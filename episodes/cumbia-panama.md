@@ -94,11 +94,11 @@ NARRATION: Sources: 4 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master counter-clockwise trajectory and the el paseo two-step. · 13 min
+## Chapter 1 · First steps — the first steps of Cumbia (Panama) · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master counter-clockwise trajectory and the el paseo two-step..
-NARRATION: Level: Level 1: Spacing and Circle Walk. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Cumbia (Panama).
+NARRATION: Level: beginner. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -122,7 +122,6 @@ NEEDS: tempo
 NARRATION: Step 1: El paseo: stand side-by-side with partner in concentric circle and travel counter-clockwise with a rapid two-step
 NARRATION: Step 2: La seguidilla: turn to face partner while continuing the circular path using small, continuous sideways steps
 NARRATION: Footwork from the sources: Brisk two-step walks forward, low sideways gliding steps (seguidilla), energetic backward leaps, backward brush steps (escobillado), and stamped accents (zapateos)
-NARRATION: Drill: Walk the perimeter counter-clockwise maintaining even distance from partner.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -131,7 +130,6 @@ COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: El cambio: rotate individually and walk around partner in a do-si-do passing track before returning to side steps
 NARRATION: Step 4: Los zapateos: stamp feet sharply into the floor in time with shifting musical accents (cumbia atravesá variant)
-NARRATION: Drill: Execute the rapid two-step in tandem side by side.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
@@ -140,7 +138,6 @@ COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Coordinate forward progression with tambor binary pulse.
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -148,9 +145,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid moving clockwise or breaking circular alignment; do not dance in closed ballroom embrace.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform seguidilla foot taps laterally while seated in a chair, moving arms in gentle swaying arcs or holding an unlit candle prop. · For children: The Candle Carousel: Children form two rings and glide sideways; on a drum cue (el cambio), inside and outside rings switch places without touching.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform seguidilla foot taps laterally while seated in a chair, moving arms in gentle swaying arcs or holding an unlit candle prop. · For children: The Candle Carousel: Children form two rings and glide sideways; on a drum cue (el cambio), inside and outside rings switch places without touching. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).
@@ -160,18 +155,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master counter-clockwise trajectory and the el paseo two-step..
+NARRATION: You can now: the first steps of Cumbia (Panama).
 NARRATION: Cumbia is performed during regional patron saint fiestas, civic holidays, wakes of the cross ('El Velorio de la Cruz'), and domestic celebrations.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Seamlessly link seguidilla sideward glides and el cambio turns. · 13 min
+## Chapter 2 · Building the dance — the building the dance of Cumbia (Panama) · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Seamlessly link seguidilla sideward glides and el cambio turns..
-NARRATION: Level: Level 2: The Core Figures. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Cumbia (Panama).
+NARRATION: Level: intermediate. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -193,7 +188,6 @@ NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: El escobillado: execute a sequence of brisk brush-steps moving backward away from partner before closing back into circle
-NARRATION: Drill: Practice lateral seguidilla steps facing partner along the circle arc.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -202,7 +196,6 @@ COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: El paseo: Couples progress counter-clockwise side by side using brisk two-steps.
 NARRATION: La seguidilla: Dancers face their partners and travel sideways along the circle with short, skimming lateral steps.
-NARRATION: Drill: Execute individual turn and do-si-do walk during el cambio.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -212,7 +205,6 @@ COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Return smoothly into seguidilla without dropping tempo.
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -220,9 +212,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid moving clockwise or breaking circular alignment; do not dance in closed ballroom embrace.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform seguidilla foot taps laterally while seated in a chair, moving arms in gentle swaying arcs or holding an unlit candle prop. · For children: The Candle Carousel: Children form two rings and glide sideways; on a drum cue (el cambio), inside and outside rings switch places without touching.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform seguidilla foot taps laterally while seated in a chair, moving arms in gentle swaying arcs or holding an unlit candle prop. · For children: The Candle Carousel: Children form two rings and glide sideways; on a drum cue (el cambio), inside and outside rings switch places without touching. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).
@@ -232,18 +222,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Seamlessly link seguidilla sideward glides and el cambio turns..
+NARRATION: You can now: the building the dance of Cumbia (Panama).
 NARRATION: Matilde de Obarrio viuda de Mallet documented her grandmother Rita de Vallarino de Obarrio's early 19th-century accounts of enslaved dancers performing cumbia.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Incorporate zapateo percussive stamps and prop manipulation. · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Cumbia (Panama) · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Incorporate zapateo percussive stamps and prop manipulation..
-NARRATION: Level: Level 3: Flourishes and Regional Styling. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Cumbia (Panama).
+NARRATION: Level: advanced. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -266,7 +256,6 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Los zapateos: stamp feet sharply into the floor in time with shifting musical accents (cumbia atravesá variant)
 NARRATION: Step 2: El escobillado: execute a sequence of brisk brush-steps moving backward away from partner before closing back into circle
-NARRATION: Drill: Hold a mock candle steadily in the right hand while traveling sideways.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -276,7 +265,6 @@ COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
 NARRATION: El cambio: Partners turn individually and walk past one another in a circular do-si-do loop.
 NARRATION: Los zapateos: Rhythmic, percussive stamping of feet performed in the cumbia atravesá variant.
 NARRATION: El escobillado: Rapid backward brush steps separating partners following foot stamps.
-NARRATION: Drill: Perform rhythmic foot-stamping (zapateos) on music cues.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -286,7 +274,6 @@ COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Execute escobillado rapid backward brush steps to separate and re-engage partner.
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -294,9 +281,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid moving clockwise or breaking circular alignment; do not dance in closed ballroom embrace.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform seguidilla foot taps laterally while seated in a chair, moving arms in gentle swaying arcs or holding an unlit candle prop. · For children: The Candle Carousel: Children form two rings and glide sideways; on a drum cue (el cambio), inside and outside rings switch places without touching.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform seguidilla foot taps laterally while seated in a chair, moving arms in gentle swaying arcs or holding an unlit candle prop. · For children: The Candle Carousel: Children form two rings and glide sideways; on a drum cue (el cambio), inside and outside rings switch places without touching. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).
@@ -306,7 +291,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Incorporate zapateo percussive stamps and prop manipulation..
+NARRATION: You can now: the dancing it fully of Cumbia (Panama).
 NARRATION: Derived from colonial Afro-Panamanian slave dances and Congo community traditions, cumbia developed alongside regional tamborito and curacha styles.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

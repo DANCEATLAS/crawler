@@ -92,11 +92,11 @@ NARRATION: Sources: 4 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the basic Csárdás pulse · 13 min
+## Chapter 1 · First steps — the first steps of Hungarian dance · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the basic Csárdás pulse.
-NARRATION: Level: Beginner. Difficulty of the dance overall: advanced.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Hungarian dance.
+NARRATION: Level: beginner. Difficulty of the dance overall: advanced.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -119,7 +119,6 @@ NEEDS: tempo, meter
 NARRATION: Step 1: Csárdáslépés: A fundamental two-step motif used in the Csárdás.
 NARRATION: Step 2: Lippentős: A half-turn performed with a distinct bending of the knee.
 NARRATION: Footwork from the sources: Intricate and rhythmic; includes the two-step csárdáslépés and the knee-bending lippentős.
-NARRATION: Drill: The two-step csárdáslépés in place
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -128,7 +127,6 @@ COUNTS: 1-2 · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Pont: An eight-measure period of motifs used in the Legényes to match musical phrasing.
 NARRATION: Step 4: Partner Release: A playful movement in couple dances where the partner is momentarily let go.
-NARRATION: Drill: Side-to-side weight shifts with knee softening
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-2 · repetitions: 3
@@ -137,7 +135,6 @@ COUNTS: 1-2 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Basic partner hold and rotation
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -145,9 +142,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid strict, rigid choreography; the dance requires individual ingenuity and mood-driven improvisation.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the rhythmic hand-clapping and boot-slapping motifs while seated; focus on the unison singing of the Karikázó. · For children: The 'Söprűtánc' (broom dance) can be adapted as a rhythmic coordination game.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the rhythmic hand-clapping and boot-slapping motifs while seated; focus on the unison singing of the Karikázó. · For children: The 'Söprűtánc' (broom dance) can be adapted as a rhythmic coordination game. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2.
@@ -157,18 +152,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the basic Csárdás pulse.
+NARRATION: You can now: the first steps of Hungarian dance.
 NARRATION: Dance served as a ritual in cemeteries and at funerals (surviving in some forms until the 1940s).
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Incorporate turns and rhymes · 13 min
+## Chapter 2 · Building the dance — the building the dance of Hungarian dance · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Incorporate turns and rhymes.
-NARRATION: Level: Intermediate. Difficulty of the dance overall: advanced.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Hungarian dance.
+NARRATION: Level: intermediate. Difficulty of the dance overall: advanced.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -189,7 +184,6 @@ NEEDS: tempo, meter
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Closing Formulae: Specific rhythmic steps used to conclude a 'pont' in male solo dances.
-NARRATION: Drill: The lippentős knee-bend turn
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -198,7 +192,6 @@ COUNTS: 1-2 · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Csárdáslépés: The characteristic two-step motif of the national dance.
 NARRATION: Lippentős: A half-turn accompanied by a rhythmic bending of the knee.
-NARRATION: Drill: Shouting a two-line táncszó on the beat
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -208,7 +201,6 @@ COUNTS: 1-2 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Transitioning from slow to fast tempo
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -216,9 +208,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid strict, rigid choreography; the dance requires individual ingenuity and mood-driven improvisation.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the rhythmic hand-clapping and boot-slapping motifs while seated; focus on the unison singing of the Karikázó. · For children: The 'Söprűtánc' (broom dance) can be adapted as a rhythmic coordination game.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the rhythmic hand-clapping and boot-slapping motifs while seated; focus on the unison singing of the Karikázó. · For children: The 'Söprűtánc' (broom dance) can be adapted as a rhythmic coordination game. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2.
@@ -228,18 +218,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Incorporate turns and rhymes.
+NARRATION: You can now: the building the dance of Hungarian dance.
 NARRATION: György Martin is cited as a prominent folklore expert who categorized the dance strata.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Improvisational Legényes · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Hungarian dance · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Improvisational Legényes.
-NARRATION: Level: Advanced. Difficulty of the dance overall: advanced.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Hungarian dance.
+NARRATION: Level: advanced. Difficulty of the dance overall: advanced.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -261,7 +251,6 @@ NEEDS: tempo, meter
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Partner Release: A playful movement in couple dances where the partner is momentarily let go.
 NARRATION: Step 2: Closing Formulae: Specific rhythmic steps used to conclude a 'pont' in male solo dances.
-NARRATION: Drill: Executing a closing formula at the end of 8 measures
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -269,7 +258,6 @@ COUNTS: 1-2 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Pont: A structured sequence of motifs fitting an eight-measure musical phrase.
-NARRATION: Drill: Stringing together three distinct rhythmic motifs
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -279,7 +267,6 @@ COUNTS: 1-2 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Solo improvisation within the 'pont' structure
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -287,9 +274,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid strict, rigid choreography; the dance requires individual ingenuity and mood-driven improvisation.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the rhythmic hand-clapping and boot-slapping motifs while seated; focus on the unison singing of the Karikázó. · For children: The 'Söprűtánc' (broom dance) can be adapted as a rhythmic coordination game.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the rhythmic hand-clapping and boot-slapping motifs while seated; focus on the unison singing of the Karikázó. · For children: The 'Söprűtánc' (broom dance) can be adapted as a rhythmic coordination game. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2.
@@ -299,7 +284,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Improvisational Legényes.
+NARRATION: You can now: the dancing it fully of Hungarian dance.
 NARRATION: The old stratum shares connections with medieval European circle dances.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

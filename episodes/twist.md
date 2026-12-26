@@ -2,7 +2,7 @@
 
 *Status: draft · built 2026-12-26 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): licensed images (3 needed)
+**Gaps** (handed to the research queue): tempo (bpm); licensed images (3 needed)
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)
@@ -45,12 +45,13 @@ MUSIC: diegetic (the video's own sound), underscore under narration
 NARRATION: The dance is set to rock and roll music, typically in 4/4 time.
 NARRATION: Key instruments include electric guitar, drums, bass, and saxophone.
 NARRATION: Listen for the Electric guitar, Drums, Bass, Saxophone.
-NARRATION: The pulse is 4/4 at about 120 beats a minute.
+NARRATION: The pulse is 4/4.
 NARRATION: A high-energy, guitar-driven sound with a prominent, steady drum beat that encourages rhythmic hip movement.
 ON SCREEN: Instrument names on screen as each is mentioned
 ON SCREEN: Listen later: The Twist — Chubby Checker; Peppermint Twist (Part 1) — Joey Dee and the Starliters; The Twist — Chubby Checker (1999)
 ON SCREEN: Waveform or rhythm-pattern graphic: Driving backbeat typical of rock and roll.
 MUSIC: the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original
+NEEDS: tempo
 
 ### 6. The costume and the setting (60 s) · `costume`
 NARRATION: There is no specific costume, though it is associated with 1960s casual fashion.
@@ -89,11 +90,11 @@ NARRATION: Sources: 5 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the basic hip rotation. · 13 min
+## Chapter 1 · First steps — the first steps of Twist · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the basic hip rotation..
-NARRATION: Level: Beginner. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Twist.
+NARRATION: Level: beginner. Difficulty of the dance overall: beginner.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -109,14 +110,14 @@ NARRATION: Count: 32 count 4 wall. The meter is 4/4.
 NARRATION: Rhythm pattern: Driving backbeat typical of rock and roll..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 84 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Stand with feet shoulder-width apart.
 NARRATION: Step 2: Bend knees slightly.
 NARRATION: Footwork from the sources: Grinding the balls of the feet against the floor.
-NARRATION: Drill: Practice hip swivels while standing still.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -125,7 +126,6 @@ COUNTS: 32 count 4 wall · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Rotate hips and torso as a single unit.
 NARRATION: Step 4: Grind the balls of the feet against the floor as if putting out a cigarette.
-NARRATION: Drill: Add arm movement to the hip swivel.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 32 count 4 wall · repetitions: 3
@@ -134,7 +134,6 @@ COUNTS: 32 count 4 wall · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Coordinate the feet with the hip rotation.
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -142,19 +141,17 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid excessive vertical bouncing or high-impact jumps.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the hip and torso rotation while seated in a sturdy chair. · For children: Twist 'Freeze' game where children dance until the music stops.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the hip and torso rotation while seated in a sturdy chair. · For children: Twist 'Freeze' game where children dance until the music stops. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 32 count 4 wall.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 120 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the basic hip rotation..
+NARRATION: You can now: the first steps of Twist.
 NARRATION: Originally a teenage fad, it became a social dance for all ages.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
@@ -181,8 +178,9 @@ NARRATION: Count: 32 count 4 wall. The meter is 4/4.
 NARRATION: Rhythm pattern: Driving backbeat typical of rock and roll..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 84 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Stand with feet shoulder-width apart.
@@ -212,15 +210,13 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid excessive vertical bouncing or high-impact jumps.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the hip and torso rotation while seated in a sturdy chair. · For children: Twist 'Freeze' game where children dance until the music stops.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the hip and torso rotation while seated in a sturdy chair. · For children: Twist 'Freeze' game where children dance until the music stops. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 32 count 4 wall.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Solo or crowd, requires minimal space.
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 120 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
@@ -251,8 +247,9 @@ NARRATION: Count: 32 count 4 wall. The meter is 4/4.
 NARRATION: Rhythm pattern: Driving backbeat typical of rock and roll..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 84 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Rotate hips and torso as a single unit.
@@ -280,15 +277,13 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid excessive vertical bouncing or high-impact jumps.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the hip and torso rotation while seated in a sturdy chair. · For children: Twist 'Freeze' game where children dance until the music stops.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the hip and torso rotation while seated in a sturdy chair. · For children: Twist 'Freeze' game where children dance until the music stops. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 32 count 4 wall.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Solo or crowd, requires minimal space.
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 120 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
@@ -301,9 +296,9 @@ MUSIC: theme (10 s)
 
 ## Music brief (original, copyright-free)
 
-Original instrumental composition in the musical world of Twist (United States). Meter 4/4. Tempo about 120 bpm. Rhythm pattern: Driving backbeat typical of rock and roll.. Instruments: Electric guitar, Drums, Bass, Saxophone. Vocal style: Energetic, rhythmic, often call-and-response.. Form: Verse-chorus structure.. Mood: Energetic, Festive, Upbeat. It should sound like this: A high-energy, guitar-driven sound with a prominent, steady drum beat that encourages rhythmic hip movement. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
+Original instrumental composition in the musical world of Twist (United States). Meter 4/4. Rhythm pattern: Driving backbeat typical of rock and roll.. Instruments: Electric guitar, Drums, Bass, Saxophone. Vocal style: Energetic, rhythmic, often call-and-response.. Form: Verse-chorus structure.. Mood: Energetic, Festive, Upbeat. It should sound like this: A high-energy, guitar-driven sound with a prominent, steady drum beat that encourages rhythmic hip movement. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
 
-Tracks: theme (cold open and closing, 30 s); underscore (narration bed, low dynamics, 180 s); lesson_slow (chapters: step practice, 240 s, 84 bpm); lesson_full (chapters: dance it to the music, 240 s, 120 bpm)
+Tracks: theme (cold open and closing, 30 s); underscore (narration bed, low dynamics, 180 s); lesson_slow (chapters: step practice, 240 s); lesson_full (chapters: dance it to the music, 240 s)
 
 Listen before composing (never copy): The Twist — Chubby Checker; Peppermint Twist (Part 1) — Joey Dee and the Starliters; The Twist — Chubby Checker (1999); Bo Diddley's a Twister — Bo Diddley (1962)
 

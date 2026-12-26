@@ -91,11 +91,11 @@ NARRATION: Sources: 3 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the signature finger and hand alignment · 13 min
+## Chapter 1 · First steps — the first steps of Lam Vong · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the signature finger and hand alignment.
-NARRATION: Level: Level 1: The Wrist and Palm Flexion. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Lam Vong.
+NARRATION: Level: beginner. Difficulty of the dance overall: beginner.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -118,7 +118,6 @@ NEEDS: tempo, meter
 NARRATION: Step 1: Position into concentric circles with men on the inside and women on the outside facing the circular pathway
 NARRATION: Step 2: Fold palms backward with fingers bent at right angles to the wrist joint
 NARRATION: Footwork from the sources: Simple walking steps matching the drum rhythm and traversing a circular trajectory, moving in opposing direction to the partner across an eight-movement cycle
-NARRATION: Drill: Practice holding palms upright and flexing fingers back at a ninety-degree angle to the wrist
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -127,7 +126,6 @@ COUNTS: 1-2-3 · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Bring hands smoothly upward from behind the torso toward the front of the face
 NARRATION: Step 4: Straighten and bend fingers in time with the music, moving one hand to the left and one to the right in opposition
-NARRATION: Drill: Draw the hands up from behind the hip line to eye level smoothly
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-2-3 · repetitions: 3
@@ -136,7 +134,6 @@ COUNTS: 1-2-3 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Alternate finger flexions with one hand shifting left as the other shifts right
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -147,9 +144,7 @@ NARRATION: Teachers of this dance warn against: moving the feet in a way that do
 NARRATION: Teachers of this dance warn against: not coordinating the hand movements with the steps
 NARRATION: Teachers of this dance warn against: not looking at the hand gestures
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the eight-movement hand and wrist gestures from a stationary chair, raising hands smoothly from hip level to eye level in time with the drum rhythm. · For children: Circle around a decorated centerpiece taking turns leading the eight-count phrase without breaking the continuous ring.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the eight-movement hand and wrist gestures from a stationary chair, raising hands smoothly from hip level to eye level in time with the drum rhythm. · For children: Circle around a decorated centerpiece taking turns leading the eight-count phrase without breaking the continuous ring. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3.
@@ -159,18 +154,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the signature finger and hand alignment.
+NARRATION: You can now: the first steps of Lam Vong.
 NARRATION: Lam Vong is danced during weddings, harvest festivities, annual ceremonies, and guest-welcoming occasions.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Establish the continuous walking step to the drum cadence · 13 min
+## Chapter 2 · Building the dance — the building the dance of Lam Vong · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Establish the continuous walking step to the drum cadence.
-NARRATION: Level: Level 2: The Stepping Pulse. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Lam Vong.
+NARRATION: Level: intermediate. Difficulty of the dance overall: beginner.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -191,7 +186,6 @@ NEEDS: tempo, meter
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Step forward along the circular path in rhythm with the drum beat, stepping in opposition to the partner through the eight-movement cycle
-NARRATION: Drill: Step in place to the slow drum beat, finding the steady walking pace
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -200,7 +194,6 @@ COUNTS: 1-2-3 · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Eight-movement cycle: A sequence of eight coordinated hand and foot movements repeated continuously throughout the song
 NARRATION: Opposing hand wave: Hands rising from behind the torso to face height with fingers bent at right angles to wrists, flexing and moving in opposite directions
-NARRATION: Drill: Travel along an arc in eight even steps, resetting the count at each phrase
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -210,7 +203,6 @@ COUNTS: 1-2-3 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Coordinate the foot step with the gentle rising of the opposing hand
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -221,9 +213,7 @@ NARRATION: Teachers of this dance warn against: moving the feet in a way that do
 NARRATION: Teachers of this dance warn against: not coordinating the hand movements with the steps
 NARRATION: Teachers of this dance warn against: not looking at the hand gestures
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the eight-movement hand and wrist gestures from a stationary chair, raising hands smoothly from hip level to eye level in time with the drum rhythm. · For children: Circle around a decorated centerpiece taking turns leading the eight-count phrase without breaking the continuous ring.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the eight-movement hand and wrist gestures from a stationary chair, raising hands smoothly from hip level to eye level in time with the drum rhythm. · For children: Circle around a decorated centerpiece taking turns leading the eight-count phrase without breaking the continuous ring. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3.
@@ -233,17 +223,17 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Establish the continuous walking step to the drum cadence.
+NARRATION: You can now: the building the dance of Lam Vong.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Execute the full eight-movement cycle in partnership within concentric rings · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Lam Vong · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Execute the full eight-movement cycle in partnership within concentric rings.
-NARRATION: Level: Level 3: The Concentric Circle. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Lam Vong.
+NARRATION: Level: advanced. Difficulty of the dance overall: beginner.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -265,7 +255,6 @@ NEEDS: tempo, meter
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Straighten and bend fingers in time with the music, moving one hand to the left and one to the right in opposition
 NARRATION: Step 2: Step forward along the circular path in rhythm with the drum beat, stepping in opposition to the partner through the eight-movement cycle
-NARRATION: Drill: Align with a partner across inner and outer ring positions without physical contact
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -274,7 +263,6 @@ COUNTS: 1-2-3 · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Eight-movement cycle: A sequence of eight coordinated hand and foot movements repeated continuously throughout the song
 NARRATION: Opposing hand wave: Hands rising from behind the torso to face height with fingers bent at right angles to wrists, flexing and moving in opposite directions
-NARRATION: Drill: Dance the full eight-movement cycle continuously while maintaining circular spacing
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -284,7 +272,6 @@ COUNTS: 1-2-3 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Maintain proper distance around a central marker over multiple musical repeats
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -295,9 +282,7 @@ NARRATION: Teachers of this dance warn against: moving the feet in a way that do
 NARRATION: Teachers of this dance warn against: not coordinating the hand movements with the steps
 NARRATION: Teachers of this dance warn against: not looking at the hand gestures
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the eight-movement hand and wrist gestures from a stationary chair, raising hands smoothly from hip level to eye level in time with the drum rhythm. · For children: Circle around a decorated centerpiece taking turns leading the eight-count phrase without breaking the continuous ring.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the eight-movement hand and wrist gestures from a stationary chair, raising hands smoothly from hip level to eye level in time with the drum rhythm. · For children: Circle around a decorated centerpiece taking turns leading the eight-count phrase without breaking the continuous ring. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3.
@@ -307,7 +292,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Execute the full eight-movement cycle in partnership within concentric rings.
+NARRATION: You can now: the dancing it fully of Lam Vong.
 NARRATION: Lam Vong belongs to the broader Southeast Asian circular dance family that includes Romvong in Cambodia and Ramwong in Thailand.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

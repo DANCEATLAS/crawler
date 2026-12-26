@@ -93,11 +93,11 @@ NARRATION: Sources: 5 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Internalize the basic boula ostinato and respond to choral refrains within the circle. · 13 min
+## Chapter 1 · First steps — the first steps of Gwoka · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Internalize the basic boula ostinato and respond to choral refrains within the circle..
-NARRATION: Level: Level 1: The Pulse. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Gwoka.
+NARRATION: Level: beginner. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -119,7 +119,6 @@ NEEDS: tempo
 NARRATION: Step 1: Enter the lawonn circle facing the drum ensemble
 NARRATION: Step 2: Engage the rhythmic ostinato maintained by the boula drums
 NARRATION: Footwork from the sources: Rhythm-specific foot patterns matching the seven traditional figures, including cane-cutting mimetic steps in padjanbèl, fluid swaying in woulé, and rapid stepping in toumblak, directly punctuated by the makè drum
-NARRATION: Drill: Clap on the syncopated accents of the responsorial chorus
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -128,7 +127,6 @@ COUNTS: 1-and-2 / 1-2-3-4-5-6-7-8 · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Execute improvisational footwork, torso accents, or pelvic movements reflecting the selected rhythm
 NARRATION: Step 4: Signal cues and pauses directly to the makè drummer to draw matching sonic phrases
-NARRATION: Drill: Practice stepping in time with the 4-beat graj rhythm
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-and-2 / 1-2-3-4-5-6-7-8 · repetitions: 3
@@ -137,7 +135,6 @@ COUNTS: 1-and-2 / 1-2-3-4-5-6-7-8 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Step into the edge of the circle and acknowledge the percussionists
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -145,9 +142,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Teachers of this dance warn against: lâcher le corps trop pour le coup
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the syncopated upper-body sways and hand-clapping choruses from a sturdy chair, tapping feet to the 4-beat graj or 3-beat woulé rhythm. · For children: Mirror the drummer: children step into the circle one at a time and freeze or jump, seeing if the drummer can hit the drum at the exact split-second they move.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the syncopated upper-body sways and hand-clapping choruses from a sturdy chair, tapping feet to the 4-beat graj or 3-beat woulé rhythm. · For children: Mirror the drummer: children step into the circle one at a time and freeze or jump, seeing if the drummer can hit the drum at the exact split-second they move. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-and-2 / 1-2-3-4-5-6-7-8.
@@ -157,18 +152,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Internalize the basic boula ostinato and respond to choral refrains within the circle..
+NARRATION: You can now: the first steps of Gwoka.
 NARRATION: Gwoka historically accompanied agricultural field tasks such as sugar cane cutting and was celebrated on alternate Saturday paydays during plantation eras.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Differentiate movement textures across the seven core rhythms. · 13 min
+## Chapter 2 · Building the dance — the building the dance of Gwoka · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Differentiate movement textures across the seven core rhythms..
-NARRATION: Level: Level 2: The Rhythmic Shift. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Gwoka.
+NARRATION: Level: intermediate. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -189,7 +184,6 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Enter the lawonn circle facing the drum ensemble
 NARRATION: Step 2: Engage the rhythmic ostinato maintained by the boula drums
-NARRATION: Drill: Execute the slow stepping patterns of kaladja
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -200,7 +194,6 @@ NARRATION: Step 3: Execute improvisational footwork, torso accents, or pelvic mo
 NARRATION: Step 4: Signal cues and pauses directly to the makè drummer to draw matching sonic phrases
 NARRATION: Toumblak belly movement: Fertility and love dance movements engaging the hips and abdomen
 NARRATION: Padjanbèl cane cut: Mimetic agricultural footwork reflecting the motion of harvesting sugar cane
-NARRATION: Drill: Perform the faster pelvic articulation required for toumblak
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -210,7 +203,6 @@ COUNTS: 1-and-2 / 1-2-3-4-5-6-7-8 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Execute the mimetic stepping actions of padjanbèl
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -218,9 +210,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Teachers of this dance warn against: lâcher le corps trop pour le coup
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the syncopated upper-body sways and hand-clapping choruses from a sturdy chair, tapping feet to the 4-beat graj or 3-beat woulé rhythm. · For children: Mirror the drummer: children step into the circle one at a time and freeze or jump, seeing if the drummer can hit the drum at the exact split-second they move.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the syncopated upper-body sways and hand-clapping choruses from a sturdy chair, tapping feet to the 4-beat graj or 3-beat woulé rhythm. · For children: Mirror the drummer: children step into the circle one at a time and freeze or jump, seeing if the drummer can hit the drum at the exact split-second they move. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-and-2 / 1-2-3-4-5-6-7-8.
@@ -230,18 +220,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Differentiate movement textures across the seven core rhythms..
+NARRATION: You can now: the building the dance of Gwoka.
 NARRATION: Significant cultural figures include traditionalist drumming master Marcel Lollia (known as Vélo), Antoine Sopta, Christian Aigle, François Mauléon (Carnot), and Henri Délos, all deeply associated with the swaré léwôz tradition of Nord Basse-Terre.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Engage in spontaneous improvisational call-and-response with the makè drummer. · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Gwoka · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Engage in spontaneous improvisational call-and-response with the makè drummer..
-NARRATION: Level: Level 3: Drum Dialogue. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Gwoka.
+NARRATION: Level: advanced. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -262,7 +252,6 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Execute improvisational footwork, torso accents, or pelvic movements reflecting the selected rhythm
 NARRATION: Step 2: Signal cues and pauses directly to the makè drummer to draw matching sonic phrases
-NARRATION: Drill: Perform sudden accents with the feet to elicit an immediate slap from the makè
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -270,7 +259,6 @@ COUNTS: 1-and-2 / 1-2-3-4-5-6-7-8 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Woulé mimicry: Creole waltz stepping mimicking European ballroom dancing
-NARRATION: Drill: Vary cadence and pause cleanly to test the drummer's responsiveness
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -280,7 +268,6 @@ COUNTS: 1-and-2 / 1-2-3-4-5-6-7-8 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Complete a full improvisational sequence inside the lawonn and exit gracefully
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -288,9 +275,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Teachers of this dance warn against: lâcher le corps trop pour le coup
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the syncopated upper-body sways and hand-clapping choruses from a sturdy chair, tapping feet to the 4-beat graj or 3-beat woulé rhythm. · For children: Mirror the drummer: children step into the circle one at a time and freeze or jump, seeing if the drummer can hit the drum at the exact split-second they move.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the syncopated upper-body sways and hand-clapping choruses from a sturdy chair, tapping feet to the 4-beat graj or 3-beat woulé rhythm. · For children: Mirror the drummer: children step into the circle one at a time and freeze or jump, seeing if the drummer can hit the drum at the exact split-second they move. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-and-2 / 1-2-3-4-5-6-7-8.
@@ -300,7 +285,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Engage in spontaneous improvisational call-and-response with the makè drummer..
+NARRATION: You can now: the dancing it fully of Gwoka.
 NARRATION: Gwoka traces its ancestral roots to the drum traditions and songs of West African populations brought through the Gulf of Guinea and Congo regions to Guadeloupe.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

@@ -2,7 +2,7 @@
 
 *Status: draft · built 2026-12-26 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): a verified recording to listen to; licensed images (3 needed); licensed reference footage; two or more connections
+**Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; licensed images (3 needed); licensed reference footage; two or more connections
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)
@@ -47,12 +47,13 @@ MUSIC: diegetic (the video's own sound), underscore under narration
 NARRATION: Music for the procession and theatrical dances is performed by a ensemble of traditional Basque musicians.
 NARRATION: The melody is driven by the xirula (a high-pitched three-holed flute), accompanied rhythmically by the ttun-ttun (a string drum struck with a stick by the xirula player) and the atabal (a double-headed snare drum).
 NARRATION: Listen for the xirula, ttun-ttun, atabal.
-NARRATION: The pulse is 2/4 or 6/8 at about 120 beats a minute.
+NARRATION: The pulse is 2/4 or 6/8.
 NARRATION: High pitched melodic whistling from the three-holed xirula paired with the rhythmic drone of the ttun-ttun and sharp double-headed snare hits from the atabal.
 ON SCREEN: Instrument names on screen as each is mentioned
 ON SCREEN: Verified recording — MISSING
 ON SCREEN: Waveform or rhythm-pattern graphic: Crisp driving snare beat over rhythmic string drone from the ttun-ttun
 MUSIC: the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original
+NEEDS: tempo
 
 ### 6. The costume and the setting (60 s) · `costume`
 NARRATION: Costumes sharply delineate the two opposing camps.
@@ -92,11 +93,11 @@ NARRATION: Sources: 3 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master basic posture and light foot balance · 13 min
+## Chapter 1 · First steps — the first steps of Maskarada of Soule · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master basic posture and light foot balance.
-NARRATION: Level: Beginner. Difficulty of the dance overall: advanced.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Maskarada of Soule.
+NARRATION: Level: beginner. Difficulty of the dance overall: advanced.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -112,14 +113,14 @@ NARRATION: Count: 1-2, 1-2 (two beats a bar; practice pulse only). The meter is 
 NARRATION: Rhythm pattern: Crisp driving snare beat over rhythmic string drone from the ttun-ttun.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 84 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Bakun (basic step)
 NARRATION: Step 2: Frisat (braided/crossing step)
 NARRATION: Footwork from the sources: Intricate aerial beats, quick crossing steps, precise foot placements including bakun, frisat, and entrexat
-NARRATION: Drill: Weight placement on balls of feet
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -127,7 +128,6 @@ COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Entrexat (jump with beating legs)
-NARRATION: Drill: Basic rhythm stepping to xirula pulse
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
@@ -143,30 +143,28 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid heavy, flat-footed landings or sluggish leg work; respect traditional character props and roles
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform arm gestures and prop motions (waving flag, tapping drum pulse) while seated. · For children: Play 'Barricade': clear the path using imaginary horsehair brooms while hopping to the drum beat.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform arm gestures and prop motions (waving flag, tapping drum pulse) while seated. · For children: Play 'Barricade': clear the path using imaginary horsehair brooms while hopping to the drum beat. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 120 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master basic posture and light foot balance.
+NARRATION: You can now: the first steps of Maskarada of Soule.
 NARRATION: The Maskarada takes place annually on Sundays between January and April across the Soule valley.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Learn foundational step combinations · 13 min
+## Chapter 2 · Building the dance — the building the dance of Maskarada of Soule · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Learn foundational step combinations.
-NARRATION: Level: Intermediate. Difficulty of the dance overall: advanced.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Maskarada of Soule.
+NARRATION: Level: intermediate. Difficulty of the dance overall: advanced.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -182,13 +180,13 @@ NARRATION: Count: 1-2, 1-2 (two beats a bar; practice pulse only). The meter is 
 NARRATION: Rhythm pattern: Crisp driving snare beat over rhythmic string drone from the ttun-ttun.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 84 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Bakun (basic step)
 NARRATION: Step 2: Frisat (braided/crossing step)
-NARRATION: Drill: Bakun leg lift drills
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -198,7 +196,6 @@ COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
 NARRATION: Step 3: Entrexat (jump with beating legs)
 NARRATION: Bakun: Fundamental stepping point sequence executed with crisp leg lift
 NARRATION: Frisat: Crossing leg technique performed close to the ground or mid-air
-NARRATION: Drill: Low frisat crossing step drills
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -215,30 +212,28 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid heavy, flat-footed landings or sluggish leg work; respect traditional character props and roles
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform arm gestures and prop motions (waving flag, tapping drum pulse) while seated. · For children: Play 'Barricade': clear the path using imaginary horsehair brooms while hopping to the drum beat.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform arm gestures and prop motions (waving flag, tapping drum pulse) while seated. · For children: Play 'Barricade': clear the path using imaginary horsehair brooms while hopping to the drum beat. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).
 NARRATION: Full tempo, the whole sequence, twice. Formation: Linear processional line changing to dynamic circle or open square spatial patterns
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 120 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Learn foundational step combinations.
+NARRATION: You can now: the building the dance of Maskarada of Soule.
 NARRATION: Key symbolic roles define the performance: Txerrero (the sweeper), Gatüzain (the cat-like claw dancer), Kantiniersa (the canteen bearer), Zamalzain (the horse-man dancer), Entseinari (the flag-bearer), Jauna and Anderea (Lord and Lady), and Kabana (chief of the tinkers who delivers the satirical sermon perediküak).
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Execute vertical jump beats · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Maskarada of Soule · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Execute vertical jump beats.
-NARRATION: Level: Advanced. Difficulty of the dance overall: advanced.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Maskarada of Soule.
+NARRATION: Level: advanced. Difficulty of the dance overall: advanced.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -254,13 +249,13 @@ NARRATION: Count: 1-2, 1-2 (two beats a bar; practice pulse only). The meter is 
 NARRATION: Rhythm pattern: Crisp driving snare beat over rhythmic string drone from the ttun-ttun.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 84 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Frisat (braided/crossing step)
 NARRATION: Step 2: Entrexat (jump with beating legs)
-NARRATION: Drill: Entrexat jump and beat drills
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -268,7 +263,6 @@ COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Entrexat: Vertical jump featuring rapid beating of the feet before a clean landing
-NARRATION: Drill: Prop integration while maintaining high vertical lift
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -285,19 +279,17 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid heavy, flat-footed landings or sluggish leg work; respect traditional character props and roles
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform arm gestures and prop motions (waving flag, tapping drum pulse) while seated. · For children: Play 'Barricade': clear the path using imaginary horsehair brooms while hopping to the drum beat.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform arm gestures and prop motions (waving flag, tapping drum pulse) while seated. · For children: Play 'Barricade': clear the path using imaginary horsehair brooms while hopping to the drum beat. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).
 NARRATION: Full tempo, the whole sequence, twice. Formation: Linear processional line changing to dynamic circle or open square spatial patterns
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 120 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Execute vertical jump beats.
+NARRATION: You can now: the dancing it fully of Maskarada of Soule.
 NARRATION: The dance repertoire belongs to the traditional Souletin Basque dance lineage.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts
@@ -306,9 +298,9 @@ MUSIC: theme (10 s)
 
 ## Music brief (original, copyright-free)
 
-Original instrumental composition in the musical world of Maskarada of Soule (France). Meter 2/4 or 6/8. Tempo about 120 bpm. Rhythm pattern: Crisp driving snare beat over rhythmic string drone from the ttun-ttun. Instruments: xirula, ttun-ttun, atabal. Vocal style: Shouted calls, satirical speeches (perediküak), and traditional Souletin singing. Form: Sectional dance tunes and marching strains repeating for processional stops. Mood: festive, carnivalesque, energetic, traditional. It should sound like this: High pitched melodic whistling from the three-holed xirula paired with the rhythmic drone of the ttun-ttun and sharp double-headed snare hits from the atabal. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
+Original instrumental composition in the musical world of Maskarada of Soule (France). Meter 2/4 or 6/8. Rhythm pattern: Crisp driving snare beat over rhythmic string drone from the ttun-ttun. Instruments: xirula, ttun-ttun, atabal. Vocal style: Shouted calls, satirical speeches (perediküak), and traditional Souletin singing. Form: Sectional dance tunes and marching strains repeating for processional stops. Mood: festive, carnivalesque, energetic, traditional. It should sound like this: High pitched melodic whistling from the three-holed xirula paired with the rhythmic drone of the ttun-ttun and sharp double-headed snare hits from the atabal. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
 
-Tracks: theme (cold open and closing, 30 s); underscore (narration bed, low dynamics, 180 s); lesson_slow (chapters: step practice, 240 s, 84 bpm); lesson_full (chapters: dance it to the music, 240 s, 120 bpm)
+Tracks: theme (cold open and closing, 30 s); underscore (narration bed, low dynamics, 180 s); lesson_slow (chapters: step practice, 240 s); lesson_full (chapters: dance it to the music, 240 s)
 
 Rules: Original composition only — no sampling, no melody of any existing recording, no lyrics from any song. Traditional public-domain tunes may be used only when the profile names them and a public-domain source is on file; otherwise compose new material in the idiom. Keep the proportions true: the meter, the tempo range and the instrument roles the sources describe. Label every generated track with the tool, the date and this brief, so provenance is always clear.
 

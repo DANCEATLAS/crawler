@@ -92,11 +92,11 @@ NARRATION: Sources: 6 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the core posture. · 13 min
+## Chapter 1 · First steps — the first steps of Dab · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the core posture..
-NARRATION: Level: The Basic Dab. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Dab.
+NARRATION: Level: beginner. Difficulty of the dance overall: beginner.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -120,7 +120,6 @@ NEEDS: tempo
 NARRATION: Step 1: Stand with feet shoulder-width apart.
 NARRATION: Step 2: Bend one arm at the elbow, bringing the forearm across the face.
 NARRATION: Footwork from the sources: Stationary or a simple step-touch.
-NARRATION: Drill: The 'Sneeze' drill: Practice tucking the head into the elbow.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -129,7 +128,6 @@ COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Tuck the head sharply into the crook of that elbow.
 NARRATION: Step 4: Extend the other arm straight out behind or to the side, parallel to the first arm.
-NARRATION: Drill: The 'Parallel' drill: Ensure the extended arm is perfectly parallel to the bent one.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
@@ -138,7 +136,6 @@ COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: The 'Snap': Practice moving into the pose with maximum speed.
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -146,9 +143,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid limp arms; the gesture must be sharp and rigid to convey confidence.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the arm gestures while seated in a sturdy chair, focusing on upper body alignment. · For children: Dab Tag: Players must 'dab' to be safe from being tagged.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the arm gestures while seated in a sturdy chair, focusing on upper body alignment. · For children: Dab Tag: Players must 'dab' to be safe from being tagged. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).
@@ -158,7 +153,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the core posture..
+NARRATION: You can now: the first steps of Dab.
 NARRATION: Originally a gesture of self-assurance and 'swag' in the hip-hop community, it became a universal celebration of triumph in sports.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
@@ -215,9 +210,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid limp arms; the gesture must be sharp and rigid to convey confidence.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the arm gestures while seated in a sturdy chair, focusing on upper body alignment. · For children: Dab Tag: Players must 'dab' to be safe from being tagged.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the arm gestures while seated in a sturdy chair, focusing on upper body alignment. · For children: Dab Tag: Players must 'dab' to be safe from being tagged. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).
@@ -285,9 +278,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid limp arms; the gesture must be sharp and rigid to convey confidence.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the arm gestures while seated in a sturdy chair, focusing on upper body alignment. · For children: Dab Tag: Players must 'dab' to be safe from being tagged.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the arm gestures while seated in a sturdy chair, focusing on upper body alignment. · For children: Dab Tag: Players must 'dab' to be safe from being tagged. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).

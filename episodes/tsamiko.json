@@ -2,7 +2,7 @@
  "slug": "tsamiko",
  "name": "Tsamiko",
  "pack_version": "e2",
- "built_at": "2026-12-26T03:48:19Z",
+ "built_at": "2026-12-26T07:57:21Z",
  "researched_at": "2026-12-14T01:39:09Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -124,7 +124,7 @@
      "Tsamiko music is set in a ternary 3/4 meter (with regional variations noted in 3/8 or 6/8).",
      "The tempo remains strict and deliberate, slowing down considerably in Epirote traditions.",
      "Listen for the Clarinet, Violin, Laouto, Daouli.",
-     "The pulse is 3/4 at about 85 beats a minute.",
+     "The pulse is 3/4.",
      "Stately 3/4 melodic phrases driven by resonant clarinet or zournas melodies over a steady, pulse-marking daouli or laouto accompaniment."
     ],
     "on_screen": [
@@ -132,7 +132,10 @@
      "Verified recording — MISSING",
      "Waveform or rhythm-pattern graphic: Ternary 3/4 meter with deliberate accentuation on the primary beats"
     ],
-    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original"
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "tempo"
+    ]
    },
    {
     "code": "costume",
@@ -215,16 +218,16 @@
   {
    "chapter": 1,
    "title": "First steps",
-   "goal": "Master handhold positioning and standard 6-measure footwork.",
-   "level": "Beginner",
+   "goal": "the first steps of Tsamiko",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 1 — First steps. Today: Master handhold positioning and standard 6-measure footwork..",
-      "Level: Beginner. Difficulty of the dance overall: intermediate."
+      "Chapter 1 — First steps. Today: the first steps of Tsamiko.",
+      "Level: beginner. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -256,9 +259,12 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 59 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
@@ -267,8 +273,7 @@
      "narration": [
       "Step 1: Measure 1: Side step to the right on the right foot (counts 1-2), cross left foot in front of right (count 3).",
       "Step 2: Measures 2-3: Repeat Measure 1 sequence twice more while moving right.",
-      "Footwork from the sources: Precise lateral steps crossing in front, interspersed with low hops on the supporting leg.",
-      "Drill: Practice holding elbows bent at 90 degrees in line."
+      "Footwork from the sources: Precise lateral steps crossing in front, interspersed with low hops on the supporting leg."
      ],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 3",
@@ -284,8 +289,7 @@
      "duration_s": 150,
      "narration": [
       "Step 3: Measure 4: Side step to the right on the right foot (counts 1-2), slight hop on right foot while bending left leg behind right (count 3).",
-      "Step 4: Measure 5: Side step to the left on the left foot (counts 1-2), cross right foot in front of left (count 3).",
-      "Drill: Execute side-step and cross-step timing to a slow 3/4 count."
+      "Step 4: Measure 5: Side step to the left on the left foot (counts 1-2), cross right foot in front of left (count 3)."
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo"
@@ -301,8 +305,7 @@
      "narration": [
       "Step A, then Step B, without stopping. Slow first.",
       "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: Combine lateral right progression with hop-and-bend accents."
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
      ],
      "on_screen": [
       "Split screen: front view / back view",
@@ -318,14 +321,10 @@
       "Avoid rushing the steps; emphasis must remain on posture, control, and rhythm rather than speed."
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Perform arm holds at chest height and tap side-cross steps with feet while seated. · For children: Follow-the-leader game where children take turns leading the line with simple creative poses."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Perform arm holds at chest height and tap side-cross steps with feet while seated.",
-      "For children: Follow-the-leader game where children take turns leading the line with simple creative poses."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -338,7 +337,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 85 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -347,7 +346,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Master handhold positioning and standard 6-measure footwork..",
+      "You can now: the first steps of Tsamiko.",
       "Tsamiko serves as both a festive social dance and a national symbol of bravery and independence.",
       "Next: Chapter 2."
      ],
@@ -403,9 +402,12 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 59 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
@@ -460,14 +462,10 @@
       "Avoid rushing the steps; emphasis must remain on posture, control, and rhythm rather than speed."
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Perform arm holds at chest height and tap side-cross steps with feet while seated. · For children: Follow-the-leader game where children take turns leading the line with simple creative poses."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Perform arm holds at chest height and tap side-cross steps with feet while seated.",
-      "For children: Follow-the-leader game where children take turns leading the line with simple creative poses."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -480,7 +478,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 85 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -545,9 +543,12 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 59 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
@@ -603,14 +604,10 @@
       "Avoid rushing the steps; emphasis must remain on posture, control, and rhythm rather than speed."
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Perform arm holds at chest height and tap side-cross steps with feet while seated. · For children: Follow-the-leader game where children take turns leading the line with simple creative poses."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Perform arm holds at chest height and tap side-cross steps with feet while seated.",
-      "For children: Follow-the-leader game where children take turns leading the line with simple creative poses."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -623,7 +620,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 85 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -649,7 +646,7 @@
   "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
   "rights_status": "not_assessed",
   "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
-  "tempo_bpm": 85,
+  "tempo_bpm": null,
   "meter": "3/4",
   "rhythm_pattern": "Ternary 3/4 meter with deliberate accentuation on the primary beats",
   "instruments": [
@@ -669,7 +666,7 @@
   ],
   "sound_description": "Stately 3/4 melodic phrases driven by resonant clarinet or zournas melodies over a steady, pulse-marking daouli or laouto accompaniment.",
   "listen_before_composing": [],
-  "prompt": "Original instrumental composition in the musical world of Tsamiko (Greece). Meter 3/4. Tempo about 85 bpm. Rhythm pattern: Ternary 3/4 meter with deliberate accentuation on the primary beats. Instruments: Clarinet, Violin, Laouto, Daouli, Zournas. Vocal style: Instrumental or accompanied by traditional Greek folk vocalists. Form: Strophic repeating melodic phrases structured around line progressions. Mood: Proud, Stately, Heroic, Deliberate. It should sound like this: Stately 3/4 melodic phrases driven by resonant clarinet or zournas melodies over a steady, pulse-marking daouli or laouto accompaniment. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "prompt": "Original instrumental composition in the musical world of Tsamiko (Greece). Meter 3/4. Rhythm pattern: Ternary 3/4 meter with deliberate accentuation on the primary beats. Instruments: Clarinet, Violin, Laouto, Daouli, Zournas. Vocal style: Instrumental or accompanied by traditional Greek folk vocalists. Form: Strophic repeating melodic phrases structured around line progressions. Mood: Proud, Stately, Heroic, Deliberate. It should sound like this: Stately 3/4 melodic phrases driven by resonant clarinet or zournas melodies over a steady, pulse-marking daouli or laouto accompaniment. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
   "tracks": [
    {
     "id": "theme",
@@ -685,13 +682,13 @@
     "id": "lesson_slow",
     "use": "chapters: step practice",
     "length_s": 240,
-    "tempo_bpm": 59
+    "tempo_bpm": null
    },
    {
     "id": "lesson_full",
     "use": "chapters: dance it to the music",
     "length_s": 240,
-    "tempo_bpm": 85
+    "tempo_bpm": null
    }
   ],
   "rules": [
@@ -783,6 +780,7 @@
   ]
  },
  "gaps": [
+  "tempo (bpm)",
   "a verified recording to listen to",
   "licensed images (3 needed)",
   "licensed reference footage"
@@ -796,6 +794,6 @@
  "claims_verified": 8,
  "claims": 8,
  "polished": false,
- "input_fingerprint": "77419106f7fdbf82b9864c35b74fac250633b4955b98abf0aad1dd871e8e1192",
+ "input_fingerprint": "89d61dc9a96e35369a9f3adb47cb961615f0474a977efb35ccb2d8ce3396eba6",
  "hero_checked": "pass"
 }

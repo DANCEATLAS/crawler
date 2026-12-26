@@ -2,7 +2,7 @@
  "slug": "english-country-dance",
  "name": "English country dance",
  "pack_version": "e2",
- "built_at": "2026-12-26T03:48:17Z",
+ "built_at": "2026-12-26T07:57:19Z",
  "researched_at": "2026-12-05T19:07:12Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -127,7 +127,7 @@
      "The music is primarily composed of 32-bar jigs (6/8 time) or reels (2/4 or 4/4 time).",
      "Historical manuals also mention 3/2 and common time.",
      "Listen for the Fiddle, Piano, Flute, Accordion.",
-     "The pulse is 2/4, 6/8, 3/2, or 4/4 at about 110 beats a minute.",
+     "The pulse is 2/4, 6/8, 3/2, or 4/4.",
      "The sound is defined by clear, melodic phrasing in 8-bar blocks. Jigs provide a bouncy, triple-feel (6/8), while reels offer a driving, steady pulse (2/4). The music is designed to cue specific figure changes at the start of each strain."
     ],
     "on_screen": [
@@ -135,7 +135,10 @@
      "Listen later: The English Dancing Master — John Playford (Historical Publication)",
      "Waveform or rhythm-pattern graphic: Standard 8-bar phrases (A and B strains), often AABB or AABBCC"
     ],
-    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original"
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "tempo"
+    ]
    },
    {
     "code": "costume",
@@ -218,16 +221,16 @@
   {
    "chapter": 1,
    "title": "First steps",
-   "goal": "Understand the longways formation",
-   "level": "The Set",
+   "goal": "the first steps of English country dance",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 1 — First steps. Today: Understand the longways formation.",
-      "Level: The Set. Difficulty of the dance overall: beginner."
+      "Chapter 1 — First steps. Today: the first steps of English country dance.",
+      "Level: beginner. Difficulty of the dance overall: beginner."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -259,9 +262,12 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 77 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
@@ -270,8 +276,7 @@
      "narration": [
       "Step 1: Walk with a rhythmic, springy step",
       "Step 2: Circle Left/Right (joining hands in a ring)",
-      "Footwork from the sources: Varies by period; generally a rhythmic walking step, though historical versions included more complex baroque-influenced steps.",
-      "Drill: Finding your line"
+      "Footwork from the sources: Varies by period; generally a rhythmic walking step, though historical versions included more complex baroque-influenced steps."
      ],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); three repetitions",
@@ -287,8 +292,7 @@
      "duration_s": 150,
      "narration": [
       "Step 3: Lead Down the middle and back",
-      "Step 4: Cast Off (turning away from the set to move down)",
-      "Drill: Honoring your partner"
+      "Step 4: Cast Off (turning away from the set to move down)"
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo"
@@ -304,8 +308,7 @@
      "narration": [
       "Step A, then Step B, without stopping. Slow first.",
       "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: Maintaining the 4.5-foot gap"
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
      ],
      "on_screen": [
       "Split screen: front view / back view",
@@ -321,14 +324,10 @@
       "Avoid 'simple, trifling' execution; maintain proper distance in the lines to avoid colliding during figures."
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Dancers sit in two facing rows; hand figures (stars, circles) are performed with arm movements; 'progression' is simulated by passing an object down the line. · For children: The 'Sir Roger de Coverley' can be taught as a game of 'follow the leader' through the lines."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Dancers sit in two facing rows; hand figures (stars, circles) are performed with arm movements; 'progression' is simulated by passing an object down the line.",
-      "For children: The 'Sir Roger de Coverley' can be taught as a game of 'follow the leader' through the lines."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -341,7 +340,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 110 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -350,7 +349,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Understand the longways formation.",
+      "You can now: the first steps of English country dance.",
       "Country dancing was intended for general participation and social interaction.",
       "Next: Chapter 2."
      ],
@@ -365,16 +364,16 @@
   {
    "chapter": 2,
    "title": "Building the dance",
-   "goal": "Master basic floor patterns",
-   "level": "The Figures",
+   "goal": "the building the dance of English country dance",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 2 — Building the dance. Today: Master basic floor patterns.",
-      "Level: The Figures. Difficulty of the dance overall: beginner."
+      "Chapter 2 — Building the dance. Today: the building the dance of English country dance.",
+      "Level: intermediate. Difficulty of the dance overall: beginner."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -406,9 +405,12 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 77 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
@@ -416,8 +418,7 @@
      "duration_s": 150,
      "narration": [
       "Step 1: Right and Left Hands Across (star figure)",
-      "Step 2: Hey (weaving pattern between dancers)",
-      "Drill: Circle left and right for 8 counts"
+      "Step 2: Hey (weaving pattern between dancers)"
      ],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); three repetitions",
@@ -433,8 +434,7 @@
      "duration_s": 150,
      "narration": [
       "The Hey: A serpentine weaving pattern where dancers pass each other without touching hands.",
-      "Hands Six Round: Six dancers join hands and circle to the left and back to the right.",
-      "Drill: Right-hand star"
+      "Hands Six Round: Six dancers join hands and circle to the left and back to the right."
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo",
@@ -451,8 +451,7 @@
      "narration": [
       "Step A, then Step B, without stopping. Slow first.",
       "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: The cast-off"
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
      ],
      "on_screen": [
       "Split screen: front view / back view",
@@ -468,14 +467,10 @@
       "Avoid 'simple, trifling' execution; maintain proper distance in the lines to avoid colliding during figures."
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Dancers sit in two facing rows; hand figures (stars, circles) are performed with arm movements; 'progression' is simulated by passing an object down the line. · For children: The 'Sir Roger de Coverley' can be taught as a game of 'follow the leader' through the lines."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Dancers sit in two facing rows; hand figures (stars, circles) are performed with arm movements; 'progression' is simulated by passing an object down the line.",
-      "For children: The 'Sir Roger de Coverley' can be taught as a game of 'follow the leader' through the lines."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -488,7 +483,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 110 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -497,7 +492,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Master basic floor patterns.",
+      "You can now: the building the dance of English country dance.",
       "John Playford is the most significant historical figure for his 1651 manual.",
       "Next: Chapter 3."
      ],
@@ -512,16 +507,16 @@
   {
    "chapter": 3,
    "title": "Dancing it fully",
-   "goal": "Move through the set",
-   "level": "The Progression",
+   "goal": "the dancing it fully of English country dance",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 3 — Dancing it fully. Today: Move through the set.",
-      "Level: The Progression. Difficulty of the dance overall: beginner."
+      "Chapter 3 — Dancing it fully. Today: the dancing it fully of English country dance.",
+      "Level: advanced. Difficulty of the dance overall: beginner."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -553,9 +548,12 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 77 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
@@ -563,8 +561,7 @@
      "duration_s": 150,
      "narration": [
       "Step 1: Right and Left Hands Across (star figure)",
-      "Step 2: Hey (weaving pattern between dancers)",
-      "Drill: Lead down the middle and back"
+      "Step 2: Hey (weaving pattern between dancers)"
      ],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); three repetitions",
@@ -579,8 +576,7 @@
      "title": "Step B — the next layer",
      "duration_s": 150,
      "narration": [
-      "Sir Roger de Coverley: A specific finishing dance with an 'unalterable figure' involving the whole company.",
-      "Drill: Changing places with the second couple"
+      "Sir Roger de Coverley: A specific finishing dance with an 'unalterable figure' involving the whole company."
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo",
@@ -597,8 +593,7 @@
      "narration": [
       "Step A, then Step B, without stopping. Slow first.",
       "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: The full 32-bar sequence"
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
      ],
      "on_screen": [
       "Split screen: front view / back view",
@@ -614,14 +609,10 @@
       "Avoid 'simple, trifling' execution; maintain proper distance in the lines to avoid colliding during figures."
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Dancers sit in two facing rows; hand figures (stars, circles) are performed with arm movements; 'progression' is simulated by passing an object down the line. · For children: The 'Sir Roger de Coverley' can be taught as a game of 'follow the leader' through the lines."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Dancers sit in two facing rows; hand figures (stars, circles) are performed with arm movements; 'progression' is simulated by passing an object down the line.",
-      "For children: The 'Sir Roger de Coverley' can be taught as a game of 'follow the leader' through the lines."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -634,7 +625,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 110 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -643,7 +634,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Move through the set.",
+      "You can now: the dancing it fully of English country dance.",
       "ECD is the direct ancestor of the French contredanse, the American contra dance, and the quadrille.",
       "You know the dance. Go and dance it with people."
      ],
@@ -660,7 +651,7 @@
   "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
   "rights_status": "not_assessed",
   "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
-  "tempo_bpm": 110,
+  "tempo_bpm": null,
   "meter": "2/4, 6/8, 3/2, or 4/4",
   "rhythm_pattern": "Standard 8-bar phrases (A and B strains), often AABB or AABBCC",
   "instruments": [
@@ -683,7 +674,7 @@
   "listen_before_composing": [
    "The English Dancing Master — John Playford (Historical Publication)"
   ],
-  "prompt": "Original instrumental composition in the musical world of English country dance (United Kingdom). Meter 2/4, 6/8, 3/2, or 4/4. Tempo about 110 bpm. Rhythm pattern: Standard 8-bar phrases (A and B strains), often AABB or AABBCC. Instruments: Fiddle, Piano, Flute, Accordion, Recorder. Vocal style: Instrumental (rarely sung during the dance). Form: Binary or Ternary dance tunes with repeated strains. Mood: Bright, Rhythmic, Stately, Social, Driving. It should sound like this: The sound is defined by clear, melodic phrasing in 8-bar blocks. Jigs provide a bouncy, triple-feel (6/8), while reels offer a driving, steady pulse (2/4). The music is designed to cue specific figure changes at the start of each strain. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "prompt": "Original instrumental composition in the musical world of English country dance (United Kingdom). Meter 2/4, 6/8, 3/2, or 4/4. Rhythm pattern: Standard 8-bar phrases (A and B strains), often AABB or AABBCC. Instruments: Fiddle, Piano, Flute, Accordion, Recorder. Vocal style: Instrumental (rarely sung during the dance). Form: Binary or Ternary dance tunes with repeated strains. Mood: Bright, Rhythmic, Stately, Social, Driving. It should sound like this: The sound is defined by clear, melodic phrasing in 8-bar blocks. Jigs provide a bouncy, triple-feel (6/8), while reels offer a driving, steady pulse (2/4). The music is designed to cue specific figure changes at the start of each strain. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
   "tracks": [
    {
     "id": "theme",
@@ -699,13 +690,13 @@
     "id": "lesson_slow",
     "use": "chapters: step practice",
     "length_s": 240,
-    "tempo_bpm": 77
+    "tempo_bpm": null
    },
    {
     "id": "lesson_full",
     "use": "chapters: dance it to the music",
     "length_s": 240,
-    "tempo_bpm": 110
+    "tempo_bpm": null
    }
   ],
   "rules": [
@@ -844,6 +835,7 @@
   "steps_as_taught": []
  },
  "gaps": [
+  "tempo (bpm)",
   "a verified recording to listen to"
  ],
  "sources": [
@@ -858,6 +850,6 @@
  "claims_verified": 7,
  "claims": 7,
  "polished": false,
- "input_fingerprint": "d0c269f8e7df4e5cb45e78894d392fb3d7e2cff2689abb8f7857a30bf478eeb5",
+ "input_fingerprint": "e42c856856f7a8b671da765baefff67713da176f90a58e7c1d24158755eb7baa",
  "hero_checked": "pass"
 }

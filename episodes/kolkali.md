@@ -93,11 +93,11 @@ NARRATION: Sources: 3 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Learn the basic circular walking step and rhythm. · 13 min
+## Chapter 1 · First steps — the first steps of Kolkali · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Learn the basic circular walking step and rhythm..
-NARRATION: Level: Level 1. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Kolkali.
+NARRATION: Level: beginner. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -120,7 +120,6 @@ NEEDS: tempo, meter
 NARRATION: Step 1: Circular formation step keeping rhythm with special steps
 NARRATION: Step 2: Expanding and contracting the circle
 NARRATION: Footwork from the sources: Special steps and footwork borrowed directly from Kalarippayattu
-NARRATION: Drill: Walk in a circle maintaining even spacing.
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -128,7 +127,6 @@ COUNTS: 1-2-3-4 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Striking two-foot-long sticks in attack and defense patterns
-NARRATION: Drill: Keep basic time to a slow drum beat.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4 · repetitions: 3
@@ -144,9 +142,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Teachers of this dance warn against: the teacher corrects the students' timing and the way they hold the sticks
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the stick-striking patterns while seated in a chair, keeping upper body movements moderate. · For children: A rhythmic stick-tapping game performed in a circle where children match their strikes to a steady drumbeat.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the stick-striking patterns while seated in a chair, keeping upper body movements moderate. · For children: A rhythmic stick-tapping game performed in a circle where children match their strikes to a steady drumbeat. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4.
@@ -156,18 +152,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Learn the basic circular walking step and rhythm..
+NARRATION: You can now: the first steps of Kolkali.
 NARRATION: Kolkali is performed on festive and social occasions, such as marriage ceremonies in Lakshadweep.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Introduce stick striking in pairs. · 13 min
+## Chapter 2 · Building the dance — the building the dance of Kolkali · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Introduce stick striking in pairs..
-NARRATION: Level: Level 2. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Kolkali.
+NARRATION: Level: intermediate. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -189,7 +185,6 @@ NEEDS: tempo, meter
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Circular formation step keeping rhythm with special steps
 NARRATION: Step 2: Expanding and contracting the circle
-NARRATION: Drill: Tap sticks on alternating counts.
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -198,7 +193,6 @@ COUNTS: 1-2-3-4 · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Striking two-foot-long sticks in attack and defense patterns
 NARRATION: Stick Striking Circle: Dancers move in an expanding and contracting circle while striking two-foot sticks together.
-NARRATION: Drill: Practice expanding and contracting the circle radius.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -215,9 +209,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Teachers of this dance warn against: the teacher corrects the students' timing and the way they hold the sticks
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the stick-striking patterns while seated in a chair, keeping upper body movements moderate. · For children: A rhythmic stick-tapping game performed in a circle where children match their strikes to a steady drumbeat.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the stick-striking patterns while seated in a chair, keeping upper body movements moderate. · For children: A rhythmic stick-tapping game performed in a circle where children match their strikes to a steady drumbeat. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4.
@@ -227,17 +219,17 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Introduce stick striking in pairs..
+NARRATION: You can now: the building the dance of Kolkali.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Execute deep bends and accelerated tempo. · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Kolkali · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Execute deep bends and accelerated tempo..
-NARRATION: Level: Level 3. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Kolkali.
+NARRATION: Level: advanced. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -259,7 +251,6 @@ NEEDS: tempo, meter
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Expanding and contracting the circle
 NARRATION: Step 2: Striking two-foot-long sticks in attack and defense patterns
-NARRATION: Drill: Incorporate deep knee bends modeled on martial postures.
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -267,7 +258,6 @@ COUNTS: 1-2-3-4 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Stick Striking Circle: Dancers move in an expanding and contracting circle while striking two-foot sticks together.
-NARRATION: Drill: Practice the gradual tempo acceleration leading to the climax.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -284,9 +274,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Teachers of this dance warn against: the teacher corrects the students' timing and the way they hold the sticks
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the stick-striking patterns while seated in a chair, keeping upper body movements moderate. · For children: A rhythmic stick-tapping game performed in a circle where children match their strikes to a steady drumbeat.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the stick-striking patterns while seated in a chair, keeping upper body movements moderate. · For children: A rhythmic stick-tapping game performed in a circle where children match their strikes to a steady drumbeat. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4.
@@ -296,7 +284,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Execute deep bends and accelerated tempo..
+NARRATION: You can now: the dancing it fully of Kolkali.
 NARRATION: Kolkali belongs to a lineage of Kerala performing arts that evolved from Kalarippayattu, alongside related forms such as Parichhamuttumkali, Velakali, Oachirakah, and Yatrakali.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

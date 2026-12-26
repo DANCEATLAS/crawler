@@ -69,7 +69,7 @@
    "level_notes": "Beginners should focus on maintaining the circle's rhythm without breaking the handhold."
   },
   "music_profile": {
-   "tempo_bpm": "90-110",
+   "tempo_bpm": "not described in sources",
    "meter": "5/8 or 7/8",
    "rhythm_pattern": "Short-short-long or Long-short-short depending on the specific variant.",
    "instruments": [
@@ -133,22 +133,13 @@
     "A close-up of the lyra player's fingers and the dancers' feet in sync.",
     "The dance moving from a private courtyard into the public square."
    ],
-   "lesson_ladder": [
-    {
-     "level": "The Pulse",
-     "goal": "Internalize the 5/8 rhythm",
-     "drills": [
-      "Clapping the rhythm with the lyra",
-      "Stepping in place to the beat"
-     ]
-    }
-   ],
+   "lesson_ladder": [],
    "visual_motifs": [
     "The circular chain of hands",
     "The wooden bow of the lyra",
     "Dust rising from the feet on dry ground"
    ],
-   "instructor_persona": "A respected community elder or a lead dancer from a Pontic cultural union.",
+   "instructor_persona": "",
    "music_cue": "A solo Pontic lyra melody that gradually adds a davul drum."
   },
   "connections": [
@@ -160,25 +151,7 @@
   ],
   "tradition_status": "living",
   "adaptations": {
-   "seniors": {
-    "seated_version": "Perform the rhythmic foot taps while seated, focusing on the upper body sway and hand-holding motion.",
-    "standing_version": "Reduce the travel distance of the steps and use a chair for balance if the circle is not supportive.",
-    "tempo_and_range": "Slower tempo, smaller steps.",
-    "counts": "1-2, 1-2-3",
-    "avoid": [
-     "Rapid weight shifts",
-     "Long periods of standing without support"
-    ]
-   },
-   "children": {
-    "game_version": "A 'follow the leader' game where the leader changes the direction of the circle.",
-    "duration_minutes": "3",
-    "counts": "Simple 1-2-3-4-5 counts",
-    "avoid": [
-     "Complex syncopation",
-     "Over-tightening the hand grip"
-    ]
-   },
+   "withheld": "not written: nothing in the sources teaches it",
    "derived": true
   },
   "confidence": 0.7,
@@ -247,5 +220,10 @@
  "unesco_ref": null,
  "unesco_related": null,
  "coords": null,
- "llm_calls": 44
+ "llm_calls": 44,
+ "tempo_check": {
+  "on": "2026-12-26",
+  "stands_in_the_sources": false,
+  "was": "90-110"
+ }
 }

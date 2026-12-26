@@ -88,10 +88,10 @@ NARRATION: Sources: 5 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Understand the 3/4 rhythm and basic stepping · 13 min
+## Chapter 1 · First steps — the first steps of Landler · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Understand the 3/4 rhythm and basic stepping.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Landler.
 NARRATION: Level: beginner. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
@@ -112,7 +112,6 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NARRATION: Step 1: Hopping step on 3/4 meter
 NARRATION: Step 2: Stamping movement
 NARRATION: Footwork from the sources: hopping and stamping
-NARRATION: Drill: Listen to a 60-120 BPM 3/4 Ländler melody
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -120,7 +119,6 @@ COUNTS: down-up-up · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Intricate arm-hold execution
-NARRATION: Drill: Practice basic step patterns
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: down-up-up · repetitions: 3
@@ -129,7 +127,6 @@ COUNTS: down-up-up · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Maintain posture in circle formation
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -137,9 +134,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: hobnail boots in modern dance halls
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Seated upper-body arm figure practice without hops · For children: Circle hopping game to 3/4 music
 MUSIC: silence
-OPTIONS: Seated or supported option: Seated upper-body arm figure practice without hops · For children: Circle hopping game to 3/4 music (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: down-up-up.
@@ -149,7 +144,7 @@ ON SCREEN: Track: lesson_full at 60 bpm
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Understand the 3/4 rhythm and basic stepping.
+NARRATION: You can now: the first steps of Landler.
 NARRATION: The Ländler served as a vital social and courtship dance in Alpine communities, functioning as a Werbetanz where a young man demonstrated his skill and agility to woo a partner.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
@@ -203,9 +198,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: hobnail boots in modern dance halls
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Seated upper-body arm figure practice without hops · For children: Circle hopping game to 3/4 music
 MUSIC: silence
-OPTIONS: Seated or supported option: Seated upper-body arm figure practice without hops · For children: Circle hopping game to 3/4 music (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: down-up-up.
@@ -268,9 +261,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: hobnail boots in modern dance halls
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Seated upper-body arm figure practice without hops · For children: Circle hopping game to 3/4 music
 MUSIC: silence
-OPTIONS: Seated or supported option: Seated upper-body arm figure practice without hops · For children: Circle hopping game to 3/4 music (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: down-up-up.

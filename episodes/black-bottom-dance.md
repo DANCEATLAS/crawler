@@ -92,11 +92,11 @@ NARRATION: Sources: 5 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the initial forward hop and sliding recovery in syncopated 4/4 time. · 13 min
+## Chapter 1 · First steps — the first steps of Black Bottom (dance) · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the initial forward hop and sliding recovery in syncopated 4/4 time..
-NARRATION: Level: Level 1: The Bounce and Doodle. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Black Bottom (dance).
+NARRATION: Level: beginner. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -120,7 +120,6 @@ NEEDS: tempo
 NARRATION: Step 1: Hop down front: Take a spring or hop forward onto the balls of the feet.
 NARRATION: Step 2: Doodle back: Slide both feet backward along the floor.
 NARRATION: Footwork from the sources: Hopping forward on counts 1-2, sliding backwards (doodling) on 3-4, shuffling forward with hips leading on the mooch, and stepping into a deep hobbling break.
-NARRATION: Drill: Practice 8 counts of relaxed, bent-knee forward hops landing softly on the balls of the feet.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -129,7 +128,6 @@ COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Mooch left and right: Shuffle forward to the left and right, initiating movement with the hips leading before the feet.
 NARRATION: Step 4: Mess around: Place both hands firmly on hips and rotate the pelvis and torso in a circular motion.
-NARRATION: Drill: Execute the 'doodle back' slide, dragging feet backward while maintaining a grounded center.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
@@ -138,7 +136,6 @@ COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Combine the hop down front with the doodle back across four 8-counts at 100 BPM.
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -146,9 +143,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid stiff, upright posture without hip engagement; do not perform the hobbling drop without proper knee alignment.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the routine seated on a sturdy chair: tap toes forward for the hop, slide heels back for the doodle, articulate hip shifts from the chair for the mooch, and circle the torso for the mess around. · For children: 'Muddy River Shuffle': Children pretend they are walking through sticky mud along the river, sliding forward on the mooch and hobbling to pull their feet free before giving a loud rear slap on freeze counts.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the routine seated on a sturdy chair: tap toes forward for the hop, slide heels back for the doodle, articulate hip shifts from the chair for the mooch, and circle the torso for the mess around. · For children: 'Muddy River Shuffle': Children pretend they are walking through sticky mud along the river, sliding forward on the mooch and hobbling to pull their feet free before giving a loud rear slap on freeze counts. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).
@@ -158,18 +153,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the initial forward hop and sliding recovery in syncopated 4/4 time..
+NARRATION: You can now: the first steps of Black Bottom (dance).
 NARRATION: Originally an exuberant social and stage tradition in southern African American communities and traveling tent shows, the Black Bottom became an emblem of Jazz Age youth culture and rebellion against social restraint.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Isolate hip movements to lead the shuffle and execute smooth pelvic circles. · 13 min
+## Chapter 2 · Building the dance — the building the dance of Black Bottom (dance) · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Isolate hip movements to lead the shuffle and execute smooth pelvic circles..
-NARRATION: Level: Level 2: The Mooch and Mess Around. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Black Bottom (dance).
+NARRATION: Level: intermediate. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -192,7 +187,6 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Break a leg: Step down into a low, hobbling stance near the ground, mimicking pulling feet out of heavy mud.
 NARRATION: Step 2: Rear slap: Conclude the sequence with a crisp slap on the rear end.
-NARRATION: Drill: Practice shifting hips left and right before allowing the feet to follow in a forward shuffle.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -201,7 +195,6 @@ COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: The Mooch: A forward shuffle step to the left and right where the hips lead out before the feet follow.
 NARRATION: Mess Around: A circular swirling of the pelvis and hips executed with hands anchored on the hips.
-NARRATION: Drill: Anchor hands on waist and drill 8-count circular hip rotations ('mess around').
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -211,7 +204,6 @@ COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Link mooch shuffles directly into two rotations of the mess around.
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -219,9 +211,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid stiff, upright posture without hip engagement; do not perform the hobbling drop without proper knee alignment.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the routine seated on a sturdy chair: tap toes forward for the hop, slide heels back for the doodle, articulate hip shifts from the chair for the mooch, and circle the torso for the mess around. · For children: 'Muddy River Shuffle': Children pretend they are walking through sticky mud along the river, sliding forward on the mooch and hobbling to pull their feet free before giving a loud rear slap on freeze counts.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the routine seated on a sturdy chair: tap toes forward for the hop, slide heels back for the doodle, articulate hip shifts from the chair for the mooch, and circle the torso for the mess around. · For children: 'Muddy River Shuffle': Children pretend they are walking through sticky mud along the river, sliding forward on the mooch and hobbling to pull their feet free before giving a loud rear slap on freeze counts. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).
@@ -231,18 +221,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Isolate hip movements to lead the shuffle and execute smooth pelvic circles..
+NARRATION: You can now: the building the dance of Black Bottom (dance).
 NARRATION: Key historical figures include African American dancer-choreographer Billy Pierce, who introduced the dance to Broadway; choreographer Buddy Bradley, who developed routines for Broadway performers; and songwriter Perry Bradford, who documented the choreography in print.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Integrate the low hobble step and posterior slap into a continuous stage-ready routine. · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Black Bottom (dance) · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Integrate the low hobble step and posterior slap into a continuous stage-ready routine..
-NARRATION: Level: Level 3: Breaking a Leg and Finishing Touches. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Black Bottom (dance).
+NARRATION: Level: advanced. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -265,7 +255,6 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Break a leg: Step down into a low, hobbling stance near the ground, mimicking pulling feet out of heavy mud.
 NARRATION: Step 2: Rear slap: Conclude the sequence with a crisp slap on the rear end.
-NARRATION: Drill: Drill the 'break a leg' hobble, lowering the center of gravity while stepping side-to-side.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -274,7 +263,6 @@ COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Break a Leg: An exaggerated hobbling step taking the dancer low to the ground as if extricating boots from deep mud.
 NARRATION: Rear Slap: A signature sharp hand slap against the dancer's posterior to accent a rhythmic beat.
-NARRATION: Drill: Incorporate the comedic rear slap precisely on the final upbeat.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -284,7 +272,6 @@ COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Run the full historic six-part Bradford routine up to tempo at 200 BPM.
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -292,9 +279,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid stiff, upright posture without hip engagement; do not perform the hobbling drop without proper knee alignment.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the routine seated on a sturdy chair: tap toes forward for the hop, slide heels back for the doodle, articulate hip shifts from the chair for the mooch, and circle the torso for the mess around. · For children: 'Muddy River Shuffle': Children pretend they are walking through sticky mud along the river, sliding forward on the mooch and hobbling to pull their feet free before giving a loud rear slap on freeze counts.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the routine seated on a sturdy chair: tap toes forward for the hop, slide heels back for the doodle, articulate hip shifts from the chair for the mooch, and circle the torso for the mess around. · For children: 'Muddy River Shuffle': Children pretend they are walking through sticky mud along the river, sliding forward on the mooch and hobbling to pull their feet free before giving a loud rear slap on freeze counts. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).
@@ -304,7 +289,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Integrate the low hobble step and posterior slap into a continuous stage-ready routine..
+NARRATION: You can now: the dancing it fully of Black Bottom (dance).
 NARRATION: The Black Bottom evolved out of African American social dances, minstrel dance forms, and tent show finale routines in the early 20th-century American South.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

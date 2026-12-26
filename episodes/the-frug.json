@@ -2,7 +2,7 @@
  "slug": "the-frug",
  "name": "The Frug",
  "pack_version": "e2",
- "built_at": "2026-12-26T03:48:19Z",
+ "built_at": "2026-12-26T07:57:21Z",
  "researched_at": "2026-11-23T22:13:27Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -125,7 +125,7 @@
      "The dance is performed to mid-1960s pop and rock music.",
      "The music typically features a strong 4/4 beat with a prominent backbeat, often provided by drums, electric guitars, and bass.",
      "Listen for the Electric guitar, Drums, Bass guitar, Saxophone.",
-     "The pulse is 4/4 at about 120 beats a minute.",
+     "The pulse is 4/4.",
      "A driving mid-tempo rock or pop sound with a prominent snare drum backbeat and jangly electric guitars, typical of the 1964-1966 era."
     ],
     "on_screen": [
@@ -133,7 +133,10 @@
      "Listen later: Rock Lobster — The B-52s; Frug — Rilo Kiley; RKives — Rilo Kiley (2013)",
      "Waveform or rhythm-pattern graphic: Heavy backbeat on 2 and 4"
     ],
-    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original"
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "tempo"
+    ]
    },
    {
     "code": "costume",
@@ -218,16 +221,16 @@
   {
    "chapter": 1,
    "title": "First steps",
-   "goal": "Master the lateral hip shift.",
-   "level": "The Foundation",
+   "goal": "the first steps of The Frug",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 1 — First steps. Today: Master the lateral hip shift..",
-      "Level: The Foundation. Difficulty of the dance overall: beginner."
+      "Chapter 1 — First steps. Today: the first steps of The Frug.",
+      "Level: beginner. Difficulty of the dance overall: beginner."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -259,9 +262,12 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 84 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
@@ -270,8 +276,7 @@
      "narration": [
       "Step 1: Stand with feet shoulder-width apart, knees slightly bent.",
       "Step 2: Shift weight subtly between feet without lifting them from the floor.",
-      "Footwork from the sources: Stationary; feet stay planted on the floor.",
-      "Drill: Stand still and isolate hips side-to-side."
+      "Footwork from the sources: Stationary; feet stay planted on the floor."
      ],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); three repetitions",
@@ -287,8 +292,7 @@
      "duration_s": 150,
      "narration": [
       "Step 3: Drive the hips laterally from left to right in time with the music.",
-      "Step 4: Keep the upper torso relatively loose to absorb the hip motion.",
-      "Drill: Match hip shifts to a 4/4 metronome."
+      "Step 4: Keep the upper torso relatively loose to absorb the hip motion."
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo"
@@ -304,8 +308,7 @@
      "narration": [
       "Step A, then Step B, without stopping. Slow first.",
       "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: Add a slight knee bounce to the hip rhythm."
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
      ],
      "on_screen": [
       "Split screen: front view / back view",
@@ -321,14 +324,10 @@
       "Avoid excessive traveling; the essence of the Frug is staying in one spot."
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Perform the lateral hip shifts while seated in a firm chair, keeping feet flat on the floor. · For children: A 'statue' game where children must Frug during the music and freeze in a Fosse-style pose when it stops."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Perform the lateral hip shifts while seated in a firm chair, keeping feet flat on the floor.",
-      "For children: A 'statue' game where children must Frug during the music and freeze in a Fosse-style pose when it stops."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -341,7 +340,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 120 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -350,7 +349,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Master the lateral hip shift..",
+      "You can now: the first steps of The Frug.",
       "The Frug served as a social outlet for youth in the 1960s.",
       "Next: Chapter 2."
      ],
@@ -365,16 +364,16 @@
   {
    "chapter": 2,
    "title": "Building the dance",
-   "goal": "Incorporate 1960s arm motifs.",
-   "level": "The Fad Arms",
+   "goal": "the building the dance of The Frug",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 2 — Building the dance. Today: Incorporate 1960s arm motifs..",
-      "Level: The Fad Arms. Difficulty of the dance overall: beginner."
+      "Chapter 2 — Building the dance. Today: the building the dance of The Frug.",
+      "Level: intermediate. Difficulty of the dance overall: beginner."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -406,17 +405,19 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 84 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
      "narration": [
-      "Step 1: Incorporate improvised arm movements such as the 'Swim' or 'Monkey' gestures.",
-      "Drill: Practice 'The Swim' arm strokes while fruging."
+      "Step 1: Incorporate improvised arm movements such as the 'Swim' or 'Monkey' gestures."
      ],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); three repetitions",
@@ -432,8 +433,7 @@
      "duration_s": 150,
      "narration": [
       "The Aloof: A stylized, detached posture with minimal movement, popularized by Bob Fosse.",
-      "The Heavyweight: A more aggressive, grounded movement phase in Fosse's choreography.",
-      "Drill: Practice 'The Monkey' arm reaches."
+      "The Heavyweight: A more aggressive, grounded movement phase in Fosse's choreography."
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo",
@@ -450,8 +450,7 @@
      "narration": [
       "Step A, then Step B, without stopping. Slow first.",
       "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: Switch between arm styles every 8 counts."
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
      ],
      "on_screen": [
       "Split screen: front view / back view",
@@ -467,14 +466,10 @@
       "Avoid excessive traveling; the essence of the Frug is staying in one spot."
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Perform the lateral hip shifts while seated in a firm chair, keeping feet flat on the floor. · For children: A 'statue' game where children must Frug during the music and freeze in a Fosse-style pose when it stops."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Perform the lateral hip shifts while seated in a firm chair, keeping feet flat on the floor.",
-      "For children: A 'statue' game where children must Frug during the music and freeze in a Fosse-style pose when it stops."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -487,7 +482,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 120 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -496,7 +491,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Incorporate 1960s arm motifs..",
+      "You can now: the building the dance of The Frug.",
       "Bob Fosse is the most prominent figure associated with the dance, having choreographed 'The Rich Man's Frug' for the film Sweet Charity.",
       "Next: Chapter 3."
      ],
@@ -511,16 +506,16 @@
   {
    "chapter": 3,
    "title": "Dancing it fully",
-   "goal": "Add theatrical precision.",
-   "level": "The Fosse Style",
+   "goal": "the dancing it fully of The Frug",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 3 — Dancing it fully. Today: Add theatrical precision..",
-      "Level: The Fosse Style. Difficulty of the dance overall: beginner."
+      "Chapter 3 — Dancing it fully. Today: the dancing it fully of The Frug.",
+      "Level: advanced. Difficulty of the dance overall: beginner."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -552,9 +547,12 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 84 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
@@ -562,8 +560,7 @@
      "duration_s": 150,
      "narration": [
       "Step 1: Keep the upper torso relatively loose to absorb the hip motion.",
-      "Step 2: Incorporate improvised arm movements such as the 'Swim' or 'Monkey' gestures.",
-      "Drill: Practice 'The Aloof' with a frozen upper body."
+      "Step 2: Incorporate improvised arm movements such as the 'Swim' or 'Monkey' gestures."
      ],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); three repetitions",
@@ -579,8 +576,7 @@
      "duration_s": 150,
      "narration": [
       "The Aloof: A stylized, detached posture with minimal movement, popularized by Bob Fosse.",
-      "The Heavyweight: A more aggressive, grounded movement phase in Fosse's choreography.",
-      "Drill: Execute sharp, angular arm poses on the backbeat."
+      "The Heavyweight: A more aggressive, grounded movement phase in Fosse's choreography."
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo",
@@ -597,8 +593,7 @@
      "narration": [
       "Step A, then Step B, without stopping. Slow first.",
       "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: Combine stationary feet with high-intensity torso 'dissonance'."
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
      ],
      "on_screen": [
       "Split screen: front view / back view",
@@ -614,14 +609,10 @@
       "Avoid excessive traveling; the essence of the Frug is staying in one spot."
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Perform the lateral hip shifts while seated in a firm chair, keeping feet flat on the floor. · For children: A 'statue' game where children must Frug during the music and freeze in a Fosse-style pose when it stops."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Perform the lateral hip shifts while seated in a firm chair, keeping feet flat on the floor.",
-      "For children: A 'statue' game where children must Frug during the music and freeze in a Fosse-style pose when it stops."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -634,7 +625,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 120 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -643,7 +634,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Add theatrical precision..",
+      "You can now: the dancing it fully of The Frug.",
       "The Frug descended from the Chicken and the Twist.",
       "You know the dance. Go and dance it with people."
      ],
@@ -660,7 +651,7 @@
   "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
   "rights_status": "not_assessed",
   "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
-  "tempo_bpm": 120,
+  "tempo_bpm": null,
   "meter": "4/4",
   "rhythm_pattern": "Heavy backbeat on 2 and 4",
   "instruments": [
@@ -683,7 +674,7 @@
    "Frug — Rilo Kiley",
    "RKives — Rilo Kiley (2013)"
   ],
-  "prompt": "Original instrumental composition in the musical world of The Frug (USA). Meter 4/4. Tempo about 120 bpm. Rhythm pattern: Heavy backbeat on 2 and 4. Instruments: Electric guitar, Drums, Bass guitar, Saxophone. Vocal style: Pop/Rock energetic vocals. Form: Verse-chorus structure. Mood: energetic, youthful, rebellious, rhythmic. It should sound like this: A driving mid-tempo rock or pop sound with a prominent snare drum backbeat and jangly electric guitars, typical of the 1964-1966 era. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "prompt": "Original instrumental composition in the musical world of The Frug (USA). Meter 4/4. Rhythm pattern: Heavy backbeat on 2 and 4. Instruments: Electric guitar, Drums, Bass guitar, Saxophone. Vocal style: Pop/Rock energetic vocals. Form: Verse-chorus structure. Mood: energetic, youthful, rebellious, rhythmic. It should sound like this: A driving mid-tempo rock or pop sound with a prominent snare drum backbeat and jangly electric guitars, typical of the 1964-1966 era. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
   "tracks": [
    {
     "id": "theme",
@@ -699,13 +690,13 @@
     "id": "lesson_slow",
     "use": "chapters: step practice",
     "length_s": 240,
-    "tempo_bpm": 84
+    "tempo_bpm": null
    },
    {
     "id": "lesson_full",
     "use": "chapters: dance it to the music",
     "length_s": 240,
-    "tempo_bpm": 120
+    "tempo_bpm": null
    }
   ],
   "rules": [
@@ -764,6 +755,7 @@
   "steps_as_taught": []
  },
  "gaps": [
+  "tempo (bpm)",
   "licensed images (3 needed)",
   "licensed reference footage"
  ],
@@ -774,6 +766,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "22eff7a4306d38e4584a3875f35cbccb40940c9e43dcff74c00d1f7fe804a544",
+ "input_fingerprint": "799680bbb028e9be2533e77389f84966c1ae7b645928833fb35cc78e69ec8789",
  "hero_checked": "pass"
 }

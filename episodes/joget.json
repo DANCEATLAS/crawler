@@ -2,7 +2,7 @@
  "slug": "joget",
  "name": "Joget",
  "pack_version": "e2",
- "built_at": "2026-12-26T03:48:17Z",
+ "built_at": "2026-12-26T07:57:20Z",
  "researched_at": "2026-12-16T20:38:23Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -124,7 +124,7 @@
      "The ensemble is a hybrid of Western and Asian instruments: a violin, a knobbed gong, an optional flute, and at least two rebana or gendang drums.",
      "The music features simultaneous duple- and triple-beat divisions.",
      "Listen for the Violin, Knobbed gong, Rebana, Gendang.",
-     "The pulse is Duple and triple (2/4 and 6/8) at about 140 beats a minute.",
+     "The pulse is Duple and triple (2/4 and 6/8).",
      "A high-pitched, melodic violin leads the melody over a driving, syncopated percussion section of rebana drums and a steady, punctuating gong."
     ],
     "on_screen": [
@@ -132,7 +132,10 @@
      "Verified recording — MISSING",
      "Waveform or rhythm-pattern graphic: Simultaneous duple and triple beat divisions"
     ],
-    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original"
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "tempo"
+    ]
    },
    {
     "code": "costume",
@@ -216,16 +219,16 @@
   {
    "chapter": 1,
    "title": "First steps",
-   "goal": "Master the simultaneous 2/4 and 6/8 bounce",
-   "level": "The Pulse",
+   "goal": "the first steps of Joget",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 1 — First steps. Today: Master the simultaneous 2/4 and 6/8 bounce.",
-      "Level: The Pulse. Difficulty of the dance overall: intermediate."
+      "Chapter 1 — First steps. Today: the first steps of Joget.",
+      "Level: beginner. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -257,9 +260,12 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 98 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
@@ -268,8 +274,7 @@
      "narration": [
       "Step 1: Step forward with the right foot on the first beat",
       "Step 2: Close with the left foot while maintaining a slight bounce",
-      "Footwork from the sources: Quick, light steps often in a four-beat cycle, emphasizing the shift between duple and triple time.",
-      "Drill: Static bouncing to the gong beat"
+      "Footwork from the sources: Quick, light steps often in a four-beat cycle, emphasizing the shift between duple and triple time."
      ],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); three repetitions",
@@ -285,8 +290,7 @@
      "duration_s": 150,
      "narration": [
       "Step 3: Step back with the right foot to return to center",
-      "Step 4: Repeat the sequence starting with the left foot",
-      "Drill: Clapping the triple-beat over a duple-step"
+      "Step 4: Repeat the sequence starting with the left foot"
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo"
@@ -318,14 +322,10 @@
       "Physical contact between partners; overly aggressive movements that break the 'teasing' decorum."
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Perform the teasing hand gestures and rhythmic foot tapping while seated in a sturdy chair. · For children: A 'mirror game' where children must copy the 'teasing' gestures of a leader without touching them."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Perform the teasing hand gestures and rhythmic foot tapping while seated in a sturdy chair.",
-      "For children: A 'mirror game' where children must copy the 'teasing' gestures of a leader without touching them."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -338,7 +338,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 140 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -347,7 +347,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Master the simultaneous 2/4 and 6/8 bounce.",
+      "You can now: the first steps of Joget.",
       "Joget is a social folk dance used for celebration and community bonding.",
       "Next: Chapter 2."
      ],
@@ -362,16 +362,16 @@
   {
    "chapter": 2,
    "title": "Building the dance",
-   "goal": "Execute the forward-backward footwork",
-   "level": "The Tease",
+   "goal": "the building the dance of Joget",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 2 — Building the dance. Today: Execute the forward-backward footwork.",
-      "Level: The Tease. Difficulty of the dance overall: intermediate."
+      "Chapter 2 — Building the dance. Today: the building the dance of Joget.",
+      "Level: intermediate. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -403,17 +403,19 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 98 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
      "narration": [
-      "Step 1: Incorporate a teasing hand gesture, moving hands near the torso without touching the partner",
-      "Drill: Maju Mundur (forward/back) steps in 4 counts"
+      "Step 1: Incorporate a teasing hand gesture, moving hands near the torso without touching the partner"
      ],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); three repetitions",
@@ -428,8 +430,7 @@
      "title": "Step B — the next layer",
      "duration_s": 150,
      "narration": [
-      "Maju Mundur: The basic forward and backward teasing step between partners.",
-      "Drill: Maintaining eye contact without closing the 2-foot gap"
+      "Maju Mundur: The basic forward and backward teasing step between partners."
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo",
@@ -462,14 +463,10 @@
       "Physical contact between partners; overly aggressive movements that break the 'teasing' decorum."
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Perform the teasing hand gestures and rhythmic foot tapping while seated in a sturdy chair. · For children: A 'mirror game' where children must copy the 'teasing' gestures of a leader without touching them."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Perform the teasing hand gestures and rhythmic foot tapping while seated in a sturdy chair.",
-      "For children: A 'mirror game' where children must copy the 'teasing' gestures of a leader without touching them."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -482,7 +479,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 140 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -491,7 +488,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Execute the forward-backward footwork.",
+      "You can now: the building the dance of Joget.",
       "While individual choreographers are not named, the Kristang community and Sri Lankan musicologists like Ruwin Dias highlight the dance's cross-cultural links to Kaffiringna music.",
       "Next: Chapter 3."
      ],
@@ -506,16 +503,16 @@
   {
    "chapter": 3,
    "title": "Dancing it fully",
-   "goal": "Join the communal circle",
-   "level": "The Lambak",
+   "goal": "the dancing it fully of Joget",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 3 — Dancing it fully. Today: Join the communal circle.",
-      "Level: The Lambak. Difficulty of the dance overall: intermediate."
+      "Chapter 3 — Dancing it fully. Today: the dancing it fully of Joget.",
+      "Level: advanced. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -547,9 +544,12 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 98 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
@@ -557,8 +557,7 @@
      "duration_s": 150,
      "narration": [
       "Step 1: Repeat the sequence starting with the left foot",
-      "Step 2: Incorporate a teasing hand gesture, moving hands near the torso without touching the partner",
-      "Drill: Synchronizing steps with a group"
+      "Step 2: Incorporate a teasing hand gesture, moving hands near the torso without touching the partner"
      ],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); three repetitions",
@@ -573,8 +572,7 @@
      "title": "Step B — the next layer",
      "duration_s": 150,
      "narration": [
-      "Maju Mundur: The basic forward and backward teasing step between partners.",
-      "Drill: Adding hand flourishes while maintaining the footwork speed"
+      "Maju Mundur: The basic forward and backward teasing step between partners."
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo",
@@ -607,14 +605,10 @@
       "Physical contact between partners; overly aggressive movements that break the 'teasing' decorum."
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Perform the teasing hand gestures and rhythmic foot tapping while seated in a sturdy chair. · For children: A 'mirror game' where children must copy the 'teasing' gestures of a leader without touching them."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Perform the teasing hand gestures and rhythmic foot tapping while seated in a sturdy chair.",
-      "For children: A 'mirror game' where children must copy the 'teasing' gestures of a leader without touching them."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -627,7 +621,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 140 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -636,7 +630,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Join the communal circle.",
+      "You can now: the dancing it fully of Joget.",
       "Derived from the Portuguese Branyo and Farapeira; related to Sri Lankan Kaffiringna through shared Portuguese melodic influences.",
       "You know the dance. Go and dance it with people."
      ],
@@ -653,7 +647,7 @@
   "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
   "rights_status": "not_assessed",
   "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
-  "tempo_bpm": 140,
+  "tempo_bpm": null,
   "meter": "Duple and triple (2/4 and 6/8)",
   "rhythm_pattern": "Simultaneous duple and triple beat divisions",
   "instruments": [
@@ -673,7 +667,7 @@
   ],
   "sound_description": "A high-pitched, melodic violin leads the melody over a driving, syncopated percussion section of rebana drums and a steady, punctuating gong.",
   "listen_before_composing": [],
-  "prompt": "Original instrumental composition in the musical world of Joget (Malaysia). Meter Duple and triple (2/4 and 6/8). Tempo about 140 bpm. Rhythm pattern: Simultaneous duple and triple beat divisions. Instruments: Violin, Knobbed gong, Rebana, Gendang, Flute. Vocal style: Northeast Malaysian style. Form: Strophic with instrumental interludes for dancing. Mood: lively, teasing, playful, fast. It should sound like this: A high-pitched, melodic violin leads the melody over a driving, syncopated percussion section of rebana drums and a steady, punctuating gong. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "prompt": "Original instrumental composition in the musical world of Joget (Malaysia). Meter Duple and triple (2/4 and 6/8). Rhythm pattern: Simultaneous duple and triple beat divisions. Instruments: Violin, Knobbed gong, Rebana, Gendang, Flute. Vocal style: Northeast Malaysian style. Form: Strophic with instrumental interludes for dancing. Mood: lively, teasing, playful, fast. It should sound like this: A high-pitched, melodic violin leads the melody over a driving, syncopated percussion section of rebana drums and a steady, punctuating gong. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
   "tracks": [
    {
     "id": "theme",
@@ -689,13 +683,13 @@
     "id": "lesson_slow",
     "use": "chapters: step practice",
     "length_s": 240,
-    "tempo_bpm": 98
+    "tempo_bpm": null
    },
    {
     "id": "lesson_full",
     "use": "chapters: dance it to the music",
     "length_s": 240,
-    "tempo_bpm": 140
+    "tempo_bpm": null
    }
   ],
   "rules": [
@@ -807,6 +801,7 @@
   ]
  },
  "gaps": [
+  "tempo (bpm)",
   "a verified recording to listen to",
   "licensed images (3 needed)",
   "licensed reference footage"
@@ -818,6 +813,6 @@
  "claims_verified": 7,
  "claims": 7,
  "polished": false,
- "input_fingerprint": "5d62da5a9d8631446251ebf4a4c29411ccad1c6984e03e71c3a6819164cda3a4",
+ "input_fingerprint": "90ac31b64784b9503e2a5cd70e585c4dc63da4e64c4a45ea9cc4f191338eb426",
  "hero_checked": "pass"
 }

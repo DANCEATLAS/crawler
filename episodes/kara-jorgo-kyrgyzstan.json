@@ -2,7 +2,7 @@
  "slug": "kara-jorgo-kyrgyzstan",
  "name": "Kara Jorgo",
  "pack_version": "e2",
- "built_at": "2026-12-26T03:48:18Z",
+ "built_at": "2026-12-26T07:57:20Z",
  "researched_at": "2026-12-16T20:40:20Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -125,7 +125,7 @@
      "The dance is traditionally performed to a 'kui', a Kazakh instrumental song.",
      "The primary instrument is the dombyra, which provides the rhythmic structure.",
      "Listen for the Dombyra, Kobyz, Dauylpaz.",
-     "The pulse is 2/4 or 4/4 at about 105 beats a minute.",
+     "The pulse is 2/4 or 4/4.",
      "A driving, percussive string sound dominated by the dombyra, creating a rhythmic 'clattering' effect that suggests galloping or ambling hooves."
     ],
     "on_screen": [
@@ -133,7 +133,10 @@
      "Listen later: Kara Jorga — Arystan Shadetuly",
      "Waveform or rhythm-pattern graphic: Steady, driving eighth-note pulse mimicking a horse's gait."
     ],
-    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original"
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "tempo"
+    ]
    },
    {
     "code": "costume",
@@ -217,16 +220,16 @@
   {
    "chapter": 1,
    "title": "First steps",
-   "goal": "Master the basic ambling step.",
-   "level": "The Pulse",
+   "goal": "the first steps of Kara Jorgo",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 1 — First steps. Today: Master the basic ambling step..",
-      "Level: The Pulse. Difficulty of the dance overall: intermediate."
+      "Chapter 1 — First steps. Today: the first steps of Kara Jorgo.",
+      "Level: beginner. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -258,9 +261,12 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 73 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
@@ -269,8 +275,7 @@
      "narration": [
       "Step 1: Stand with feet shoulder-width apart, knees slightly soft.",
       "Step 2: Isolate the shoulders, lifting and dropping them in a rhythmic 'shaking' motion.",
-      "Footwork from the sources: Rhythmic stepping or shuffling that maintains the 'ambling' tempo.",
-      "Drill: Marching in place to the dombyra beat"
+      "Footwork from the sources: Rhythmic stepping or shuffling that maintains the 'ambling' tempo."
      ],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); three repetitions",
@@ -286,8 +291,7 @@
      "duration_s": 150,
      "narration": [
       "Step 3: Rotate the wrists and elbows to mimic the movement of a horse's legs or mane.",
-      "Step 4: Step in time with the dombyra rhythm, maintaining a steady, ambling pace.",
-      "Drill: Shifting weight with a slight 'bounce' in the knees"
+      "Step 4: Step in time with the dombyra rhythm, maintaining a steady, ambling pace."
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo"
@@ -303,8 +307,7 @@
      "narration": [
       "Step A, then Step B, without stopping. Slow first.",
       "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: Walking in a circle while maintaining the tempo"
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
      ],
      "on_screen": [
       "Split screen: front view / back view",
@@ -320,14 +323,10 @@
       "Stiffness in the upper body; the dance requires 'loose' joints to be authentic."
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Perform the 'dance of joints' entirely from a chair, focusing on shoulder and wrist isolations. · For children: A 'follow the leader' game where children mimic different horse movements (walking, ambling, shaking mane)."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Perform the 'dance of joints' entirely from a chair, focusing on shoulder and wrist isolations.",
-      "For children: A 'follow the leader' game where children mimic different horse movements (walking, ambling, shaking mane)."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -340,7 +339,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 105 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -349,7 +348,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Master the basic ambling step..",
+      "You can now: the first steps of Kara Jorgo.",
       "Originally a ritualistic and festive dance, it now serves as a national symbol and a marker of cultural identity for the Kazakh and Kyrgyz people, particularly the diaspora.",
       "Next: Chapter 2."
      ],
@@ -364,16 +363,16 @@
   {
    "chapter": 2,
    "title": "Building the dance",
-   "goal": "Isolate the shoulders and wrists.",
-   "level": "The Joints",
+   "goal": "the building the dance of Kara Jorgo",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 2 — Building the dance. Today: Isolate the shoulders and wrists..",
-      "Level: The Joints. Difficulty of the dance overall: intermediate."
+      "Chapter 2 — Building the dance. Today: the building the dance of Kara Jorgo.",
+      "Level: intermediate. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -405,17 +404,19 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 73 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
      "narration": [
-      "Step 1: Coordinate shoulder shakes with hand gestures that suggest scanning the horizon or holding reins.",
-      "Drill: Rhythmic shoulder shrugging (up/down)"
+      "Step 1: Coordinate shoulder shakes with hand gestures that suggest scanning the horizon or holding reins."
      ],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); three repetitions",
@@ -431,8 +432,7 @@
      "duration_s": 150,
      "narration": [
       "Shoulder Shake: Rapid up-and-down or forward-back isolation of the shoulder joints.",
-      "The Ambler: A rhythmic step that mimics the specific 'jorga' gait of a horse.",
-      "Drill: Wrist circles in time with the music"
+      "The Ambler: A rhythmic step that mimics the specific 'jorga' gait of a horse."
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo",
@@ -449,8 +449,7 @@
      "narration": [
       "Step A, then Step B, without stopping. Slow first.",
       "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: Combining shoulder shakes with arm extensions"
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
      ],
      "on_screen": [
       "Split screen: front view / back view",
@@ -466,14 +465,10 @@
       "Stiffness in the upper body; the dance requires 'loose' joints to be authentic."
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Perform the 'dance of joints' entirely from a chair, focusing on shoulder and wrist isolations. · For children: A 'follow the leader' game where children mimic different horse movements (walking, ambling, shaking mane)."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Perform the 'dance of joints' entirely from a chair, focusing on shoulder and wrist isolations.",
-      "For children: A 'follow the leader' game where children mimic different horse movements (walking, ambling, shaking mane)."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -486,7 +481,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 105 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -495,7 +490,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Isolate the shoulders and wrists..",
+      "You can now: the building the dance of Kara Jorgo.",
       "Arystan Shadetuly is a key professional dancer credited with popularizing the dance in the post-independence period.",
       "Next: Chapter 3."
      ],
@@ -510,16 +505,16 @@
   {
    "chapter": 3,
    "title": "Dancing it fully",
-   "goal": "Combine upper and lower body movements.",
-   "level": "The Stallion",
+   "goal": "the dancing it fully of Kara Jorgo",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 3 — Dancing it fully. Today: Combine upper and lower body movements..",
-      "Level: The Stallion. Difficulty of the dance overall: intermediate."
+      "Chapter 3 — Dancing it fully. Today: the dancing it fully of Kara Jorgo.",
+      "Level: advanced. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -551,9 +546,12 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 73 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
@@ -561,8 +559,7 @@
      "duration_s": 150,
      "narration": [
       "Step 1: Step in time with the dombyra rhythm, maintaining a steady, ambling pace.",
-      "Step 2: Coordinate shoulder shakes with hand gestures that suggest scanning the horizon or holding reins.",
-      "Drill: Full body coordination of steps and shakes"
+      "Step 2: Coordinate shoulder shakes with hand gestures that suggest scanning the horizon or holding reins."
      ],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); three repetitions",
@@ -578,8 +575,7 @@
      "duration_s": 150,
      "narration": [
       "Shoulder Shake: Rapid up-and-down or forward-back isolation of the shoulder joints.",
-      "The Ambler: A rhythmic step that mimics the specific 'jorga' gait of a horse.",
-      "Drill: Mimicking the horse's mane toss with head and neck"
+      "The Ambler: A rhythmic step that mimics the specific 'jorga' gait of a horse."
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo",
@@ -596,8 +592,7 @@
      "narration": [
       "Step A, then Step B, without stopping. Slow first.",
       "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: Performing the sequence at increasing speeds"
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
      ],
      "on_screen": [
       "Split screen: front view / back view",
@@ -613,14 +608,10 @@
       "Stiffness in the upper body; the dance requires 'loose' joints to be authentic."
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Perform the 'dance of joints' entirely from a chair, focusing on shoulder and wrist isolations. · For children: A 'follow the leader' game where children mimic different horse movements (walking, ambling, shaking mane)."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Perform the 'dance of joints' entirely from a chair, focusing on shoulder and wrist isolations.",
-      "For children: A 'follow the leader' game where children mimic different horse movements (walking, ambling, shaking mane)."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -633,7 +624,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 105 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -642,7 +633,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Combine upper and lower body movements..",
+      "You can now: the dancing it fully of Kara Jorgo.",
       "The dance is a subclass of folk dance and is related to other nomadic animal-mimicry traditions of Central Asia.",
       "You know the dance. Go and dance it with people."
      ],
@@ -659,7 +650,7 @@
   "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
   "rights_status": "not_assessed",
   "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
-  "tempo_bpm": 105,
+  "tempo_bpm": null,
   "meter": "2/4 or 4/4",
   "rhythm_pattern": "Steady, driving eighth-note pulse mimicking a horse's gait.",
   "instruments": [
@@ -679,7 +670,7 @@
   "listen_before_composing": [
    "Kara Jorga — Arystan Shadetuly"
   ],
-  "prompt": "Original instrumental composition in the musical world of Kara Jorgo (Kazakhstan, Kyrgyzstan). Meter 2/4 or 4/4. Tempo about 105 bpm. Rhythm pattern: Steady, driving eighth-note pulse mimicking a horse's gait.. Instruments: Dombyra, Kobyz, Dauylpaz. Vocal style: Primarily instrumental (kui), though modern pop versions may include vocals.. Form: Kui (instrumental composition). Mood: energetic, rhythmic, nomadic, persistent. It should sound like this: A driving, percussive string sound dominated by the dombyra, creating a rhythmic 'clattering' effect that suggests galloping or ambling hooves. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "prompt": "Original instrumental composition in the musical world of Kara Jorgo (Kazakhstan, Kyrgyzstan). Meter 2/4 or 4/4. Rhythm pattern: Steady, driving eighth-note pulse mimicking a horse's gait.. Instruments: Dombyra, Kobyz, Dauylpaz. Vocal style: Primarily instrumental (kui), though modern pop versions may include vocals.. Form: Kui (instrumental composition). Mood: energetic, rhythmic, nomadic, persistent. It should sound like this: A driving, percussive string sound dominated by the dombyra, creating a rhythmic 'clattering' effect that suggests galloping or ambling hooves. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
   "tracks": [
    {
     "id": "theme",
@@ -695,13 +686,13 @@
     "id": "lesson_slow",
     "use": "chapters: step practice",
     "length_s": 240,
-    "tempo_bpm": 73
+    "tempo_bpm": null
    },
    {
     "id": "lesson_full",
     "use": "chapters: dance it to the music",
     "length_s": 240,
-    "tempo_bpm": 105
+    "tempo_bpm": null
    }
   ],
   "rules": [
@@ -771,6 +762,7 @@
   "steps_as_taught": []
  },
  "gaps": [
+  "tempo (bpm)",
   "a verified recording to listen to",
   "licensed images (3 needed)",
   "licensed reference footage"
@@ -782,6 +774,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "b2c7d31b3648fd87d476ebdaa14c69e453ba8893394ed5b9e2f62f3753565dfd",
+ "input_fingerprint": "be043a88bce8e29e92bb48b40d00a8a034da9a33e9cb909954ec3be9a68f8c4a",
  "hero_checked": "pass"
 }

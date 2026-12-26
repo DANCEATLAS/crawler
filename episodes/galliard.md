@@ -87,10 +87,10 @@ NARRATION: Sources: 9 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the five-step walking pattern (sinkapace). · 13 min
+## Chapter 1 · First steps — the first steps of Galliard · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the five-step walking pattern (sinkapace)..
+NARRATION: Chapter 1 — First steps. Today: the first steps of Galliard.
 NARRATION: Level: beginner. Difficulty of the dance overall: advanced.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
@@ -113,7 +113,6 @@ NEEDS: tempo
 NARRATION: Step 1: Step right foot to the side or forward
 NARRATION: Step 2: Step left foot
 NARRATION: Footwork from the sources: Five steps per measure (cinque passi): three quick alternating steps followed by a major jump cadence and posture landing
-NARRATION: Drill: Step right, step left, step right, step left.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -122,7 +121,6 @@ COUNTS: 1-2-3-1 / 1-hold-2-3-1-2-3 · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Step right foot
 NARRATION: Step 4: Step left foot
-NARRATION: Drill: Practice the weight transfer on the final cadence landing.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-2-3-1 / 1-hold-2-3-1-2-3 · repetitions: 3
@@ -137,9 +135,7 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 ON SCREEN: Correction withheld until evidence is available
-ON SCREEN: Options card: Seated or supported option: Seated foot-tapping and rhythmic arm movements matching the 6/4 meter. · For children: A rhythm-copying game mimicking animal hops and leaps to a 6-beat count.
 MUSIC: silence
-OPTIONS: Seated or supported option: Seated foot-tapping and rhythmic arm movements matching the 6/4 meter. · For children: A rhythm-copying game mimicking animal hops and leaps to a 6-beat count. (options are derived teaching suggestions, not facts from the sources)
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
@@ -150,17 +146,17 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the five-step walking pattern (sinkapace)..
+NARRATION: You can now: the first steps of Galliard.
 NARRATION: Performed at royal courts, state celebrations, and social gatherings, the galliard demonstrated physical vitality, youthful agility, and social grace among the aristocracy, occasionally used as a morale-boosting spectacle.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Add hops and spatial changes. · 13 min
+## Chapter 2 · Building the dance — the building the dance of Galliard · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Add hops and spatial changes..
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Galliard.
 NARRATION: Level: intermediate. Difficulty of the dance overall: advanced.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
@@ -181,7 +177,6 @@ NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Execute a major jump (cadence) and land in posture
-NARRATION: Drill: Incorporate alternating quick hops preceding the cadence.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -190,7 +185,6 @@ COUNTS: 1-2-3-1 / 1-hold-2-3-1-2-3 · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Cinque passi: Five basic steps consisting of three quick steps or hops, a major jump, and a posture landing.
 NARRATION: Lavolta: An intimate hold where the woman is lifted into the air and the couple turns 270 degrees in six beats.
-NARRATION: Drill: Try the lyonnoise partner-switching sequence.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -206,9 +200,7 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 ON SCREEN: Correction withheld until evidence is available
-ON SCREEN: Options card: Seated or supported option: Seated foot-tapping and rhythmic arm movements matching the 6/4 meter. · For children: A rhythm-copying game mimicking animal hops and leaps to a 6-beat count.
 MUSIC: silence
-OPTIONS: Seated or supported option: Seated foot-tapping and rhythmic arm movements matching the 6/4 meter. · For children: A rhythm-copying game mimicking animal hops and leaps to a 6-beat count. (options are derived teaching suggestions, not facts from the sources)
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
@@ -219,17 +211,17 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Add hops and spatial changes..
+NARRATION: You can now: the building the dance of Galliard.
 NARRATION: Queen Elizabeth I of England was a famously dedicated practitioner; John of Austria used the dance to rally troops before Lepanto; dancing masters Fabritio Caroso, Cesare Negri, and Thoinot Arbeau documented its technique.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Execute airborne figures and turns. · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Galliard · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Execute airborne figures and turns..
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Galliard.
 NARRATION: Level: advanced. Difficulty of the dance overall: advanced.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
@@ -251,7 +243,6 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Step left foot
 NARRATION: Step 2: Execute a major jump (cadence) and land in posture
-NARRATION: Drill: Practice the lavolta grip and lift with a partner.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -259,7 +250,6 @@ COUNTS: 1-2-3-1 / 1-hold-2-3-1-2-3 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Salto del fiocco: A tassel kick involving a spin of 180 to 540 degrees to strike a suspended ribbon.
-NARRATION: Drill: Attempt a 180-degree spin targeting a suspended ribbon.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -275,9 +265,7 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 ON SCREEN: Correction withheld until evidence is available
-ON SCREEN: Options card: Seated or supported option: Seated foot-tapping and rhythmic arm movements matching the 6/4 meter. · For children: A rhythm-copying game mimicking animal hops and leaps to a 6-beat count.
 MUSIC: silence
-OPTIONS: Seated or supported option: Seated foot-tapping and rhythmic arm movements matching the 6/4 meter. · For children: A rhythm-copying game mimicking animal hops and leaps to a 6-beat count. (options are derived teaching suggestions, not facts from the sources)
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
@@ -288,7 +276,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Execute airborne figures and turns..
+NARRATION: You can now: the dancing it fully of Galliard.
 NARRATION: The galliard developed from earlier Italian movement forms, shared ancestry with the saltarello and tourdion, and functioned as the dynamic counterpart to the pavane in Renaissance suite structures.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

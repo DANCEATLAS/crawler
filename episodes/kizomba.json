@@ -2,7 +2,7 @@
  "slug": "kizomba",
  "name": "Kizomba",
  "pack_version": "e2",
- "built_at": "2026-12-26T03:48:18Z",
+ "built_at": "2026-12-26T07:57:20Z",
  "researched_at": "2026-12-21T19:29:10Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -123,7 +123,7 @@
      "Kizomba music is built on a 4/4 time signature defined by a distinct electronic percussion pulse known as the batida.",
      "The rhythmic structure features a strong primary strike on beat 1, followed by two syncopated lighter taps before beat 2, and a fourth softer syncopated strike.",
      "Listen for the Electronic drum machine, Synthesizer, Electric bass, Surdo drum.",
-     "The pulse is 4/4 at about 95 beats a minute.",
+     "The pulse is 4/4.",
      "A slow, insistent 4/4 electronic rhythm dominated by a prominent synthetic bass drum beat on 1, light syncopated hi-hat taps, warm synth pads, clean rhythm guitar chords, and smooth Portuguese vocal melodies."
     ],
     "on_screen": [
@@ -131,7 +131,10 @@
      "Listen later: Fila da Goda — Landrick; Não Me Toca — Anselmo Ralph; Rebound Chick — Nelson Freitas",
      "Waveform or rhythm-pattern graphic: Batida pulse: Heavy beat on 1, syncopated soft double tap leading to beat 2, syncopated soft fourth tap"
     ],
-    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original"
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "tempo"
+    ]
    },
    {
     "code": "costume",
@@ -217,16 +220,16 @@
   {
    "chapter": 1,
    "title": "First steps",
-   "goal": "Master frame connection and basic 2-tempo and 3-tempo walking steps",
-   "level": "Beginner",
+   "goal": "the first steps of Kizomba",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 1 — First steps. Today: Master frame connection and basic 2-tempo and 3-tempo walking steps.",
-      "Level: Beginner. Difficulty of the dance overall: intermediate."
+      "Chapter 1 — First steps. Today: the first steps of Kizomba.",
+      "Level: beginner. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -258,9 +261,12 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 66 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
@@ -269,8 +275,7 @@
      "narration": [
       "Step 1: 2-tempo basic (marqua): Step side left, tap/close right foot; step side right, tap/close left foot",
       "Step 2: 3-tempo basic: Step side, step back/in place, tap/close feet maintaining smooth torso transfer",
-      "Footwork from the sources: Grounded gliding steps executed on odd counts (3 or 5 tempos) or basic 2-tempo transfers; heels touch floor smoothly with subtle weight shifts",
-      "Drill: Solo weight transfers matching the 4/4 batida beat"
+      "Footwork from the sources: Grounded gliding steps executed on odd counts (3 or 5 tempos) or basic 2-tempo transfers; heels touch floor smoothly with subtle weight shifts"
      ],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); three repetitions",
@@ -286,8 +291,7 @@
      "duration_s": 150,
      "narration": [
       "Step 3: Saída garçon (5 counts): Leader steps forward out of the dance line to the left on count 1-2, reconnecting on counts 3-5",
-      "Step 4: Saída fille (5 counts): Follower steps forward and exits the dance line to the leader's right across 4-5 counts before returning",
-      "Drill: Partner frame lock practice focusing on torso guidance"
+      "Step 4: Saída fille (5 counts): Follower steps forward and exits the dance line to the leader's right across 4-5 counts before returning"
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo"
@@ -303,8 +307,7 @@
      "narration": [
       "Step A, then Step B, without stopping. Slow first.",
       "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: Basic 2-tempo marqua side-to-side step exercise"
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
      ],
      "on_screen": [
       "Split screen: front view / back view",
@@ -323,14 +326,10 @@
       "Teachers of this dance warn against: pushing your bum out"
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Seated in a comfortable chair, seniors tap feet to the 4/4 batida tempo (1, 2, 3, 4) while maintaining gentle upper-body posture and performing smooth side-to-side ribcage and arm sways with a partner. · For children: Follow-the-Leader rhythmic game: children form partner pairs and copy simple 2-step side taps and forward caminadas in time with a fun drumbeat."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Seated in a comfortable chair, seniors tap feet to the 4/4 batida tempo (1, 2, 3, 4) while maintaining gentle upper-body posture and performing smooth side-to-side ribcage and arm sways with a partner.",
-      "For children: Follow-the-Leader rhythmic game: children form partner pairs and copy simple 2-step side taps and forward caminadas in time with a fun drumbeat."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -343,7 +342,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 95 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -352,7 +351,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Master frame connection and basic 2-tempo and 3-tempo walking steps.",
+      "You can now: the first steps of Kizomba.",
       "Derived from the Kimbundu word for 'party', Kizomba embodies warmth, intimacy, and non-verbal communication between partners.",
       "Next: Chapter 2."
      ],
@@ -367,16 +366,16 @@
   {
    "chapter": 2,
    "title": "Building the dance",
-   "goal": "Execute smooth saídas and rhythmic weight transitions",
-   "level": "Intermediate",
+   "goal": "the building the dance of Kizomba",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 2 — Building the dance. Today: Execute smooth saídas and rhythmic weight transitions.",
-      "Level: Intermediate. Difficulty of the dance overall: intermediate."
+      "Chapter 2 — Building the dance. Today: the building the dance of Kizomba.",
+      "Level: intermediate. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -408,9 +407,12 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 66 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
@@ -418,8 +420,7 @@
      "duration_s": 150,
      "narration": [
       "Step 1: Vírgula: Executed quarter turns with weight transfers and syncopated tap (marqua) to achieve half or full rotations",
-      "Step 2: Tarraxa stance: Stationary hip articulation matching low-frequency musical pauses without walking steps",
-      "Drill: 5-count Saída Fille entry and exit stepping drill"
+      "Step 2: Tarraxa stance: Stationary hip articulation matching low-frequency musical pauses without walking steps"
      ],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); three repetitions",
@@ -435,8 +436,7 @@
      "duration_s": 150,
      "narration": [
       "Marqua (2-Tempo Basic): Side-to-side weight transfer ending in a grounded tap with feet joined before reversing direction",
-      "Saída Fille: A 5-count walking sequence where the follower is guided out of the main dance line to the side before stepping back into frame",
-      "Drill: 5-count Saída Garçon out-of-line footwork drill"
+      "Saída Fille: A 5-count walking sequence where the follower is guided out of the main dance line to the side before stepping back into frame"
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo",
@@ -453,8 +453,7 @@
      "narration": [
       "Step A, then Step B, without stopping. Slow first.",
       "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: Ginga hip figure-8 continuous walking exercises for followers"
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
      ],
      "on_screen": [
       "Split screen: front view / back view",
@@ -473,14 +472,10 @@
       "Teachers of this dance warn against: pushing your bum out"
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Seated in a comfortable chair, seniors tap feet to the 4/4 batida tempo (1, 2, 3, 4) while maintaining gentle upper-body posture and performing smooth side-to-side ribcage and arm sways with a partner. · For children: Follow-the-Leader rhythmic game: children form partner pairs and copy simple 2-step side taps and forward caminadas in time with a fun drumbeat."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Seated in a comfortable chair, seniors tap feet to the 4/4 batida tempo (1, 2, 3, 4) while maintaining gentle upper-body posture and performing smooth side-to-side ribcage and arm sways with a partner.",
-      "For children: Follow-the-Leader rhythmic game: children form partner pairs and copy simple 2-step side taps and forward caminadas in time with a fun drumbeat."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -493,7 +488,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 95 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -502,7 +497,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Execute smooth saídas and rhythmic weight transitions.",
+      "You can now: the building the dance of Kizomba.",
       "Prominent figures include musical creator Eduardo Paím, early semba dance pioneers Mateus Pele do Zangado, João Cometa, Joana Perna Mbunco, Jack Rumba, and Bel do Samba, as well as percussionist Bibi 'o rei da passada'.",
       "Next: Chapter 3."
      ],
@@ -517,16 +512,16 @@
   {
    "chapter": 3,
    "title": "Dancing it fully",
-   "goal": "Integrate turning vírgulas, circular corridinho, and stationary tarraxa musicality",
-   "level": "Advanced",
+   "goal": "the dancing it fully of Kizomba",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 3 — Dancing it fully. Today: Integrate turning vírgulas, circular corridinho, and stationary tarraxa musicality.",
-      "Level: Advanced. Difficulty of the dance overall: intermediate."
+      "Chapter 3 — Dancing it fully. Today: the dancing it fully of Kizomba.",
+      "Level: advanced. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -558,9 +553,12 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 66 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
@@ -568,8 +566,7 @@
      "duration_s": 150,
      "narration": [
       "Step 1: Vírgula: Executed quarter turns with weight transfers and syncopated tap (marqua) to achieve half or full rotations",
-      "Step 2: Tarraxa stance: Stationary hip articulation matching low-frequency musical pauses without walking steps",
-      "Drill: Vírgula quarter-turn combination with syncopated tap stops"
+      "Step 2: Tarraxa stance: Stationary hip articulation matching low-frequency musical pauses without walking steps"
      ],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); three repetitions",
@@ -585,8 +582,7 @@
      "duration_s": 150,
      "narration": [
       "Ginga: Continuous figure-eight hip rotation performed by female dancers during forward and backward caminadas",
-      "Tarraxa: Stationary body frame articulation marking low-frequency bass hits during drumless musical bridges",
-      "Drill: Corridinho circular path movement keeping upper frame steady"
+      "Tarraxa: Stationary body frame articulation marking low-frequency bass hits during drumless musical bridges"
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo",
@@ -603,8 +599,7 @@
      "narration": [
       "Step A, then Step B, without stopping. Slow first.",
       "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: Tarraxa hip articulation transitions during drumless musical breaks"
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
      ],
      "on_screen": [
       "Split screen: front view / back view",
@@ -623,14 +618,10 @@
       "Teachers of this dance warn against: pushing your bum out"
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Seated in a comfortable chair, seniors tap feet to the 4/4 batida tempo (1, 2, 3, 4) while maintaining gentle upper-body posture and performing smooth side-to-side ribcage and arm sways with a partner. · For children: Follow-the-Leader rhythmic game: children form partner pairs and copy simple 2-step side taps and forward caminadas in time with a fun drumbeat."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Seated in a comfortable chair, seniors tap feet to the 4/4 batida tempo (1, 2, 3, 4) while maintaining gentle upper-body posture and performing smooth side-to-side ribcage and arm sways with a partner.",
-      "For children: Follow-the-Leader rhythmic game: children form partner pairs and copy simple 2-step side taps and forward caminadas in time with a fun drumbeat."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -643,7 +634,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 95 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -652,7 +643,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Integrate turning vírgulas, circular corridinho, and stationary tarraxa musicality.",
+      "You can now: the dancing it fully of Kizomba.",
       "Kizomba stems from Angolan semba, semba lento, kilapanga, and earlier party dances such as caduque and rebita, fused with Antillean zouk percussion.",
       "You know the dance. Go and dance it with people."
      ],
@@ -669,7 +660,7 @@
   "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
   "rights_status": "not_assessed",
   "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
-  "tempo_bpm": 95,
+  "tempo_bpm": null,
   "meter": "4/4",
   "rhythm_pattern": "Batida pulse: Heavy beat on 1, syncopated soft double tap leading to beat 2, syncopated soft fourth tap",
   "instruments": [
@@ -695,7 +686,7 @@
    "Não Me Toca — Anselmo Ralph",
    "Rebound Chick — Nelson Freitas"
   ],
-  "prompt": "Original instrumental composition in the musical world of Kizomba (Angola). Meter 4/4. Tempo about 95 bpm. Rhythm pattern: Batida pulse: Heavy beat on 1, syncopated soft double tap leading to beat 2, syncopated soft fourth tap. Instruments: Electronic drum machine, Synthesizer, Electric bass, Surdo drum, Hi-hat cymbal (prato de choque), Rhythm guitar. Vocal style: Smooth, romantic, melismatic lead vocals sung primarily in Angolan Portuguese or Cape Verdean Creole. Form: Intro without heavy drum, verse-chorus structure over repeating 8-bar batida cycles, musical break/bridge with muted drum beat. Mood: romantic, sensuous, insistent, smooth, warm. It should sound like this: A slow, insistent 4/4 electronic rhythm dominated by a prominent synthetic bass drum beat on 1, light syncopated hi-hat taps, warm synth pads, clean rhythm guitar chords, and smooth Portuguese vocal melodies. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "prompt": "Original instrumental composition in the musical world of Kizomba (Angola). Meter 4/4. Rhythm pattern: Batida pulse: Heavy beat on 1, syncopated soft double tap leading to beat 2, syncopated soft fourth tap. Instruments: Electronic drum machine, Synthesizer, Electric bass, Surdo drum, Hi-hat cymbal (prato de choque), Rhythm guitar. Vocal style: Smooth, romantic, melismatic lead vocals sung primarily in Angolan Portuguese or Cape Verdean Creole. Form: Intro without heavy drum, verse-chorus structure over repeating 8-bar batida cycles, musical break/bridge with muted drum beat. Mood: romantic, sensuous, insistent, smooth, warm. It should sound like this: A slow, insistent 4/4 electronic rhythm dominated by a prominent synthetic bass drum beat on 1, light syncopated hi-hat taps, warm synth pads, clean rhythm guitar chords, and smooth Portuguese vocal melodies. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
   "tracks": [
    {
     "id": "theme",
@@ -711,13 +702,13 @@
     "id": "lesson_slow",
     "use": "chapters: step practice",
     "length_s": 240,
-    "tempo_bpm": 66
+    "tempo_bpm": null
    },
    {
     "id": "lesson_full",
     "use": "chapters: dance it to the music",
     "length_s": 240,
-    "tempo_bpm": 95
+    "tempo_bpm": null
    }
   ],
   "rules": [
@@ -840,6 +831,7 @@
   ]
  },
  "gaps": [
+  "tempo (bpm)",
   "a verified recording to listen to",
   "the hero video's vision check",
   "licensed images (3 needed)"
@@ -855,6 +847,6 @@
  "claims_verified": 7,
  "claims": 7,
  "polished": false,
- "input_fingerprint": "f90a9f0322e7259b1efb217548e068fa84cf5a944d98b020f73b4d556796758a",
+ "input_fingerprint": "74cb26d5735a7e99cc0ccffa8da705550cee77e24cdf4cc6c401821d56cb437d",
  "hero_checked": null
 }

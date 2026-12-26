@@ -2,7 +2,7 @@
 
 *Status: draft · built 2026-12-26 · judge 10.0 · 8/8 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): a verified recording to listen to; a hero video; licensed images (3 needed)
+**Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; a hero video; licensed images (3 needed)
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)
@@ -47,12 +47,13 @@ MUSIC: diegetic (the video's own sound), underscore under narration
 NARRATION: Music is as diverse as the dance repertoire, featuring Balkan brass, Middle Eastern percussion, Scandinavian fiddles, and Israeli accordion music.
 NARRATION: Historically, live music was common, such as the accordion players at Detroit JCC groups, but modern clubs often use recorded playlists.
 NARRATION: Listen for the Accordion, Fiddle, Clarinet, Gaida.
-NARRATION: The pulse is Variable at about 110 beats a minute.
+NARRATION: The pulse is Variable.
 NARRATION: A shifting soundscape that moves between the bright, accordion-heavy sounds of Israeli dance, the complex odd-metered brass and woodwinds of the Balkans, and the driving fiddle tunes of Northern Europe.
 ON SCREEN: Instrument names on screen as each is mentioned
 ON SCREEN: Listen later: Live performances — Orkestar Bez Ime
 ON SCREEN: Waveform or rhythm-pattern graphic: Varies from steady polkas to additive Balkan rhythms.
 MUSIC: the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original
+NEEDS: tempo
 
 ### 6. The costume and the setting (60 s) · `costume`
 NARRATION: Settings range from university gyms and street closures—such as Detroit's Second Avenue—to dedicated venues like Ashkenaz in Berkeley.
@@ -94,11 +95,11 @@ NARRATION: Sources: 3 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the basic 'V' hold and counter-clockwise walk. · 13 min
+## Chapter 1 · First steps — the first steps of international folk dance · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the basic 'V' hold and counter-clockwise walk..
-NARRATION: Level: The Circle. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 1 — First steps. Today: the first steps of international folk dance.
+NARRATION: Level: beginner. Difficulty of the dance overall: beginner.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -114,14 +115,14 @@ NARRATION: Count: count the Variable bar out loud, then in pairs of bars. The me
 NARRATION: Rhythm pattern: Varies from steady polkas to additive Balkan rhythms..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 77 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Join hands in a circle or line depending on the specific dance genre
 NARRATION: Step 2: Observe the master teacher for the specific footwork pattern (e.g., grapevine, schottische, or Yemenite step)
 NARRATION: Footwork from the sources: Includes grapevines, skips, hops, and stamps specific to the source culture.
-NARRATION: Drill: Walking to a steady 2/4 beat
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -130,7 +131,6 @@ COUNTS: count the Variable bar out loud, then in pairs of bars · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Practice the step in place to the rhythm of the music
 NARRATION: Step 4: Incorporate the step into the communal floor pattern
-NARRATION: Drill: Maintaining equal spacing in the circle
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: count the Variable bar out loud, then in pairs of bars · repetitions: 3
@@ -139,7 +139,6 @@ COUNTS: count the Variable bar out loud, then in pairs of bars · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Simple side-close steps
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -147,30 +146,28 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid breaking the circle flow; respect the specific hand-hold height of each tradition.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform hand-hold patterns and rhythmic foot tapping while seated in a circle. · For children: A 'follow the leader' circle where the leader changes the ethnic style every minute.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform hand-hold patterns and rhythmic foot tapping while seated in a circle. · For children: A 'follow the leader' circle where the leader changes the ethnic style every minute. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: count the Variable bar out loud, then in pairs of bars.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 110 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the basic 'V' hold and counter-clockwise walk..
+NARRATION: You can now: the first steps of international folk dance.
 NARRATION: The primary occasion is recreational enjoyment and the preservation of folk arts.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Learn the fundamental cross-step used in many cultures. · 13 min
+## Chapter 2 · Building the dance — the building the dance of international folk dance · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Learn the fundamental cross-step used in many cultures..
-NARRATION: Level: The Grapevine. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of international folk dance.
+NARRATION: Level: intermediate. Difficulty of the dance overall: beginner.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -186,12 +183,12 @@ NARRATION: Count: count the Variable bar out loud, then in pairs of bars. The me
 NARRATION: Rhythm pattern: Varies from steady polkas to additive Balkan rhythms..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 77 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Participate in the 'party' session to reinforce learned dances through repetition
-NARRATION: Drill: Slow cross-front, side, cross-back
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -200,7 +197,6 @@ COUNTS: count the Variable bar out loud, then in pairs of bars · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Grapevine: A side-stepping move where one foot crosses in front and then behind the other.
 NARRATION: Yemenite Step: A three-step sequence (side, back, cross) common in Israeli and Middle Eastern dance.
-NARRATION: Drill: Increasing speed to match a Balkan rhythm
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -210,7 +206,6 @@ COUNTS: count the Variable bar out loud, then in pairs of bars · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Adding the 'W' hand hold
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -218,30 +213,28 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid breaking the circle flow; respect the specific hand-hold height of each tradition.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform hand-hold patterns and rhythmic foot tapping while seated in a circle. · For children: A 'follow the leader' circle where the leader changes the ethnic style every minute.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform hand-hold patterns and rhythmic foot tapping while seated in a circle. · For children: A 'follow the leader' circle where the leader changes the ethnic style every minute. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: count the Variable bar out loud, then in pairs of bars.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Primarily communal circles and lines moving counter-clockwise (LOD).
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 110 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Learn the fundamental cross-step used in many cultures..
+NARRATION: You can now: the building the dance of international folk dance.
 NARRATION: Key pioneers include Vytautas Beliajus, Song Chang, Michael and Mary Ann Herman, Jane Farwell, and Dick Crum.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Transition between different ethnic styles. · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of international folk dance · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Transition between different ethnic styles..
-NARRATION: Level: The Rhythm Shift. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of international folk dance.
+NARRATION: Level: advanced. Difficulty of the dance overall: beginner.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -257,13 +250,13 @@ NARRATION: Count: count the Variable bar out loud, then in pairs of bars. The me
 NARRATION: Rhythm pattern: Varies from steady polkas to additive Balkan rhythms..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 77 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Incorporate the step into the communal floor pattern
 NARRATION: Step 2: Participate in the 'party' session to reinforce learned dances through repetition
-NARRATION: Drill: Switching from a 2/4 polka to a 7/8 Balkan step
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -272,7 +265,6 @@ COUNTS: count the Variable bar out loud, then in pairs of bars · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Grapevine: A side-stepping move where one foot crosses in front and then behind the other.
 NARRATION: Yemenite Step: A three-step sequence (side, back, cross) common in Israeli and Middle Eastern dance.
-NARRATION: Drill: Changing posture from upright to grounded
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -282,7 +274,6 @@ COUNTS: count the Variable bar out loud, then in pairs of bars · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Learning a short Israeli choreographed sequence
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -290,19 +281,17 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid breaking the circle flow; respect the specific hand-hold height of each tradition.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform hand-hold patterns and rhythmic foot tapping while seated in a circle. · For children: A 'follow the leader' circle where the leader changes the ethnic style every minute.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform hand-hold patterns and rhythmic foot tapping while seated in a circle. · For children: A 'follow the leader' circle where the leader changes the ethnic style every minute. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: count the Variable bar out loud, then in pairs of bars.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Primarily communal circles and lines moving counter-clockwise (LOD).
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 110 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Transition between different ethnic styles..
+NARRATION: You can now: the dancing it fully of international folk dance.
 NARRATION: It is a subclass of folk dance.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts
@@ -311,9 +300,9 @@ MUSIC: theme (10 s)
 
 ## Music brief (original, copyright-free)
 
-Original instrumental composition in the musical world of international folk dance (United States). Meter Variable. Tempo about 110 bpm. Rhythm pattern: Varies from steady polkas to additive Balkan rhythms.. Instruments: Accordion, Fiddle, Clarinet, Gaida, Tamburica, Drum. Vocal style: Varies from polyphonic Balkan singing to Israeli choral styles.. Form: Usually strophic or sectional based on the specific folk tradition.. Mood: energetic, communal, diverse, rhythmic. It should sound like this: A shifting soundscape that moves between the bright, accordion-heavy sounds of Israeli dance, the complex odd-metered brass and woodwinds of the Balkans, and the driving fiddle tunes of Northern Europe. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
+Original instrumental composition in the musical world of international folk dance (United States). Meter Variable. Rhythm pattern: Varies from steady polkas to additive Balkan rhythms.. Instruments: Accordion, Fiddle, Clarinet, Gaida, Tamburica, Drum. Vocal style: Varies from polyphonic Balkan singing to Israeli choral styles.. Form: Usually strophic or sectional based on the specific folk tradition.. Mood: energetic, communal, diverse, rhythmic. It should sound like this: A shifting soundscape that moves between the bright, accordion-heavy sounds of Israeli dance, the complex odd-metered brass and woodwinds of the Balkans, and the driving fiddle tunes of Northern Europe. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
 
-Tracks: theme (cold open and closing, 30 s); underscore (narration bed, low dynamics, 180 s); lesson_slow (chapters: step practice, 240 s, 77 bpm); lesson_full (chapters: dance it to the music, 240 s, 110 bpm)
+Tracks: theme (cold open and closing, 30 s); underscore (narration bed, low dynamics, 180 s); lesson_slow (chapters: step practice, 240 s); lesson_full (chapters: dance it to the music, 240 s)
 
 Listen before composing (never copy): Live performances — Orkestar Bez Ime
 

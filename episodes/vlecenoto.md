@@ -91,11 +91,11 @@ NARRATION: Sources: 2 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the 2/4 pulse · 13 min
+## Chapter 1 · First steps — the first steps of Vlečenoto · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the 2/4 pulse.
-NARRATION: Level: 1. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Vlečenoto.
+NARRATION: Level: beginner. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -116,7 +116,6 @@ NEEDS: tempo
 NARRATION: Step 1: Stand in a semicircle holding hands
 NARRATION: Step 2: Execute a dragging step with the foot maintaining contact with the floor
 NARRATION: Footwork from the sources: Dragging the feet along the ground punctuated by jumps.
-NARRATION: Drill: Step-touch in place to a 2/4 beat
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -125,7 +124,6 @@ COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Maintain a medium-fast 2/4 pulse
 NARRATION: Step 4: Incorporate vertical jumps as specified by the phrase
-NARRATION: Drill: Walking in a semicircle maintaining the rhythm
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
@@ -141,9 +139,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Lifting the feet too high during the dragging sequences.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the dragging motion with the feet while seated, focusing on the ankle extension. · For children: A 'follow the leader' game where children must keep their feet 'glued' to the floor during the drag.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the dragging motion with the feet while seated, focusing on the ankle extension. · For children: A 'follow the leader' game where children must keep their feet 'glued' to the floor during the drag. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).
@@ -153,18 +149,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the 2/4 pulse.
+NARRATION: You can now: the first steps of Vlečenoto.
 NARRATION: Vlečenoto is a social folk dance, performed during traditional gatherings and celebrations.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — The Dragging Technique · 13 min
+## Chapter 2 · Building the dance — the building the dance of Vlečenoto · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: The Dragging Technique.
-NARRATION: Level: 2. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Vlečenoto.
+NARRATION: Level: intermediate. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -184,7 +180,6 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Stand in a semicircle holding hands
 NARRATION: Step 2: Execute a dragging step with the foot maintaining contact with the floor
-NARRATION: Drill: Slowly sliding the foot forward without lifting the sole
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -194,7 +189,6 @@ COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
 NARRATION: Step 3: Maintain a medium-fast 2/4 pulse
 NARRATION: Step 4: Incorporate vertical jumps as specified by the phrase
 NARRATION: The Drag: Moving the foot across the floor without lifting it, creating a sliding or dragging effect.
-NARRATION: Drill: Increasing the speed of the slide to medium-fast
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -211,9 +205,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Lifting the feet too high during the dragging sequences.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the dragging motion with the feet while seated, focusing on the ankle extension. · For children: A 'follow the leader' game where children must keep their feet 'glued' to the floor during the drag.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the dragging motion with the feet while seated, focusing on the ankle extension. · For children: A 'follow the leader' game where children must keep their feet 'glued' to the floor during the drag. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).
@@ -223,18 +215,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: The Dragging Technique.
+NARRATION: You can now: the building the dance of Vlečenoto.
 NARRATION: Mihailo Dimovski is the primary researcher who documented the dance in his 1977 publication 'Macedonian Folk Dances' (Македонски народни ора).
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Combining Drag and Jump · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Vlečenoto · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Combining Drag and Jump.
-NARRATION: Level: 3. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Vlečenoto.
+NARRATION: Level: advanced. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -254,7 +246,6 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Maintain a medium-fast 2/4 pulse
 NARRATION: Step 2: Incorporate vertical jumps as specified by the phrase
-NARRATION: Drill: Three dragging steps followed by a small vertical jump
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -262,7 +253,6 @@ COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: The Drag: Moving the foot across the floor without lifting it, creating a sliding or dragging effect.
-NARRATION: Drill: Full sequence in the semicircle formation
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -279,9 +269,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Lifting the feet too high during the dragging sequences.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the dragging motion with the feet while seated, focusing on the ankle extension. · For children: A 'follow the leader' game where children must keep their feet 'glued' to the floor during the drag.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the dragging motion with the feet while seated, focusing on the ankle extension. · For children: A 'follow the leader' game where children must keep their feet 'glued' to the floor during the drag. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).
@@ -291,7 +279,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Combining Drag and Jump.
+NARRATION: You can now: the dancing it fully of Vlečenoto.
 NARRATION: Vlečenoto is a subclass of the Macedonian Oro, which belongs to the wider family of Balkan circle dances.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

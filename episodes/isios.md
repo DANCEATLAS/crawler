@@ -80,11 +80,11 @@ NARRATION: Sources: 2 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the basket weave hand hold and open circle formation. · 13 min
+## Chapter 1 · First steps — the first steps of Isios · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the basket weave hand hold and open circle formation..
-NARRATION: Level: Basic. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Isios.
+NARRATION: Level: beginner. Difficulty of the dance overall: beginner.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -105,7 +105,6 @@ NEEDS: tempo
 NARRATION: Step 1: Cross arms with neighbors to form a basket weave hand hold.
 NARRATION: Step 2: Step in sequence to the 2/4 rhythm following the open circle formation.
 NARRATION: Footwork from the sources: Basic step repeated by the circle, with solo improvisation performed exclusively by the line leader.
-NARRATION: Drill: Practice linking arms in a crossed basket weave hold with adjacent dancers.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -113,7 +112,6 @@ COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Maintain the basic repetitive step while the line leader performs improvisations.
-NARRATION: Drill: Step in rhythm to a continuous 2/4 meter within the circle.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
@@ -129,9 +127,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Breaking the basket weave hand hold or improvising steps while in the follower line.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Dancers sit in a semi-circle and cross arms in a modified basket weave hold, swaying side to side to the 2/4 pulse. · For children: Children form a line with crossed arm holds and take turns being the leader who invents a new step for the rest to watch.
 MUSIC: silence
-OPTIONS: Seated or supported option: Dancers sit in a semi-circle and cross arms in a modified basket weave hold, swaying side to side to the 2/4 pulse. · For children: Children form a line with crossed arm holds and take turns being the leader who invents a new step for the rest to watch. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).
@@ -141,18 +137,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the basket weave hand hold and open circle formation..
+NARRATION: You can now: the first steps of Isios.
 NARRATION: The Isios is performed at island festivals and social gatherings, serving as a dance of communal unity and celebration that brings together both men and women.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Maintain continuous group footwork while responding to spatial movement. · 13 min
+## Chapter 2 · Building the dance — the building the dance of Isios · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Maintain continuous group footwork while responding to spatial movement..
-NARRATION: Level: Intermediate. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Isios.
+NARRATION: Level: intermediate. Difficulty of the dance overall: beginner.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -172,7 +168,6 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Cross arms with neighbors to form a basket weave hand hold.
 NARRATION: Step 2: Step in sequence to the 2/4 rhythm following the open circle formation.
-NARRATION: Drill: Execute the basic step while navigating the curve of the open circle.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -197,9 +192,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Breaking the basket weave hand hold or improvising steps while in the follower line.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Dancers sit in a semi-circle and cross arms in a modified basket weave hold, swaying side to side to the 2/4 pulse. · For children: Children form a line with crossed arm holds and take turns being the leader who invents a new step for the rest to watch.
 MUSIC: silence
-OPTIONS: Seated or supported option: Dancers sit in a semi-circle and cross arms in a modified basket weave hold, swaying side to side to the 2/4 pulse. · For children: Children form a line with crossed arm holds and take turns being the leader who invents a new step for the rest to watch. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).
@@ -209,17 +202,17 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Maintain continuous group footwork while responding to spatial movement..
+NARRATION: You can now: the building the dance of Isios.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Lead the circle with step improvisations. · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Isios · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Lead the circle with step improvisations..
-NARRATION: Level: Advanced. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Isios.
+NARRATION: Level: advanced. Difficulty of the dance overall: beginner.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -239,7 +232,6 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Step in sequence to the 2/4 rhythm following the open circle formation.
 NARRATION: Step 2: Maintain the basic repetitive step while the line leader performs improvisations.
-NARRATION: Drill: Practice leading the line while introducing spontaneous footwork variations.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -263,9 +255,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Breaking the basket weave hand hold or improvising steps while in the follower line.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Dancers sit in a semi-circle and cross arms in a modified basket weave hold, swaying side to side to the 2/4 pulse. · For children: Children form a line with crossed arm holds and take turns being the leader who invents a new step for the rest to watch.
 MUSIC: silence
-OPTIONS: Seated or supported option: Dancers sit in a semi-circle and cross arms in a modified basket weave hold, swaying side to side to the 2/4 pulse. · For children: Children form a line with crossed arm holds and take turns being the leader who invents a new step for the rest to watch. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).
@@ -275,7 +265,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Lead the circle with step improvisations..
+NARRATION: You can now: the dancing it fully of Isios.
 NARRATION: Isios is classified as a Greek folk dance originating from the island of Kalymnos.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

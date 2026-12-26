@@ -2,7 +2,7 @@
  "slug": "marfa",
  "name": "Marfa",
  "pack_version": "e2",
- "built_at": "2026-12-26T03:48:18Z",
+ "built_at": "2026-12-26T07:57:20Z",
  "researched_at": "2026-11-25T19:59:24Z",
  "qc_score": 9.85,
  "status": "draft",
@@ -120,7 +120,7 @@
      "The music is played at a high tempo using marfa (kettledrums), daff, dhol, sticks, steel pots (handi), and wooden strips called thapi.",
      "The vocal meter and chorus effects are set according to specific rhythmic beats known as 'teen maar taal'.",
      "Listen for the marfa (kettledrum), daff, dhol, sticks.",
-     "The pulse is 4/4 or 2/4 at about 140 beats a minute.",
+     "The pulse is 4/4 or 2/4.",
      "A high-tempo, percussive sound dominated by the sharp strike of wooden thapi and the metallic resonance of steel pots, layered over deep kettledrum beats."
     ],
     "on_screen": [
@@ -128,7 +128,10 @@
      "Verified recording — MISSING",
      "Waveform or rhythm-pattern graphic: "
     ],
-    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original"
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "tempo"
+    ]
    },
    {
     "code": "costume",
@@ -213,15 +216,15 @@
   {
    "chapter": 1,
    "title": "First steps",
-   "goal": "Master the basic three-beat rhythm",
-   "level": "beginner",
+   "goal": "the first steps of Marfa",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 1 — First steps. Today: Master the basic three-beat rhythm.",
+      "Chapter 1 — First steps. Today: the first steps of Marfa.",
       "Level: beginner. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
@@ -253,9 +256,12 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 98 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
@@ -264,8 +270,7 @@
      "narration": [
       "Step 1: Stand with feet shoulder-width apart, holding a cane or sword in the dominant hand",
       "Step 2: Engage in a rhythmic 'jiggling' motion of the torso and knees in time with the kettledrum",
-      "Footwork from the sources: Rhythmic stepping aligned with the three-beat cycle",
-      "Drill: Clapping the teen maar rhythm"
+      "Footwork from the sources: Rhythmic stepping aligned with the three-beat cycle"
      ],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 8",
@@ -281,8 +286,7 @@
      "duration_s": 150,
      "narration": [
       "Step 3: Step in coordination with the 'teen maar' (three-beat) rhythmic cycle",
-      "Step 4: Swing the cane or sword in synchronized patterns following the high-tempo percussion",
-      "Drill: Basic rhythmic jiggling of the knees"
+      "Step 4: Swing the cane or sword in synchronized patterns following the high-tempo percussion"
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo"
@@ -298,8 +302,7 @@
      "narration": [
       "Step A, then Step B, without stopping. Slow first.",
       "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: Walking to the high-tempo beat"
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
      ],
      "on_screen": [
       "Split screen: front view / back view",
@@ -316,14 +319,10 @@
       "Teachers of this dance warn against: ఎక్కువ ఎగరొద్దండి (do not jump too much)"
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Perform the rhythmic jiggling and arm movements with canes while seated · For children: Rhythm imitation game using plastic pots and sticks"
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Perform the rhythmic jiggling and arm movements with canes while seated",
-      "For children: Rhythm imitation game using plastic pots and sticks"
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -336,7 +335,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 140 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -345,7 +344,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Master the basic three-beat rhythm.",
+      "You can now: the first steps of Marfa.",
       "Marfa is a traditional sign of welcome and a staple of Hyderabadi Muslim weddings.",
       "Next: Chapter 2."
      ],
@@ -400,9 +399,12 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 98 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
@@ -461,14 +463,10 @@
       "Teachers of this dance warn against: ఎక్కువ ఎగరొద్దండి (do not jump too much)"
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Perform the rhythmic jiggling and arm movements with canes while seated · For children: Rhythm imitation game using plastic pots and sticks"
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Perform the rhythmic jiggling and arm movements with canes while seated",
-      "For children: Rhythm imitation game using plastic pots and sticks"
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -481,7 +479,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 140 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -545,9 +543,12 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 98 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
@@ -604,14 +605,10 @@
       "Teachers of this dance warn against: ఎక్కువ ఎగరొద్దండి (do not jump too much)"
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Perform the rhythmic jiggling and arm movements with canes while seated · For children: Rhythm imitation game using plastic pots and sticks"
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Perform the rhythmic jiggling and arm movements with canes while seated",
-      "For children: Rhythm imitation game using plastic pots and sticks"
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -624,7 +621,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 140 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -650,7 +647,7 @@
   "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
   "rights_status": "not_assessed",
   "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
-  "tempo_bpm": 140,
+  "tempo_bpm": null,
   "meter": "4/4 or 2/4",
   "rhythm_pattern": null,
   "instruments": [
@@ -671,7 +668,7 @@
   ],
   "sound_description": "A high-tempo, percussive sound dominated by the sharp strike of wooden thapi and the metallic resonance of steel pots, layered over deep kettledrum beats.",
   "listen_before_composing": [],
-  "prompt": "Original instrumental composition in the musical world of Marfa (India). Meter 4/4 or 2/4. Tempo about 140 bpm. Instruments: marfa (kettledrum), daff, dhol, sticks, steel pots, thapi (wooden strips). Vocal style: Chorus effects set according to beats. Form: Rhythmic cycles based on specific named beats. Mood: energetic, celebratory, martial, driving. It should sound like this: A high-tempo, percussive sound dominated by the sharp strike of wooden thapi and the metallic resonance of steel pots, layered over deep kettledrum beats. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "prompt": "Original instrumental composition in the musical world of Marfa (India). Meter 4/4 or 2/4. Instruments: marfa (kettledrum), daff, dhol, sticks, steel pots, thapi (wooden strips). Vocal style: Chorus effects set according to beats. Form: Rhythmic cycles based on specific named beats. Mood: energetic, celebratory, martial, driving. It should sound like this: A high-tempo, percussive sound dominated by the sharp strike of wooden thapi and the metallic resonance of steel pots, layered over deep kettledrum beats. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
   "tracks": [
    {
     "id": "theme",
@@ -687,13 +684,13 @@
     "id": "lesson_slow",
     "use": "chapters: step practice",
     "length_s": 240,
-    "tempo_bpm": 98
+    "tempo_bpm": null
    },
    {
     "id": "lesson_full",
     "use": "chapters: dance it to the music",
     "length_s": 240,
-    "tempo_bpm": 140
+    "tempo_bpm": null
    }
   ],
   "rules": [
@@ -809,6 +806,7 @@
   ]
  },
  "gaps": [
+  "tempo (bpm)",
   "a verified recording to listen to",
   "licensed images (3 needed)",
   "licensed reference footage",
@@ -821,6 +819,6 @@
  "claims_verified": 8,
  "claims": 8,
  "polished": false,
- "input_fingerprint": "8d7a1cbbf6bd47fe63c90b1791f795ea64e49c457a4081a9334bbe7263528fc9",
+ "input_fingerprint": "7cd0b360a74a2f3401d57bcad220f9850736f65b8f2d27882253bee1b1e4b6c6",
  "hero_checked": "pass"
 }

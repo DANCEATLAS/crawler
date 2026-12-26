@@ -2,7 +2,7 @@
 
 *Status: draft · built 2026-12-26 · judge 10.0 · 9/9 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): a verified recording to listen to; licensed reference footage; two or more connections
+**Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; licensed reference footage; two or more connections
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)
@@ -46,12 +46,13 @@ MUSIC: diegetic (the video's own sound), underscore under narration
 NARRATION: Music for the Zeybek is built upon asymmetrical 9-beat rhythmic meters, organized most frequently in 9/4 or 9/8 time.
 NARRATION: The primary rhythmic division follows patterns such as 2+2+2+3 or 3+2+2+2, giving the dance its signature cadenced suspension and drop.
 NARRATION: Listen for the davul, zurna, bağlama, kabak kemane.
-NARRATION: The pulse is 9/8 or 9/4 at about 100 beats a minute.
+NARRATION: The pulse is 9/8 or 9/4.
 NARRATION: Resonant bass pulses from the davul drum driving an uneven 9-beat meter, overlaid by piercing melodic ornamentations from the zurna horn or expressive strumming on the long-necked bağlama lute.
 ON SCREEN: Instrument names on screen as each is mentioned
 ON SCREEN: Listen later: Sarı Zeybek — Traditional Aegean; Harmandalı Zeybeği — Traditional Aegean
 ON SCREEN: Waveform or rhythm-pattern graphic: 2+2+2+3 or 3+2+2+2 asymmetrical 9-beat count
 MUSIC: the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original
+NEEDS: tempo
 
 ### 6. The costume and the setting (60 s) · `costume`
 NARRATION: The traditional male Zeybek costume mirrors the attire of historical Aegean mountain fighters.
@@ -96,11 +97,11 @@ NARRATION: Sources: 4 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the 9-beat pulse and high eagle arm posture · 13 min
+## Chapter 1 · First steps — the first steps of Zeybek · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the 9-beat pulse and high eagle arm posture.
-NARRATION: Level: Basic. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Zeybek.
+NARRATION: Level: beginner. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -116,14 +117,14 @@ NARRATION: Count: 9/4. The meter is 9/8 or 9/4.
 NARRATION: Rhythm pattern: 2+2+2+3 or 3+2+2+2 asymmetrical 9-beat count.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 70 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Gezinleme (Promenade): Walk forward with slow, deliberate, proud strides holding arms extended at shoulder height
 NARRATION: Step 2: Kolları Açma: Raise arms to shoulder height with elbows slightly bent and open hands at head level
 NARRATION: Footwork from the sources: Large grounded steps, deep single-knee drops to the ground, deliberate pauses, dynamic turns, and energetic leaps in fast variants
-NARRATION: Drill: Count 1-2, 1-2, 1-2, 1-2-3 while clapping the main accents
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -132,7 +133,6 @@ COUNTS: 9/4 · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Diz Çökme: Drop deeply onto one knee while keeping upper torso tall and proud
 NARRATION: Step 4: Dönüş (Turn): Pivot slowly on one foot maintaining wide arm extension
-NARRATION: Drill: Practice holding arms broad at shoulder height with open hands for sustained periods
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 9/4 · repetitions: 3
@@ -148,30 +148,28 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid rushing the 9-beat rhythm; do not collapse chest during knee drops; refrain from holding hands with other dancers
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the arm extensions and open hand gestures at shoulder level from a chair, swaying torso to the 9-beat count · For children: Eagle Stance Game: children walk proudly with eagle arms to the 9-beat rhythm and freeze like statues on the 9th beat pause
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the arm extensions and open hand gestures at shoulder level from a chair, swaying torso to the 9-beat count · For children: Eagle Stance Game: children walk proudly with eagle arms to the 9-beat rhythm and freeze like statues on the 9th beat pause (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 9/4.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 100 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the 9-beat pulse and high eagle arm posture.
+NARRATION: You can now: the first steps of Zeybek.
 NARRATION: Historically associated with male warrior gatherings, band encampments, and martial celebration, the Zeybek carries explicit cultural meanings of heroism, honor, integrity, and self-reliance.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Execute the Gezinleme promenade and structural pauses · 13 min
+## Chapter 2 · Building the dance — the building the dance of Zeybek · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Execute the Gezinleme promenade and structural pauses.
-NARRATION: Level: Intermediate. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Zeybek.
+NARRATION: Level: intermediate. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -187,13 +185,13 @@ NARRATION: Count: 9/4. The meter is 9/8 or 9/4.
 NARRATION: Rhythm pattern: 2+2+2+3 or 3+2+2+2 asymmetrical 9-beat count.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 70 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Gezinleme (Promenade): Walk forward with slow, deliberate, proud strides holding arms extended at shoulder height
 NARRATION: Step 2: Kolları Açma: Raise arms to shoulder height with elbows slightly bent and open hands at head level
-NARRATION: Drill: Walk slow grounded steps on counts 1, 3, 5, 7
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -204,7 +202,6 @@ NARRATION: Step 3: Diz Çökme: Drop deeply onto one knee while keeping upper to
 NARRATION: Step 4: Dönüş (Turn): Pivot slowly on one foot maintaining wide arm extension
 NARRATION: Gezinleme: Slow, majestic walking promenade establishing pride before main steps
 NARRATION: Diz Çökme: Deep single-knee bend touching or lowering close to the floor while keeping chest high
-NARRATION: Drill: Practice holding dynamic one-leg balance pauses on the 9th beat
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -221,30 +218,28 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid rushing the 9-beat rhythm; do not collapse chest during knee drops; refrain from holding hands with other dancers
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the arm extensions and open hand gestures at shoulder level from a chair, swaying torso to the 9-beat count · For children: Eagle Stance Game: children walk proudly with eagle arms to the 9-beat rhythm and freeze like statues on the 9th beat pause
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the arm extensions and open hand gestures at shoulder level from a chair, swaying torso to the 9-beat count · For children: Eagle Stance Game: children walk proudly with eagle arms to the 9-beat rhythm and freeze like statues on the 9th beat pause (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 9/4.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Solo or semi-circle facing inward; dancers move independently across open space without touching
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 100 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Execute the Gezinleme promenade and structural pauses.
+NARRATION: You can now: the building the dance of Zeybek.
 NARRATION: Key historical figures in the lineage of Zeybek include legendary guerrilla commanders (*efe*) such as Yörük Ali Efe, Çerkes Ethem, Atçalı Kel Mehmet Efe, and Çakırcalı Mehmet Efe, who led mountain bands and Kuva-yi Milliye units.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Combine deep knee drops with full space navigation · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Zeybek · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Combine deep knee drops with full space navigation.
-NARRATION: Level: Advanced. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Zeybek.
+NARRATION: Level: advanced. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -260,13 +255,13 @@ NARRATION: Count: 9/4. The meter is 9/8 or 9/4.
 NARRATION: Rhythm pattern: 2+2+2+3 or 3+2+2+2 asymmetrical 9-beat count.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 70 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Diz Çökme: Drop deeply onto one knee while keeping upper torso tall and proud
 NARRATION: Step 2: Dönüş (Turn): Pivot slowly on one foot maintaining wide arm extension
-NARRATION: Drill: Lower down to a single knee drop on count 7 and recover by count 9
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -275,7 +270,6 @@ COUNTS: 9/4 · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Gezinleme: Slow, majestic walking promenade establishing pride before main steps
 NARRATION: Diz Çökme: Deep single-knee bend touching or lowering close to the floor while keeping chest high
-NARRATION: Drill: Execute dynamic turns while maintaining arm height and open torso
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -292,19 +286,17 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid rushing the 9-beat rhythm; do not collapse chest during knee drops; refrain from holding hands with other dancers
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the arm extensions and open hand gestures at shoulder level from a chair, swaying torso to the 9-beat count · For children: Eagle Stance Game: children walk proudly with eagle arms to the 9-beat rhythm and freeze like statues on the 9th beat pause
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the arm extensions and open hand gestures at shoulder level from a chair, swaying torso to the 9-beat count · For children: Eagle Stance Game: children walk proudly with eagle arms to the 9-beat rhythm and freeze like statues on the 9th beat pause (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 9/4.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Solo or semi-circle facing inward; dancers move independently across open space without touching
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 100 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Combine deep knee drops with full space navigation.
+NARRATION: You can now: the dancing it fully of Zeybek.
 NARRATION: The Zeybek evolved from the mountain outlaw bands (efe and kızan) of the Ottoman Aegean into a standardized folk genre during the early 20th century through the fieldwork and stagings of Selim Sırrı Tarcan.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts
@@ -313,9 +305,9 @@ MUSIC: theme (10 s)
 
 ## Music brief (original, copyright-free)
 
-Original instrumental composition in the musical world of Zeybek (Turkiye). Meter 9/8 or 9/4. Tempo about 100 bpm. Rhythm pattern: 2+2+2+3 or 3+2+2+2 asymmetrical 9-beat count. Instruments: davul, zurna, bağlama, kabak kemane, kaşık. Vocal style: Spontaneous shouts or vocal calls (nara); primarily instrumental with occasional folk vocals. Form: Introductory slow promenade section followed by main rhythmic movement cycles. Mood: dignified, heroic, proud, solemn, energetic. It should sound like this: Resonant bass pulses from the davul drum driving an uneven 9-beat meter, overlaid by piercing melodic ornamentations from the zurna horn or expressive strumming on the long-necked bağlama lute. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
+Original instrumental composition in the musical world of Zeybek (Turkiye). Meter 9/8 or 9/4. Rhythm pattern: 2+2+2+3 or 3+2+2+2 asymmetrical 9-beat count. Instruments: davul, zurna, bağlama, kabak kemane, kaşık. Vocal style: Spontaneous shouts or vocal calls (nara); primarily instrumental with occasional folk vocals. Form: Introductory slow promenade section followed by main rhythmic movement cycles. Mood: dignified, heroic, proud, solemn, energetic. It should sound like this: Resonant bass pulses from the davul drum driving an uneven 9-beat meter, overlaid by piercing melodic ornamentations from the zurna horn or expressive strumming on the long-necked bağlama lute. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
 
-Tracks: theme (cold open and closing, 30 s); underscore (narration bed, low dynamics, 180 s); lesson_slow (chapters: step practice, 240 s, 70 bpm); lesson_full (chapters: dance it to the music, 240 s, 100 bpm)
+Tracks: theme (cold open and closing, 30 s); underscore (narration bed, low dynamics, 180 s); lesson_slow (chapters: step practice, 240 s); lesson_full (chapters: dance it to the music, 240 s)
 
 Listen before composing (never copy): Sarı Zeybek — Traditional Aegean; Harmandalı Zeybeği — Traditional Aegean
 

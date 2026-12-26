@@ -93,11 +93,11 @@ NARRATION: Sources: 6 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Establish the grounded center of gravity. · 13 min
+## Chapter 1 · First steps — the first steps of Noh · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Establish the grounded center of gravity..
-NARRATION: Level: The Kamae Posture. Difficulty of the dance overall: advanced.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Noh.
+NARRATION: Level: beginner. Difficulty of the dance overall: advanced.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -121,7 +121,6 @@ NEEDS: tempo
 NARRATION: Step 1: Kamae: The basic standing posture with slightly bent knees and a lowered center of gravity.
 NARRATION: Step 2: Suriashi: The sliding walk where the heel and sole remain in contact with the floor.
 NARRATION: Footwork from the sources: Suriashi: Sliding steps where the feet maintain constant contact with the polished wood floor; the toes lift slightly at the end of a forward slide.
-NARRATION: Drill: Standing with knees flexed and back straight for 3 minutes.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -130,7 +129,6 @@ COUNTS: count the Flexible/Free (governed by breath and drum calls rather than a
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Shiori: A stylized gesture of weeping where the hand is brought slowly toward the eyes.
 NARRATION: Step 4: Sayu: A sequence of three steps used to change direction or focus.
-NARRATION: Drill: Shifting weight between legs without changing head height.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: count the Flexible/Free (governed by breath and drum calls rather than a fixed bar out loud, then in pairs of bars · repetitions: 3
@@ -139,7 +137,6 @@ COUNTS: count the Flexible/Free (governed by breath and drum calls rather than a
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Holding the 'circular' arm position while breathing deeply.
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -147,9 +144,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid bouncing or vertical bobbing while walking; the head should remain at a constant height.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Focus on the 'utai' chanting and the 'shiori' hand gestures while seated in a firm chair. · For children: The 'Mask Mirror' game: children try to change their 'expression' by only tilting their heads.
 MUSIC: silence
-OPTIONS: Seated or supported option: Focus on the 'utai' chanting and the 'shiori' hand gestures while seated in a firm chair. · For children: The 'Mask Mirror' game: children try to change their 'expression' by only tilting their heads. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: count the Flexible/Free (governed by breath and drum calls rather than a fixed bar out loud, then in pairs of bars.
@@ -159,18 +154,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Establish the grounded center of gravity..
+NARRATION: You can now: the first steps of Noh.
 NARRATION: Originally performed at shrines and for shogunal ceremonies, Noh explores themes of redemption, the impermanence of life, and the lingering attachments of the dead.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Master the sliding step. · 13 min
+## Chapter 2 · Building the dance — the building the dance of Noh · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Master the sliding step..
-NARRATION: Level: The Suriashi Walk. Difficulty of the dance overall: advanced.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Noh.
+NARRATION: Level: intermediate. Difficulty of the dance overall: advanced.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -192,7 +187,6 @@ NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Chū-no-mai: A medium-tempo dance sequence often performed by female or deity characters.
-NARRATION: Drill: Sliding one foot forward while keeping the heel down.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -201,7 +195,6 @@ COUNTS: count the Flexible/Free (governed by breath and drum calls rather than a
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Suriashi: The foundational sliding walk of Noh.
 NARRATION: Shiori: Raising the hand to the eyes to indicate crying.
-NARRATION: Drill: Walking across a 5-meter line without any vertical bobbing.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -211,7 +204,6 @@ COUNTS: count the Flexible/Free (governed by breath and drum calls rather than a
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Executing a 90-degree turn using three precise steps.
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -219,9 +211,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid bouncing or vertical bobbing while walking; the head should remain at a constant height.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Focus on the 'utai' chanting and the 'shiori' hand gestures while seated in a firm chair. · For children: The 'Mask Mirror' game: children try to change their 'expression' by only tilting their heads.
 MUSIC: silence
-OPTIONS: Seated or supported option: Focus on the 'utai' chanting and the 'shiori' hand gestures while seated in a firm chair. · For children: The 'Mask Mirror' game: children try to change their 'expression' by only tilting their heads. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: count the Flexible/Free (governed by breath and drum calls rather than a fixed bar out loud, then in pairs of bars.
@@ -231,7 +221,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the sliding step..
+NARRATION: You can now: the building the dance of Noh.
 NARRATION: Kan'ami Kiyotsugu (1333–1384) and Zeami Motokiyo (1363–1443) are the foundational figures who codified the art.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
@@ -289,9 +279,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid bouncing or vertical bobbing while walking; the head should remain at a constant height.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Focus on the 'utai' chanting and the 'shiori' hand gestures while seated in a firm chair. · For children: The 'Mask Mirror' game: children try to change their 'expression' by only tilting their heads.
 MUSIC: silence
-OPTIONS: Seated or supported option: Focus on the 'utai' chanting and the 'shiori' hand gestures while seated in a firm chair. · For children: The 'Mask Mirror' game: children try to change their 'expression' by only tilting their heads. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: count the Flexible/Free (governed by breath and drum calls rather than a fixed bar out loud, then in pairs of bars.

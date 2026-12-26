@@ -2,10 +2,10 @@
  "slug": "flamenco",
  "name": "Flamenco",
  "pack_version": "e2",
- "built_at": "2026-12-26T03:48:17Z",
+ "built_at": "2026-12-26T07:57:19Z",
  "researched_at": "2026-12-11T03:46:04Z",
  "qc_score": 10.0,
- "status": "complete",
+ "status": "draft",
  "release_status": "not_validated",
  "sacred": false,
  "chapters_note": null,
@@ -126,7 +126,7 @@
      "The core of the music is the 'cante' (song), often performed seated.",
      "The 'toque' (guitar) uses a specific flamenco guitar that is lighter and brighter than a classical guitar.",
      "Listen for the Flamenco guitar, Cajón, Castanets, Palmas (handclaps).",
-     "The pulse is 12/8, 3/4, or 4/4 at about 130 beats a minute.",
+     "The pulse is 12/8, 3/4, or 4/4.",
      "A percussive and melodic dialogue where the raspy, melismatic vocals of the cantaor meet the bright, metallic attack of the flamenco guitar, punctuated by sharp handclaps and rhythmic foot-stamping."
     ],
     "on_screen": [
@@ -134,7 +134,10 @@
      "Listen later: Antología del Cante Flamenco — Hispavox (Various Artists); Antologia del cante flamenco — Various Artists (2012)",
      "Waveform or rhythm-pattern graphic: Compás (e.g., 12-beat cycle with accents on 3, 6, 8, 10, 12)"
     ],
-    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original"
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "tempo"
+    ]
    },
    {
     "code": "costume",
@@ -217,16 +220,16 @@
   {
    "chapter": 1,
    "title": "First steps",
-   "goal": "Master the 12-beat compás",
-   "level": "The Pulse",
+   "goal": "the first steps of Flamenco",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 1 — First steps. Today: Master the 12-beat compás.",
-      "Level: The Pulse. Difficulty of the dance overall: advanced."
+      "Chapter 1 — First steps. Today: the first steps of Flamenco.",
+      "Level: beginner. Difficulty of the dance overall: advanced."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -258,9 +261,12 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 91 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
@@ -269,8 +275,7 @@
      "narration": [
       "Step 1: Postura: Stand with a straight spine, shoulders down, and weight slightly forward on the balls of the feet.",
       "Step 2: Braceo: Practice circular arm movements, moving from the shoulder with soft elbows.",
-      "Footwork from the sources: Zapateado: rhythmic striking of the floor using the toe (punta), ball (planta), and heel (tacón).",
-      "Drill: Clapping on beats 3, 6, 8, 10, 12"
+      "Footwork from the sources: Zapateado: rhythmic striking of the floor using the toe (punta), ball (planta), and heel (tacón)."
      ],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
@@ -286,8 +291,7 @@
      "duration_s": 150,
      "narration": [
       "Step 3: Floreos: Rotate the wrists inward and outward while fanning the fingers.",
-      "Step 4: Zapateado (Planta): Strike the floor with the ball of the foot.",
-      "Drill: Walking in time to the rhythm"
+      "Step 4: Zapateado (Planta): Strike the floor with the ball of the foot."
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo"
@@ -303,8 +307,7 @@
      "narration": [
       "Step A, then Step B, without stopping. Slow first.",
       "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: Shouting 'Olé' on the silent beats"
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
      ],
      "on_screen": [
       "Split screen: front view / back view",
@@ -323,14 +326,10 @@
       "Teachers of this dance warn against: que no se me muevan los codos"
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Perform 'braceo' and 'floreos' while seated, using the feet for light rhythmic tapping without full weight. · For children: The 'Call and Response' game: the teacher claps a rhythm and the children must 'answer' with their feet."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Perform 'braceo' and 'floreos' while seated, using the feet for light rhythmic tapping without full weight.",
-      "For children: The 'Call and Response' game: the teacher claps a rhythm and the children must 'answer' with their feet."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -343,7 +342,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 130 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -352,7 +351,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Master the 12-beat compás.",
+      "You can now: the first steps of Flamenco.",
       "Flamenco is performed at religious festivals, rituals, and private celebrations.",
       "Next: Chapter 2."
      ],
@@ -367,16 +366,16 @@
   {
    "chapter": 2,
    "title": "Building the dance",
-   "goal": "Develop braceo and floreos",
-   "level": "The Frame",
+   "goal": "the building the dance of Flamenco",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 2 — Building the dance. Today: Develop braceo and floreos.",
-      "Level: The Frame. Difficulty of the dance overall: advanced."
+      "Chapter 2 — Building the dance. Today: the building the dance of Flamenco.",
+      "Level: intermediate. Difficulty of the dance overall: advanced."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -408,9 +407,12 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 91 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
@@ -418,8 +420,7 @@
      "duration_s": 150,
      "narration": [
       "Step 1: Zapateado (Tacón): Strike the floor with the heel while the ball of the foot remains down.",
-      "Step 2: Palmas: Practice 'sordas' (muffled claps) and 'secas' (sharp claps) to the 12-beat compás.",
-      "Drill: Slow wrist rotations (inward/outward)"
+      "Step 2: Palmas: Practice 'sordas' (muffled claps) and 'secas' (sharp claps) to the 12-beat compás."
      ],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
@@ -435,8 +436,7 @@
      "duration_s": 150,
      "narration": [
       "Zapateado: Rhythmic foot percussion using different parts of the shoe.",
-      "Braceo: Stylized, circular arm movements that frame the body.",
-      "Drill: Arm arcs from hip to above the head"
+      "Braceo: Stylized, circular arm movements that frame the body."
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo",
@@ -453,8 +453,7 @@
      "narration": [
       "Step A, then Step B, without stopping. Slow first.",
       "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: Combining hand movements with a steady walk"
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
      ],
      "on_screen": [
       "Split screen: front view / back view",
@@ -473,14 +472,10 @@
       "Teachers of this dance warn against: que no se me muevan los codos"
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Perform 'braceo' and 'floreos' while seated, using the feet for light rhythmic tapping without full weight. · For children: The 'Call and Response' game: the teacher claps a rhythm and the children must 'answer' with their feet."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Perform 'braceo' and 'floreos' while seated, using the feet for light rhythmic tapping without full weight.",
-      "For children: The 'Call and Response' game: the teacher claps a rhythm and the children must 'answer' with their feet."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -493,7 +488,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 130 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -502,7 +497,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Develop braceo and floreos.",
+      "You can now: the building the dance of Flamenco.",
       "Key historical figures include Silverio Franconetti, who opened the first café cantante; Antonio Chacón, a master of cante; and La Niña de los Peines.",
       "Next: Chapter 3."
      ],
@@ -517,16 +512,16 @@
   {
    "chapter": 3,
    "title": "Dancing it fully",
-   "goal": "Basic zapateado coordination",
-   "level": "The Strike",
+   "goal": "the dancing it fully of Flamenco",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 3 — Dancing it fully. Today: Basic zapateado coordination.",
-      "Level: The Strike. Difficulty of the dance overall: advanced."
+      "Chapter 3 — Dancing it fully. Today: the dancing it fully of Flamenco.",
+      "Level: advanced. Difficulty of the dance overall: advanced."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -558,9 +553,12 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 91 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
@@ -568,8 +566,7 @@
      "duration_s": 150,
      "narration": [
       "Step 1: Zapateado (Tacón): Strike the floor with the heel while the ball of the foot remains down.",
-      "Step 2: Palmas: Practice 'sordas' (muffled claps) and 'secas' (sharp claps) to the 12-beat compás.",
-      "Drill: Planta-tacón-tacón patterns"
+      "Step 2: Palmas: Practice 'sordas' (muffled claps) and 'secas' (sharp claps) to the 12-beat compás."
      ],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
@@ -584,8 +581,7 @@
      "title": "Step B — the next layer",
      "duration_s": 150,
      "narration": [
-      "Desplante: A strong, climactic rhythmic break or pose that signals a change in the music.",
-      "Drill: Alternating feet at increasing speeds"
+      "Desplante: A strong, climactic rhythmic break or pose that signals a change in the music."
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo",
@@ -602,8 +598,7 @@
      "narration": [
       "Step A, then Step B, without stopping. Slow first.",
       "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: A 4-bar footwork sequence ending in a desplante"
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
      ],
      "on_screen": [
       "Split screen: front view / back view",
@@ -622,14 +617,10 @@
       "Teachers of this dance warn against: que no se me muevan los codos"
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Perform 'braceo' and 'floreos' while seated, using the feet for light rhythmic tapping without full weight. · For children: The 'Call and Response' game: the teacher claps a rhythm and the children must 'answer' with their feet."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Perform 'braceo' and 'floreos' while seated, using the feet for light rhythmic tapping without full weight.",
-      "For children: The 'Call and Response' game: the teacher claps a rhythm and the children must 'answer' with their feet."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -642,7 +633,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 130 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -651,7 +642,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Basic zapateado coordination.",
+      "You can now: the dancing it fully of Flamenco.",
       "Flamenco is a hybrid of Andalusian folklore and Gitano culture.",
       "You know the dance. Go and dance it with people."
      ],
@@ -668,7 +659,7 @@
   "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
   "rights_status": "not_assessed",
   "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
-  "tempo_bpm": 130,
+  "tempo_bpm": null,
   "meter": "12/8, 3/4, or 4/4",
   "rhythm_pattern": "Compás (e.g., 12-beat cycle with accents on 3, 6, 8, 10, 12)",
   "instruments": [
@@ -690,7 +681,7 @@
    "Antología del Cante Flamenco — Hispavox (Various Artists)",
    "Antologia del cante flamenco — Various Artists (2012)"
   ],
-  "prompt": "Original instrumental composition in the musical world of Flamenco (Spain). Meter 12/8, 3/4, or 4/4. Tempo about 130 bpm. Rhythm pattern: Compás (e.g., 12-beat cycle with accents on 3, 6, 8, 10, 12). Instruments: Flamenco guitar, Cajón, Castanets, Palmas (handclaps). Vocal style: Cante jondo (deep, emotional, melismatic, often raspy). Form: Palo (structured by rhythmic cycle and mode). Mood: passionate, tragic, intense, festive. It should sound like this: A percussive and melodic dialogue where the raspy, melismatic vocals of the cantaor meet the bright, metallic attack of the flamenco guitar, punctuated by sharp handclaps and rhythmic foot-stamping. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "prompt": "Original instrumental composition in the musical world of Flamenco (Spain). Meter 12/8, 3/4, or 4/4. Rhythm pattern: Compás (e.g., 12-beat cycle with accents on 3, 6, 8, 10, 12). Instruments: Flamenco guitar, Cajón, Castanets, Palmas (handclaps). Vocal style: Cante jondo (deep, emotional, melismatic, often raspy). Form: Palo (structured by rhythmic cycle and mode). Mood: passionate, tragic, intense, festive. It should sound like this: A percussive and melodic dialogue where the raspy, melismatic vocals of the cantaor meet the bright, metallic attack of the flamenco guitar, punctuated by sharp handclaps and rhythmic foot-stamping. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
   "tracks": [
    {
     "id": "theme",
@@ -706,13 +697,13 @@
     "id": "lesson_slow",
     "use": "chapters: step practice",
     "length_s": 240,
-    "tempo_bpm": 91
+    "tempo_bpm": null
    },
    {
     "id": "lesson_full",
     "use": "chapters: dance it to the music",
     "length_s": 240,
-    "tempo_bpm": 130
+    "tempo_bpm": null
    }
   ],
   "rules": [
@@ -914,7 +905,9 @@
    }
   ]
  },
- "gaps": [],
+ "gaps": [
+  "tempo (bpm)"
+ ],
  "sources": [
   "https://en.wikipedia.org/wiki/Flamenco",
   "https://www.wikidata.org/wiki/Q9764",
@@ -927,6 +920,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "d7587207e92169770edc14ee9f5624b6554a98b0f6bbc9b13f9d7a4a191adc6b",
+ "input_fingerprint": "a12cab12d23a366f2fffa2d42f6365a27254a6201d3fc32be22a94bec7f0f700",
  "hero_checked": "pass"
 }

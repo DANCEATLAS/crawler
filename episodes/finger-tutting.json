@@ -2,7 +2,7 @@
  "slug": "finger-tutting",
  "name": "Finger Tutting",
  "pack_version": "e2",
- "built_at": "2026-12-26T03:48:17Z",
+ "built_at": "2026-12-26T07:57:19Z",
  "researched_at": "2026-11-21T18:34:35Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -123,7 +123,7 @@
      "Finger tutting is typically performed to hip-hop, electronic, or 'glitch' music that features sharp, percussive beats.",
      "The movements are often synchronized with 'clicks,' 'pops,' or 'snaps' in the audio track.",
      "Listen for the Synthesizers, Drum machines, Electronic percussion.",
-     "The pulse is 4/4 at about 100 beats a minute.",
+     "The pulse is 4/4.",
      "The music is characterized by crisp, clean electronic beats that provide clear 'points' for the dancer to hit. It often features a heavy emphasis on the snare or 'click' sounds to mirror the snapping movements of the finger joints."
     ],
     "on_screen": [
@@ -131,7 +131,10 @@
      "Listen later: Naughty — Red Velvet - Irene & Seulgi; Shake It Off — Taylor Swift",
      "Waveform or rhythm-pattern graphic: Sharp, percussive hits with occasional glitchy or rapid subdivisions."
     ],
-    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original"
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "tempo"
+    ]
    },
    {
     "code": "costume",
@@ -254,9 +257,12 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 70 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
@@ -330,7 +336,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 100 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -395,9 +401,12 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 70 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
@@ -472,7 +481,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 100 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -537,9 +546,12 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 70 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
@@ -614,7 +626,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 100 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -640,7 +652,7 @@
   "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
   "rights_status": "not_assessed",
   "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
-  "tempo_bpm": 100,
+  "tempo_bpm": null,
   "meter": "4/4",
   "rhythm_pattern": "Sharp, percussive hits with occasional glitchy or rapid subdivisions.",
   "instruments": [
@@ -661,7 +673,7 @@
    "Naughty — Red Velvet - Irene & Seulgi",
    "Shake It Off — Taylor Swift"
   ],
-  "prompt": "Original instrumental composition in the musical world of Finger Tutting (United States). Meter 4/4. Tempo about 100 bpm. Rhythm pattern: Sharp, percussive hits with occasional glitchy or rapid subdivisions.. Instruments: Synthesizers, Drum machines, Electronic percussion. Vocal style: Often instrumental or with rhythmic vocal samples.. Form: Repetitive, beat-driven loops.. Mood: Mechanical, Digital, Precise, Hypnotic. It should sound like this: The music is characterized by crisp, clean electronic beats that provide clear 'points' for the dancer to hit. It often features a heavy emphasis on the snare or 'click' sounds to mirror the snapping movements of the finger joints. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "prompt": "Original instrumental composition in the musical world of Finger Tutting (United States). Meter 4/4. Rhythm pattern: Sharp, percussive hits with occasional glitchy or rapid subdivisions.. Instruments: Synthesizers, Drum machines, Electronic percussion. Vocal style: Often instrumental or with rhythmic vocal samples.. Form: Repetitive, beat-driven loops.. Mood: Mechanical, Digital, Precise, Hypnotic. It should sound like this: The music is characterized by crisp, clean electronic beats that provide clear 'points' for the dancer to hit. It often features a heavy emphasis on the snare or 'click' sounds to mirror the snapping movements of the finger joints. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
   "tracks": [
    {
     "id": "theme",
@@ -677,13 +689,13 @@
     "id": "lesson_slow",
     "use": "chapters: step practice",
     "length_s": 240,
-    "tempo_bpm": 70
+    "tempo_bpm": null
    },
    {
     "id": "lesson_full",
     "use": "chapters: dance it to the music",
     "length_s": 240,
-    "tempo_bpm": 100
+    "tempo_bpm": null
    }
   ],
   "rules": [
@@ -862,6 +874,7 @@
   ]
  },
  "gaps": [
+  "tempo (bpm)",
   "a verified recording to listen to",
   "licensed images (3 needed)",
   "teaching steps written out"
@@ -873,6 +886,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "412bcaa2665762790c6da8bd3fbc7fba1f728bd1f621dadc3eed08063277426a",
+ "input_fingerprint": "939967cbc587ac35329186af120c6598bda947de3bde8256e69c1f751878503d",
  "hero_checked": "pass"
 }

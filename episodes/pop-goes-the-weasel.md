@@ -91,11 +91,11 @@ NARRATION: Sources: 6 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Learn the basic line formation and gallop step · 13 min
+## Chapter 1 · First steps — the first steps of Pop Goes the Weasel · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Learn the basic line formation and gallop step.
-NARRATION: Level: Level 1: Fundamentals. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Pop Goes the Weasel.
+NARRATION: Level: beginner. Difficulty of the dance overall: beginner.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -118,7 +118,6 @@ NEEDS: tempo
 NARRATION: Step 1: Form in Two Lines
 NARRATION: Step 2: Ballaneez for Four Bars
 NARRATION: Footwork from the sources: galloping steps, balancing steps (Ballaneez), and walking in lines or around rings
-NARRATION: Drill: Two-line alignment drill
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -127,7 +126,6 @@ COUNTS: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only) · r
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Gallop down inside and back
 NARRATION: Step 4: Hands Round with the next Lady
-NARRATION: Drill: Basic gallop down the inside and back
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only) · repetitions: 3
@@ -142,9 +140,7 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 ON SCREEN: Correction withheld until evidence is available
-ON SCREEN: Options card: Seated or supported option: Seated upper-body arm-raising and clapping on the pop refrain · For children: Play the traditional musical chairs or ring game version
 MUSIC: silence
-OPTIONS: Seated or supported option: Seated upper-body arm-raising and clapping on the pop refrain · For children: Play the traditional musical chairs or ring game version (options are derived teaching suggestions, not facts from the sources)
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
@@ -155,18 +151,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Learn the basic line formation and gallop step.
+NARRATION: You can now: the first steps of Pop Goes the Weasel.
 NARRATION: Originally performed at fashionable social balls, private parties, and theatrical stages, later becoming a children's playground game.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Execute the hands round and passing under arms · 13 min
+## Chapter 2 · Building the dance — the building the dance of Pop Goes the Weasel · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Execute the hands round and passing under arms.
-NARRATION: Level: Level 2: Interaction. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Pop Goes the Weasel.
+NARRATION: Level: intermediate. Difficulty of the dance overall: beginner.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -187,7 +183,6 @@ NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Pass partner under your arms on 'Pop goes the weasel'
-NARRATION: Drill: Hands round in fours
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -195,7 +190,6 @@ COUNTS: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only) · r
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Passing under arms: One pair of dancers moves underneath the raised arms of another while shouting or singing the refrain.
-NARRATION: Drill: Passing under raised arms on the refrain
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -211,9 +205,7 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 ON SCREEN: Correction withheld until evidence is available
-ON SCREEN: Options card: Seated or supported option: Seated upper-body arm-raising and clapping on the pop refrain · For children: Play the traditional musical chairs or ring game version
 MUSIC: silence
-OPTIONS: Seated or supported option: Seated upper-body arm-raising and clapping on the pop refrain · For children: Play the traditional musical chairs or ring game version (options are derived teaching suggestions, not facts from the sources)
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
@@ -224,18 +216,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Execute the hands round and passing under arms.
+NARRATION: You can now: the building the dance of Pop Goes the Weasel.
 NARRATION: Eugène Coulon introduced the fashionable dance-master choreography to court balls.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Play the musical game version · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Pop Goes the Weasel · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Play the musical game version.
-NARRATION: Level: Level 3: Game Variant. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Pop Goes the Weasel.
+NARRATION: Level: advanced. Difficulty of the dance overall: beginner.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -257,7 +249,6 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Hands Round with the next Lady
 NARRATION: Step 2: Pass partner under your arms on 'Pop goes the weasel'
-NARRATION: Drill: Ring formation movement
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -265,7 +256,6 @@ COUNTS: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only) · r
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Passing under arms: One pair of dancers moves underneath the raised arms of another while shouting or singing the refrain.
-NARRATION: Drill: Quick securing of rings on the pop cue
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -281,9 +271,7 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 ON SCREEN: Correction withheld until evidence is available
-ON SCREEN: Options card: Seated or supported option: Seated upper-body arm-raising and clapping on the pop refrain · For children: Play the traditional musical chairs or ring game version
 MUSIC: silence
-OPTIONS: Seated or supported option: Seated upper-body arm-raising and clapping on the pop refrain · For children: Play the traditional musical chairs or ring game version (options are derived teaching suggestions, not facts from the sources)
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
@@ -294,7 +282,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Play the musical game version.
+NARRATION: You can now: the dancing it fully of Pop Goes the Weasel.
 NARRATION: Directly descended from 18th-century English jigs and country dances such as 'The Haymakers', evolving into 19th-century ballroom dances, children's singing games, and modern popular culture references.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

@@ -2,7 +2,7 @@
  "slug": "kecak-bali-indonesia",
  "name": "Kecak",
  "pack_version": "e2",
- "built_at": "2026-12-26T03:48:18Z",
+ "built_at": "2026-12-26T07:57:20Z",
  "researched_at": "2026-12-16T04:59:11Z",
  "qc_score": 10.0,
  "status": "withheld-chapters",
@@ -123,7 +123,7 @@
     "narration": [
      "Kecak relies entirely on human vocalization and uses no traditional musical instruments.",
      "The rhythmic foundation is provided by a male chorus chanting the syllable 'chak' in complex, interlocking polyrhythms.",
-     "The pulse is Polymetric interlocking voice patterns at about 120 beats a minute.",
+     "The pulse is Polymetric interlocking voice patterns.",
      "An entirely vocal sonic landscape created by scores of voices chanting percussive 'chak' syllables in complex interlocking rhythms, anchored by a deep vocal pulse and punctuated by dynamic vocal cues and solo melodic singing."
     ],
     "on_screen": [
@@ -131,7 +131,10 @@
      "Listen later: Kecak from Bali — David Lewiston",
      "Waveform or rhythm-pattern graphic: Interlocking 'chak-a-chak-a-chak' polyrhythms with steady 'po-po-po-po' pulse"
     ],
-    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original"
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "tempo"
+    ]
    },
    {
     "code": "costume",
@@ -210,7 +213,7 @@
   "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
   "rights_status": "not_assessed",
   "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
-  "tempo_bpm": 120,
+  "tempo_bpm": null,
   "meter": "Polymetric interlocking voice patterns",
   "rhythm_pattern": "Interlocking 'chak-a-chak-a-chak' polyrhythms with steady 'po-po-po-po' pulse",
   "instruments": [],
@@ -227,7 +230,7 @@
   "listen_before_composing": [
    "Kecak from Bali — David Lewiston"
   ],
-  "prompt": "Original instrumental composition in the musical world of Kecak (Indonesia). Meter Polymetric interlocking voice patterns. Tempo about 120 bpm. Rhythm pattern: Interlocking 'chak-a-chak-a-chak' polyrhythms with steady 'po-po-po-po' pulse. Vocal style: Percussive vocal chanting, spoken commands, lyrical solo singing, and narrative declamation. Form: Continuous vocal suite accelerating from slow rhythmic chanting to rapid climax. Mood: dramatic, hypnotic, percussive, intense, epic. It should sound like this: An entirely vocal sonic landscape created by scores of voices chanting percussive 'chak' syllables in complex interlocking rhythms, anchored by a deep vocal pulse and punctuated by dynamic vocal cues and solo melodic singing. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "prompt": "Original instrumental composition in the musical world of Kecak (Indonesia). Meter Polymetric interlocking voice patterns. Rhythm pattern: Interlocking 'chak-a-chak-a-chak' polyrhythms with steady 'po-po-po-po' pulse. Vocal style: Percussive vocal chanting, spoken commands, lyrical solo singing, and narrative declamation. Form: Continuous vocal suite accelerating from slow rhythmic chanting to rapid climax. Mood: dramatic, hypnotic, percussive, intense, epic. It should sound like this: An entirely vocal sonic landscape created by scores of voices chanting percussive 'chak' syllables in complex interlocking rhythms, anchored by a deep vocal pulse and punctuated by dynamic vocal cues and solo melodic singing. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
   "tracks": [
    {
     "id": "theme",
@@ -243,13 +246,13 @@
     "id": "lesson_slow",
     "use": "chapters: step practice",
     "length_s": 240,
-    "tempo_bpm": 84
+    "tempo_bpm": null
    },
    {
     "id": "lesson_full",
     "use": "chapters: dance it to the music",
     "length_s": 240,
-    "tempo_bpm": 120
+    "tempo_bpm": null
    }
   ],
   "rules": [
@@ -406,6 +409,7 @@
  },
  "teaching_formula": null,
  "gaps": [
+  "tempo (bpm)",
   "instruments",
   "a verified recording to listen to"
  ],
@@ -419,6 +423,6 @@
  "claims_verified": 7,
  "claims": 7,
  "polished": false,
- "input_fingerprint": "bb830e9d4f9dee2bbc6e276229ff571fbd5737b4db358206e4c8e81f267e9c18",
+ "input_fingerprint": "ee7981ca8ab192604816662432944c3ce51ed2218b6c50e45b23569b9d9f1040",
  "hero_checked": "pass"
 }

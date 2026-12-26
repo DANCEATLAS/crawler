@@ -95,11 +95,11 @@ NARRATION: Sources: 6 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the perimeter stick rhythm and chorus call-and-response · 13 min
+## Chapter 1 · First steps — the first steps of Maculelê · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the perimeter stick rhythm and chorus call-and-response.
-NARRATION: Level: Level 1: Circle Pulse. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Maculelê.
+NARRATION: Level: beginner. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -123,7 +123,6 @@ NEEDS: tempo
 NARRATION: Step 1: Stand in the roda facing your partner holding a grima stick in each hand.
 NARRATION: Step 2: Beat 1: strike your own two sticks together in front of your torso while shifting weight.
 NARRATION: Footwork from the sources: Free athletic steps and lunges on beats 1, 2, and 3, closing distance or stepping forward on beat 4 for the partner strike.
-NARRATION: Drill: Hold two grimas and clap them together in steady 4/4 meter while swaying weight
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -132,7 +131,6 @@ COUNTS: 1-2-3-4 · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Beat 2: strike your own two sticks together while lowering or swaying the body.
 NARRATION: Step 4: Beat 3: strike your own two sticks together preparing an athletic or lunging posture.
-NARRATION: Drill: Echo choral responses while maintaining the continuous stick-clack pulse
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4 · repetitions: 3
@@ -141,7 +139,6 @@ COUNTS: 1-2-3-4 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Practice safety grip with sticks measuring 50-60 cm
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -149,9 +146,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Never introduce metal machetes or facões to novices; avoid miscalculating trajectory on beat four to prevent hand injuries.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the 4-count rhythm seated in a chair: strike own sticks together on counts 1, 2, and 3, and extend right stick gently to touch the partner's stick on count 4. · For children: Circle rhythm game where children sing the chorus, count '1, 2, 3, CLASH!', and practice tag-team entries into the center roda.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the 4-count rhythm seated in a chair: strike own sticks together on counts 1, 2, and 3, and extend right stick gently to touch the partner's stick on count 4. · For children: Circle rhythm game where children sing the chorus, count '1, 2, 3, CLASH!', and practice tag-team entries into the center roda. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4.
@@ -161,18 +156,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the perimeter stick rhythm and chorus call-and-response.
+NARRATION: You can now: the first steps of Maculelê.
 NARRATION: Originally reflecting martial readiness and slave plantation resistance, Maculelê symbolizes communal defense and tribal conflict.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Execute the self-to-partner strike sequence inside the circle · 13 min
+## Chapter 2 · Building the dance — the building the dance of Maculelê · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Execute the self-to-partner strike sequence inside the circle.
-NARRATION: Level: Level 2: The Four-Count Dialogue. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Maculelê.
+NARRATION: Level: intermediate. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -194,7 +189,6 @@ NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Beat 4: step forward and strike your right-hand stick against your partner's right-hand stick.
-NARRATION: Drill: Count aloud 1-2-3-4, clapping own sticks on 1, 2, 3 and freezing right stick forward on 4
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -203,7 +197,6 @@ COUNTS: 1-2-3-4 · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Quarto tempo clash: Striking own sticks on the first three counts and clashing right-hand stick against the partner's stick on the fourth count.
 NARRATION: Facão spark clash: Striking large plantation machetes together on the fourth beat to generate visible sparks.
-NARRATION: Drill: Pair drill: stand stationary and make right-to-right contact cleanly on beat 4
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -213,7 +206,6 @@ COUNTS: 1-2-3-4 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Incorporate lateral footwork shifts on counts 1 to 3 before striking on count 4
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -221,9 +213,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Never introduce metal machetes or facões to novices; avoid miscalculating trajectory on beat four to prevent hand injuries.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the 4-count rhythm seated in a chair: strike own sticks together on counts 1, 2, and 3, and extend right stick gently to touch the partner's stick on count 4. · For children: Circle rhythm game where children sing the chorus, count '1, 2, 3, CLASH!', and practice tag-team entries into the center roda.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the 4-count rhythm seated in a chair: strike own sticks together on counts 1, 2, and 3, and extend right stick gently to touch the partner's stick on count 4. · For children: Circle rhythm game where children sing the chorus, count '1, 2, 3, CLASH!', and practice tag-team entries into the center roda. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4.
@@ -233,18 +223,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Execute the self-to-partner strike sequence inside the circle.
+NARRATION: You can now: the building the dance of Maculelê.
 NARRATION: Mestre Popó do Maculelê (Paulino Aluísio de Andrade) is the foremost historical figure, credited with reviving the dance in 1943 and founding the Conjunto de Maculelê de Santo Amaro.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Introduce dynamic floor touches, spins, and expressive combat improvisation · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Maculelê · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Introduce dynamic floor touches, spins, and expressive combat improvisation.
-NARRATION: Level: Level 3: Athletic Roda Play. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Maculelê.
+NARRATION: Level: advanced. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -267,7 +257,6 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Beat 3: strike your own two sticks together preparing an athletic or lunging posture.
 NARRATION: Step 2: Beat 4: step forward and strike your right-hand stick against your partner's right-hand stick.
-NARRATION: Drill: Touch one stick to the ground on count 2 before recovering for count 4 contact
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -276,7 +265,6 @@ COUNTS: 1-2-3-4 · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Quarto tempo clash: Striking own sticks on the first three counts and clashing right-hand stick against the partner's stick on the fourth count.
 NARRATION: Facão spark clash: Striking large plantation machetes together on the fourth beat to generate visible sparks.
-NARRATION: Drill: Execute half-turn pivots between beats 1 and 3 while keeping eye contact
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -286,7 +274,6 @@ COUNTS: 1-2-3-4 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Simulate full mock combat flow in the center of the roda without breaking tempo
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -294,9 +281,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Never introduce metal machetes or facões to novices; avoid miscalculating trajectory on beat four to prevent hand injuries.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the 4-count rhythm seated in a chair: strike own sticks together on counts 1, 2, and 3, and extend right stick gently to touch the partner's stick on count 4. · For children: Circle rhythm game where children sing the chorus, count '1, 2, 3, CLASH!', and practice tag-team entries into the center roda.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the 4-count rhythm seated in a chair: strike own sticks together on counts 1, 2, and 3, and extend right stick gently to touch the partner's stick on count 4. · For children: Circle rhythm game where children sing the chorus, count '1, 2, 3, CLASH!', and practice tag-team entries into the center roda. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4.
@@ -306,7 +291,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Introduce dynamic floor touches, spins, and expressive combat improvisation.
+NARRATION: You can now: the dancing it fully of Maculelê.
 NARRATION: Maculelê shares choreographic motifs with other regional stick dances of Brazil, such as Bate-pau in Mato Grosso, Moçambique in São Paulo, Cana-verde in Rio de Janeiro, Tudundun in Pará, and Frevo in Pernambuco.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

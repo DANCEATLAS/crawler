@@ -93,11 +93,11 @@ NARRATION: Sources: 7 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the Valsiao · 13 min
+## Chapter 1 · First steps — the first steps of Joropo · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the Valsiao.
-NARRATION: Level: Beginner. Difficulty of the dance overall: advanced.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Joropo.
+NARRATION: Level: beginner. Difficulty of the dance overall: advanced.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -120,7 +120,6 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NARRATION: Step 1: Valsiao: A sliding waltz step performed in a closed embrace.
 NARRATION: Step 2: Escobillao: A sweeping motion where the woman slides her feet back and forth as if brushing the floor.
 NARRATION: Footwork from the sources: Sliding steps (valsiao) transitioning into rapid stomping (zapateo) or sweeping (escobillao).
-NARRATION: Drill: Sliding the feet in 3/4 time without lifting them.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -129,7 +128,6 @@ COUNTS: ta-tan-tan-tan-tan-tan · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Zapateo: Vigorous rhythmic stomping performed by the man in response to the harp's flourish.
 NARRATION: Step 4: Hand Turns: Coordinated turns while maintaining the couple's connection.
-NARRATION: Drill: Maintaining the waltz embrace while moving in a circle.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: ta-tan-tan-tan-tan-tan · repetitions: 3
@@ -138,7 +136,6 @@ COUNTS: ta-tan-tan-tan-tan-tan · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Basic weight shifts on the beat.
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -149,9 +146,7 @@ NARRATION: Teachers of this dance warn against: las niñas van a botar el escobi
 NARRATION: Teachers of this dance warn against: algunas academias marcan hacia adentro el pie
 NARRATION: Teachers of this dance warn against: the teacher notes that the girl should start by dragging with her right foot, just like the man
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the escobillao (sweeping) and zapateo (tapping) while seated, focusing on ankle mobility. · For children: The 'Horse Gallop' game: children must match their zapateo to the speed of the 'horse' (the music).
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the escobillao (sweeping) and zapateo (tapping) while seated, focusing on ankle mobility. · For children: The 'Horse Gallop' game: children must match their zapateo to the speed of the 'horse' (the music). (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: ta-tan-tan-tan-tan-tan.
@@ -161,18 +156,18 @@ ON SCREEN: Track: lesson_full at 152 bpm
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the Valsiao.
+NARRATION: You can now: the first steps of Joropo.
 NARRATION: Joropo represents the 'Llanero' spirit and serves as an oral chronicle of the plains.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — The Escobillao and Basic Zapateo · 13 min
+## Chapter 2 · Building the dance — the building the dance of Joropo · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: The Escobillao and Basic Zapateo.
-NARRATION: Level: Intermediate. Difficulty of the dance overall: advanced.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Joropo.
+NARRATION: Level: intermediate. Difficulty of the dance overall: advanced.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -194,7 +189,6 @@ MUSIC: lesson_slow (clicks only until the step lands)
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Valsiao: A sliding waltz step performed in a closed embrace.
 NARRATION: Step 2: Escobillao: A sweeping motion where the woman slides her feet back and forth as if brushing the floor.
-NARRATION: Drill: Women: Practice the 'brushing' motion with extended legs.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -205,7 +199,6 @@ NARRATION: Step 3: Zapateo: Vigorous rhythmic stomping performed by the man in r
 NARRATION: Step 4: Hand Turns: Coordinated turns while maintaining the couple's connection.
 NARRATION: Zapateo: The man stomps his feet in rapid succession, imitating a horse's gallop.
 NARRATION: Escobillao: The woman brushes her feet quickly against the floor with legs extended.
-NARRATION: Drill: Men: Simple rhythmic stomps (1-2-3) mimicking the harp.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -215,7 +208,6 @@ COUNTS: ta-tan-tan-tan-tan-tan · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Transitioning from waltz to open position.
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -226,9 +218,7 @@ NARRATION: Teachers of this dance warn against: las niñas van a botar el escobi
 NARRATION: Teachers of this dance warn against: algunas academias marcan hacia adentro el pie
 NARRATION: Teachers of this dance warn against: the teacher notes that the girl should start by dragging with her right foot, just like the man
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the escobillao (sweeping) and zapateo (tapping) while seated, focusing on ankle mobility. · For children: The 'Horse Gallop' game: children must match their zapateo to the speed of the 'horse' (the music).
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the escobillao (sweeping) and zapateo (tapping) while seated, focusing on ankle mobility. · For children: The 'Horse Gallop' game: children must match their zapateo to the speed of the 'horse' (the music). (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: ta-tan-tan-tan-tan-tan.
@@ -238,18 +228,18 @@ ON SCREEN: Track: lesson_full at 152 bpm
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: The Escobillao and Basic Zapateo.
+NARRATION: You can now: the building the dance of Joropo.
 NARRATION: Key figures include Pedro Elias Gutierrez, composer of 'Alma Llanera'; Arnulfo Briceño, who wrote 'Ay Mi Llanura'; and Jose Antonio Oquendo (nicknamed 'Quirpa'), a 19th-century harpist.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — High-Speed Polyrhythms · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Joropo · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: High-Speed Polyrhythms.
-NARRATION: Level: Advanced. Difficulty of the dance overall: advanced.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Joropo.
+NARRATION: Level: advanced. Difficulty of the dance overall: advanced.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -271,7 +261,6 @@ MUSIC: lesson_slow (clicks only until the step lands)
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Zapateo: Vigorous rhythmic stomping performed by the man in response to the harp's flourish.
 NARRATION: Step 2: Hand Turns: Coordinated turns while maintaining the couple's connection.
-NARRATION: Drill: Executing the zapateo at 192 bpm.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -280,7 +269,6 @@ COUNTS: ta-tan-tan-tan-tan-tan · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Zapateo: The man stomps his feet in rapid succession, imitating a horse's gallop.
 NARRATION: Escobillao: The woman brushes her feet quickly against the floor with legs extended.
-NARRATION: Drill: Coordinating complex hand turns during the escobillao.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -290,7 +278,6 @@ COUNTS: ta-tan-tan-tan-tan-tan · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Improvising footwork patterns to the harp's 'repique'.
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -301,9 +288,7 @@ NARRATION: Teachers of this dance warn against: las niñas van a botar el escobi
 NARRATION: Teachers of this dance warn against: algunas academias marcan hacia adentro el pie
 NARRATION: Teachers of this dance warn against: the teacher notes that the girl should start by dragging with her right foot, just like the man
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the escobillao (sweeping) and zapateo (tapping) while seated, focusing on ankle mobility. · For children: The 'Horse Gallop' game: children must match their zapateo to the speed of the 'horse' (the music).
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the escobillao (sweeping) and zapateo (tapping) while seated, focusing on ankle mobility. · For children: The 'Horse Gallop' game: children must match their zapateo to the speed of the 'horse' (the music). (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: ta-tan-tan-tan-tan-tan.
@@ -313,7 +298,7 @@ ON SCREEN: Track: lesson_full at 152 bpm
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: High-Speed Polyrhythms.
+NARRATION: You can now: the dancing it fully of Joropo.
 NARRATION: Joropo is a descendant of the Spanish fandango and is closely related to other ternary Caribbean genres like the Mexican son jarocho and son huasteco, as well as the Panamanian mejorana.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

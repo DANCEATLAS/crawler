@@ -2,7 +2,7 @@
 
 *Status: withheld-chapters · built 2026-12-26 · judge 9.1 · 6/6 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): a verified recording to listen to; a hero video; licensed reference footage
+**Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; a hero video; licensed reference footage
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** none: the teaching of this dance is withheld
@@ -46,12 +46,13 @@ MUSIC: diegetic (the video's own sound), underscore under narration
 NARRATION: Music provided the structural and spiritual backbone for Maya dance ceremonies.
 NARRATION: Depictions on ceramics and architectural murals show musicians playing alongside dancers and ball players to maintain precise unified timing.
 NARRATION: Listen for the Rain stick, Drums, Rattles.
-NARRATION: The pulse is 4/4 at about 90 beats a minute.
+NARRATION: The pulse is 4/4.
 NARRATION: Hypnotic, steady drum beats underpinned by the continuous rustling cascade of rain sticks and rhythmic percussion, creating an atmosphere tailored for long ceremonial dances and visionary states.
 ON SCREEN: Instrument names on screen as each is mentioned
 ON SCREEN: Verified recording — MISSING
 ON SCREEN: Waveform or rhythm-pattern graphic: Repetitive steady pulse punctuated by shaking rain stick textures
 MUSIC: the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original
+NEEDS: tempo
 
 ### 6. The costume and the setting (60 s) · `costume`
 NARRATION: Maya dance attire reflected deep symbolic connections to deities, animals, and the natural world.
@@ -91,9 +92,9 @@ MUSIC: theme (20 s)
 
 ## Music brief (original, copyright-free)
 
-Original instrumental composition in the musical world of Maya dance (Guatemala, Mexico, Belize, Honduras). Meter 4/4. Tempo about 90 bpm. Rhythm pattern: Repetitive steady pulse punctuated by shaking rain stick textures. Instruments: Rain stick, Drums, Rattles. Vocal style: Chanted ceremonial incantations. Form: Continuous repetitive strophic structure for long-duration rituals. Mood: Sacred, Hypnotic, Ceremonial, Trance-like. It should sound like this: Hypnotic, steady drum beats underpinned by the continuous rustling cascade of rain sticks and rhythmic percussion, creating an atmosphere tailored for long ceremonial dances and visionary states. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
+Original instrumental composition in the musical world of Maya dance (Guatemala, Mexico, Belize, Honduras). Meter 4/4. Rhythm pattern: Repetitive steady pulse punctuated by shaking rain stick textures. Instruments: Rain stick, Drums, Rattles. Vocal style: Chanted ceremonial incantations. Form: Continuous repetitive strophic structure for long-duration rituals. Mood: Sacred, Hypnotic, Ceremonial, Trance-like. It should sound like this: Hypnotic, steady drum beats underpinned by the continuous rustling cascade of rain sticks and rhythmic percussion, creating an atmosphere tailored for long ceremonial dances and visionary states. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
 
-Tracks: theme (cold open and closing, 30 s); underscore (narration bed, low dynamics, 180 s); lesson_slow (chapters: step practice, 240 s, 62 bpm); lesson_full (chapters: dance it to the music, 240 s, 90 bpm)
+Tracks: theme (cold open and closing, 30 s); underscore (narration bed, low dynamics, 180 s); lesson_slow (chapters: step practice, 240 s); lesson_full (chapters: dance it to the music, 240 s)
 
 Rules: Original composition only — no sampling, no melody of any existing recording, no lyrics from any song. Traditional public-domain tunes may be used only when the profile names them and a public-domain source is on file; otherwise compose new material in the idiom. Keep the proportions true: the meter, the tempo range and the instrument roles the sources describe. Label every generated track with the tool, the date and this brief, so provenance is always clear.
 

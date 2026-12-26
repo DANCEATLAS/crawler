@@ -2,7 +2,7 @@
  "slug": "reggaeton",
  "name": "Reggaeton",
  "pack_version": "e2",
- "built_at": "2026-12-26T03:48:19Z",
+ "built_at": "2026-12-26T07:57:21Z",
  "researched_at": "2026-12-02T03:52:45Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -126,7 +126,7 @@
      "The 'dembow' riddim is the essential building block, consisting of a kick drum, snare, palito, and timbal.",
      "It features a 4/4 bass drum pulse overlaid with a tresillo (3+3+2) snare pattern.",
      "Listen for the Drum machine, Synthesizer, Sampler, Electronic keyboard.",
-     "The pulse is 4/4 at about 90 beats a minute.",
+     "The pulse is 4/4.",
      "A heavy, driving electronic bass drum on every beat, punctuated by a syncopated snare that creates a 'galloping' feel. Vocals are often aggressive or highly rhythmic, delivered in Spanish slang."
     ],
     "on_screen": [
@@ -134,7 +134,10 @@
      "Listen later: Gasolina — Daddy Yankee; Dem Bow — Shabba Ranks; Despacito — Luis Fonsi ft. Daddy Yankee",
      "Waveform or rhythm-pattern graphic: Tresillo (3+3+2) snare over a steady kick"
     ],
-    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original"
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "tempo"
+    ]
    },
    {
     "code": "costume",
@@ -216,16 +219,16 @@
   {
    "chapter": 1,
    "title": "First steps",
-   "goal": "Master the dembow rhythm",
-   "level": "The Pulse",
+   "goal": "the first steps of Reggaeton",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 1 — First steps. Today: Master the dembow rhythm.",
-      "Level: The Pulse. Difficulty of the dance overall: beginner."
+      "Chapter 1 — First steps. Today: the first steps of Reggaeton.",
+      "Level: beginner. Difficulty of the dance overall: beginner."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -257,9 +260,12 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 62 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
@@ -268,8 +274,7 @@
      "narration": [
       "Step 1: Find the dembow pulse: a steady 4/4 kick with a syncopated 'boom-ch-boom-chik' snare.",
       "Step 2: Adopt a low, grounded stance with knees slightly bent.",
-      "Footwork from the sources: Small, rhythmic steps or weight shifts that support hip movement; not footwork-intensive.",
-      "Drill: Clapping the 4/4 kick"
+      "Footwork from the sources: Small, rhythmic steps or weight shifts that support hip movement; not footwork-intensive."
      ],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); three repetitions",
@@ -285,8 +290,7 @@
      "duration_s": 150,
      "narration": [
       "Step 3: Isolate the hips for a rhythmic grinding or 'perreo' motion.",
-      "Step 4: In partner work, the 'follower' leans forward with hands on knees.",
-      "Drill: Clapping the 3+3+2 snare"
+      "Step 4: In partner work, the 'follower' leans forward with hands on knees."
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo"
@@ -302,8 +306,7 @@
      "narration": [
       "Step A, then Step B, without stopping. Slow first.",
       "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: Walking to the syncopated beat"
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
      ],
      "on_screen": [
       "Split screen: front view / back view",
@@ -321,14 +324,10 @@
       "Teachers of this dance warn against: not staying close enough for body connection"
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Perform hip circles and rhythmic torso sways while seated; use hands on thighs for stability. · For children: Musical Statues: Dance to the dembow beat and freeze when the 'kick' stops."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Perform hip circles and rhythmic torso sways while seated; use hands on thighs for stability.",
-      "For children: Musical Statues: Dance to the dembow beat and freeze when the 'kick' stops."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -341,7 +340,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 90 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -350,7 +349,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Master the dembow rhythm.",
+      "You can now: the first steps of Reggaeton.",
       "Reggaeton serves as a mode of expression for urban youth, often discussing street life, drugs, and sex, but also themes of black pride and social discrimination.",
       "Next: Chapter 2."
      ],
@@ -365,16 +364,16 @@
   {
    "chapter": 2,
    "title": "Building the dance",
-   "goal": "Develop hip fluidity",
-   "level": "The Isolation",
+   "goal": "the building the dance of Reggaeton",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 2 — Building the dance. Today: Develop hip fluidity.",
-      "Level: The Isolation. Difficulty of the dance overall: beginner."
+      "Chapter 2 — Building the dance. Today: the building the dance of Reggaeton.",
+      "Level: intermediate. Difficulty of the dance overall: beginner."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -406,17 +405,19 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 62 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
      "narration": [
-      "Step 1: The 'leader' stays behind, matching the follower's hip rhythm.",
-      "Drill: Pelvic tilts to the beat"
+      "Step 1: The 'leader' stays behind, matching the follower's hip rhythm."
      ],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); three repetitions",
@@ -431,8 +432,7 @@
      "title": "Step B — the next layer",
      "duration_s": 150,
      "narration": [
-      "Perreo: A grinding dance where the woman leans forward and the man dances closely behind her.",
-      "Drill: Circular hip grinds"
+      "Perreo: A grinding dance where the woman leans forward and the man dances closely behind her."
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo",
@@ -449,8 +449,7 @@
      "narration": [
       "Step A, then Step B, without stopping. Slow first.",
       "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: Low-stance weight shifts"
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
      ],
      "on_screen": [
       "Split screen: front view / back view",
@@ -468,14 +467,10 @@
       "Teachers of this dance warn against: not staying close enough for body connection"
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Perform hip circles and rhythmic torso sways while seated; use hands on thighs for stability. · For children: Musical Statues: Dance to the dembow beat and freeze when the 'kick' stops."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Perform hip circles and rhythmic torso sways while seated; use hands on thighs for stability.",
-      "For children: Musical Statues: Dance to the dembow beat and freeze when the 'kick' stops."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -488,7 +483,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 90 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -497,7 +492,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Develop hip fluidity.",
+      "You can now: the building the dance of Reggaeton.",
       "Key pioneers include DJ Playero, DJ Negro, Vico C, and El General.",
       "Next: Chapter 3."
      ],
@@ -512,16 +507,16 @@
   {
    "chapter": 3,
    "title": "Dancing it fully",
-   "goal": "Execute the signature move",
-   "level": "The Perreo",
+   "goal": "the dancing it fully of Reggaeton",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 3 — Dancing it fully. Today: Execute the signature move.",
-      "Level: The Perreo. Difficulty of the dance overall: beginner."
+      "Chapter 3 — Dancing it fully. Today: the dancing it fully of Reggaeton.",
+      "Level: advanced. Difficulty of the dance overall: beginner."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -553,9 +548,12 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 62 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
@@ -563,8 +561,7 @@
      "duration_s": 150,
      "narration": [
       "Step 1: In partner work, the 'follower' leans forward with hands on knees.",
-      "Step 2: The 'leader' stays behind, matching the follower's hip rhythm.",
-      "Drill: The 'hands-on-knees' lean"
+      "Step 2: The 'leader' stays behind, matching the follower's hip rhythm."
      ],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); three repetitions",
@@ -579,8 +576,7 @@
      "title": "Step B — the next layer",
      "duration_s": 150,
      "narration": [
-      "Perreo: A grinding dance where the woman leans forward and the man dances closely behind her.",
-      "Drill: Rhythmic grinding solo"
+      "Perreo: A grinding dance where the woman leans forward and the man dances closely behind her."
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo",
@@ -597,8 +593,7 @@
      "narration": [
       "Step A, then Step B, without stopping. Slow first.",
       "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: Partner coordination (optional)"
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
      ],
      "on_screen": [
       "Split screen: front view / back view",
@@ -616,14 +611,10 @@
       "Teachers of this dance warn against: not staying close enough for body connection"
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Perform hip circles and rhythmic torso sways while seated; use hands on thighs for stability. · For children: Musical Statues: Dance to the dembow beat and freeze when the 'kick' stops."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Perform hip circles and rhythmic torso sways while seated; use hands on thighs for stability.",
-      "For children: Musical Statues: Dance to the dembow beat and freeze when the 'kick' stops."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -636,7 +627,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 90 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -645,7 +636,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Execute the signature move.",
+      "You can now: the dancing it fully of Reggaeton.",
       "Reggaeton is a descendant of Jamaican dancehall and Panamanian reggae en español.",
       "You know the dance. Go and dance it with people."
      ],
@@ -662,7 +653,7 @@
   "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
   "rights_status": "not_assessed",
   "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
-  "tempo_bpm": 90,
+  "tempo_bpm": null,
   "meter": "4/4",
   "rhythm_pattern": "Tresillo (3+3+2) snare over a steady kick",
   "instruments": [
@@ -688,7 +679,7 @@
    "Playero 37: Underground — DJ Playero (1994)",
    "Barrio fino — Daddy Yankee (2004)"
   ],
-  "prompt": "Original instrumental composition in the musical world of Reggaeton (Puerto Rico). Meter 4/4. Tempo about 90 bpm. Rhythm pattern: Tresillo (3+3+2) snare over a steady kick. Instruments: Drum machine, Synthesizer, Sampler, Electronic keyboard, Timbales. Vocal style: Toasting, rapping, and melodic singing in Spanish. Form: Verse-chorus structure with repetitive hooks. Mood: Energetic, Provocative, Urban, Rhythmic. It should sound like this: A heavy, driving electronic bass drum on every beat, punctuated by a syncopated snare that creates a 'galloping' feel. Vocals are often aggressive or highly rhythmic, delivered in Spanish slang. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "prompt": "Original instrumental composition in the musical world of Reggaeton (Puerto Rico). Meter 4/4. Rhythm pattern: Tresillo (3+3+2) snare over a steady kick. Instruments: Drum machine, Synthesizer, Sampler, Electronic keyboard, Timbales. Vocal style: Toasting, rapping, and melodic singing in Spanish. Form: Verse-chorus structure with repetitive hooks. Mood: Energetic, Provocative, Urban, Rhythmic. It should sound like this: A heavy, driving electronic bass drum on every beat, punctuated by a syncopated snare that creates a 'galloping' feel. Vocals are often aggressive or highly rhythmic, delivered in Spanish slang. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
   "tracks": [
    {
     "id": "theme",
@@ -704,13 +695,13 @@
     "id": "lesson_slow",
     "use": "chapters: step practice",
     "length_s": 240,
-    "tempo_bpm": 62
+    "tempo_bpm": null
    },
    {
     "id": "lesson_full",
     "use": "chapters: dance it to the music",
     "length_s": 240,
-    "tempo_bpm": 90
+    "tempo_bpm": null
    }
   ],
   "rules": [
@@ -836,6 +827,7 @@
   ]
  },
  "gaps": [
+  "tempo (bpm)",
   "the hero video's vision check",
   "licensed reference footage"
  ],
@@ -850,6 +842,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "66b7baaa32cbb0cd23b523034c8c950ad6df22e8cfc50535af44841a9e8786cf",
+ "input_fingerprint": "e763b549fe86ab7192c98ba7f4f8c7e98702bfeeeebd735e811c2672fdf967dc",
  "hero_checked": null
 }

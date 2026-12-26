@@ -83,11 +83,11 @@ NARRATION: Sources: 2 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Learn basic bench striking rhythm. · 13 min
+## Chapter 1 · First steps — the first steps of Shoulder Pole Dance · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Learn basic bench striking rhythm..
-NARRATION: Level: Beginner. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Shoulder Pole Dance.
+NARRATION: Level: beginner. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -111,7 +111,6 @@ NEEDS: tempo
 NARRATION: Step 1: Stand on opposite sides of a long wooden bench holding shoulder poles.
 NARRATION: Step 2: Strike the bench surface in synchronization with partner beats.
 NARRATION: Footwork from the sources: Stationary or shifting lateral steps around the bench supporting upper body percussion.
-NARRATION: Drill: Maintain steady 2/4 pulse with a single pole on a wooden surface.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -119,7 +118,6 @@ COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Cross-strike partner poles in diagonal patterns representing rice planting or threshing.
-NARRATION: Drill: Practice alternating hits between left and right hand positions.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
@@ -134,9 +132,7 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 ON SCREEN: Correction withheld until evidence is available
-ON SCREEN: Options card: Seated or supported option: Seated securely on a stable chair while practicing lighter pole taps on a low wooden block or lap board. · For children: A rhythmic matching game using lightweight bamboo or plastic sticks to tap patterned beats against a low bench.
 MUSIC: silence
-OPTIONS: Seated or supported option: Seated securely on a stable chair while practicing lighter pole taps on a low wooden block or lap board. · For children: A rhythmic matching game using lightweight bamboo or plastic sticks to tap patterned beats against a low bench. (options are derived teaching suggestions, not facts from the sources)
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
@@ -147,18 +143,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Learn basic bench striking rhythm..
+NARRATION: You can now: the first steps of Shoulder Pole Dance.
 NARRATION: Commonly performed during festivals and celebrations, and frequently appears as an opening or accompanying dance in Zhuang opera representing folk labor.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Execute partner cross-beats. · 13 min
+## Chapter 2 · Building the dance — the building the dance of Shoulder Pole Dance · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Execute partner cross-beats..
-NARRATION: Level: Intermediate. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Shoulder Pole Dance.
+NARRATION: Level: intermediate. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -181,7 +177,6 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Stand on opposite sides of a long wooden bench holding shoulder poles.
 NARRATION: Step 2: Strike the bench surface in synchronization with partner beats.
-NARRATION: Drill: Face a partner across a bench and match alternate pole strikes.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -191,7 +186,6 @@ COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
 NARRATION: Step 3: Cross-strike partner poles in diagonal patterns representing rice planting or threshing.
 NARRATION: Planting Rice Strike: Vertical pole strikes simulating seedling insertion into soil.
 NARRATION: Diagonal Crossing Beat: Poles crossed and struck across the bench space with fellow dancers.
-NARRATION: Drill: Incorporate diagonal crossing patterns without losing tempo.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -207,9 +201,7 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 ON SCREEN: Correction withheld until evidence is available
-ON SCREEN: Options card: Seated or supported option: Seated securely on a stable chair while practicing lighter pole taps on a low wooden block or lap board. · For children: A rhythmic matching game using lightweight bamboo or plastic sticks to tap patterned beats against a low bench.
 MUSIC: silence
-OPTIONS: Seated or supported option: Seated securely on a stable chair while practicing lighter pole taps on a low wooden block or lap board. · For children: A rhythmic matching game using lightweight bamboo or plastic sticks to tap patterned beats against a low bench. (options are derived teaching suggestions, not facts from the sources)
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
@@ -220,18 +212,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Execute partner cross-beats..
+NARRATION: You can now: the building the dance of Shoulder Pole Dance.
 NARRATION: Mashan artist Wei Wenyao contributed significantly to its innovation and choreography, while the Du'an Kangle Art Troupe represented the tradition in Beijing.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Integrate movement patterns with traditional vocal accompaniment. · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Shoulder Pole Dance · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Integrate movement patterns with traditional vocal accompaniment..
-NARRATION: Level: Advanced. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Shoulder Pole Dance.
+NARRATION: Level: advanced. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -254,7 +246,6 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Strike the bench surface in synchronization with partner beats.
 NARRATION: Step 2: Cross-strike partner poles in diagonal patterns representing rice planting or threshing.
-NARRATION: Drill: Combine 'Planting Rice' and 'Threshing' sequences in a continuous routine.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -263,7 +254,6 @@ COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Planting Rice Strike: Vertical pole strikes simulating seedling insertion into soil.
 NARRATION: Diagonal Crossing Beat: Poles crossed and struck across the bench space with fellow dancers.
-NARRATION: Drill: Perform ensemble transitions with gongs and drums.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -279,9 +269,7 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 ON SCREEN: Correction withheld until evidence is available
-ON SCREEN: Options card: Seated or supported option: Seated securely on a stable chair while practicing lighter pole taps on a low wooden block or lap board. · For children: A rhythmic matching game using lightweight bamboo or plastic sticks to tap patterned beats against a low bench.
 MUSIC: silence
-OPTIONS: Seated or supported option: Seated securely on a stable chair while practicing lighter pole taps on a low wooden block or lap board. · For children: A rhythmic matching game using lightweight bamboo or plastic sticks to tap patterned beats against a low bench. (options are derived teaching suggestions, not facts from the sources)
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
@@ -292,7 +280,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Integrate movement patterns with traditional vocal accompaniment..
+NARRATION: You can now: the dancing it fully of Shoulder Pole Dance.
 NARRATION: Evolved from agricultural rice-pounding labor and migration storytelling among the Zhuang and Miao peoples.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

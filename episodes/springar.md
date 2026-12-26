@@ -89,11 +89,11 @@ NARRATION: Sources: 3 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master asymmetrical beat recognition · 13 min
+## Chapter 1 · First steps — the first steps of Springar · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master asymmetrical beat recognition.
-NARRATION: Level: Beginner. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Springar.
+NARRATION: Level: beginner. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -115,7 +115,6 @@ NEEDS: tempo
 NARRATION: Step 1: Step on beat one, adjusting step duration to match local asymmetrical beat timing
 NARRATION: Step 2: Execute secondary step or weight shift on beat two
 NARRATION: Footwork from the sources: Adapted steps accommodating asymmetrical beats (e.g., short first beat and longer second beat)
-NARRATION: Drill: Listen and foot-tap along to the uneven 1-2-3 pulse of the fiddle
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -124,7 +123,6 @@ COUNTS: 1-2-3, 2-2-3 (three counts a bar) · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Step or transition weight on beat three
 NARRATION: Step 4: Perform spontaneous underarm turns while maintaining hand-hold connection
-NARRATION: Drill: Practice walking step-patterns matching short-first and long-second beat durations
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-2-3, 2-2-3 (three counts a bar) · repetitions: 3
@@ -150,18 +148,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master asymmetrical beat recognition.
+NARRATION: You can now: the first steps of Springar.
 NARRATION: As a cornerstone of Norwegian bygdedans (village dance), the springar represents continuous regional heritage, community identity, and the interactive musical dialogue between the solo fiddler and the dancing couple.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Partner connection and underarm turns · 13 min
+## Chapter 2 · Building the dance — the building the dance of Springar · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Partner connection and underarm turns.
-NARRATION: Level: Intermediate. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Springar.
+NARRATION: Level: intermediate. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -181,7 +179,6 @@ NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Transition between close couple hold and open escort positioning
-NARRATION: Drill: Practice changing holds smoothly in couple position while maintaining rhythmic walk
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -189,7 +186,6 @@ COUNTS: 1-2-3, 2-2-3 (three counts a bar) · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Underarm turn: Lead-guided turn for the follower under raised hands, similar in appearance to swing or salsa figures.
-NARRATION: Drill: Execute basic underarm turns without disrupting partner timing
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -216,17 +212,17 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Partner connection and underarm turns.
+NARRATION: You can now: the building the dance of Springar.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Spontaneous sequencing and spatial adaptation · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Springar · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Spontaneous sequencing and spatial adaptation.
-NARRATION: Level: Advanced. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Springar.
+NARRATION: Level: advanced. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -247,7 +243,6 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Perform spontaneous underarm turns while maintaining hand-hold connection
 NARRATION: Step 2: Transition between close couple hold and open escort positioning
-NARRATION: Drill: Improvise dynamic figure sequences as lead while adhering to music phrasing
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -255,7 +250,6 @@ COUNTS: 1-2-3, 2-2-3 (three counts a bar) · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Underarm turn: Lead-guided turn for the follower under raised hands, similar in appearance to swing or salsa figures.
-NARRATION: Drill: Adapt floor path between stationary spot-dancing and counterclockwise room progression
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -282,7 +276,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Spontaneous sequencing and spatial adaptation.
+NARRATION: You can now: the dancing it fully of Springar.
 NARRATION: Part of the traditional Nordic polska family of triple-meter dances; historical influences include 17th-century Polish court dances like the polonaise, as well as native Nordic vocal and instrumental music traditions.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

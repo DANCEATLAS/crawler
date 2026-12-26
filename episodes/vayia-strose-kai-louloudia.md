@@ -81,11 +81,11 @@ NARRATION: Sources: 2 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the basic Syrtos step progression in a line · 13 min
+## Chapter 1 · First steps — the first steps of Vayia Strose kai Louloudia · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the basic Syrtos step progression in a line.
-NARRATION: Level: Beginner. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Vayia Strose kai Louloudia.
+NARRATION: Level: beginner. Difficulty of the dance overall: beginner.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -106,7 +106,6 @@ NEEDS: tempo, meter
 NARRATION: Step 1: Form two concentric or parallel lines within a circular formation
 NARRATION: Step 2: Execute Syrtos-style walking and stepping sequences
 NARRATION: Footwork from the sources: Syrtos-style steps, moving in circular and line paths.
-NARRATION: Drill: Practice simple traveling steps in a circular line formation
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -127,9 +126,7 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 ON SCREEN: Correction withheld until evidence is available
-ON SCREEN: Options card: Seated or supported option: Participants sit in two concentric curved rows, performing arm weaves and shifting forward/backward to mimic the line-merging pattern. · For children: A call-and-response spatial game where children form two rings and must zip together into one giant zipper line when the song leader calls out 'Vayia!'
 MUSIC: silence
-OPTIONS: Seated or supported option: Participants sit in two concentric curved rows, performing arm weaves and shifting forward/backward to mimic the line-merging pattern. · For children: A call-and-response spatial game where children form two rings and must zip together into one giant zipper line when the song leader calls out 'Vayia!' (options are derived teaching suggestions, not facts from the sources)
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
@@ -140,18 +137,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the basic Syrtos step progression in a line.
+NARRATION: You can now: the first steps of Vayia Strose kai Louloudia.
 NARRATION: Performed primarily during Apokries (Carnival) as well as informal social gatherings, the dance serves as a celebrated marker of Samian local culture, linking poetry, seasonal celebration, and community participation.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Execute the line-merging spatial transition · 13 min
+## Chapter 2 · Building the dance — the building the dance of Vayia Strose kai Louloudia · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Execute the line-merging spatial transition.
-NARRATION: Level: Intermediate. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Vayia Strose kai Louloudia.
+NARRATION: Level: intermediate. Difficulty of the dance overall: beginner.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -171,7 +168,6 @@ NEEDS: tempo, meter
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Form two concentric or parallel lines within a circular formation
 NARRATION: Step 2: Execute Syrtos-style walking and stepping sequences
-NARRATION: Drill: Practice stepping from an inner/outer double line into a merged single file line on cue
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -194,9 +190,7 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 ON SCREEN: Correction withheld until evidence is available
-ON SCREEN: Options card: Seated or supported option: Participants sit in two concentric curved rows, performing arm weaves and shifting forward/backward to mimic the line-merging pattern. · For children: A call-and-response spatial game where children form two rings and must zip together into one giant zipper line when the song leader calls out 'Vayia!'
 MUSIC: silence
-OPTIONS: Seated or supported option: Participants sit in two concentric curved rows, performing arm weaves and shifting forward/backward to mimic the line-merging pattern. · For children: A call-and-response spatial game where children form two rings and must zip together into one giant zipper line when the song leader calls out 'Vayia!' (options are derived teaching suggestions, not facts from the sources)
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
@@ -207,18 +201,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Execute the line-merging spatial transition.
+NARRATION: You can now: the building the dance of Vayia Strose kai Louloudia.
 NARRATION: Sideris Zisimou, a famous poet from the island of Samos whose poetry provided the title and lyric foundation for the dance.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Full performance synchronized with song cues · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Vayia Strose kai Louloudia · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Full performance synchronized with song cues.
-NARRATION: Level: Advanced. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Vayia Strose kai Louloudia.
+NARRATION: Level: advanced. Difficulty of the dance overall: beginner.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -238,7 +232,6 @@ NEEDS: tempo, meter
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: On designated song cues, merge the two lines into a single line
 NARRATION: Step 2: On subsequent song cues, separate back out into two lines
-NARRATION: Drill: Perform complete cycles of line collapsing and expanding at musical intervals
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -259,9 +252,7 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 ON SCREEN: Correction withheld until evidence is available
-ON SCREEN: Options card: Seated or supported option: Participants sit in two concentric curved rows, performing arm weaves and shifting forward/backward to mimic the line-merging pattern. · For children: A call-and-response spatial game where children form two rings and must zip together into one giant zipper line when the song leader calls out 'Vayia!'
 MUSIC: silence
-OPTIONS: Seated or supported option: Participants sit in two concentric curved rows, performing arm weaves and shifting forward/backward to mimic the line-merging pattern. · For children: A call-and-response spatial game where children form two rings and must zip together into one giant zipper line when the song leader calls out 'Vayia!' (options are derived teaching suggestions, not facts from the sources)
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
@@ -272,7 +263,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Full performance synchronized with song cues.
+NARRATION: You can now: the dancing it fully of Vayia Strose kai Louloudia.
 NARRATION: Classified as a subclass of Greek folk dance native to Samos, sharing stylistic lineage with the Syrtos.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

@@ -92,11 +92,11 @@ NARRATION: Sources: 6 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Establish the slotted track and basic resistance · 13 min
+## Chapter 1 · First steps — the first steps of Whip (dance) · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Establish the slotted track and basic resistance.
-NARRATION: Level: Level 1: Foundation. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Whip (dance).
+NARRATION: Level: beginner. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -117,7 +117,6 @@ NEEDS: meter
 NARRATION: Step 1: Establish partner connection in closed or open position along a linear slot
 NARRATION: Step 2: Execute double resistance rock step
 NARRATION: Footwork from the sources: double resistance/rock step along a slot
-NARRATION: Drill: Linear slot walking drill maintaining parallel paths
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -125,7 +124,6 @@ MUSIC: lesson_slow
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Lead or follow slotted pass with intricate arm work
 NARRATION: Step 4: Anchor or complete return along the slot
-NARRATION: Drill: Double resistance rock step drill with partner frame
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 
@@ -133,7 +131,6 @@ MUSIC: lesson_slow
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Smooth transition into and out of closed position
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -141,9 +138,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid breaking the linear slot unnecessarily and avoid pulling or forcing the intricate arm work without mutual lead-follow resistance.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Seated partners face each other, mirroring the linear forward and backward movement of the double resistance step with gentle hand-to-hand tension and slow arm pass gestures. · For children: Train Track Game: partners imagine dancing on parallel railroad tracks, practicing smooth pushes and pulls without stepping off the track.
 MUSIC: silence
-OPTIONS: Seated or supported option: Seated partners face each other, mirroring the linear forward and backward movement of the double resistance step with gentle hand-to-hand tension and slow arm pass gestures. · For children: Train Track Game: partners imagine dancing on parallel railroad tracks, practicing smooth pushes and pulls without stepping off the track. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: .
@@ -153,18 +148,18 @@ ON SCREEN: Track: lesson_full at 60 bpm
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Establish the slotted track and basic resistance.
+NARRATION: You can now: the first steps of Whip (dance).
 NARRATION: The Whip functions primarily as a social couple dance rooted in lead-and-follow interaction, musicality, and conversational partner connection.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Execute clean slotted passes with arm connections · 13 min
+## Chapter 2 · Building the dance — the building the dance of Whip (dance) · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Execute clean slotted passes with arm connections.
-NARRATION: Level: Level 2: Directional Flow. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Whip (dance).
+NARRATION: Level: intermediate. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -184,7 +179,6 @@ NEEDS: meter
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Establish partner connection in closed or open position along a linear slot
 NARRATION: Step 2: Execute double resistance rock step
-NARRATION: Drill: Slotted pass drill with lead-follow connection
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -194,7 +188,6 @@ NARRATION: Step 3: Lead or follow slotted pass with intricate arm work
 NARRATION: Step 4: Anchor or complete return along the slot
 NARRATION: double resistance/rock step: A fundamental connection step generating counter-tension between partners to drive linear motion.
 NARRATION: the whip: A core turning and passing figure shared across slotted swing traditions including Imperial and West Coast Swing.
-NARRATION: Drill: Intricate arm work patterns across alternating hands
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -203,7 +196,6 @@ MUSIC: lesson_slow
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Timing drills to blues and rock and roll tempos
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -211,9 +203,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid breaking the linear slot unnecessarily and avoid pulling or forcing the intricate arm work without mutual lead-follow resistance.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Seated partners face each other, mirroring the linear forward and backward movement of the double resistance step with gentle hand-to-hand tension and slow arm pass gestures. · For children: Train Track Game: partners imagine dancing on parallel railroad tracks, practicing smooth pushes and pulls without stepping off the track.
 MUSIC: silence
-OPTIONS: Seated or supported option: Seated partners face each other, mirroring the linear forward and backward movement of the double resistance step with gentle hand-to-hand tension and slow arm pass gestures. · For children: Train Track Game: partners imagine dancing on parallel railroad tracks, practicing smooth pushes and pulls without stepping off the track. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: .
@@ -223,18 +213,18 @@ ON SCREEN: Track: lesson_full at 60 bpm
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Execute clean slotted passes with arm connections.
+NARRATION: You can now: the building the dance of Whip (dance).
 NARRATION: the sources do not cite individual inventors or named historical dancers specifically for the Texas Whip, documenting it collectively as a regional innovation of Texas social swing dancers in the 1940s and 1950s alongside the Push.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Maintain steady resistance at ultra-slow tempos · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Whip (dance) · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Maintain steady resistance at ultra-slow tempos.
-NARRATION: Level: Level 3: Slow Whip Mastery. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Whip (dance).
+NARRATION: Level: advanced. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -254,14 +244,12 @@ NEEDS: meter
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Lead or follow slotted pass with intricate arm work
 NARRATION: Step 2: Anchor or complete return along the slot
-NARRATION: Drill: Slow Whip timing drill at 60 BPM
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Slow Whip: A variation executed to slow blues music at tempos of 60 BPM or slower.
-NARRATION: Drill: Controlled double resistance extension without collapsing frame
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -270,7 +258,6 @@ MUSIC: lesson_slow
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Continuous social lead-follow transitions without pre-choreography
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -278,9 +265,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid breaking the linear slot unnecessarily and avoid pulling or forcing the intricate arm work without mutual lead-follow resistance.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Seated partners face each other, mirroring the linear forward and backward movement of the double resistance step with gentle hand-to-hand tension and slow arm pass gestures. · For children: Train Track Game: partners imagine dancing on parallel railroad tracks, practicing smooth pushes and pulls without stepping off the track.
 MUSIC: silence
-OPTIONS: Seated or supported option: Seated partners face each other, mirroring the linear forward and backward movement of the double resistance step with gentle hand-to-hand tension and slow arm pass gestures. · For children: Train Track Game: partners imagine dancing on parallel railroad tracks, practicing smooth pushes and pulls without stepping off the track. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: .
@@ -290,7 +275,7 @@ ON SCREEN: Track: lesson_full at 60 bpm
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Maintain steady resistance at ultra-slow tempos.
+NARRATION: You can now: the dancing it fully of Whip (dance).
 NARRATION: The Whip belongs to the extended lineage of American swing dances, deriving from the vernacular swing traditions that evolved out of 1920s jazz forms such as the Lindy Hop and Charleston.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

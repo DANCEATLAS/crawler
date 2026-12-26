@@ -79,11 +79,11 @@ NARRATION: Sources: 7 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the 2-step lateral csárdáslépés · 13 min
+## Chapter 1 · First steps — the first steps of Csardas · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the 2-step lateral csárdáslépés.
-NARRATION: Level: Beginner. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Csardas.
+NARRATION: Level: beginner. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -107,7 +107,6 @@ NEEDS: tempo
 NARRATION: Step 1: Step right with right foot on beat 1
 NARRATION: Step 2: Close left foot to right foot on beat 2
 NARRATION: Footwork from the sources: Lateral double side-steps (two right, two left), front-and-back steps (öreges), syncopated single steps (szapora), and percussive leg/boot slaps (csapásolás) for men.
-NARRATION: Drill: Side-step right, close left, side-step right, close left in 2/4 meter
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -116,7 +115,6 @@ COUNTS: the teacher does not use a formal counting scheme, instead r · repetiti
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Step right with right foot on beat 3
 NARRATION: Step 4: Close left foot to right foot with tap or weight shift on beat 4
-NARRATION: Drill: Side-step left, close right, side-step left, close right in 2/4 meter
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: the teacher does not use a formal counting scheme, instead r · repetitions: 3
@@ -125,7 +123,6 @@ COUNTS: the teacher does not use a formal counting scheme, instead r · repetiti
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Introduce upper body sway in the opposite direction of the lateral step
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -134,9 +131,7 @@ MUSIC: lesson_slow then lesson_full
 NARRATION: Avoid stiff, static torsos; the upper body must counter-balance the lateral leg steps for proper style.
 NARRATION: Teachers of this dance warn against: not using facial expressions to tell a story
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform two side taps right and two side taps left while seated, swaying the upper body in opposition. · For children: The Spinning Tavern Game: Children form circles or pairs, moving slow on low notes and whirling fast when the violin speeds up.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform two side taps right and two side taps left while seated, swaying the upper body in opposition. · For children: The Spinning Tavern Game: Children form circles or pairs, moving slow on low notes and whirling fast when the violin speeds up. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: the teacher does not use a formal counting scheme, instead r.
@@ -146,17 +141,17 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the 2-step lateral csárdáslépés.
+NARRATION: You can now: the first steps of Csardas.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Execute shoulder-to-shoulder couple rotations and acceleration shifts · 13 min
+## Chapter 2 · Building the dance — the building the dance of Csardas · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Execute shoulder-to-shoulder couple rotations and acceleration shifts.
-NARRATION: Level: Intermediate. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Csardas.
+NARRATION: Level: intermediate. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -178,7 +173,6 @@ NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Repeat the sequence starting left: Step left, close right, step left, close right
-NARRATION: Drill: Couple hold turning on the spot with offset right shoulders
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -187,7 +181,6 @@ COUNTS: the teacher does not use a formal counting scheme, instead r · repetiti
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Hátradobás: The male leader uses right-arm momentum to spin the female follower in two complete pirouettes around him while moving diagonally.
 NARRATION: Eldobás: The leader releases the follower to perform basic waiting steps while he executes solo boot-slapping percussive moves (csapásolás).
-NARRATION: Drill: Transitioning step count smoothly as music shifts from lassú to friss tempo
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -205,9 +198,7 @@ MUSIC: lesson_slow then lesson_full
 NARRATION: Avoid stiff, static torsos; the upper body must counter-balance the lateral leg steps for proper style.
 NARRATION: Teachers of this dance warn against: not using facial expressions to tell a story
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform two side taps right and two side taps left while seated, swaying the upper body in opposition. · For children: The Spinning Tavern Game: Children form circles or pairs, moving slow on low notes and whirling fast when the violin speeds up.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform two side taps right and two side taps left while seated, swaying the upper body in opposition. · For children: The Spinning Tavern Game: Children form circles or pairs, moving slow on low notes and whirling fast when the violin speeds up. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: the teacher does not use a formal counting scheme, instead r.
@@ -217,17 +208,17 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Execute shoulder-to-shoulder couple rotations and acceleration shifts.
+NARRATION: You can now: the building the dance of Csardas.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Perform partner release (dobás) and solo boot slapping (csapásolás) · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Csardas · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Perform partner release (dobás) and solo boot slapping (csapásolás).
-NARRATION: Level: Advanced. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Csardas.
+NARRATION: Level: advanced. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -250,7 +241,6 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Close left foot to right foot with tap or weight shift on beat 4
 NARRATION: Step 2: Repeat the sequence starting left: Step left, close right, step left, close right
-NARRATION: Drill: Lead and follow mechanics for the dual-pirouette hátradobás
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -259,7 +249,6 @@ COUNTS: the teacher does not use a formal counting scheme, instead r · repetiti
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Hátradobás: The male leader uses right-arm momentum to spin the female follower in two complete pirouettes around him while moving diagonally.
 NARRATION: Eldobás: The leader releases the follower to perform basic waiting steps while he executes solo boot-slapping percussive moves (csapásolás).
-NARRATION: Drill: Syncopated boot and leg strikes (csapásolás) in 4/4 meter
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -277,9 +266,7 @@ MUSIC: lesson_slow then lesson_full
 NARRATION: Avoid stiff, static torsos; the upper body must counter-balance the lateral leg steps for proper style.
 NARRATION: Teachers of this dance warn against: not using facial expressions to tell a story
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform two side taps right and two side taps left while seated, swaying the upper body in opposition. · For children: The Spinning Tavern Game: Children form circles or pairs, moving slow on low notes and whirling fast when the violin speeds up.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform two side taps right and two side taps left while seated, swaying the upper body in opposition. · For children: The Spinning Tavern Game: Children form circles or pairs, moving slow on low notes and whirling fast when the violin speeds up. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: the teacher does not use a formal counting scheme, instead r.
@@ -289,7 +276,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Perform partner release (dobás) and solo boot slapping (csapásolás).
+NARRATION: You can now: the dancing it fully of Csardas.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card

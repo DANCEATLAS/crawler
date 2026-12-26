@@ -2,7 +2,7 @@
 
 *Status: draft · built 2026-12-26 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): a verified recording to listen to
+**Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)
@@ -47,12 +47,13 @@ MUSIC: diegetic (the video's own sound), underscore under narration
 NARRATION: The music is primarily composed of 32-bar jigs (6/8 time) or reels (2/4 or 4/4 time).
 NARRATION: Historical manuals also mention 3/2 and common time.
 NARRATION: Listen for the Fiddle, Piano, Flute, Accordion.
-NARRATION: The pulse is 2/4, 6/8, 3/2, or 4/4 at about 110 beats a minute.
+NARRATION: The pulse is 2/4, 6/8, 3/2, or 4/4.
 NARRATION: The sound is defined by clear, melodic phrasing in 8-bar blocks. Jigs provide a bouncy, triple-feel (6/8), while reels offer a driving, steady pulse (2/4). The music is designed to cue specific figure changes at the start of each strain.
 ON SCREEN: Instrument names on screen as each is mentioned
 ON SCREEN: Listen later: The English Dancing Master — John Playford (Historical Publication)
 ON SCREEN: Waveform or rhythm-pattern graphic: Standard 8-bar phrases (A and B strains), often AABB or AABBCC
 MUSIC: the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original
+NEEDS: tempo
 
 ### 6. The costume and the setting (60 s) · `costume`
 NARRATION: Historically performed on village greens and in aristocratic ballrooms, the setting dictated the attire, from rural folk dress to formal courtly wear.
@@ -93,11 +94,11 @@ NARRATION: Sources: 7 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Understand the longways formation · 13 min
+## Chapter 1 · First steps — the first steps of English country dance · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Understand the longways formation.
-NARRATION: Level: The Set. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 1 — First steps. Today: the first steps of English country dance.
+NARRATION: Level: beginner. Difficulty of the dance overall: beginner.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -113,14 +114,14 @@ NARRATION: Count: 1-2, 1-2 (two beats a bar; practice pulse only). The meter is 
 NARRATION: Rhythm pattern: Standard 8-bar phrases (A and B strains), often AABB or AABBCC.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 77 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Walk with a rhythmic, springy step
 NARRATION: Step 2: Circle Left/Right (joining hands in a ring)
 NARRATION: Footwork from the sources: Varies by period; generally a rhythmic walking step, though historical versions included more complex baroque-influenced steps.
-NARRATION: Drill: Finding your line
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -129,7 +130,6 @@ COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Lead Down the middle and back
 NARRATION: Step 4: Cast Off (turning away from the set to move down)
-NARRATION: Drill: Honoring your partner
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
@@ -138,7 +138,6 @@ COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Maintaining the 4.5-foot gap
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -146,30 +145,28 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid 'simple, trifling' execution; maintain proper distance in the lines to avoid colliding during figures.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Dancers sit in two facing rows; hand figures (stars, circles) are performed with arm movements; 'progression' is simulated by passing an object down the line. · For children: The 'Sir Roger de Coverley' can be taught as a game of 'follow the leader' through the lines.
 MUSIC: silence
-OPTIONS: Seated or supported option: Dancers sit in two facing rows; hand figures (stars, circles) are performed with arm movements; 'progression' is simulated by passing an object down the line. · For children: The 'Sir Roger de Coverley' can be taught as a game of 'follow the leader' through the lines. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 110 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Understand the longways formation.
+NARRATION: You can now: the first steps of English country dance.
 NARRATION: Country dancing was intended for general participation and social interaction.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Master basic floor patterns · 13 min
+## Chapter 2 · Building the dance — the building the dance of English country dance · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Master basic floor patterns.
-NARRATION: Level: The Figures. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of English country dance.
+NARRATION: Level: intermediate. Difficulty of the dance overall: beginner.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -185,13 +182,13 @@ NARRATION: Count: 1-2, 1-2 (two beats a bar; practice pulse only). The meter is 
 NARRATION: Rhythm pattern: Standard 8-bar phrases (A and B strains), often AABB or AABBCC.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 77 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Right and Left Hands Across (star figure)
 NARRATION: Step 2: Hey (weaving pattern between dancers)
-NARRATION: Drill: Circle left and right for 8 counts
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -200,7 +197,6 @@ COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: The Hey: A serpentine weaving pattern where dancers pass each other without touching hands.
 NARRATION: Hands Six Round: Six dancers join hands and circle to the left and back to the right.
-NARRATION: Drill: Right-hand star
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -210,7 +206,6 @@ COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: The cast-off
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -218,30 +213,28 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid 'simple, trifling' execution; maintain proper distance in the lines to avoid colliding during figures.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Dancers sit in two facing rows; hand figures (stars, circles) are performed with arm movements; 'progression' is simulated by passing an object down the line. · For children: The 'Sir Roger de Coverley' can be taught as a game of 'follow the leader' through the lines.
 MUSIC: silence
-OPTIONS: Seated or supported option: Dancers sit in two facing rows; hand figures (stars, circles) are performed with arm movements; 'progression' is simulated by passing an object down the line. · For children: The 'Sir Roger de Coverley' can be taught as a game of 'follow the leader' through the lines. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).
 NARRATION: Full tempo, the whole sequence, twice. Formation: Longways sets (two lines), squares (four couples), or circles. Lines are typically 4.5 feet apart.
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 110 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master basic floor patterns.
+NARRATION: You can now: the building the dance of English country dance.
 NARRATION: John Playford is the most significant historical figure for his 1651 manual.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Move through the set · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of English country dance · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Move through the set.
-NARRATION: Level: The Progression. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of English country dance.
+NARRATION: Level: advanced. Difficulty of the dance overall: beginner.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -257,13 +250,13 @@ NARRATION: Count: 1-2, 1-2 (two beats a bar; practice pulse only). The meter is 
 NARRATION: Rhythm pattern: Standard 8-bar phrases (A and B strains), often AABB or AABBCC.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 77 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Right and Left Hands Across (star figure)
 NARRATION: Step 2: Hey (weaving pattern between dancers)
-NARRATION: Drill: Lead down the middle and back
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -271,7 +264,6 @@ COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Sir Roger de Coverley: A specific finishing dance with an 'unalterable figure' involving the whole company.
-NARRATION: Drill: Changing places with the second couple
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -281,7 +273,6 @@ COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: The full 32-bar sequence
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -289,19 +280,17 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid 'simple, trifling' execution; maintain proper distance in the lines to avoid colliding during figures.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Dancers sit in two facing rows; hand figures (stars, circles) are performed with arm movements; 'progression' is simulated by passing an object down the line. · For children: The 'Sir Roger de Coverley' can be taught as a game of 'follow the leader' through the lines.
 MUSIC: silence
-OPTIONS: Seated or supported option: Dancers sit in two facing rows; hand figures (stars, circles) are performed with arm movements; 'progression' is simulated by passing an object down the line. · For children: The 'Sir Roger de Coverley' can be taught as a game of 'follow the leader' through the lines. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).
 NARRATION: Full tempo, the whole sequence, twice. Formation: Longways sets (two lines), squares (four couples), or circles. Lines are typically 4.5 feet apart.
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 110 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Move through the set.
+NARRATION: You can now: the dancing it fully of English country dance.
 NARRATION: ECD is the direct ancestor of the French contredanse, the American contra dance, and the quadrille.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts
@@ -310,9 +299,9 @@ MUSIC: theme (10 s)
 
 ## Music brief (original, copyright-free)
 
-Original instrumental composition in the musical world of English country dance (United Kingdom). Meter 2/4, 6/8, 3/2, or 4/4. Tempo about 110 bpm. Rhythm pattern: Standard 8-bar phrases (A and B strains), often AABB or AABBCC. Instruments: Fiddle, Piano, Flute, Accordion, Recorder. Vocal style: Instrumental (rarely sung during the dance). Form: Binary or Ternary dance tunes with repeated strains. Mood: Bright, Rhythmic, Stately, Social, Driving. It should sound like this: The sound is defined by clear, melodic phrasing in 8-bar blocks. Jigs provide a bouncy, triple-feel (6/8), while reels offer a driving, steady pulse (2/4). The music is designed to cue specific figure changes at the start of each strain. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
+Original instrumental composition in the musical world of English country dance (United Kingdom). Meter 2/4, 6/8, 3/2, or 4/4. Rhythm pattern: Standard 8-bar phrases (A and B strains), often AABB or AABBCC. Instruments: Fiddle, Piano, Flute, Accordion, Recorder. Vocal style: Instrumental (rarely sung during the dance). Form: Binary or Ternary dance tunes with repeated strains. Mood: Bright, Rhythmic, Stately, Social, Driving. It should sound like this: The sound is defined by clear, melodic phrasing in 8-bar blocks. Jigs provide a bouncy, triple-feel (6/8), while reels offer a driving, steady pulse (2/4). The music is designed to cue specific figure changes at the start of each strain. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
 
-Tracks: theme (cold open and closing, 30 s); underscore (narration bed, low dynamics, 180 s); lesson_slow (chapters: step practice, 240 s, 77 bpm); lesson_full (chapters: dance it to the music, 240 s, 110 bpm)
+Tracks: theme (cold open and closing, 30 s); underscore (narration bed, low dynamics, 180 s); lesson_slow (chapters: step practice, 240 s); lesson_full (chapters: dance it to the music, 240 s)
 
 Listen before composing (never copy): The English Dancing Master — John Playford (Historical Publication)
 

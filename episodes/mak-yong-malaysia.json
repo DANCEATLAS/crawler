@@ -2,7 +2,7 @@
  "slug": "mak-yong-malaysia",
  "name": "Mak Yong",
  "pack_version": "e2",
- "built_at": "2026-12-26T03:48:18Z",
+ "built_at": "2026-12-26T07:57:20Z",
  "researched_at": "2026-12-22T17:12:22Z",
  "qc_score": 10.0,
  "status": "withheld-chapters",
@@ -124,7 +124,7 @@
      "The Mak Yong musical repertoire is unique to the Kelantan-Pattani region.",
      "The lead instrument is the rebab, a three-stringed spiked lute that provides the melodic core and leads the ensemble.",
      "Listen for the Rebab (three-stringed spiked lute), Gendang (double-headed drums), Tetawak (pair of gongs), Serunai (flute/oboe).",
-     "The pulse is 4/4 at about 75 beats a minute.",
+     "The pulse is 4/4.",
      "A resonant three-stringed bowed rebab leads long undulating vocal lines, punctuated by deep gong beats and dynamic double-headed drum patterns."
     ],
     "on_screen": [
@@ -132,7 +132,10 @@
      "Verified recording — MISSING",
      "Waveform or rhythm-pattern graphic: Cyclic gong syncopation supported by interlocking double-headed drum strokes and bowed rebab phrasing"
     ],
-    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original"
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "tempo"
+    ]
    },
    {
     "code": "costume",
@@ -211,7 +214,7 @@
   "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
   "rights_status": "not_assessed",
   "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
-  "tempo_bpm": 75,
+  "tempo_bpm": null,
   "meter": "4/4",
   "rhythm_pattern": "Cyclic gong syncopation supported by interlocking double-headed drum strokes and bowed rebab phrasing",
   "instruments": [
@@ -233,7 +236,7 @@
   ],
   "sound_description": "A resonant three-stringed bowed rebab leads long undulating vocal lines, punctuated by deep gong beats and dynamic double-headed drum patterns.",
   "listen_before_composing": [],
-  "prompt": "Original instrumental composition in the musical world of Mak Yong (Malaysia). Meter 4/4. Tempo about 75 bpm. Rhythm pattern: Cyclic gong syncopation supported by interlocking double-headed drum strokes and bowed rebab phrasing. Instruments: Rebab (three-stringed spiked lute), Gendang (double-headed drums), Tetawak (pair of gongs), Serunai (flute/oboe), Keduk drums, Kesi (cymbals). Vocal style: High-pitched solo narrative chant complemented by collective response from the Jong Dongdang chorus. Form: Introductory spiritual invocation followed by narrative verse-chorus exchanges and dramatic improvisation. Mood: Mystical, Hypnotic, Refined, Melancholic, Ritualistic. It should sound like this: A resonant three-stringed bowed rebab leads long undulating vocal lines, punctuated by deep gong beats and dynamic double-headed drum patterns. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "prompt": "Original instrumental composition in the musical world of Mak Yong (Malaysia). Meter 4/4. Rhythm pattern: Cyclic gong syncopation supported by interlocking double-headed drum strokes and bowed rebab phrasing. Instruments: Rebab (three-stringed spiked lute), Gendang (double-headed drums), Tetawak (pair of gongs), Serunai (flute/oboe), Keduk drums, Kesi (cymbals). Vocal style: High-pitched solo narrative chant complemented by collective response from the Jong Dongdang chorus. Form: Introductory spiritual invocation followed by narrative verse-chorus exchanges and dramatic improvisation. Mood: Mystical, Hypnotic, Refined, Melancholic, Ritualistic. It should sound like this: A resonant three-stringed bowed rebab leads long undulating vocal lines, punctuated by deep gong beats and dynamic double-headed drum patterns. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
   "tracks": [
    {
     "id": "theme",
@@ -249,13 +252,13 @@
     "id": "lesson_slow",
     "use": "chapters: step practice",
     "length_s": 240,
-    "tempo_bpm": 52
+    "tempo_bpm": null
    },
    {
     "id": "lesson_full",
     "use": "chapters: dance it to the music",
     "length_s": 240,
-    "tempo_bpm": 75
+    "tempo_bpm": null
    }
   ],
   "rules": [
@@ -359,6 +362,7 @@
  },
  "teaching_formula": null,
  "gaps": [
+  "tempo (bpm)",
   "a verified recording to listen to",
   "licensed reference footage"
  ],
@@ -373,6 +377,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "b9e0f88adc8ed04ff87b0d0f9a57094950fd9b609d265819041712288de6e369",
+ "input_fingerprint": "01cf40da671970c13566557f37b2244253aa0133f8068e1b4f2c8930cd95dc07",
  "hero_checked": "pass"
 }

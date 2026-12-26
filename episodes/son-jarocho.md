@@ -2,7 +2,7 @@
 
 *Status: draft · built 2026-12-26 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): licensed reference footage
+**Gaps** (handed to the research queue): tempo (bpm); licensed reference footage
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)
@@ -47,12 +47,13 @@ MUSIC: diegetic (the video's own sound), underscore under narration
 NARRATION: The ensemble, or 'conjunto jarocho', features the jarana (rhythm guitar), requinto (lead guitar), and arpa jarocha (diatonic harp).
 NARRATION: Percussion includes the tarima itself, the quijada (donkey jawbone), and the pandero.
 NARRATION: Listen for the Jarana jarocha, Requinto jarocho, Arpa jarocha, Leona.
-NARRATION: The pulse is 6/8 or 12/8 at about 150 beats a minute.
+NARRATION: The pulse is 6/8 or 12/8.
 NARRATION: A dense, driving texture of strummed and plucked strings over a percussive wooden base. High-pitched vocals exchange improvised verses in a call-and-response format, punctuated by the sharp crack of the quijada and the rhythmic thumping of feet on the tarima.
 ON SCREEN: Instrument names on screen as each is mentioned
 ON SCREEN: Listen later: La Bamba — Traditional; El Cascabel — Mono Blanco; Sones jarochos — Arcadio Hidalgo, Grupo Mono Blanco (2008)
 ON SCREEN: Waveform or rhythm-pattern graphic: Café con pan (1/8 anacrusis, 1/8-1/4-1/4-1/8)
 MUSIC: the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original
+NEEDS: tempo
 
 ### 6. The costume and the setting (60 s) · `costume`
 NARRATION: The primary setting is the fandango, a community party held in public squares or courtyards.
@@ -91,11 +92,11 @@ NARRATION: Sources: 6 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the Café con Pan rhythm · 13 min
+## Chapter 1 · First steps — the first steps of Son Jarocho · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the Café con Pan rhythm.
-NARRATION: Level: 1. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Son Jarocho.
+NARRATION: Level: beginner. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -111,14 +112,14 @@ NARRATION: Count: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse 
 NARRATION: Rhythm pattern: Café con pan (1/8 anacrusis, 1/8-1/4-1/4-1/8).
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 105 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Stand on the tarima with a relaxed, upright posture.
 NARRATION: Step 2: Practice the 'café con pan' rhythm: one eighth note anacrusis followed by eighth-quarter-quarter-eighth.
 NARRATION: Footwork from the sources: Percussive strikes using the heel (taconeo) and the ball of the foot. Steps are divided into redobles (loud) and mudanzas (soft).
-NARRATION: Drill: Clap the 6/8 rhythm while saying 'ca-fé-con-pan'.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -127,7 +128,6 @@ COUNTS: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only) · r
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Learn the 'mudanza': a basic traveling step used during the singing of verses.
 NARRATION: Step 4: Execute the 'redoble': percussive heel strikes (zapateado) during instrumental breaks.
-NARRATION: Drill: Step in place on the 'pan' beat.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only) · repetitions: 3
@@ -136,7 +136,6 @@ COUNTS: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only) · r
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Basic weight shift following the jarana strum.
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -144,30 +143,28 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid excessive upper body movement; do not stomp so loudly during the singing that the verses cannot be heard.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the 'café con pan' rhythm using hands on thighs or feet while seated. · For children: A 'call and response' game where children mimic the rhythm of the 'La Iguana' son.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the 'café con pan' rhythm using hands on thighs or feet while seated. · For children: A 'call and response' game where children mimic the rhythm of the 'La Iguana' son. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only).
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 150 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the Café con Pan rhythm.
+NARRATION: You can now: the first steps of Son Jarocho.
 NARRATION: The fandango is a social ritual that reinforces community bonds.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — The Mudanza Step · 13 min
+## Chapter 2 · Building the dance — the building the dance of Son Jarocho · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: The Mudanza Step.
-NARRATION: Level: 2. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Son Jarocho.
+NARRATION: Level: intermediate. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -183,12 +180,12 @@ NARRATION: Count: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse 
 NARRATION: Rhythm pattern: Café con pan (1/8 anacrusis, 1/8-1/4-1/4-1/8).
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 105 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Coordinate the footwork with the jarana's strumming (rasgueo).
-NARRATION: Drill: Low-impact rhythmic walking on the tarima.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -197,7 +194,6 @@ COUNTS: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only) · r
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Redoble: Intense percussive footwork performed during instrumental sections.
 NARRATION: Mudanza: Lighter, rhythmic steps performed while the singer is delivering verses.
-NARRATION: Drill: Coordinating arm placement while stepping.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -207,7 +203,6 @@ COUNTS: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only) · r
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Maintaining the rhythm while a partner sings.
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -215,30 +210,28 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid excessive upper body movement; do not stomp so loudly during the singing that the verses cannot be heard.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the 'café con pan' rhythm using hands on thighs or feet while seated. · For children: A 'call and response' game where children mimic the rhythm of the 'La Iguana' son.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the 'café con pan' rhythm using hands on thighs or feet while seated. · For children: A 'call and response' game where children mimic the rhythm of the 'La Iguana' son. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only).
 NARRATION: Full tempo, the whole sequence, twice. Formation: Danced on a small wooden tarima; couples face each other or women dance in groups (sones de montón).
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 150 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: The Mudanza Step.
+NARRATION: You can now: the building the dance of Son Jarocho.
 NARRATION: Key figures include Fermin Herrera, a harpist who spread the tradition in the US, and the group Mono Blanco, which led the 1970s revival.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — The Redoble · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Son Jarocho · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: The Redoble.
-NARRATION: Level: 3. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Son Jarocho.
+NARRATION: Level: advanced. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -254,13 +247,13 @@ NARRATION: Count: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse 
 NARRATION: Rhythm pattern: Café con pan (1/8 anacrusis, 1/8-1/4-1/4-1/8).
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 105 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Execute the 'redoble': percussive heel strikes (zapateado) during instrumental breaks.
 NARRATION: Step 2: Coordinate the footwork with the jarana's strumming (rasgueo).
-NARRATION: Drill: Double heel strikes in rapid succession.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -269,7 +262,6 @@ COUNTS: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only) · r
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Redoble: Intense percussive footwork performed during instrumental sections.
 NARRATION: Mudanza: Lighter, rhythmic steps performed while the singer is delivering verses.
-NARRATION: Drill: Increasing volume and speed during instrumental cues.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -279,7 +271,6 @@ COUNTS: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only) · r
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Call-and-response footwork with a partner.
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -287,19 +278,17 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid excessive upper body movement; do not stomp so loudly during the singing that the verses cannot be heard.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the 'café con pan' rhythm using hands on thighs or feet while seated. · For children: A 'call and response' game where children mimic the rhythm of the 'La Iguana' son.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the 'café con pan' rhythm using hands on thighs or feet while seated. · For children: A 'call and response' game where children mimic the rhythm of the 'La Iguana' son. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only).
 NARRATION: Full tempo, the whole sequence, twice. Formation: Danced on a small wooden tarima; couples face each other or women dance in groups (sones de montón).
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 150 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: The Redoble.
+NARRATION: You can now: the dancing it fully of Son Jarocho.
 NARRATION: Son Jarocho is part of a family of ternary music from the colonial Caribbean, closely related to the Venezuelan and Colombian joropo, the Panamanian mejorana, and other Mexican sones like Son Huasteco and Son Jalisciense.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts
@@ -308,9 +297,9 @@ MUSIC: theme (10 s)
 
 ## Music brief (original, copyright-free)
 
-Original instrumental composition in the musical world of Son Jarocho (Mexico). Meter 6/8 or 12/8. Tempo about 150 bpm. Rhythm pattern: Café con pan (1/8 anacrusis, 1/8-1/4-1/4-1/8). Instruments: Jarana jarocha, Requinto jarocho, Arpa jarocha, Leona, Quijada, Pandero, Tarima. Vocal style: Call and response, high-pitched falsetto, improvised décimas. Form: Alternation of instrumental figuras and sung pregones. Mood: festive, percussive, rhythmic, communal. It should sound like this: A dense, driving texture of strummed and plucked strings over a percussive wooden base. High-pitched vocals exchange improvised verses in a call-and-response format, punctuated by the sharp crack of the quijada and the rhythmic thumping of feet on the tarima. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
+Original instrumental composition in the musical world of Son Jarocho (Mexico). Meter 6/8 or 12/8. Rhythm pattern: Café con pan (1/8 anacrusis, 1/8-1/4-1/4-1/8). Instruments: Jarana jarocha, Requinto jarocho, Arpa jarocha, Leona, Quijada, Pandero, Tarima. Vocal style: Call and response, high-pitched falsetto, improvised décimas. Form: Alternation of instrumental figuras and sung pregones. Mood: festive, percussive, rhythmic, communal. It should sound like this: A dense, driving texture of strummed and plucked strings over a percussive wooden base. High-pitched vocals exchange improvised verses in a call-and-response format, punctuated by the sharp crack of the quijada and the rhythmic thumping of feet on the tarima. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
 
-Tracks: theme (cold open and closing, 30 s); underscore (narration bed, low dynamics, 180 s); lesson_slow (chapters: step practice, 240 s, 105 bpm); lesson_full (chapters: dance it to the music, 240 s, 150 bpm)
+Tracks: theme (cold open and closing, 30 s); underscore (narration bed, low dynamics, 180 s); lesson_slow (chapters: step practice, 240 s); lesson_full (chapters: dance it to the music, 240 s)
 
 Listen before composing (never copy): La Bamba — Traditional; El Cascabel — Mono Blanco; Sones jarochos — Arcadio Hidalgo, Grupo Mono Blanco (2008)
 

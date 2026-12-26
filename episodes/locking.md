@@ -2,7 +2,7 @@
 
 *Status: draft · built 2026-12-26 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): a verified recording to listen to; the hero video's vision check; licensed images (3 needed)
+**Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; the hero video's vision check; licensed images (3 needed)
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)
@@ -47,12 +47,13 @@ MUSIC: diegetic (the video's own sound), underscore under narration
 NARRATION: Locking is danced to 1970s funk music characterized by heavy basslines, horn sections, electric guitar riffs, and driving drum grooves.
 NARRATION: Traditional music choices include recordings by James Brown and Sly and the Family Stone.
 NARRATION: Listen for the Electric bass, Drums, Brass section, Electric guitar.
-NARRATION: The pulse is 4/4 at about 112 beats a minute.
+NARRATION: The pulse is 4/4.
 NARRATION: Upbeat classic funk driven by a prominent syncopated bassline, sharp brass accents, rhythmic guitar strumming, and steady drum grooves.
 ON SCREEN: Instrument names on screen as each is mentioned
 ON SCREEN: Listen later: The Campbellock — Don Campbell
 ON SCREEN: Waveform or rhythm-pattern graphic: Heavy syncopated funk beat with strong accents on counts 2 and 4.
 MUSIC: the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original
+NEEDS: tempo
 
 ### 6. The costume and the setting (60 s) · `costume`
 NARRATION: Original locking attire was developed by Don Campbell and extended by The Lockers, influenced by high school uniforms and funk musician fashions.
@@ -93,11 +94,11 @@ NARRATION: Sources: 7 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master upper-body wrist rolls and basic locks on beats 2 and 4 · 13 min
+## Chapter 1 · First steps — the first steps of Locking · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master upper-body wrist rolls and basic locks on beats 2 and 4.
-NARRATION: Level: Beginner. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Locking.
+NARRATION: Level: beginner. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -113,14 +114,14 @@ NARRATION: Count: 1-2-3-4. The meter is 4/4.
 NARRATION: Rhythm pattern: Heavy syncopated funk beat with strong accents on counts 2 and 4..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 78 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Wrist Twirl (wrist roll near the side of the body)
 NARRATION: Step 2: Lock / Double Lock (bending slightly forward with arms forming a circular shape downward)
 NARRATION: Footwork from the sources: Kick-and-shuffle sequences, foot slides (Leo Walk), alternating pendulum side-kicks (Whichaway), and forward walking steps.
-NARRATION: Drill: Practice isolated upward wrist twirls staying close to the torso
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -129,7 +130,6 @@ COUNTS: 1-2-3-4 · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Up Lock / Muscle Man (drawing arms above the shoulder in a macho pose)
 NARRATION: Step 4: Point / Uncle Sam (sharp extended finger pointing gesture held for emphasis)
-NARRATION: Drill: Execute static Lock freezes with forward torso flexion on count 2
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4 · repetitions: 3
@@ -138,7 +138,6 @@ COUNTS: 1-2-3-4 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Combine wrist twirls into a two-count Muscle Man pause
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -149,30 +148,28 @@ NARRATION: Teachers of this dance warn against: doing the arm movements differen
 NARRATION: Teachers of this dance warn against: not flexing muscles enough
 NARRATION: Teachers of this dance warn against: the teacher mentions that the student might try to move both legs, but only one is needed
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform wrist twirls, chest locks, and Uncle Sam pointing gestures from a sturdy chair, eliminating ground drops and standing hops. · For children: Play 'Freeze Funk': kids dance freely to funk music, but must freeze in a 'Muscle Man' or 'Lock' pose instantly whenever the music pauses.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform wrist twirls, chest locks, and Uncle Sam pointing gestures from a sturdy chair, eliminating ground drops and standing hops. · For children: Play 'Freeze Funk': kids dance freely to funk music, but must freeze in a 'Muscle Man' or 'Lock' pose instantly whenever the music pauses. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 112 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master upper-body wrist rolls and basic locks on beats 2 and 4.
+NARRATION: You can now: the first steps of Locking.
 NARRATION: Originally performed in Los Angeles dance clubs and social party settings, locking developed into a theatrical performance dance designed to entertain viewers.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Integrate travelling footwork with upper body accents · 13 min
+## Chapter 2 · Building the dance — the building the dance of Locking · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Integrate travelling footwork with upper body accents.
-NARRATION: Level: Intermediate. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Locking.
+NARRATION: Level: intermediate. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -188,13 +185,13 @@ NARRATION: Count: 1-2-3-4. The meter is 4/4.
 NARRATION: Rhythm pattern: Heavy syncopated funk beat with strong accents on counts 2 and 4..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 78 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Pacing (quick wrist-loose jabs to the side)
 NARRATION: Step 2: Leo Walk (exaggerated directional step followed by sliding the trailing foot across)
-NARRATION: Drill: Practice the Leo Walk step-and-slide foot sequence
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -203,7 +200,6 @@ COUNTS: 1-2-3-4 · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Lock: Slight forward body bend with arms forming a downward circular loop as if holding a heavy weight.
 NARRATION: Up Lock: High muscle-man pose with flexed arms held above shoulder height.
-NARRATION: Drill: Execute Whichaway alternating side kicks with steady upper torso
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -213,7 +209,6 @@ COUNTS: 1-2-3-4 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Combine Stop-and-Go turns with sudden muscle-man holds
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -224,30 +219,28 @@ NARRATION: Teachers of this dance warn against: doing the arm movements differen
 NARRATION: Teachers of this dance warn against: not flexing muscles enough
 NARRATION: Teachers of this dance warn against: the teacher mentions that the student might try to move both legs, but only one is needed
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform wrist twirls, chest locks, and Uncle Sam pointing gestures from a sturdy chair, eliminating ground drops and standing hops. · For children: Play 'Freeze Funk': kids dance freely to funk music, but must freeze in a 'Muscle Man' or 'Lock' pose instantly whenever the music pauses.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform wrist twirls, chest locks, and Uncle Sam pointing gestures from a sturdy chair, eliminating ground drops and standing hops. · For children: Play 'Freeze Funk': kids dance freely to funk music, but must freeze in a 'Muscle Man' or 'Lock' pose instantly whenever the music pauses. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Freestyle cypher circle or frontal stage layout for group choreography.
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 112 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Integrate travelling footwork with upper body accents.
+NARRATION: You can now: the building the dance of Locking.
 NARRATION: Key pioneers include creator Don Campbell, along with original Lockers members Greg 'Campbellock Jr.' Pope, Tony 'GoGo' Lewis, Fred 'Mr. Penguin' Berry (Rerun), Leo 'Fluky Luke' Williamson, Damita Jo Freeman, Jimmy 'Scoo B Doo' Foster, Anthony 'Skeeter Rabbit' Higgins, Alpha Anderson, and Toni Basil.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Perform high-speed 6-count Skeeter Rabbit sequences and ground drops · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Locking · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Perform high-speed 6-count Skeeter Rabbit sequences and ground drops.
-NARRATION: Level: Advanced. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Locking.
+NARRATION: Level: advanced. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -263,13 +256,13 @@ NARRATION: Count: 1-2-3-4. The meter is 4/4.
 NARRATION: Rhythm pattern: Heavy syncopated funk beat with strong accents on counts 2 and 4..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 78 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Pacing (quick wrist-loose jabs to the side)
 NARRATION: Step 2: Leo Walk (exaggerated directional step followed by sliding the trailing foot across)
-NARRATION: Drill: Drill the 6-count Skeeter Rabbit kick-and-shuffle hop sequence
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -279,7 +272,6 @@ COUNTS: 1-2-3-4 · repetitions: 3
 NARRATION: Point: Rapid extended arm gesture pointing directly at an onlooker or space, held for emphasis.
 NARRATION: Wrist Twirl: Fast rotational roll of the wrist and forearm moving upward close to the side of the torso.
 NARRATION: Skeeter Rabbit: A 6-count kick and shuffle hop sequence created by Tony Go Go.
-NARRATION: Drill: Safely execute controlled knee drops using knee pads
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -289,7 +281,6 @@ COUNTS: 1-2-3-4 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Freestyle cypher drill combining pantomime, points, and rapid locks to live funk beats
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -300,19 +291,17 @@ NARRATION: Teachers of this dance warn against: doing the arm movements differen
 NARRATION: Teachers of this dance warn against: not flexing muscles enough
 NARRATION: Teachers of this dance warn against: the teacher mentions that the student might try to move both legs, but only one is needed
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform wrist twirls, chest locks, and Uncle Sam pointing gestures from a sturdy chair, eliminating ground drops and standing hops. · For children: Play 'Freeze Funk': kids dance freely to funk music, but must freeze in a 'Muscle Man' or 'Lock' pose instantly whenever the music pauses.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform wrist twirls, chest locks, and Uncle Sam pointing gestures from a sturdy chair, eliminating ground drops and standing hops. · For children: Play 'Freeze Funk': kids dance freely to funk music, but must freeze in a 'Muscle Man' or 'Lock' pose instantly whenever the music pauses. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Freestyle cypher circle or frontal stage layout for group choreography.
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 112 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Perform high-speed 6-count Skeeter Rabbit sequences and ground drops.
+NARRATION: You can now: the dancing it fully of Locking.
 NARRATION: Locking emerged from 1960s American social fad dances (including the Jerk, Mashed Potato, and Funky Chicken) and soul party dances, while drawing theatrical inspiration from the Nicholas Brothers and James Brown.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts
@@ -321,9 +310,9 @@ MUSIC: theme (10 s)
 
 ## Music brief (original, copyright-free)
 
-Original instrumental composition in the musical world of Locking (United States). Meter 4/4. Tempo about 112 bpm. Rhythm pattern: Heavy syncopated funk beat with strong accents on counts 2 and 4.. Instruments: Electric bass, Drums, Brass section, Electric guitar. Vocal style: Exclamatory, energetic funk vocals with call-and-response elements. Form: Strophic groove-based funk compositions with extended breakdown sections. Mood: Funky, Energetic, Comedic, Joyful, Sharply accented. It should sound like this: Upbeat classic funk driven by a prominent syncopated bassline, sharp brass accents, rhythmic guitar strumming, and steady drum grooves. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
+Original instrumental composition in the musical world of Locking (United States). Meter 4/4. Rhythm pattern: Heavy syncopated funk beat with strong accents on counts 2 and 4.. Instruments: Electric bass, Drums, Brass section, Electric guitar. Vocal style: Exclamatory, energetic funk vocals with call-and-response elements. Form: Strophic groove-based funk compositions with extended breakdown sections. Mood: Funky, Energetic, Comedic, Joyful, Sharply accented. It should sound like this: Upbeat classic funk driven by a prominent syncopated bassline, sharp brass accents, rhythmic guitar strumming, and steady drum grooves. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
 
-Tracks: theme (cold open and closing, 30 s); underscore (narration bed, low dynamics, 180 s); lesson_slow (chapters: step practice, 240 s, 78 bpm); lesson_full (chapters: dance it to the music, 240 s, 112 bpm)
+Tracks: theme (cold open and closing, 30 s); underscore (narration bed, low dynamics, 180 s); lesson_slow (chapters: step practice, 240 s); lesson_full (chapters: dance it to the music, 240 s)
 
 Listen before composing (never copy): The Campbellock — Don Campbell
 

@@ -88,11 +88,11 @@ NARRATION: Sources: 3 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the basic triple-meter walk. · 13 min
+## Chapter 1 · First steps — the first steps of Kujawiak · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the basic triple-meter walk..
-NARRATION: Level: Beginner. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Kujawiak.
+NARRATION: Level: beginner. Difficulty of the dance overall: beginner.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -115,7 +115,6 @@ NEEDS: tempo
 NARRATION: Step 1: Walk gracefully in a triple-meter rhythm on slightly bent knees.
 NARRATION: Step 2: Place toes on the floor first before the rest of the foot.
 NARRATION: Footwork from the sources: Small, flat steps; toes placed on the floor first before the rest of the foot.
-NARRATION: Drill: Walking on slightly bent knees.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -123,7 +122,6 @@ COUNTS: count the Triple meter bar out loud, then in pairs of bars · repetition
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Rotate in a circle with a partner using smooth, flowing turns.
-NARRATION: Drill: Focusing on the toe-to-heel foot strike.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: count the Triple meter bar out loud, then in pairs of bars · repetitions: 3
@@ -132,7 +130,6 @@ COUNTS: count the Triple meter bar out loud, then in pairs of bars · repetition
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Maintaining upright posture.
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -140,9 +137,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Do not repeat ornamental steps too many times in a sixteen-measure phrase.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform arm movements and torso rotations while seated. · For children: Follow-the-leader circle game mimicking the 'swaying grain'.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform arm movements and torso rotations while seated. · For children: Follow-the-leader circle game mimicking the 'swaying grain'. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: count the Triple meter bar out loud, then in pairs of bars.
@@ -152,7 +147,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the basic triple-meter walk..
+NARRATION: You can now: the first steps of Kujawiak.
 NARRATION: It was a central part of village social life, often performed in a suite of three dances of increasing tempo, symbolizing the rhythm of rural celebrations.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
@@ -210,9 +205,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Do not repeat ornamental steps too many times in a sixteen-measure phrase.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform arm movements and torso rotations while seated. · For children: Follow-the-leader circle game mimicking the 'swaying grain'.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform arm movements and torso rotations while seated. · For children: Follow-the-leader circle game mimicking the 'swaying grain'. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: count the Triple meter bar out loud, then in pairs of bars.
@@ -279,9 +272,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Do not repeat ornamental steps too many times in a sixteen-measure phrase.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform arm movements and torso rotations while seated. · For children: Follow-the-leader circle game mimicking the 'swaying grain'.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform arm movements and torso rotations while seated. · For children: Follow-the-leader circle game mimicking the 'swaying grain'. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: count the Triple meter bar out loud, then in pairs of bars.

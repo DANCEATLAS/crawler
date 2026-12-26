@@ -2,7 +2,7 @@
  "slug": "halay",
  "name": "Halay",
  "pack_version": "e2",
- "built_at": "2026-12-26T03:48:17Z",
+ "built_at": "2026-12-26T07:57:20Z",
  "researched_at": "2026-12-25T16:59:46Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -126,7 +126,7 @@
      "The primary traditional accompaniment is provided by the zurna woodwind and davul shoulder drum.",
      "Additional instruments include the saz (baglama), violin, oud, balaban, and nagara drums.",
      "Listen for the zurna, davul, saz, balaban.",
-     "The pulse is 2/4, 4/4, 6/8 at about 105 beats a minute.",
+     "The pulse is 2/4, 4/4, 6/8.",
      "Piercing double-reed zurna melodies driven by heavy, acoustic or electronic davul drum bass hits that steadily speed up in tempo."
     ],
     "on_screen": [
@@ -134,7 +134,10 @@
      "Verified recording — MISSING",
      "Waveform or rhythm-pattern graphic: Accelerating driving rhythm punctuated by bass drum hits."
     ],
-    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original"
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "tempo"
+    ]
    },
    {
     "code": "costume",
@@ -216,16 +219,16 @@
   {
    "chapter": 1,
    "title": "First steps",
-   "goal": "Master the basic 6-step footwork sequence",
-   "level": "Beginner",
+   "goal": "the first steps of Halay",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 1 — First steps. Today: Master the basic 6-step footwork sequence.",
-      "Level: Beginner. Difficulty of the dance overall: beginner."
+      "Chapter 1 — First steps. Today: the first steps of Halay.",
+      "Level: beginner. Difficulty of the dance overall: beginner."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -257,9 +260,12 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 73 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
@@ -268,8 +274,7 @@
      "narration": [
       "Step 1: Start with right foot, taking three steps diagonally to the right.",
       "Step 2: On the fourth step, extend feet toward the center of the circle.",
-      "Footwork from the sources: Diagonal steps to the right, center foot extensions, backward left steps with toe turned inward and heel outward.",
-      "Drill: Practice three diagonal right steps in count."
+      "Footwork from the sources: Diagonal steps to the right, center foot extensions, backward left steps with toe turned inward and heel outward."
      ],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); three repetitions",
@@ -285,8 +290,7 @@
      "duration_s": 150,
      "narration": [
       "Step 3: Step backward with the left foot on the fifth step, placing the toe inward and the heel outward.",
-      "Step 4: Return to the fourth step position on the sixth step.",
-      "Drill: Practice extending the foot inward and outward on counts 4, 5, and 6."
+      "Step 4: Return to the fourth step position on the sixth step."
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo"
@@ -321,14 +325,10 @@
       "Teachers of this dance warn against: holding hands too high or low"
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Perform the arm swinging, shoulder shaking, and foot tapping patterns while seated in a row holding hands or ribbons. · For children: Follow the leader line game where kids follow the halaybaşı waving a colorful cloth around obstacles."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Perform the arm swinging, shoulder shaking, and foot tapping patterns while seated in a row holding hands or ribbons.",
-      "For children: Follow the leader line game where kids follow the halaybaşı waving a colorful cloth around obstacles."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -341,7 +341,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 105 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -350,7 +350,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Master the basic 6-step footwork sequence.",
+      "You can now: the first steps of Halay.",
       "Halay is central to weddings, engagements, henna nights, and festive assemblies, serving as an emblem of community unity and cooperation.",
       "Next: Chapter 2."
      ],
@@ -406,9 +406,12 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 73 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
@@ -470,14 +473,10 @@
       "Teachers of this dance warn against: holding hands too high or low"
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Perform the arm swinging, shoulder shaking, and foot tapping patterns while seated in a row holding hands or ribbons. · For children: Follow the leader line game where kids follow the halaybaşı waving a colorful cloth around obstacles."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Perform the arm swinging, shoulder shaking, and foot tapping patterns while seated in a row holding hands or ribbons.",
-      "For children: Follow the leader line game where kids follow the halaybaşı waving a colorful cloth around obstacles."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -490,7 +489,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 105 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -554,9 +553,12 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 73 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
@@ -616,14 +618,10 @@
       "Teachers of this dance warn against: holding hands too high or low"
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Perform the arm swinging, shoulder shaking, and foot tapping patterns while seated in a row holding hands or ribbons. · For children: Follow the leader line game where kids follow the halaybaşı waving a colorful cloth around obstacles."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Perform the arm swinging, shoulder shaking, and foot tapping patterns while seated in a row holding hands or ribbons.",
-      "For children: Follow the leader line game where kids follow the halaybaşı waving a colorful cloth around obstacles."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -636,7 +634,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 105 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -662,7 +660,7 @@
   "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
   "rights_status": "not_assessed",
   "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
-  "tempo_bpm": 105,
+  "tempo_bpm": null,
   "meter": "2/4, 4/4, 6/8",
   "rhythm_pattern": "Accelerating driving rhythm punctuated by bass drum hits.",
   "instruments": [
@@ -684,7 +682,7 @@
   ],
   "sound_description": "Piercing double-reed zurna melodies driven by heavy, acoustic or electronic davul drum bass hits that steadily speed up in tempo.",
   "listen_before_composing": [],
-  "prompt": "Original instrumental composition in the musical world of Halay (Turkiye). Meter 2/4, 4/4, 6/8. Tempo about 105 bpm. Rhythm pattern: Accelerating driving rhythm punctuated by bass drum hits.. Instruments: zurna, davul, saz, balaban, oud, violin, electronic instruments. Vocal style: Optional communal singing by dancers, particularly when performed by women.. Form: Sectional modal melodies with accelerating tempo.. Mood: festive, energetic, communal, celebratory. It should sound like this: Piercing double-reed zurna melodies driven by heavy, acoustic or electronic davul drum bass hits that steadily speed up in tempo. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "prompt": "Original instrumental composition in the musical world of Halay (Turkiye). Meter 2/4, 4/4, 6/8. Rhythm pattern: Accelerating driving rhythm punctuated by bass drum hits.. Instruments: zurna, davul, saz, balaban, oud, violin, electronic instruments. Vocal style: Optional communal singing by dancers, particularly when performed by women.. Form: Sectional modal melodies with accelerating tempo.. Mood: festive, energetic, communal, celebratory. It should sound like this: Piercing double-reed zurna melodies driven by heavy, acoustic or electronic davul drum bass hits that steadily speed up in tempo. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
   "tracks": [
    {
     "id": "theme",
@@ -700,13 +698,13 @@
     "id": "lesson_slow",
     "use": "chapters: step practice",
     "length_s": 240,
-    "tempo_bpm": 73
+    "tempo_bpm": null
    },
    {
     "id": "lesson_full",
     "use": "chapters: dance it to the music",
     "length_s": 240,
-    "tempo_bpm": 105
+    "tempo_bpm": null
    }
   ],
   "rules": [
@@ -833,6 +831,7 @@
   ]
  },
  "gaps": [
+  "tempo (bpm)",
   "a verified recording to listen to",
   "notable figures"
  ],
@@ -846,6 +845,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "3aba8863710b59c3b38531be066d9c8354224c149f9351a49fd6e0df8d1585fb",
+ "input_fingerprint": "3ee5150bd3d3b0f005cc0e86fb3cb2b9d9bca7efbd1da556461f36417daaecbc",
  "hero_checked": "pass"
 }

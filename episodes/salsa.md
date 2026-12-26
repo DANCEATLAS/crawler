@@ -93,11 +93,11 @@ NARRATION: Sources: 5 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the 8-count basic step and pause on counts 4 and 8 · 13 min
+## Chapter 1 · First steps — the first steps of Salsa · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the 8-count basic step and pause on counts 4 and 8.
-NARRATION: Level: Beginner. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Salsa.
+NARRATION: Level: beginner. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -120,7 +120,6 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NARRATION: Step 1: Step forward on left foot on count 1
 NARRATION: Step 2: Transfer weight in place to right foot on count 2
 NARRATION: Footwork from the sources: Three step weight shifts per 4-beat measure (counts 1-2-3 and 5-6-7) with a pause or foot tap on beats 4 and 8
-NARRATION: Drill: Solo weight shifts on counts 1-2-3, pause 4, 5-6-7, pause 8
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -129,7 +128,6 @@ COUNTS: 1-2-3, 5-6-7 · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Step left foot back next to right foot on count 3
 NARRATION: Step 4: Pause on count 4
-NARRATION: Drill: Isolating hip motion while maintaining level shoulders
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-2-3, 5-6-7 · repetitions: 3
@@ -138,7 +136,6 @@ COUNTS: 1-2-3, 5-6-7 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Basic open-hand hold step with a partner
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -149,9 +146,7 @@ NARRATION: Teachers of this dance warn against: not shifting weight
 NARRATION: Teachers of this dance warn against: looking down at feet
 NARRATION: Teachers of this dance warn against: feeling robotic
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform basic weight shifts using alternating foot taps on counts 1-2-3 and 5-6-7 from a sturdy chair, maintaining upper torso posture. · For children: Salsa Freeze Game: Dance basic steps and solo shines, freezing in place on beat 4 and beat 8 pauses when the music stops.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform basic weight shifts using alternating foot taps on counts 1-2-3 and 5-6-7 from a sturdy chair, maintaining upper torso posture. · For children: Salsa Freeze Game: Dance basic steps and solo shines, freezing in place on beat 4 and beat 8 pauses when the music stops. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3, 5-6-7.
@@ -161,18 +156,18 @@ ON SCREEN: Track: lesson_full at 190 bpm
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the 8-count basic step and pause on counts 4 and 8.
+NARRATION: You can now: the first steps of Salsa.
 NARRATION: Salsa functions as both a social pairing ritual and a venue for individual expressive improvisation through shines.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Execute a clean cross-body lead and simple right turn · 13 min
+## Chapter 2 · Building the dance — the building the dance of Salsa · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Execute a clean cross-body lead and simple right turn.
-NARRATION: Level: Intermediate. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Salsa.
+NARRATION: Level: intermediate. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -194,7 +189,6 @@ MUSIC: lesson_slow (clicks only until the step lands)
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Step back on right foot on count 5
 NARRATION: Step 2: Transfer weight in place to left foot on count 6
-NARRATION: Drill: Leader slot step-out drill on counts 1-2-3
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -205,7 +199,6 @@ NARRATION: Step 3: Step right foot forward next to left foot on count 7
 NARRATION: Step 4: Pause on count 8
 NARRATION: Cross-body lead: The leader opens the slot by stepping aside on 1-2-3, guiding the follower straight past them on 5-6-7 to exchange positions in a 180-degree turn.
 NARRATION: Shines: Partners break contact to perform intricate solo footwork, kicks, body isolations, and rhythmic taps.
-NARRATION: Drill: Follower linear forward walk on counts 5-6-7
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -215,7 +208,6 @@ COUNTS: 1-2-3, 5-6-7 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Combining basic step into cross-body lead
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -226,9 +218,7 @@ NARRATION: Teachers of this dance warn against: not shifting weight
 NARRATION: Teachers of this dance warn against: looking down at feet
 NARRATION: Teachers of this dance warn against: feeling robotic
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform basic weight shifts using alternating foot taps on counts 1-2-3 and 5-6-7 from a sturdy chair, maintaining upper torso posture. · For children: Salsa Freeze Game: Dance basic steps and solo shines, freezing in place on beat 4 and beat 8 pauses when the music stops.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform basic weight shifts using alternating foot taps on counts 1-2-3 and 5-6-7 from a sturdy chair, maintaining upper torso posture. · For children: Salsa Freeze Game: Dance basic steps and solo shines, freezing in place on beat 4 and beat 8 pauses when the music stops. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3, 5-6-7.
@@ -238,18 +228,18 @@ ON SCREEN: Track: lesson_full at 190 bpm
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Execute a clean cross-body lead and simple right turn.
+NARRATION: You can now: the building the dance of Salsa.
 NARRATION: Eddie Torres, known as 'the Mambo King', formalized and popularized New York 'on 2' timing based on the tumbao rhythm through studio instruction and instructional tapes.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Integrate intricate solo shines and multi-turn patterns on timing · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Salsa · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Integrate intricate solo shines and multi-turn patterns on timing.
-NARRATION: Level: Advanced. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Salsa.
+NARRATION: Level: advanced. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -271,7 +261,6 @@ MUSIC: lesson_slow (clicks only until the step lands)
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Step right foot forward next to left foot on count 7
 NARRATION: Step 2: Pause on count 8
-NARRATION: Drill: Double right-turn turn patterns in open hold
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -279,7 +268,6 @@ COUNTS: 1-2-3, 5-6-7 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Repique: Rapid skipping and foot-tapping footwork characteristic of Colombian salsa caleña.
-NARRATION: Drill: Syncopated shine footwork drill (pasitos)
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -289,7 +277,6 @@ COUNTS: 1-2-3, 5-6-7 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Switching seamlessly between partner work and shines
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -300,9 +287,7 @@ NARRATION: Teachers of this dance warn against: not shifting weight
 NARRATION: Teachers of this dance warn against: looking down at feet
 NARRATION: Teachers of this dance warn against: feeling robotic
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform basic weight shifts using alternating foot taps on counts 1-2-3 and 5-6-7 from a sturdy chair, maintaining upper torso posture. · For children: Salsa Freeze Game: Dance basic steps and solo shines, freezing in place on beat 4 and beat 8 pauses when the music stops.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform basic weight shifts using alternating foot taps on counts 1-2-3 and 5-6-7 from a sturdy chair, maintaining upper torso posture. · For children: Salsa Freeze Game: Dance basic steps and solo shines, freezing in place on beat 4 and beat 8 pauses when the music stops. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3, 5-6-7.
@@ -312,7 +297,7 @@ ON SCREEN: Track: lesson_full at 190 bpm
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Integrate intricate solo shines and multi-turn patterns on timing.
+NARRATION: You can now: the dancing it fully of Salsa.
 NARRATION: Traces lineage from 17th-century European contredanse/contradanza and Cuban danzón, fused with Afro-Cuban traditions (son cubano, rumba, mambo, cha-cha-chá, Yoruba, Bantu, Santería).
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

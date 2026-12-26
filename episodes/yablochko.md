@@ -2,7 +2,7 @@
 
 *Status: draft · built 2026-12-26 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): a verified recording to listen to; licensed images (3 needed)
+**Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; licensed images (3 needed)
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)
@@ -47,12 +47,13 @@ MUSIC: diegetic (the video's own sound), underscore under narration
 NARRATION: The music is a chastushka-style tune, typically in a minor key with a moderately fast, driving rhythm.
 NARRATION: Common accompaniment includes the garmoshka (Russian button accordion).
 NARRATION: Listen for the Garmoshka, Accordion, Balalaika, Orchestra (theatrical versions).
-NARRATION: The pulse is 2/4 at about 120 beats a minute.
+NARRATION: The pulse is 2/4.
 NARRATION: A jaunty but stern minor-key melody played on an accordion, characterized by a repetitive 8-bar structure that accelerates in tempo, often accompanied by rhythmic shouting of verses.
 ON SCREEN: Instrument names on screen as each is mentioned
 ON SCREEN: Listen later: Yablochko — David Medoff (Columbia Records E9054)
 ON SCREEN: Waveform or rhythm-pattern graphic: Driving, repetitive eighth-note pulse with sharp accents on the downbeat
 MUSIC: the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original
+NEEDS: tempo
 
 ### 6. The costume and the setting (60 s) · `costume`
 NARRATION: Dancers traditionally wear Russian naval uniforms, including the bachi (sailor cap) with its distinctive pompom and ribbons.
@@ -93,11 +94,11 @@ NARRATION: Sources: 4 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the basic sailor march and posture · 13 min
+## Chapter 1 · First steps — the first steps of Yablochko · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the basic sailor march and posture.
-NARRATION: Level: Beginner. Difficulty of the dance overall: advanced.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Yablochko.
+NARRATION: Level: beginner. Difficulty of the dance overall: advanced.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -113,14 +114,14 @@ NARRATION: Count: 1-2-3-4-5-6-7-8. The meter is 2/4.
 NARRATION: Rhythm pattern: Driving, repetitive eighth-note pulse with sharp accents on the downbeat.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 84 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Slow march entrance with wide arm gestures
 NARRATION: Step 2: Line formation with hands on neighbors' shoulders
 NARRATION: Footwork from the sources: Rapid percussive tapping (chechotka) and deep-knee squats (prisiadka) with alternating leg kicks.
-NARRATION: Drill: Wide arm sweeps with 4-count steps
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -129,7 +130,6 @@ COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Rapid rhythmic stamps in place
 NARRATION: Step 4: Prisiadka (deep-knee squats with leg extensions)
-NARRATION: Drill: Hands-behind-back stationary march
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
@@ -138,7 +138,6 @@ COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Basic 2-tap heel-toe sequence
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -146,30 +145,28 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Leaning too far forward during squats; losing synchronization in the line; soft or muffled foot strikes.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the chechotka (tap) movements while seated, focusing on heel-toe rhythms; use arm sweeps and chest slaps for khlopushka. · For children: A 'follow the leader' game where the teacher performs a 'kolenko' (move) and children must copy it exactly.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the chechotka (tap) movements while seated, focusing on heel-toe rhythms; use arm sweeps and chest slaps for khlopushka. · For children: A 'follow the leader' game where the teacher performs a 'kolenko' (move) and children must copy it exactly. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4-5-6-7-8.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 120 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the basic sailor march and posture.
+NARRATION: You can now: the first steps of Yablochko.
 NARRATION: Originally a song of political satire during the Civil War, it became a 'hymn' of the Russian sailors.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Introduce rhythmic slapping and basic squats · 13 min
+## Chapter 2 · Building the dance — the building the dance of Yablochko · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Introduce rhythmic slapping and basic squats.
-NARRATION: Level: Intermediate. Difficulty of the dance overall: advanced.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Yablochko.
+NARRATION: Level: intermediate. Difficulty of the dance overall: advanced.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -185,13 +182,13 @@ NARRATION: Count: 1-2-3-4-5-6-7-8. The meter is 2/4.
 NARRATION: Rhythm pattern: Driving, repetitive eighth-note pulse with sharp accents on the downbeat.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 84 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Chechotka (percussive tap sequences)
 NARRATION: Step 2: Khlopushka (slapping thighs and boots in rhythm)
-NARRATION: Drill: Khlopushka: thigh-thigh-boot-boot pattern
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -200,7 +197,6 @@ COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Prisiadka: Deep-knee squats with legs kicking out to the front or side.
 NARRATION: Chechotka: Rapid, rhythmic tap dancing using the soles and heels of boots.
-NARRATION: Drill: Half-squat leg extensions
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -210,7 +206,6 @@ COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Synchronized line stepping with hands on shoulders
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -218,30 +213,28 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Leaning too far forward during squats; losing synchronization in the line; soft or muffled foot strikes.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the chechotka (tap) movements while seated, focusing on heel-toe rhythms; use arm sweeps and chest slaps for khlopushka. · For children: A 'follow the leader' game where the teacher performs a 'kolenko' (move) and children must copy it exactly.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the chechotka (tap) movements while seated, focusing on heel-toe rhythms; use arm sweeps and chest slaps for khlopushka. · For children: A 'follow the leader' game where the teacher performs a 'kolenko' (move) and children must copy it exactly. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4-5-6-7-8.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Linear formations (shoulder-to-shoulder) and solo circles for competitive displays.
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 120 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Introduce rhythmic slapping and basic squats.
+NARRATION: You can now: the building the dance of Yablochko.
 NARRATION: Reinhold Glière composed the 1926 ballet 'The Red Poppy' which popularized the choreographed version.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Full-speed prisiadka and chechotka · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Yablochko · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Full-speed prisiadka and chechotka.
-NARRATION: Level: Advanced. Difficulty of the dance overall: advanced.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Yablochko.
+NARRATION: Level: advanced. Difficulty of the dance overall: advanced.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -257,13 +250,13 @@ NARRATION: Count: 1-2-3-4-5-6-7-8. The meter is 2/4.
 NARRATION: Rhythm pattern: Driving, repetitive eighth-note pulse with sharp accents on the downbeat.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 84 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Chechotka (percussive tap sequences)
 NARRATION: Step 2: Khlopushka (slapping thighs and boots in rhythm)
-NARRATION: Drill: Deep prisiadka with alternating kicks
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -271,7 +264,6 @@ COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Khlopushka: Percussive strikes of the hands against the thighs, chest, and boot soles.
-NARRATION: Drill: Rapid-fire chechotka tap battles
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -281,7 +273,6 @@ COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: The 'Kolenko' call-and-response sequence
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -289,19 +280,17 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Leaning too far forward during squats; losing synchronization in the line; soft or muffled foot strikes.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the chechotka (tap) movements while seated, focusing on heel-toe rhythms; use arm sweeps and chest slaps for khlopushka. · For children: A 'follow the leader' game where the teacher performs a 'kolenko' (move) and children must copy it exactly.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the chechotka (tap) movements while seated, focusing on heel-toe rhythms; use arm sweeps and chest slaps for khlopushka. · For children: A 'follow the leader' game where the teacher performs a 'kolenko' (move) and children must copy it exactly. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4-5-6-7-8.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Linear formations (shoulder-to-shoulder) and solo circles for competitive displays.
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 120 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Full-speed prisiadka and chechotka.
+NARRATION: You can now: the dancing it fully of Yablochko.
 NARRATION: Derived from the British/Irish Hornpipe and the Russian Barynya; influenced the development of Soviet stage folk dance and the 'chechotka' tap style in Russia.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts
@@ -310,9 +299,9 @@ MUSIC: theme (10 s)
 
 ## Music brief (original, copyright-free)
 
-Original instrumental composition in the musical world of Yablochko (Russia). Meter 2/4. Tempo about 120 bpm. Rhythm pattern: Driving, repetitive eighth-note pulse with sharp accents on the downbeat. Instruments: Garmoshka, Accordion, Balalaika, Orchestra (theatrical versions). Vocal style: Chastushka (short, rhymed, often shouted or satirical verses). Form: AABB or repetitive 8-16 bar squares. Mood: energetic, minor-key, militant, playful, driving. It should sound like this: A jaunty but stern minor-key melody played on an accordion, characterized by a repetitive 8-bar structure that accelerates in tempo, often accompanied by rhythmic shouting of verses. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
+Original instrumental composition in the musical world of Yablochko (Russia). Meter 2/4. Rhythm pattern: Driving, repetitive eighth-note pulse with sharp accents on the downbeat. Instruments: Garmoshka, Accordion, Balalaika, Orchestra (theatrical versions). Vocal style: Chastushka (short, rhymed, often shouted or satirical verses). Form: AABB or repetitive 8-16 bar squares. Mood: energetic, minor-key, militant, playful, driving. It should sound like this: A jaunty but stern minor-key melody played on an accordion, characterized by a repetitive 8-bar structure that accelerates in tempo, often accompanied by rhythmic shouting of verses. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
 
-Tracks: theme (cold open and closing, 30 s); underscore (narration bed, low dynamics, 180 s); lesson_slow (chapters: step practice, 240 s, 84 bpm); lesson_full (chapters: dance it to the music, 240 s, 120 bpm)
+Tracks: theme (cold open and closing, 30 s); underscore (narration bed, low dynamics, 180 s); lesson_slow (chapters: step practice, 240 s); lesson_full (chapters: dance it to the music, 240 s)
 
 Listen before composing (never copy): Yablochko — David Medoff (Columbia Records E9054)
 

@@ -90,11 +90,11 @@ NARRATION: Sources: 6 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Understand the basic 4/4 timing and feel the music without rigid steps. · 13 min
+## Chapter 1 · First steps — the first steps of Mambo · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Understand the basic 4/4 timing and feel the music without rigid steps..
-NARRATION: Level: Beginner. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Mambo.
+NARRATION: Level: beginner. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -118,7 +118,6 @@ NEEDS: tempo
 NARRATION: Step 1: Face partner in closed Latin ballroom position or individual alignment.
 NARRATION: Step 2: Execute the basic timing structure with a direction change or break on count 2.
 NARRATION: Footwork from the sources: Unstructured freedom in original Cuban style; 8-count timing with breaks on count 2 or pauses on 1 and 5 in New York style.
-NARRATION: Drill: Listen to horn section counters and identify beats two and four.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -126,7 +125,6 @@ COUNTS: 1-2-3-4-5-6 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Incorporate freestyle steps derived from jazz and tap during open movement sections.
-NARRATION: Drill: Practice basic weight shifts to 4/4 timing.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4-5-6 · repetitions: 3
@@ -135,16 +133,13 @@ COUNTS: 1-2-3-4-5-6 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Upper body isolation and fluid torso movement.
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 ON SCREEN: Correction withheld until evidence is available
-ON SCREEN: Options card: Seated or supported option: Seated upper body weight shifts and arm styling to mambo rhythm. · For children: A rhythm-matching game responding to brass cues and percussion hits.
 MUSIC: silence
-OPTIONS: Seated or supported option: Seated upper body weight shifts and arm styling to mambo rhythm. · For children: A rhythm-matching game responding to brass cues and percussion hits. (options are derived teaching suggestions, not facts from the sources)
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
@@ -155,18 +150,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Understand the basic 4/4 timing and feel the music without rigid steps..
+NARRATION: You can now: the first steps of Mambo.
 NARRATION: The word mambo is traced to Afro-Congolese linguistic roots, signifying a conversation with the gods or a sacred vocal chorus.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Execute the mambo on 2 break timing. · 13 min
+## Chapter 2 · Building the dance — the building the dance of Mambo · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Execute the mambo on 2 break timing..
-NARRATION: Level: Intermediate. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Mambo.
+NARRATION: Level: intermediate. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -189,7 +184,6 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Face partner in closed Latin ballroom position or individual alignment.
 NARRATION: Step 2: Execute the basic timing structure with a direction change or break on count 2.
-NARRATION: Drill: Count 8-beat phrasing with pauses on 1 and 5.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -199,7 +193,6 @@ COUNTS: 1-2-3-4-5-6 · repetitions: 3
 NARRATION: Step 3: Incorporate freestyle steps derived from jazz and tap during open movement sections.
 NARRATION: Mambo Break on 2: Direction change occurring on count 2 of an 8-count phrase.
 NARRATION: Palladium Freestyle: Expressive leg, arm, and head movements adapted from jazz and tap steps.
-NARRATION: Drill: Practice the direction change on count 2.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -209,16 +202,13 @@ COUNTS: 1-2-3-4-5-6 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Basic partner connection in closed Latin position.
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 ON SCREEN: Correction withheld until evidence is available
-ON SCREEN: Options card: Seated or supported option: Seated upper body weight shifts and arm styling to mambo rhythm. · For children: A rhythm-matching game responding to brass cues and percussion hits.
 MUSIC: silence
-OPTIONS: Seated or supported option: Seated upper body weight shifts and arm styling to mambo rhythm. · For children: A rhythm-matching game responding to brass cues and percussion hits. (options are derived teaching suggestions, not facts from the sources)
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
@@ -229,18 +219,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Execute the mambo on 2 break timing..
+NARRATION: You can now: the building the dance of Mambo.
 NARRATION: Key figures include Orestes and Israel 'Cachao' Lopez, Dámaso Pérez Prado, Beny Moré, Pedro Aguilar ('Cuban Pete'), Killer Joe Piro, Augie and Margo Rodriguez, George Vascones, Eddie Torres, and Angel Rodriguez.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Incorporate jazz-inspired styling and freestyle footwork. · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Mambo · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Incorporate jazz-inspired styling and freestyle footwork..
-NARRATION: Level: Advanced. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Mambo.
+NARRATION: Level: advanced. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -263,7 +253,6 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Execute the basic timing structure with a direction change or break on count 2.
 NARRATION: Step 2: Incorporate freestyle steps derived from jazz and tap during open movement sections.
-NARRATION: Drill: Arm and head styling inspired by Palladium era masters.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -272,7 +261,6 @@ COUNTS: 1-2-3-4-5-6 · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Mambo Break on 2: Direction change occurring on count 2 of an 8-count phrase.
 NARRATION: Palladium Freestyle: Expressive leg, arm, and head movements adapted from jazz and tap steps.
-NARRATION: Drill: Fast footwork adaptation from jazz and tap influences.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -282,16 +270,13 @@ COUNTS: 1-2-3-4-5-6 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Improvisation during the mambo musical section.
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 ON SCREEN: Correction withheld until evidence is available
-ON SCREEN: Options card: Seated or supported option: Seated upper body weight shifts and arm styling to mambo rhythm. · For children: A rhythm-matching game responding to brass cues and percussion hits.
 MUSIC: silence
-OPTIONS: Seated or supported option: Seated upper body weight shifts and arm styling to mambo rhythm. · For children: A rhythm-matching game responding to brass cues and percussion hits. (options are derived teaching suggestions, not facts from the sources)
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
@@ -302,7 +287,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Incorporate jazz-inspired styling and freestyle footwork..
+NARRATION: You can now: the dancing it fully of Mambo.
 NARRATION: Mambo descends directly from the Cuban danzón and son, incorporates elements of Afro-Cuban rumba and American jazz, and serves as an important predecessor and sibling style to modern salsa and cha-cha-chá.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

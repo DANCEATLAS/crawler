@@ -94,11 +94,11 @@ NARRATION: Sources: 6 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the 12-beat counting structure starting on 12 and accenting key beats · 13 min
+## Chapter 1 · First steps — the first steps of Bulerias · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the 12-beat counting structure starting on 12 and accenting key beats.
-NARRATION: Level: Novice. Difficulty of the dance overall: advanced.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Bulerias.
+NARRATION: Level: beginner. Difficulty of the dance overall: advanced.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -119,7 +119,6 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NARRATION: Step 1: Marking count 12 with an accented downbeat or foot strike to begin the compas cycle
 NARRATION: Step 2: Stepping or shifting weight through counts 1 and 2
 NARRATION: Footwork from the sources: Intricate tapping with the toe, heel, and ball of the foot executed at high tempo with rhythmic strength and agility.
-NARRATION: Drill: Count aloud from 12 through 11, clapping louder on 12, 3, 6, 8, and 10
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -128,7 +127,6 @@ COUNTS: 1-2-3-4-5-6-7-8-9-10 · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Stamping or accenting count 3
 NARRATION: Step 4: Holding or stepping through counts 4 and 5
-NARRATION: Drill: Practice the six-beat medio-compas emphasizing 6 and 3
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4-5-6-7-8-9-10 · repetitions: 3
@@ -137,7 +135,6 @@ COUNTS: 1-2-3-4-5-6-7-8-9-10 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Mark count 10 as an abrupt stop on both feet
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -145,9 +142,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Rushing ahead of the singer or guitarist, losing compas, or failing to close phrases on beat 10.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform seated tapping alternating toe, ball, and heel strikes on counts 12, 3, 6, 8, and 10 while clapping palmas. · For children: Freeze dance circle: children clap in a circle while one steps in to tap their shoes, freezing like a statue on beat 10.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform seated tapping alternating toe, ball, and heel strikes on counts 12, 3, 6, 8, and 10 while clapping palmas. · For children: Freeze dance circle: children clap in a circle while one steps in to tap their shoes, freezing like a statue on beat 10. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4-5-6-7-8-9-10.
@@ -157,18 +152,18 @@ ON SCREEN: Track: lesson_full at 210 bpm
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the 12-beat counting structure starting on 12 and accenting key beats.
+NARRATION: You can now: the first steps of Bulerias.
 NARRATION: Traditionally, bulerías serves as the climactic finale to flamenco gatherings, tablao shows, and longer suites.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Execute toe, ball, and heel strikes within the compas · 13 min
+## Chapter 2 · Building the dance — the building the dance of Bulerias · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Execute toe, ball, and heel strikes within the compas.
-NARRATION: Level: Intermediate. Difficulty of the dance overall: advanced.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Bulerias.
+NARRATION: Level: intermediate. Difficulty of the dance overall: advanced.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -188,7 +183,6 @@ MUSIC: lesson_slow (clicks only until the step lands)
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Stamping or striking on count 6 (or shifting accent to count 7)
 NARRATION: Step 2: Striking on count 8
-NARRATION: Drill: Alternate heel and toe strikes on counts 12, 3, 6, 8, and 10 at 180 bpm
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -198,7 +192,6 @@ COUNTS: 1-2-3-4-5-6-7-8-9-10 · repetitions: 3
 NARRATION: Step 3: Executing a closing remate or decisive foot strike resolving on count 10
 NARRATION: Remate on beat 10: Rhythmic closure terminating footwork phrases decisively on the tenth count of the 12-beat cycle.
 NARRATION: Medio-compas footwork: Subdividing foot patterns into a six-beat cycle accenting beats 6 and 3, characteristic of the Jerez style.
-NARRATION: Drill: Drill basic stepping patterns entering and exiting a simulated semicircle
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -208,7 +201,6 @@ COUNTS: 1-2-3-4-5-6-7-8-9-10 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Practice synchronizing footwork stops directly to guitar chord resolutions on beat 10
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -216,9 +208,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Rushing ahead of the singer or guitarist, losing compas, or failing to close phrases on beat 10.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform seated tapping alternating toe, ball, and heel strikes on counts 12, 3, 6, 8, and 10 while clapping palmas. · For children: Freeze dance circle: children clap in a circle while one steps in to tap their shoes, freezing like a statue on beat 10.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform seated tapping alternating toe, ball, and heel strikes on counts 12, 3, 6, 8, and 10 while clapping palmas. · For children: Freeze dance circle: children clap in a circle while one steps in to tap their shoes, freezing like a statue on beat 10. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4-5-6-7-8-9-10.
@@ -228,18 +218,18 @@ ON SCREEN: Track: lesson_full at 210 bpm
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Execute toe, ball, and heel strikes within the compas.
+NARRATION: You can now: the building the dance of Bulerias.
 NARRATION: Singers central to bulerías include El Loco Mateo, La Niña de los Peines, Manuel Vallejo, La Paquera de Jerez, Bernarda de Utrera, Camarón de la Isla, Carmen Linares, and José Mercé.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Improvise fast contratiempo footwork up to 240 bpm and resolve cleanly · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Bulerias · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Improvise fast contratiempo footwork up to 240 bpm and resolve cleanly.
-NARRATION: Level: Advanced. Difficulty of the dance overall: advanced.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Bulerias.
+NARRATION: Level: advanced. Difficulty of the dance overall: advanced.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -259,7 +249,6 @@ MUSIC: lesson_slow (clicks only until the step lands)
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Striking on count 8
 NARRATION: Step 2: Executing a closing remate or decisive foot strike resolving on count 10
-NARRATION: Drill: Execute rapid syncopated footwork patterns over continuous palmas at 220 bpm
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -268,7 +257,6 @@ COUNTS: 1-2-3-4-5-6-7-8-9-10 · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Remate on beat 10: Rhythmic closure terminating footwork phrases decisively on the tenth count of the 12-beat cycle.
 NARRATION: Medio-compas footwork: Subdividing foot patterns into a six-beat cycle accenting beats 6 and 3, characteristic of the Jerez style.
-NARRATION: Drill: Transition fluidly between 12-count phrasing and 6-count medio-compas cycles
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -278,7 +266,6 @@ COUNTS: 1-2-3-4-5-6-7-8-9-10 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Perform spontaneous solos concluding with an improvisation-ending remate
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -286,9 +273,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Rushing ahead of the singer or guitarist, losing compas, or failing to close phrases on beat 10.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform seated tapping alternating toe, ball, and heel strikes on counts 12, 3, 6, 8, and 10 while clapping palmas. · For children: Freeze dance circle: children clap in a circle while one steps in to tap their shoes, freezing like a statue on beat 10.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform seated tapping alternating toe, ball, and heel strikes on counts 12, 3, 6, 8, and 10 while clapping palmas. · For children: Freeze dance circle: children clap in a circle while one steps in to tap their shoes, freezing like a statue on beat 10. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4-5-6-7-8-9-10.
@@ -298,7 +283,7 @@ ON SCREEN: Track: lesson_full at 210 bpm
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Improvise fast contratiempo footwork up to 240 bpm and resolve cleanly.
+NARRATION: You can now: the dancing it fully of Bulerias.
 NARRATION: Bulerías descends musically and structurally from the soleá, sharing its twelve-beat compás while accelerating the tempo and introducing lighter, festive phrasing.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

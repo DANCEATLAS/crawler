@@ -78,11 +78,11 @@ NARRATION: Sources: 2 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the circle setup and bouncing footwork with raised arms. · 13 min
+## Chapter 1 · First steps — the first steps of Bailarico · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the circle setup and bouncing footwork with raised arms..
-NARRATION: Level: Level 1: Formation & Bouncing. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Bailarico.
+NARRATION: Level: beginner. Difficulty of the dance overall: beginner.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -105,7 +105,6 @@ NEEDS: tempo, meter
 NARRATION: Step 1: Form a circle of facing pairs without hand contact, backs turned to neighboring couples.
 NARRATION: Step 2: Raise hands in the air.
 NARRATION: Footwork from the sources: Baby bouncing steps during the circle rotation; waltz footwork during the spinning section.
-NARRATION: Drill: Stand facing partner without touching, hands held high above head.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -113,7 +112,6 @@ MUSIC: lesson_slow
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Execute baby bouncing steps while rotating the circle, boys moving forward and girls backing up.
 NARRATION: Step 4: Embrace partner at the start of the second musical part.
-NARRATION: Drill: Practice baby bouncing steps traveling forward (leader) and backward (follower).
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 
@@ -121,7 +119,6 @@ MUSIC: lesson_slow
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Synchronize the bouncing advance along the curve of a rotating circle.
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -129,9 +126,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid traveling away from the spot during the waltz spin; avoid dropping hands during the opening circle rotation.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform seated facing a partner; lift arms overhead and bounce the heels or tap toes alternately forward and back, then lower arms to clasp hands and gently sway torso side to side in a waltz rhythm. · For children: Play 'Approach and Spin': children take tiny bunny hops toward and away from their partners with hands up like rabbit ears, then shout 'Embrace!' on the music change to link elbows and spin like tops.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform seated facing a partner; lift arms overhead and bounce the heels or tap toes alternately forward and back, then lower arms to clasp hands and gently sway torso side to side in a waltz rhythm. · For children: Play 'Approach and Spin': children take tiny bunny hops toward and away from their partners with hands up like rabbit ears, then shout 'Embrace!' on the music change to link elbows and spin like tops. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: .
@@ -141,17 +136,17 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the circle setup and bouncing footwork with raised arms..
+NARRATION: You can now: the first steps of Bailarico.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Execute the closed embrace and smooth waltz rotation on the spot. · 13 min
+## Chapter 2 · Building the dance — the building the dance of Bailarico · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Execute the closed embrace and smooth waltz rotation on the spot..
-NARRATION: Level: Level 2: The Embrace & Waltz. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Bailarico.
+NARRATION: Level: intermediate. Difficulty of the dance overall: beginner.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -173,7 +168,6 @@ NEEDS: tempo, meter
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Waltz and spin in place to one side.
 NARRATION: Step 2: Reverse the spin in place to the opposite side.
-NARRATION: Drill: Practice quick transition from raised hands to a secure closed embrace.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -181,7 +175,6 @@ MUSIC: lesson_slow
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Bouncing Circle Advance: Facing partners rotate the circle with raised hands using baby bouncing steps, boys advancing as girls retreat.
 NARRATION: Embraced Waltz Spin: Couples embrace and execute a waltz spinning on the spot, first to one side and then to the other.
-NARRATION: Drill: Drill stationary waltz turning steps to the right.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -190,7 +183,6 @@ MUSIC: lesson_slow
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Drill reverse stationary waltz turning steps to the left.
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -198,9 +190,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid traveling away from the spot during the waltz spin; avoid dropping hands during the opening circle rotation.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform seated facing a partner; lift arms overhead and bounce the heels or tap toes alternately forward and back, then lower arms to clasp hands and gently sway torso side to side in a waltz rhythm. · For children: Play 'Approach and Spin': children take tiny bunny hops toward and away from their partners with hands up like rabbit ears, then shout 'Embrace!' on the music change to link elbows and spin like tops.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform seated facing a partner; lift arms overhead and bounce the heels or tap toes alternately forward and back, then lower arms to clasp hands and gently sway torso side to side in a waltz rhythm. · For children: Play 'Approach and Spin': children take tiny bunny hops toward and away from their partners with hands up like rabbit ears, then shout 'Embrace!' on the music change to link elbows and spin like tops. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: .
@@ -210,17 +200,17 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Execute the closed embrace and smooth waltz rotation on the spot..
+NARRATION: You can now: the building the dance of Bailarico.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Integrate the two musical sections seamlessly with a partner. · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Bailarico · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Integrate the two musical sections seamlessly with a partner..
-NARRATION: Level: Level 3: Full Two-Part Transition. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Bailarico.
+NARRATION: Level: advanced. Difficulty of the dance overall: beginner.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -242,7 +232,6 @@ NEEDS: tempo, meter
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Waltz and spin in place to one side.
 NARRATION: Step 2: Reverse the spin in place to the opposite side.
-NARRATION: Drill: Rehearse the exact musical cue signaling the change from bounce to embrace.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -250,7 +239,6 @@ MUSIC: lesson_slow
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Bouncing Circle Advance: Facing partners rotate the circle with raised hands using baby bouncing steps, boys advancing as girls retreat.
 NARRATION: Embraced Waltz Spin: Couples embrace and execute a waltz spinning on the spot, first to one side and then to the other.
-NARRATION: Drill: Complete the bouncing circle advance and immediately transition into the spin.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -259,7 +247,6 @@ MUSIC: lesson_slow
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Execute the full sequence: bounce advance, right spin, reverse left spin.
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -267,9 +254,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid traveling away from the spot during the waltz spin; avoid dropping hands during the opening circle rotation.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform seated facing a partner; lift arms overhead and bounce the heels or tap toes alternately forward and back, then lower arms to clasp hands and gently sway torso side to side in a waltz rhythm. · For children: Play 'Approach and Spin': children take tiny bunny hops toward and away from their partners with hands up like rabbit ears, then shout 'Embrace!' on the music change to link elbows and spin like tops.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform seated facing a partner; lift arms overhead and bounce the heels or tap toes alternately forward and back, then lower arms to clasp hands and gently sway torso side to side in a waltz rhythm. · For children: Play 'Approach and Spin': children take tiny bunny hops toward and away from their partners with hands up like rabbit ears, then shout 'Embrace!' on the music change to link elbows and spin like tops. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: .
@@ -279,7 +264,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Integrate the two musical sections seamlessly with a partner..
+NARRATION: You can now: the dancing it fully of Bailarico.
 NARRATION: Bailarico is classified taxonomically as a type of dance and a subclass of Portuguese folk dance.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

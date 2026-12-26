@@ -106,7 +106,7 @@
    "level_notes": "Extremely simple; requires basic coordination of limbs but no complex footwork."
   },
   "music_profile": {
-   "tempo_bpm": "120",
+   "tempo_bpm": "not described in sources",
    "meter": "4/4",
    "rhythm_pattern": "Straight four-on-the-floor or standard backbeat pop rhythm.",
    "instruments": [
@@ -191,42 +191,14 @@
     "The 1980s horror-themed revival by Freddy Krueger.",
     "A modern-day group attempting the dance in a nostalgic 60s setting."
    ],
-   "lesson_ladder": [
-    {
-     "level": "The Basic Jack",
-     "goal": "Master the arm and leg coordination.",
-     "drills": [
-      "Slow motion arm raises with feet together.",
-      "Alternating leg taps to the side without arms.",
-      "Combining arms and legs on a slow 4-count."
-     ]
-    },
-    {
-     "level": "The Rhythm Match",
-     "goal": "Perform the move at the song's full tempo.",
-     "drills": [
-      "Bouncing in place to the beat of 'Do the Freddie'.",
-      "Executing the full move on every second beat.",
-      "Executing the full move on every beat for 30 seconds."
-     ]
-    },
-    {
-     "level": "The 60s Style",
-     "goal": "Add the characteristic energy and flair.",
-     "drills": [
-      "Adding a slight head tilt or smile.",
-      "Practicing in a 'spot' without drifting.",
-      "Simulating a 1960s TV dance show environment."
-     ]
-    }
-   ],
+   "lesson_ladder": [],
    "visual_motifs": [
     "Black and white television scan lines",
     "Mod-patterned backgrounds (circles and stripes)",
     "Split-screen showing multiple dancers in sync",
     "Vintage 1960s microphones"
    ],
-   "instructor_persona": "An energetic 1960s variety show host with high enthusiasm and a crisp suit.",
+   "instructor_persona": "",
    "music_cue": "The opening drum fill and guitar riff of 'Do the Freddie' by Freddie and the Dreamers."
   },
   "connections": [
@@ -243,24 +215,7 @@
   ],
   "tradition_status": "historical",
   "adaptations": {
-   "seniors": {
-    "seated_version": "Perform arm raises while seated, alternating side-taps with the feet.",
-    "standing_version": "Hold onto a sturdy chair for balance while performing the leg extensions.",
-    "tempo_and_range": "Reduce the height of arm raises and the width of leg extensions.",
-    "counts": "Perform the movement every 2 or 4 beats instead of every beat.",
-    "avoid": [
-     "Rapid jumping",
-     "Full weight shifts that compromise balance"
-    ]
-   },
-   "children": {
-    "game_version": "A 'Follow the Leader' game where the speed increases with the music.",
-    "duration_minutes": "2",
-    "counts": "Simple 1-2, 1-2 counts.",
-    "avoid": [
-     "Over-extending the shoulders during arm raises"
-    ]
-   },
+   "withheld": "not written: nothing in the sources teaches it",
    "derived": true
   },
   "confidence": 1.0,
@@ -395,5 +350,10 @@
  "unesco_ref": null,
  "unesco_related": null,
  "coords": null,
- "llm_calls": 74
+ "llm_calls": 74,
+ "tempo_check": {
+  "on": "2026-12-26",
+  "stands_in_the_sources": false,
+  "was": "120"
+ }
 }

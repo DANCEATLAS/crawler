@@ -12,31 +12,31 @@ Since 30 November 2026 a studied video is read against what the dance is (`pipel
 
 | Step | Profiles |
 |---|---:|
-| In the atlas | 1,890 |
-| Researched from sources (in the atlas) | 1,815 |
-| Published (passed every gate) | 1,614 |
+| In the atlas | 1,886 |
+| Researched from sources (in the atlas) | 1,811 |
+| Published (passed every gate) | 1,599 |
 | **Active-ready** | **246** |
-| One item short | 202 |
-| Two items short | 179 |
-| Three to five short | 387 |
-| Story-ready, teaching withheld (sacred or restricted) | 262 |
+| One item short | 200 |
+| Two items short | 176 |
+| Three to five short | 383 |
+| Story-ready, teaching withheld (sacred or restricted) | 261 |
 
-Video studied so far: 1,206 lessons, 1,100 performances.
+Video studied so far: 1,115 lessons, 1,100 performances.
 
 Pace over the last two weeks: +42 active-ready a week.
-Pace over the last two weeks: +267 published a week.
+Pace over the last two weeks: +260 published a week.
 
 ## What holds profiles back most
 
 | Missing item | Profiles |
 |---|---:|
-| the steps with their counts | 711 |
-| a lesson the machine studied, with timestamps | 608 |
-| what to avoid: common mistakes or safety | 398 |
-| ordered basic steps or a lesson ladder | 315 |
-| a licensed picture or licensed footage | 298 |
-| a hero video that passed the vision check | 231 |
-| two or more signature moves | 175 |
+| the steps with their counts | 699 |
+| a lesson the machine studied, with timestamps | 597 |
+| what to avoid: common mistakes or safety | 392 |
+| ordered basic steps or a lesson ladder | 317 |
+| a licensed picture or licensed footage | 293 |
+| a hero video that passed the vision check | 229 |
+| two or more signature moves | 172 |
 | posture | 130 |
 | arms and hands | 124 |
 | tempo, meter or the teacher's count | 119 |

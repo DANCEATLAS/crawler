@@ -2,7 +2,7 @@
  "slug": "tarantella-italy",
  "name": "Tarantella",
  "pack_version": "e2",
- "built_at": "2026-12-26T03:48:19Z",
+ "built_at": "2026-12-26T07:57:21Z",
  "researched_at": "2026-12-18T16:36:40Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -126,7 +126,7 @@
      "Tarantella music features a fast upbeat tempo, typically in compound 6/8 time (or 12/8 and 4/4), characterized by accelerating tempo dynamics.",
      "Instrumentation centres on the tambourine (*tamburello*) or heavy frame drum (*tammorra*), accompanied by mandolin, acoustic guitar, diatonic accordion, bagpipes (*zampogna*), lyra, fife, or clarinet.",
      "Listen for the tambourine, tammorra, mandolin, guitar.",
-     "The pulse is 6/8 at about 160 beats a minute.",
+     "The pulse is 6/8.",
      "A rapid, driving compound-duple pulse anchored by the continuous rattle and slap of frame drum tambourines, topped with fast acoustic guitar strums and bright, staccato mandolin or accordion melodies that gradually accelerate."
     ],
     "on_screen": [
@@ -134,7 +134,10 @@
      "Listen later: La danza — Gioachino Rossini; Tarantella, Op. 43 — Frédéric Chopin",
      "Waveform or rhythm-pattern graphic: Driving compound duple with constant staccato tambourine triplets and upbeat accents."
     ],
-    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original"
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "tempo"
+    ]
    },
    {
     "code": "costume",
@@ -220,16 +223,16 @@
   {
    "chapter": 1,
    "title": "First steps",
-   "goal": "Master the basic 6/8 skipping step rhythm.",
-   "level": "Beginner",
+   "goal": "the first steps of Tarantella",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 1 — First steps. Today: Master the basic 6/8 skipping step rhythm..",
-      "Level: Beginner. Difficulty of the dance overall: intermediate."
+      "Chapter 1 — First steps. Today: the first steps of Tarantella.",
+      "Level: beginner. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -261,9 +264,12 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 112 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
@@ -272,8 +278,7 @@
      "narration": [
       "Step 1: Skipping steps backward: 8 hops preceded by a step danced staccato moving backward.",
       "Step 2: Skipping steps advancing: 8 hops preceded by a step danced staccato moving forward.",
-      "Footwork from the sources: Staccato skipping steps (step and hop), cross-steps in front, and turn hops on a single leg.",
-      "Drill: Practice step-hop in place to a 6/8 metronome."
+      "Footwork from the sources: Staccato skipping steps (step and hop), cross-steps in front, and turn hops on a single leg."
      ],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); three repetitions",
@@ -289,8 +294,7 @@
      "duration_s": 150,
      "narration": [
       "Step 3: Stationary step right: step on right foot, cross left raised in front, hop on right foot.",
-      "Step 4: Stationary step left: step on left foot, cross right raised in front, hop on left foot.",
-      "Drill: 8 skipping steps backward followed by 8 skipping steps forward."
+      "Step 4: Stationary step left: step on left foot, cross right raised in front, hop on left foot."
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo"
@@ -323,14 +327,10 @@
       "Teachers of this dance warn against: turning on the wrong foot or with weight on the wrong side"
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Perform rhythmic tapping of feet in 6/8 tempo while shaking hand tambourines or clapping on upbeats. · For children: 'Musical Spider Tag': Children skip in a circle to fast tambourine music; when the drum stops, they freeze in spider-pose."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Perform rhythmic tapping of feet in 6/8 tempo while shaking hand tambourines or clapping on upbeats.",
-      "For children: 'Musical Spider Tag': Children skip in a circle to fast tambourine music; when the drum stops, they freeze in spider-pose."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -343,7 +343,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 160 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -352,7 +352,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Master the basic 6/8 skipping step rhythm..",
+      "You can now: the first steps of Tarantella.",
       "Originally a magico-religious ritual performed during the feast of Saints Peter and Paul to cure spider-bite delirium, the tarantella also served as a courtship game and festive celebration for life events such as weddings and baptisms.",
       "Next: Chapter 2."
      ],
@@ -367,16 +367,16 @@
   {
    "chapter": 2,
    "title": "Building the dance",
-   "goal": "Execute stationary cross-steps and turning hops.",
-   "level": "Intermediate",
+   "goal": "the building the dance of Tarantella",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 2 — Building the dance. Today: Execute stationary cross-steps and turning hops..",
-      "Level: Intermediate. Difficulty of the dance overall: intermediate."
+      "Chapter 2 — Building the dance. Today: the building the dance of Tarantella.",
+      "Level: intermediate. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -408,17 +408,19 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 112 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
      "narration": [
-      "Step 1: Turning hops: four consecutive hops on right leg turning to the right with left leg raised.",
-      "Drill: Step right, cross left in front, hop right."
+      "Step 1: Turning hops: four consecutive hops on right leg turning to the right with left leg raised."
      ],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); three repetitions",
@@ -434,8 +436,7 @@
      "duration_s": 150,
      "narration": [
       "Skipping Step: A step followed by a sharp staccato hop on the same foot, moving forward or backward.",
-      "Stationary Cross Hop: Stepping to the side, crossing the free leg in front while hopping on the supporting foot.",
-      "Drill: Four hops on right leg while turning 360 degrees to the right."
+      "Stationary Cross Hop: Stepping to the side, crossing the free leg in front while hopping on the supporting foot."
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo",
@@ -469,14 +470,10 @@
       "Teachers of this dance warn against: turning on the wrong foot or with weight on the wrong side"
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Perform rhythmic tapping of feet in 6/8 tempo while shaking hand tambourines or clapping on upbeats. · For children: 'Musical Spider Tag': Children skip in a circle to fast tambourine music; when the drum stops, they freeze in spider-pose."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Perform rhythmic tapping of feet in 6/8 tempo while shaking hand tambourines or clapping on upbeats.",
-      "For children: 'Musical Spider Tag': Children skip in a circle to fast tambourine music; when the drum stops, they freeze in spider-pose."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -489,7 +486,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 160 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -498,7 +495,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Execute stationary cross-steps and turning hops..",
+      "You can now: the building the dance of Tarantella.",
       "Traditional music groups that carry the living folk legacy include Cantori di Carpino, Officina Zoé, Uccio Aloisi gruppu, Canzoniere Grecanico Salentino, Selva Cupina, and I Tamburellisti di Torrepaduli.",
       "Next: Chapter 3."
      ],
@@ -513,16 +510,16 @@
   {
    "chapter": 3,
    "title": "Dancing it fully",
-   "goal": "Perform high-tempo couple interactions and continuous acceleration.",
-   "level": "Advanced",
+   "goal": "the dancing it fully of Tarantella",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 3 — Dancing it fully. Today: Perform high-tempo couple interactions and continuous acceleration..",
-      "Level: Advanced. Difficulty of the dance overall: intermediate."
+      "Chapter 3 — Dancing it fully. Today: the dancing it fully of Tarantella.",
+      "Level: advanced. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -554,9 +551,12 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 112 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
@@ -564,8 +564,7 @@
      "duration_s": 150,
      "narration": [
       "Step 1: Stationary step left: step on left foot, cross right raised in front, hop on left foot.",
-      "Step 2: Turning hops: four consecutive hops on right leg turning to the right with left leg raised.",
-      "Drill: Non-contact courtship spatial weaving with a partner."
+      "Step 2: Turning hops: four consecutive hops on right leg turning to the right with left leg raised."
      ],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); three repetitions",
@@ -581,8 +580,7 @@
      "duration_s": 150,
      "narration": [
       "Skipping Step: A step followed by a sharp staccato hop on the same foot, moving forward or backward.",
-      "Stationary Cross Hop: Stepping to the side, crossing the free leg in front while hopping on the supporting foot.",
-      "Drill: Accelerating endurance sequence matching a live tambourine player."
+      "Stationary Cross Hop: Stepping to the side, crossing the free leg in front while hopping on the supporting foot."
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo",
@@ -616,14 +614,10 @@
       "Teachers of this dance warn against: turning on the wrong foot or with weight on the wrong side"
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Perform rhythmic tapping of feet in 6/8 tempo while shaking hand tambourines or clapping on upbeats. · For children: 'Musical Spider Tag': Children skip in a circle to fast tambourine music; when the drum stops, they freeze in spider-pose."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Perform rhythmic tapping of feet in 6/8 tempo while shaking hand tambourines or clapping on upbeats.",
-      "For children: 'Musical Spider Tag': Children skip in a circle to fast tambourine music; when the drum stops, they freeze in spider-pose."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -636,7 +630,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 160 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -645,7 +639,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Perform high-tempo couple interactions and continuous acceleration..",
+      "You can now: the dancing it fully of Tarantella.",
       "Classical art music adopted the tarantella throughout the 19th and 20th centuries.",
       "You know the dance. Go and dance it with people."
      ],
@@ -662,7 +656,7 @@
   "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
   "rights_status": "not_assessed",
   "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
-  "tempo_bpm": 160,
+  "tempo_bpm": null,
   "meter": "6/8",
   "rhythm_pattern": "Driving compound duple with constant staccato tambourine triplets and upbeat accents.",
   "instruments": [
@@ -689,7 +683,7 @@
    "La danza — Gioachino Rossini",
    "Tarantella, Op. 43 — Frédéric Chopin"
   ],
-  "prompt": "Original instrumental composition in the musical world of Tarantella (Italy). Meter 6/8. Tempo about 160 bpm. Rhythm pattern: Driving compound duple with constant staccato tambourine triplets and upbeat accents.. Instruments: tambourine, tammorra, mandolin, guitar, accordion, diatonic accordion, flute, fiddle. Vocal style: High-pitched, energetic, call-and-response or improvised folk singing.. Form: Sectional form alternating between minor key and major key sections with accelerating tempo.. Mood: frenetic, upbeat, ecstatic, joyous, relentless. It should sound like this: A rapid, driving compound-duple pulse anchored by the continuous rattle and slap of frame drum tambourines, topped with fast acoustic guitar strums and bright, staccato mandolin or accordion melodies that gradually accelerate. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "prompt": "Original instrumental composition in the musical world of Tarantella (Italy). Meter 6/8. Rhythm pattern: Driving compound duple with constant staccato tambourine triplets and upbeat accents.. Instruments: tambourine, tammorra, mandolin, guitar, accordion, diatonic accordion, flute, fiddle. Vocal style: High-pitched, energetic, call-and-response or improvised folk singing.. Form: Sectional form alternating between minor key and major key sections with accelerating tempo.. Mood: frenetic, upbeat, ecstatic, joyous, relentless. It should sound like this: A rapid, driving compound-duple pulse anchored by the continuous rattle and slap of frame drum tambourines, topped with fast acoustic guitar strums and bright, staccato mandolin or accordion melodies that gradually accelerate. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
   "tracks": [
    {
     "id": "theme",
@@ -705,13 +699,13 @@
     "id": "lesson_slow",
     "use": "chapters: step practice",
     "length_s": 240,
-    "tempo_bpm": 112
+    "tempo_bpm": null
    },
    {
     "id": "lesson_full",
     "use": "chapters: dance it to the music",
     "length_s": 240,
-    "tempo_bpm": 160
+    "tempo_bpm": null
    }
   ],
   "rules": [
@@ -821,6 +815,7 @@
   ]
  },
  "gaps": [
+  "tempo (bpm)",
   "a verified recording to listen to",
   "licensed images (3 needed)"
  ],
@@ -838,6 +833,6 @@
  "claims_verified": 7,
  "claims": 7,
  "polished": false,
- "input_fingerprint": "cb55ec2eb810367ca47d895c4ea52359bd48a85902b986c43f01b8fa68dad956",
+ "input_fingerprint": "1781c8671276f72e428835859336dc0ed7d98fecbfb7cf8167e475738debf863",
  "hero_checked": "pass"
 }

@@ -89,11 +89,11 @@ NARRATION: Sources: 3 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Establish posture, basic weight shifts, and arm framing. · 13 min
+## Chapter 1 · First steps — the first steps of Raqs Sharqi · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Establish posture, basic weight shifts, and arm framing..
-NARRATION: Level: Beginner. Difficulty of the dance overall: advanced.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Raqs Sharqi.
+NARRATION: Level: beginner. Difficulty of the dance overall: advanced.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -116,7 +116,6 @@ NEEDS: tempo, meter
 NARRATION: Step 1: Stand on relevé while traveling or turning
 NARRATION: Step 2: Execute figure-eight hip movements
 NARRATION: Footwork from the sources: Traveling and turning in circles and figure eights while standing on relevé; bare feet traditionally, or shoes and high shoes.
-NARRATION: Drill: Posture alignment and soft knee standing
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -124,7 +123,6 @@ COUNTS: 1-2-3-4 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Perform circular torso and hip travel paths
-NARRATION: Drill: Basic arm positioning and framing
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4 · repetitions: 3
@@ -133,7 +131,6 @@ COUNTS: 1-2-3-4 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Gentle weight transfers
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -142,9 +139,7 @@ MUSIC: lesson_slow then lesson_full
 NARRATION: In public Egyptian spaces, avoid floor work and uncovered midriff due to strict legal regulations.
 NARRATION: Teachers of this dance warn against: collapsing forward during plié
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Seated torso isolations and arm framing while maintaining upright posture in a chair. · For children: A rhythmic following game mimicking gentle arm framing and slow circle traveling without complex isolations.
 MUSIC: silence
-OPTIONS: Seated or supported option: Seated torso isolations and arm framing while maintaining upright posture in a chair. · For children: A rhythmic following game mimicking gentle arm framing and slow circle traveling without complex isolations. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4.
@@ -154,18 +149,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Establish posture, basic weight shifts, and arm framing..
+NARRATION: You can now: the first steps of Raqs Sharqi.
 NARRATION: Performed at weddings, special events, tourist nightclubs, and theatrical stages.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Introduce torso isolations and traveling figures. · 13 min
+## Chapter 2 · Building the dance — the building the dance of Raqs Sharqi · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Introduce torso isolations and traveling figures..
-NARRATION: Level: Intermediate. Difficulty of the dance overall: advanced.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Raqs Sharqi.
+NARRATION: Level: intermediate. Difficulty of the dance overall: advanced.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -187,7 +182,6 @@ NEEDS: tempo, meter
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Stand on relevé while traveling or turning
 NARRATION: Step 2: Execute figure-eight hip movements
-NARRATION: Drill: Figure-eight hip drills
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -197,7 +191,6 @@ COUNTS: 1-2-3-4 · repetitions: 3
 NARRATION: Step 3: Perform circular torso and hip travel paths
 NARRATION: Relevé Turn / Circle: Traveling or turning in a circle or figure eight while elevated on relevé.
 NARRATION: Veil Entrée: Entering the stage holding a veil, which is ceremoniously discarded after a short duration.
-NARRATION: Drill: Circle travels
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -207,7 +200,6 @@ COUNTS: 1-2-3-4 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Basic relevé practice
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -216,9 +208,7 @@ MUSIC: lesson_slow then lesson_full
 NARRATION: In public Egyptian spaces, avoid floor work and uncovered midriff due to strict legal regulations.
 NARRATION: Teachers of this dance warn against: collapsing forward during plié
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Seated torso isolations and arm framing while maintaining upright posture in a chair. · For children: A rhythmic following game mimicking gentle arm framing and slow circle traveling without complex isolations.
 MUSIC: silence
-OPTIONS: Seated or supported option: Seated torso isolations and arm framing while maintaining upright posture in a chair. · For children: A rhythmic following game mimicking gentle arm framing and slow circle traveling without complex isolations. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4.
@@ -228,18 +218,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Introduce torso isolations and traveling figures..
+NARRATION: You can now: the building the dance of Raqs Sharqi.
 NARRATION: Key historical and contemporary figures include Badia Masabni, Taheyya Kariokka, Samia Gamal, Naima Akef, Zeinat Olwi, Nelly Mazloum, Mahmoud Reda, Soheir Zaki, Nagwa Fouad, Fifi Abdou, Dalilah, Dina, Lucy, Farid el Atrache, and Mohammed Abdel Wahab.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Master ballet-influenced turns and theatrical expression. · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Raqs Sharqi · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Master ballet-influenced turns and theatrical expression..
-NARRATION: Level: Advanced. Difficulty of the dance overall: advanced.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Raqs Sharqi.
+NARRATION: Level: advanced. Difficulty of the dance overall: advanced.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -261,7 +251,6 @@ NEEDS: tempo, meter
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Execute figure-eight hip movements
 NARRATION: Step 2: Perform circular torso and hip travel paths
-NARRATION: Drill: Relevé turns in circles
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -270,7 +259,6 @@ COUNTS: 1-2-3-4 · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Relevé Turn / Circle: Traveling or turning in a circle or figure eight while elevated on relevé.
 NARRATION: Veil Entrée: Entering the stage holding a veil, which is ceremoniously discarded after a short duration.
-NARRATION: Drill: Veil entry handling
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -280,7 +268,6 @@ COUNTS: 1-2-3-4 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Audience interaction and musical phrasing sync
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -289,9 +276,7 @@ MUSIC: lesson_slow then lesson_full
 NARRATION: In public Egyptian spaces, avoid floor work and uncovered midriff due to strict legal regulations.
 NARRATION: Teachers of this dance warn against: collapsing forward during plié
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Seated torso isolations and arm framing while maintaining upright posture in a chair. · For children: A rhythmic following game mimicking gentle arm framing and slow circle traveling without complex isolations.
 MUSIC: silence
-OPTIONS: Seated or supported option: Seated torso isolations and arm framing while maintaining upright posture in a chair. · For children: A rhythmic following game mimicking gentle arm framing and slow circle traveling without complex isolations. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4.
@@ -301,7 +286,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master ballet-influenced turns and theatrical expression..
+NARRATION: You can now: the dancing it fully of Raqs Sharqi.
 NARRATION: Evolved from the folk art of raqs baladi and the refined artistry of historical court entertainers (awalim), subsequently absorbing ballet techniques through figures like Nelly Mazloum and Mahmoud Reda.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

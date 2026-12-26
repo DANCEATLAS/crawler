@@ -92,11 +92,11 @@ NARRATION: Sources: 7 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the Sicá basic step · 13 min
+## Chapter 1 · First steps — the first steps of Bomba · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the Sicá basic step.
-NARRATION: Level: Beginner. Difficulty of the dance overall: advanced.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Bomba.
+NARRATION: Level: beginner. Difficulty of the dance overall: advanced.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -120,7 +120,6 @@ NEEDS: tempo
 NARRATION: Step 1: Paseo: Strolling around the circle to mark territory and space.
 NARRATION: Step 2: Saludo: Bowing or greeting the Primo barrel (lead drum).
 NARRATION: Footwork from the sources: Improvised 'piquetes' ranging from walking steps to rapid-fire strikes.
-NARRATION: Drill: The 'walking' step in 4/4 time
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -129,7 +128,6 @@ COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Piquetes: Executing improvised steps with elegance and firmness.
 NARRATION: Step 4: Subir ritmo: Gradually increasing the speed and complexity of steps to challenge the drummer.
-NARRATION: Drill: Holding the skirt (for women) or posture (for men)
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
@@ -138,7 +136,6 @@ COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Entering and exiting the sobera'o
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -146,9 +143,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid lifting the skirt above the chest or letting it touch the floor; do not ignore the drummer's response.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Focus on 'piquetes' using hand claps or lap taps to cue a drummer. · For children: Mirror Game: One child is the 'drum' and must clap when the 'dancer' stomps.
 MUSIC: silence
-OPTIONS: Seated or supported option: Focus on 'piquetes' using hand claps or lap taps to cue a drummer. · For children: Mirror Game: One child is the 'drum' and must clap when the 'dancer' stomps. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4-5-6-7-8.
@@ -158,18 +153,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the Sicá basic step.
+NARRATION: You can now: the first steps of Bomba.
 NARRATION: Originally used for baptisms, marriages, and planning rebellions.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Introduction to Piquetes · 13 min
+## Chapter 2 · Building the dance — the building the dance of Bomba · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Introduction to Piquetes.
-NARRATION: Level: Intermediate. Difficulty of the dance overall: advanced.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Bomba.
+NARRATION: Level: intermediate. Difficulty of the dance overall: advanced.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -191,7 +186,6 @@ NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Despedida: Bowing to the drum to signal the end of the turn.
-NARRATION: Drill: Executing a single clear strike for the drummer to catch
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -200,7 +194,6 @@ COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Piquete: An improvised rhythmic gesture or step intended to be 'marked' by the drummer.
 NARRATION: Repique: The drummer's immediate rhythmic response to the dancer's move.
-NARRATION: Drill: Call and response vocal practice
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -210,7 +203,6 @@ COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Basic Yubá 6/8 rhythm coordination
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -218,9 +210,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid lifting the skirt above the chest or letting it touch the floor; do not ignore the drummer's response.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Focus on 'piquetes' using hand claps or lap taps to cue a drummer. · For children: Mirror Game: One child is the 'drum' and must clap when the 'dancer' stomps.
 MUSIC: silence
-OPTIONS: Seated or supported option: Focus on 'piquetes' using hand claps or lap taps to cue a drummer. · For children: Mirror Game: One child is the 'drum' and must clap when the 'dancer' stomps. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4-5-6-7-8.
@@ -230,18 +220,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Introduction to Piquetes.
+NARRATION: You can now: the building the dance of Bomba.
 NARRATION: The Cepeda family (Santurce), the Ayala family (Loíza), Rafael Cortijo, Ismael Rivera, and the Emmanuelli Náter brothers who initiated the modern 'bombazos'.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — The Drum-Dance Challenge · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Bomba · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: The Drum-Dance Challenge.
-NARRATION: Level: Advanced. Difficulty of the dance overall: advanced.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Bomba.
+NARRATION: Level: advanced. Difficulty of the dance overall: advanced.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -264,7 +254,6 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Subir ritmo: Gradually increasing the speed and complexity of steps to challenge the drummer.
 NARRATION: Step 2: Despedida: Bowing to the drum to signal the end of the turn.
-NARRATION: Drill: Improvising a sequence of 4 piquetes
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -273,7 +262,6 @@ COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Piquete: An improvised rhythmic gesture or step intended to be 'marked' by the drummer.
 NARRATION: Repique: The drummer's immediate rhythmic response to the dancer's move.
-NARRATION: Drill: Varying tempo to 'subir ritmo'
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -283,7 +271,6 @@ COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Maintaining 'elegancia' during high-speed Seis Corrido
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -291,9 +278,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid lifting the skirt above the chest or letting it touch the floor; do not ignore the drummer's response.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Focus on 'piquetes' using hand claps or lap taps to cue a drummer. · For children: Mirror Game: One child is the 'drum' and must clap when the 'dancer' stomps.
 MUSIC: silence
-OPTIONS: Seated or supported option: Focus on 'piquetes' using hand claps or lap taps to cue a drummer. · For children: Mirror Game: One child is the 'drum' and must clap when the 'dancer' stomps. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4-5-6-7-8.
@@ -303,7 +288,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: The Drum-Dance Challenge.
+NARRATION: You can now: the dancing it fully of Bomba.
 NARRATION: Roots in Asante (Ghana) and Bantu cultures.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

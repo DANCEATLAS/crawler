@@ -93,11 +93,11 @@ NARRATION: Sources: 5 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the 6/8 bounce · 13 min
+## Chapter 1 · First steps — the first steps of Jig · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the 6/8 bounce.
-NARRATION: Level: 1. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Jig.
+NARRATION: Level: beginner. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -120,7 +120,6 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NARRATION: Step 1: Weight on left foot, lift right foot
 NARRATION: Step 2: Hop on left foot once
 NARRATION: Footwork from the sources: Rapid steps on the balls of the feet; 'hits' on heel or toe, 'hops' on one foot, and 'springs' off both feet.
-NARRATION: Drill: Weight shifting on the balls of the feet to a 6/8 beat
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -129,7 +128,6 @@ COUNTS: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only) · r
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Hop on left foot again, bringing right foot behind left
 NARRATION: Step 4: Shift weight onto right foot
-NARRATION: Drill: The basic 'hop' on one foot while maintaining a still torso
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only) · repetitions: 3
@@ -145,9 +143,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Excessive upper body movement or swinging arms; landing flat-footed in light jigs.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the 'hop-back-2-3' rhythm using toe taps and heel clicks while seated. · For children: The 'Nine Days Wonder' relay: children dance a basic jig step to reach a destination.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the 'hop-back-2-3' rhythm using toe taps and heel clicks while seated. · For children: The 'Nine Days Wonder' relay: children dance a basic jig step to reach a destination. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only).
@@ -157,18 +153,18 @@ ON SCREEN: Track: lesson_full at 116 bpm
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the 6/8 bounce.
+NARRATION: You can now: the first steps of Jig.
 NARRATION: In the 16th century, it was a humorous post-play farce.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — The Light Jig Basic · 13 min
+## Chapter 2 · Building the dance — the building the dance of Jig · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: The Light Jig Basic.
-NARRATION: Level: 2. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Jig.
+NARRATION: Level: intermediate. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -190,7 +186,6 @@ MUSIC: lesson_slow (clicks only until the step lands)
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Hop on right foot
 NARRATION: Step 2: Shift weight left-right-left-right (back 2-3-4)
-NARRATION: Drill: The 'hop, hop-back' sequence
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -199,7 +194,6 @@ COUNTS: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only) · r
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Rise and Grind: A standard light jig step involving a series of hops and weight shifts: hop, hop-back, hop-back-2-3-4.
 NARRATION: Treble: A rapid percussive strike of the hard shoe against the floor.
-NARRATION: Drill: The 'back-2-3-4' weight shift
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -216,9 +210,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Excessive upper body movement or swinging arms; landing flat-footed in light jigs.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the 'hop-back-2-3' rhythm using toe taps and heel clicks while seated. · For children: The 'Nine Days Wonder' relay: children dance a basic jig step to reach a destination.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the 'hop-back-2-3' rhythm using toe taps and heel clicks while seated. · For children: The 'Nine Days Wonder' relay: children dance a basic jig step to reach a destination. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only).
@@ -228,18 +220,18 @@ ON SCREEN: Track: lesson_full at 116 bpm
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: The Light Jig Basic.
+NARRATION: You can now: the building the dance of Jig.
 NARRATION: Will Kempe (1600 London-to-Norwich dancer), Master Juba (famous 19th-century African-American jig dancer), John Diamond (Irish-American rival to Juba), and Howard 'Sandman' Sims (noted sand dancer).
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Treble Timing · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Jig · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Treble Timing.
-NARRATION: Level: 3. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Jig.
+NARRATION: Level: advanced. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -261,7 +253,6 @@ MUSIC: lesson_slow (clicks only until the step lands)
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Hop on right foot
 NARRATION: Step 2: Shift weight left-right-left-right (back 2-3-4)
-NARRATION: Drill: Executing a single treble strike in hard shoes
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -270,7 +261,6 @@ COUNTS: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only) · r
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Rise and Grind: A standard light jig step involving a series of hops and weight shifts: hop, hop-back, hop-back-2-3-4.
 NARRATION: Treble: A rapid percussive strike of the hard shoe against the floor.
-NARRATION: Drill: Combining stamps and clicks into a 6/8 phrase
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -287,9 +277,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Excessive upper body movement or swinging arms; landing flat-footed in light jigs.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the 'hop-back-2-3' rhythm using toe taps and heel clicks while seated. · For children: The 'Nine Days Wonder' relay: children dance a basic jig step to reach a destination.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the 'hop-back-2-3' rhythm using toe taps and heel clicks while seated. · For children: The 'Nine Days Wonder' relay: children dance a basic jig step to reach a destination. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only).
@@ -299,7 +287,7 @@ ON SCREEN: Track: lesson_full at 116 bpm
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Treble Timing.
+NARRATION: You can now: the dancing it fully of Jig.
 NARRATION: The jig evolved into the Baroque 'gigue' in the 17th century.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

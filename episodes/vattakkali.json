@@ -2,7 +2,7 @@
  "slug": "vattakkali",
  "name": "Vattakkali",
  "pack_version": "e2",
- "built_at": "2026-12-26T03:48:19Z",
+ "built_at": "2026-12-26T07:57:21Z",
  "researched_at": "2026-11-22T19:06:07Z",
  "qc_score": 10.0,
  "status": "withheld-chapters",
@@ -122,7 +122,7 @@
      "The music for Vattakkali is primarily vocal, consisting of songs sung by the group of dancers themselves.",
      "The rhythmic accompaniment is generated internally by the performers through hand clapping and the use of 'tinkling anklets and bells' worn on the feet.",
      "Listen for the Anklets, Bells, Hand claps.",
-     "The pulse is Typically 4/4 or 8-beat cycles common in Kerala folk music at about 85 beats a minute.",
+     "The pulse is Typically 4/4 or 8-beat cycles common in Kerala folk music.",
      "The sound is dominated by the collective voices of the men singing in unison, punctuated by the sharp, metallic 'tinkling' of bells and the percussive 'thud' of rhythmic stamping on the ground."
     ],
     "on_screen": [
@@ -130,7 +130,10 @@
      "Verified recording — MISSING",
      "Waveform or rhythm-pattern graphic: Steady stamping and clapping that doubles in speed during the climax"
     ],
-    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original"
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "tempo"
+    ]
    },
    {
     "code": "costume",
@@ -211,7 +214,7 @@
   "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
   "rights_status": "not_assessed",
   "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
-  "tempo_bpm": 85,
+  "tempo_bpm": null,
   "meter": "Typically 4/4 or 8-beat cycles common in Kerala folk music",
   "rhythm_pattern": "Steady stamping and clapping that doubles in speed during the climax",
   "instruments": [
@@ -229,7 +232,7 @@
   ],
   "sound_description": "The sound is dominated by the collective voices of the men singing in unison, punctuated by the sharp, metallic 'tinkling' of bells and the percussive 'thud' of rhythmic stamping on the ground.",
   "listen_before_composing": [],
-  "prompt": "Original instrumental composition in the musical world of Vattakkali (India). Meter Typically 4/4 or 8-beat cycles common in Kerala folk music. Tempo about 85 bpm. Rhythm pattern: Steady stamping and clapping that doubles in speed during the climax. Instruments: Anklets, Bells, Hand claps. Vocal style: Group singing/chanting by the dancers. Form: Call and response or unison singing that follows the twelve-step structure. Mood: Vigorous, Rhythmic, Intense, Devotional. It should sound like this: The sound is dominated by the collective voices of the men singing in unison, punctuated by the sharp, metallic 'tinkling' of bells and the percussive 'thud' of rhythmic stamping on the ground. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "prompt": "Original instrumental composition in the musical world of Vattakkali (India). Meter Typically 4/4 or 8-beat cycles common in Kerala folk music. Rhythm pattern: Steady stamping and clapping that doubles in speed during the climax. Instruments: Anklets, Bells, Hand claps. Vocal style: Group singing/chanting by the dancers. Form: Call and response or unison singing that follows the twelve-step structure. Mood: Vigorous, Rhythmic, Intense, Devotional. It should sound like this: The sound is dominated by the collective voices of the men singing in unison, punctuated by the sharp, metallic 'tinkling' of bells and the percussive 'thud' of rhythmic stamping on the ground. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
   "tracks": [
    {
     "id": "theme",
@@ -245,13 +248,13 @@
     "id": "lesson_slow",
     "use": "chapters: step practice",
     "length_s": 240,
-    "tempo_bpm": 59
+    "tempo_bpm": null
    },
    {
     "id": "lesson_full",
     "use": "chapters: dance it to the music",
     "length_s": 240,
-    "tempo_bpm": 85
+    "tempo_bpm": null
    }
   ],
   "rules": [
@@ -314,6 +317,7 @@
  },
  "teaching_formula": null,
  "gaps": [
+  "tempo (bpm)",
   "a verified recording to listen to",
   "licensed images (3 needed)",
   "licensed reference footage"
@@ -325,6 +329,6 @@
  "claims_verified": 7,
  "claims": 7,
  "polished": false,
- "input_fingerprint": "d222abe5ba9ddbf6daba549f5db078c3cc2a687d6bef6f5cfd7905cba797ee57",
+ "input_fingerprint": "131f62c619feb5f6e0117112938514b330e6eff7d7ebb54dea7896a649f176f2",
  "hero_checked": "pass"
 }

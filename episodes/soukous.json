@@ -2,7 +2,7 @@
  "slug": "soukous",
  "name": "soukous",
  "pack_version": "e2",
- "built_at": "2026-12-26T03:48:19Z",
+ "built_at": "2026-12-26T07:57:21Z",
  "researched_at": "2026-12-02T03:50:41Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -127,7 +127,7 @@
      "The music utilizes a 4/4 time signature (often described as 128 in some contexts) and major chords in arpeggiated forms.",
      "Key instruments include multiple electric guitars (lead, rhythm, and bass), congas, and often a Western-style drum kit.",
      "Listen for the Electric lead guitar, Electric rhythm guitar, Electric bass guitar, Congas.",
-     "The pulse is 4/4 at about 120 beats a minute.",
+     "The pulse is 4/4.",
      "A high-pitched, clean electric guitar sound characterized by rapid arpeggios and 'circular runs' over a driving, syncopated bassline and steady percussion."
     ],
     "on_screen": [
@@ -135,7 +135,10 @@
      "Listen later: Marie-Louise — Wendo Kolosoy; Afrika Mokili Mobimba — African Fiesta; Éluzam — Zaïko Langa Langa",
      "Waveform or rhythm-pattern graphic: 16th-note bass cadence with eighth-note doubling in the lead guitar."
     ],
-    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original"
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "tempo"
+    ]
    },
    {
     "code": "costume",
@@ -218,15 +221,15 @@
   {
    "chapter": 1,
    "title": "First steps",
-   "goal": "Master the basic weight shift",
-   "level": "beginner",
+   "goal": "the first steps of soukous",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 1 — First steps. Today: Master the basic weight shift.",
+      "Chapter 1 — First steps. Today: the first steps of soukous.",
       "Level: beginner. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
@@ -259,9 +262,12 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 84 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
@@ -270,8 +276,7 @@
      "narration": [
       "Step 1: Weight shift: Alternating weight between the left and right legs with a slight knee bend.",
       "Step 2: Hip isolation: Rotating or 'shaking' the hips in a circular or lateral motion while the upper body remains relatively stable.",
-      "Footwork from the sources: Shifting body weight between the legs in a rhythmic cadence, often doubling the speed during the sebene.",
-      "Drill: Step-touch in 4/4 time with soft knees"
+      "Footwork from the sources: Shifting body weight between the legs in a rhythmic cadence, often doubling the speed during the sebene."
      ],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); three repetitions",
@@ -287,8 +292,7 @@
      "duration_s": 150,
      "narration": [
       "Step 3: The Sebene transition: Increasing the speed of hip movements and footwork as the music shifts from the vocal section to the instrumental bridge.",
-      "Step 4: Jerky motions: Incorporating sudden 'shocks' or 'jolts' (secousse) into the torso or shoulders in time with the guitar accents.",
-      "Drill: Isolating the hips while keeping the feet planted"
+      "Step 4: Jerky motions: Incorporating sudden 'shocks' or 'jolts' (secousse) into the torso or shoulders in time with the guitar accents."
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo"
@@ -304,8 +308,7 @@
      "narration": [
       "Step A, then Step B, without stopping. Slow first.",
       "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: Matching the 1-2-3-4 beat of the bass drum"
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
      ],
      "on_screen": [
       "Split screen: front view / back view",
@@ -323,14 +326,10 @@
       "Teachers of this dance warn against: not jiggling the butt/hips correctly"
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Perform hip sways and shoulder 'jolts' while seated, focusing on the rhythmic weight shift in the torso. · For children: A 'follow the leader' game where children mimic the 'atalaku' animator's shouts and movements."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Perform hip sways and shoulder 'jolts' while seated, focusing on the rhythmic weight shift in the torso.",
-      "For children: A 'follow the leader' game where children mimic the 'atalaku' animator's shouts and movements."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -343,7 +342,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 120 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -352,7 +351,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Master the basic weight shift.",
+      "You can now: the first steps of soukous.",
       "Originally a social dance for urban nightlife, soukous became a symbol of national identity in Zaire during the 'Authenticité' campaign.",
       "Next: Chapter 2."
      ],
@@ -367,15 +366,15 @@
   {
    "chapter": 2,
    "title": "Building the dance",
-   "goal": "Introduce the 'Secousse' (Shake)",
-   "level": "intermediate",
+   "goal": "the building the dance of soukous",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 2 — Building the dance. Today: Introduce the 'Secousse' (Shake).",
+      "Chapter 2 — Building the dance. Today: the building the dance of soukous.",
       "Level: intermediate. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
@@ -408,9 +407,12 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 84 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
@@ -418,8 +420,7 @@
      "duration_s": 150,
      "narration": [
       "Step 1: Weight shift: Alternating weight between the left and right legs with a slight knee bend.",
-      "Step 2: Hip isolation: Rotating or 'shaking' the hips in a circular or lateral motion while the upper body remains relatively stable.",
-      "Drill: Rapid lateral hip shaking to the 16th-note bass cadence"
+      "Step 2: Hip isolation: Rotating or 'shaking' the hips in a circular or lateral motion while the upper body remains relatively stable."
      ],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); three repetitions",
@@ -437,8 +438,7 @@
       "Step 3: The Sebene transition: Increasing the speed of hip movements and footwork as the music shifts from the vocal section to the instrumental bridge.",
       "Step 4: Jerky motions: Incorporating sudden 'shocks' or 'jolts' (secousse) into the torso or shoulders in time with the guitar accents.",
       "Secousse: A sudden jerky or shaking movement of the body.",
-      "Cavacha: A fast-paced dance rhythm involving rapid footwork and hip motion synchronized with snare drums.",
-      "Drill: Adding shoulder 'jolts' on the offbeats"
+      "Cavacha: A fast-paced dance rhythm involving rapid footwork and hip motion synchronized with snare drums."
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo",
@@ -455,8 +455,7 @@
      "narration": [
       "Step A, then Step B, without stopping. Slow first.",
       "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: Transitioning from slow to fast tempo as the 'sebene' starts"
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
      ],
      "on_screen": [
       "Split screen: front view / back view",
@@ -474,14 +473,10 @@
       "Teachers of this dance warn against: not jiggling the butt/hips correctly"
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Perform hip sways and shoulder 'jolts' while seated, focusing on the rhythmic weight shift in the torso. · For children: A 'follow the leader' game where children mimic the 'atalaku' animator's shouts and movements."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Perform hip sways and shoulder 'jolts' while seated, focusing on the rhythmic weight shift in the torso.",
-      "For children: A 'follow the leader' game where children mimic the 'atalaku' animator's shouts and movements."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -494,7 +489,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 120 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -503,7 +498,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Introduce the 'Secousse' (Shake).",
+      "You can now: the building the dance of soukous.",
       "Key pioneers include Franco Luambo (TP OK Jazz), Grand Kalle (African Jazz), and Docteur Nico.",
       "Next: Chapter 3."
      ],
@@ -518,15 +513,15 @@
   {
    "chapter": 3,
    "title": "Dancing it fully",
-   "goal": "Sebene Freestyle",
-   "level": "advanced",
+   "goal": "the dancing it fully of soukous",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 3 — Dancing it fully. Today: Sebene Freestyle.",
+      "Chapter 3 — Dancing it fully. Today: the dancing it fully of soukous.",
       "Level: advanced. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
@@ -559,9 +554,12 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 84 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
@@ -569,8 +567,7 @@
      "duration_s": 150,
      "narration": [
       "Step 1: The Sebene transition: Increasing the speed of hip movements and footwork as the music shifts from the vocal section to the instrumental bridge.",
-      "Step 2: Jerky motions: Incorporating sudden 'shocks' or 'jolts' (secousse) into the torso or shoulders in time with the guitar accents.",
-      "Drill: Coordinating rapid footwork with intricate guitar arpeggios"
+      "Step 2: Jerky motions: Incorporating sudden 'shocks' or 'jolts' (secousse) into the torso or shoulders in time with the guitar accents."
      ],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); three repetitions",
@@ -586,8 +583,7 @@
      "duration_s": 150,
      "narration": [
       "Secousse: A sudden jerky or shaking movement of the body.",
-      "Cavacha: A fast-paced dance rhythm involving rapid footwork and hip motion synchronized with snare drums.",
-      "Drill: Incorporating 'atalaku' rhythmic shouts into movement timing"
+      "Cavacha: A fast-paced dance rhythm involving rapid footwork and hip motion synchronized with snare drums."
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo",
@@ -604,8 +600,7 @@
      "narration": [
       "Step A, then Step B, without stopping. Slow first.",
       "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: Maintaining high-energy hip motion for extended sequences"
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
      ],
      "on_screen": [
       "Split screen: front view / back view",
@@ -623,14 +618,10 @@
       "Teachers of this dance warn against: not jiggling the butt/hips correctly"
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Perform hip sways and shoulder 'jolts' while seated, focusing on the rhythmic weight shift in the torso. · For children: A 'follow the leader' game where children mimic the 'atalaku' animator's shouts and movements."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Perform hip sways and shoulder 'jolts' while seated, focusing on the rhythmic weight shift in the torso.",
-      "For children: A 'follow the leader' game where children mimic the 'atalaku' animator's shouts and movements."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -643,7 +634,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 120 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -652,7 +643,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Sebene Freestyle.",
+      "You can now: the dancing it fully of soukous.",
       "Soukous is a direct descendant of Congolese Rumba and Maringa.",
       "You know the dance. Go and dance it with people."
      ],
@@ -669,7 +660,7 @@
   "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
   "rights_status": "not_assessed",
   "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
-  "tempo_bpm": 120,
+  "tempo_bpm": null,
   "meter": "4/4",
   "rhythm_pattern": "16th-note bass cadence with eighth-note doubling in the lead guitar.",
   "instruments": [
@@ -696,7 +687,7 @@
    "Afrika Mokili Mobimba — African Fiesta",
    "Éluzam — Zaïko Langa Langa"
   ],
-  "prompt": "Original instrumental composition in the musical world of soukous (Democratic Republic of the Congo). Meter 4/4. Tempo about 120 bpm. Rhythm pattern: 16th-note bass cadence with eighth-note doubling in the lead guitar.. Instruments: Electric lead guitar, Electric rhythm guitar, Electric bass guitar, Congas, Snare drum, Hi-hat, Brass/woodwinds. Vocal style: Harmonized call-and-response, often in Lingala, with rhythmic shouting from animators (atalaku).. Form: Two-part structure: a slower vocal rumba section followed by a long, fast instrumental sebene.. Mood: energetic, festive, hypnotic, vital, celebratory. It should sound like this: A high-pitched, clean electric guitar sound characterized by rapid arpeggios and 'circular runs' over a driving, syncopated bassline and steady percussion. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "prompt": "Original instrumental composition in the musical world of soukous (Democratic Republic of the Congo). Meter 4/4. Rhythm pattern: 16th-note bass cadence with eighth-note doubling in the lead guitar.. Instruments: Electric lead guitar, Electric rhythm guitar, Electric bass guitar, Congas, Snare drum, Hi-hat, Brass/woodwinds. Vocal style: Harmonized call-and-response, often in Lingala, with rhythmic shouting from animators (atalaku).. Form: Two-part structure: a slower vocal rumba section followed by a long, fast instrumental sebene.. Mood: energetic, festive, hypnotic, vital, celebratory. It should sound like this: A high-pitched, clean electric guitar sound characterized by rapid arpeggios and 'circular runs' over a driving, syncopated bassline and steady percussion. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
   "tracks": [
    {
     "id": "theme",
@@ -712,13 +703,13 @@
     "id": "lesson_slow",
     "use": "chapters: step practice",
     "length_s": 240,
-    "tempo_bpm": 84
+    "tempo_bpm": null
    },
    {
     "id": "lesson_full",
     "use": "chapters: dance it to the music",
     "length_s": 240,
-    "tempo_bpm": 120
+    "tempo_bpm": null
    }
   ],
   "rules": [
@@ -879,6 +870,7 @@
   ]
  },
  "gaps": [
+  "tempo (bpm)",
   "a verified recording to listen to"
  ],
  "sources": [
@@ -893,6 +885,6 @@
  "claims_verified": 7,
  "claims": 7,
  "polished": false,
- "input_fingerprint": "22a64f5db8440ac1872307f3fed91a5508e7b0e84cfa9c8c977a3265fd148e7d",
+ "input_fingerprint": "bb8a3c04236d2bc717d2fc1ef2a675a3d4f2458216603490164cc54168f532c1",
  "hero_checked": "pass"
 }

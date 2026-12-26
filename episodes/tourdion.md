@@ -2,7 +2,7 @@
 
 *Status: draft · built 2026-12-26 · judge 9.65 · 5/6 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): a verified recording to listen to; licensed images (3 needed); licensed reference footage
+**Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; licensed images (3 needed); licensed reference footage
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)
@@ -47,12 +47,13 @@ MUSIC: diegetic (the video's own sound), underscore under narration
 NARRATION: Music is in triple meter (6/8 or 3/4), often featuring a recurring rhythm of a half note followed by a quarter note.
 NARRATION: Historical ensembles used flutes and tambourines.
 NARRATION: Listen for the Flute, Tambourine, Lute, Harpsichord.
-NARRATION: The pulse is 3/4 or 6/8 at about 120 beats a minute.
+NARRATION: The pulse is 3/4 or 6/8.
 NARRATION: A driving triple-meter pulse characterized by a 'jumping' rhythm in the accompaniment. The melody is often smooth with small intervals, supported by a rhythmic bass line that mimics a tambourine's strike.
 ON SCREEN: Instrument names on screen as each is mentioned
 ON SCREEN: Listen later: La Magdalena — Pierre Attaingnant; Tourdion (Quand je bois du vin clairet) — Die Streuner
 ON SCREEN: Waveform or rhythm-pattern graphic: Half note followed by a quarter note (2+1 pulse)
 MUSIC: the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original
+NEEDS: tempo
 
 ### 6. The costume and the setting (60 s) · `costume`
 NARRATION: Performed in Renaissance court settings or festive gatherings.
@@ -93,11 +94,11 @@ NARRATION: Sources: 6 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the starting postures · 13 min
+## Chapter 1 · First steps — the first steps of Tourdion · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the starting postures.
-NARRATION: Level: The Stance. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Tourdion.
+NARRATION: Level: beginner. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -112,14 +113,14 @@ NARRATION: Count: 1-2-3, 2-2-3 (three counts a bar). The meter is 3/4 or 6/8.
 NARRATION: Rhythm pattern: Half note followed by a quarter note (2+1 pulse).
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 84 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Start in posture gauche (left foot slightly forward, weight even)
 NARRATION: Step 2: Pied en l'air droit: Small kick of right foot with a tiny hop on the left (Beat 1)
 NARRATION: Footwork from the sources: Cinq pas: four small kicks (pieds en l'air) with hops, followed by a jump (saut moyen) and landing (cadence).
-NARRATION: Drill: Practice Posture Droit (right foot forward)
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -128,7 +129,6 @@ COUNTS: 1-2-3, 2-2-3 (three counts a bar) · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Pied en l'air gauche: Small kick of left foot with a tiny hop on the right (Beat 2)
 NARRATION: Step 4: Pied en l'air droit: Repeat kick/hop (Beat 3)
-NARRATION: Drill: Practice Posture Gauche (left foot forward)
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-2-3, 2-2-3 (three counts a bar) · repetitions: 3
@@ -137,7 +137,6 @@ COUNTS: 1-2-3, 2-2-3 (three counts a bar) · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Shift weight evenly between both feet
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -145,30 +144,28 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid high leaps or violent gestures; keep the feet 'pegados al suelo' (close to the floor).
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the 'pied en l'air' as small toe-taps forward while seated, alternating feet to the rhythm. · For children: A 'follow the leader' game where children must keep their feet 'glued' to the floor while kicking.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the 'pied en l'air' as small toe-taps forward while seated, alternating feet to the rhythm. · For children: A 'follow the leader' game where children must keep their feet 'glued' to the floor while kicking. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3, 2-2-3 (three counts a bar).
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 120 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the starting postures.
+NARRATION: You can now: the first steps of Tourdion.
 NARRATION: The tourdion was a social dance used for entertainment and courtship.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Execute the pied en l'air with a petit saut · 13 min
+## Chapter 2 · Building the dance — the building the dance of Tourdion · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Execute the pied en l'air with a petit saut.
-NARRATION: Level: The Kicks. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Tourdion.
+NARRATION: Level: intermediate. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -183,13 +180,13 @@ NARRATION: Count: 1-2-3, 2-2-3 (three counts a bar). The meter is 3/4 or 6/8.
 NARRATION: Rhythm pattern: Half note followed by a quarter note (2+1 pulse).
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 84 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Pied en l'air gauche: Repeat kick/hop (Beat 4)
 NARRATION: Step 2: Saut moyen: A small jump into the air (Beat 5)
-NARRATION: Drill: Small kick with the right foot while hopping on the left
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -199,7 +196,6 @@ COUNTS: 1-2-3, 2-2-3 (three counts a bar) · repetitions: 3
 NARRATION: Step 3: Cadence: Land in posture droit to finish the sequence (Beat 6)
 NARRATION: Cinq pas: Five steps executed over six beats, the core unit of the dance.
 NARRATION: Pied en l'air: A small kick into the air accompanied by a hop on the opposite foot.
-NARRATION: Drill: Small kick with the left foot while hopping on the right
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -209,7 +205,6 @@ COUNTS: 1-2-3, 2-2-3 (three counts a bar) · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Keep kicks low and rhythmic to a 120 BPM count
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -217,30 +212,28 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid high leaps or violent gestures; keep the feet 'pegados al suelo' (close to the floor).
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the 'pied en l'air' as small toe-taps forward while seated, alternating feet to the rhythm. · For children: A 'follow the leader' game where children must keep their feet 'glued' to the floor while kicking.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the 'pied en l'air' as small toe-taps forward while seated, alternating feet to the rhythm. · For children: A 'follow the leader' game where children must keep their feet 'glued' to the floor while kicking. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3, 2-2-3 (three counts a bar).
 NARRATION: Full tempo, the whole sequence, twice. Formation: Couple dance; moves through the hall, often following a basse danse path.
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 120 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Execute the pied en l'air with a petit saut.
+NARRATION: You can now: the building the dance of Tourdion.
 NARRATION: Thoinot Arbeau provided the primary technical description in 'Orchésographie'.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Complete the five-step sequence · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Tourdion · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Complete the five-step sequence.
-NARRATION: Level: The Cadence. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Tourdion.
+NARRATION: Level: advanced. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -255,13 +248,13 @@ NARRATION: Count: 1-2-3, 2-2-3 (three counts a bar). The meter is 3/4 or 6/8.
 NARRATION: Rhythm pattern: Half note followed by a quarter note (2+1 pulse).
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 84 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Saut moyen: A small jump into the air (Beat 5)
 NARRATION: Step 2: Cadence: Land in posture droit to finish the sequence (Beat 6)
-NARRATION: Drill: Four alternating kicks followed by a small jump (saut moyen)
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -269,7 +262,6 @@ COUNTS: 1-2-3, 2-2-3 (three counts a bar) · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Saut moyen: A moderate jump used to transition into the final posture of a sequence.
-NARRATION: Drill: Land in the opposite posture from the start
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -279,7 +271,6 @@ COUNTS: 1-2-3, 2-2-3 (three counts a bar) · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Repeat the full 6-beat cycle mirrored
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -287,19 +278,17 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid high leaps or violent gestures; keep the feet 'pegados al suelo' (close to the floor).
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the 'pied en l'air' as small toe-taps forward while seated, alternating feet to the rhythm. · For children: A 'follow the leader' game where children must keep their feet 'glued' to the floor while kicking.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the 'pied en l'air' as small toe-taps forward while seated, alternating feet to the rhythm. · For children: A 'follow the leader' game where children must keep their feet 'glued' to the floor while kicking. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3, 2-2-3 (three counts a bar).
 NARRATION: Full tempo, the whole sequence, twice. Formation: Couple dance; moves through the hall, often following a basse danse path.
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 120 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Complete the five-step sequence.
+NARRATION: You can now: the dancing it fully of Tourdion.
 NARRATION: It is a sibling to the galliard, sharing the same musical structure but differing in elevation.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts
@@ -308,9 +297,9 @@ MUSIC: theme (10 s)
 
 ## Music brief (original, copyright-free)
 
-Original instrumental composition in the musical world of Tourdion (France). Meter 3/4 or 6/8. Tempo about 120 bpm. Rhythm pattern: Half note followed by a quarter note (2+1 pulse). Instruments: Flute, Tambourine, Lute, Harpsichord. Vocal style: Four-voice chanson (in later arrangements), often syllabic and rhythmic. Form: Two or three repeated phrases of four motifs. Mood: lively, brisk, festive, rhythmic. It should sound like this: A driving triple-meter pulse characterized by a 'jumping' rhythm in the accompaniment. The melody is often smooth with small intervals, supported by a rhythmic bass line that mimics a tambourine's strike. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
+Original instrumental composition in the musical world of Tourdion (France). Meter 3/4 or 6/8. Rhythm pattern: Half note followed by a quarter note (2+1 pulse). Instruments: Flute, Tambourine, Lute, Harpsichord. Vocal style: Four-voice chanson (in later arrangements), often syllabic and rhythmic. Form: Two or three repeated phrases of four motifs. Mood: lively, brisk, festive, rhythmic. It should sound like this: A driving triple-meter pulse characterized by a 'jumping' rhythm in the accompaniment. The melody is often smooth with small intervals, supported by a rhythmic bass line that mimics a tambourine's strike. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
 
-Tracks: theme (cold open and closing, 30 s); underscore (narration bed, low dynamics, 180 s); lesson_slow (chapters: step practice, 240 s, 84 bpm); lesson_full (chapters: dance it to the music, 240 s, 120 bpm)
+Tracks: theme (cold open and closing, 30 s); underscore (narration bed, low dynamics, 180 s); lesson_slow (chapters: step practice, 240 s); lesson_full (chapters: dance it to the music, 240 s)
 
 Listen before composing (never copy): La Magdalena — Pierre Attaingnant; Tourdion (Quand je bois du vin clairet) — Die Streuner
 

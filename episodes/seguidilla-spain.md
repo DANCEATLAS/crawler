@@ -2,7 +2,7 @@
 
 *Status: draft · built 2026-12-26 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): a verified recording to listen to; licensed images (3 needed)
+**Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; licensed images (3 needed)
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)
@@ -46,12 +46,13 @@ MUSIC: diegetic (the video's own sound), underscore under narration
 NARRATION: The musical structure is set in a moderately fast 3/4 triple meter, typically in a major key, often starting on an offbeat.
 NARRATION: Performance begins with a brief instrumental introduction, followed by a vocal false start called a 'salida'.
 NARRATION: Listen for the Guitar, Castanets, Percussion.
-NARRATION: The pulse is 3/4 at about 60 beats a minute.
+NARRATION: The pulse is 3/4.
 NARRATION: Bright acoustic guitar strumming and fast castanet rhythms supporting short vocal stanzas in a major key and quick 3/4 time.
 ON SCREEN: Instrument names on screen as each is mentioned
 ON SCREEN: Listen later: Seguidilla murciana (from Siete canciones populares españolas) — Manuel de Falla; Seguidilla — Isaac Albéniz
 ON SCREEN: Waveform or rhythm-pattern graphic: Quick triple meter starting frequently on an offbeat with vocal copla and instrumental interludes.
 MUSIC: the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original
+NEEDS: tempo
 
 ### 6. The costume and the setting (60 s) · `costume`
 NARRATION: Originally a folk and square dance performed outdoors across Castile, Andalusia, and Murcia, it later expanded onto stage settings, tonadillas, and classical ballet works such as Marius Petipa's 'Don Quixote'.
@@ -91,11 +92,11 @@ NARRATION: Sources: 7 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master basic triple time stepping · 13 min
+## Chapter 1 · First steps — the first steps of Seguidilla · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master basic triple time stepping.
-NARRATION: Level: Beginner. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Seguidilla.
+NARRATION: Level: beginner. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -111,14 +112,14 @@ NARRATION: Count: 1-2-3, 2-2-3 (three counts a bar). The meter is 3/4.
 NARRATION: Rhythm pattern: Quick triple meter starting frequently on an offbeat with vocal copla and instrumental interludes..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 42 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Light springing step in 3/4 meter matching guitar accents
 NARRATION: Step 2: Restrained upper body alignment with subtle torso positioning
 NARRATION: Footwork from the sources: Animated footwork with light steps in triple time matching guitar and percussive rhythms.
-NARRATION: Drill: Count 1-2-3 triple stepping in place
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -127,7 +128,6 @@ COUNTS: 1-2-3, 2-2-3 (three counts a bar) · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Rhythmic castanet striking on primary beats
 NARRATION: Step 4: Bien parado sudden complete movement freeze at stanza conclusion
-NARRATION: Drill: Add hand clicks or castanet pulse on beat one
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-2-3, 2-2-3 (three counts a bar) · repetitions: 3
@@ -143,30 +143,28 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid excessive upper body wildness or breaking posture during the bien parado freeze.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Seated rhythmic tapping of triple meter feet while playing castanets or clapping on primary beats. · For children: 'Statue Seguidilla': Children dance in triple steps and must freeze instantly like a statue when the instructor calls 'Bien parado!' while music continues.
 MUSIC: silence
-OPTIONS: Seated or supported option: Seated rhythmic tapping of triple meter feet while playing castanets or clapping on primary beats. · For children: 'Statue Seguidilla': Children dance in triple steps and must freeze instantly like a statue when the instructor calls 'Bien parado!' while music continues. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3, 2-2-3 (three counts a bar).
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 60 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master basic triple time stepping.
+NARRATION: You can now: the first steps of Seguidilla.
 NARRATION: Serving historically as a popular courtship dance, the seguidilla provided a rhythmic vehicle for social interaction, romance, and humor.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Execute the Bien Parado freeze · 13 min
+## Chapter 2 · Building the dance — the building the dance of Seguidilla · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Execute the Bien Parado freeze.
-NARRATION: Level: Intermediate. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Seguidilla.
+NARRATION: Level: intermediate. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -182,13 +180,13 @@ NARRATION: Count: 1-2-3, 2-2-3 (three counts a bar). The meter is 3/4.
 NARRATION: Rhythm pattern: Quick triple meter starting frequently on an offbeat with vocal copla and instrumental interludes..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 42 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Light springing step in 3/4 meter matching guitar accents
 NARRATION: Step 2: Restrained upper body alignment with subtle torso positioning
-NARRATION: Drill: Dance 4 bars of triple steps and hold on bar 4 beat 3
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -198,7 +196,6 @@ COUNTS: 1-2-3, 2-2-3 (three counts a bar) · repetitions: 3
 NARRATION: Step 3: Rhythmic castanet striking on primary beats
 NARRATION: Step 4: Bien parado sudden complete movement freeze at stanza conclusion
 NARRATION: Bien parado: A sudden complete freeze of movement at the end of a music section or vocal stanza while instruments continue playing.
-NARRATION: Drill: Maintain upright posture without wobbling during instrumental play-through
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -215,19 +212,17 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid excessive upper body wildness or breaking posture during the bien parado freeze.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Seated rhythmic tapping of triple meter feet while playing castanets or clapping on primary beats. · For children: 'Statue Seguidilla': Children dance in triple steps and must freeze instantly like a statue when the instructor calls 'Bien parado!' while music continues.
 MUSIC: silence
-OPTIONS: Seated or supported option: Seated rhythmic tapping of triple meter feet while playing castanets or clapping on primary beats. · For children: 'Statue Seguidilla': Children dance in triple steps and must freeze instantly like a statue when the instructor calls 'Bien parado!' while music continues. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3, 2-2-3 (three counts a bar).
 NARRATION: Full tempo, the whole sequence, twice. Formation: Danced in pairs or four-couple place-changing formations (Platztausch-Reigen).
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 60 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Execute the Bien Parado freeze.
+NARRATION: You can now: the building the dance of Seguidilla.
 NARRATION: Poet Juan Álvarez Gato recorded the earliest Spanish written text.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
@@ -254,8 +249,9 @@ NARRATION: Count: 1-2-3, 2-2-3 (three counts a bar). The meter is 3/4.
 NARRATION: Rhythm pattern: Quick triple meter starting frequently on an offbeat with vocal copla and instrumental interludes..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 42 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Rhythmic castanet striking on primary beats
@@ -283,15 +279,13 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid excessive upper body wildness or breaking posture during the bien parado freeze.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Seated rhythmic tapping of triple meter feet while playing castanets or clapping on primary beats. · For children: 'Statue Seguidilla': Children dance in triple steps and must freeze instantly like a statue when the instructor calls 'Bien parado!' while music continues.
 MUSIC: silence
-OPTIONS: Seated or supported option: Seated rhythmic tapping of triple meter feet while playing castanets or clapping on primary beats. · For children: 'Statue Seguidilla': Children dance in triple steps and must freeze instantly like a statue when the instructor calls 'Bien parado!' while music continues. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3, 2-2-3 (three counts a bar).
 NARRATION: Full tempo, the whole sequence, twice. Formation: Danced in pairs or four-couple place-changing formations (Platztausch-Reigen).
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 60 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
@@ -304,9 +298,9 @@ MUSIC: theme (10 s)
 
 ## Music brief (original, copyright-free)
 
-Original instrumental composition in the musical world of Seguidilla (Spain). Meter 3/4. Tempo about 60 bpm. Rhythm pattern: Quick triple meter starting frequently on an offbeat with vocal copla and instrumental interludes.. Instruments: Guitar, Castanets, Percussion. Vocal style: Short vocal stanzas (coplas) introduced by a false-start entrance (salida).. Form: Instrumental introduction, vocal salida, alternating coplas and instrumental interludios.. Mood: Lively, Animated, Spirited, Courtly. It should sound like this: Bright acoustic guitar strumming and fast castanet rhythms supporting short vocal stanzas in a major key and quick 3/4 time. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
+Original instrumental composition in the musical world of Seguidilla (Spain). Meter 3/4. Rhythm pattern: Quick triple meter starting frequently on an offbeat with vocal copla and instrumental interludes.. Instruments: Guitar, Castanets, Percussion. Vocal style: Short vocal stanzas (coplas) introduced by a false-start entrance (salida).. Form: Instrumental introduction, vocal salida, alternating coplas and instrumental interludios.. Mood: Lively, Animated, Spirited, Courtly. It should sound like this: Bright acoustic guitar strumming and fast castanet rhythms supporting short vocal stanzas in a major key and quick 3/4 time. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
 
-Tracks: theme (cold open and closing, 30 s); underscore (narration bed, low dynamics, 180 s); lesson_slow (chapters: step practice, 240 s, 42 bpm); lesson_full (chapters: dance it to the music, 240 s, 60 bpm)
+Tracks: theme (cold open and closing, 30 s); underscore (narration bed, low dynamics, 180 s); lesson_slow (chapters: step practice, 240 s); lesson_full (chapters: dance it to the music, 240 s)
 
 Listen before composing (never copy): Seguidilla murciana (from Siete canciones populares españolas) — Manuel de Falla; Seguidilla — Isaac Albéniz
 

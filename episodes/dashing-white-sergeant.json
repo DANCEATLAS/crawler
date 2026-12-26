@@ -2,7 +2,7 @@
  "slug": "dashing-white-sergeant",
  "name": "Dashing White Sergeant",
  "pack_version": "e2",
- "built_at": "2026-12-26T03:48:17Z",
+ "built_at": "2026-12-26T07:57:19Z",
  "researched_at": "2026-11-17T20:03:42Z",
  "qc_score": 8.9,
  "status": "draft",
@@ -122,7 +122,7 @@
      "The dance is performed to a reel in 4/4 time.",
      "Key musical versions include the original 1826 Bishop composition and a later arrangement by Sir Hugh S. Roberton for the Glasgow Orpheus Choir.",
      "Listen for the Fiddle, Accordion, Piano, Drums.",
-     "The pulse is 4/4 at about 110 beats a minute.",
+     "The pulse is 4/4.",
      "A bright, driving 4/4 reel with a military march undertone. The melody is characterized by ascending leaps and a steady, percussive pulse suitable for marching or dancing."
     ],
     "on_screen": [
@@ -130,7 +130,10 @@
      "Listen later: The Dashing White Sergeant — Glasgow Orpheus Choir",
      "Waveform or rhythm-pattern graphic: Continuous eighth notes typical of a Scottish reel"
     ],
-    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original"
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "tempo"
+    ]
    },
    {
     "code": "costume",
@@ -213,16 +216,16 @@
   {
    "chapter": 1,
    "title": "First steps",
-   "goal": "Master the 8-count rotation",
-   "level": "The Circle",
+   "goal": "the first steps of Dashing White Sergeant",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 1 — First steps. Today: Master the 8-count rotation.",
-      "Level: The Circle. Difficulty of the dance overall: beginner."
+      "Chapter 1 — First steps. Today: the first steps of Dashing White Sergeant.",
+      "Level: beginner. Difficulty of the dance overall: beginner."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -254,9 +257,12 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 77 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
@@ -265,8 +271,7 @@
      "narration": [
       "Step 1: Circle left for 8 counts",
       "Step 2: Circle right for 8 counts",
-      "Footwork from the sources: Traveling steps for the circle; 'setting' steps (step-close-step) for the middle section; three stamps on the advance.",
-      "Drill: Circle left 8 counts"
+      "Footwork from the sources: Traveling steps for the circle; 'setting' steps (step-close-step) for the middle section; three stamps on the advance."
      ],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); three repetitions",
@@ -282,8 +287,7 @@
      "duration_s": 150,
      "narration": [
       "Step 3: Leader sets to and turns right-hand partner",
-      "Step 4: Leader sets to and turns left-hand partner",
-      "Drill: Circle right 8 counts"
+      "Step 4: Leader sets to and turns left-hand partner"
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo"
@@ -299,8 +303,7 @@
      "narration": [
       "Step A, then Step B, without stopping. Slow first.",
       "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: Maintain hand tension in the circle"
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
      ],
      "on_screen": [
       "Split screen: front view / back view",
@@ -316,14 +319,10 @@
       "Avoid rushing the stamps; they must fit into the two-count musical window."
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Perform the arm movements and claps while seated; march feet in place instead of traveling. · For children: Focus on the 'arch' as a bridge game; emphasize the loud stamps and claps."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Perform the arm movements and claps while seated; march feet in place instead of traveling.",
-      "For children: Focus on the 'arch' as a bridge game; emphasize the loud stamps and claps."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -336,7 +335,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 110 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -345,7 +344,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Master the 8-count rotation.",
+      "You can now: the first steps of Dashing White Sergeant.",
       "As a progressive social dance, it is designed to facilitate meeting multiple partners.",
       "Next: Chapter 2."
      ],
@@ -360,16 +359,16 @@
   {
    "chapter": 2,
    "title": "Building the dance",
-   "goal": "Coordinate the leader's turns",
-   "level": "The Trio",
+   "goal": "the building the dance of Dashing White Sergeant",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 2 — Building the dance. Today: Coordinate the leader's turns.",
-      "Level: The Trio. Difficulty of the dance overall: beginner."
+      "Chapter 2 — Building the dance. Today: the building the dance of Dashing White Sergeant.",
+      "Level: intermediate. Difficulty of the dance overall: beginner."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -401,9 +400,12 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 77 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
@@ -411,8 +413,7 @@
      "duration_s": 150,
      "narration": [
       "Step 1: Advance 2 steps and stamp 3 times",
-      "Step 2: Retreat 2 steps and clap 3 times",
-      "Drill: Setting step in place"
+      "Step 2: Retreat 2 steps and clap 3 times"
      ],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); three repetitions",
@@ -429,8 +430,7 @@
      "narration": [
       "Step 3: Advance and pass through arches to next set",
       "The Arch: One set of three raises joined hands for the opposing set to dance under.",
-      "The Stamp and Clap: Three quick stamps followed by three quick claps during the advance and retreat.",
-      "Drill: Right-hand turn with partner"
+      "The Stamp and Clap: Three quick stamps followed by three quick claps during the advance and retreat."
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo",
@@ -447,8 +447,7 @@
      "narration": [
       "Step A, then Step B, without stopping. Slow first.",
       "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: Left-hand turn with partner"
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
      ],
      "on_screen": [
       "Split screen: front view / back view",
@@ -464,14 +463,10 @@
       "Avoid rushing the stamps; they must fit into the two-count musical window."
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Perform the arm movements and claps while seated; march feet in place instead of traveling. · For children: Focus on the 'arch' as a bridge game; emphasize the loud stamps and claps."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Perform the arm movements and claps while seated; march feet in place instead of traveling.",
-      "For children: Focus on the 'arch' as a bridge game; emphasize the loud stamps and claps."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -484,7 +479,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 110 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -493,7 +488,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Coordinate the leader's turns.",
+      "You can now: the building the dance of Dashing White Sergeant.",
       "Sir Henry Rowley Bishop (composer), General John Burgoyne (lyricist), and Sir Hugh S. Roberton (choral arranger).",
       "Next: Chapter 3."
      ],
@@ -508,16 +503,16 @@
   {
    "chapter": 3,
    "title": "Dancing it fully",
-   "goal": "Execute the stamps and arches",
-   "level": "The Progression",
+   "goal": "the dancing it fully of Dashing White Sergeant",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 3 — Dancing it fully. Today: Execute the stamps and arches.",
-      "Level: The Progression. Difficulty of the dance overall: beginner."
+      "Chapter 3 — Dancing it fully. Today: the dancing it fully of Dashing White Sergeant.",
+      "Level: advanced. Difficulty of the dance overall: beginner."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -549,9 +544,12 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 77 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
@@ -559,8 +557,7 @@
      "duration_s": 150,
      "narration": [
       "Step 1: Retreat 2 steps and clap 3 times",
-      "Step 2: Advance and pass through arches to next set",
-      "Drill: Advance 2 steps, 3 stamps"
+      "Step 2: Advance and pass through arches to next set"
      ],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); three repetitions",
@@ -576,8 +573,7 @@
      "duration_s": 150,
      "narration": [
       "The Arch: One set of three raises joined hands for the opposing set to dance under.",
-      "The Stamp and Clap: Three quick stamps followed by three quick claps during the advance and retreat.",
-      "Drill: Retreat 2 steps, 3 claps"
+      "The Stamp and Clap: Three quick stamps followed by three quick claps during the advance and retreat."
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo",
@@ -594,8 +590,7 @@
      "narration": [
       "Step A, then Step B, without stopping. Slow first.",
       "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: Passing through the arch without breaking rhythm"
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
      ],
      "on_screen": [
       "Split screen: front view / back view",
@@ -611,14 +606,10 @@
       "Avoid rushing the stamps; they must fit into the two-count musical window."
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Perform the arm movements and claps while seated; march feet in place instead of traveling. · For children: Focus on the 'arch' as a bridge game; emphasize the loud stamps and claps."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Perform the arm movements and claps while seated; march feet in place instead of traveling.",
-      "For children: Focus on the 'arch' as a bridge game; emphasize the loud stamps and claps."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -631,7 +622,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 110 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -640,7 +631,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Execute the stamps and arches.",
+      "You can now: the dancing it fully of Dashing White Sergeant.",
       "Derived from Swedish circle dancing; influenced by 19th-century British military music; shares rhythmic similarities with 'I Wish I Was in Dixie'.",
       "You know the dance. Go and dance it with people."
      ],
@@ -657,7 +648,7 @@
   "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
   "rights_status": "not_assessed",
   "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
-  "tempo_bpm": 110,
+  "tempo_bpm": null,
   "meter": "4/4",
   "rhythm_pattern": "Continuous eighth notes typical of a Scottish reel",
   "instruments": [
@@ -678,7 +669,7 @@
   "listen_before_composing": [
    "The Dashing White Sergeant — Glasgow Orpheus Choir"
   ],
-  "prompt": "Original instrumental composition in the musical world of Dashing White Sergeant (Scotland). Meter 4/4. Tempo about 110 bpm. Rhythm pattern: Continuous eighth notes typical of a Scottish reel. Instruments: Fiddle, Accordion, Piano, Drums. Vocal style: Choral (Glasgow Orpheus Choir style) or none. Form: Binary (AABB) or Verse-Chorus. Mood: energetic, military, jovial, rhythmic. It should sound like this: A bright, driving 4/4 reel with a military march undertone. The melody is characterized by ascending leaps and a steady, percussive pulse suitable for marching or dancing. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "prompt": "Original instrumental composition in the musical world of Dashing White Sergeant (Scotland). Meter 4/4. Rhythm pattern: Continuous eighth notes typical of a Scottish reel. Instruments: Fiddle, Accordion, Piano, Drums. Vocal style: Choral (Glasgow Orpheus Choir style) or none. Form: Binary (AABB) or Verse-Chorus. Mood: energetic, military, jovial, rhythmic. It should sound like this: A bright, driving 4/4 reel with a military march undertone. The melody is characterized by ascending leaps and a steady, percussive pulse suitable for marching or dancing. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
   "tracks": [
    {
     "id": "theme",
@@ -694,13 +685,13 @@
     "id": "lesson_slow",
     "use": "chapters: step practice",
     "length_s": 240,
-    "tempo_bpm": 77
+    "tempo_bpm": null
    },
    {
     "id": "lesson_full",
     "use": "chapters: dance it to the music",
     "length_s": 240,
-    "tempo_bpm": 110
+    "tempo_bpm": null
    }
   ],
   "rules": [
@@ -786,6 +777,7 @@
   ]
  },
  "gaps": [
+  "tempo (bpm)",
   "a verified recording to listen to",
   "licensed images (3 needed)",
   "licensed reference footage"
@@ -797,6 +789,6 @@
  "claims_verified": 6,
  "claims": 7,
  "polished": false,
- "input_fingerprint": "3cd21cc9b3321eca56836ced3136642fc32f9047c83ce71e125dd97e74a45bd7",
+ "input_fingerprint": "9a498aa737608ba88699f200cad73356b33735d0e172e8877b19a4b82dca6c6b",
  "hero_checked": "pass"
 }

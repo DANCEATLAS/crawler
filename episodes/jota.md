@@ -89,10 +89,10 @@ NARRATION: Sources: 8 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master basic 3/4 bouncing step and posture · 13 min
+## Chapter 1 · First steps — the first steps of Jota · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master basic 3/4 bouncing step and posture.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Jota.
 NARRATION: Level: beginner. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
@@ -115,7 +115,6 @@ NEEDS: tempo
 NARRATION: Step 1: bouncing waltz-like step
 NARRATION: Step 2: heel-toe weight shifts
 NARRATION: Footwork from the sources: Lively, bouncing steps akin to a waltz with extensive regional variation and heel-toe articulation
-NARRATION: Drill: Weight shifts on 3/4 count
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 7
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -123,7 +122,6 @@ COUNTS: 1-2-3 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: castanet clicking patterns
-NARRATION: Drill: Overhead arm placement
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-2-3 · repetitions: 3
@@ -132,16 +130,13 @@ COUNTS: 1-2-3 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Basic forward and backward step travel
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 ON SCREEN: Correction withheld until evidence is available
-ON SCREEN: Options card: Seated or supported option: Seated upper-body sway and arm positioning with seated castanet clicking · For children: Rhythmic castanet clicking game in a circle
 MUSIC: silence
-OPTIONS: Seated or supported option: Seated upper-body sway and arm positioning with seated castanet clicking · For children: Rhythmic castanet clicking game in a circle (options are derived teaching suggestions, not facts from the sources)
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
@@ -152,7 +147,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master basic 3/4 bouncing step and posture.
+NARRATION: You can now: the first steps of Jota.
 NARRATION: Performed at weddings, baptisms, civic festivals, and historically even at funerals in Valencia.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
@@ -208,9 +203,7 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 ON SCREEN: Correction withheld until evidence is available
-ON SCREEN: Options card: Seated or supported option: Seated upper-body sway and arm positioning with seated castanet clicking · For children: Rhythmic castanet clicking game in a circle
 MUSIC: silence
-OPTIONS: Seated or supported option: Seated upper-body sway and arm positioning with seated castanet clicking · For children: Rhythmic castanet clicking game in a circle (options are derived teaching suggestions, not facts from the sources)
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
@@ -276,9 +269,7 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 ON SCREEN: Correction withheld until evidence is available
-ON SCREEN: Options card: Seated or supported option: Seated upper-body sway and arm positioning with seated castanet clicking · For children: Rhythmic castanet clicking game in a circle
 MUSIC: silence
-OPTIONS: Seated or supported option: Seated upper-body sway and arm positioning with seated castanet clicking · For children: Rhythmic castanet clicking game in a circle (options are derived teaching suggestions, not facts from the sources)
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`

@@ -154,7 +154,7 @@
    "level_notes": "Requires strong quad control for kneeling drops (Anjeon-sawi), upper body coordination for sleeve extensions, and precise wrist dexterity for short-sword twirling."
   },
   "music_profile": {
-   "tempo_bpm": "60-140",
+   "tempo_bpm": "not described in sources",
    "meter": "Varied changdan meters",
    "rhythm_pattern": "Changdan cycles defined by dual-pitched Janggu strokes and accentuating Buk strikes.",
    "instruments": [
@@ -238,42 +238,14 @@
     "Transition from facing row formations (Ipchum-sawi) into circular rotations (Yeonpungdae).",
     "Full group performance of Jinju Geommu in traditional military hanbok attire."
    ],
-   "lesson_ladder": [
-    {
-     "level": "Beginner",
-     "goal": "Master facing line alignment and sleeve movements.",
-     "drills": [
-      "Practice standing posture with extended arms while wearing sleeve extensions.",
-      "Execute basic forward gliding steps in beoseon socks.",
-      "Learn Ipchum-sawi facing line spatial positioning."
-     ]
-    },
-    {
-     "level": "Intermediate",
-     "goal": "Integrate kneeling transitions and replica sword handling.",
-     "drills": [
-      "Practice Anjeon-sawi knee drops with vertical torso alignment.",
-      "Practice smooth floor pickups of twin short swords.",
-      "Twirl short swords to generate consistent metallic ring sounds."
-     ]
-    },
-    {
-     "level": "Advanced",
-     "goal": "Perform full group circular rotations (Yeonpungdae) at accelerated tempo.",
-     "drills": [
-      "Practice synchronized circular rotation in group formation.",
-      "Combine swift foot pivots with continuous blade twirling.",
-      "Execute full performance piece following Changdan acceleration."
-     ]
-    }
-   ],
+   "lesson_ladder": [],
    "visual_motifs": [
     "Red-tasselled military caps and bead chin straps.",
     "Ringing nickel-brass sword rings in close-up motion.",
     "Cascading rainbow-striped sleeve silk (saektonghansam).",
     "Juxtaposition of blue and red hanbok skirts against wooden courtyard floors."
    ],
-   "instructor_persona": "An authoritative master dancer from a Korean intangible cultural heritage preservation center, blending historical precision with graceful demonstration.",
+   "instructor_persona": "",
    "music_cue": "Opens with solo piri melody over janggu changdan beats, accelerating into full Samhyeon-nyukgak ensemble accompaniment."
   },
   "connections": [
@@ -290,23 +262,7 @@
   ],
   "tradition_status": "living",
   "adaptations": {
-   "seniors": {
-    "seated_version": "Perform Ipchum-sawi upper-body arm swoops and wrist blade twirling while seated firmly in a chair.",
-    "standing_version": "Perform facing line arm movements and sword flourishes while maintaining a steady standing base without deep knee drops.",
-    "tempo_and_range": "Maintain a moderate, steady tempo; limit arm extensions to shoulder height.",
-    "counts": "4-count slow arm lifts, 4-count blade flourishes.",
-    "avoid": [
-     "Deep kneeling drops (Anjeon-sawi) and rapid circular spinning movements."
-    ]
-   },
-   "children": {
-    "game_version": "Sleeve and Ring Tag: Children practice waving sleeve extensions and sounding toy sword rings in coordinated row patterns.",
-    "duration_minutes": "15",
-    "counts": "4-count sleeve wave, 4-count step-turn.",
-    "avoid": [
-     "Sharp metallic props and long static kneeling postures."
-    ]
-   },
+   "withheld": "not written: nothing in the sources teaches it",
    "derived": true
   },
   "confidence": 0.95,
@@ -404,5 +360,10 @@
  "unesco_ref": null,
  "unesco_related": null,
  "coords": null,
- "llm_calls": 9
+ "llm_calls": 9,
+ "tempo_check": {
+  "on": "2026-12-26",
+  "stands_in_the_sources": false,
+  "was": "60-140"
+ }
 }

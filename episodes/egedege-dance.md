@@ -91,11 +91,11 @@ NARRATION: Sources: 2 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the Ogene Pulse · 13 min
+## Chapter 1 · First steps — the first steps of Egedege Dance · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the Ogene Pulse.
-NARRATION: Level: 1. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Egedege Dance.
+NARRATION: Level: beginner. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -119,7 +119,6 @@ NEEDS: tempo, meter
 NARRATION: Step 1: Wait for the flute cue to begin the entrance procession
 NARRATION: Step 2: Processional walk following the queen under the umbrella
 NARRATION: Footwork from the sources: Rhythmic stepping that activates calf and ankle jingles
-NARRATION: Drill: Step in time with the basic metal gong rhythm
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -127,7 +126,6 @@ MUSIC: lesson_slow
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Rhythmic stepping synchronized with the ogene gong beat
 NARRATION: Step 4: Vocal response to the lead singer's call
-NARRATION: Drill: Practice the processional walk with an upright posture
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 
@@ -142,9 +140,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid stepping out of sync with the ogene beat; ensure the heavy bronze crown is balanced
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the rhythmic arm movements and vocal responses while seated; use hand-held bells to mimic the ogene pulse. · For children: The 'Umbrella Game' where children take turns being the queen and processing under a makeshift umbrella.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the rhythmic arm movements and vocal responses while seated; use hand-held bells to mimic the ogene pulse. · For children: The 'Umbrella Game' where children take turns being the queen and processing under a makeshift umbrella. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: .
@@ -154,18 +150,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the Ogene Pulse.
+NARRATION: You can now: the first steps of Egedege Dance.
 NARRATION: Egedege is performed at Igbo cultural festivals, high-profile weddings, funerals, and official government events.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Coordination and Sound · 13 min
+## Chapter 2 · Building the dance — the building the dance of Egedege Dance · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Coordination and Sound.
-NARRATION: Level: 2. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Egedege Dance.
+NARRATION: Level: intermediate. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -187,14 +183,12 @@ NEEDS: tempo, meter
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Coordinated movement of calf and ankle jingles during footwork
-NARRATION: Drill: Incorporate rhythmic footwork to sound the ankle jingles
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: The Queen's Entrance: A slow, majestic walk under a large umbrella accompanied by fanning
-NARRATION: Drill: Practice arm movements while maintaining the waist bead sway
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -210,9 +204,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid stepping out of sync with the ogene beat; ensure the heavy bronze crown is balanced
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the rhythmic arm movements and vocal responses while seated; use hand-held bells to mimic the ogene pulse. · For children: The 'Umbrella Game' where children take turns being the queen and processing under a makeshift umbrella.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the rhythmic arm movements and vocal responses while seated; use hand-held bells to mimic the ogene pulse. · For children: The 'Umbrella Game' where children take turns being the queen and processing under a makeshift umbrella. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: .
@@ -222,18 +214,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Coordination and Sound.
+NARRATION: You can now: the building the dance of Egedege Dance.
 NARRATION: Theresa Onuorah is the central figure who created the modern version in 1985 and remains the leader of the Unubi Egedege dance group.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — The Royal Presence · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Egedege Dance · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: The Royal Presence.
-NARRATION: Level: 3. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Egedege Dance.
+NARRATION: Level: advanced. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -256,14 +248,12 @@ NEEDS: tempo, meter
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Vocal response to the lead singer's call
 NARRATION: Step 2: Coordinated movement of calf and ankle jingles during footwork
-NARRATION: Drill: Execute the entrance walk while holding a ceremonial prop
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: The Queen's Entrance: A slow, majestic walk under a large umbrella accompanied by fanning
-NARRATION: Drill: Coordinate vocal responses with the lead singer's cues
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -279,9 +269,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid stepping out of sync with the ogene beat; ensure the heavy bronze crown is balanced
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the rhythmic arm movements and vocal responses while seated; use hand-held bells to mimic the ogene pulse. · For children: The 'Umbrella Game' where children take turns being the queen and processing under a makeshift umbrella.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the rhythmic arm movements and vocal responses while seated; use hand-held bells to mimic the ogene pulse. · For children: The 'Umbrella Game' where children take turns being the queen and processing under a makeshift umbrella. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: .
@@ -291,7 +279,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: The Royal Presence.
+NARRATION: You can now: the dancing it fully of Egedege Dance.
 NARRATION: The dance is a direct descendant of the traditional moonlight dances of the Unubi people, evolved into a professional performance art.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

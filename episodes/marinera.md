@@ -90,11 +90,11 @@ NARRATION: Sources: 6 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master basic posture and handkerchief manipulation. · 13 min
+## Chapter 1 · First steps — the first steps of Marinera · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master basic posture and handkerchief manipulation..
-NARRATION: Level: Beginner. Difficulty of the dance overall: advanced.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Marinera.
+NARRATION: Level: beginner. Difficulty of the dance overall: advanced.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -117,7 +117,6 @@ NEEDS: tempo, meter
 NARRATION: Step 1: Handkerchief waving and introductory spacing between partners
 NARRATION: Step 2: Circular progression and turning around the partner
 NARRATION: Footwork from the sources: Zapateo (percussive foot strikes) combined with short, intricate steps; women dance barefoot in the northern variant while men wear shoes.
-NARRATION: Drill: Handkerchief wrist rotation exercises
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -126,7 +125,6 @@ COUNTS: 1-2-3 · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Zapateo and short virtuoso footwork steps by male and female dancers
 NARRATION: Step 4: Final approach and symbolic union
-NARRATION: Drill: Basic weight shifts facing a partner
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-2-3 · repetitions: 3
@@ -135,7 +133,6 @@ COUNTS: 1-2-3 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Maintaining eye contact while walking in circles
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -144,9 +141,7 @@ MUSIC: lesson_slow then lesson_full
 NARRATION: Female dancers must avoid wearing any footwear in the Marinera Norteña; sandals, canvas shoes, or slippers are strictly unacceptable.
 NARRATION: Teachers of this dance warn against: tirarnos hacia adelante
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Upper-body handkerchief waving and gentle torso swaying performed from a seated chair position. · For children: A playful handkerchief-tag game focusing on mirroring partner movements and simple circular walking.
 MUSIC: silence
-OPTIONS: Seated or supported option: Upper-body handkerchief waving and gentle torso swaying performed from a seated chair position. · For children: A playful handkerchief-tag game focusing on mirroring partner movements and simple circular walking. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3.
@@ -156,18 +151,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master basic posture and handkerchief manipulation..
+NARRATION: You can now: the first steps of Marinera.
 NARRATION: The marinera is performed during national celebrations, anniversary festivals, and competitive events such as the National Marinera Festival held annually in Trujillo.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Integrate basic footwork and spacing. · 13 min
+## Chapter 2 · Building the dance — the building the dance of Marinera · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Integrate basic footwork and spacing..
-NARRATION: Level: Intermediate. Difficulty of the dance overall: advanced.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Marinera.
+NARRATION: Level: intermediate. Difficulty of the dance overall: advanced.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -189,7 +184,6 @@ NEEDS: tempo, meter
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Handkerchief waving and introductory spacing between partners
 NARRATION: Step 2: Circular progression and turning around the partner
-NARRATION: Drill: Introduction to simple step-turns
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -200,7 +194,6 @@ NARRATION: Step 3: Zapateo and short virtuoso footwork steps by male and female 
 NARRATION: Step 4: Final approach and symbolic union
 NARRATION: The Courtship Circle: Partners trace circular paths around one another while twirling handkerchiefs to signal playful pursuit.
 NARRATION: Zapateo Footwork: Rhythmic, percussive foot-striking executed against the ground to showcase technical mastery and stamina.
-NARRATION: Drill: Spatial pacing and distancing drills
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -210,7 +203,6 @@ COUNTS: 1-2-3 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Upper body and arm coordination
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -219,9 +211,7 @@ MUSIC: lesson_slow then lesson_full
 NARRATION: Female dancers must avoid wearing any footwear in the Marinera Norteña; sandals, canvas shoes, or slippers are strictly unacceptable.
 NARRATION: Teachers of this dance warn against: tirarnos hacia adelante
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Upper-body handkerchief waving and gentle torso swaying performed from a seated chair position. · For children: A playful handkerchief-tag game focusing on mirroring partner movements and simple circular walking.
 MUSIC: silence
-OPTIONS: Seated or supported option: Upper-body handkerchief waving and gentle torso swaying performed from a seated chair position. · For children: A playful handkerchief-tag game focusing on mirroring partner movements and simple circular walking. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3.
@@ -231,18 +221,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Integrate basic footwork and spacing..
+NARRATION: You can now: the building the dance of Marinera.
 NARRATION: Key historical figures include Abelardo Gamarra ('el Tunante') who named the dance, composer José Alvarado (Alvaradito), musician Rosa Mercedes Ayarza de Morales who transcribed early scores like 'La Concheperla', and Augusto Áscuez Villanueva, a principal interpreter whose birthdate marks the National Marinera Day.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Execute zapateo patterns and stylistic expression. · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Marinera · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Execute zapateo patterns and stylistic expression..
-NARRATION: Level: Advanced. Difficulty of the dance overall: advanced.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Marinera.
+NARRATION: Level: advanced. Difficulty of the dance overall: advanced.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -264,7 +254,6 @@ NEEDS: tempo, meter
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Zapateo and short virtuoso footwork steps by male and female dancers
 NARRATION: Step 2: Final approach and symbolic union
-NARRATION: Drill: Rhythmic foot-striking drills
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -273,7 +262,6 @@ COUNTS: 1-2-3 · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: The Courtship Circle: Partners trace circular paths around one another while twirling handkerchiefs to signal playful pursuit.
 NARRATION: Zapateo Footwork: Rhythmic, percussive foot-striking executed against the ground to showcase technical mastery and stamina.
-NARRATION: Drill: Expressive flirting and coquettish posture integration
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -283,7 +271,6 @@ COUNTS: 1-2-3 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Full-speed regional variant simulation
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -292,9 +279,7 @@ MUSIC: lesson_slow then lesson_full
 NARRATION: Female dancers must avoid wearing any footwear in the Marinera Norteña; sandals, canvas shoes, or slippers are strictly unacceptable.
 NARRATION: Teachers of this dance warn against: tirarnos hacia adelante
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Upper-body handkerchief waving and gentle torso swaying performed from a seated chair position. · For children: A playful handkerchief-tag game focusing on mirroring partner movements and simple circular walking.
 MUSIC: silence
-OPTIONS: Seated or supported option: Upper-body handkerchief waving and gentle torso swaying performed from a seated chair position. · For children: A playful handkerchief-tag game focusing on mirroring partner movements and simple circular walking. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3.
@@ -304,7 +289,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Execute zapateo patterns and stylistic expression..
+NARRATION: You can now: the dancing it fully of Marinera.
 NARRATION: The marinera descends directly from the colonial zamacueca and shares roots with the jota aragonesa and historic ballroom forms, subsequently influencing related regional partner dances across South America.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

@@ -92,11 +92,11 @@ NARRATION: Sources: 6 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the forward and backward walking with pivots · 13 min
+## Chapter 1 · First steps — the first steps of Chapelloise · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the forward and backward walking with pivots.
-NARRATION: Level: The Promenade. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Chapelloise.
+NARRATION: Level: beginner. Difficulty of the dance overall: beginner.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -120,7 +120,6 @@ NEEDS: tempo
 NARRATION: Step 1: Walk 4 steps forward (CCW)
 NARRATION: Step 2: Pivot 180 degrees and walk 4 steps backward (still CCW)
 NARRATION: Footwork from the sources: Simple walking steps or light skips; 4 steps per phrase.
-NARRATION: Drill: Walk 4 steps, turn, walk 4 steps back
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -129,7 +128,6 @@ COUNTS: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only) · r
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Walk 4 steps forward (CW)
 NARRATION: Step 4: Pivot 180 degrees and walk 4 steps backward (still CW)
-NARRATION: Drill: Practice the pivot without losing the CCW direction
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only) · repetitions: 3
@@ -138,7 +136,6 @@ COUNTS: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only) · r
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Add the hand-switch during the turn
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -146,9 +143,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid losing the direction of the circle during the backward walking steps.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the forward and backward arm movements and the 'spring' as a forward lean while seated in a circle. · For children: The 'Musical Partners' game: when the music stops, whoever you are under the arch with is your 'teammate' for a quick clap sequence.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the forward and backward arm movements and the 'spring' as a forward lean while seated in a circle. · For children: The 'Musical Partners' game: when the music stops, whoever you are under the arch with is your 'teammate' for a quick clap sequence. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only).
@@ -158,18 +153,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the forward and backward walking with pivots.
+NARRATION: You can now: the first steps of Chapelloise.
 NARRATION: As a mixer, its primary function is social integration.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Execute the spring and place-exchange · 13 min
+## Chapter 2 · Building the dance — the building the dance of Chapelloise · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Execute the spring and place-exchange.
-NARRATION: Level: The Interaction. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Chapelloise.
+NARRATION: Level: intermediate. Difficulty of the dance overall: beginner.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -192,7 +187,6 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Spring together and apart
 NARRATION: Step 2: Exchange places (Leader moves out, Follower moves in)
-NARRATION: Drill: Spring together and apart on counts 1-4
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -203,7 +197,6 @@ NARRATION: Step 3: Spring together and apart
 NARRATION: Step 4: Pastourelle: Follower turns under arch to next partner
 NARRATION: Pastourelle: The follower passes under the leader's raised arm to progress to the next partner.
 NARRATION: Spring: Couples jump lightly toward each other and then back to their starting positions.
-NARRATION: Drill: Leader and Follower swap places in 4 steps
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -213,7 +206,6 @@ COUNTS: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only) · r
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Maintain eye contact during the spring
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -221,9 +213,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid losing the direction of the circle during the backward walking steps.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the forward and backward arm movements and the 'spring' as a forward lean while seated in a circle. · For children: The 'Musical Partners' game: when the music stops, whoever you are under the arch with is your 'teammate' for a quick clap sequence.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the forward and backward arm movements and the 'spring' as a forward lean while seated in a circle. · For children: The 'Musical Partners' game: when the music stops, whoever you are under the arch with is your 'teammate' for a quick clap sequence. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only).
@@ -233,18 +223,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Execute the spring and place-exchange.
+NARRATION: You can now: the building the dance of Chapelloise.
 NARRATION: Alick-Maud Pledge (introduced the dance to France in the 1930s); André Dufresne (popularized the name 'Chapelloise' in the 1970s); Hulda Garborg (brought the dance to Norway from the US); Hjort Anders Olsson (composed the frequently used 'Gärdeby Gånglåt').
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Complete the partner change via Pastourelle · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Chapelloise · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Complete the partner change via Pastourelle.
-NARRATION: Level: The Mixer. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Chapelloise.
+NARRATION: Level: advanced. Difficulty of the dance overall: beginner.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -267,7 +257,6 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Spring together and apart
 NARRATION: Step 2: Pastourelle: Follower turns under arch to next partner
-NARRATION: Drill: Leader creates the arch; Follower ducks through
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -276,7 +265,6 @@ COUNTS: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only) · r
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Pastourelle: The follower passes under the leader's raised arm to progress to the next partner.
 NARRATION: Spring: Couples jump lightly toward each other and then back to their starting positions.
-NARRATION: Drill: Follower travels diagonally to the next partner
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -286,7 +274,6 @@ COUNTS: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only) · r
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Timing the arrival for the start of the next 16-bar phrase
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -294,9 +281,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid losing the direction of the circle during the backward walking steps.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the forward and backward arm movements and the 'spring' as a forward lean while seated in a circle. · For children: The 'Musical Partners' game: when the music stops, whoever you are under the arch with is your 'teammate' for a quick clap sequence.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the forward and backward arm movements and the 'spring' as a forward lean while seated in a circle. · For children: The 'Musical Partners' game: when the music stops, whoever you are under the arch with is your 'teammate' for a quick clap sequence. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only).
@@ -306,7 +291,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Complete the partner change via Pastourelle.
+NARRATION: You can now: the dancing it fully of Chapelloise.
 NARRATION: Derived from the 'All American Promenade' and the British 'Gay Gordons'.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

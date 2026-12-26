@@ -2,7 +2,7 @@
  "slug": "molly-dance",
  "name": "Molly dance",
  "pack_version": "e2",
- "built_at": "2026-12-26T03:48:18Z",
+ "built_at": "2026-12-26T07:57:20Z",
  "researched_at": "2026-11-26T19:08:32Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -124,7 +124,7 @@
      "Music for Molly dance was typically provided by a hired musician rather than an agricultural worker.",
      "Fiddlers provided the standard accompaniment until the late nineteenth century, when concertinas and accordions became popular choices.",
      "Listen for the Fiddle, Concertina, Accordion, Percussion.",
-     "The pulse is 2/4 or 6/8 at about 110 beats a minute.",
+     "The pulse is 2/4 or 6/8.",
      "A rhythmic, rustic winter sound driven by accordion, concertina, or fiddle playing popular tunes, sometimes supported by basic percussion."
     ],
     "on_screen": [
@@ -132,7 +132,10 @@
      "Listen later: Rattlebone and Ploughjack — Ashley Hutchings",
      "Waveform or rhythm-pattern graphic: Straight marching or social dance pulse"
     ],
-    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original"
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "tempo"
+    ]
    },
    {
     "code": "costume",
@@ -214,16 +217,16 @@
   {
    "chapter": 1,
    "title": "First steps",
-   "goal": "Master the grounded heavy step in longways formation",
-   "level": "Basic",
+   "goal": "the first steps of Molly dance",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 1 — First steps. Today: Master the grounded heavy step in longways formation.",
-      "Level: Basic. Difficulty of the dance overall: beginner."
+      "Chapter 1 — First steps. Today: the first steps of Molly dance.",
+      "Level: beginner. Difficulty of the dance overall: beginner."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -255,9 +258,12 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 77 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
@@ -266,8 +272,7 @@
      "narration": [
       "Step 1: Heavy forward stepping in longways set formation",
       "Step 2: Simple social dance turns and figure shifts",
-      "Footwork from the sources: Heavy stepping rather than light leaps",
-      "Drill: Marching on the spot with heavy footfalls"
+      "Footwork from the sources: Heavy stepping rather than light leaps"
      ],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); three repetitions",
@@ -282,8 +287,7 @@
      "title": "Step B — the next layer",
      "duration_s": 150,
      "narration": [
-      "Step 3: Sweeper clearance movements with a broom",
-      "Drill: Line formation spacing and forward-back travel"
+      "Step 3: Sweeper clearance movements with a broom"
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo"
@@ -315,14 +319,10 @@
       "Avoid delicate Cotswold-style handkerchief flicks, ankle bells, or light high hops"
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Perform arm patterns and upper body set steps while seated in facing rows. · For children: Roleplay winter sweeper clearing the snow while marching in pairs."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Perform arm patterns and upper body set steps while seated in facing rows.",
-      "For children: Roleplay winter sweeper clearing the snow while marching in pairs."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -335,7 +335,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 110 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -344,7 +344,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Master the grounded heavy step in longways formation.",
+      "You can now: the first steps of Molly dance.",
       "Molly dance was tied directly to the midwinter calendar, specifically Boxing Day (26 December) and Plough Monday (the first Monday after Epiphany).",
       "Next: Chapter 2."
      ],
@@ -400,9 +400,12 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 77 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
@@ -460,14 +463,10 @@
       "Avoid delicate Cotswold-style handkerchief flicks, ankle bells, or light high hops"
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Perform arm patterns and upper body set steps while seated in facing rows. · For children: Roleplay winter sweeper clearing the snow while marching in pairs."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Perform arm patterns and upper body set steps while seated in facing rows.",
-      "For children: Roleplay winter sweeper clearing the snow while marching in pairs."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -480,7 +479,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 110 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -545,9 +544,12 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 77 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
@@ -604,14 +606,10 @@
       "Avoid delicate Cotswold-style handkerchief flicks, ankle bells, or light high hops"
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Perform arm patterns and upper body set steps while seated in facing rows. · For children: Roleplay winter sweeper clearing the snow while marching in pairs."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Perform arm patterns and upper body set steps while seated in facing rows.",
-      "For children: Roleplay winter sweeper clearing the snow while marching in pairs."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -624,7 +622,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 110 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -650,7 +648,7 @@
   "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
   "rights_status": "not_assessed",
   "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
-  "tempo_bpm": 110,
+  "tempo_bpm": null,
   "meter": "2/4 or 6/8",
   "rhythm_pattern": "Straight marching or social dance pulse",
   "instruments": [
@@ -671,7 +669,7 @@
   "listen_before_composing": [
    "Rattlebone and Ploughjack — Ashley Hutchings"
   ],
-  "prompt": "Original instrumental composition in the musical world of Molly dance (United Kingdom). Meter 2/4 or 6/8. Tempo about 110 bpm. Rhythm pattern: Straight marching or social dance pulse. Instruments: Fiddle, Concertina, Accordion, Percussion. Vocal style: Instrumental dance accompaniment. Form: Strophic popular social tunes. Mood: Rhythmic, Rustic, Lively, Winter. It should sound like this: A rhythmic, rustic winter sound driven by accordion, concertina, or fiddle playing popular tunes, sometimes supported by basic percussion. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "prompt": "Original instrumental composition in the musical world of Molly dance (United Kingdom). Meter 2/4 or 6/8. Rhythm pattern: Straight marching or social dance pulse. Instruments: Fiddle, Concertina, Accordion, Percussion. Vocal style: Instrumental dance accompaniment. Form: Strophic popular social tunes. Mood: Rhythmic, Rustic, Lively, Winter. It should sound like this: A rhythmic, rustic winter sound driven by accordion, concertina, or fiddle playing popular tunes, sometimes supported by basic percussion. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
   "tracks": [
    {
     "id": "theme",
@@ -687,13 +685,13 @@
     "id": "lesson_slow",
     "use": "chapters: step practice",
     "length_s": 240,
-    "tempo_bpm": 77
+    "tempo_bpm": null
    },
    {
     "id": "lesson_full",
     "use": "chapters: dance it to the music",
     "length_s": 240,
-    "tempo_bpm": 110
+    "tempo_bpm": null
    }
   ],
   "rules": [
@@ -803,6 +801,7 @@
   "steps_as_taught": []
  },
  "gaps": [
+  "tempo (bpm)",
   "a verified recording to listen to"
  ],
  "sources": [
@@ -812,6 +811,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "1a03880a95fa33a948d66d388a8a8f03e6c09dae9db02af814873724d2ccecec",
+ "input_fingerprint": "1023100261ef291f0394b2b46b09d4a1b3af760abcebde049c9bae3ec79dbc52",
  "hero_checked": "pass"
 }

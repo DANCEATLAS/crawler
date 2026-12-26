@@ -91,11 +91,11 @@ NARRATION: Sources: 4 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the loose couple spatial geometry and posture. · 13 min
+## Chapter 1 · First steps — the first steps of Currulao · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the loose couple spatial geometry and posture..
-NARRATION: Level: Foundation. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Currulao.
+NARRATION: Level: beginner. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -118,7 +118,6 @@ NEEDS: tempo, meter
 NARRATION: Step 1: Face partner in loose couple formation and establish a slender, upright posture with ritual seriousness.
 NARRATION: Step 2: Advance and retreat sequentially along direct lines toward and away from partner.
 NARRATION: Footwork from the sources: Sequence of advancing and retreating steps, agile turns, kicks, knee bends, and jumps.
-NARRATION: Drill: Practice the upright, slender stance with focused ritual facial presence.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -127,7 +126,6 @@ COUNTS: 1-2-3 · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Trace rotating circular paths that weave into figures of eight across the floor.
 NARRATION: Step 4: Execute crossings and intersections between partners while manipulating a handkerchief.
-NARRATION: Drill: Walk linear advances and retreats confronting a partner.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-2-3 · repetitions: 3
@@ -136,7 +134,6 @@ COUNTS: 1-2-3 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Trace the interlocking figure-of-eight pathway across the floor.
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -147,9 +144,7 @@ NARRATION: Teachers of this dance warn against: sending the entire body backward
 NARRATION: Teachers of this dance warn against: crossing the foot
 NARRATION: Teachers of this dance warn against: lifting the hips
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the advances, retreats, and figure-eight floor sweeps using torso leans and sweeping arm gestures while seated, executing the handkerchief fanning and snapping routines on an even count. · For children: Play 'Catch the Handkerchief', where dancers must complete their figure-eight rotation and snap their handkerchief across to their partner without crossing into the other's circle.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the advances, retreats, and figure-eight floor sweeps using torso leans and sweeping arm gestures while seated, executing the handkerchief fanning and snapping routines on an even count. · For children: Play 'Catch the Handkerchief', where dancers must complete their figure-eight rotation and snap their handkerchief across to their partner without crossing into the other's circle. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3.
@@ -159,18 +154,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the loose couple spatial geometry and posture..
+NARRATION: You can now: the first steps of Currulao.
 NARRATION: Currulao expresses themes of love, nature, and courtship, while holding references to an ancestral sacramental rite of strength and magic.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Integrate handkerchief manipulation with spatial crossings. · 13 min
+## Chapter 2 · Building the dance — the building the dance of Currulao · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Integrate handkerchief manipulation with spatial crossings..
-NARRATION: Level: Handkerchief & Interaction. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Currulao.
+NARRATION: Level: intermediate. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -191,7 +186,6 @@ NEEDS: tempo, meter
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Male role incorporates vigorous kicks, knee bends, spins, jumps, and sharp handkerchief flourishes while female role glides smoothly and calmly.
-NARRATION: Drill: Execute basic handkerchief fanning and snapping motions.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -200,7 +194,6 @@ COUNTS: 1-2-3 · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Ocho: Spatial pathway tracing small interlocking circles that form a figure eight.
 NARRATION: Juego de pañuelo: Expressive flicking, fanning, and snapping of a handheld handkerchief toward the partner.
-NARRATION: Drill: Coordinate handkerchief waving while passing through partner intersections.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -210,7 +203,6 @@ COUNTS: 1-2-3 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Practice rotational turns while maintaining visual focus on partner.
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -221,9 +213,7 @@ NARRATION: Teachers of this dance warn against: sending the entire body backward
 NARRATION: Teachers of this dance warn against: crossing the foot
 NARRATION: Teachers of this dance warn against: lifting the hips
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the advances, retreats, and figure-eight floor sweeps using torso leans and sweeping arm gestures while seated, executing the handkerchief fanning and snapping routines on an even count. · For children: Play 'Catch the Handkerchief', where dancers must complete their figure-eight rotation and snap their handkerchief across to their partner without crossing into the other's circle.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the advances, retreats, and figure-eight floor sweeps using torso leans and sweeping arm gestures while seated, executing the handkerchief fanning and snapping routines on an even count. · For children: Play 'Catch the Handkerchief', where dancers must complete their figure-eight rotation and snap their handkerchief across to their partner without crossing into the other's circle. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3.
@@ -233,18 +223,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Integrate handkerchief manipulation with spatial crossings..
+NARRATION: You can now: the building the dance of Currulao.
 NARRATION: Leading exponents of currulao include singer Nidia Góngora and the musical group Canalón de Timbiquí, who achieved a Grammy nomination for their work celebrating Pacific folklore.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Differentiate male vigorous accents from female tranquil glide. · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Currulao · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Differentiate male vigorous accents from female tranquil glide..
-NARRATION: Level: Stylisation & Dynamics. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Currulao.
+NARRATION: Level: advanced. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -266,7 +256,6 @@ NEEDS: tempo, meter
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Execute crossings and intersections between partners while manipulating a handkerchief.
 NARRATION: Step 2: Male role incorporates vigorous kicks, knee bends, spins, jumps, and sharp handkerchief flourishes while female role glides smoothly and calmly.
-NARRATION: Drill: Drill male kicks and knee bends without sacrificing postural balance.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -274,7 +263,6 @@ COUNTS: 1-2-3 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Patadas y flexiones: Forceful kicks and deep knee bends performed by the male dancer during courtship displays.
-NARRATION: Drill: Refine the female smooth traveling step along circular paths.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -284,7 +272,6 @@ COUNTS: 1-2-3 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Combine jumps, turns, and handkerchief snaps in full couple improvisation.
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -295,9 +282,7 @@ NARRATION: Teachers of this dance warn against: sending the entire body backward
 NARRATION: Teachers of this dance warn against: crossing the foot
 NARRATION: Teachers of this dance warn against: lifting the hips
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the advances, retreats, and figure-eight floor sweeps using torso leans and sweeping arm gestures while seated, executing the handkerchief fanning and snapping routines on an even count. · For children: Play 'Catch the Handkerchief', where dancers must complete their figure-eight rotation and snap their handkerchief across to their partner without crossing into the other's circle.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the advances, retreats, and figure-eight floor sweeps using torso leans and sweeping arm gestures while seated, executing the handkerchief fanning and snapping routines on an even count. · For children: Play 'Catch the Handkerchief', where dancers must complete their figure-eight rotation and snap their handkerchief across to their partner without crossing into the other's circle. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3.
@@ -307,7 +292,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Differentiate male vigorous accents from female tranquil glide..
+NARRATION: You can now: the dancing it fully of Currulao.
 NARRATION: Originating from enslaved African populations in colonial river mining settlements, currulao retains strong ancestral African ties while showing colonial-era historical contacts, including Spanish influences noted in Pacific music forms.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

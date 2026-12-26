@@ -90,11 +90,11 @@ NARRATION: Sources: 2 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the primary go tapa-tapa ground strike and rattle resonance · 13 min
+## Chapter 1 · First steps — the first steps of Setapa · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the primary go tapa-tapa ground strike and rattle resonance.
-NARRATION: Level: Foundations. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Setapa.
+NARRATION: Level: beginner. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -116,14 +116,12 @@ NEEDS: tempo, meter
 NARRATION: Step 1: Continuous ground stamping: Strike the ground firmly and repeatedly with alternate feet in rhythm with choral singing.
 NARRATION: Step 2: Galloping step (Setapa sa dipitse): Step with forward momentum in an alternating rhythmic cadence that produces the acoustic cadence of a galloping horse.
 NARRATION: Footwork from the sources: Rhythmic, continuous downward stamping into the ground; galloping acoustic footfalls imitating horses; dragging steps across the earth.
-NARRATION: Drill: Execute alternating downward foot stamps maintaining steady time.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Foot dragging (Setapa sa go goga maoto): Drag the soles along the earth while maintaining steady rhythmic contact with the ground.
-NARRATION: Drill: Coordinate foot strike impact to activate ankle rattles crisply.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 
@@ -131,16 +129,13 @@ MUSIC: lesson_slow
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Synchronize stamps with basic choral vocal meter.
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 ON SCREEN: Correction withheld until evidence is available
-ON SCREEN: Options card: Seated or supported option: Perform seated alternate foot tapping into the floor, using strapped rattles or hand percussion to maintain rhythmic ground strikes without bearing full body weight. · For children: Rhythm imitation game: children echo animal sounds, switching on signal between galloping horse steps (dipitse) and dragging steps (go goga maoto).
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform seated alternate foot tapping into the floor, using strapped rattles or hand percussion to maintain rhythmic ground strikes without bearing full body weight. · For children: Rhythm imitation game: children echo animal sounds, switching on signal between galloping horse steps (dipitse) and dragging steps (go goga maoto). (options are derived teaching suggestions, not facts from the sources)
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
@@ -151,18 +146,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the primary go tapa-tapa ground strike and rattle resonance.
+NARRATION: You can now: the first steps of Setapa.
 NARRATION: Setapa represents the cultural identity of the Bangwaketse tribe.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Execute the galloping cadence of Setapa sa dipitse · 13 min
+## Chapter 2 · Building the dance — the building the dance of Setapa · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Execute the galloping cadence of Setapa sa dipitse.
-NARRATION: Level: Rhythmic Variants. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Setapa.
+NARRATION: Level: intermediate. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -183,7 +178,6 @@ NEEDS: tempo, meter
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Continuous ground stamping: Strike the ground firmly and repeatedly with alternate feet in rhythm with choral singing.
 NARRATION: Step 2: Galloping step (Setapa sa dipitse): Step with forward momentum in an alternating rhythmic cadence that produces the acoustic cadence of a galloping horse.
-NARRATION: Drill: Practice the triplet/gallop footfall timing to mimic equestrian strides.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -192,7 +186,6 @@ MUSIC: lesson_slow
 NARRATION: Step 3: Foot dragging (Setapa sa go goga maoto): Drag the soles along the earth while maintaining steady rhythmic contact with the ground.
 NARRATION: Go tapa-tapa: Continuous, steady rhythmic downward stepping into the ground.
 NARRATION: Dipitse stride: Rhythmic stamping pattern executed to mimic the sound of a galloping horse.
-NARRATION: Drill: Shift weight cleanly between leading and trailing foot strikes.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -201,16 +194,13 @@ MUSIC: lesson_slow
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Maintain clear acoustic rattle separation during accelerated stamping.
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 ON SCREEN: Correction withheld until evidence is available
-ON SCREEN: Options card: Seated or supported option: Perform seated alternate foot tapping into the floor, using strapped rattles or hand percussion to maintain rhythmic ground strikes without bearing full body weight. · For children: Rhythm imitation game: children echo animal sounds, switching on signal between galloping horse steps (dipitse) and dragging steps (go goga maoto).
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform seated alternate foot tapping into the floor, using strapped rattles or hand percussion to maintain rhythmic ground strikes without bearing full body weight. · For children: Rhythm imitation game: children echo animal sounds, switching on signal between galloping horse steps (dipitse) and dragging steps (go goga maoto). (options are derived teaching suggestions, not facts from the sources)
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
@@ -221,17 +211,17 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Execute the galloping cadence of Setapa sa dipitse.
+NARRATION: You can now: the building the dance of Setapa.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Integrate the dragged-foot dynamic of Setapa sa go goga maoto · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Setapa · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Integrate the dragged-foot dynamic of Setapa sa go goga maoto.
-NARRATION: Level: Regional Nuance. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Setapa.
+NARRATION: Level: advanced. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -252,14 +242,12 @@ NEEDS: tempo, meter
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Galloping step (Setapa sa dipitse): Step with forward momentum in an alternating rhythmic cadence that produces the acoustic cadence of a galloping horse.
 NARRATION: Step 2: Foot dragging (Setapa sa go goga maoto): Drag the soles along the earth while maintaining steady rhythmic contact with the ground.
-NARRATION: Drill: Transition from a downward stamp into a lateral floor drag.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Go goga maoto: A grounded sliding or dragging motion of the feet across the surface.
-NARRATION: Drill: Maintain balance while dragging the foot across the earth surface.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -268,16 +256,13 @@ MUSIC: lesson_slow
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Perform alternating drag-and-stamp sequences in group unison.
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 ON SCREEN: Correction withheld until evidence is available
-ON SCREEN: Options card: Seated or supported option: Perform seated alternate foot tapping into the floor, using strapped rattles or hand percussion to maintain rhythmic ground strikes without bearing full body weight. · For children: Rhythm imitation game: children echo animal sounds, switching on signal between galloping horse steps (dipitse) and dragging steps (go goga maoto).
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform seated alternate foot tapping into the floor, using strapped rattles or hand percussion to maintain rhythmic ground strikes without bearing full body weight. · For children: Rhythm imitation game: children echo animal sounds, switching on signal between galloping horse steps (dipitse) and dragging steps (go goga maoto). (options are derived teaching suggestions, not facts from the sources)
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
@@ -288,7 +273,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Integrate the dragged-foot dynamic of Setapa sa go goga maoto.
+NARRATION: You can now: the dancing it fully of Setapa.
 NARRATION: Setapa belongs to the traditional music and dance heritage of Botswana.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

@@ -2,7 +2,7 @@
 
 *Status: draft · built 2026-12-26 · judge 10.0 · 8/8 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): a verified recording to listen to; licensed images (3 needed); licensed reference footage
+**Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; licensed images (3 needed); licensed reference footage
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)
@@ -46,12 +46,13 @@ MUSIC: diegetic (the video's own sound), underscore under narration
 NARRATION: Music for the Dutty Wine is grounded in contemporary Jamaican dancehall, driven by digital riddims designed for modern club and sound system culture.
 NARRATION: The definitive musical backing of the movement is Tony Matterhorn's 2006 track 'Dutty Wine', composed over the high-tempo Smash riddim.
 NARRATION: Listen for the Digital synthesizers, Electronic drum machine, Bass synthesizer, Vocal chants.
-NARRATION: The pulse is 4/4 at about 107 beats a minute.
+NARRATION: The pulse is 4/4.
 NARRATION: Modern digital dancehall sound defined by driving electronic basslines, rapid snare patterns, and high-energy vocal delivery over a continuous riddim structure.
 ON SCREEN: Instrument names on screen as each is mentioned
 ON SCREEN: Listen later: Dutty Wine — Tony Matterhorn
 ON SCREEN: Waveform or rhythm-pattern graphic: Syncopated electronic dancehall riddim featuring heavy bass and sharp snare hits on offbeats.
 MUSIC: the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original
+NEEDS: tempo
 
 ### 6. The costume and the setting (60 s) · `costume`
 NARRATION: The Dutty Wine is rooted in Jamaican dancehall spaces, night sessions, stage competitions, and global urban club culture.
@@ -91,11 +92,11 @@ NARRATION: Sources: 2 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master waist gyration and wrist rotation separately · 13 min
+## Chapter 1 · First steps — the first steps of Dutty Wine · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master waist gyration and wrist rotation separately.
-NARRATION: Level: Basic. Difficulty of the dance overall: advanced.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Dutty Wine.
+NARRATION: Level: beginner. Difficulty of the dance overall: advanced.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -111,14 +112,14 @@ NARRATION: Count: 1-2-3-4-5-6-7-8. The meter is 4/4.
 NARRATION: Rhythm pattern: Syncopated electronic dancehall riddim featuring heavy bass and sharp snare hits on offbeats..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 74 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Isolate waist and execute fluid circular posterior gyration ('wine')
 NARRATION: Step 2: Rotate wrists simultaneously in rhythm with hip movement
 NARRATION: Footwork from the sources: Rhythmic, bird-like leg movements shifting weight dynamically across the feet.
-NARRATION: Drill: Isolate hips in slow continuous 360-degree circles
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 8
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -127,7 +128,6 @@ COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Step feet in rhythmic bird-like leg movements
 NARRATION: Step 4: Incorporate controlled continuous circular rotation of the neck
-NARRATION: Drill: Practice wrist rotations in time with 4/4 dancehall beat
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
@@ -136,7 +136,6 @@ COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Combine hip gyration and wrist turns while standing stable
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -146,30 +145,28 @@ NARRATION: Avoid uncontrolled or jerky neck twisting; medical professionals warn
 NARRATION: Teachers of this dance warn against: starting in heels when doing it for the first time
 NARRATION: Teachers of this dance warn against: wearing long earrings that could injure your neck or hair
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform gentle waist and wrist rotations while seated firmly in a chair, omitting all neck circular movements. · For children: Rhythmic wrist and hip turning freeze game to dancehall beats without head spinning.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform gentle waist and wrist rotations while seated firmly in a chair, omitting all neck circular movements. · For children: Rhythmic wrist and hip turning freeze game to dancehall beats without head spinning. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4-5-6-7-8.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 107 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master waist gyration and wrist rotation separately.
+NARRATION: You can now: the first steps of Dutty Wine.
 NARRATION: Executed primarily during dancehall sessions, street parties, and international Dancehall Queen competitions, the Dutty Wine represents female athletic virtuosity, physical stamina, and personal flair within dancehall culture.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Integrate leg movement and basic neck rotation · 13 min
+## Chapter 2 · Building the dance — the building the dance of Dutty Wine · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Integrate leg movement and basic neck rotation.
-NARRATION: Level: Intermediate. Difficulty of the dance overall: advanced.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Dutty Wine.
+NARRATION: Level: intermediate. Difficulty of the dance overall: advanced.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -185,12 +182,12 @@ NARRATION: Count: 1-2-3-4-5-6-7-8. The meter is 4/4.
 NARRATION: Rhythm pattern: Syncopated electronic dancehall riddim featuring heavy bass and sharp snare hits on offbeats..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 74 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Advanced option: drop down into splits while maintaining neck and posterior rotations
-NARRATION: Drill: Practice bird-like leg weight shifts while maintaining waist gyration
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 8
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -199,7 +196,6 @@ COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Neck Rotation: Continuous circular motion of the neck and head in rhythm with the music.
 NARRATION: Dutty Wine Splits: Dropping into full splits while maintaining posterior and head gyration.
-NARRATION: Drill: Execute slow, controlled neck circles without straining shoulders
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -209,7 +205,6 @@ COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Synchronize head, wrist, and hip movements at slow tempo
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -219,30 +214,28 @@ NARRATION: Avoid uncontrolled or jerky neck twisting; medical professionals warn
 NARRATION: Teachers of this dance warn against: starting in heels when doing it for the first time
 NARRATION: Teachers of this dance warn against: wearing long earrings that could injure your neck or hair
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform gentle waist and wrist rotations while seated firmly in a chair, omitting all neck circular movements. · For children: Rhythmic wrist and hip turning freeze game to dancehall beats without head spinning.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform gentle waist and wrist rotations while seated firmly in a chair, omitting all neck circular movements. · For children: Rhythmic wrist and hip turning freeze game to dancehall beats without head spinning. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4-5-6-7-8.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Solo centered, small group line, or circle showcase in dancehall settings.
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 107 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Integrate leg movement and basic neck rotation.
+NARRATION: You can now: the building the dance of Dutty Wine.
 NARRATION: Key historical figures associated with the dance include Mad Michelle, a dancehall queen who documented early performances of the move in 2003.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Perform fast-tempo Dutty Wine with level drops · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Dutty Wine · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Perform fast-tempo Dutty Wine with level drops.
-NARRATION: Level: Advanced. Difficulty of the dance overall: advanced.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Dutty Wine.
+NARRATION: Level: advanced. Difficulty of the dance overall: advanced.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -258,13 +251,13 @@ NARRATION: Count: 1-2-3-4-5-6-7-8. The meter is 4/4.
 NARRATION: Rhythm pattern: Syncopated electronic dancehall riddim featuring heavy bass and sharp snare hits on offbeats..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 74 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Incorporate controlled continuous circular rotation of the neck
 NARRATION: Step 2: Advanced option: drop down into splits while maintaining neck and posterior rotations
-NARRATION: Drill: Increase neck and hip rotation speed to match 105 BPM dancehall riddim
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 8
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -273,7 +266,6 @@ COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Neck Rotation: Continuous circular motion of the neck and head in rhythm with the music.
 NARRATION: Dutty Wine Splits: Dropping into full splits while maintaining posterior and head gyration.
-NARRATION: Drill: Transition from standing stance into low squat while maintaining continuous rotation
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -283,7 +275,6 @@ COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Execute advanced entry into split drop while keeping head rotation fluid
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -293,19 +284,17 @@ NARRATION: Avoid uncontrolled or jerky neck twisting; medical professionals warn
 NARRATION: Teachers of this dance warn against: starting in heels when doing it for the first time
 NARRATION: Teachers of this dance warn against: wearing long earrings that could injure your neck or hair
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform gentle waist and wrist rotations while seated firmly in a chair, omitting all neck circular movements. · For children: Rhythmic wrist and hip turning freeze game to dancehall beats without head spinning.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform gentle waist and wrist rotations while seated firmly in a chair, omitting all neck circular movements. · For children: Rhythmic wrist and hip turning freeze game to dancehall beats without head spinning. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4-5-6-7-8.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Solo centered, small group line, or circle showcase in dancehall settings.
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 107 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Perform fast-tempo Dutty Wine with level drops.
+NARRATION: You can now: the dancing it fully of Dutty Wine.
 NARRATION: The Dutty Wine belongs to the modern lineage of Jamaican dancehall moves created in urban community contexts alongside moves like 'Log on' and 'Screechie'.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts
@@ -314,9 +303,9 @@ MUSIC: theme (10 s)
 
 ## Music brief (original, copyright-free)
 
-Original instrumental composition in the musical world of Dutty Wine (Jamaica). Meter 4/4. Tempo about 107 bpm. Rhythm pattern: Syncopated electronic dancehall riddim featuring heavy bass and sharp snare hits on offbeats.. Instruments: Digital synthesizers, Electronic drum machine, Bass synthesizer, Vocal chants. Vocal style: Dancehall deejaying (toasting) with energetic vocal commands and rhythmic chanting.. Form: Riddim-based verse-chorus structure with repetitive rhythmic breaks.. Mood: Energetic, High-tempo, Intense, Driving, Celebratory. It should sound like this: Modern digital dancehall sound defined by driving electronic basslines, rapid snare patterns, and high-energy vocal delivery over a continuous riddim structure. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
+Original instrumental composition in the musical world of Dutty Wine (Jamaica). Meter 4/4. Rhythm pattern: Syncopated electronic dancehall riddim featuring heavy bass and sharp snare hits on offbeats.. Instruments: Digital synthesizers, Electronic drum machine, Bass synthesizer, Vocal chants. Vocal style: Dancehall deejaying (toasting) with energetic vocal commands and rhythmic chanting.. Form: Riddim-based verse-chorus structure with repetitive rhythmic breaks.. Mood: Energetic, High-tempo, Intense, Driving, Celebratory. It should sound like this: Modern digital dancehall sound defined by driving electronic basslines, rapid snare patterns, and high-energy vocal delivery over a continuous riddim structure. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
 
-Tracks: theme (cold open and closing, 30 s); underscore (narration bed, low dynamics, 180 s); lesson_slow (chapters: step practice, 240 s, 74 bpm); lesson_full (chapters: dance it to the music, 240 s, 107 bpm)
+Tracks: theme (cold open and closing, 30 s); underscore (narration bed, low dynamics, 180 s); lesson_slow (chapters: step practice, 240 s); lesson_full (chapters: dance it to the music, 240 s)
 
 Listen before composing (never copy): Dutty Wine — Tony Matterhorn
 

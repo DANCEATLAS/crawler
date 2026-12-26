@@ -87,11 +87,11 @@ NARRATION: Sources: 2 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the basic line formation and approach. · 13 min
+## Chapter 1 · First steps — the first steps of Seis · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the basic line formation and approach..
-NARRATION: Level: Beginner. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Seis.
+NARRATION: Level: beginner. Difficulty of the dance overall: beginner.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -113,7 +113,6 @@ NEEDS: tempo, meter
 NARRATION: Step 1: Form two parallel lines with partners facing each other.
 NARRATION: Step 2: Step forward to approach the opposite line.
 NARRATION: Footwork from the sources: tapping out the rhythm with feet
-NARRATION: Drill: Practice walking in two parallel lines.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -121,7 +120,6 @@ MUSIC: lesson_slow
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Cross through the opposite line.
 NARRATION: Step 4: Tap the rhythm with the feet at prescribed intervals.
-NARRATION: Drill: Practice the approach and retreat motion.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 
@@ -129,7 +127,6 @@ MUSIC: lesson_slow
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Sync foot taps to a steady beat.
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -147,7 +144,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the basic line formation and approach..
+NARRATION: You can now: the first steps of Seis.
 NARRATION: The Seis is associated with Christmas, folkloric festivals, and poetry contests.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts

@@ -82,11 +82,11 @@ NARRATION: Sources: 2 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the basket-weave hold and 2/4 pulse · 13 min
+## Chapter 1 · First steps — the first steps of Sianos · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the basket-weave hold and 2/4 pulse.
-NARRATION: Level: Level 1. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Sianos.
+NARRATION: Level: beginner. Difficulty of the dance overall: beginner.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -107,7 +107,6 @@ NEEDS: tempo
 NARRATION: Step 1: Form a line holding hands in a basket weave (cross) hold, led by a male dancer.
 NARRATION: Step 2: Execute the six-step sequence in 2/4 meter, similar to Sta Tria footwork.
 NARRATION: Footwork from the sources: Six steps to the dance, similar to Sta Tria.
-NARRATION: Drill: Practice cross-arm basket weave positioning in a line.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -115,7 +114,6 @@ COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Allow female dancers to join the line as the dance progresses, maintaining male dancers at both the front and end positions.
-NARRATION: Drill: Step in place to a basic 2/4 pulse.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
@@ -131,9 +129,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Do not place a female dancer at the absolute front (leader) or end position of the line.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the six-step rhythm using seated foot taps in a 2/4 meter while holding hands in a cross hold. · For children: Form an opening chain where dancers connect in a cross-handhold and take turns acting as the line leader.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the six-step rhythm using seated foot taps in a 2/4 meter while holding hands in a cross hold. · For children: Form an opening chain where dancers connect in a cross-handhold and take turns acting as the line leader. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).
@@ -143,18 +139,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the basket-weave hold and 2/4 pulse.
+NARRATION: You can now: the first steps of Sianos.
 NARRATION: Sianos serves as an opening dance to mark the commencement of social festivities and public celebrations.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Learn the six-step pattern · 13 min
+## Chapter 2 · Building the dance — the building the dance of Sianos · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Learn the six-step pattern.
-NARRATION: Level: Level 2. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Sianos.
+NARRATION: Level: intermediate. Difficulty of the dance overall: beginner.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -174,7 +170,6 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Form a line holding hands in a basket weave (cross) hold, led by a male dancer.
 NARRATION: Step 2: Execute the six-step sequence in 2/4 meter, similar to Sta Tria footwork.
-NARRATION: Drill: Execute the six-step footwork sequence moving laterally.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -182,7 +177,6 @@ COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Allow female dancers to join the line as the dance progresses, maintaining male dancers at both the front and end positions.
-NARRATION: Drill: Align step timing with Sta Tria-style progression.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
@@ -198,9 +192,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Do not place a female dancer at the absolute front (leader) or end position of the line.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the six-step rhythm using seated foot taps in a 2/4 meter while holding hands in a cross hold. · For children: Form an opening chain where dancers connect in a cross-handhold and take turns acting as the line leader.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the six-step rhythm using seated foot taps in a 2/4 meter while holding hands in a cross hold. · For children: Form an opening chain where dancers connect in a cross-handhold and take turns acting as the line leader. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).
@@ -210,17 +202,17 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Learn the six-step pattern.
+NARRATION: You can now: the building the dance of Sianos.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Execute traditional line order and leadership roles · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Sianos · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Execute traditional line order and leadership roles.
-NARRATION: Level: Level 3. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Sianos.
+NARRATION: Level: advanced. Difficulty of the dance overall: beginner.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -240,14 +232,12 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Execute the six-step sequence in 2/4 meter, similar to Sta Tria footwork.
 NARRATION: Step 2: Allow female dancers to join the line as the dance progresses, maintaining male dancers at both the front and end positions.
-NARRATION: Drill: Practice line entry where male lead initiates and end dancer anchors.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Drill: Seamlessly integrate female dancers into the moving line.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
@@ -264,9 +254,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Do not place a female dancer at the absolute front (leader) or end position of the line.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the six-step rhythm using seated foot taps in a 2/4 meter while holding hands in a cross hold. · For children: Form an opening chain where dancers connect in a cross-handhold and take turns acting as the line leader.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the six-step rhythm using seated foot taps in a 2/4 meter while holding hands in a cross hold. · For children: Form an opening chain where dancers connect in a cross-handhold and take turns acting as the line leader. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).
@@ -276,7 +264,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Execute traditional line order and leadership roles.
+NARRATION: You can now: the dancing it fully of Sianos.
 NARRATION: Sianos is categorized as a Greek dance and shares step characteristics with the Sta Tria.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

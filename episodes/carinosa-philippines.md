@@ -89,11 +89,11 @@ NARRATION: Sources: 2 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the 3/4 basic step · 13 min
+## Chapter 1 · First steps — the first steps of Cariñosa · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the 3/4 basic step.
-NARRATION: Level: 1. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Cariñosa.
+NARRATION: Level: beginner. Difficulty of the dance overall: beginner.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -115,7 +115,6 @@ NEEDS: tempo
 NARRATION: Step 1: Partners face each other and perform rhythmic steps in 3/4 time
 NARRATION: Step 2: The woman opens her fan and hides her face coyly
 NARRATION: Footwork from the sources: In the Bicolano version, dancers point their foot forward; general footwork follows the 3/4 rhythm.
-NARRATION: Drill: Step-close-step in a waltz rhythm
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -124,7 +123,6 @@ COUNTS: 1-2-3, 2-2-3 (three counts a bar) · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: The man follows the woman's movements, attempting to peek behind the fan
 NARRATION: Step 4: Dancers use a handkerchief to perform a secondary hide-and-seek sequence
-NARRATION: Drill: Maintaining upright posture while walking to the beat
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-2-3, 2-2-3 (three counts a bar) · repetitions: 3
@@ -139,9 +137,7 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 ON SCREEN: Correction withheld until evidence is available
-ON SCREEN: Options card: Seated or supported option: Perform the fan and handkerchief hide-and-seek movements using only the upper body and arms while seated. · For children: A game of 'Peek-a-boo' where children must hide their faces behind their hands or a cloth on the third beat.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the fan and handkerchief hide-and-seek movements using only the upper body and arms while seated. · For children: A game of 'Peek-a-boo' where children must hide their faces behind their hands or a cloth on the third beat. (options are derived teaching suggestions, not facts from the sources)
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
@@ -152,18 +148,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the 3/4 basic step.
+NARRATION: You can now: the first steps of Cariñosa.
 NARRATION: Cariñosa translates to 'affectionate' or 'loving.' It is performed as a courtship ritual, symbolizing the shy and secretive nature of romance during the colonial era.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Fan and Handkerchief manipulation · 13 min
+## Chapter 2 · Building the dance — the building the dance of Cariñosa · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Fan and Handkerchief manipulation.
-NARRATION: Level: 2. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Cariñosa.
+NARRATION: Level: intermediate. Difficulty of the dance overall: beginner.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -183,7 +179,6 @@ NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: In the Bicolano version, point the foot forward while raising both arms holding handkerchiefs
-NARRATION: Drill: Opening and closing the fan rhythmically
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -191,7 +186,6 @@ COUNTS: 1-2-3, 2-2-3 (three counts a bar) · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Hide-and-seek: The use of a fan or handkerchief to coyly hide the face from a partner.
-NARRATION: Drill: Holding the handkerchief by the corners as in the Bicolano style
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -207,9 +201,7 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 ON SCREEN: Correction withheld until evidence is available
-ON SCREEN: Options card: Seated or supported option: Perform the fan and handkerchief hide-and-seek movements using only the upper body and arms while seated. · For children: A game of 'Peek-a-boo' where children must hide their faces behind their hands or a cloth on the third beat.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the fan and handkerchief hide-and-seek movements using only the upper body and arms while seated. · For children: A game of 'Peek-a-boo' where children must hide their faces behind their hands or a cloth on the third beat. (options are derived teaching suggestions, not facts from the sources)
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
@@ -220,18 +212,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Fan and Handkerchief manipulation.
+NARRATION: You can now: the building the dance of Cariñosa.
 NARRATION: Francisca Reyes-Aquino, a National Artist for Dance, is credited with documenting the Bicolano version of the Cariñosa in her seminal work, 'Philippine Folk Dances, Volume 2.' Representative Rene Relampagos is noted for his 2014 legislative attempt to name it the national dance.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — The Courtship Narrative · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Cariñosa · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: The Courtship Narrative.
-NARRATION: Level: 3. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Cariñosa.
+NARRATION: Level: advanced. Difficulty of the dance overall: beginner.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -252,7 +244,6 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Dancers use a handkerchief to perform a secondary hide-and-seek sequence
 NARRATION: Step 2: In the Bicolano version, point the foot forward while raising both arms holding handkerchiefs
-NARRATION: Drill: Coordinating the hide-and-seek movement with a partner
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -260,7 +251,6 @@ COUNTS: 1-2-3, 2-2-3 (three counts a bar) · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Hide-and-seek: The use of a fan or handkerchief to coyly hide the face from a partner.
-NARRATION: Drill: Executing the forward foot point while raising the arms
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -276,9 +266,7 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 ON SCREEN: Correction withheld until evidence is available
-ON SCREEN: Options card: Seated or supported option: Perform the fan and handkerchief hide-and-seek movements using only the upper body and arms while seated. · For children: A game of 'Peek-a-boo' where children must hide their faces behind their hands or a cloth on the third beat.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the fan and handkerchief hide-and-seek movements using only the upper body and arms while seated. · For children: A game of 'Peek-a-boo' where children must hide their faces behind their hands or a cloth on the third beat. (options are derived teaching suggestions, not facts from the sources)
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
@@ -289,7 +277,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: The Courtship Narrative.
+NARRATION: You can now: the dancing it fully of Cariñosa.
 NARRATION: The dance is a direct descendant of Spanish colonial influence, sharing a lineage with the Spanish bolero and the Mexican jarabe tapatio.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

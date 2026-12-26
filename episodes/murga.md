@@ -2,7 +2,7 @@
 
 *Status: draft · built 2026-12-26 · judge 10.0 · 8/8 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): a verified recording to listen to
+**Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)
@@ -46,12 +46,13 @@ MUSIC: diegetic (the video's own sound), underscore under narration
 NARRATION: Murga music is driven by a distinctive percussion trio derived from military bands: the bombo (a shallow bass drum hung horizontally at the waist), the redoblante (snare drum), and platillos de entrechoque (hand-held clash cymbals, introduced in 1915).
 NARRATION: In Argentine murga, whistles are ubiquitous, setting musical tempos and cueing choreographic shifts.
 NARRATION: Listen for the Bombo (shallow bass drum worn at waist), Redoblante (snare drum), Platillos de entrechoque (hand clash cymbals), Whistle (sifflet / silbato).
-NARRATION: The pulse is 4/4 or 2/4 at about 110 beats a minute.
+NARRATION: The pulse is 4/4 or 2/4.
 NARRATION: A wall of brassy hand cymbals clashes over a dry, crackling military snare roll and the deep, resonant pulse of a waist-hung bass drum. In Uruguay, this rhythmic battery underpins a piercing choir of up to seventeen voices singing in loud, nasal five-part harmony. In Argentina, high-pitched referee whistles cut through the drum cascade as street crowds chant.
 ON SCREEN: Instrument names on screen as each is mentioned
 ON SCREEN: Listen later: El Matador — Los Fabulosos Cadillacs; Saludo Araca La Cana 1937 — Araca La Cana; La Murga de Panamá — Héctor Lavoe and Willie Colón
 ON SCREEN: Waveform or rhythm-pattern graphic: Driving marcha camión rhythm accented with syncopated cymbal crashes and continuous snare rolls.
 MUSIC: the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original
+NEEDS: tempo
 
 ### 6. The costume and the setting (60 s) · `costume`
 NARRATION: Murgueros wear vibrant, jester-like outfits influenced by the Venice Carnival and Commedia dell'arte, alongside satirical appropriations of formal evening wear.
@@ -92,11 +93,11 @@ NARRATION: Sources: 6 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the basic rhythmic march and drum-responsive pulse. · 13 min
+## Chapter 1 · First steps — the first steps of Murga · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the basic rhythmic march and drum-responsive pulse..
-NARRATION: Level: Level 1: Fundamentals. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Murga.
+NARRATION: Level: beginner. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -112,14 +113,14 @@ NARRATION: Count: 1-2-3-4 then 5-6-7-8 (eight counts, two bars). The meter is 4/
 NARRATION: Rhythm pattern: Driving marcha camión rhythm accented with syncopated cymbal crashes and continuous snare rolls..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 77 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Marching corso step: rhythmic bouncing forward walk along the parade line in sync with the bombo pulse.
 NARRATION: Step 2: Grotesque parodic contortion: comedic torso bending and shoulder rolling mocking aristocratic formal posture.
 NARRATION: Footwork from the sources: Rhythmic, bouncing marching steps shifting into quick, agile springing footwork during drum breaks.
-NARRATION: Drill: Count the basic 4/4 pulse matching the bombo bass beat.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -128,7 +129,6 @@ COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Matanza prep: rapid feet rebounds in place maintaining tempo with the redoblante snare roll.
 NARRATION: Step 4: The matanza leap: explosive vertical jump into the air with limbs extended, landing softly back on the balls of the feet.
-NARRATION: Drill: Perform the parading corso walk with rhythmic knee bounce.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
@@ -137,7 +137,6 @@ COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Incorporate hand clapping on cymbal off-beats.
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -145,30 +144,28 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid stiff, rigid military posture without comedic exaggeration; do not land heavily on heels during matanza leaps.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform rhythmic marching stomps seated in an armless chair while mirroring upper-body comedic gestures and arm sweeps to the cymbal rhythm. · For children: 'Carnival Parade & Statue Jump': children march in a silly costume parade making funny faces, freezing on whistle blows and jumping high on the cymbal crash.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform rhythmic marching stomps seated in an armless chair while mirroring upper-body comedic gestures and arm sweeps to the cymbal rhythm. · For children: 'Carnival Parade & Statue Jump': children march in a silly costume parade making funny faces, freezing on whistle blows and jumping high on the cymbal crash. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 110 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the basic rhythmic march and drum-responsive pulse..
+NARRATION: You can now: the first steps of Murga.
 NARRATION: Traditionally staged during carnival season between late January and early March, murga today extends throughout the year into political protests, sports celebrations, neighborhood workshops, and street festivals.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Incorporate parodic posture and comedic character gestures. · 13 min
+## Chapter 2 · Building the dance — the building the dance of Murga · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Incorporate parodic posture and comedic character gestures..
-NARRATION: Level: Level 2: Theatrical Styling. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Murga.
+NARRATION: Level: intermediate. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -184,13 +181,13 @@ NARRATION: Count: 1-2-3-4 then 5-6-7-8 (eight counts, two bars). The meter is 4/
 NARRATION: Rhythm pattern: Driving marcha camión rhythm accented with syncopated cymbal crashes and continuous snare rolls..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 77 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Marching corso step: rhythmic bouncing forward walk along the parade line in sync with the bombo pulse.
 NARRATION: Step 2: Grotesque parodic contortion: comedic torso bending and shoulder rolling mocking aristocratic formal posture.
-NARRATION: Drill: Practice exaggerated shoulder rolls and upper-torso caricatures.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -201,7 +198,6 @@ NARRATION: Step 3: Matanza prep: rapid feet rebounds in place maintaining tempo 
 NARRATION: Step 4: The matanza leap: explosive vertical jump into the air with limbs extended, landing softly back on the balls of the feet.
 NARRATION: Matanza: High-energy airborne leap executed at the climax of the dance sequence over driving drum rolls.
 NARRATION: Grotesque verrenkung: Comedic parodic posture contorting the torso and limbs in caricature of high-society manners.
-NARRATION: Drill: Coordinate whistle-cue stops and directional transitions.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -211,7 +207,6 @@ COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Execute fast footwork shuffles in place to snare rolls.
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -219,30 +214,28 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid stiff, rigid military posture without comedic exaggeration; do not land heavily on heels during matanza leaps.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform rhythmic marching stomps seated in an armless chair while mirroring upper-body comedic gestures and arm sweeps to the cymbal rhythm. · For children: 'Carnival Parade & Statue Jump': children march in a silly costume parade making funny faces, freezing on whistle blows and jumping high on the cymbal crash.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform rhythmic marching stomps seated in an armless chair while mirroring upper-body comedic gestures and arm sweeps to the cymbal rhythm. · For children: 'Carnival Parade & Statue Jump': children march in a silly costume parade making funny faces, freezing on whistle blows and jumping high on the cymbal crash. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).
 NARRATION: Full tempo, the whole sequence, twice. Formation: Processional linear columns winding down street avenues (corsos) or compact tiered staging on platform tablados.
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 110 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Incorporate parodic posture and comedic character gestures..
+NARRATION: You can now: the building the dance of Murga.
 NARRATION: Pioneering Uruguayan figure José 'Pepino' Ministeri helped define murguero costuming and rhythmic instrumentation by introducing the bombo, cymbal, and snare drum format.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Execute the climactic leaps safely with full energy. · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Murga · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Execute the climactic leaps safely with full energy..
-NARRATION: Level: Level 3: The Matanza Climax. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Murga.
+NARRATION: Level: advanced. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -258,13 +251,13 @@ NARRATION: Count: 1-2-3-4 then 5-6-7-8 (eight counts, two bars). The meter is 4/
 NARRATION: Rhythm pattern: Driving marcha camión rhythm accented with syncopated cymbal crashes and continuous snare rolls..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 77 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Matanza prep: rapid feet rebounds in place maintaining tempo with the redoblante snare roll.
 NARRATION: Step 2: The matanza leap: explosive vertical jump into the air with limbs extended, landing softly back on the balls of the feet.
-NARRATION: Drill: Drill explosive upward spring mechanics using arm swings.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -273,7 +266,6 @@ COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Matanza: High-energy airborne leap executed at the climax of the dance sequence over driving drum rolls.
 NARRATION: Grotesque verrenkung: Comedic parodic posture contorting the torso and limbs in caricature of high-society manners.
-NARRATION: Drill: Practice soft ball-of-foot shock-absorbing landings.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -283,7 +275,6 @@ COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Chain the continuous marching stride directly into the vertical matanza leap.
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -291,19 +282,17 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid stiff, rigid military posture without comedic exaggeration; do not land heavily on heels during matanza leaps.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform rhythmic marching stomps seated in an armless chair while mirroring upper-body comedic gestures and arm sweeps to the cymbal rhythm. · For children: 'Carnival Parade & Statue Jump': children march in a silly costume parade making funny faces, freezing on whistle blows and jumping high on the cymbal crash.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform rhythmic marching stomps seated in an armless chair while mirroring upper-body comedic gestures and arm sweeps to the cymbal rhythm. · For children: 'Carnival Parade & Statue Jump': children march in a silly costume parade making funny faces, freezing on whistle blows and jumping high on the cymbal crash. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).
 NARRATION: Full tempo, the whole sequence, twice. Formation: Processional linear columns winding down street avenues (corsos) or compact tiered staging on platform tablados.
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 110 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Execute the climactic leaps safely with full energy..
+NARRATION: You can now: the dancing it fully of Murga.
 NARRATION: Murga draws its heritage from the Spanish chirigota and zarzuela of Cádiz, intertwining with the Afro-Rioplatense rhythmic traditions of candombe and nineteenth-century black carnival comparsas.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts
@@ -312,9 +301,9 @@ MUSIC: theme (10 s)
 
 ## Music brief (original, copyright-free)
 
-Original instrumental composition in the musical world of Murga (Uruguay, Argentina). Meter 4/4 or 2/4. Tempo about 110 bpm. Rhythm pattern: Driving marcha camión rhythm accented with syncopated cymbal crashes and continuous snare rolls.. Instruments: Bombo (shallow bass drum worn at waist), Redoblante (snare drum), Platillos de entrechoque (hand clash cymbals), Whistle (sifflet / silbato). Vocal style: Nasal, loud, unvarying volume polyphony performed in up to five vocal parts.. Form: Theatrical suite structured in three main parts: saludo (presentation/entrance), cuplés (satirical vignettes), and retirada or despedida (exit song).. Mood: Satirical, Festive, Cathartic, Defiant, Boisterous. It should sound like this: A wall of brassy hand cymbals clashes over a dry, crackling military snare roll and the deep, resonant pulse of a waist-hung bass drum. In Uruguay, this rhythmic battery underpins a piercing choir of up to seventeen voices singing in loud, nasal five-part harmony. In Argentina, high-pitched referee whistles cut through the drum cascade as street crowds chant. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
+Original instrumental composition in the musical world of Murga (Uruguay, Argentina). Meter 4/4 or 2/4. Rhythm pattern: Driving marcha camión rhythm accented with syncopated cymbal crashes and continuous snare rolls.. Instruments: Bombo (shallow bass drum worn at waist), Redoblante (snare drum), Platillos de entrechoque (hand clash cymbals), Whistle (sifflet / silbato). Vocal style: Nasal, loud, unvarying volume polyphony performed in up to five vocal parts.. Form: Theatrical suite structured in three main parts: saludo (presentation/entrance), cuplés (satirical vignettes), and retirada or despedida (exit song).. Mood: Satirical, Festive, Cathartic, Defiant, Boisterous. It should sound like this: A wall of brassy hand cymbals clashes over a dry, crackling military snare roll and the deep, resonant pulse of a waist-hung bass drum. In Uruguay, this rhythmic battery underpins a piercing choir of up to seventeen voices singing in loud, nasal five-part harmony. In Argentina, high-pitched referee whistles cut through the drum cascade as street crowds chant. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
 
-Tracks: theme (cold open and closing, 30 s); underscore (narration bed, low dynamics, 180 s); lesson_slow (chapters: step practice, 240 s, 77 bpm); lesson_full (chapters: dance it to the music, 240 s, 110 bpm)
+Tracks: theme (cold open and closing, 30 s); underscore (narration bed, low dynamics, 180 s); lesson_slow (chapters: step practice, 240 s); lesson_full (chapters: dance it to the music, 240 s)
 
 Listen before composing (never copy): El Matador — Los Fabulosos Cadillacs; Saludo Araca La Cana 1937 — Araca La Cana; La Murga de Panamá — Héctor Lavoe and Willie Colón
 

@@ -2,7 +2,7 @@
 
 *Status: draft · built 2026-12-26 · judge 10.0 · 8/8 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): a verified recording to listen to; licensed images (3 needed); licensed reference footage
+**Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; licensed images (3 needed); licensed reference footage
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)
@@ -47,12 +47,13 @@ MUSIC: diegetic (the video's own sound), underscore under narration
 NARRATION: Accompaniment is provided by a choir of singers and a percussion group of elders.
 NARRATION: The primary instrument is a pile of folded mats beaten with wooden sticks.
 NARRATION: Listen for the Folded mats, Wooden sticks.
-NARRATION: The pulse is 2/4 or 6/8 at about 80 beats a minute.
+NARRATION: The pulse is 2/4 or 6/8.
 NARRATION: The sound is dominated by the dry, rhythmic thud of sticks hitting folded mats. Vocally, it moves from structured parallel harmonies in the Sua to a continuous, overlapping drone in the Tiap hi'i, ending with lively, yelping vocalizations in the Tiap forau.
 ON SCREEN: Instrument names on screen as each is mentioned
 ON SCREEN: Verified recording — MISSING
 ON SCREEN: Waveform or rhythm-pattern graphic: Steady downbeat pulses on mats; hand claps on downbeats during Tiap hi'i.
 MUSIC: the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original
+NEEDS: tempo
 
 ### 6. The costume and the setting (60 s) · `costume`
 NARRATION: Dancers wear a matching 'hạ' fạli' (wrap), collared shirts or blouses, and a flower behind the ear.
@@ -92,11 +93,11 @@ NARRATION: Sources: 2 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the Sua hand clasp · 13 min
+## Chapter 1 · First steps — the first steps of Tautoga · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the Sua hand clasp.
-NARRATION: Level: 1. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Tautoga.
+NARRATION: Level: beginner. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -112,14 +113,14 @@ NARRATION: Count: 5-6-7-8. The meter is 2/4 or 6/8.
 NARRATION: Rhythm pattern: Steady downbeat pulses on mats; hand claps on downbeats during Tiap hi'i..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 56 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Stand in rectangular rows, men on one side, women on the other.
 NARRATION: Step 2: For the Sua: Lift hands from the sides and clasp them together in front of the waist.
 NARRATION: Footwork from the sources: Women: Subtle shuffling, feet together. Men: Wide stance, dramatic weight shifts, side-to-side jumps.
-NARRATION: Drill: Practice the knee-bend pulse in time with a 2/4 mat beat.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -128,7 +129,6 @@ COUNTS: 5-6-7-8 · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Simultaneously perform alternate bending and straightening of the knees in time with the mat-beating.
 NARRATION: Step 4: For Women: Maintain a subtle shuffling movement, shifting weight from one foot to another with feet nearly together.
-NARRATION: Drill: Coordinate the hand lift and waist-clasp with the knee straightening.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 5-6-7-8 · repetitions: 3
@@ -137,7 +137,6 @@ COUNTS: 5-6-7-8 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Maintain a neutral, forward-facing gaze.
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -145,30 +144,28 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid excessive hip movement or casual posture; the dance requires formal restraint and synchronization.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the Sua hand gestures and the subtle hand motions of the Tiap hi'i while seated in a chair. · For children: The 'Tiap forau' rotation can be taught as a 'follow the leader' game where the back row races to the front.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the Sua hand gestures and the subtle hand motions of the Tiap hi'i while seated in a chair. · For children: The 'Tiap forau' rotation can be taught as a 'follow the leader' game where the back row races to the front. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 5-6-7-8.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 80 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the Sua hand clasp.
+NARRATION: You can now: the first steps of Tautoga.
 NARRATION: The Tautoga is performed for high-status ceremonies to honor chiefs, celebrate community milestones, or showcase Rotuman culture.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Gender-specific footwork · 13 min
+## Chapter 2 · Building the dance — the building the dance of Tautoga · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Gender-specific footwork.
-NARRATION: Level: 2. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Tautoga.
+NARRATION: Level: intermediate. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -184,12 +181,12 @@ NARRATION: Count: 5-6-7-8. The meter is 2/4 or 6/8.
 NARRATION: Rhythm pattern: Steady downbeat pulses on mats; hand claps on downbeats during Tiap hi'i..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 56 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: For Men: Adopt a crouching stance with legs apart, performing vigorous weight shifts or side-to-side jumps during the Tiap sections.
-NARRATION: Drill: Women: Practice the subtle weight-shift shuffle with feet touching.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -198,7 +195,6 @@ COUNTS: 5-6-7-8 · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Sua Clasp: Lifting hands from the side to clasp in front of the waist and releasing.
 NARRATION: Row Rotation: The back row splits and moves to the front along the sides of the formation.
-NARRATION: Drill: Men: Practice the wide-leg crouch and vigorous weight shifting.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -208,7 +204,6 @@ COUNTS: 5-6-7-8 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Sync the footwork with the hand gestures of the Sua.
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -216,30 +211,28 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid excessive hip movement or casual posture; the dance requires formal restraint and synchronization.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the Sua hand gestures and the subtle hand motions of the Tiap hi'i while seated in a chair. · For children: The 'Tiap forau' rotation can be taught as a 'follow the leader' game where the back row races to the front.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the Sua hand gestures and the subtle hand motions of the Tiap hi'i while seated in a chair. · For children: The 'Tiap forau' rotation can be taught as a 'follow the leader' game where the back row races to the front. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 5-6-7-8.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Rectangular grid; gender-segregated halves; row rotation from back to front.
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 80 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Gender-specific footwork.
+NARRATION: You can now: the building the dance of Tautoga.
 NARRATION: The sources do not name individual historical dancers, but emphasize the role of the 'mạru'—the most skilled and attractive dancers who lead the front row—and the elders who maintain the rhythm.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — The Tiap forau rotation · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Tautoga · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: The Tiap forau rotation.
-NARRATION: Level: 3. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Tautoga.
+NARRATION: Level: advanced. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -255,13 +248,13 @@ NARRATION: Count: 5-6-7-8. The meter is 2/4 or 6/8.
 NARRATION: Rhythm pattern: Steady downbeat pulses on mats; hand claps on downbeats during Tiap hi'i..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 56 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: For Women: Maintain a subtle shuffling movement, shifting weight from one foot to another with feet nearly together.
 NARRATION: Step 2: For Men: Adopt a crouching stance with legs apart, performing vigorous weight shifts or side-to-side jumps during the Tiap sections.
-NARRATION: Drill: Execute the split-row march from the back to the front.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -270,7 +263,6 @@ COUNTS: 5-6-7-8 · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Sua Clasp: Lifting hands from the side to clasp in front of the waist and releasing.
 NARRATION: Row Rotation: The back row splits and moves to the front along the sides of the formation.
-NARRATION: Drill: Maintain the rhythmic pulse while moving through the formation.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -280,7 +272,6 @@ COUNTS: 5-6-7-8 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Incorporate the 'yelping' vocalizations of the final movement.
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -288,19 +279,17 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid excessive hip movement or casual posture; the dance requires formal restraint and synchronization.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the Sua hand gestures and the subtle hand motions of the Tiap hi'i while seated in a chair. · For children: The 'Tiap forau' rotation can be taught as a 'follow the leader' game where the back row races to the front.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the Sua hand gestures and the subtle hand motions of the Tiap hi'i while seated in a chair. · For children: The 'Tiap forau' rotation can be taught as a 'follow the leader' game where the back row races to the front. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 5-6-7-8.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Rectangular grid; gender-segregated halves; row rotation from back to front.
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 80 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: The Tiap forau rotation.
+NARRATION: You can now: the dancing it fully of Tautoga.
 NARRATION: The Tautoga is a Polynesian-outlier tradition.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts
@@ -309,9 +298,9 @@ MUSIC: theme (10 s)
 
 ## Music brief (original, copyright-free)
 
-Original instrumental composition in the musical world of Tautoga (Rotuma (Fiji)). Meter 2/4 or 6/8. Tempo about 80 bpm. Rhythm pattern: Steady downbeat pulses on mats; hand claps on downbeats during Tiap hi'i.. Instruments: Folded mats, Wooden sticks. Vocal style: Parallel fifths; men in lower range, women in upper; use of grunts (men) and melodic chanting (women).. Form: Suite of three parts: Sua (stanzas), Tiap hi'i (drones/triads), Tiap forau (lively/yelping).. Mood: formal, restrained, vigorous, ceremonial, rhythmic. It should sound like this: The sound is dominated by the dry, rhythmic thud of sticks hitting folded mats. Vocally, it moves from structured parallel harmonies in the Sua to a continuous, overlapping drone in the Tiap hi'i, ending with lively, yelping vocalizations in the Tiap forau. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
+Original instrumental composition in the musical world of Tautoga (Rotuma (Fiji)). Meter 2/4 or 6/8. Rhythm pattern: Steady downbeat pulses on mats; hand claps on downbeats during Tiap hi'i.. Instruments: Folded mats, Wooden sticks. Vocal style: Parallel fifths; men in lower range, women in upper; use of grunts (men) and melodic chanting (women).. Form: Suite of three parts: Sua (stanzas), Tiap hi'i (drones/triads), Tiap forau (lively/yelping).. Mood: formal, restrained, vigorous, ceremonial, rhythmic. It should sound like this: The sound is dominated by the dry, rhythmic thud of sticks hitting folded mats. Vocally, it moves from structured parallel harmonies in the Sua to a continuous, overlapping drone in the Tiap hi'i, ending with lively, yelping vocalizations in the Tiap forau. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
 
-Tracks: theme (cold open and closing, 30 s); underscore (narration bed, low dynamics, 180 s); lesson_slow (chapters: step practice, 240 s, 56 bpm); lesson_full (chapters: dance it to the music, 240 s, 80 bpm)
+Tracks: theme (cold open and closing, 30 s); underscore (narration bed, low dynamics, 180 s); lesson_slow (chapters: step practice, 240 s); lesson_full (chapters: dance it to the music, 240 s)
 
 Rules: Original composition only — no sampling, no melody of any existing recording, no lyrics from any song. Traditional public-domain tunes may be used only when the profile names them and a public-domain source is on file; otherwise compose new material in the idiom. Keep the proportions true: the meter, the tempo range and the instrument roles the sources describe. Label every generated track with the tool, the date and this brief, so provenance is always clear.
 

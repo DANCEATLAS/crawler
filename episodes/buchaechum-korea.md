@@ -91,11 +91,11 @@ NARRATION: Sources: 6 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master fan hold and the face reveal gesture · 13 min
+## Chapter 1 · First steps — the first steps of Buchaechum · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master fan hold and the face reveal gesture.
-NARRATION: Level: Beginner. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Buchaechum.
+NARRATION: Level: beginner. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -119,7 +119,6 @@ NEEDS: tempo
 NARRATION: Step 1: Seated posture with face obscured by folded fan
 NARRATION: Step 2: Slow unmasking gesture while standing smoothly to open music
 NARRATION: Footwork from the sources: Concealed rapid tiptoe step (tippelnde Schritt) producing a smooth gliding effect across the floor
-NARRATION: Drill: Seated posture and opening fan smoothly in front of face
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 5
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -128,7 +127,6 @@ COUNTS: 1-2-3-4-5 · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Gliding tiptoe step beneath long skirt to maintain smooth upper-body level
 NARRATION: Step 4: Synchronized fan snap opening to produce mulberry paper acoustic accent
-NARRATION: Drill: Rising to standing position while opening fan into full arch
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4-5 · repetitions: 3
@@ -137,7 +135,6 @@ COUNTS: 1-2-3-4-5 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Practicing the unison wrist snap to sound the mulberry paper
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -148,9 +145,7 @@ NARRATION: Teachers of this dance warn against: moving faster than the requested
 NARRATION: Teachers of this dance warn against: losing track of hand coordination and footwork sequence
 NARRATION: Teachers of this dance warn against: opening the fan from top to bottom instead of bottom to top
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform fan opening, closing, face reveal, and dynamic arm formations entirely from a sturdy chair. · For children: 'Blooming Flowers': Children crouch low hidden behind fans, then 'bloom' and glide when music plays, freezing into wave shapes when music stops.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform fan opening, closing, face reveal, and dynamic arm formations entirely from a sturdy chair. · For children: 'Blooming Flowers': Children crouch low hidden behind fans, then 'bloom' and glide when music plays, freezing into wave shapes when music stops. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4-5.
@@ -160,18 +155,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master fan hold and the face reveal gesture.
+NARRATION: You can now: the first steps of Buchaechum.
 NARRATION: Buchaechum is performed at major national and cultural celebrations, including the Lunar New Year (Seollal), traditional dance competitions, regional festivals, and international stage showcases.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Execute the gliding tiptoe step with steady upper body · 13 min
+## Chapter 2 · Building the dance — the building the dance of Buchaechum · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Execute the gliding tiptoe step with steady upper body.
-NARRATION: Level: Intermediate. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Buchaechum.
+NARRATION: Level: intermediate. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -193,7 +188,6 @@ NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Group formation into flower blossom, wave, or butterfly patterns
-NARRATION: Drill: Tiptoe gliding across floor without bouncing the shoulders
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 5
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -202,7 +196,6 @@ COUNTS: 1-2-3-4-5 · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Face Reveal: Lowering folded or open fans from the face while rising from a seated position with a smile.
 NARRATION: Mulberry Fan Snap: Rapid unison opening of mulberry paper fans to create an acoustic snapping sound.
-NARRATION: Drill: Combining tiptoe walk with continuous fan waving
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -212,7 +205,6 @@ COUNTS: 1-2-3-4-5 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Group alignment drill forming simple lines and half-circles
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -223,9 +215,7 @@ NARRATION: Teachers of this dance warn against: moving faster than the requested
 NARRATION: Teachers of this dance warn against: losing track of hand coordination and footwork sequence
 NARRATION: Teachers of this dance warn against: opening the fan from top to bottom instead of bottom to top
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform fan opening, closing, face reveal, and dynamic arm formations entirely from a sturdy chair. · For children: 'Blooming Flowers': Children crouch low hidden behind fans, then 'bloom' and glide when music plays, freezing into wave shapes when music stops.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform fan opening, closing, face reveal, and dynamic arm formations entirely from a sturdy chair. · For children: 'Blooming Flowers': Children crouch low hidden behind fans, then 'bloom' and glide when music plays, freezing into wave shapes when music stops. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4-5.
@@ -235,18 +225,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Execute the gliding tiptoe step with steady upper body.
+NARRATION: You can now: the building the dance of Buchaechum.
 NARRATION: Kim Baek-bong created and first presented Buchaechum in 1954, establishing its core movement aesthetic and fan manipulation technique.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Perform complex group formations and wave ripples · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Buchaechum · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Perform complex group formations and wave ripples.
-NARRATION: Level: Advanced. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Buchaechum.
+NARRATION: Level: advanced. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -269,7 +259,6 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Synchronized fan snap opening to produce mulberry paper acoustic accent
 NARRATION: Step 2: Group formation into flower blossom, wave, or butterfly patterns
-NARRATION: Drill: Sequential fan snapping across a line to create a ripple effect
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 5
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -277,7 +266,6 @@ COUNTS: 1-2-3-4-5 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Peony Blossom Group Formation: Troupe gathering into a circular cluster with fans angled outward to mimic a blooming flower.
-NARRATION: Drill: Peony blossom formation assembly and dissolution
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -287,7 +275,6 @@ COUNTS: 1-2-3-4-5 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Full choreography integrating face reveals, tiptoe gliding, and group shapes
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -298,9 +285,7 @@ NARRATION: Teachers of this dance warn against: moving faster than the requested
 NARRATION: Teachers of this dance warn against: losing track of hand coordination and footwork sequence
 NARRATION: Teachers of this dance warn against: opening the fan from top to bottom instead of bottom to top
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform fan opening, closing, face reveal, and dynamic arm formations entirely from a sturdy chair. · For children: 'Blooming Flowers': Children crouch low hidden behind fans, then 'bloom' and glide when music plays, freezing into wave shapes when music stops.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform fan opening, closing, face reveal, and dynamic arm formations entirely from a sturdy chair. · For children: 'Blooming Flowers': Children crouch low hidden behind fans, then 'bloom' and glide when music plays, freezing into wave shapes when music stops. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4-5.
@@ -310,7 +295,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Perform complex group formations and wave ripples.
+NARRATION: You can now: the dancing it fully of Buchaechum.
 NARRATION: The tradition traces its technical roots to Joseon dynasty court dances and ritual shamanic dance props.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

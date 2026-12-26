@@ -92,11 +92,11 @@ NARRATION: Sources: 3 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the low tiger posture and walking stalk. · 13 min
+## Chapter 1 · First steps — the first steps of Puli Kali · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the low tiger posture and walking stalk..
-NARRATION: Level: Prowl Mechanics. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Puli Kali.
+NARRATION: Level: beginner. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -120,7 +120,6 @@ NEEDS: tempo, meter
 NARRATION: Step 1: Assume a wide, bent-knee feline crouch with elbows bent and claws curved forward.
 NARRATION: Step 2: Step forward in a low stalk, shifting weight smoothly between the balls of the feet to simulate tiger pacing.
 NARRATION: Footwork from the sources: Bouncing, stalking paces with low weight transfers and sudden forward springs.
-NARRATION: Drill: Practice deep bent-knee crouches maintaining an engaged core.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -128,7 +127,6 @@ MUSIC: lesson_slow
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Contract and release the abdominal muscles in time with the drum accent to make the painted tiger face shake.
 NARRATION: Step 4: Execute a forward spring or mock pounce, landing softly on flexed knees with arms raised.
-NARRATION: Drill: Perform slow prowling steps keeping weight balanced over flexed knees.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 
@@ -136,7 +134,6 @@ MUSIC: lesson_slow
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Coordinate claw gestures with alternating forward steps.
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -144,9 +141,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid stiff, upright posture or passive torso movement, as the belly animation and feline crouch are essential.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform seated in an armless chair; execute paw gestures, head turns, and gentle rhythmic abdominal contractions in time with drum beats without standing impacts. · For children: 'Tiger and Hunter' freeze game: children prowl and shake bells while drums play, freezing in a tiger pose whenever the drumming halts.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform seated in an armless chair; execute paw gestures, head turns, and gentle rhythmic abdominal contractions in time with drum beats without standing impacts. · For children: 'Tiger and Hunter' freeze game: children prowl and shake bells while drums play, freezing in a tiger pose whenever the drumming halts. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: .
@@ -156,18 +151,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the low tiger posture and walking stalk..
+NARRATION: You can now: the first steps of Puli Kali.
 NARRATION: Pulikali is performed primarily during Onam, the annual harvest festival of Kerala, culminating on the fourth day of festivities (Naalaam Onam or Chathayam).
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Isolate abdominal pulses while stepping to percussion. · 13 min
+## Chapter 2 · Building the dance — the building the dance of Puli Kali · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Isolate abdominal pulses while stepping to percussion..
-NARRATION: Level: The Belly Rhythms. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Puli Kali.
+NARRATION: Level: intermediate. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -189,7 +184,6 @@ NEEDS: tempo, meter
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Circle an opponent or hunter in a predatory posture while shaking the waist to sound the belt bells.
-NARRATION: Drill: Isolate rapid belly pushes in a stationary stance.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -197,7 +191,6 @@ MUSIC: lesson_slow
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Belly Shake: Rapid contraction and release of the abdomen that makes the painted tiger mouth ripple while waist bells rattle.
 NARRATION: Tiger Stalk: Prowling walk in a low crouch with feline claw posturing and sharp head turns.
-NARRATION: Drill: Bounce gently on the balls of the feet while sustaining the belly shake.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -206,7 +199,6 @@ MUSIC: lesson_slow
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Coordinate the shake with the jingling cadence of a waist belt.
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -214,9 +206,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid stiff, upright posture or passive torso movement, as the belly animation and feline crouch are essential.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform seated in an armless chair; execute paw gestures, head turns, and gentle rhythmic abdominal contractions in time with drum beats without standing impacts. · For children: 'Tiger and Hunter' freeze game: children prowl and shake bells while drums play, freezing in a tiger pose whenever the drumming halts.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform seated in an armless chair; execute paw gestures, head turns, and gentle rhythmic abdominal contractions in time with drum beats without standing impacts. · For children: 'Tiger and Hunter' freeze game: children prowl and shake bells while drums play, freezing in a tiger pose whenever the drumming halts. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: .
@@ -226,18 +216,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Isolate abdominal pulses while stepping to percussion..
+NARRATION: You can now: the building the dance of Puli Kali.
 NARRATION: The founding historical figure is Rama Varma Sakthan Thampuran, the Maharaja of Cochin who introduced the tradition over two centuries ago.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Execute explosive leaps and theatrical dodging with a partner. · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Puli Kali · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Execute explosive leaps and theatrical dodging with a partner..
-NARRATION: Level: The Mock Hunt. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Puli Kali.
+NARRATION: Level: advanced. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -260,14 +250,12 @@ NEEDS: tempo, meter
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Execute a forward spring or mock pounce, landing softly on flexed knees with arms raised.
 NARRATION: Step 2: Circle an opponent or hunter in a predatory posture while shaking the waist to sound the belt bells.
-NARRATION: Drill: Spring forward from a crouch into a landing with soft knees.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Hunt Skirmish: Mock theatrical combat where dancers leap, evade, and engage performers dressed as hunters.
-NARRATION: Drill: Enact evasion footwork shifting rapidly left and right.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -276,7 +264,6 @@ MUSIC: lesson_slow
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Combine prowl, belly shake, and mock-combat into a continuous loop.
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -284,9 +271,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid stiff, upright posture or passive torso movement, as the belly animation and feline crouch are essential.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform seated in an armless chair; execute paw gestures, head turns, and gentle rhythmic abdominal contractions in time with drum beats without standing impacts. · For children: 'Tiger and Hunter' freeze game: children prowl and shake bells while drums play, freezing in a tiger pose whenever the drumming halts.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform seated in an armless chair; execute paw gestures, head turns, and gentle rhythmic abdominal contractions in time with drum beats without standing impacts. · For children: 'Tiger and Hunter' freeze game: children prowl and shake bells while drums play, freezing in a tiger pose whenever the drumming halts. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: .
@@ -296,7 +281,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Execute explosive leaps and theatrical dodging with a partner..
+NARRATION: You can now: the dancing it fully of Puli Kali.
 NARRATION: Originating from 18th-century royal patronage under Maharaja Sakthan Thampuran as Pulikkettikali, the art evolved through street groups along Pattalam Road into a community-driven civic festival.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

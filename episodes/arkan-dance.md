@@ -92,11 +92,11 @@ NARRATION: Sources: 4 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the lateral 2/4 travel · 13 min
+## Chapter 1 · First steps — the first steps of Arkan · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the lateral 2/4 travel.
-NARRATION: Level: The Foundation. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Arkan.
+NARRATION: Level: beginner. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -120,7 +120,6 @@ NEEDS: tempo
 NARRATION: Step 1: Step right foot to the side (or double stamp)
 NARRATION: Step 2: Cross left foot behind the right
 NARRATION: Footwork from the sources: Lateral travel to the right using a three-step sequence followed by a high-knee lift/hop
-NARRATION: Drill: Side-step right, cross left behind
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -129,7 +128,6 @@ COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Step right foot to the side again
 NARRATION: Step 4: Hop on the right foot while lifting the left knee high in front
-NARRATION: Drill: Practice the side-cross-side rhythm without the hop
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
@@ -138,7 +136,6 @@ COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Maintain a steady 2/4 count while walking in a circle
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -146,9 +143,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Breaking the shoulder-to-shoulder connection or losing the synchronized rhythm of the stamps
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the side-cross-side foot taps while seated, lifting the knee gently instead of hopping. · For children: The 'Lasso Game': children try to keep the circle perfectly round while the leader speeds up the music.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the side-cross-side foot taps while seated, lifting the knee gently instead of hopping. · For children: The 'Lasso Game': children try to keep the circle perfectly round while the leader speeds up the music. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).
@@ -158,18 +153,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the lateral 2/4 travel.
+NARRATION: You can now: the first steps of Arkan.
 NARRATION: Originally a ritual initiation into manhood, the Arkan now serves as a symbol of Hutsul identity and a staple of both community celebrations and professional folk dance repertoires.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Incorporate the signature high-knee hop · 13 min
+## Chapter 2 · Building the dance — the building the dance of Arkan · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Incorporate the signature high-knee hop.
-NARRATION: Level: The Hutsul Lift. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Arkan.
+NARRATION: Level: intermediate. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -192,7 +187,6 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Step right foot to the side (or double stamp)
 NARRATION: Step 2: Cross left foot behind the right
-NARRATION: Drill: Practice lifting the left knee until the thigh is parallel to the ground
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -202,7 +196,6 @@ COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
 NARRATION: Step 3: Step right foot to the side again
 NARRATION: Step 4: Hop on the right foot while lifting the left knee high in front
 NARRATION: Arkan Step: Side-step, cross-behind, side-step, and a high-knee hop
-NARRATION: Drill: Add a small hop on the right foot during the knee lift
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -212,7 +205,6 @@ COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Combine the three steps with the final hop
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -220,9 +212,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Breaking the shoulder-to-shoulder connection or losing the synchronized rhythm of the stamps
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the side-cross-side foot taps while seated, lifting the knee gently instead of hopping. · For children: The 'Lasso Game': children try to keep the circle perfectly round while the leader speeds up the music.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the side-cross-side foot taps while seated, lifting the knee gently instead of hopping. · For children: The 'Lasso Game': children try to keep the circle perfectly round while the leader speeds up the music. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).
@@ -232,18 +222,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Incorporate the signature high-knee hop.
+NARRATION: You can now: the building the dance of Arkan.
 NARRATION: While individual historical creators are not named, the dance is central to the repertoire of professional Ukrainian ensembles such as Vesnianka, Barvinok, and Rosi Svitanku.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Synchronize with the group · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Arkan · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Synchronize with the group.
-NARRATION: Level: The Chain. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Arkan.
+NARRATION: Level: advanced. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -266,7 +256,6 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Step right foot to the side again
 NARRATION: Step 2: Hop on the right foot while lifting the left knee high in front
-NARRATION: Drill: Lock arms on shoulders with partners
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -274,7 +263,6 @@ COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Arkan Step: Side-step, cross-behind, side-step, and a high-knee hop
-NARRATION: Drill: Perform the full Arkan step in unison
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -284,7 +272,6 @@ COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Increase tempo gradually while maintaining the shoulder grip
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -292,9 +279,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Breaking the shoulder-to-shoulder connection or losing the synchronized rhythm of the stamps
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the side-cross-side foot taps while seated, lifting the knee gently instead of hopping. · For children: The 'Lasso Game': children try to keep the circle perfectly round while the leader speeds up the music.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the side-cross-side foot taps while seated, lifting the knee gently instead of hopping. · For children: The 'Lasso Game': children try to keep the circle perfectly round while the leader speeds up the music. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).
@@ -304,7 +289,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Synchronize with the group.
+NARRATION: You can now: the dancing it fully of Arkan.
 NARRATION: Arkan is a subclass of Ukrainian folk dance specifically belonging to the Hutsul ethnic tradition.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

@@ -2,7 +2,7 @@
  "slug": "theyyam-india",
  "name": "Theyyam",
  "pack_version": "e2",
- "built_at": "2026-12-26T03:48:19Z",
+ "built_at": "2026-12-26T07:57:21Z",
  "researched_at": "2026-12-18T16:40:01Z",
  "qc_score": 9.85,
  "status": "withheld-chapters",
@@ -125,7 +125,7 @@
      "Music forms an essential structural core of Theyyam, accompanying both the vocal invocations and the physical choreography.",
      "During the preliminary Thottam phase, the performer along with specialized drummers recites extended ritual songs (Thottam Pattu) detailing the deity's history and mythology.",
      "Listen for the chenda, tudi, veekni, kuzhal.",
-     "The pulse is Additive folk rhythm patterns driving footwork at about 140 beats a minute.",
+     "The pulse is Additive folk rhythm patterns driving footwork.",
      "Hypnotic, loud percussion dominated by the piercing tones of the kuzhal double-reed horn and the sharp, thunderous beats of the chenda drum, punctuated by live vocal recitations of ancient ritual songs."
     ],
     "on_screen": [
@@ -133,7 +133,10 @@
      "Verified recording — MISSING",
      "Waveform or rhythm-pattern graphic: Rhythmic patterns played on chenda and tudi driving eight-step Kalaasams"
     ],
-    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original"
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "tempo"
+    ]
    },
    {
     "code": "costume",
@@ -213,7 +216,7 @@
   "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
   "rights_status": "not_assessed",
   "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
-  "tempo_bpm": 140,
+  "tempo_bpm": null,
   "meter": "Additive folk rhythm patterns driving footwork",
   "rhythm_pattern": "Rhythmic patterns played on chenda and tudi driving eight-step Kalaasams",
   "instruments": [
@@ -233,7 +236,7 @@
   ],
   "sound_description": "Hypnotic, loud percussion dominated by the piercing tones of the kuzhal double-reed horn and the sharp, thunderous beats of the chenda drum, punctuated by live vocal recitations of ancient ritual songs.",
   "listen_before_composing": [],
-  "prompt": "Original instrumental composition in the musical world of Theyyam (India). Meter Additive folk rhythm patterns driving footwork. Tempo about 140 bpm. Rhythm pattern: Rhythmic patterns played on chenda and tudi driving eight-step Kalaasams. Instruments: chenda, tudi, veekni, kuzhal. Vocal style: Resonant, narrative ritual chanting (Thottam Pattu) reciting deity myths and lineage. Form: Two-part structure: preliminary vocal invocation (Thottam/Vellattam) followed by high-tempo instrumental percussion driving divine possession dance. Mood: sacred, intense, ecstatic, devotional, trance. It should sound like this: Hypnotic, loud percussion dominated by the piercing tones of the kuzhal double-reed horn and the sharp, thunderous beats of the chenda drum, punctuated by live vocal recitations of ancient ritual songs. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "prompt": "Original instrumental composition in the musical world of Theyyam (India). Meter Additive folk rhythm patterns driving footwork. Rhythm pattern: Rhythmic patterns played on chenda and tudi driving eight-step Kalaasams. Instruments: chenda, tudi, veekni, kuzhal. Vocal style: Resonant, narrative ritual chanting (Thottam Pattu) reciting deity myths and lineage. Form: Two-part structure: preliminary vocal invocation (Thottam/Vellattam) followed by high-tempo instrumental percussion driving divine possession dance. Mood: sacred, intense, ecstatic, devotional, trance. It should sound like this: Hypnotic, loud percussion dominated by the piercing tones of the kuzhal double-reed horn and the sharp, thunderous beats of the chenda drum, punctuated by live vocal recitations of ancient ritual songs. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
   "tracks": [
    {
     "id": "theme",
@@ -249,13 +252,13 @@
     "id": "lesson_slow",
     "use": "chapters: step practice",
     "length_s": 240,
-    "tempo_bpm": 98
+    "tempo_bpm": null
    },
    {
     "id": "lesson_full",
     "use": "chapters: dance it to the music",
     "length_s": 240,
-    "tempo_bpm": 140
+    "tempo_bpm": null
    }
   ],
   "rules": [
@@ -426,6 +429,7 @@
  },
  "teaching_formula": null,
  "gaps": [
+  "tempo (bpm)",
   "a verified recording to listen to"
  ],
  "sources": [
@@ -438,6 +442,6 @@
  "claims_verified": 7,
  "claims": 7,
  "polished": false,
- "input_fingerprint": "637fe977e0b51e0596d2b0697b33ce6b6c1f73be2fbea0e7cfd2f65dbca91a10",
+ "input_fingerprint": "7c75bab3e77d708074f7b91926f3dfa61a0752a10b44f911aa87701531077604",
  "hero_checked": "pass"
 }

@@ -2,7 +2,7 @@
  "slug": "samba-funk",
  "name": "Samba funk",
  "pack_version": "e2",
- "built_at": "2026-12-26T03:48:19Z",
+ "built_at": "2026-12-26T07:57:21Z",
  "researched_at": "2026-12-16T05:32:40Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -125,7 +125,7 @@
      "Samba funk is built on a blend of binary samba measures and quaternary funk measures.",
      "The instrumentation typically includes keyboards (Rhodes electric piano, clavinet), electric guitar with wah-wah effects, bass guitar, drums, and percussion.",
      "Listen for the Rhodes electric piano, Clavinet, Moog synthesizer, Oberheim synthesizer.",
-     "The pulse is 4/4 at about 102 beats a minute.",
+     "The pulse is 4/4.",
      "A dense, groovy mix of 1970s analog synthesizers and sharp electric guitar wah-wah, driven by a bass line that oscillates between Brazilian swing and American funk."
     ],
     "on_screen": [
@@ -133,7 +133,10 @@
      "Listen later: Som, Sangue e Raça — Dom Salvador e Grupo Abolição; Maria Fumaça — Banda Black Rio; Maria Fumaça — Banda Black Rio (1977)",
      "Waveform or rhythm-pattern graphic: A blend of binary samba syncopation and quaternary funk backbeats"
     ],
-    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original"
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "tempo"
+    ]
    },
    {
     "code": "costume",
@@ -219,16 +222,16 @@
   {
    "chapter": 1,
    "title": "First steps",
-   "goal": "Master the funk-samba rhythm",
-   "level": "1",
+   "goal": "the first steps of Samba funk",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 1 — First steps. Today: Master the funk-samba rhythm.",
-      "Level: 1. Difficulty of the dance overall: advanced."
+      "Chapter 1 — First steps. Today: the first steps of Samba funk.",
+      "Level: beginner. Difficulty of the dance overall: advanced."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -260,9 +263,12 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 71 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
@@ -271,8 +277,7 @@
      "narration": [
       "Step 1: Establish a samba de gafieira frame with a partner",
       "Step 2: Execute a 'broken' walk, incorporating hip-hop-influenced body isolations",
-      "Footwork from the sources: Based on samba de gafieira but with syncopated 'breaks' and pauses",
-      "Drill: Clap the binary samba beat"
+      "Footwork from the sources: Based on samba de gafieira but with syncopated 'breaks' and pauses"
      ],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); three repetitions",
@@ -288,8 +293,7 @@
      "duration_s": 150,
      "narration": [
       "Step 3: Identify a 'break' or temporal pause in the music",
-      "Step 4: Freeze the body movement instantly to create a 'photograph' effect",
-      "Drill: Clap the quaternary funk beat"
+      "Step 4: Freeze the body movement instantly to create a 'photograph' effect"
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo"
@@ -305,8 +309,7 @@
      "narration": [
       "Step A, then Step B, without stopping. Slow first.",
       "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: Step on the 'breaks' in a reference track"
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
      ],
      "on_screen": [
       "Split screen: front view / back view",
@@ -322,14 +325,10 @@
       "Avoid continuous, fluid motion without the characteristic 'breaks' or pauses"
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Focus on upper body 'funkeado' isolations and rhythmic arm pauses while seated. · For children: Musical Statues: Dancers must strike a 'photograph' pose whenever the music hits a break."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Focus on upper body 'funkeado' isolations and rhythmic arm pauses while seated.",
-      "For children: Musical Statues: Dancers must strike a 'photograph' pose whenever the music hits a break."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -342,7 +341,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 102 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -351,7 +350,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Master the funk-samba rhythm.",
+      "You can now: the first steps of Samba funk.",
       "Originally a form of countercultural expression during the military dictatorship, it represents the cross-pollination of Afro-Brazilian and African-American cultures.",
       "Next: Chapter 2."
      ],
@@ -366,16 +365,16 @@
   {
    "chapter": 2,
    "title": "Building the dance",
-   "goal": "The Funkeado Isolation",
-   "level": "2",
+   "goal": "the building the dance of Samba funk",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 2 — Building the dance. Today: The Funkeado Isolation.",
-      "Level: 2. Difficulty of the dance overall: advanced."
+      "Chapter 2 — Building the dance. Today: the building the dance of Samba funk.",
+      "Level: intermediate. Difficulty of the dance overall: advanced."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -407,17 +406,19 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 71 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
      "narration": [
-      "Step 1: Resume movement by transitioning the weight through a funkeado body roll",
-      "Drill: Torso isolations to the beat"
+      "Step 1: Resume movement by transitioning the weight through a funkeado body roll"
      ],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); three repetitions",
@@ -433,8 +434,7 @@
      "duration_s": 150,
      "narration": [
       "Photograph pause: A sudden temporal pause in movement that mimics a still photo",
-      "Movimento funkeado: A broken body movement influenced by hip-hop and soul aesthetics",
-      "Drill: Practice the 'broken' walk with a partner"
+      "Movimento funkeado: A broken body movement influenced by hip-hop and soul aesthetics"
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo",
@@ -451,8 +451,7 @@
      "narration": [
       "Step A, then Step B, without stopping. Slow first.",
       "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: Weight shifts that mimic hip-hop 'charme' style"
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
      ],
      "on_screen": [
       "Split screen: front view / back view",
@@ -468,14 +467,10 @@
       "Avoid continuous, fluid motion without the characteristic 'breaks' or pauses"
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Focus on upper body 'funkeado' isolations and rhythmic arm pauses while seated. · For children: Musical Statues: Dancers must strike a 'photograph' pose whenever the music hits a break."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Focus on upper body 'funkeado' isolations and rhythmic arm pauses while seated.",
-      "For children: Musical Statues: Dancers must strike a 'photograph' pose whenever the music hits a break."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -488,7 +483,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 102 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -497,7 +492,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: The Funkeado Isolation.",
+      "You can now: the building the dance of Samba funk.",
       "Dom Salvador is credited as the inventor of the musical genre.",
       "Next: Chapter 3."
      ],
@@ -512,16 +507,16 @@
   {
    "chapter": 3,
    "title": "Dancing it fully",
-   "goal": "The Photograph Freeze",
-   "level": "3",
+   "goal": "the dancing it fully of Samba funk",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 3 — Dancing it fully. Today: The Photograph Freeze.",
-      "Level: 3. Difficulty of the dance overall: advanced."
+      "Chapter 3 — Dancing it fully. Today: the dancing it fully of Samba funk.",
+      "Level: advanced. Difficulty of the dance overall: advanced."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -553,9 +548,12 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 71 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
@@ -563,8 +561,7 @@
      "duration_s": 150,
      "narration": [
       "Step 1: Freeze the body movement instantly to create a 'photograph' effect",
-      "Step 2: Resume movement by transitioning the weight through a funkeado body roll",
-      "Drill: Dance a basic gafieira sequence"
+      "Step 2: Resume movement by transitioning the weight through a funkeado body roll"
      ],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); three repetitions",
@@ -580,8 +577,7 @@
      "duration_s": 150,
      "narration": [
       "Photograph pause: A sudden temporal pause in movement that mimics a still photo",
-      "Movimento funkeado: A broken body movement influenced by hip-hop and soul aesthetics",
-      "Drill: Freeze instantly on a random musical cue"
+      "Movimento funkeado: A broken body movement influenced by hip-hop and soul aesthetics"
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo",
@@ -598,8 +594,7 @@
      "narration": [
       "Step A, then Step B, without stopping. Slow first.",
       "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: Hold a 'photograph' pose for 2 beats before resuming"
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
      ],
      "on_screen": [
       "Split screen: front view / back view",
@@ -615,14 +610,10 @@
       "Avoid continuous, fluid motion without the characteristic 'breaks' or pauses"
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Focus on upper body 'funkeado' isolations and rhythmic arm pauses while seated. · For children: Musical Statues: Dancers must strike a 'photograph' pose whenever the music hits a break."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Focus on upper body 'funkeado' isolations and rhythmic arm pauses while seated.",
-      "For children: Musical Statues: Dancers must strike a 'photograph' pose whenever the music hits a break."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -635,7 +626,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 102 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -644,7 +635,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: The Photograph Freeze.",
+      "You can now: the dancing it fully of Samba funk.",
       "Samba funk is a subgenre of samba and funk.",
       "You know the dance. Go and dance it with people."
      ],
@@ -661,7 +652,7 @@
   "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
   "rights_status": "not_assessed",
   "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
-  "tempo_bpm": 102,
+  "tempo_bpm": null,
   "meter": "4/4",
   "rhythm_pattern": "A blend of binary samba syncopation and quaternary funk backbeats",
   "instruments": [
@@ -689,7 +680,7 @@
    "Maria Fumaça — Banda Black Rio",
    "Maria Fumaça — Banda Black Rio (1977)"
   ],
-  "prompt": "Original instrumental composition in the musical world of Samba funk (Brazil). Meter 4/4. Tempo about 102 bpm. Rhythm pattern: A blend of binary samba syncopation and quaternary funk backbeats. Instruments: Rhodes electric piano, Clavinet, Moog synthesizer, Oberheim synthesizer, Electric guitar with wah-wah, Electric bass, Drums, Percussion. Vocal style: Soulful, rhythmic, often featuring call-and-response or gritty delivery. Form: Verse-chorus with extended instrumental breaks for dancing. Mood: contagious, hybrid, gritty, urban, syncopated. It should sound like this: A dense, groovy mix of 1970s analog synthesizers and sharp electric guitar wah-wah, driven by a bass line that oscillates between Brazilian swing and American funk. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "prompt": "Original instrumental composition in the musical world of Samba funk (Brazil). Meter 4/4. Rhythm pattern: A blend of binary samba syncopation and quaternary funk backbeats. Instruments: Rhodes electric piano, Clavinet, Moog synthesizer, Oberheim synthesizer, Electric guitar with wah-wah, Electric bass, Drums, Percussion. Vocal style: Soulful, rhythmic, often featuring call-and-response or gritty delivery. Form: Verse-chorus with extended instrumental breaks for dancing. Mood: contagious, hybrid, gritty, urban, syncopated. It should sound like this: A dense, groovy mix of 1970s analog synthesizers and sharp electric guitar wah-wah, driven by a bass line that oscillates between Brazilian swing and American funk. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
   "tracks": [
    {
     "id": "theme",
@@ -705,13 +696,13 @@
     "id": "lesson_slow",
     "use": "chapters: step practice",
     "length_s": 240,
-    "tempo_bpm": 71
+    "tempo_bpm": null
    },
    {
     "id": "lesson_full",
     "use": "chapters: dance it to the music",
     "length_s": 240,
-    "tempo_bpm": 102
+    "tempo_bpm": null
    }
   ],
   "rules": [
@@ -770,6 +761,7 @@
   "steps_as_taught": []
  },
  "gaps": [
+  "tempo (bpm)",
   "the hero video's vision check",
   "licensed images (3 needed)",
   "licensed reference footage"
@@ -783,6 +775,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "fc94fd8d31659ab1fbb8083faf9d5dfda0f0f3574be2ee7d7554ec506ad647d1",
+ "input_fingerprint": "95a31d0b38cfede54672a6b777fe9a892cde2f5e5854cc0b9217cc3400cc3cfc",
  "hero_checked": "fail"
 }

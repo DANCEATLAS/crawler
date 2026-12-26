@@ -93,11 +93,11 @@ NARRATION: Sources: 5 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master basic strut and high kick · 13 min
+## Chapter 1 · First steps — the first steps of Cakewalk · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master basic strut and high kick.
-NARRATION: Level: Beginner. Difficulty of the dance overall: beginner to intermediate.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Cakewalk.
+NARRATION: Level: beginner. Difficulty of the dance overall: beginner to intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -120,7 +120,6 @@ NEEDS: tempo
 NARRATION: Step 1: Couples link arms and stand erect with slight backward tilt of upper body
 NARRATION: Step 2: Step forward with right foot, lifting knee high in a strut
 NARRATION: Footwork from the sources: High-stepping kicks alternating with slides and struts, performed in time with syncopated rhythm
-NARRATION: Drill: Practice erect posture with slight backward tilt
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 8
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -129,7 +128,6 @@ COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Slide left foot forward smoothly to meet right
 NARRATION: Step 4: Perform a high kick with right leg
-NARRATION: Drill: Step forward with high knee lift
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
@@ -138,7 +136,6 @@ COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Perform alternating high kicks in time
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -147,9 +144,7 @@ MUSIC: lesson_slow then lesson_full
 NARRATION: Avoid losing posture or rhythm; do not perform jumps that risk injury; respect cultural origins and avoid caricature
 NARRATION: Teachers of this dance warn against: legs too high initially
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: For children: Simplified procession walk with playful struts and gentle kicks
 MUSIC: silence
-OPTIONS: For children: Simplified procession walk with playful struts and gentle kicks (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4-5-6-7-8.
@@ -159,18 +154,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master basic strut and high kick.
+NARRATION: You can now: the first steps of Cakewalk.
 NARRATION: Originally danced at plantation gatherings, especially on Sundays or winter evenings when work was light, the cakewalk was both entertainment and covert satire of slaveholder culture.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Add slides and turns · 13 min
+## Chapter 2 · Building the dance — the building the dance of Cakewalk · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Add slides and turns.
-NARRATION: Level: Intermediate. Difficulty of the dance overall: beginner to intermediate.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Cakewalk.
+NARRATION: Level: intermediate. Difficulty of the dance overall: beginner to intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -192,7 +187,6 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Repeat with left leg stepping and kicking
 NARRATION: Step 2: Alternate struts and slides in time with music
-NARRATION: Drill: Incorporate smooth slides between steps
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 8
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -201,7 +195,6 @@ COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: High Kick: A pronounced upward kick with the leg while maintaining erect posture
 NARRATION: Strut: A proud, exaggerated step with lifted knees and pointed toes
-NARRATION: Drill: Practice turning in procession formation
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -211,7 +204,6 @@ COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Introduce expressive arm and hand gestures
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -220,9 +212,7 @@ MUSIC: lesson_slow then lesson_full
 NARRATION: Avoid losing posture or rhythm; do not perform jumps that risk injury; respect cultural origins and avoid caricature
 NARRATION: Teachers of this dance warn against: legs too high initially
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: For children: Simplified procession walk with playful struts and gentle kicks
 MUSIC: silence
-OPTIONS: For children: Simplified procession walk with playful struts and gentle kicks (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4-5-6-7-8.
@@ -232,18 +222,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Add slides and turns.
+NARRATION: You can now: the building the dance of Cakewalk.
 NARRATION: Charles E. Johnson and his wife Dora Dean were celebrated cakewalk performers who popularized the dance on stage in the 1890s.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Improvise with style and timing · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Cakewalk · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Improvise with style and timing.
-NARRATION: Level: Advanced. Difficulty of the dance overall: beginner to intermediate.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Cakewalk.
+NARRATION: Level: advanced. Difficulty of the dance overall: beginner to intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -265,7 +255,6 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Repeat with left leg stepping and kicking
 NARRATION: Step 2: Alternate struts and slides in time with music
-NARRATION: Drill: Experiment with timing variations
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 8
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -273,7 +262,6 @@ COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Slide: Smooth gliding step forward to meet the other foot
-NARRATION: Drill: Add playful facial expressions
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -283,7 +271,6 @@ COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Use props like canes or hats tastefully
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -292,9 +279,7 @@ MUSIC: lesson_slow then lesson_full
 NARRATION: Avoid losing posture or rhythm; do not perform jumps that risk injury; respect cultural origins and avoid caricature
 NARRATION: Teachers of this dance warn against: legs too high initially
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: For children: Simplified procession walk with playful struts and gentle kicks
 MUSIC: silence
-OPTIONS: For children: Simplified procession walk with playful struts and gentle kicks (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4-5-6-7-8.
@@ -304,7 +289,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Improvise with style and timing.
+NARRATION: You can now: the dancing it fully of Cakewalk.
 NARRATION: The cakewalk descends from African American ring shout dances and European couple dances like the Grand March.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

@@ -27,7 +27,7 @@
   ],
   "rhythm": "Quick-Quick-Slow (4/4 time signature)",
   "meter": "4/4",
-  "tempo": "110-160",
+  "tempo": "not described in sources",
   "counted_steps_from_lessons": [
    {
     "name": "The Basic",
@@ -230,10 +230,9 @@
  },
  "next": {
   "entry": {
-   "score": 57,
+   "score": 52,
    "because": [
     "its profile says of its difficulty: intermediate",
-    "its music can be as slow as 110 beats a minute",
     "a lesson was found",
     "its steps are on record with counts",
     "its page holds everything on the starting line"
@@ -271,19 +270,19 @@
     ]
    },
    {
-    "slug": "bachata-dance",
-    "name": "Bachata (dance)",
-    "ready": true,
-    "why": [
-     "same family of dances",
-     "same meter",
-     "tempos that overlap"
-    ]
-   },
-   {
     "slug": "forro",
     "name": "Forro",
     "ready": true,
+    "why": [
+     "same country",
+     "same meter",
+     "both danced in a pair"
+    ]
+   },
+   {
+    "slug": "samba-funk",
+    "name": "Samba funk",
+    "ready": false,
     "why": [
      "same country",
      "same meter",
@@ -295,8 +294,8 @@
  "care": {
   "taught": true,
   "where_it_belongs": "Performed at summer carnivals, beach resorts, and social lambaterias, Lambada carried sensory and intimate associations, earning the popular tag 'forbidden dance' due to its close torso contact and lineage from maxixe.",
-  "seated_version": "Perform side-to-side torso sways and gentle head releases while seated upright in a supportive chair.",
-  "seated_version_is": "proposed by the writer of the profile from the dance's description; no teacher's lesson and no published source stands behind it; not to be offered as advice"
+  "seated_version": null,
+  "seated_version_is": "none is held: no lesson made for seated dancers was looked for yet, and what the writer of a profile proposed by itself is carried for no dance"
  },
  "held": {
   "film": {
@@ -395,7 +394,6 @@
    "tempo": {
     "grade": "held",
     "kinds": [
-     "words",
      "measure",
      "film"
     ],
@@ -439,5 +437,5 @@
   }
  },
  "more": "d/lambada.json",
- "updated": "2026-12-23"
+ "updated": "2026-12-26"
 }

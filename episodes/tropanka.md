@@ -83,11 +83,11 @@ NARRATION: Sources: 2 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Establish line formation and grounded earthy posture · 13 min
+## Chapter 1 · First steps — the first steps of Tropanka · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Establish line formation and grounded earthy posture.
-NARRATION: Level: Level 1: Stances and Hand Hold. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Tropanka.
+NARRATION: Level: beginner. Difficulty of the dance overall: beginner.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -109,7 +109,6 @@ NEEDS: tempo
 NARRATION: Step 1: Join hands in a line or arc formation, facing inward.
 NARRATION: Step 2: Execute steps with heavy, earthy styling and grounded knees.
 NARRATION: Footwork from the sources: Foot stamps with grounded steps
-NARRATION: Drill: Practice holding hands in an arc while maintaining a low, heavy posture.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -118,7 +117,6 @@ COUNTS: 1-cia 1-cia 1-cia-cia / shuffle step · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Perform deliberate foot stamps into the floor.
 NARRATION: Step 4: Coordinate footwork with pumping arm motions.
-NARRATION: Drill: Weight shifts with knee bends to establish the grounded feel.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-cia 1-cia 1-cia-cia / shuffle step · repetitions: 3
@@ -134,9 +132,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid light, ungrounded posture that lacks the heavy earthy character.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform seated in a chair facing forward, tapping and stamping feet alternate-style while performing gentle arm pumping motions. · For children: Follow-the-leader circle game where children take turns leading the line with different heavy stamping patterns and arm pumps.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform seated in a chair facing forward, tapping and stamping feet alternate-style while performing gentle arm pumping motions. · For children: Follow-the-leader circle game where children take turns leading the line with different heavy stamping patterns and arm pumps. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-cia 1-cia 1-cia-cia / shuffle step.
@@ -146,18 +142,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Establish line formation and grounded earthy posture.
+NARRATION: You can now: the first steps of Tropanka.
 NARRATION: Originally performed by men in village contexts, Tropanka is today performed in mixed social lines, international Bulgarian folk dance ensembles, and educational settings.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Master foot stamps in 2/4 meter · 13 min
+## Chapter 2 · Building the dance — the building the dance of Tropanka · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Master foot stamps in 2/4 meter.
-NARRATION: Level: Level 2: Foot Stamps and Rhythm. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Tropanka.
+NARRATION: Level: intermediate. Difficulty of the dance overall: beginner.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -178,7 +174,6 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Join hands in a line or arc formation, facing inward.
 NARRATION: Step 2: Execute steps with heavy, earthy styling and grounded knees.
-NARRATION: Drill: Single foot stamps on count 1 in 2/4 time.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -189,7 +184,6 @@ NARRATION: Step 3: Perform deliberate foot stamps into the floor.
 NARRATION: Step 4: Coordinate footwork with pumping arm motions.
 NARRATION: Foot stamps: Rhythmic, forceful stamps against the floor.
 NARRATION: Pumping arm motions: Dynamic pumping movements of the arms while maintaining joined hands in the line.
-NARRATION: Drill: Alternating foot stamps while moving laterally in the line.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -206,9 +200,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid light, ungrounded posture that lacks the heavy earthy character.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform seated in a chair facing forward, tapping and stamping feet alternate-style while performing gentle arm pumping motions. · For children: Follow-the-leader circle game where children take turns leading the line with different heavy stamping patterns and arm pumps.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform seated in a chair facing forward, tapping and stamping feet alternate-style while performing gentle arm pumping motions. · For children: Follow-the-leader circle game where children take turns leading the line with different heavy stamping patterns and arm pumps. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-cia 1-cia 1-cia-cia / shuffle step.
@@ -218,17 +210,17 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master foot stamps in 2/4 meter.
+NARRATION: You can now: the building the dance of Tropanka.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Combine arm pumping with rhythmic stamping · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Tropanka · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Combine arm pumping with rhythmic stamping.
-NARRATION: Level: Level 3: Arm Pumping and Full Integration. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Tropanka.
+NARRATION: Level: advanced. Difficulty of the dance overall: beginner.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -249,7 +241,6 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Perform deliberate foot stamps into the floor.
 NARRATION: Step 2: Coordinate footwork with pumping arm motions.
-NARRATION: Drill: Isolate pumping arm motions while standing in line.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -258,7 +249,6 @@ COUNTS: 1-cia 1-cia 1-cia-cia / shuffle step · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Foot stamps: Rhythmic, forceful stamps against the floor.
 NARRATION: Pumping arm motions: Dynamic pumping movements of the arms while maintaining joined hands in the line.
-NARRATION: Drill: Full sequence integrating hand hold, lateral movement, foot stamps, and arm pumping.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -275,9 +265,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid light, ungrounded posture that lacks the heavy earthy character.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform seated in a chair facing forward, tapping and stamping feet alternate-style while performing gentle arm pumping motions. · For children: Follow-the-leader circle game where children take turns leading the line with different heavy stamping patterns and arm pumps.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform seated in a chair facing forward, tapping and stamping feet alternate-style while performing gentle arm pumping motions. · For children: Follow-the-leader circle game where children take turns leading the line with different heavy stamping patterns and arm pumps. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-cia 1-cia 1-cia-cia / shuffle step.
@@ -287,7 +275,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Combine arm pumping with rhythmic stamping.
+NARRATION: You can now: the dancing it fully of Tropanka.
 NARRATION: Tropanka is a Bulgarian line dance from Dobrudzha that shares structural features with other Balkan line dance traditions, including village-specific variations and a transition from male-only to mixed-gender participation.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

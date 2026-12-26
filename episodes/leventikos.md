@@ -83,10 +83,10 @@ NARRATION: Sources: 2 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Clap and step the basic five-beat asymmetric pulse. · 13 min
+## Chapter 1 · First steps — the first steps of Leventikos · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Clap and step the basic five-beat asymmetric pulse..
+NARRATION: Chapter 1 — First steps. Today: the first steps of Leventikos.
 NARRATION: Level: beginner. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
@@ -109,7 +109,6 @@ NEEDS: tempo
 NARRATION: Step 1: Slow step on the first primary beat
 NARRATION: Step 2: Quick step on the second beat
 NARRATION: Footwork from the sources: slow-quick-quick-slow-quick pattern matching five beats of varying length
-NARRATION: Drill: Count aloud the 12/8 asymmetric groupings.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -118,7 +117,6 @@ COUNTS: count the 12/8 and 16/8 asymmetric bar out loud, then in pairs of bars �
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Quick step on the third beat
 NARRATION: Step 4: Slow step on the fourth beat
-NARRATION: Drill: Step slow-quick-quick-slow-quick in place to a steady drum cue.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: count the 12/8 and 16/8 asymmetric bar out loud, then in pairs of bars · repetitions: 3
@@ -133,9 +131,7 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 ON SCREEN: Correction withheld until evidence is available
-ON SCREEN: Options card: Seated or supported option: Seated rhythmic foot tapping following the slow-quick-quick-slow-quick timing. · For children: Group hand-holding circle game stepping to asymmetric claps.
 MUSIC: silence
-OPTIONS: Seated or supported option: Seated rhythmic foot tapping following the slow-quick-quick-slow-quick timing. · For children: Group hand-holding circle game stepping to asymmetric claps. (options are derived teaching suggestions, not facts from the sources)
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
@@ -146,17 +142,17 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Clap and step the basic five-beat asymmetric pulse..
+NARRATION: You can now: the first steps of Leventikos.
 NARRATION: Performed in community contexts across western Macedonia, the Buvčansko theme has also entered popular culture through its inclusion in Civilization VI.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Adapt footwork to tempo shifts between 12/8 and 16/8 variations. · 13 min
+## Chapter 2 · Building the dance — the building the dance of Leventikos · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Adapt footwork to tempo shifts between 12/8 and 16/8 variations..
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Leventikos.
 NARRATION: Level: intermediate. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
@@ -177,7 +173,6 @@ NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Quick step on the final beat
-NARRATION: Drill: Practice transitioning foot timing on the tune Ibraim Odza.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -199,9 +194,7 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 ON SCREEN: Correction withheld until evidence is available
-ON SCREEN: Options card: Seated or supported option: Seated rhythmic foot tapping following the slow-quick-quick-slow-quick timing. · For children: Group hand-holding circle game stepping to asymmetric claps.
 MUSIC: silence
-OPTIONS: Seated or supported option: Seated rhythmic foot tapping following the slow-quick-quick-slow-quick timing. · For children: Group hand-holding circle game stepping to asymmetric claps. (options are derived teaching suggestions, not facts from the sources)
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
@@ -212,7 +205,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Adapt footwork to tempo shifts between 12/8 and 16/8 variations..
+NARRATION: You can now: the building the dance of Leventikos.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
@@ -264,9 +257,7 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 ON SCREEN: Correction withheld until evidence is available
-ON SCREEN: Options card: Seated or supported option: Seated rhythmic foot tapping following the slow-quick-quick-slow-quick timing. · For children: Group hand-holding circle game stepping to asymmetric claps.
 MUSIC: silence
-OPTIONS: Seated or supported option: Seated rhythmic foot tapping following the slow-quick-quick-slow-quick timing. · For children: Group hand-holding circle game stepping to asymmetric claps. (options are derived teaching suggestions, not facts from the sources)
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`

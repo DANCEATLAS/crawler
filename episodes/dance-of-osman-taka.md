@@ -87,11 +87,11 @@ NARRATION: Sources: 3 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the slow-quick-quick rhythm. · 13 min
+## Chapter 1 · First steps — the first steps of Dance of Osman Taka · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the slow-quick-quick rhythm..
-NARRATION: Level: Beginner. Difficulty of the dance overall: advanced.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Dance of Osman Taka.
+NARRATION: Level: beginner. Difficulty of the dance overall: advanced.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -114,7 +114,6 @@ NEEDS: tempo
 NARRATION: Step 1: Slow step
 NARRATION: Step 2: Quick step
 NARRATION: Footwork from the sources: Slow-quick-quick pattern.
-NARRATION: Drill: Rhythmic walking
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -122,7 +121,6 @@ COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Quick step
-NARRATION: Drill: Step timing practice
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
@@ -138,9 +136,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid poor grip or lack of coordination, as the bridge formation requires significant physical stability.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the arm and upper body movements while seated, focusing on the 90-degree elbow bend and rhythmic hand gestures. · For children: A game where children hold hands in a line and practice the slow-quick-quick rhythm while moving in a circle.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the arm and upper body movements while seated, focusing on the 90-degree elbow bend and rhythmic hand gestures. · For children: A game where children hold hands in a line and practice the slow-quick-quick rhythm while moving in a circle. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).
@@ -150,18 +146,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the slow-quick-quick rhythm..
+NARRATION: You can now: the first steps of Dance of Osman Taka.
 NARRATION: The dance is performed at national occasions in Albania and is a core part of the Cham Albanian musical repertoire.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Learn the row formation and hand-holding. · 13 min
+## Chapter 2 · Building the dance — the building the dance of Dance of Osman Taka · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Learn the row formation and hand-holding..
-NARRATION: Level: Intermediate. Difficulty of the dance overall: advanced.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Dance of Osman Taka.
+NARRATION: Level: intermediate. Difficulty of the dance overall: advanced.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -183,7 +179,6 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Slow step
 NARRATION: Step 2: Quick step
-NARRATION: Drill: Group alignment
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -192,7 +187,6 @@ COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Quick step
 NARRATION: The Bridge: Lead dancer drops to knees, arches back, and extends chest upward to form a platform.
-NARRATION: Drill: Elbow positioning
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -209,9 +203,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid poor grip or lack of coordination, as the bridge formation requires significant physical stability.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the arm and upper body movements while seated, focusing on the 90-degree elbow bend and rhythmic hand gestures. · For children: A game where children hold hands in a line and practice the slow-quick-quick rhythm while moving in a circle.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the arm and upper body movements while seated, focusing on the 90-degree elbow bend and rhythmic hand gestures. · For children: A game where children hold hands in a line and practice the slow-quick-quick rhythm while moving in a circle. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).
@@ -221,18 +213,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Learn the row formation and hand-holding..
+NARRATION: You can now: the building the dance of Dance of Osman Taka.
 NARRATION: Osman Taka, a 19th-century Cham Albanian guerrilla fighter.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Understand the bridge formation mechanics. · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Dance of Osman Taka · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Understand the bridge formation mechanics..
-NARRATION: Level: Advanced. Difficulty of the dance overall: advanced.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Dance of Osman Taka.
+NARRATION: Level: advanced. Difficulty of the dance overall: advanced.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -254,7 +246,6 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Quick step
 NARRATION: Step 2: Quick step
-NARRATION: Drill: Core stability exercises
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -262,7 +253,6 @@ COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: The Bridge: Lead dancer drops to knees, arches back, and extends chest upward to form a platform.
-NARRATION: Drill: Safe weight distribution
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -279,9 +269,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid poor grip or lack of coordination, as the bridge formation requires significant physical stability.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the arm and upper body movements while seated, focusing on the 90-degree elbow bend and rhythmic hand gestures. · For children: A game where children hold hands in a line and practice the slow-quick-quick rhythm while moving in a circle.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the arm and upper body movements while seated, focusing on the 90-degree elbow bend and rhythmic hand gestures. · For children: A game where children hold hands in a line and practice the slow-quick-quick rhythm while moving in a circle. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).
@@ -291,7 +279,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Understand the bridge formation mechanics..
+NARRATION: You can now: the dancing it fully of Dance of Osman Taka.
 NARRATION: It is a variation of the older Çamçe dance and shares stylistic similarities with the Arvanitiko and Tsamiko dances.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

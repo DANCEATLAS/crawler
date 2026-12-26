@@ -2,7 +2,7 @@
 
 *Status: draft · built 2026-12-26 · judge 9.85 · 6/6 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): the hero video's vision check; licensed images (3 needed)
+**Gaps** (handed to the research queue): tempo (bpm); the hero video's vision check; licensed images (3 needed)
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)
@@ -47,12 +47,13 @@ MUSIC: diegetic (the video's own sound), underscore under narration
 NARRATION: Early zarabandas were sung compositions accompanied by baroque guitar, castanets, and percussion instruments such as drums.
 NARRATION: The lyrics focused on picaresque, satirical, or erotic themes.
 NARRATION: Listen for the Baroque guitar, Castanets, Harpsichord, Lute.
-NARRATION: The pulse is 3/4 or 3/2 at about 65 beats a minute.
+NARRATION: The pulse is 3/4 or 3/2.
 NARRATION: A grave, stately triple-metre piece marked by a sustained second beat, rich binary phrasing, harmonic depth, and serious, elegant melodic contour.
 ON SCREEN: Instrument names on screen as each is mentioned
 ON SCREEN: Listen later: Keyboard Suite in D minor HWV 437: Sarabande — George Frideric Handel; Suite for Solo Cello No. 5 in C minor BWV 1011: Sarabande — Johann Sebastian Bach; Peer Gynt Suites no. 1 and no. 2 – Holberg Suite op. 40 – Hochzeitstag auf Troldhaugen — Edvard Grieg (1990)
 ON SCREEN: Waveform or rhythm-pattern graphic: Crotchet - Dotted Crotchet - Quaver (emphasis/prolongation on beat 2)
 MUSIC: the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original
+NEEDS: tempo
 
 ### 6. The costume and the setting (60 s) · `costume`
 NARRATION: Popular 16th-century performances took place outdoors in city squares, street religious processions, and taverns, where dancers dressed in folk attire suitable for energetic movement.
@@ -94,11 +95,11 @@ NARRATION: Sources: 9 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the 3/4 pulse with sustained second-beat weight transfer. · 13 min
+## Chapter 1 · First steps — the first steps of Sarabande · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the 3/4 pulse with sustained second-beat weight transfer..
-NARRATION: Level: Beginner. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Sarabande.
+NARRATION: Level: beginner. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -114,14 +115,14 @@ NARRATION: Count: 1-2-3, 2-2-3 (three counts a bar). The meter is 3/4 or 3/2.
 NARRATION: Rhythm pattern: Crotchet - Dotted Crotchet - Quaver (emphasis/prolongation on beat 2).
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 45 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Step forward on beat 1 with a smooth, controlled knee bend (plié).
 NARRATION: Step 2: Glide the trailing foot forward onto beat 2, holding and lengthening posture over the sustained second beat.
 NARRATION: Footwork from the sources: Gliding steps (pas glissés) without heavy stamping, weight extended across the second beat.
-NARRATION: Drill: Count 1-2-3 with step on 1, pause/glide on 2, step on 3.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -130,7 +131,6 @@ COUNTS: 1-2-3, 2-2-3 (three counts a bar) · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Transfer weight smoothly onto beat 3 without an exaggerated push.
 NARRATION: Step 4: Execute gentle body turn or directional change at the cadence.
-NARRATION: Drill: Practice simple forward line walks in triple metre.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-2-3, 2-2-3 (three counts a bar) · repetitions: 3
@@ -146,30 +146,28 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid quick jerky movements, unmanaged foot impacts, or rushing the second beat.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform arm flourishes and triple-count leg taps while seated in a supportive chair. · For children: Play 'Statue Beat' where children glide on counts 1-2 and freeze on count 3.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform arm flourishes and triple-count leg taps while seated in a supportive chair. · For children: Play 'Statue Beat' where children glide on counts 1-2 and freeze on count 3. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3, 2-2-3 (three counts a bar).
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 65 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the 3/4 pulse with sustained second-beat weight transfer..
+NARRATION: You can now: the first steps of Sarabande.
 NARRATION: Originally a festive popular dance associated with social gatherings, street celebrations, and public theater entertainments, the zarabanda carried strong associations of humor, bodily expression, and passion.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Execute historical pas glissé with upright baroque carriage. · 13 min
+## Chapter 2 · Building the dance — the building the dance of Sarabande · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Execute historical pas glissé with upright baroque carriage..
-NARRATION: Level: Intermediate. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Sarabande.
+NARRATION: Level: intermediate. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -185,13 +183,13 @@ NARRATION: Count: 1-2-3, 2-2-3 (three counts a bar). The meter is 3/4 or 3/2.
 NARRATION: Rhythm pattern: Crotchet - Dotted Crotchet - Quaver (emphasis/prolongation on beat 2).
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 45 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Step forward on beat 1 with a smooth, controlled knee bend (plié).
 NARRATION: Step 2: Glide the trailing foot forward onto beat 2, holding and lengthening posture over the sustained second beat.
-NARRATION: Drill: Combine knee plié on 1 with smooth glide on 2.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -201,7 +199,6 @@ COUNTS: 1-2-3, 2-2-3 (three counts a bar) · repetitions: 3
 NARRATION: Step 3: Transfer weight smoothly onto beat 3 without an exaggerated push.
 NARRATION: Step 4: Execute gentle body turn or directional change at the cadence.
 NARRATION: Pas glissé: A smooth gliding step moving weight across beats 1 and 2.
-NARRATION: Drill: Add rounded arm carriage during linear partner walks.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -218,19 +215,17 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid quick jerky movements, unmanaged foot impacts, or rushing the second beat.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform arm flourishes and triple-count leg taps while seated in a supportive chair. · For children: Play 'Statue Beat' where children glide on counts 1-2 and freeze on count 3.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform arm flourishes and triple-count leg taps while seated in a supportive chair. · For children: Play 'Statue Beat' where children glide on counts 1-2 and freeze on count 3. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3, 2-2-3 (three counts a bar).
 NARRATION: Full tempo, the whole sequence, twice. Formation: Double line of couples, circular group path, or formal linear spatial progression.
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 65 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Execute historical pas glissé with upright baroque carriage..
+NARRATION: You can now: the building the dance of Sarabande.
 NARRATION: Historical figures associated with the sarabande include the Spanish Jesuit priest Juan de Mariana, who criticized it in 1609, and Cardinal Richelieu, who famously danced a sarabande before Anne of Austria.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
@@ -257,8 +252,9 @@ NARRATION: Count: 1-2-3, 2-2-3 (three counts a bar). The meter is 3/4 or 3/2.
 NARRATION: Rhythm pattern: Crotchet - Dotted Crotchet - Quaver (emphasis/prolongation on beat 2).
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 45 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Transfer weight smoothly onto beat 3 without an exaggerated push.
@@ -286,15 +282,13 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid quick jerky movements, unmanaged foot impacts, or rushing the second beat.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform arm flourishes and triple-count leg taps while seated in a supportive chair. · For children: Play 'Statue Beat' where children glide on counts 1-2 and freeze on count 3.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform arm flourishes and triple-count leg taps while seated in a supportive chair. · For children: Play 'Statue Beat' where children glide on counts 1-2 and freeze on count 3. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3, 2-2-3 (three counts a bar).
 NARRATION: Full tempo, the whole sequence, twice. Formation: Double line of couples, circular group path, or formal linear spatial progression.
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 65 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
@@ -307,9 +301,9 @@ MUSIC: theme (10 s)
 
 ## Music brief (original, copyright-free)
 
-Original instrumental composition in the musical world of Sarabande (Spain). Meter 3/4 or 3/2. Tempo about 65 bpm. Rhythm pattern: Crotchet - Dotted Crotchet - Quaver (emphasis/prolongation on beat 2). Instruments: Baroque guitar, Castanets, Harpsichord, Lute, Violin, Violoncello. Vocal style: Picaresque or satirical singing in early Spanish form; purely instrumental in mature baroque suite. Form: Binary form (A-B) with repeats. Mood: Solemn, Grave, Noble, Melancholy, Majestic. It should sound like this: A grave, stately triple-metre piece marked by a sustained second beat, rich binary phrasing, harmonic depth, and serious, elegant melodic contour. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
+Original instrumental composition in the musical world of Sarabande (Spain). Meter 3/4 or 3/2. Rhythm pattern: Crotchet - Dotted Crotchet - Quaver (emphasis/prolongation on beat 2). Instruments: Baroque guitar, Castanets, Harpsichord, Lute, Violin, Violoncello. Vocal style: Picaresque or satirical singing in early Spanish form; purely instrumental in mature baroque suite. Form: Binary form (A-B) with repeats. Mood: Solemn, Grave, Noble, Melancholy, Majestic. It should sound like this: A grave, stately triple-metre piece marked by a sustained second beat, rich binary phrasing, harmonic depth, and serious, elegant melodic contour. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
 
-Tracks: theme (cold open and closing, 30 s); underscore (narration bed, low dynamics, 180 s); lesson_slow (chapters: step practice, 240 s, 45 bpm); lesson_full (chapters: dance it to the music, 240 s, 65 bpm)
+Tracks: theme (cold open and closing, 30 s); underscore (narration bed, low dynamics, 180 s); lesson_slow (chapters: step practice, 240 s); lesson_full (chapters: dance it to the music, 240 s)
 
 Listen before composing (never copy): Keyboard Suite in D minor HWV 437: Sarabande — George Frideric Handel; Suite for Solo Cello No. 5 in C minor BWV 1011: Sarabande — Johann Sebastian Bach; Peer Gynt Suites no. 1 and no. 2 – Holberg Suite op. 40 – Hochzeitstag auf Troldhaugen — Edvard Grieg (1990)
 

@@ -92,11 +92,11 @@ NARRATION: Sources: 6 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the Curts · 13 min
+## Chapter 1 · First steps — the first steps of Sardana · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the Curts.
-NARRATION: Level: 1. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Sardana.
+NARRATION: Level: beginner. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -119,7 +119,6 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NARRATION: Step 1: Join hands in a circle, alternating men and women
 NARRATION: Step 2: Curts: Point-step-step-cross to the right with arms down
 NARRATION: Footwork from the sources: Meticulously counted sideways movements. Curts use a two-measure pattern; Llargs use a four-measure pattern with slight jumps.
-NARRATION: Drill: Holding hands at hip level
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -128,7 +127,6 @@ COUNTS: 1-2-3 · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Curts: Point-step-step-cross to the left with arms down
 NARRATION: Step 4: Llargs: Raise arms to shoulder height
-NARRATION: Drill: The point-step-step-cross sequence
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-2-3 · repetitions: 3
@@ -137,7 +135,6 @@ COUNTS: 1-2-3 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Alternating directions every two measures
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -148,9 +145,7 @@ NARRATION: Teachers of this dance warn against: fer el pas amb les cames massa o
 NARRATION: Teachers of this dance warn against: fer el pas amb les cames massa separades
 NARRATION: Teachers of this dance warn against: fer el pas amb les cames massa juntes
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the arm movements (lowered for curts, raised for llargs) while seated, tapping feet to the 6/8 rhythm. · For children: The 'Bag in the Middle' game: children must place an object in the center and join the circle without breaking the rhythm.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the arm movements (lowered for curts, raised for llargs) while seated, tapping feet to the 6/8 rhythm. · For children: The 'Bag in the Middle' game: children must place an object in the center and join the circle without breaking the rhythm. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3.
@@ -160,18 +155,18 @@ ON SCREEN: Track: lesson_full at 100 bpm
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the Curts.
+NARRATION: You can now: the first steps of Sardana.
 NARRATION: Sardanes are performed at 'aplecs' (festivals) and 'ballades' (brief public dances), often on Sunday mornings outside churches.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Transition to Llargs · 13 min
+## Chapter 2 · Building the dance — the building the dance of Sardana · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Transition to Llargs.
-NARRATION: Level: 2. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Sardana.
+NARRATION: Level: intermediate. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -193,7 +188,6 @@ MUSIC: lesson_slow (clicks only until the step lands)
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Llargs: Perform four-measure patterns with dactyl rhythms and slight jumps
 NARRATION: Step 2: Cop final: A unified final beat with arms thrown forward
-NARRATION: Drill: Raising arms to shoulder height on the musical cue
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -202,7 +196,6 @@ COUNTS: 1-2-3 · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Curts: Short steps performed with arms down in a two-measure pattern.
 NARRATION: Llargs: Long steps performed with arms raised in a four-measure pattern.
-NARRATION: Drill: The four-measure dactyl step
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -212,7 +205,6 @@ COUNTS: 1-2-3 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Adding the slight jump on the beat
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -223,9 +215,7 @@ NARRATION: Teachers of this dance warn against: fer el pas amb les cames massa o
 NARRATION: Teachers of this dance warn against: fer el pas amb les cames massa separades
 NARRATION: Teachers of this dance warn against: fer el pas amb les cames massa juntes
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the arm movements (lowered for curts, raised for llargs) while seated, tapping feet to the 6/8 rhythm. · For children: The 'Bag in the Middle' game: children must place an object in the center and join the circle without breaking the rhythm.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the arm movements (lowered for curts, raised for llargs) while seated, tapping feet to the 6/8 rhythm. · For children: The 'Bag in the Middle' game: children must place an object in the center and join the circle without breaking the rhythm. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3.
@@ -235,18 +225,18 @@ ON SCREEN: Track: lesson_full at 100 bpm
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Transition to Llargs.
+NARRATION: You can now: the building the dance of Sardana.
 NARRATION: Josep Maria 'Pep' Ventura (1817–1875) is the primary architect of the modern cobla and rhythm.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — The Final Beat · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Sardana · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: The Final Beat.
-NARRATION: Level: 3. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Sardana.
+NARRATION: Level: advanced. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -268,7 +258,6 @@ MUSIC: lesson_slow (clicks only until the step lands)
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Llargs: Perform four-measure patterns with dactyl rhythms and slight jumps
 NARRATION: Step 2: Cop final: A unified final beat with arms thrown forward
-NARRATION: Drill: Counting the measures (tiratge)
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -276,7 +265,6 @@ COUNTS: 1-2-3 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Cop final: A sudden, unified movement of the arms forward to mark the final note.
-NARRATION: Drill: Executing the contrapunt pause
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -286,7 +274,6 @@ COUNTS: 1-2-3 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: The synchronized cop final arm thrust
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -297,9 +284,7 @@ NARRATION: Teachers of this dance warn against: fer el pas amb les cames massa o
 NARRATION: Teachers of this dance warn against: fer el pas amb les cames massa separades
 NARRATION: Teachers of this dance warn against: fer el pas amb les cames massa juntes
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the arm movements (lowered for curts, raised for llargs) while seated, tapping feet to the 6/8 rhythm. · For children: The 'Bag in the Middle' game: children must place an object in the center and join the circle without breaking the rhythm.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the arm movements (lowered for curts, raised for llargs) while seated, tapping feet to the 6/8 rhythm. · For children: The 'Bag in the Middle' game: children must place an object in the center and join the circle without breaking the rhythm. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3.
@@ -309,7 +294,7 @@ ON SCREEN: Track: lesson_full at 100 bpm
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: The Final Beat.
+NARRATION: You can now: the dancing it fully of Sardana.
 NARRATION: The sardana evolved from the 'contrapàs', a religious dance, and the 'sardana curta'.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

@@ -92,11 +92,11 @@ NARRATION: Sources: 2 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the basic finger-clicking rhythm while walking. · 13 min
+## Chapter 1 · First steps — the first steps of Luddi · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the basic finger-clicking rhythm while walking..
-NARRATION: Level: The Snap and Step. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Luddi.
+NARRATION: Level: beginner. Difficulty of the dance overall: beginner.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -117,7 +117,6 @@ NEEDS: tempo, meter
 NARRATION: Step 1: Form a circle with other participants
 NARRATION: Step 2: Step rhythmically while clicking fingers
 NARRATION: Footwork from the sources: Includes jumps and half-turns
-NARRATION: Drill: Walk in a circle to a slow dhol beat
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 8
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -126,7 +125,6 @@ COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Clap hands in coordination with the dhol beat
 NARRATION: Step 4: Execute a half-turn while maintaining the rhythm
-NARRATION: Drill: Snap fingers on every second beat
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
@@ -135,7 +133,6 @@ COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Add a hand clap on the fourth beat
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -143,9 +140,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Teachers of this dance warn against: confusing luddi steps with gidda steps
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the finger clicking and hand clapping while seated in a circle, moving the torso slightly to the rhythm. · For children: A 'follow the leader' game where children mimic the snaps and claps of the person in the center of the circle.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the finger clicking and hand clapping while seated in a circle, moving the torso slightly to the rhythm. · For children: A 'follow the leader' game where children mimic the snaps and claps of the person in the center of the circle. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4-5-6-7-8.
@@ -155,18 +150,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the basic finger-clicking rhythm while walking..
+NARRATION: You can now: the first steps of Luddi.
 NARRATION: The dance is a celebration of victory and joy.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Incorporate the half-turn without losing the rhythm. · 13 min
+## Chapter 2 · Building the dance — the building the dance of Luddi · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Incorporate the half-turn without losing the rhythm..
-NARRATION: Level: The Victory Turn. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Luddi.
+NARRATION: Level: intermediate. Difficulty of the dance overall: beginner.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -185,7 +180,6 @@ NEEDS: tempo, meter
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Perform a small jump to emphasize the victory
-NARRATION: Drill: Practice a 180-degree turn over two beats
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 8
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -194,7 +188,6 @@ COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Finger Clicking: Dancers snap their fingers rhythmically while moving.
 NARRATION: Half-Turn: A 180-degree turn executed during the circular progression.
-NARRATION: Drill: Combine the turn with a clap
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -204,7 +197,6 @@ COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Maintain the circular path while turning
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -212,9 +204,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Teachers of this dance warn against: confusing luddi steps with gidda steps
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the finger clicking and hand clapping while seated in a circle, moving the torso slightly to the rhythm. · For children: A 'follow the leader' game where children mimic the snaps and claps of the person in the center of the circle.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the finger clicking and hand clapping while seated in a circle, moving the torso slightly to the rhythm. · For children: A 'follow the leader' game where children mimic the snaps and claps of the person in the center of the circle. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4-5-6-7-8.
@@ -224,18 +214,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Incorporate the half-turn without losing the rhythm..
+NARRATION: You can now: the building the dance of Luddi.
 NARRATION: Noor Jehan is a key figure associated with the dance's modern musical identity through her 1980s hit 'Luddi hay jamalo.'
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Add vertical energy to the dance. · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Luddi · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Add vertical energy to the dance..
-NARRATION: Level: The Celebration Jump. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Luddi.
+NARRATION: Level: advanced. Difficulty of the dance overall: beginner.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -255,7 +245,6 @@ NEEDS: tempo, meter
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Execute a half-turn while maintaining the rhythm
 NARRATION: Step 2: Perform a small jump to emphasize the victory
-NARRATION: Drill: Execute a small jump on the 'victory' beat
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 8
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -264,7 +253,6 @@ COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Finger Clicking: Dancers snap their fingers rhythmically while moving.
 NARRATION: Half-Turn: A 180-degree turn executed during the circular progression.
-NARRATION: Drill: Coordinate the jump with a collective shout or cheer
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -274,7 +262,6 @@ COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Perform the full sequence: snap, clap, turn, and jump
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -282,9 +269,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Teachers of this dance warn against: confusing luddi steps with gidda steps
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the finger clicking and hand clapping while seated in a circle, moving the torso slightly to the rhythm. · For children: A 'follow the leader' game where children mimic the snaps and claps of the person in the center of the circle.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the finger clicking and hand clapping while seated in a circle, moving the torso slightly to the rhythm. · For children: A 'follow the leader' game where children mimic the snaps and claps of the person in the center of the circle. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4-5-6-7-8.
@@ -294,7 +279,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Add vertical energy to the dance..
+NARRATION: You can now: the dancing it fully of Luddi.
 NARRATION: Luddi is a subclass of Punjabi folk dance, sharing rhythmic and cultural roots with other regional forms like Bhangra and Giddha, though it maintains a distinct focus on victory and finger-clicking gestures.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

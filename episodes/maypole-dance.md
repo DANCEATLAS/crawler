@@ -2,7 +2,7 @@
 
 *Status: draft · built 2026-12-26 · judge 9.65 · 7/8 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): a verified recording to listen to
+**Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)
@@ -43,12 +43,13 @@ MUSIC: diegetic (the video's own sound), underscore under narration
 NARRATION: Maypole performances rely on local instrumental traditions, ranging from brass bands and pipes to village fiddle accompaniment.
 NARRATION: In 19th and early 20th-century English and educational arrangements, popular tunes like 'Come Lasses and Lads' or schottische compositions like 'Sugar Moon' provided the regular binary or duple cadence needed to keep dancers in sync while interweaving ribbons.
 NARRATION: Listen for the Brass band, Fiddle, Pipe, Accordion.
-NARRATION: The pulse is 2/4 or 4/4 at about 110 beats a minute.
+NARRATION: The pulse is 2/4 or 4/4.
 NARRATION: Bright, steady duple-meter folk accompaniment driven by brass instruments or fiddles, featuring clear, repeating 32-measure phrases suited for synchronized marching and touch-stepping around a central point.
 ON SCREEN: Instrument names on screen as each is mentioned
 ON SCREEN: Listen later: Come Lasses and Lads — Massed Bands; Sugar Moon — Standard Schottische Ensemble
 ON SCREEN: Waveform or rhythm-pattern graphic: Brisk duple or schottische beat with steady emphasis on alternating downbeats
 MUSIC: the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original
+NEEDS: tempo
 
 ### 6. The costume and the setting (60 s) · `costume`
 NARRATION: The dance takes place on village greens, town squares, or school grounds surrounding a central wooden pole that can range from modest height to several dozen meters tall.
@@ -87,11 +88,11 @@ NARRATION: Sources: 7 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master circle orientation while holding the ribbon taut. · 13 min
+## Chapter 1 · First steps — the first steps of Maypole dance · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master circle orientation while holding the ribbon taut..
-NARRATION: Level: Level 1: Circle & Streamer Grip. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Maypole dance.
+NARRATION: Level: beginner. Difficulty of the dance overall: beginner.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -107,14 +108,14 @@ NARRATION: Count: 1-2-3-4-5. The meter is 2/4 or 4/4.
 NARRATION: Rhythm pattern: Brisk duple or schottische beat with steady emphasis on alternating downbeats.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 77 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Face along the circle path with left shoulder toward the central pole, holding streamer in left hand.
 NARRATION: Step 2: Execute Single Touch Step: touch left toe forward lightly on count 1 while turning body partially right.
 NARRATION: Footwork from the sources: Single touch-step: touch toe lightly forward on count 1, step forward on count 2; alternating sides
-NARRATION: Drill: Stand facing tangential to circle with left shoulder to center.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -123,7 +124,6 @@ COUNTS: 1-2-3-4-5 · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Step forward onto the left foot on count 2.
 NARRATION: Step 4: Repeat single touch step with opposite footwork continuously along the strain.
-NARRATION: Drill: Grasp streamer end securely with left hand at waist height.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4-5 · repetitions: 3
@@ -132,7 +132,6 @@ COUNTS: 1-2-3-4-5 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Walk 16 counts clockwise maintaining tension without pulling the pole.
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -141,30 +140,28 @@ MUSIC: lesson_slow then lesson_full
 NARRATION: Tether tangling caused by uneven stepping speed or changing circle radius abruptly.
 NARRATION: Teachers of this dance warn against: dancers making a mix-up in the pattern
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the ribbon weaving patterns from a seated circle surrounding a short portable pole, moving streamers from left to right hand to create simple patterns. · For children: Ribbon Braiding Challenge: Children step around the pole to see who can create an even braid around the shaft without stopping the circle.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the ribbon weaving patterns from a seated circle surrounding a short portable pole, moving streamers from left to right hand to create simple patterns. · For children: Ribbon Braiding Challenge: Children step around the pole to see who can create an even braid around the shaft without stopping the circle. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4-5.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 110 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master circle orientation while holding the ribbon taut..
+NARRATION: You can now: the first steps of Maypole dance.
 NARRATION: Maypole events occur primarily on May Day (1 May), May Eve (30 April), Pentecost (Whitsun), or Midsummer (late June).
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Execute basic touch-step timing to duple schottische music. · 13 min
+## Chapter 2 · Building the dance — the building the dance of Maypole dance · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Execute basic touch-step timing to duple schottische music..
-NARRATION: Level: Level 2: Single Touch-Step. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Maypole dance.
+NARRATION: Level: intermediate. Difficulty of the dance overall: beginner.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -180,13 +177,13 @@ NARRATION: Count: 1-2-3-4-5. The meter is 2/4 or 4/4.
 NARRATION: Rhythm pattern: Brisk duple or schottische beat with steady emphasis on alternating downbeats.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 77 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Face along the circle path with left shoulder toward the central pole, holding streamer in left hand.
 NARRATION: Step 2: Execute Single Touch Step: touch left toe forward lightly on count 1 while turning body partially right.
-NARRATION: Drill: Practice light left toe-touch forward on count 1 with upper body turn.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -197,7 +194,6 @@ NARRATION: Step 3: Step forward onto the left foot on count 2.
 NARRATION: Step 4: Repeat single touch step with opposite footwork continuously along the strain.
 NARRATION: Single Touch Step: A rhythmic forward step preceded by a light toe-touch with slight body rotation outward.
 NARRATION: Heel and Toe Polka: Alternating heel-forward and toe-backward floor touches with torso leaning.
-NARRATION: Drill: Step left foot forward on count 2.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -207,7 +203,6 @@ COUNTS: 1-2-3-4-5 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Repeat with right foot on counts 3-4 through 32 measures.
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -216,30 +211,28 @@ MUSIC: lesson_slow then lesson_full
 NARRATION: Tether tangling caused by uneven stepping speed or changing circle radius abruptly.
 NARRATION: Teachers of this dance warn against: dancers making a mix-up in the pattern
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the ribbon weaving patterns from a seated circle surrounding a short portable pole, moving streamers from left to right hand to create simple patterns. · For children: Ribbon Braiding Challenge: Children step around the pole to see who can create an even braid around the shaft without stopping the circle.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the ribbon weaving patterns from a seated circle surrounding a short portable pole, moving streamers from left to right hand to create simple patterns. · For children: Ribbon Braiding Challenge: Children step around the pole to see who can create an even braid around the shaft without stopping the circle. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4-5.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Circular formation around a tall wooden central pole, moving along concentric circular paths
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 110 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Execute basic touch-step timing to duple schottische music..
+NARRATION: You can now: the building the dance of Maypole dance.
 NARRATION: Historical accounts cite figures such as Caesarius of Heisterbach, who recorded the 1224 Aachen pole; Geoffrey Chaucer, who noted the St Andrew Undershaft pole; Duke John II of Brabant, who granted Brussels the right to erect its Meyboom in 1308; and physical education authors such as Gertrude Williams-Lundgren, who codified standard ribbon step routines in the early 20th century.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Weave ribbons seamlessly into braided patterns around the pole. · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Maypole dance · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Weave ribbons seamlessly into braided patterns around the pole..
-NARRATION: Level: Level 3: Synchronized Plaiting. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Maypole dance.
+NARRATION: Level: advanced. Difficulty of the dance overall: beginner.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -255,13 +248,13 @@ NARRATION: Count: 1-2-3-4-5. The meter is 2/4 or 4/4.
 NARRATION: Rhythm pattern: Brisk duple or schottische beat with steady emphasis on alternating downbeats.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 77 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Step forward onto the left foot on count 2.
 NARRATION: Step 2: Repeat single touch step with opposite footwork continuously along the strain.
-NARRATION: Drill: Divide circle into alternating inner and outer passing lanes.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -270,7 +263,6 @@ COUNTS: 1-2-3-4-5 · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Single Touch Step: A rhythmic forward step preceded by a light toe-touch with slight body rotation outward.
 NARRATION: Heel and Toe Polka: Alternating heel-forward and toe-backward floor touches with torso leaning.
-NARRATION: Drill: Execute touch-steps while weaving in and out around oncoming dancers.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -280,7 +272,6 @@ COUNTS: 1-2-3-4-5 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Reverse circle orientation on cue to unwind braided ribbons.
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -289,19 +280,17 @@ MUSIC: lesson_slow then lesson_full
 NARRATION: Tether tangling caused by uneven stepping speed or changing circle radius abruptly.
 NARRATION: Teachers of this dance warn against: dancers making a mix-up in the pattern
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the ribbon weaving patterns from a seated circle surrounding a short portable pole, moving streamers from left to right hand to create simple patterns. · For children: Ribbon Braiding Challenge: Children step around the pole to see who can create an even braid around the shaft without stopping the circle.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the ribbon weaving patterns from a seated circle surrounding a short portable pole, moving streamers from left to right hand to create simple patterns. · For children: Ribbon Braiding Challenge: Children step around the pole to see who can create an even braid around the shaft without stopping the circle. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4-5.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Circular formation around a tall wooden central pole, moving along concentric circular paths
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 110 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Weave ribbons seamlessly into braided patterns around the pole..
+NARRATION: You can now: the dancing it fully of Maypole dance.
 NARRATION: The maypole tradition stems from medieval European May practices and seasonal foliage customs.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts
@@ -310,9 +299,9 @@ MUSIC: theme (10 s)
 
 ## Music brief (original, copyright-free)
 
-Original instrumental composition in the musical world of Maypole dance (United Kingdom). Meter 2/4 or 4/4. Tempo about 110 bpm. Rhythm pattern: Brisk duple or schottische beat with steady emphasis on alternating downbeats. Instruments: Brass band, Fiddle, Pipe, Accordion. Vocal style: Unison community singing or instrumental accompaniment. Form: Symmetrical 8-bar and 32-bar repeating folk strains. Mood: festive, bright, cheerful, rhythmic, vernal. It should sound like this: Bright, steady duple-meter folk accompaniment driven by brass instruments or fiddles, featuring clear, repeating 32-measure phrases suited for synchronized marching and touch-stepping around a central point. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
+Original instrumental composition in the musical world of Maypole dance (United Kingdom). Meter 2/4 or 4/4. Rhythm pattern: Brisk duple or schottische beat with steady emphasis on alternating downbeats. Instruments: Brass band, Fiddle, Pipe, Accordion. Vocal style: Unison community singing or instrumental accompaniment. Form: Symmetrical 8-bar and 32-bar repeating folk strains. Mood: festive, bright, cheerful, rhythmic, vernal. It should sound like this: Bright, steady duple-meter folk accompaniment driven by brass instruments or fiddles, featuring clear, repeating 32-measure phrases suited for synchronized marching and touch-stepping around a central point. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
 
-Tracks: theme (cold open and closing, 30 s); underscore (narration bed, low dynamics, 180 s); lesson_slow (chapters: step practice, 240 s, 77 bpm); lesson_full (chapters: dance it to the music, 240 s, 110 bpm)
+Tracks: theme (cold open and closing, 30 s); underscore (narration bed, low dynamics, 180 s); lesson_slow (chapters: step practice, 240 s); lesson_full (chapters: dance it to the music, 240 s)
 
 Listen before composing (never copy): Come Lasses and Lads — Massed Bands; Sugar Moon — Standard Schottische Ensemble
 

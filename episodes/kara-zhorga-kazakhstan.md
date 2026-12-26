@@ -93,10 +93,10 @@ NARRATION: Sources: 2 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the shoulder isolation · 13 min
+## Chapter 1 · First steps — the first steps of Kara Zhorga · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the shoulder isolation.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Kara Zhorga.
 NARRATION: Level: beginner. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
@@ -121,7 +121,6 @@ NEEDS: tempo, meter
 NARRATION: Step 1: Assume a neutral standing posture with slightly bent knees to mimic a rider.
 NARRATION: Step 2: Begin rhythmic, alternating shoulder isolations (up and down).
 NARRATION: Footwork from the sources: Ambling gait mimicking a horse's walk.
-NARRATION: Drill: Slow alternating shoulder lifts to the dombyra beat.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -129,7 +128,6 @@ MUSIC: lesson_slow
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Incorporate hand joint movements, flexing the wrists in time with the shoulders.
 NARRATION: Step 4: Step in a steady, ambling walk that mirrors the horse's gait.
-NARRATION: Drill: Double-time shoulder pulses.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 
@@ -137,7 +135,6 @@ MUSIC: lesson_slow
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Wrist flexions synchronized with shoulder lifts.
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -145,9 +142,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid stiff shoulders; the movement must be fluid and joint-based.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the 'buyn bi' shoulder and hand joint movements while seated in a firm chair. · For children: The 'Pacer Race': children mimic the horse's gait and shoulder shakes to see who can stay in rhythm the longest.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the 'buyn bi' shoulder and hand joint movements while seated in a firm chair. · For children: The 'Pacer Race': children mimic the horse's gait and shoulder shakes to see who can stay in rhythm the longest. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: .
@@ -157,17 +152,17 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the shoulder isolation.
+NARRATION: You can now: the first steps of Kara Zhorga.
 NARRATION: Historically a ritual and festive dance, Kara Zhorga now serves as a popular cultural marker of Kazakh national identity and the Kazakh diaspora.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Coordinate joints with the ambling walk · 13 min
+## Chapter 2 · Building the dance — the building the dance of Kara Zhorga · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Coordinate joints with the ambling walk.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Kara Zhorga.
 NARRATION: Level: intermediate. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
@@ -190,14 +185,12 @@ NEEDS: tempo, meter
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Coordinate the upper body 'joint' pulses with the footwork.
-NARRATION: Drill: Walking in place with a slight 'bounce' in the knees.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Buyn bi: The 'dance of joints' involving rapid, rhythmic shoulder and wrist isolations.
-NARRATION: Drill: Combining the ambling step with shoulder pulses.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -206,7 +199,6 @@ MUSIC: lesson_slow
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Adding hand joint flourishes during the walk.
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -214,9 +206,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid stiff shoulders; the movement must be fluid and joint-based.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the 'buyn bi' shoulder and hand joint movements while seated in a firm chair. · For children: The 'Pacer Race': children mimic the horse's gait and shoulder shakes to see who can stay in rhythm the longest.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the 'buyn bi' shoulder and hand joint movements while seated in a firm chair. · For children: The 'Pacer Race': children mimic the horse's gait and shoulder shakes to see who can stay in rhythm the longest. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: .
@@ -226,17 +216,17 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Coordinate joints with the ambling walk.
+NARRATION: You can now: the building the dance of Kara Zhorga.
 NARRATION: Ali Ardobus first displayed elements of the dance on a ballet stage in 1933.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Performance-ready fluidity · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Kara Zhorga · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Performance-ready fluidity.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Kara Zhorga.
 NARRATION: Level: advanced. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
@@ -260,14 +250,12 @@ NEEDS: tempo, meter
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Step in a steady, ambling walk that mirrors the horse's gait.
 NARRATION: Step 2: Coordinate the upper body 'joint' pulses with the footwork.
-NARRATION: Drill: Full-speed Kara Zhorga kui practice.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Buyn bi: The 'dance of joints' involving rapid, rhythmic shoulder and wrist isolations.
-NARRATION: Drill: Dynamic level changes (slight crouching) while maintaining joint rhythm.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -276,7 +264,6 @@ MUSIC: lesson_slow
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Solo improvisational flourishes.
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -284,9 +271,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid stiff shoulders; the movement must be fluid and joint-based.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the 'buyn bi' shoulder and hand joint movements while seated in a firm chair. · For children: The 'Pacer Race': children mimic the horse's gait and shoulder shakes to see who can stay in rhythm the longest.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the 'buyn bi' shoulder and hand joint movements while seated in a firm chair. · For children: The 'Pacer Race': children mimic the horse's gait and shoulder shakes to see who can stay in rhythm the longest. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: .
@@ -296,7 +281,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Performance-ready fluidity.
+NARRATION: You can now: the dancing it fully of Kara Zhorga.
 NARRATION: Kara Zhorga is a subclass of Kazakh folk dance.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

@@ -88,11 +88,11 @@ NARRATION: Sources: 6 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the basic 'Jerk' leg movement · 13 min
+## Chapter 1 · First steps — the first steps of Jerkin' · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the basic 'Jerk' leg movement.
-NARRATION: Level: Beginner. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Jerkin'.
+NARRATION: Level: beginner. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -113,7 +113,6 @@ NEEDS: tempo, meter
 NARRATION: Step 1: Jerk: In-and-out leg movement
 NARRATION: Step 2: Reject: Backward leg rotation
 NARRATION: Footwork from the sources: In-and-out leg movements, backward rotations, and rapid rotations below the knee.
-NARRATION: Drill: In-and-out leg rhythm
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -121,7 +120,6 @@ MUSIC: lesson_slow
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Dip: Small steps with a sudden stop
 NARRATION: Step 4: Pindrop: Rapid rotation of the leg below the knee
-NARRATION: Drill: Basic weight transfer
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 
@@ -147,7 +145,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the basic 'Jerk' leg movement.
+NARRATION: You can now: the first steps of Jerkin'.
 NARRATION: Originally an 'anti-dance' within gang culture, it transitioned into a competitive performance style showcased at events and on YouTube.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts

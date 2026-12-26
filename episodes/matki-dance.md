@@ -90,11 +90,11 @@ NARRATION: Sources: 2 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Static Balance · 13 min
+## Chapter 1 · First steps — the first steps of Matki Dance · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Static Balance.
-NARRATION: Level: 1. Difficulty of the dance overall: advanced.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Matki Dance.
+NARRATION: Level: beginner. Difficulty of the dance overall: advanced.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -118,7 +118,6 @@ NEEDS: tempo, meter
 NARRATION: Step 1: Balance a single earthen pot (matki) on the crown of the head
 NARRATION: Step 2: Lower the veil (ghunghat) over the face
 NARRATION: Footwork from the sources: Steps following a circular path
-NARRATION: Drill: Place a flat-bottomed object on the head
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 8
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -127,7 +126,6 @@ COUNTS: 1-2-3-4-5-6 · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Step in time with the dhol drum beats
 NARRATION: Step 4: Execute circular walking patterns while maintaining a level head
-NARRATION: Drill: Walk in a straight line for 10 steps without dropping it
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4-5-6 · repetitions: 3
@@ -136,7 +134,6 @@ COUNTS: 1-2-3-4-5-6 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Practice standing still for 1 minute with the object
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -144,9 +141,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Sudden head movements or tilting the neck, which would dislodge the balanced pot.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform hand and arm gestures while seated, using a lightweight prop (like a plastic bowl) to practice head steadiness. · For children: A 'statue' game where children must stop moving when the dhol stops, keeping a beanbag balanced on their heads.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform hand and arm gestures while seated, using a lightweight prop (like a plastic bowl) to practice head steadiness. · For children: A 'statue' game where children must stop moving when the dhol stops, keeping a beanbag balanced on their heads. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4-5-6.
@@ -156,18 +151,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Static Balance.
+NARRATION: You can now: the first steps of Matki Dance.
 NARRATION: Matki Dance is performed on special occasions that mark significant life events, such as weddings and the birth of a child.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Circular Movement · 13 min
+## Chapter 2 · Building the dance — the building the dance of Matki Dance · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Circular Movement.
-NARRATION: Level: 2. Difficulty of the dance overall: advanced.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Matki Dance.
+NARRATION: Level: intermediate. Difficulty of the dance overall: advanced.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -189,7 +184,6 @@ NEEDS: tempo, meter
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Transition between Aada and Khada Nach rhythmic variations
-NARRATION: Drill: Walk in a clockwise circle while maintaining balance
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 8
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -198,7 +192,6 @@ COUNTS: 1-2-3-4-5-6 · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Aada Nach: A specific rhythmic subtype of the Malwa regional dance
 NARRATION: Khada Nach: A vertical or standing rhythmic subtype of the dance
-NARRATION: Drill: Incorporate basic hand gestures while walking
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -208,7 +201,6 @@ COUNTS: 1-2-3-4-5-6 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Practice walking with a light cloth over the eyes to simulate the veil
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -216,9 +208,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Sudden head movements or tilting the neck, which would dislodge the balanced pot.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform hand and arm gestures while seated, using a lightweight prop (like a plastic bowl) to practice head steadiness. · For children: A 'statue' game where children must stop moving when the dhol stops, keeping a beanbag balanced on their heads.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform hand and arm gestures while seated, using a lightweight prop (like a plastic bowl) to practice head steadiness. · For children: A 'statue' game where children must stop moving when the dhol stops, keeping a beanbag balanced on their heads. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4-5-6.
@@ -228,17 +218,17 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Circular Movement.
+NARRATION: You can now: the building the dance of Matki Dance.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Rhythmic Integration · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Matki Dance · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Rhythmic Integration.
-NARRATION: Level: 3. Difficulty of the dance overall: advanced.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Matki Dance.
+NARRATION: Level: advanced. Difficulty of the dance overall: advanced.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -261,7 +251,6 @@ NEEDS: tempo, meter
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Execute circular walking patterns while maintaining a level head
 NARRATION: Step 2: Transition between Aada and Khada Nach rhythmic variations
-NARRATION: Drill: Step in time to a 4/4 drum beat
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 8
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -270,7 +259,6 @@ COUNTS: 1-2-3-4-5-6 · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Aada Nach: A specific rhythmic subtype of the Malwa regional dance
 NARRATION: Khada Nach: A vertical or standing rhythmic subtype of the dance
-NARRATION: Drill: Execute a turn while keeping the head level
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -280,7 +268,6 @@ COUNTS: 1-2-3-4-5-6 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Balance a rounded pot (matki) while moving in a circle
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -288,9 +275,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Sudden head movements or tilting the neck, which would dislodge the balanced pot.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform hand and arm gestures while seated, using a lightweight prop (like a plastic bowl) to practice head steadiness. · For children: A 'statue' game where children must stop moving when the dhol stops, keeping a beanbag balanced on their heads.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform hand and arm gestures while seated, using a lightweight prop (like a plastic bowl) to practice head steadiness. · For children: A 'statue' game where children must stop moving when the dhol stops, keeping a beanbag balanced on their heads. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4-5-6.
@@ -300,7 +285,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Rhythmic Integration.
+NARRATION: You can now: the dancing it fully of Matki Dance.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card

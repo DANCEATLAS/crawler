@@ -2,7 +2,7 @@
 
 *Status: withheld-chapters · built 2026-12-26 · judge 9.85 · 7/7 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): a verified recording to listen to; licensed images (3 needed); licensed reference footage; two or more connections
+**Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; licensed images (3 needed); licensed reference footage; two or more connections
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** none: the teaching of this dance is withheld
@@ -47,12 +47,13 @@ MUSIC: diegetic (the video's own sound), underscore under narration
 NARRATION: Music in Kamsale performance is driven by the rhythmic clangs of the brass kamsale idiophones, accompanied by vocal singing of the Kamsale Mela.
 NARRATION: This oral epic details the history and deeds of Lord Mahadeshwara.
 NARRATION: Listen for the Kamsale (brass idiophones / cymbals).
-NARRATION: The pulse is 4/4 or 3/4 rhythmic cycles at about 120 beats a minute.
+NARRATION: The pulse is 4/4 or 3/4 rhythmic cycles.
 NARRATION: Bright, sharp brass cymbals clashing in driving rhythmic patterns, accompanied by resonant male vocal recitations of devotional epics.
 ON SCREEN: Instrument names on screen as each is mentioned
 ON SCREEN: Verified recording — MISSING
 ON SCREEN: Waveform or rhythm-pattern graphic: Continuous metallic cymbal striking with accelerating rhythmic patterns
 MUSIC: the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original
+NEEDS: tempo
 
 ### 6. The costume and the setting (60 s) · `costume`
 NARRATION: Performers wear specialized traditional ritual attire designated for Devaraguddas.
@@ -92,9 +93,9 @@ MUSIC: theme (20 s)
 
 ## Music brief (original, copyright-free)
 
-Original instrumental composition in the musical world of Kamsale (India). Meter 4/4 or 3/4 rhythmic cycles. Tempo about 120 bpm. Rhythm pattern: Continuous metallic cymbal striking with accelerating rhythmic patterns. Instruments: Kamsale (brass idiophones / cymbals). Vocal style: Unaccompanied or call-and-response oral epic singing of the Kamsale Mela in Kannada. Form: Strophic oral epic recitation with rhythmic brass percussion punctuation. Mood: devotional, martial, energetic, rhythmic, sacred. It should sound like this: Bright, sharp brass cymbals clashing in driving rhythmic patterns, accompanied by resonant male vocal recitations of devotional epics. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
+Original instrumental composition in the musical world of Kamsale (India). Meter 4/4 or 3/4 rhythmic cycles. Rhythm pattern: Continuous metallic cymbal striking with accelerating rhythmic patterns. Instruments: Kamsale (brass idiophones / cymbals). Vocal style: Unaccompanied or call-and-response oral epic singing of the Kamsale Mela in Kannada. Form: Strophic oral epic recitation with rhythmic brass percussion punctuation. Mood: devotional, martial, energetic, rhythmic, sacred. It should sound like this: Bright, sharp brass cymbals clashing in driving rhythmic patterns, accompanied by resonant male vocal recitations of devotional epics. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
 
-Tracks: theme (cold open and closing, 30 s); underscore (narration bed, low dynamics, 180 s); lesson_slow (chapters: step practice, 240 s, 84 bpm); lesson_full (chapters: dance it to the music, 240 s, 120 bpm)
+Tracks: theme (cold open and closing, 30 s); underscore (narration bed, low dynamics, 180 s); lesson_slow (chapters: step practice, 240 s); lesson_full (chapters: dance it to the music, 240 s)
 
 Rules: Original composition only — no sampling, no melody of any existing recording, no lyrics from any song. Traditional public-domain tunes may be used only when the profile names them and a public-domain source is on file; otherwise compose new material in the idiom. Keep the proportions true: the meter, the tempo range and the instrument roles the sources describe. Label every generated track with the tool, the date and this brief, so provenance is always clear.
 

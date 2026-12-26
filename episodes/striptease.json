@@ -2,7 +2,7 @@
  "slug": "striptease",
  "name": "Striptease",
  "pack_version": "e2",
- "built_at": "2026-12-26T03:48:19Z",
+ "built_at": "2026-12-26T07:57:21Z",
  "researched_at": "2026-11-01T16:56:54Z",
  "qc_score": 9.35,
  "status": "draft",
@@ -126,7 +126,7 @@
      "Music provides the atmospheric frame and tempo for the dancer's physical expression.",
      "In early vaudeville, burlesque, and British music halls, live pit bands played dramatic orchestrations, blues brass, and jazz beats tailored to the bump 'n grind.",
      "Listen for the Tenor saxophone, Muted trumpet, Drum kit, Bass guitar.",
-     "The pulse is 4/4 at about 80 beats a minute.",
+     "The pulse is 4/4.",
      "A slow, low-register brass and saxophone groove accompanied by steady snare backbeats and walking basslines, creating a tension-and-release cadence that mirrors the performer's deliberate undressing."
     ],
     "on_screen": [
@@ -134,7 +134,10 @@
      "Listen later: You Can Leave Your Hat On — Joe Cocker",
      "Waveform or rhythm-pattern graphic: Heavy downbeat with syncopated blues shuffle or driving contemporary percussion accentuating hip thrusts and garment releases."
     ],
-    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original"
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "tempo"
+    ]
    },
    {
     "code": "costume",
@@ -216,16 +219,16 @@
   {
    "chapter": 1,
    "title": "First steps",
-   "goal": "Master theatrical posture, eye contact, and the burlesque walk.",
-   "level": "Foundations",
+   "goal": "the first steps of Striptease",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 1 — First steps. Today: Master theatrical posture, eye contact, and the burlesque walk..",
-      "Level: Foundations. Difficulty of the dance overall: intermediate."
+      "Chapter 1 — First steps. Today: the first steps of Striptease.",
+      "Level: beginner. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -257,9 +260,12 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 56 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
@@ -268,8 +274,7 @@
      "narration": [
       "Step 1: Stately strut across the floor while establishing unbroken eye contact with the audience",
       "Step 2: Torso and shoulder roll to loosen outer garments such as coats, capes, or jackets",
-      "Footwork from the sources: Gliding theatrical walks, heel-to-toe struts, slow pivot turns, and grounded stances supporting hip movements.",
-      "Drill: Practice 8-count slow heel-to-toe stage walking with hands resting on hips."
+      "Footwork from the sources: Gliding theatrical walks, heel-to-toe struts, slow pivot turns, and grounded stances supporting hip movements."
      ],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); three repetitions",
@@ -285,8 +290,7 @@
      "duration_s": 150,
      "narration": [
       "Step 3: Slow peel and removal of long gloves, pulling each finger rhythmically",
-      "Step 4: Rhythmic hip sway and pelvis isolation into a classic bump and grind movement",
-      "Drill: Hold unbroken gaze with a single focal point while executing slow shoulder rolls."
+      "Step 4: Rhythmic hip sway and pelvis isolation into a classic bump and grind movement"
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo"
@@ -302,8 +306,7 @@
      "narration": [
       "Step A, then Step B, without stopping. Slow first.",
       "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: Perform standing pelvic tilts and lateral hip grinds to a 75 BPM rhythm."
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
      ],
      "on_screen": [
       "Split screen: front view / back view",
@@ -335,7 +338,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 80 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -344,7 +347,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Master theatrical posture, eye contact, and the burlesque walk..",
+      "You can now: the first steps of Striptease.",
       "Striptease functions primarily as erotic entertainment, social spectacle, and adult nightlife, though it also appears as sexual play between partners and in private celebrations such as bachelor and bachelorette parties.",
       "Next: Chapter 2."
      ],
@@ -359,16 +362,16 @@
   {
    "chapter": 2,
    "title": "Building the dance",
-   "goal": "Seamlessly integrate clothing removal into fluid physical movement.",
-   "level": "Garment Manipulation",
+   "goal": "the building the dance of Striptease",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 2 — Building the dance. Today: Seamlessly integrate clothing removal into fluid physical movement..",
-      "Level: Garment Manipulation. Difficulty of the dance overall: intermediate."
+      "Chapter 2 — Building the dance. Today: the building the dance of Striptease.",
+      "Level: intermediate. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -400,9 +403,12 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 56 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
@@ -410,8 +416,7 @@
      "duration_s": 150,
      "narration": [
       "Step 1: Shimmy of the shoulders and bust to loosen chest fastenings or unfasten bodices",
-      "Step 2: Strategic delay posture, using detached garments or hands to veil exposed body contours",
-      "Drill: Execute the 4-count glove peel using opposite fingertips while maintaining an arched torso."
+      "Step 2: Strategic delay posture, using detached garments or hands to veil exposed body contours"
      ],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); three repetitions",
@@ -428,8 +433,7 @@
      "narration": [
       "Step 3: Transition down to a prop chair or floor level for slow leg extensions and stocking removal",
       "The Bump and Grind: An exaggerated pelvic thrust followed by circular rotational grinding of the hips.",
-      "The Shimmy: Rapid alternating vibration of the shoulders and bust designed to agitate loose fabric.",
-      "Drill: Practice unbuttoning an outer jacket while performing slow hip circles."
+      "The Shimmy: Rapid alternating vibration of the shoulders and bust designed to agitate loose fabric."
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo",
@@ -446,8 +450,7 @@
      "narration": [
       "Step A, then Step B, without stopping. Slow first.",
       "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: Hold a piece of fabric in front of the torso, dropping and catching it on precise musical accents."
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
      ],
      "on_screen": [
       "Split screen: front view / back view",
@@ -479,7 +482,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 80 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -488,7 +491,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Seamlessly integrate clothing removal into fluid physical movement..",
+      "You can now: the building the dance of Striptease.",
       "Iconic figures include Dutch dancer Mata Hari, who debuted her progressive disrobing act at the Musée Guimet in 1905; American burlesque legends Gypsy Rose Lee, Sally Rand, and Georgia Sothern; French revue stars Germaine Aymos and Josephine Baker; British theatre producer Phyllis Dixey; San Francisco pioneer Carol Doda; modern burlesque revivalist Dita Von Teese; and male revue companies like the Chippendales.",
       "Next: Chapter 3."
      ],
@@ -503,16 +506,16 @@
   {
    "chapter": 3,
    "title": "Dancing it fully",
-   "goal": "Coordinate level changes, chair work, and deliberate tease delays.",
-   "level": "Floorwork and Concealment",
+   "goal": "the dancing it fully of Striptease",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 3 — Dancing it fully. Today: Coordinate level changes, chair work, and deliberate tease delays..",
-      "Level: Floorwork and Concealment. Difficulty of the dance overall: intermediate."
+      "Chapter 3 — Dancing it fully. Today: the dancing it fully of Striptease.",
+      "Level: advanced. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -544,9 +547,12 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 56 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
@@ -554,8 +560,7 @@
      "duration_s": 150,
      "narration": [
       "Step 1: Strategic delay posture, using detached garments or hands to veil exposed body contours",
-      "Step 2: Transition down to a prop chair or floor level for slow leg extensions and stocking removal",
-      "Drill: Descend gracefully to a seated chair position while sustaining leg extensions."
+      "Step 2: Transition down to a prop chair or floor level for slow leg extensions and stocking removal"
      ],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); three repetitions",
@@ -571,8 +576,7 @@
      "duration_s": 150,
      "narration": [
       "The Fan Concealment: Manipulating large feather fans to alternately reveal and shield the nude body while holding static poses.",
-      "The Glove Peel: Slow, methodical removal of satin gloves using teeth or gentle fingertip tugs in time with the music.",
-      "Drill: Perform a burlesque shimmy while gradually loosening an inner strap or tie."
+      "The Glove Peel: Slow, methodical removal of satin gloves using teeth or gentle fingertip tugs in time with the music."
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo",
@@ -589,8 +593,7 @@
      "narration": [
       "Step A, then Step B, without stopping. Slow first.",
       "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: Transition from floor back to standing using a chair or prop without breaking performance rhythm."
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
      ],
      "on_screen": [
       "Split screen: front view / back view",
@@ -622,7 +625,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 80 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -631,7 +634,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Coordinate level changes, chair work, and deliberate tease delays..",
+      "You can now: the dancing it fully of Striptease.",
       "Tracing lines through theatrical pantomime, Ottoman-era Ghawazee dances documented by French travelers, and 19th-century hoochie-coochie fairground shows, striptease evolved into early 20th-century American burlesque and Parisian cabaret effeuillage.",
       "You know the dance. Go and dance it with people."
      ],
@@ -648,7 +651,7 @@
   "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
   "rights_status": "not_assessed",
   "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
-  "tempo_bpm": 80,
+  "tempo_bpm": null,
   "meter": "4/4",
   "rhythm_pattern": "Heavy downbeat with syncopated blues shuffle or driving contemporary percussion accentuating hip thrusts and garment releases.",
   "instruments": [
@@ -672,7 +675,7 @@
   "listen_before_composing": [
    "You Can Leave Your Hat On — Joe Cocker"
   ],
-  "prompt": "Original instrumental composition in the musical world of Striptease (France, United States, United Kingdom). Meter 4/4. Tempo about 80 bpm. Rhythm pattern: Heavy downbeat with syncopated blues shuffle or driving contemporary percussion accentuating hip thrusts and garment releases.. Instruments: Tenor saxophone, Muted trumpet, Drum kit, Bass guitar, Brass section, Synthesizer. Vocal style: Sensual, raspy, or theatrical vocals, often absent during solo instrumental breaks.. Form: Verse-chorus or 12-bar blues progression featuring distinct musical swells and climaxes aligned with costume reveals.. Mood: seductive, playful, taunting, rhythmic, theatrical. It should sound like this: A slow, low-register brass and saxophone groove accompanied by steady snare backbeats and walking basslines, creating a tension-and-release cadence that mirrors the performer's deliberate undressing. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "prompt": "Original instrumental composition in the musical world of Striptease (France, United States, United Kingdom). Meter 4/4. Rhythm pattern: Heavy downbeat with syncopated blues shuffle or driving contemporary percussion accentuating hip thrusts and garment releases.. Instruments: Tenor saxophone, Muted trumpet, Drum kit, Bass guitar, Brass section, Synthesizer. Vocal style: Sensual, raspy, or theatrical vocals, often absent during solo instrumental breaks.. Form: Verse-chorus or 12-bar blues progression featuring distinct musical swells and climaxes aligned with costume reveals.. Mood: seductive, playful, taunting, rhythmic, theatrical. It should sound like this: A slow, low-register brass and saxophone groove accompanied by steady snare backbeats and walking basslines, creating a tension-and-release cadence that mirrors the performer's deliberate undressing. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
   "tracks": [
    {
     "id": "theme",
@@ -688,13 +691,13 @@
     "id": "lesson_slow",
     "use": "chapters: step practice",
     "length_s": 240,
-    "tempo_bpm": 56
+    "tempo_bpm": null
    },
    {
     "id": "lesson_full",
     "use": "chapters: dance it to the music",
     "length_s": 240,
-    "tempo_bpm": 80
+    "tempo_bpm": null
    }
   ],
   "rules": [
@@ -818,6 +821,7 @@
   "steps_as_taught": []
  },
  "gaps": [
+  "tempo (bpm)",
   "a verified recording to listen to",
   "a hero video",
   "licensed reference footage"
@@ -832,6 +836,6 @@
  "claims_verified": 7,
  "claims": 7,
  "polished": false,
- "input_fingerprint": "651b8843debe56873f8b30348e76c6e9e63a2dc21c1fb944710c4352acfdae1f",
+ "input_fingerprint": "ef36e0bce365d6a1ad6c61feb48dd3a009e15295d836e474833d8f8cbc57f322",
  "hero_checked": null
 }

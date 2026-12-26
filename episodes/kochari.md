@@ -89,11 +89,11 @@ NARRATION: Sources: 3 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Establish the circle and connection · 13 min
+## Chapter 1 · First steps — the first steps of Kochari · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Establish the circle and connection.
-NARRATION: Level: 1. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Kochari.
+NARRATION: Level: beginner. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -116,7 +116,6 @@ NEEDS: tempo
 NARRATION: Step 1: Stand abreast with other dancers
 NARRATION: Step 2: Join hands with neighbors
 NARRATION: Footwork from the sources: Includes high jumps and raising the heel (in Pontic Greek versions).
-NARRATION: Drill: Abreast standing alignment
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -125,7 +124,6 @@ COUNTS: 1-2 / right-left-right · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Execute jumping movements imitating a goat
 NARRATION: Step 4: Perform deep squats
-NARRATION: Drill: The hand-hold grip
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-2 / right-left-right · repetitions: 3
@@ -134,7 +132,6 @@ COUNTS: 1-2 / right-left-right · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Basic side-stepping in a circle
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -142,9 +139,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Teachers of this dance warn against: knees should not be closed, they should be open
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the hand-holding and upper body 'tremolo' shake while seated; substitute high jumps with rhythmic toe-taps. · For children: A 'follow the leader' game where children compete to see who can jump the highest like a goat.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the hand-holding and upper body 'tremolo' shake while seated; substitute high jumps with rhythmic toe-taps. · For children: A 'follow the leader' game where children compete to see who can jump the highest like a goat. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2 / right-left-right.
@@ -154,18 +149,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Establish the circle and connection.
+NARRATION: You can now: the first steps of Kochari.
 NARRATION: The dance provides a sense of shared identity and solidarity among Armenians.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Animal imitation and levels · 13 min
+## Chapter 2 · Building the dance — the building the dance of Kochari · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Animal imitation and levels.
-NARRATION: Level: 2. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Kochari.
+NARRATION: Level: intermediate. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -186,7 +181,6 @@ NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Incorporate the tremolo body shake
-NARRATION: Drill: The 'butting' squat
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -195,7 +189,6 @@ COUNTS: 1-2 / right-left-right · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Goat Imitation: Jumping movements that mimic the behavior of goats.
 NARRATION: Butting: Squatting and moving as if butting an imagined opponent.
-NARRATION: Drill: Low-to-high jump transitions
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -205,7 +198,6 @@ COUNTS: 1-2 / right-left-right · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Heel-raising steps
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -213,9 +205,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Teachers of this dance warn against: knees should not be closed, they should be open
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the hand-holding and upper body 'tremolo' shake while seated; substitute high jumps with rhythmic toe-taps. · For children: A 'follow the leader' game where children compete to see who can jump the highest like a goat.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the hand-holding and upper body 'tremolo' shake while seated; substitute high jumps with rhythmic toe-taps. · For children: A 'follow the leader' game where children compete to see who can jump the highest like a goat. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2 / right-left-right.
@@ -225,18 +215,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Animal imitation and levels.
+NARRATION: You can now: the building the dance of Kochari.
 NARRATION: Experienced practitioners play a key role in safeguarding the dance, particularly through the 'Our dances and we' initiative active since 2008.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Advanced texture and speed · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Kochari · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Advanced texture and speed.
-NARRATION: Level: 3. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Kochari.
+NARRATION: Level: advanced. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -258,7 +248,6 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Perform deep squats
 NARRATION: Step 2: Incorporate the tremolo body shake
-NARRATION: Drill: The tremolo body shake
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -266,7 +255,6 @@ COUNTS: 1-2 / right-left-right · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Tremolo Step: A modern addition involving shaking the entire body.
-NARRATION: Drill: Increasing tempo from moderate to fast
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -276,7 +264,6 @@ COUNTS: 1-2 / right-left-right · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Synchronized group 'butting' movements
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -284,9 +271,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Teachers of this dance warn against: knees should not be closed, they should be open
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the hand-holding and upper body 'tremolo' shake while seated; substitute high jumps with rhythmic toe-taps. · For children: A 'follow the leader' game where children compete to see who can jump the highest like a goat.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the hand-holding and upper body 'tremolo' shake while seated; substitute high jumps with rhythmic toe-taps. · For children: A 'follow the leader' game where children compete to see who can jump the highest like a goat. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2 / right-left-right.
@@ -296,7 +281,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Advanced texture and speed.
+NARRATION: You can now: the dancing it fully of Kochari.
 NARRATION: The dance is a form of circle dance.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

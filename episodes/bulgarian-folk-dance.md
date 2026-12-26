@@ -91,11 +91,11 @@ NARRATION: Sources: 3 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the basic line movement and step-hop pattern of Paydushko horo · 13 min
+## Chapter 1 · First steps — the first steps of Bulgarian Folk Dance · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the basic line movement and step-hop pattern of Paydushko horo.
-NARRATION: Level: Beginner. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Bulgarian Folk Dance.
+NARRATION: Level: beginner. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -119,7 +119,6 @@ NEEDS: tempo
 NARRATION: Step 1: Paydushko step-hop: perform a series of four hop-steps moving to the right
 NARRATION: Step 2: Paydushko cross-step: step right foot across in front of left foot on the quick beat, then transfer weight onto right foot to push left on the slow beat
 NARRATION: Footwork from the sources: Intricate footwork including hop-steps, cross steps in front or behind, stamps, foot slaps, and scissor steps.
-NARRATION: Drill: Practice four hop-steps moving laterally to the right
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -127,7 +126,6 @@ COUNTS: 1-2-3-4 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Paydushko line retreat: move backward using four hop-steps
-NARRATION: Drill: Practice crossing right foot over left on quick beats and pushing left on slow beats
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4 · repetitions: 3
@@ -136,7 +134,6 @@ COUNTS: 1-2-3-4 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Execute four hop-steps retreating backward to complete the phrase
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -144,9 +141,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid cutting in at the head of the dance line in front of the line leader.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform handhold positions (V, W, and chest holds) and upper-body rhythms while seated, tapping footwork patterns softly on the floor. · For children: Play 'Follow the Leader' horo where children take turns leading the curved line and calling out fun foot slaps or stamps.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform handhold positions (V, W, and chest holds) and upper-body rhythms while seated, tapping footwork patterns softly on the floor. · For children: Play 'Follow the Leader' horo where children take turns leading the curved line and calling out fun foot slaps or stamps. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4.
@@ -156,7 +151,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the basic line movement and step-hop pattern of Paydushko horo.
+NARRATION: You can now: the first steps of Bulgarian Folk Dance.
 NARRATION: Danced during celebrations, village gatherings, social holidays, and stage exhibitions.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
@@ -215,9 +210,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid cutting in at the head of the dance line in front of the line leader.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform handhold positions (V, W, and chest holds) and upper-body rhythms while seated, tapping footwork patterns softly on the floor. · For children: Play 'Follow the Leader' horo where children take turns leading the curved line and calling out fun foot slaps or stamps.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform handhold positions (V, W, and chest holds) and upper-body rhythms while seated, tapping footwork patterns softly on the floor. · For children: Play 'Follow the Leader' horo where children take turns leading the curved line and calling out fun foot slaps or stamps. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4.
@@ -285,9 +278,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid cutting in at the head of the dance line in front of the line leader.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform handhold positions (V, W, and chest holds) and upper-body rhythms while seated, tapping footwork patterns softly on the floor. · For children: Play 'Follow the Leader' horo where children take turns leading the curved line and calling out fun foot slaps or stamps.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform handhold positions (V, W, and chest holds) and upper-body rhythms while seated, tapping footwork patterns softly on the floor. · For children: Play 'Follow the Leader' horo where children take turns leading the curved line and calling out fun foot slaps or stamps. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4.

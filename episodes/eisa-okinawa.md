@@ -2,7 +2,7 @@
 
 *Status: withheld-chapters · built 2026-12-26 · judge 9.85 · 7/7 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): a verified recording to listen to
+**Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** none: the teaching of this dance is withheld
@@ -46,12 +46,13 @@ MUSIC: diegetic (the video's own sound), underscore under narration
 NARRATION: The musical foundation features lead singers playing the sanshin (Okinawan three-stringed lute) accompanied by vocal chants.
 NARRATION: Dancers provide their own percussion using three types of taiko drums: the large barrel odaiko, the cord-bound medium shimedaiko, and the small hand-held paarankuu.
 NARRATION: Listen for the sanshin, ōdaiko, shimedaiko, paarankuu.
-NARRATION: The pulse is 2/4 or 4/4 at about 122 beats a minute.
+NARRATION: The pulse is 2/4 or 4/4.
 NARRATION: Bright, metallic sanshin strumming over thunderous low odaiko thuds and crisp paarankuu hand-drum strikes, layered with high-energy unison vocal chants.
 ON SCREEN: Instrument names on screen as each is mentioned
 ON SCREEN: Listen later: Mirukumunari — Hidekatsu; Mamauya Ninbuchi — Traditional Okinawan Youth Associations
 ON SCREEN: Waveform or rhythm-pattern graphic: Steady quarter-note drum strikes punctuated by syncopated vocal calls and sanshin off-beat strums.
 MUSIC: the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original
+NEEDS: tempo
 
 ### 6. The costume and the setting (60 s) · `costume`
 NARRATION: Performers wear brightly colored traditional vests, tunics, matching leggings, and specialized footgear.
@@ -90,9 +91,9 @@ MUSIC: theme (20 s)
 
 ## Music brief (original, copyright-free)
 
-Original instrumental composition in the musical world of Eisa (Japan). Meter 2/4 or 4/4. Tempo about 122 bpm. Rhythm pattern: Steady quarter-note drum strikes punctuated by syncopated vocal calls and sanshin off-beat strums.. Instruments: sanshin, ōdaiko, shimedaiko, paarankuu, yotsutake. Vocal style: Resonant call-and-response chanting with rhythmic exclamations ('Eisa Eisa Hiyargaesa').. Form: Strophic folk song structure beginning with traditional nembutsu chants followed by mid-to-fast tempo Ryukyuan melodies.. Mood: festive, reverent, energetic, rhythmic, communal. It should sound like this: Bright, metallic sanshin strumming over thunderous low odaiko thuds and crisp paarankuu hand-drum strikes, layered with high-energy unison vocal chants. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
+Original instrumental composition in the musical world of Eisa (Japan). Meter 2/4 or 4/4. Rhythm pattern: Steady quarter-note drum strikes punctuated by syncopated vocal calls and sanshin off-beat strums.. Instruments: sanshin, ōdaiko, shimedaiko, paarankuu, yotsutake. Vocal style: Resonant call-and-response chanting with rhythmic exclamations ('Eisa Eisa Hiyargaesa').. Form: Strophic folk song structure beginning with traditional nembutsu chants followed by mid-to-fast tempo Ryukyuan melodies.. Mood: festive, reverent, energetic, rhythmic, communal. It should sound like this: Bright, metallic sanshin strumming over thunderous low odaiko thuds and crisp paarankuu hand-drum strikes, layered with high-energy unison vocal chants. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
 
-Tracks: theme (cold open and closing, 30 s); underscore (narration bed, low dynamics, 180 s); lesson_slow (chapters: step practice, 240 s, 85 bpm); lesson_full (chapters: dance it to the music, 240 s, 122 bpm)
+Tracks: theme (cold open and closing, 30 s); underscore (narration bed, low dynamics, 180 s); lesson_slow (chapters: step practice, 240 s); lesson_full (chapters: dance it to the music, 240 s)
 
 Listen before composing (never copy): Mirukumunari — Hidekatsu; Mamauya Ninbuchi — Traditional Okinawan Youth Associations
 

@@ -66,7 +66,7 @@
    "level_notes": "Beginners focus on maintaining the chain connection and basic stepping; advanced dancers add stylistic flourishes and increased speed."
   },
   "music_profile": {
-   "tempo_bpm": "110",
+   "tempo_bpm": "not described in sources",
    "meter": "6/8",
    "rhythm_pattern": "DUM-ta-ta DUM-ta-ta",
    "instruments": [
@@ -131,33 +131,14 @@
     "The tempo increases, showing the sweat and focus on the dancers' faces.",
     "A final, high-energy crescendo where the whole village joins the circle."
    ],
-   "lesson_ladder": [
-    {
-     "level": "The Connection",
-     "goal": "Master the pinky-link and basic lateral step.",
-     "drills": [
-      "Standing in a line, practice linking pinky fingers without tension.",
-      "Step-close-step to the right on a 4-count.",
-      "Maintain the line's spacing while moving slowly."
-     ]
-    },
-    {
-     "level": "The Pulse",
-     "goal": "Syncopate the footwork with the naghara beat.",
-     "drills": [
-      "Add a slight knee bend on every second beat.",
-      "Practice the 'hop-step' transition.",
-      "Follow a leader's sudden changes in direction."
-     ]
-    }
-   ],
+   "lesson_ladder": [],
    "visual_motifs": [
     "Handkerchief waving in the wind",
     "Interlocked pinky fingers",
     "Dust rising from rhythmic footfalls",
     "The circular geometry of the dance"
    ],
-   "instructor_persona": "A respected local elder who emphasizes the 'spirit of the chain' over technical perfection.",
+   "instructor_persona": "",
    "music_cue": "A traditional Nakhchivan Yalli melody featuring a solo zurna intro followed by a sudden drum entry."
   },
   "connections": [
@@ -169,26 +150,7 @@
   ],
   "tradition_status": "living",
   "adaptations": {
-   "seniors": {
-    "seated_version": "Perform the rhythmic arm movements and hand-linking while seated, tapping feet to the beat.",
-    "standing_version": "Perform the lateral steps at a constant slow tempo without the hops.",
-    "tempo_and_range": "Maintain a steady, slow tempo; reduce the width of the steps.",
-    "counts": "Simple 1-2, 1-2 stepping counts.",
-    "avoid": [
-     "Hops",
-     "Rapid tempo increases",
-     "Tight turns"
-    ]
-   },
-   "children": {
-    "game_version": "A 'follow the leader' game where children must mimic the yallibashi's handkerchief movements.",
-    "duration_minutes": "3",
-    "counts": "Exaggerated 1-2-3-hop counts.",
-    "avoid": [
-     "Complex synchronized patterns",
-     "Long durations"
-    ]
-   },
+   "withheld": "not written: nothing in the sources teaches it",
    "derived": true
   },
   "confidence": 0.7,
@@ -259,5 +221,10 @@
  "unesco_ref": null,
  "unesco_related": null,
  "coords": null,
- "llm_calls": 6
+ "llm_calls": 6,
+ "tempo_check": {
+  "on": "2026-12-26",
+  "stands_in_the_sources": false,
+  "was": "110"
+ }
 }

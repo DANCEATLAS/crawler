@@ -111,10 +111,10 @@ NARRATION: Sources: 9 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master basic 3/4 step and castanet rhythm · 13 min
+## Chapter 1 · First steps — the first steps of Cachucha · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master basic 3/4 step and castanet rhythm.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Cachucha.
 NARRATION: Level: beginner. Difficulty of the dance overall: advanced.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
@@ -138,7 +138,6 @@ NEEDS: tempo
 NARRATION: Step 1: Step right to 4th front, hop on right while kicking left high
 NARRATION: Step 2: Pas marquant on toes for three steps
 NARRATION: Footwork from the sources: Step right to 4th front, hop, kick left high, pas marquant on toes, travise, pirouettes, assembly jumps changing feet.
-NARRATION: Drill: Basic 3/4 weight shift
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -147,7 +146,6 @@ COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Right pirouette
 NARRATION: Step 4: Travise to the left
-NARRATION: Drill: Simple castanet clicks on the beat
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
@@ -156,16 +154,13 @@ COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Walking pas marquant on toes
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 ON SCREEN: Correction withheld until evidence is available
-ON SCREEN: Options card: Seated or supported option: Seated castanet rhythm and upper body arm sweeps with gentle torso bends. · For children: Castanet rhythm game mimicking a sailor's boat journey (cachucha = small boat).
 MUSIC: silence
-OPTIONS: Seated or supported option: Seated castanet rhythm and upper body arm sweeps with gentle torso bends. · For children: Castanet rhythm game mimicking a sailor's boat journey (cachucha = small boat). (options are derived teaching suggestions, not facts from the sources)
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
@@ -176,17 +171,17 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master basic 3/4 step and castanet rhythm.
+NARRATION: You can now: the first steps of Cachucha.
 NARRATION: The dance successfully bridged street and regional Andalusian gatherings with the highest echelons of European theatrical ballet, serving as a defining vehicle for character dance during the Romantic era.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Integrate upper body bends and arm sweeps · 13 min
+## Chapter 2 · Building the dance — the building the dance of Cachucha · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Integrate upper body bends and arm sweeps.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Cachucha.
 NARRATION: Level: intermediate. Difficulty of the dance overall: advanced.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
@@ -209,7 +204,6 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Step right to 4th front, hop on right while kicking left high
 NARRATION: Step 2: Pas marquant on toes for three steps
-NARRATION: Drill: Arm coordination left and right
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -220,7 +214,6 @@ NARRATION: Step 3: Right pirouette
 NARRATION: Step 4: Travise to the left
 NARRATION: Travise: Traveling side step across the floor.
 NARRATION: Pas marquant: Stepping steps executed on the toes.
-NARRATION: Drill: Skirt handling drill
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -230,16 +223,13 @@ COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Travise traveling steps
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 ON SCREEN: Correction withheld until evidence is available
-ON SCREEN: Options card: Seated or supported option: Seated castanet rhythm and upper body arm sweeps with gentle torso bends. · For children: Castanet rhythm game mimicking a sailor's boat journey (cachucha = small boat).
 MUSIC: silence
-OPTIONS: Seated or supported option: Seated castanet rhythm and upper body arm sweeps with gentle torso bends. · For children: Castanet rhythm game mimicking a sailor's boat journey (cachucha = small boat). (options are derived teaching suggestions, not facts from the sources)
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
@@ -250,7 +240,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Integrate upper body bends and arm sweeps.
+NARRATION: You can now: the building the dance of Cachucha.
 NARRATION: Fanny Elssler
 
 Friedrich Albert Zorn
@@ -271,10 +261,10 @@ ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Perform leap pirouettes and acceleration · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Cachucha · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Perform leap pirouettes and acceleration.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Cachucha.
 NARRATION: Level: advanced. Difficulty of the dance overall: advanced.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
@@ -297,7 +287,6 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Right pirouette
 NARRATION: Step 2: Travise to the left
-NARRATION: Drill: Pirouette preparation
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -306,7 +295,6 @@ COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Travise: Traveling side step across the floor.
 NARRATION: Pas marquant: Stepping steps executed on the toes.
-NARRATION: Drill: Assembly jumps changing feet
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -316,16 +304,13 @@ COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Full tempo acceleration run
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 ON SCREEN: Correction withheld until evidence is available
-ON SCREEN: Options card: Seated or supported option: Seated castanet rhythm and upper body arm sweeps with gentle torso bends. · For children: Castanet rhythm game mimicking a sailor's boat journey (cachucha = small boat).
 MUSIC: silence
-OPTIONS: Seated or supported option: Seated castanet rhythm and upper body arm sweeps with gentle torso bends. · For children: Castanet rhythm game mimicking a sailor's boat journey (cachucha = small boat). (options are derived teaching suggestions, not facts from the sources)
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
@@ -336,7 +321,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Perform leap pirouettes and acceleration.
+NARRATION: You can now: the dancing it fully of Cachucha.
 NARRATION: Directly related to the bolero and fandango, and later adapted into the European galop and ballet character repertoire.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

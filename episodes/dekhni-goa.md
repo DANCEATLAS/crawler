@@ -93,10 +93,10 @@ NARRATION: Sources: 2 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Mastering the basic rhythmic step · 13 min
+## Chapter 1 · First steps — the first steps of Dekhni (Deknni) · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Mastering the basic rhythmic step.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Dekhni (Deknni).
 NARRATION: Level: beginner. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
@@ -121,7 +121,6 @@ NEEDS: tempo, meter
 NARRATION: Step 1: Adorn the feet with ghungroos and take a starting posture in a nav-vari saree.
 NARRATION: Step 2: Hold an oil lamp (divza) steadily in the hands.
 NARRATION: Footwork from the sources: Rhythmic stepping accented by ghungroos (ankle bells).
-NARRATION: Drill: Walking in time to the ghumot beat
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -129,7 +128,6 @@ MUSIC: lesson_slow
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Execute graceful hand gestures derived from classical Indian dance (Kathak/Bharatanatyam influence).
 NARRATION: Step 4: Step in time to the Western-style chorus rhythm, allowing the ankle bells to sound.
-NARRATION: Drill: Practicing the sound of the ghungroos
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 
@@ -137,7 +135,6 @@ MUSIC: lesson_slow
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Basic hand positioning
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -145,9 +142,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid jerky movements; maintain the 'beauty' and 'grace' implied by the name.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Focus on the graceful hand gestures and upper body swaying while seated. · For children: The 'Boatman' game: children must dance to 'convince' a leader to let them cross a line.
 MUSIC: silence
-OPTIONS: Seated or supported option: Focus on the graceful hand gestures and upper body swaying while seated. · For children: The 'Boatman' game: children must dance to 'convince' a leader to let them cross a line. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: .
@@ -157,17 +152,17 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Mastering the basic rhythmic step.
+NARRATION: You can now: the first steps of Dekhni (Deknni).
 NARRATION: Dekhni is performed by both Hindu and Christian women, serving as a communal folk dance that transcends religious boundaries.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Integrating the oil lamp · 13 min
+## Chapter 2 · Building the dance — the building the dance of Dekhni (Deknni) · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Integrating the oil lamp.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Dekhni (Deknni).
 NARRATION: Level: intermediate. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
@@ -190,14 +185,12 @@ NEEDS: tempo, meter
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Perform narrative gestures representing the 'boatman' story or other folk themes.
-NARRATION: Drill: Balancing a prop while stepping
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Divza dance: Dancing while balancing or holding oil lamps.
-NARRATION: Drill: Coordinating arm gestures with footwork
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -206,7 +199,6 @@ MUSIC: lesson_slow
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Narrative expression (Abhinaya) for the boatman story
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -214,9 +206,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid jerky movements; maintain the 'beauty' and 'grace' implied by the name.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Focus on the graceful hand gestures and upper body swaying while seated. · For children: The 'Boatman' game: children must dance to 'convince' a leader to let them cross a line.
 MUSIC: silence
-OPTIONS: Seated or supported option: Focus on the graceful hand gestures and upper body swaying while seated. · For children: The 'Boatman' game: children must dance to 'convince' a leader to let them cross a line. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: .
@@ -226,7 +216,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Integrating the oil lamp.
+NARRATION: You can now: the building the dance of Dekhni (Deknni).
 NARRATION: Carlos Eugenio Ferreira (1869–1932) is a central figure, having composed the definitive Dekhni song 'Hanv Saiba Poltoddi Voitam.' Kuxttoba, a rebel from the Salekar branch of the Rane family, is the subject of one of the earliest known Dekhni songs from around 1869.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
@@ -281,9 +271,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid jerky movements; maintain the 'beauty' and 'grace' implied by the name.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Focus on the graceful hand gestures and upper body swaying while seated. · For children: The 'Boatman' game: children must dance to 'convince' a leader to let them cross a line.
 MUSIC: silence
-OPTIONS: Seated or supported option: Focus on the graceful hand gestures and upper body swaying while seated. · For children: The 'Boatman' game: children must dance to 'convince' a leader to let them cross a line. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: .

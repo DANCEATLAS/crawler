@@ -2,7 +2,7 @@
  "slug": "volta-dance",
  "name": "Volta (La Volta)",
  "pack_version": "e2",
- "built_at": "2026-12-26T03:48:19Z",
+ "built_at": "2026-12-26T07:57:21Z",
  "researched_at": "2026-12-18T16:41:06Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -124,7 +124,7 @@
     "duration_s": 70,
     "narration": [
      "Listen for the lute, harpsichord, virginal, viola da gamba.",
-     "The pulse is 3/4 at about 135 beats a minute.",
+     "The pulse is 3/4.",
      "Bright Renaissance plucked lute strings or virginals driving a rapid triple pulse, punctuated by crisp rhythmic stops that accent airborne lifts."
     ],
     "on_screen": [
@@ -134,7 +134,8 @@
     ],
     "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
     "needs": [
-     "music_and_instruments"
+     "music_and_instruments",
+     "tempo"
     ]
    },
    {
@@ -215,16 +216,16 @@
   {
    "chapter": 1,
    "title": "First steps",
-   "goal": "Master footwork rhythm without turns",
-   "level": "Beginner",
+   "goal": "the first steps of Volta (La Volta)",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 1 — First steps. Today: Master footwork rhythm without turns.",
-      "Level: Beginner. Difficulty of the dance overall: advanced."
+      "Chapter 1 — First steps. Today: the first steps of Volta (La Volta).",
+      "Level: beginner. Difficulty of the dance overall: advanced."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -256,9 +257,12 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 94 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
@@ -267,8 +271,7 @@
      "narration": [
       "Step 1: Spring onto outside foot while lifting inside foot and turning body 90 degrees",
       "Step 2: Take a long smooth step forward onto the inside foot keeping low to the floor",
-      "Footwork from the sources: Springing off outside foot, low sliding step on inside foot, explosive two-foot jump landing",
-      "Drill: Practice 3-beat springing steps solo"
+      "Footwork from the sources: Springing off outside foot, low sliding step on inside foot, explosive two-foot jump landing"
      ],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); three repetitions",
@@ -284,8 +287,7 @@
      "duration_s": 150,
      "narration": [
       "Step 3: Spring upward into air while leader lifts follower supported on his free thigh",
-      "Step 4: Land simultaneously on both feet with feet together on the final beat",
-      "Drill: Practice inside-foot long step timing"
+      "Step 4: Land simultaneously on both feet with feet together on the final beat"
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo"
@@ -317,14 +319,10 @@
       "Failing to secure the follower's torso before lifting; releasing hand contact during rapid rotation"
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Perform triple-meter step taps while seated, raising hands on beat three to mimic the lift without leaving the chair. · For children: Play 'Spin and Jump Freeze' where partners turn in place and jump on count three when the music plays."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Perform triple-meter step taps while seated, raising hands on beat three to mimic the lift without leaving the chair.",
-      "For children: Play 'Spin and Jump Freeze' where partners turn in place and jump on count three when the music plays."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -337,7 +335,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 135 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -346,7 +344,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Master footwork rhythm without turns.",
+      "You can now: the first steps of Volta (La Volta).",
       "Next: Chapter 2."
      ],
      "on_screen": [
@@ -360,16 +358,16 @@
   {
    "chapter": 2,
    "title": "Building the dance",
-   "goal": "Execute the 90-degree turning step with a partner",
-   "level": "Intermediate",
+   "goal": "the building the dance of Volta (La Volta)",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 2 — Building the dance. Today: Execute the 90-degree turning step with a partner.",
-      "Level: Intermediate. Difficulty of the dance overall: advanced."
+      "Chapter 2 — Building the dance. Today: the building the dance of Volta (La Volta).",
+      "Level: intermediate. Difficulty of the dance overall: advanced."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -401,9 +399,12 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 94 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
@@ -411,8 +412,7 @@
      "duration_s": 150,
      "narration": [
       "Step 1: Spring onto outside foot while lifting inside foot and turning body 90 degrees",
-      "Step 2: Take a long smooth step forward onto the inside foot keeping low to the floor",
-      "Drill: Partner closed-hold positioning"
+      "Step 2: Take a long smooth step forward onto the inside foot keeping low to the floor"
      ],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); three repetitions",
@@ -429,8 +429,7 @@
      "narration": [
       "Step 3: Spring upward into air while leader lifts follower supported on his free thigh",
       "Step 4: Land simultaneously on both feet with feet together on the final beat",
-      "Pas de volte: A springing turning leap where the leader lifts the follower onto his thigh during a 3/4 turn",
-      "Drill: Quarter-turn stepping drills without lifts"
+      "Pas de volte: A springing turning leap where the leader lifts the follower onto his thigh during a 3/4 turn"
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo",
@@ -463,14 +462,10 @@
       "Failing to secure the follower's torso before lifting; releasing hand contact during rapid rotation"
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Perform triple-meter step taps while seated, raising hands on beat three to mimic the lift without leaving the chair. · For children: Play 'Spin and Jump Freeze' where partners turn in place and jump on count three when the music plays."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Perform triple-meter step taps while seated, raising hands on beat three to mimic the lift without leaving the chair.",
-      "For children: Play 'Spin and Jump Freeze' where partners turn in place and jump on count three when the music plays."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -483,7 +478,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 135 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -492,7 +487,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Execute the 90-degree turning step with a partner.",
+      "You can now: the building the dance of Volta (La Volta).",
       "Next: Chapter 3."
      ],
      "on_screen": [
@@ -506,16 +501,16 @@
   {
    "chapter": 3,
    "title": "Dancing it fully",
-   "goal": "Perform full 3/4 turn with airborne thigh lift",
-   "level": "Advanced",
+   "goal": "the dancing it fully of Volta (La Volta)",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 3 — Dancing it fully. Today: Perform full 3/4 turn with airborne thigh lift.",
-      "Level: Advanced. Difficulty of the dance overall: advanced."
+      "Chapter 3 — Dancing it fully. Today: the dancing it fully of Volta (La Volta).",
+      "Level: advanced. Difficulty of the dance overall: advanced."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -547,9 +542,12 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 94 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
@@ -557,8 +555,7 @@
      "duration_s": 150,
      "narration": [
       "Step 1: Spring upward into air while leader lifts follower supported on his free thigh",
-      "Step 2: Land simultaneously on both feet with feet together on the final beat",
-      "Drill: Thigh leverage weight-bearing practice"
+      "Step 2: Land simultaneously on both feet with feet together on the final beat"
      ],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); three repetitions",
@@ -573,8 +570,7 @@
      "title": "Step B — the next layer",
      "duration_s": 150,
      "narration": [
-      "Pas de volte: A springing turning leap where the leader lifts the follower onto his thigh during a 3/4 turn",
-      "Drill: Full speed jump and simultaneous feet-together landing"
+      "Pas de volte: A springing turning leap where the leader lifts the follower onto his thigh during a 3/4 turn"
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo",
@@ -607,14 +603,10 @@
       "Failing to secure the follower's torso before lifting; releasing hand contact during rapid rotation"
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Perform triple-meter step taps while seated, raising hands on beat three to mimic the lift without leaving the chair. · For children: Play 'Spin and Jump Freeze' where partners turn in place and jump on count three when the music plays."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Perform triple-meter step taps while seated, raising hands on beat three to mimic the lift without leaving the chair.",
-      "For children: Play 'Spin and Jump Freeze' where partners turn in place and jump on count three when the music plays."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -627,7 +619,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 135 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -636,7 +628,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Perform full 3/4 turn with airborne thigh lift.",
+      "You can now: the dancing it fully of Volta (La Volta).",
       "You know the dance. Go and dance it with people."
      ],
      "on_screen": [
@@ -652,7 +644,7 @@
   "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
   "rights_status": "not_assessed",
   "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
-  "tempo_bpm": 135,
+  "tempo_bpm": null,
   "meter": "3/4",
   "rhythm_pattern": "Triple time with light syncopation (eighth-note or quarter-eighth structures)",
   "instruments": [
@@ -676,7 +668,7 @@
    "Tiers livre de danseries: Volte — Jean d'Estrées",
    "Terpsichore, 1612 — Michael Praetorius, L'Ensemble Musica Aurea de l'Université de Liège (year unknown)"
   ],
-  "prompt": "Original instrumental composition in the musical world of Volta (La Volta) (France). Meter 3/4. Tempo about 135 bpm. Rhythm pattern: Triple time with light syncopation (eighth-note or quarter-eighth structures). Instruments: lute, harpsichord, virginal, viola da gamba, cymbals. Vocal style: Instrumental dance music without vocals. Form: Regular multi-section dance phrases in 4-measure or 8-measure blocks. Mood: lively, brisk, spirited, rhythmic. It should sound like this: Bright Renaissance plucked lute strings or virginals driving a rapid triple pulse, punctuated by crisp rhythmic stops that accent airborne lifts. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "prompt": "Original instrumental composition in the musical world of Volta (La Volta) (France). Meter 3/4. Rhythm pattern: Triple time with light syncopation (eighth-note or quarter-eighth structures). Instruments: lute, harpsichord, virginal, viola da gamba, cymbals. Vocal style: Instrumental dance music without vocals. Form: Regular multi-section dance phrases in 4-measure or 8-measure blocks. Mood: lively, brisk, spirited, rhythmic. It should sound like this: Bright Renaissance plucked lute strings or virginals driving a rapid triple pulse, punctuated by crisp rhythmic stops that accent airborne lifts. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
   "tracks": [
    {
     "id": "theme",
@@ -692,13 +684,13 @@
     "id": "lesson_slow",
     "use": "chapters: step practice",
     "length_s": 240,
-    "tempo_bpm": 94
+    "tempo_bpm": null
    },
    {
     "id": "lesson_full",
     "use": "chapters: dance it to the music",
     "length_s": 240,
-    "tempo_bpm": 135
+    "tempo_bpm": null
    }
   ],
   "rules": [
@@ -775,6 +767,7 @@
   "steps_as_taught": []
  },
  "gaps": [
+  "tempo (bpm)",
   "licensed images (3 needed)",
   "the origins & history section",
   "the occasions & meaning section",
@@ -795,6 +788,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "733542f0ffb396599529fe0bb68c2fd452ff46bcbe3da32d4de4a0676676f523",
+ "input_fingerprint": "b3ae79459ce1b31f04fedd4d9fa73800d225af390efdaa37e49e711edb6fa591",
  "hero_checked": "pass"
 }

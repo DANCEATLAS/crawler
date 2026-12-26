@@ -2,7 +2,7 @@
  "slug": "tumba-francesa",
  "name": "Tumba Francesa",
  "pack_version": "e2",
- "built_at": "2026-12-26T03:48:19Z",
+ "built_at": "2026-12-26T07:57:21Z",
  "researched_at": "2026-12-13T01:56:09Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -126,7 +126,7 @@
      "The ensemble is led by the catá, a hollowed wooden log struck with two sticks.",
      "It is accompanied by three single-headed hand drums: the premier (the largest, lead drum), the bulá, and the segón.",
      "Listen for the Catá, Premier (Manma), Bulá, Segón.",
-     "The pulse is 4/4 or 6/8 at about 110 beats a minute.",
+     "The pulse is 4/4 or 6/8.",
      "A sharp, wooden clacking of the catá provides the backbone, over which deep, resonant hand drums and metallic shakers layer. The vocals are high-pitched and melodic, often switching between languages."
     ],
     "on_screen": [
@@ -134,7 +134,10 @@
      "Listen later: Antología de la música afrocubana VII — Various (Produced by Danilo Orozco)",
      "Waveform or rhythm-pattern graphic: Catá establishes a steady pulse; tumbas provide syncopated counter-rhythms."
     ],
-    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original"
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "tempo"
+    ]
    },
    {
     "code": "costume",
@@ -217,16 +220,16 @@
   {
    "chapter": 1,
    "title": "First steps",
-   "goal": "Master the Deslizado",
-   "level": "Beginner",
+   "goal": "the first steps of Tumba Francesa",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 1 — First steps. Today: Master the Deslizado.",
-      "Level: Beginner. Difficulty of the dance overall: intermediate."
+      "Chapter 1 — First steps. Today: the first steps of Tumba Francesa.",
+      "Level: beginner. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -258,9 +261,12 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 77 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
@@ -269,8 +275,7 @@
      "narration": [
       "Step 1: Paso básico: Advance right foot, bring left foot to meet it, repeat.",
       "Step 2: Deslizado: Short, rapid sliding steps without lifting feet from the floor.",
-      "Footwork from the sources: Gliding steps (deslizado) and basic walking steps (paso básico) that do not leave the floor.",
-      "Drill: Practice the 'arrollao' slide without lifting heels."
+      "Footwork from the sources: Gliding steps (deslizado) and basic walking steps (paso básico) that do not leave the floor."
      ],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); three repetitions",
@@ -286,8 +291,7 @@
      "duration_s": 150,
      "narration": [
       "Step 3: Molinete: Circular figure performed by couples using the basic step.",
-      "Step 4: Túnel: Couples form an arch for others to pass through.",
-      "Drill: Walking the 'paso básico' in a 4-count square."
+      "Step 4: Túnel: Couples form an arch for others to pass through."
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo"
@@ -303,8 +307,7 @@
      "narration": [
       "Step A, then Step B, without stopping. Slow first.",
       "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: Holding a scarf with a rigid, upright posture."
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
      ],
      "on_screen": [
       "Split screen: front view / back view",
@@ -320,14 +323,10 @@
       "Avoid lifting the feet high off the ground; avoid excessive hip movement during the masón section."
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Perform the arm movements and scarf waving while seated; tap the 'paso básico' rhythm with feet. · For children: The 'Cinta' ribbon dance: children braid and unbraid ribbons around a central pole."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Perform the arm movements and scarf waving while seated; tap the 'paso básico' rhythm with feet.",
-      "For children: The 'Cinta' ribbon dance: children braid and unbraid ribbons around a central pole."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -340,7 +339,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 110 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -349,7 +348,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Master the Deslizado.",
+      "You can now: the first steps of Tumba Francesa.",
       "Tumba Francesa is a secular celebration of Afro-Haitian identity in Cuba.",
       "Next: Chapter 2."
      ],
@@ -364,16 +363,16 @@
   {
    "chapter": 2,
    "title": "Building the dance",
-   "goal": "Quadrille Figures",
-   "level": "Intermediate",
+   "goal": "the building the dance of Tumba Francesa",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 2 — Building the dance. Today: Quadrille Figures.",
-      "Level: Intermediate. Difficulty of the dance overall: intermediate."
+      "Chapter 2 — Building the dance. Today: the building the dance of Tumba Francesa.",
+      "Level: intermediate. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -405,17 +404,19 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 77 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
      "narration": [
-      "Step 1: Frenté: Improvised solo steps performed directly in front of the premier drum.",
-      "Drill: Executing the 'túnel' arch with a partner."
+      "Step 1: Frenté: Improvised solo steps performed directly in front of the premier drum."
      ],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); three repetitions",
@@ -431,8 +432,7 @@
      "duration_s": 150,
      "narration": [
       "Deslizado: Quick, short displacements where feet stay in contact with the ground.",
-      "Frenté: A competitive improvisation performed directly in front of the lead drum.",
-      "Drill: Switching between masón and yubá rhythms."
+      "Frenté: A competitive improvisation performed directly in front of the lead drum."
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo",
@@ -449,8 +449,7 @@
      "narration": [
       "Step A, then Step B, without stopping. Slow first.",
       "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: Responding to the Mayora's vocal cues."
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
      ],
      "on_screen": [
       "Split screen: front view / back view",
@@ -466,14 +465,10 @@
       "Avoid lifting the feet high off the ground; avoid excessive hip movement during the masón section."
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Perform the arm movements and scarf waving while seated; tap the 'paso básico' rhythm with feet. · For children: The 'Cinta' ribbon dance: children braid and unbraid ribbons around a central pole."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Perform the arm movements and scarf waving while seated; tap the 'paso básico' rhythm with feet.",
-      "For children: The 'Cinta' ribbon dance: children braid and unbraid ribbons around a central pole."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -486,7 +481,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 110 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -495,7 +490,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Quadrille Figures.",
+      "You can now: the building the dance of Tumba Francesa.",
       "The 'composé' is the lead male singer who initiates the performance.",
       "Next: Chapter 3."
      ],
@@ -510,16 +505,16 @@
   {
    "chapter": 3,
    "title": "Dancing it fully",
-   "goal": "The Frenté Dialogue",
-   "level": "Advanced",
+   "goal": "the dancing it fully of Tumba Francesa",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 3 — Dancing it fully. Today: The Frenté Dialogue.",
-      "Level: Advanced. Difficulty of the dance overall: intermediate."
+      "Chapter 3 — Dancing it fully. Today: the dancing it fully of Tumba Francesa.",
+      "Level: advanced. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -551,9 +546,12 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 77 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
@@ -561,8 +559,7 @@
      "duration_s": 150,
      "narration": [
       "Step 1: Túnel: Couples form an arch for others to pass through.",
-      "Step 2: Frenté: Improvised solo steps performed directly in front of the premier drum.",
-      "Drill: Improvising footwork to the premier drum's accents."
+      "Step 2: Frenté: Improvised solo steps performed directly in front of the premier drum."
      ],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); three repetitions",
@@ -578,8 +575,7 @@
      "duration_s": 150,
      "narration": [
       "Deslizado: Quick, short displacements where feet stay in contact with the ground.",
-      "Frenté: A competitive improvisation performed directly in front of the lead drum.",
-      "Drill: Maintaining elegance while increasing tempo."
+      "Frenté: A competitive improvisation performed directly in front of the lead drum."
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo",
@@ -596,8 +592,7 @@
      "narration": [
       "Step A, then Step B, without stopping. Slow first.",
       "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: Leading a call-and-response verse."
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
      ],
      "on_screen": [
       "Split screen: front view / back view",
@@ -613,14 +608,10 @@
       "Avoid lifting the feet high off the ground; avoid excessive hip movement during the masón section."
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Perform the arm movements and scarf waving while seated; tap the 'paso básico' rhythm with feet. · For children: The 'Cinta' ribbon dance: children braid and unbraid ribbons around a central pole."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Perform the arm movements and scarf waving while seated; tap the 'paso básico' rhythm with feet.",
-      "For children: The 'Cinta' ribbon dance: children braid and unbraid ribbons around a central pole."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -633,7 +624,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 110 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -642,7 +633,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: The Frenté Dialogue.",
+      "You can now: the dancing it fully of Tumba Francesa.",
       "The dance is a direct descendant of the Haitian 'affranchi' style.",
       "You know the dance. Go and dance it with people."
      ],
@@ -659,7 +650,7 @@
   "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
   "rights_status": "not_assessed",
   "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
-  "tempo_bpm": 110,
+  "tempo_bpm": null,
   "meter": "4/4 or 6/8",
   "rhythm_pattern": "Catá establishes a steady pulse; tumbas provide syncopated counter-rhythms.",
   "instruments": [
@@ -682,7 +673,7 @@
   "listen_before_composing": [
    "Antología de la música afrocubana VII — Various (Produced by Danilo Orozco)"
   ],
-  "prompt": "Original instrumental composition in the musical world of Tumba Francesa (Cuba). Meter 4/4 or 6/8. Tempo about 110 bpm. Rhythm pattern: Catá establishes a steady pulse; tumbas provide syncopated counter-rhythms.. Instruments: Catá, Premier (Manma), Bulá, Segón, Tamborita, Chachá (Maruga). Vocal style: Call-and-response in Spanish and French-Haitian patois.. Form: Introductory solo (composé), followed by instrumental entry and choral response.. Mood: elegant, pulsating, festive, rhythmic. It should sound like this: A sharp, wooden clacking of the catá provides the backbone, over which deep, resonant hand drums and metallic shakers layer. The vocals are high-pitched and melodic, often switching between languages. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "prompt": "Original instrumental composition in the musical world of Tumba Francesa (Cuba). Meter 4/4 or 6/8. Rhythm pattern: Catá establishes a steady pulse; tumbas provide syncopated counter-rhythms.. Instruments: Catá, Premier (Manma), Bulá, Segón, Tamborita, Chachá (Maruga). Vocal style: Call-and-response in Spanish and French-Haitian patois.. Form: Introductory solo (composé), followed by instrumental entry and choral response.. Mood: elegant, pulsating, festive, rhythmic. It should sound like this: A sharp, wooden clacking of the catá provides the backbone, over which deep, resonant hand drums and metallic shakers layer. The vocals are high-pitched and melodic, often switching between languages. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
   "tracks": [
    {
     "id": "theme",
@@ -698,13 +689,13 @@
     "id": "lesson_slow",
     "use": "chapters: step practice",
     "length_s": 240,
-    "tempo_bpm": 77
+    "tempo_bpm": null
    },
    {
     "id": "lesson_full",
     "use": "chapters: dance it to the music",
     "length_s": 240,
-    "tempo_bpm": 110
+    "tempo_bpm": null
    }
   ],
   "rules": [
@@ -792,6 +783,7 @@
   "steps_as_taught": []
  },
  "gaps": [
+  "tempo (bpm)",
   "a verified recording to listen to",
   "licensed reference footage"
  ],
@@ -807,6 +799,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "83cb8c919009567d7e350ae8a7b9d76906f04f85df6d1a79a9b5e35b1e81d88e",
+ "input_fingerprint": "7c058c27989193440bf50a62ab625bb0bc9e144e6deff0c293bb981c7e599fd8",
  "hero_checked": "pass"
 }

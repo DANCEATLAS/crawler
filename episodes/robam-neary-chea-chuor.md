@@ -84,11 +84,11 @@ NARRATION: Sources: 2 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master spatial alignment in line formation · 13 min
+## Chapter 1 · First steps — the first steps of Robam Neary Chea Chuor · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master spatial alignment in line formation.
-NARRATION: Level: Beginner. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Robam Neary Chea Chuor.
+NARRATION: Level: beginner. Difficulty of the dance overall: beginner.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -111,14 +111,12 @@ NEEDS: tempo, meter
 NARRATION: Step 1: Form parallel lines facing front
 NARRATION: Step 2: Step forward in synchronized rhythm with fast-paced folk cadence
 NARRATION: Footwork from the sources: Fast-paced folk steps executed in line formation
-NARRATION: Drill: Practice keeping even spacing in a straight line
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Execute subtle hand gestures matching line movement
-NARRATION: Drill: Synchronize stepping to upbeat mahori tempos
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 
@@ -132,9 +130,7 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 ON SCREEN: Correction withheld until evidence is available
-ON SCREEN: Options card: Seated or supported option: Perform hand and arm gestures while seated in a line · For children: Line-following game where children match hand gestures while staying in straight rows
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform hand and arm gestures while seated in a line · For children: Line-following game where children match hand gestures while staying in straight rows (options are derived teaching suggestions, not facts from the sources)
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
@@ -145,7 +141,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master spatial alignment in line formation.
+NARRATION: You can now: the first steps of Robam Neary Chea Chuor.
 NARRATION: Performed at public celebrations, cultural festivals, and international showcases, the dance celebrates youth, grace, and national heritage, serving to remind Khmer people of the rich culture nourished through generations.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
@@ -197,9 +193,7 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 ON SCREEN: Correction withheld until evidence is available
-ON SCREEN: Options card: Seated or supported option: Perform hand and arm gestures while seated in a line · For children: Line-following game where children match hand gestures while staying in straight rows
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform hand and arm gestures while seated in a line · For children: Line-following game where children match hand gestures while staying in straight rows (options are derived teaching suggestions, not facts from the sources)
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
@@ -261,9 +255,7 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 ON SCREEN: Correction withheld until evidence is available
-ON SCREEN: Options card: Seated or supported option: Perform hand and arm gestures while seated in a line · For children: Line-following game where children match hand gestures while staying in straight rows
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform hand and arm gestures while seated in a line · For children: Line-following game where children match hand gestures while staying in straight rows (options are derived teaching suggestions, not facts from the sources)
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`

@@ -89,11 +89,11 @@ NARRATION: Sources: 7 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Learn basic arm swinging and waltz steps · 13 min
+## Chapter 1 · First steps — the first steps of Schuhplattler · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Learn basic arm swinging and waltz steps.
-NARRATION: Level: Beginner. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Schuhplattler.
+NARRATION: Level: beginner. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -117,7 +117,6 @@ NEEDS: tempo
 NARRATION: Step 1: Armschwingen (arm swinging while stepping)
 NARRATION: Step 2: Walzerrundtanz (waltz turn)
 NARRATION: Footwork from the sources: stomping, leaping, hopping on left or right foot, and sole striking
-NARRATION: Drill: Armschwingen in open circle
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -125,7 +124,6 @@ COUNTS: 1-2 / 1-2-3 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Platteln (striking thighs, knees, and shoe soles)
-NARRATION: Drill: Basic waltz step in pairs
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-2 / 1-2-3 · repetitions: 3
@@ -141,9 +139,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Teachers of this dance warn against: leaning forward or to the sides instead of keeping core strong and centered
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Seated arm swinging and thigh tapping to reduced tempo music · For children: Simplified circle game with clapping and gentle foot stomps
 MUSIC: silence
-OPTIONS: Seated or supported option: Seated arm swinging and thigh tapping to reduced tempo music · For children: Simplified circle game with clapping and gentle foot stomps (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2 / 1-2-3.
@@ -153,18 +149,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Learn basic arm swinging and waltz steps.
+NARRATION: You can now: the first steps of Schuhplattler.
 NARRATION: Performed on Sundays, holidays, festivals, and at competitions called Preisplatteln, where groups compete on dance precision and traditional costume authenticity.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Incorporate thigh and shoe slaps · 13 min
+## Chapter 2 · Building the dance — the building the dance of Schuhplattler · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Incorporate thigh and shoe slaps.
-NARRATION: Level: Intermediate. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Schuhplattler.
+NARRATION: Level: intermediate. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -187,7 +183,6 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Armschwingen (arm swinging while stepping)
 NARRATION: Step 2: Walzerrundtanz (waltz turn)
-NARRATION: Drill: Stomping and flat-hand thigh slaps on beats
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -197,7 +192,6 @@ COUNTS: 1-2 / 1-2-3 · repetitions: 3
 NARRATION: Step 3: Platteln (striking thighs, knees, and shoe soles)
 NARRATION: Platteln: Striking thighs, knees, and shoe soles with flat hands while jumping or turning.
 NARRATION: Walzerrundtanz: Closed-hold waltz rotation around the room or stage.
-NARRATION: Drill: Sole striking behind the back
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -214,9 +208,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Teachers of this dance warn against: leaning forward or to the sides instead of keeping core strong and centered
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Seated arm swinging and thigh tapping to reduced tempo music · For children: Simplified circle game with clapping and gentle foot stomps
 MUSIC: silence
-OPTIONS: Seated or supported option: Seated arm swinging and thigh tapping to reduced tempo music · For children: Simplified circle game with clapping and gentle foot stomps (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2 / 1-2-3.
@@ -226,18 +218,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Incorporate thigh and shoe slaps.
+NARRATION: You can now: the building the dance of Schuhplattler.
 NARRATION: King Maximilian II of Bavaria, traveler Hugues Krafft, folklorist Karl Horak, and music director Toni Praxmair.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Execute high leaps and turning routines · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Schuhplattler · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Execute high leaps and turning routines.
-NARRATION: Level: Advanced. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Schuhplattler.
+NARRATION: Level: advanced. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -260,7 +252,6 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Walzerrundtanz (waltz turn)
 NARRATION: Step 2: Platteln (striking thighs, knees, and shoe soles)
-NARRATION: Drill: Leaping turns with synchronized slaps
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -269,7 +260,6 @@ COUNTS: 1-2 / 1-2-3 · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Platteln: Striking thighs, knees, and shoe soles with flat hands while jumping or turning.
 NARRATION: Walzerrundtanz: Closed-hold waltz rotation around the room or stage.
-NARRATION: Drill: Rapid transition between Ländler and Plattler
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -286,9 +276,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Teachers of this dance warn against: leaning forward or to the sides instead of keeping core strong and centered
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Seated arm swinging and thigh tapping to reduced tempo music · For children: Simplified circle game with clapping and gentle foot stomps
 MUSIC: silence
-OPTIONS: Seated or supported option: Seated arm swinging and thigh tapping to reduced tempo music · For children: Simplified circle game with clapping and gentle foot stomps (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2 / 1-2-3.
@@ -298,7 +286,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Execute high leaps and turning routines.
+NARRATION: You can now: the dancing it fully of Schuhplattler.
 NARRATION: Derived from the Ländler.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

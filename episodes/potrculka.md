@@ -91,11 +91,11 @@ NARRATION: Sources: 2 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the belt grip and formation · 13 min
+## Chapter 1 · First steps — the first steps of Potrčulka · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the belt grip and formation.
-NARRATION: Level: 1. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Potrčulka.
+NARRATION: Level: beginner. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -116,7 +116,6 @@ NEEDS: tempo
 NARRATION: Step 1: Assume a half-circle formation
 NARRATION: Step 2: Grasp the belt with the left hand placed over the right hand
 NARRATION: Footwork from the sources: Small steps and small jumps on half feet (balls of the feet).
-NARRATION: Drill: Practice the left-over-right hand placement on the belt
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -125,7 +124,6 @@ COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Rise onto the half-feet (balls of the feet)
 NARRATION: Step 4: Execute small, quick steps in a 2/4 rhythm
-NARRATION: Drill: Maintain a consistent half-circle spacing with neighbors
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
@@ -141,9 +139,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid flat-footed steps; the dance requires being on the half-feet.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the 2/4 rhythm with heel-toe taps while seated; simulate the belt grip by resting hands on the lap or a belt. · For children: The 'Hurrying Game': children must maintain the belt-hold while the leader gradually increases the tempo.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the 2/4 rhythm with heel-toe taps while seated; simulate the belt grip by resting hands on the lap or a belt. · For children: The 'Hurrying Game': children must maintain the belt-hold while the leader gradually increases the tempo. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).
@@ -153,18 +149,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the belt grip and formation.
+NARRATION: You can now: the first steps of Potrčulka.
 NARRATION: The name 'Potrčulka' means 'Hurrying dance' in English.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Develop the 'half-feet' balance · 13 min
+## Chapter 2 · Building the dance — the building the dance of Potrčulka · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Develop the 'half-feet' balance.
-NARRATION: Level: 2. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Potrčulka.
+NARRATION: Level: intermediate. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -183,7 +179,6 @@ NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Incorporate small jumps while maintaining the belt grip
-NARRATION: Drill: Walking in 2/4 time while staying on the balls of the feet
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -191,7 +186,6 @@ COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Hurrying Jumps: Small jumps performed on the balls of the feet in 2/4 time.
-NARRATION: Drill: Small controlled bounces without losing the belt grip
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -208,9 +202,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid flat-footed steps; the dance requires being on the half-feet.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the 2/4 rhythm with heel-toe taps while seated; simulate the belt grip by resting hands on the lap or a belt. · For children: The 'Hurrying Game': children must maintain the belt-hold while the leader gradually increases the tempo.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the 2/4 rhythm with heel-toe taps while seated; simulate the belt grip by resting hands on the lap or a belt. · For children: The 'Hurrying Game': children must maintain the belt-hold while the leader gradually increases the tempo. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).
@@ -220,18 +212,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Develop the 'half-feet' balance.
+NARRATION: You can now: the building the dance of Potrčulka.
 NARRATION: Mihailo Dimovski is the primary researcher who documented the dance in his 1977 work for the Institute for Folklore in Skopje.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Execute the hurrying jumps · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Potrčulka · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Execute the hurrying jumps.
-NARRATION: Level: 3. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Potrčulka.
+NARRATION: Level: advanced. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -251,7 +243,6 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Execute small, quick steps in a 2/4 rhythm
 NARRATION: Step 2: Incorporate small jumps while maintaining the belt grip
-NARRATION: Drill: Combining small steps with small jumps on the half-feet
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -259,7 +250,6 @@ COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Hurrying Jumps: Small jumps performed on the balls of the feet in 2/4 time.
-NARRATION: Drill: Increasing tempo to a medium-fast pace while maintaining the 2/4 meter
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -276,9 +266,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid flat-footed steps; the dance requires being on the half-feet.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the 2/4 rhythm with heel-toe taps while seated; simulate the belt grip by resting hands on the lap or a belt. · For children: The 'Hurrying Game': children must maintain the belt-hold while the leader gradually increases the tempo.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the 2/4 rhythm with heel-toe taps while seated; simulate the belt grip by resting hands on the lap or a belt. · For children: The 'Hurrying Game': children must maintain the belt-hold while the leader gradually increases the tempo. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).
@@ -288,7 +276,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Execute the hurrying jumps.
+NARRATION: You can now: the dancing it fully of Potrčulka.
 NARRATION: Potrčulka is a subclass of the Macedonian oro, a broad family of Balkan circle dances.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

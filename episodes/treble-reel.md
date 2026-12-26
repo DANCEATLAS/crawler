@@ -91,11 +91,11 @@ NARRATION: Sources: 6 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the single treble brush on count · 13 min
+## Chapter 1 · First steps — the first steps of Treble reel · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the single treble brush on count.
-NARRATION: Level: Beginner. Difficulty of the dance overall: advanced.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Treble reel.
+NARRATION: Level: beginner. Difficulty of the dance overall: advanced.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -118,7 +118,6 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NARRATION: Step 1: Upright vertical posture with arms straight down at sides.
 NARRATION: Step 2: Treble strike: rapid double tap on the ball of the hard shoe toe.
 NARRATION: Footwork from the sources: Percussive tapping, trebles on toe tips, heel strikes, hard shoe clicks.
-NARRATION: Drill: Practice toe taps keeping arms stationary
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 2
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -127,7 +126,6 @@ COUNTS: 7-2-3-and-8-2-3 · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Stamp or heel click down on the main beat of the bar.
 NARRATION: Step 4: Travelling step keeping weight centered over balls of feet.
-NARRATION: Drill: Brush forward and back on the ball of the foot in 2/2 time
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 7-2-3-and-8-2-3 · repetitions: 3
@@ -146,9 +144,7 @@ NARRATION: Teachers of this dance warn against: dropping heels and creating extr
 NARRATION: Teachers of this dance warn against: knees going out instead of staying together and turned out
 NARRATION: Teachers of this dance warn against: not pulling up enough
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform toe and heel rhythm beats seated upright in a chair to the 2/2 reel pulse. · For children: 'Rhythm Mimic': Kids imitate simple 4-beat percussive patterns stamped out by the instructor.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform toe and heel rhythm beats seated upright in a chair to the 2/2 reel pulse. · For children: 'Rhythm Mimic': Kids imitate simple 4-beat percussive patterns stamped out by the instructor. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 7-2-3-and-8-2-3.
@@ -158,18 +154,18 @@ ON SCREEN: Track: lesson_full at 102 bpm
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the single treble brush on count.
+NARRATION: You can now: the first steps of Treble reel.
 NARRATION: While social reels were historically danced in group formations or couples at céilidhs and country gatherings, the treble reel functions primarily as an exhibition and competition dance.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Combine treble beatings into continuous 8-bar phrases · 13 min
+## Chapter 2 · Building the dance — the building the dance of Treble reel · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Combine treble beatings into continuous 8-bar phrases.
-NARRATION: Level: Intermediate. Difficulty of the dance overall: advanced.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Treble reel.
+NARRATION: Level: intermediate. Difficulty of the dance overall: advanced.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -191,7 +187,6 @@ MUSIC: lesson_slow (clicks only until the step lands)
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Upright vertical posture with arms straight down at sides.
 NARRATION: Step 2: Treble strike: rapid double tap on the ball of the hard shoe toe.
-NARRATION: Drill: Treble step-stamp patterns at 90 BPM
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 2
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -201,7 +196,6 @@ COUNTS: 7-2-3-and-8-2-3 · repetitions: 3
 NARRATION: Step 3: Stamp or heel click down on the main beat of the bar.
 NARRATION: Step 4: Travelling step keeping weight centered over balls of feet.
 NARRATION: Treble: A swift double-striking brush of the hard shoe toe tip against the floor.
-NARRATION: Drill: Alternating foot trebles across two 4-bar phrases
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -221,9 +215,7 @@ NARRATION: Teachers of this dance warn against: dropping heels and creating extr
 NARRATION: Teachers of this dance warn against: knees going out instead of staying together and turned out
 NARRATION: Teachers of this dance warn against: not pulling up enough
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform toe and heel rhythm beats seated upright in a chair to the 2/2 reel pulse. · For children: 'Rhythm Mimic': Kids imitate simple 4-beat percussive patterns stamped out by the instructor.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform toe and heel rhythm beats seated upright in a chair to the 2/2 reel pulse. · For children: 'Rhythm Mimic': Kids imitate simple 4-beat percussive patterns stamped out by the instructor. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 7-2-3-and-8-2-3.
@@ -233,17 +225,17 @@ ON SCREEN: Track: lesson_full at 102 bpm
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Combine treble beatings into continuous 8-bar phrases.
+NARRATION: You can now: the building the dance of Treble reel.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Execute full treble reel sequences at speed (110+ BPM) · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Treble reel · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Execute full treble reel sequences at speed (110+ BPM).
-NARRATION: Level: Advanced. Difficulty of the dance overall: advanced.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Treble reel.
+NARRATION: Level: advanced. Difficulty of the dance overall: advanced.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -265,7 +257,6 @@ MUSIC: lesson_slow (clicks only until the step lands)
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Stamp or heel click down on the main beat of the bar.
 NARRATION: Step 2: Travelling step keeping weight centered over balls of feet.
-NARRATION: Drill: Fast travelling treble sequences
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 2
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -273,7 +264,6 @@ COUNTS: 7-2-3-and-8-2-3 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Treble: A swift double-striking brush of the hard shoe toe tip against the floor.
-NARRATION: Drill: High-speed heel clicks and treble combinations
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -293,9 +283,7 @@ NARRATION: Teachers of this dance warn against: dropping heels and creating extr
 NARRATION: Teachers of this dance warn against: knees going out instead of staying together and turned out
 NARRATION: Teachers of this dance warn against: not pulling up enough
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform toe and heel rhythm beats seated upright in a chair to the 2/2 reel pulse. · For children: 'Rhythm Mimic': Kids imitate simple 4-beat percussive patterns stamped out by the instructor.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform toe and heel rhythm beats seated upright in a chair to the 2/2 reel pulse. · For children: 'Rhythm Mimic': Kids imitate simple 4-beat percussive patterns stamped out by the instructor. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 7-2-3-and-8-2-3.
@@ -305,7 +293,7 @@ ON SCREEN: Track: lesson_full at 102 bpm
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Execute full treble reel sequences at speed (110+ BPM).
+NARRATION: You can now: the dancing it fully of Treble reel.
 NARRATION: Derived from traditional Scottish and Irish reel dance forms; directly descended from Irish stepdance traditions incorporating hard-shoe percussive techniques.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

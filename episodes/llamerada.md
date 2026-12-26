@@ -2,7 +2,7 @@
 
 *Status: withheld-chapters · built 2026-12-26 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): a verified recording to listen to; licensed images (3 needed); two or more connections
+**Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; licensed images (3 needed); two or more connections
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** none: the teaching of this dance is withheld
@@ -45,12 +45,13 @@ MUSIC: diegetic (the video's own sound), underscore under narration
 NARRATION: The dance is set to a rhythmic, continuous meter designed to match a light trotting gait.
 NARRATION: Traditional altiplano brass bands and native panpipe ensembles provide the melodic foundation, combining bright cadences with steady percussion beats.
 NARRATION: Listen for the Brass band, Bombo, Zampoña.
-NARRATION: The pulse is 2/4 at about 115 beats a minute.
+NARRATION: The pulse is 2/4.
 NARRATION: Bright altiplano brass or panpipe melodies set against a firm, marching bass drum pulse supporting continuous light stepping.
 ON SCREEN: Instrument names on screen as each is mentioned
 ON SCREEN: Verified recording — MISSING
 ON SCREEN: Waveform or rhythm-pattern graphic: Continuous light trotting beats matching rhythmic step-hopping
 MUSIC: the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original
+NEEDS: tempo
 
 ### 6. The costume and the setting (60 s) · `costume`
 NARRATION: Dancers wear distinctive square cloth monteras (headdresses) trimmed with fringe, reminiscent of the traditional headwear of Aymara community leaders (Mama Talla).
@@ -91,9 +92,9 @@ MUSIC: theme (20 s)
 
 ## Music brief (original, copyright-free)
 
-Original instrumental composition in the musical world of Llamerada (Bolivia). Meter 2/4. Tempo about 115 bpm. Rhythm pattern: Continuous light trotting beats matching rhythmic step-hopping. Instruments: Brass band, Bombo, Zampoña. Vocal style: Instrumental driven with occasional shouting or whistle calls. Form: Strophic repeating melody sections suited for parade marching. Mood: Joyful, Lively, Pastoral, Rhythmic. It should sound like this: Bright altiplano brass or panpipe melodies set against a firm, marching bass drum pulse supporting continuous light stepping. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
+Original instrumental composition in the musical world of Llamerada (Bolivia). Meter 2/4. Rhythm pattern: Continuous light trotting beats matching rhythmic step-hopping. Instruments: Brass band, Bombo, Zampoña. Vocal style: Instrumental driven with occasional shouting or whistle calls. Form: Strophic repeating melody sections suited for parade marching. Mood: Joyful, Lively, Pastoral, Rhythmic. It should sound like this: Bright altiplano brass or panpipe melodies set against a firm, marching bass drum pulse supporting continuous light stepping. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
 
-Tracks: theme (cold open and closing, 30 s); underscore (narration bed, low dynamics, 180 s); lesson_slow (chapters: step practice, 240 s, 80 bpm); lesson_full (chapters: dance it to the music, 240 s, 115 bpm)
+Tracks: theme (cold open and closing, 30 s); underscore (narration bed, low dynamics, 180 s); lesson_slow (chapters: step practice, 240 s); lesson_full (chapters: dance it to the music, 240 s)
 
 Rules: Original composition only — no sampling, no melody of any existing recording, no lyrics from any song. Traditional public-domain tunes may be used only when the profile names them and a public-domain source is on file; otherwise compose new material in the idiom. Keep the proportions true: the meter, the tempo range and the instrument roles the sources describe. Label every generated track with the tool, the date and this brief, so provenance is always clear.
 

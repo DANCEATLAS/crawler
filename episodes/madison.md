@@ -90,11 +90,11 @@ NARRATION: Sources: 5 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Learn the basic Madison step sequence · 13 min
+## Chapter 1 · First steps — the first steps of Madison · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Learn the basic Madison step sequence.
-NARRATION: Level: Beginner. Difficulty of the dance overall: Beginner to intermediate.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Madison.
+NARRATION: Level: beginner. Difficulty of the dance overall: Beginner to intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -118,7 +118,6 @@ NEEDS: tempo
 NARRATION: Step 1: Step left foot forward
 NARRATION: Step 2: Place right foot beside left foot without weight and clap
 NARRATION: Footwork from the sources: Step sequences involve forward, backward, lateral steps and crossing feet; counts align with 4/4 rhythm
-NARRATION: Drill: Practice stepping left forward and clapping
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -127,7 +126,6 @@ COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Step back on right foot
 NARRATION: Step 4: Move left foot back and cross it over the right foot
-NARRATION: Drill: Step back on right foot with timing
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
@@ -136,7 +134,6 @@ COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Cross left foot behind right and return
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -156,18 +153,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Learn the basic Madison step sequence.
+NARRATION: You can now: the first steps of Madison.
 NARRATION: Originally a social novelty dance popular in the late 1950s and early 1960s, the Madison was danced on television and at social gatherings.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Incorporate called steps into the basic sequence · 13 min
+## Chapter 2 · Building the dance — the building the dance of Madison · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Incorporate called steps into the basic sequence.
-NARRATION: Level: Intermediate. Difficulty of the dance overall: Beginner to intermediate.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Madison.
+NARRATION: Level: intermediate. Difficulty of the dance overall: Beginner to intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -190,7 +187,6 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Move left foot to the left side
 NARRATION: Step 2: Move left foot back and cross it over the right foot again
-NARRATION: Drill: Learn the Double Cross step
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -199,7 +195,6 @@ COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Double Cross: A called step involving crossing feet twice in sequence
 NARRATION: Jackie Gleason: Based on tap dance 'Shuffle Off to Buffalo', a distinctive shuffle step
-NARRATION: Drill: Practice the Jackie Gleason shuffle
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -209,7 +204,6 @@ COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Combine called steps with basic pattern
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -229,18 +223,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Incorporate called steps into the basic sequence.
+NARRATION: You can now: the building the dance of Madison.
 NARRATION: Ray Bryant, jazz pianist who recorded "Madison Time" in 1959; Al Brown & The Tunetoppers, who recorded "The Madison" and other Madison-themed songs; Alan Freeman, radio presenter who recorded a version in 1962; John Waters, director who featured the dance in his 1988 film Hairspray.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Perform full Madison sequences with timing and group coordination · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Madison · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Perform full Madison sequences with timing and group coordination.
-NARRATION: Level: Advanced. Difficulty of the dance overall: Beginner to intermediate.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Madison.
+NARRATION: Level: advanced. Difficulty of the dance overall: Beginner to intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -263,7 +257,6 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Move left foot to the left side
 NARRATION: Step 2: Move left foot back and cross it over the right foot again
-NARRATION: Drill: Respond to live calls during dance
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -271,7 +264,6 @@ COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Cleveland Box: Called step forming a box pattern with footwork
-NARRATION: Drill: Maintain formation and spacing
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -281,7 +273,6 @@ COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Add stylistic flair within step framework
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -301,7 +292,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Perform full Madison sequences with timing and group coordination.
+NARRATION: You can now: the dancing it fully of Madison.
 NARRATION: The Madison is a novelty line dance from the late 1950s US, influenced by earlier social dances like the Twist.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

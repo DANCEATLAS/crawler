@@ -2,7 +2,7 @@
  "slug": "maskarada-of-soule",
  "name": "Maskarada of Soule",
  "pack_version": "e2",
- "built_at": "2026-12-26T03:48:18Z",
+ "built_at": "2026-12-26T07:57:20Z",
  "researched_at": "2026-11-27T19:04:13Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -126,7 +126,7 @@
      "Music for the procession and theatrical dances is performed by a ensemble of traditional Basque musicians.",
      "The melody is driven by the xirula (a high-pitched three-holed flute), accompanied rhythmically by the ttun-ttun (a string drum struck with a stick by the xirula player) and the atabal (a double-headed snare drum).",
      "Listen for the xirula, ttun-ttun, atabal.",
-     "The pulse is 2/4 or 6/8 at about 120 beats a minute.",
+     "The pulse is 2/4 or 6/8.",
      "High pitched melodic whistling from the three-holed xirula paired with the rhythmic drone of the ttun-ttun and sharp double-headed snare hits from the atabal."
     ],
     "on_screen": [
@@ -134,7 +134,10 @@
      "Verified recording — MISSING",
      "Waveform or rhythm-pattern graphic: Crisp driving snare beat over rhythmic string drone from the ttun-ttun"
     ],
-    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original"
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "tempo"
+    ]
    },
    {
     "code": "costume",
@@ -220,16 +223,16 @@
   {
    "chapter": 1,
    "title": "First steps",
-   "goal": "Master basic posture and light foot balance",
-   "level": "Beginner",
+   "goal": "the first steps of Maskarada of Soule",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 1 — First steps. Today: Master basic posture and light foot balance.",
-      "Level: Beginner. Difficulty of the dance overall: advanced."
+      "Chapter 1 — First steps. Today: the first steps of Maskarada of Soule.",
+      "Level: beginner. Difficulty of the dance overall: advanced."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -261,9 +264,12 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 84 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
@@ -272,8 +278,7 @@
      "narration": [
       "Step 1: Bakun (basic step)",
       "Step 2: Frisat (braided/crossing step)",
-      "Footwork from the sources: Intricate aerial beats, quick crossing steps, precise foot placements including bakun, frisat, and entrexat",
-      "Drill: Weight placement on balls of feet"
+      "Footwork from the sources: Intricate aerial beats, quick crossing steps, precise foot placements including bakun, frisat, and entrexat"
      ],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); three repetitions",
@@ -288,8 +293,7 @@
      "title": "Step B — the next layer",
      "duration_s": 150,
      "narration": [
-      "Step 3: Entrexat (jump with beating legs)",
-      "Drill: Basic rhythm stepping to xirula pulse"
+      "Step 3: Entrexat (jump with beating legs)"
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo"
@@ -321,14 +325,10 @@
       "Avoid heavy, flat-footed landings or sluggish leg work; respect traditional character props and roles"
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Perform arm gestures and prop motions (waving flag, tapping drum pulse) while seated. · For children: Play 'Barricade': clear the path using imaginary horsehair brooms while hopping to the drum beat."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Perform arm gestures and prop motions (waving flag, tapping drum pulse) while seated.",
-      "For children: Play 'Barricade': clear the path using imaginary horsehair brooms while hopping to the drum beat."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -341,7 +341,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 120 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -350,7 +350,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Master basic posture and light foot balance.",
+      "You can now: the first steps of Maskarada of Soule.",
       "The Maskarada takes place annually on Sundays between January and April across the Soule valley.",
       "Next: Chapter 2."
      ],
@@ -365,16 +365,16 @@
   {
    "chapter": 2,
    "title": "Building the dance",
-   "goal": "Learn foundational step combinations",
-   "level": "Intermediate",
+   "goal": "the building the dance of Maskarada of Soule",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 2 — Building the dance. Today: Learn foundational step combinations.",
-      "Level: Intermediate. Difficulty of the dance overall: advanced."
+      "Chapter 2 — Building the dance. Today: the building the dance of Maskarada of Soule.",
+      "Level: intermediate. Difficulty of the dance overall: advanced."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -406,9 +406,12 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 84 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
@@ -416,8 +419,7 @@
      "duration_s": 150,
      "narration": [
       "Step 1: Bakun (basic step)",
-      "Step 2: Frisat (braided/crossing step)",
-      "Drill: Bakun leg lift drills"
+      "Step 2: Frisat (braided/crossing step)"
      ],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); three repetitions",
@@ -434,8 +436,7 @@
      "narration": [
       "Step 3: Entrexat (jump with beating legs)",
       "Bakun: Fundamental stepping point sequence executed with crisp leg lift",
-      "Frisat: Crossing leg technique performed close to the ground or mid-air",
-      "Drill: Low frisat crossing step drills"
+      "Frisat: Crossing leg technique performed close to the ground or mid-air"
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo",
@@ -468,14 +469,10 @@
       "Avoid heavy, flat-footed landings or sluggish leg work; respect traditional character props and roles"
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Perform arm gestures and prop motions (waving flag, tapping drum pulse) while seated. · For children: Play 'Barricade': clear the path using imaginary horsehair brooms while hopping to the drum beat."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Perform arm gestures and prop motions (waving flag, tapping drum pulse) while seated.",
-      "For children: Play 'Barricade': clear the path using imaginary horsehair brooms while hopping to the drum beat."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -488,7 +485,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 120 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -497,7 +494,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Learn foundational step combinations.",
+      "You can now: the building the dance of Maskarada of Soule.",
       "Key symbolic roles define the performance: Txerrero (the sweeper), Gatüzain (the cat-like claw dancer), Kantiniersa (the canteen bearer), Zamalzain (the horse-man dancer), Entseinari (the flag-bearer), Jauna and Anderea (Lord and Lady), and Kabana (chief of the tinkers who delivers the satirical sermon perediküak).",
       "Next: Chapter 3."
      ],
@@ -512,16 +509,16 @@
   {
    "chapter": 3,
    "title": "Dancing it fully",
-   "goal": "Execute vertical jump beats",
-   "level": "Advanced",
+   "goal": "the dancing it fully of Maskarada of Soule",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 3 — Dancing it fully. Today: Execute vertical jump beats.",
-      "Level: Advanced. Difficulty of the dance overall: advanced."
+      "Chapter 3 — Dancing it fully. Today: the dancing it fully of Maskarada of Soule.",
+      "Level: advanced. Difficulty of the dance overall: advanced."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -553,9 +550,12 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 84 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
@@ -563,8 +563,7 @@
      "duration_s": 150,
      "narration": [
       "Step 1: Frisat (braided/crossing step)",
-      "Step 2: Entrexat (jump with beating legs)",
-      "Drill: Entrexat jump and beat drills"
+      "Step 2: Entrexat (jump with beating legs)"
      ],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); three repetitions",
@@ -579,8 +578,7 @@
      "title": "Step B — the next layer",
      "duration_s": 150,
      "narration": [
-      "Entrexat: Vertical jump featuring rapid beating of the feet before a clean landing",
-      "Drill: Prop integration while maintaining high vertical lift"
+      "Entrexat: Vertical jump featuring rapid beating of the feet before a clean landing"
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo",
@@ -613,14 +611,10 @@
       "Avoid heavy, flat-footed landings or sluggish leg work; respect traditional character props and roles"
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Perform arm gestures and prop motions (waving flag, tapping drum pulse) while seated. · For children: Play 'Barricade': clear the path using imaginary horsehair brooms while hopping to the drum beat."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Perform arm gestures and prop motions (waving flag, tapping drum pulse) while seated.",
-      "For children: Play 'Barricade': clear the path using imaginary horsehair brooms while hopping to the drum beat."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -633,7 +627,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 120 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -642,7 +636,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Execute vertical jump beats.",
+      "You can now: the dancing it fully of Maskarada of Soule.",
       "The dance repertoire belongs to the traditional Souletin Basque dance lineage.",
       "You know the dance. Go and dance it with people."
      ],
@@ -659,7 +653,7 @@
   "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
   "rights_status": "not_assessed",
   "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
-  "tempo_bpm": 120,
+  "tempo_bpm": null,
   "meter": "2/4 or 6/8",
   "rhythm_pattern": "Crisp driving snare beat over rhythmic string drone from the ttun-ttun",
   "instruments": [
@@ -677,7 +671,7 @@
   ],
   "sound_description": "High pitched melodic whistling from the three-holed xirula paired with the rhythmic drone of the ttun-ttun and sharp double-headed snare hits from the atabal.",
   "listen_before_composing": [],
-  "prompt": "Original instrumental composition in the musical world of Maskarada of Soule (France). Meter 2/4 or 6/8. Tempo about 120 bpm. Rhythm pattern: Crisp driving snare beat over rhythmic string drone from the ttun-ttun. Instruments: xirula, ttun-ttun, atabal. Vocal style: Shouted calls, satirical speeches (perediküak), and traditional Souletin singing. Form: Sectional dance tunes and marching strains repeating for processional stops. Mood: festive, carnivalesque, energetic, traditional. It should sound like this: High pitched melodic whistling from the three-holed xirula paired with the rhythmic drone of the ttun-ttun and sharp double-headed snare hits from the atabal. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "prompt": "Original instrumental composition in the musical world of Maskarada of Soule (France). Meter 2/4 or 6/8. Rhythm pattern: Crisp driving snare beat over rhythmic string drone from the ttun-ttun. Instruments: xirula, ttun-ttun, atabal. Vocal style: Shouted calls, satirical speeches (perediküak), and traditional Souletin singing. Form: Sectional dance tunes and marching strains repeating for processional stops. Mood: festive, carnivalesque, energetic, traditional. It should sound like this: High pitched melodic whistling from the three-holed xirula paired with the rhythmic drone of the ttun-ttun and sharp double-headed snare hits from the atabal. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
   "tracks": [
    {
     "id": "theme",
@@ -693,13 +687,13 @@
     "id": "lesson_slow",
     "use": "chapters: step practice",
     "length_s": 240,
-    "tempo_bpm": 84
+    "tempo_bpm": null
    },
    {
     "id": "lesson_full",
     "use": "chapters: dance it to the music",
     "length_s": 240,
-    "tempo_bpm": 120
+    "tempo_bpm": null
    }
   ],
   "rules": [
@@ -778,6 +772,7 @@
   "steps_as_taught": []
  },
  "gaps": [
+  "tempo (bpm)",
   "a verified recording to listen to",
   "licensed images (3 needed)",
   "licensed reference footage",
@@ -791,6 +786,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "34072f92030307e8210b0a04bc34997f5c52d5837db45d039551a344aefaae6d",
+ "input_fingerprint": "2f6d2df3e2b9e59063a297d1bec48fdd2a5cbee0acedbcbc9ffe24625d4bcb51",
  "hero_checked": "pass"
 }

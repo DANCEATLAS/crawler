@@ -94,11 +94,11 @@ NARRATION: Sources: 9 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the basic processional posture and 3/4 walking step · 13 min
+## Chapter 1 · First steps — the first steps of Polonaise · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the basic processional posture and 3/4 walking step.
-NARRATION: Level: Level 1. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Polonaise.
+NARRATION: Level: beginner. Difficulty of the dance overall: beginner.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -120,7 +120,6 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NARRATION: Step 1: Processional glide step starting with a slight knee bend on one leg while taking a step forward with the other
 NARRATION: Step 2: Promenade walk arm-in-arm with a partner following the lead pair's trajectory
 NARRATION: Footwork from the sources: The basic step involves bending one leg while taking a step forward with the other, followed by successive steps
-NARRATION: Drill: Stand with proud posture and upright alignment
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -128,7 +127,6 @@ COUNTS: 1-2-3 / 1-2-3 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Arch bridge formation where pairs raise joined hands for other participants to pass underneath
-NARRATION: Drill: Practice the smooth 3/4 walking step with a subtle knee bend on the beat
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-2-3 / 1-2-3 · repetitions: 3
@@ -137,16 +135,13 @@ COUNTS: 1-2-3 / 1-2-3 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Maintain steady pacing in a single-file line
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 ON SCREEN: Correction withheld until evidence is available
-ON SCREEN: Options card: Seated or supported option: Seated upper-body arm movements and gentle torso turns following the 3/4 meter · For children: A cheerful train procession game where children follow a leader through winding room patterns and overhead bridge tunnels
 MUSIC: silence
-OPTIONS: Seated or supported option: Seated upper-body arm movements and gentle torso turns following the 3/4 meter · For children: A cheerful train procession game where children follow a leader through winding room patterns and overhead bridge tunnels (options are derived teaching suggestions, not facts from the sources)
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
@@ -157,18 +152,18 @@ ON SCREEN: Track: lesson_full at 92 bpm
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the basic processional posture and 3/4 walking step.
+NARRATION: You can now: the first steps of Polonaise.
 NARRATION: The polonaise is danced at major public events, New Year's balls, national celebrations, and weddings.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Execute partner connections and promenade formations · 13 min
+## Chapter 2 · Building the dance — the building the dance of Polonaise · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Execute partner connections and promenade formations.
-NARRATION: Level: Level 2. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Polonaise.
+NARRATION: Level: intermediate. Difficulty of the dance overall: beginner.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -189,7 +184,6 @@ MUSIC: lesson_slow (clicks only until the step lands)
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Processional glide step starting with a slight knee bend on one leg while taking a step forward with the other
 NARRATION: Step 2: Promenade walk arm-in-arm with a partner following the lead pair's trajectory
-NARRATION: Drill: Link arms with a partner while maintaining the glide step
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -199,7 +193,6 @@ COUNTS: 1-2-3 / 1-2-3 · repetitions: 3
 NARRATION: Step 3: Arch bridge formation where pairs raise joined hands for other participants to pass underneath
 NARRATION: Die Promenade: Couples march side by side in procession following the lead pair's path
 NARRATION: Die Fontaine / Bridge: Pairs raise joined hands to create arches under which other participants pass
-NARRATION: Drill: Practice stopping, turning toward partner, and bowing on cue
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -209,16 +202,13 @@ COUNTS: 1-2-3 / 1-2-3 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Follow a designated leader in a winding floor pattern
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 ON SCREEN: Correction withheld until evidence is available
-ON SCREEN: Options card: Seated or supported option: Seated upper-body arm movements and gentle torso turns following the 3/4 meter · For children: A cheerful train procession game where children follow a leader through winding room patterns and overhead bridge tunnels
 MUSIC: silence
-OPTIONS: Seated or supported option: Seated upper-body arm movements and gentle torso turns following the 3/4 meter · For children: A cheerful train procession game where children follow a leader through winding room patterns and overhead bridge tunnels (options are derived teaching suggestions, not facts from the sources)
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
@@ -229,18 +219,18 @@ ON SCREEN: Track: lesson_full at 92 bpm
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Execute partner connections and promenade formations.
+NARRATION: You can now: the building the dance of Polonaise.
 NARRATION: Key historical figures include Michał Kleofas Ogiński, composer of the 1794 polonaise 'Pożegnanie Ojczyzny', and Frédéric Chopin, who composed twenty polonaises that established the romantic piano repertoire.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Perform complex spatial figures including bridges and winding paths · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Polonaise · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Perform complex spatial figures including bridges and winding paths.
-NARRATION: Level: Level 3. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Polonaise.
+NARRATION: Level: advanced. Difficulty of the dance overall: beginner.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -261,7 +251,6 @@ MUSIC: lesson_slow (clicks only until the step lands)
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Promenade walk arm-in-arm with a partner following the lead pair's trajectory
 NARRATION: Step 2: Arch bridge formation where pairs raise joined hands for other participants to pass underneath
-NARRATION: Drill: Form overhead arches with joined hands while walking underneath
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -270,7 +259,6 @@ COUNTS: 1-2-3 / 1-2-3 · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Die Promenade: Couples march side by side in procession following the lead pair's path
 NARRATION: Die Fontaine / Bridge: Pairs raise joined hands to create arches under which other participants pass
-NARRATION: Drill: Execute serpentine 'snail' winding patterns in a group of pairs
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -280,16 +268,13 @@ COUNTS: 1-2-3 / 1-2-3 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Lead a multi-pair procession through dynamic spatial turns
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 ON SCREEN: Correction withheld until evidence is available
-ON SCREEN: Options card: Seated or supported option: Seated upper-body arm movements and gentle torso turns following the 3/4 meter · For children: A cheerful train procession game where children follow a leader through winding room patterns and overhead bridge tunnels
 MUSIC: silence
-OPTIONS: Seated or supported option: Seated upper-body arm movements and gentle torso turns following the 3/4 meter · For children: A cheerful train procession game where children follow a leader through winding room patterns and overhead bridge tunnels (options are derived teaching suggestions, not facts from the sources)
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
@@ -300,7 +285,7 @@ ON SCREEN: Track: lesson_full at 92 bpm
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Perform complex spatial figures including bridges and winding paths.
+NARRATION: You can now: the dancing it fully of Polonaise.
 NARRATION: The polonaise developed from the 16th-century peasant chodzony walking dance into a 17th- and 18th-century courtly processional form.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

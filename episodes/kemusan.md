@@ -80,11 +80,11 @@ NARRATION: Sources: 2 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Learn the basic wrist twists and knee swings. · 13 min
+## Chapter 1 · First steps — the first steps of Kemusan · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Learn the basic wrist twists and knee swings..
-NARRATION: Level: Beginner. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Kemusan.
+NARRATION: Level: beginner. Difficulty of the dance overall: beginner.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -105,14 +105,12 @@ NEEDS: tempo, meter
 NARRATION: Step 1: Quick twisting movements of the wrists
 NARRATION: Step 2: Swinging knees to the side
 NARRATION: Footwork from the sources: swinging their knees to the side
-NARRATION: Drill: Practice quick wrist rotations
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4 / 5-6-7-8 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Drill: Practice side-to-side knee swinging
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4 / 5-6-7-8 · repetitions: 3
@@ -131,9 +129,7 @@ NARRATION: Teachers of this dance warn against: shifting weight to the wrong sid
 NARRATION: Teachers of this dance warn against: not keeping the weight on the supporting leg
 NARRATION: Teachers of this dance warn against: moving the weight before the foot is planted
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform wrist twists and upper body sways while seated. · For children: A mirror-copy game copying the signature wrist and knee movements.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform wrist twists and upper body sways while seated. · For children: A mirror-copy game copying the signature wrist and knee movements. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4 / 5-6-7-8.
@@ -143,7 +139,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Learn the basic wrist twists and knee swings..
+NARRATION: You can now: the first steps of Kemusan.
 NARRATION: Associated with weddings, social media platforms like Douyin, restaurant dining, and cultural events.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
@@ -199,9 +195,7 @@ NARRATION: Teachers of this dance warn against: shifting weight to the wrong sid
 NARRATION: Teachers of this dance warn against: not keeping the weight on the supporting leg
 NARRATION: Teachers of this dance warn against: moving the weight before the foot is planted
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform wrist twists and upper body sways while seated. · For children: A mirror-copy game copying the signature wrist and knee movements.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform wrist twists and upper body sways while seated. · For children: A mirror-copy game copying the signature wrist and knee movements. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4 / 5-6-7-8.
@@ -267,9 +261,7 @@ NARRATION: Teachers of this dance warn against: shifting weight to the wrong sid
 NARRATION: Teachers of this dance warn against: not keeping the weight on the supporting leg
 NARRATION: Teachers of this dance warn against: moving the weight before the foot is planted
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform wrist twists and upper body sways while seated. · For children: A mirror-copy game copying the signature wrist and knee movements.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform wrist twists and upper body sways while seated. · For children: A mirror-copy game copying the signature wrist and knee movements. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4 / 5-6-7-8.

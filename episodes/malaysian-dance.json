@@ -2,7 +2,7 @@
  "slug": "malaysian-dance",
  "name": "Malaysian Lion Dance",
  "pack_version": "e2",
- "built_at": "2026-12-26T03:48:18Z",
+ "built_at": "2026-12-26T07:57:20Z",
  "researched_at": "2026-11-22T19:37:27Z",
  "qc_score": 9.85,
  "status": "withheld-chapters",
@@ -124,7 +124,7 @@
      "Performances are accompanied by a 'vigorous drumbeat with gongs and cymbals.' The primary instrument is the 'chinesischen Fasstrommel Shigu' (lion drum).",
      "In the Hok San style, specific drum patterns are synchronized with the lion's movements to enhance the feline quality of the dance.",
      "Listen for the Shigu (lion drum), Gongs, Cymbals.",
-     "The pulse is 4/4 or irregular based on movement at about 120 beats a minute.",
+     "The pulse is 4/4 or irregular based on movement.",
      "A loud, percussive wall of sound dominated by a large barrel drum, punctuated by the metallic crash of cymbals and gongs that mirror the lion's every blink and pounce."
     ],
     "on_screen": [
@@ -132,7 +132,10 @@
      "Verified recording — MISSING",
      "Waveform or rhythm-pattern graphic: Syncopated drum strikes following the lion's blinks and jumps"
     ],
-    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original"
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "tempo"
+    ]
    },
    {
     "code": "costume",
@@ -211,7 +214,7 @@
   "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
   "rights_status": "not_assessed",
   "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
-  "tempo_bpm": 120,
+  "tempo_bpm": null,
   "meter": "4/4 or irregular based on movement",
   "rhythm_pattern": "Syncopated drum strikes following the lion's blinks and jumps",
   "instruments": [
@@ -229,7 +232,7 @@
   ],
   "sound_description": "A loud, percussive wall of sound dominated by a large barrel drum, punctuated by the metallic crash of cymbals and gongs that mirror the lion's every blink and pounce.",
   "listen_before_composing": [],
-  "prompt": "Original instrumental composition in the musical world of Malaysian Lion Dance (Malaysia). Meter 4/4 or irregular based on movement. Tempo about 120 bpm. Rhythm pattern: Syncopated drum strikes following the lion's blinks and jumps. Instruments: Shigu (lion drum), Gongs, Cymbals. Form: Sectional, following the narrative of the lion's journey. Mood: Vigorous, Auspicious, Energetic, Protective. It should sound like this: A loud, percussive wall of sound dominated by a large barrel drum, punctuated by the metallic crash of cymbals and gongs that mirror the lion's every blink and pounce. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "prompt": "Original instrumental composition in the musical world of Malaysian Lion Dance (Malaysia). Meter 4/4 or irregular based on movement. Rhythm pattern: Syncopated drum strikes following the lion's blinks and jumps. Instruments: Shigu (lion drum), Gongs, Cymbals. Form: Sectional, following the narrative of the lion's journey. Mood: Vigorous, Auspicious, Energetic, Protective. It should sound like this: A loud, percussive wall of sound dominated by a large barrel drum, punctuated by the metallic crash of cymbals and gongs that mirror the lion's every blink and pounce. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
   "tracks": [
    {
     "id": "theme",
@@ -245,13 +248,13 @@
     "id": "lesson_slow",
     "use": "chapters: step practice",
     "length_s": 240,
-    "tempo_bpm": 84
+    "tempo_bpm": null
    },
    {
     "id": "lesson_full",
     "use": "chapters: dance it to the music",
     "length_s": 240,
-    "tempo_bpm": 120
+    "tempo_bpm": null
    }
   ],
   "rules": [
@@ -371,6 +374,7 @@
  },
  "teaching_formula": null,
  "gaps": [
+  "tempo (bpm)",
   "a verified recording to listen to",
   "licensed reference footage"
  ],
@@ -385,6 +389,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "7b719da22c2840bf5c4da192f398256de44fb2235011a7779ae6f2f082179588",
+ "input_fingerprint": "2da6eb0d43f04de29393fef04263ccdd9906dce2fd50cbb5e2c3fe95cbf47bb8",
  "hero_checked": "pass"
 }

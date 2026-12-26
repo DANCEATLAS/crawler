@@ -2,7 +2,7 @@
  "slug": "ghost-dance",
  "name": "Ghost Dance",
  "pack_version": "e2",
- "built_at": "2026-12-26T03:48:17Z",
+ "built_at": "2026-12-26T07:57:20Z",
  "researched_at": "2026-12-08T22:17:06Z",
  "qc_score": 9.55,
  "status": "withheld-chapters",
@@ -123,7 +123,7 @@
      "The original Ghost Dance was accompanied only by vocal chants and songs, specifically excluding instruments like drums.",
      "The songs often described visions of returning buffalo and the coming of a new nation.",
      "Listen for the None (traditionally a cappella).",
-     "The pulse is 2/4 or 4/4 at about 60 beats a minute.",
+     "The pulse is 2/4 or 4/4.",
      "The sound is characterized by a cappella group chanting without percussion. The voices follow a steady, repetitive rhythm that mimics the side-shuffle of the feet, creating a hypnotic, droning effect."
     ],
     "on_screen": [
@@ -131,7 +131,10 @@
      "Listen later: Ghost Dance Songs (1894 recordings) — Curated by James Mooney",
      "Waveform or rhythm-pattern graphic: Long-short vocal cadence"
     ],
-    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original"
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "tempo"
+    ]
    },
    {
     "code": "costume",
@@ -208,7 +211,7 @@
   "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
   "rights_status": "not_assessed",
   "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
-  "tempo_bpm": 60,
+  "tempo_bpm": null,
   "meter": "2/4 or 4/4",
   "rhythm_pattern": "Long-short vocal cadence",
   "instruments": [
@@ -226,7 +229,7 @@
   "listen_before_composing": [
    "Ghost Dance Songs (1894 recordings) — Curated by James Mooney"
   ],
-  "prompt": "Original instrumental composition in the musical world of Ghost Dance (United States). Meter 2/4 or 4/4. Tempo about 60 bpm. Rhythm pattern: Long-short vocal cadence. Instruments: None (traditionally a cappella). Vocal style: Monotonous chanting, repetitive incantations. Form: Repetitive strophic chants. Mood: solemn, trance-like, mournful, hopeful. It should sound like this: The sound is characterized by a cappella group chanting without percussion. The voices follow a steady, repetitive rhythm that mimics the side-shuffle of the feet, creating a hypnotic, droning effect. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "prompt": "Original instrumental composition in the musical world of Ghost Dance (United States). Meter 2/4 or 4/4. Rhythm pattern: Long-short vocal cadence. Instruments: None (traditionally a cappella). Vocal style: Monotonous chanting, repetitive incantations. Form: Repetitive strophic chants. Mood: solemn, trance-like, mournful, hopeful. It should sound like this: The sound is characterized by a cappella group chanting without percussion. The voices follow a steady, repetitive rhythm that mimics the side-shuffle of the feet, creating a hypnotic, droning effect. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
   "tracks": [
    {
     "id": "theme",
@@ -242,13 +245,13 @@
     "id": "lesson_slow",
     "use": "chapters: step practice",
     "length_s": 240,
-    "tempo_bpm": 42
+    "tempo_bpm": null
    },
    {
     "id": "lesson_full",
     "use": "chapters: dance it to the music",
     "length_s": 240,
-    "tempo_bpm": 60
+    "tempo_bpm": null
    }
   ],
   "rules": [
@@ -337,6 +340,7 @@
  },
  "teaching_formula": null,
  "gaps": [
+  "tempo (bpm)",
   "a verified recording to listen to",
   "the hero video's vision check"
  ],
@@ -351,6 +355,6 @@
  "claims_verified": 7,
  "claims": 7,
  "polished": false,
- "input_fingerprint": "55c151a50ed4051ce21ce284f5a2ae69b0ef0572a868ccc4a4282102d3fce334",
+ "input_fingerprint": "d7c0cd05ea0abb13e516971cb8b77c0ff9aa9d9a01d092accd0eea83afce6417",
  "hero_checked": null
 }

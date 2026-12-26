@@ -94,11 +94,11 @@ NARRATION: Sources: 6 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the flat-footed sapateio · 13 min
+## Chapter 1 · First steps — the first steps of Lundu · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the flat-footed sapateio.
-NARRATION: Level: The Pulse. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Lundu.
+NARRATION: Level: beginner. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -122,7 +122,6 @@ NEEDS: tempo
 NARRATION: Step 1: Form a circle (roda) around the musicians
 NARRATION: Step 2: Enter the center with a relaxed, nonchalant posture and slightly flexed knees
 NARRATION: Footwork from the sources: Sapateio: the entire sole of the foot strikes the floor in rhythm
-NARRATION: Drill: Weight transfer with flexed knees
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -131,7 +130,6 @@ COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Perform the sapateio: rhythmic tapping of the entire sole of the foot on the ground
 NARRATION: Step 4: Execute the umbigada (belly-touch) or shoulder taps to invite a new dancer
-NARRATION: Drill: Flat-sole rhythmic striking in 2/4 time
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
@@ -140,7 +138,6 @@ COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Maintaining a relaxed upper body while feet are active
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -148,9 +145,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid performing the umbigada with close relatives (parents/godparents) due to traditional social taboos.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the sapateio (foot tapping) while seated, focusing on the 2/4 rhythm; use shoulder taps instead of the umbigada. · For children: A 'follow the leader' circle game where the person in the middle chooses the next dancer using a shoulder tap.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the sapateio (foot tapping) while seated, focusing on the 2/4 rhythm; use shoulder taps instead of the umbigada. · For children: A 'follow the leader' circle game where the person in the middle chooses the next dancer using a shoulder tap. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).
@@ -160,18 +155,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the flat-footed sapateio.
+NARRATION: You can now: the first steps of Lundu.
 NARRATION: Originally a social release for enslaved people to avoid rebellion, the Lundu became a 'flirtatious ritual' and a symbol of Afro-Brazilian identity.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Execute the social transitions of the circle · 13 min
+## Chapter 2 · Building the dance — the building the dance of Lundu · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Execute the social transitions of the circle.
-NARRATION: Level: The Invitation. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Lundu.
+NARRATION: Level: intermediate. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -193,7 +188,6 @@ NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Exit the center as the new dancer takes over the space
-NARRATION: Drill: Shoulder tap sequence (left then right)
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -202,7 +196,6 @@ COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Umbigada: A belly-to-belly touch used as an invitation or transition between dancers
 NARRATION: Sapateio: Rhythmic footwork where the flat sole of the foot strikes the ground
-NARRATION: Drill: Rhythmic clapping to signal a partner
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -212,7 +205,6 @@ COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: The umbigada approach and retreat
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -220,9 +212,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid performing the umbigada with close relatives (parents/godparents) due to traditional social taboos.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the sapateio (foot tapping) while seated, focusing on the 2/4 rhythm; use shoulder taps instead of the umbigada. · For children: A 'follow the leader' circle game where the person in the middle chooses the next dancer using a shoulder tap.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the sapateio (foot tapping) while seated, focusing on the 2/4 rhythm; use shoulder taps instead of the umbigada. · For children: A 'follow the leader' circle game where the person in the middle chooses the next dancer using a shoulder tap. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).
@@ -232,18 +222,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Execute the social transitions of the circle.
+NARRATION: You can now: the building the dance of Lundu.
 NARRATION: Key figures include the poet-musician Domingos Caldas Barbosa, who popularized the genre in Lisbon; composers Francisco Manuel da Silva and Cândido Inácio da Silva; and the singer Baiano, who made the first lundu recording.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Combine hip movement with the syncopated beat · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Lundu · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Combine hip movement with the syncopated beat.
-NARRATION: Level: The Convulsion. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Lundu.
+NARRATION: Level: advanced. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -266,7 +256,6 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Execute the umbigada (belly-touch) or shoulder taps to invite a new dancer
 NARRATION: Step 2: Exit the center as the new dancer takes over the space
-NARRATION: Drill: Isolated hip sways while maintaining the sapateio
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -275,7 +264,6 @@ COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Umbigada: A belly-to-belly touch used as an invitation or transition between dancers
 NARRATION: Sapateio: Rhythmic footwork where the flat sole of the foot strikes the ground
-NARRATION: Drill: Coordinating the 'languid' torso with the driving footwork
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -285,7 +273,6 @@ COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Full circle rotation while dancing solo
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -293,9 +280,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid performing the umbigada with close relatives (parents/godparents) due to traditional social taboos.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the sapateio (foot tapping) while seated, focusing on the 2/4 rhythm; use shoulder taps instead of the umbigada. · For children: A 'follow the leader' circle game where the person in the middle chooses the next dancer using a shoulder tap.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the sapateio (foot tapping) while seated, focusing on the 2/4 rhythm; use shoulder taps instead of the umbigada. · For children: A 'follow the leader' circle game where the person in the middle chooses the next dancer using a shoulder tap. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).
@@ -305,7 +290,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Combine hip movement with the syncopated beat.
+NARRATION: You can now: the dancing it fully of Lundu.
 NARRATION: Lundu is a primary ancestor of the Maxixe, Choro, and Samba.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

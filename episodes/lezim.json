@@ -2,7 +2,7 @@
  "slug": "lezim",
  "name": "Lezim",
  "pack_version": "e2",
- "built_at": "2026-12-26T03:48:18Z",
+ "built_at": "2026-12-26T07:57:20Z",
  "researched_at": "2026-11-26T19:32:11Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -125,7 +125,7 @@
      "The central instrument is the Lezim, a wooden pole (todanna bandhaleli) with a chain (adakavalelya) and metal discs.",
      "Percussion is provided by the dholki (a narrow drum) and the halagi.",
      "Listen for the Lezim (wooden idiophone), Dholki (drum), Halagi (carmavadya), Cymbals (talasarakhe).",
-     "The pulse is 4/4 or 2/4 at about 140 beats a minute.",
+     "The pulse is 4/4 or 2/4.",
      "A dense, percussive soundscape dominated by the deep, resonant thuds of the dholki drum and the sharp, shimmering metallic clatter of dozens of Lezim instruments striking in unison."
     ],
     "on_screen": [
@@ -133,7 +133,10 @@
      "Verified recording — MISSING",
      "Waveform or rhythm-pattern graphic: Steady, driving eighth-note pulses from the dholki punctuated by the metallic jingle of the Lezim"
     ],
-    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original"
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "tempo"
+    ]
    },
    {
     "code": "costume",
@@ -216,16 +219,16 @@
   {
    "chapter": 1,
    "title": "First steps",
-   "goal": "Master the Basic Strike",
-   "level": "1",
+   "goal": "the first steps of Lezim",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 1 — First steps. Today: Master the Basic Strike.",
-      "Level: 1. Difficulty of the dance overall: intermediate."
+      "Chapter 1 — First steps. Today: the first steps of Lezim.",
+      "Level: beginner. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -257,9 +260,12 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 98 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
@@ -268,8 +274,7 @@
      "narration": [
       "Step 1: Hold the Lezim instrument with both hands, one on the wooden pole and one near the chain",
       "Step 2: Strike the chain against the pole in time with the dholki beat to produce a jingle",
-      "Footwork from the sources: Repetitive sequences of steps, often involving forward marches, side steps, and rhythmic hopping",
-      "Drill: Hold the Lezim correctly with a firm grip"
+      "Footwork from the sources: Repetitive sequences of steps, often involving forward marches, side steps, and rhythmic hopping"
      ],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
@@ -285,8 +290,7 @@
      "duration_s": 150,
      "narration": [
       "Step 3: Step forward with the right foot while swinging the instrument to the right",
-      "Step 4: Step forward with the left foot while swinging the instrument to the left",
-      "Drill: Practice the basic 'jingle' strike on the downbeat"
+      "Step 4: Step forward with the left foot while swinging the instrument to the left"
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo"
@@ -302,8 +306,7 @@
      "narration": [
       "Step A, then Step B, without stopping. Slow first.",
       "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: Coordinate the strike with a simple march-in-place"
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
      ],
      "on_screen": [
       "Split screen: front view / back view",
@@ -321,14 +324,10 @@
       "Teachers of this dance warn against: ungli upar hit na ho"
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Perform the rhythmic striking of the Lezim instrument while seated, focusing on arm movements and upper body rotation. · For children: A 'follow the leader' game where children must change their step immediately upon hearing the whistle."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Perform the rhythmic striking of the Lezim instrument while seated, focusing on arm movements and upper body rotation.",
-      "For children: A 'follow the leader' game where children must change their step immediately upon hearing the whistle."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -341,7 +340,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 140 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -350,7 +349,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Master the Basic Strike.",
+      "You can now: the first steps of Lezim.",
       "Lezim is performed during the Ganesh festival (Ganeshotsav) and village Jatras.",
       "Next: Chapter 2."
      ],
@@ -365,16 +364,16 @@
   {
    "chapter": 2,
    "title": "Building the dance",
-   "goal": "Synchronized Stepping",
-   "level": "2",
+   "goal": "the building the dance of Lezim",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 2 — Building the dance. Today: Synchronized Stepping.",
-      "Level: 2. Difficulty of the dance overall: intermediate."
+      "Chapter 2 — Building the dance. Today: the building the dance of Lezim.",
+      "Level: intermediate. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -406,9 +405,12 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 98 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
@@ -416,8 +418,7 @@
      "duration_s": 150,
      "narration": [
       "Step 1: Execute a rhythmic crouch or 'baithak' while striking the instrument",
-      "Step 2: Transition into a circle formation, twirling the body while maintaining the rhythmic strike",
-      "Drill: Perform the forward-swing step with the instrument"
+      "Step 2: Transition into a circle formation, twirling the body while maintaining the rhythmic strike"
      ],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
@@ -433,8 +434,7 @@
      "duration_s": 150,
      "narration": [
       "Nartakasamuhanni: A single circle formation where dancers move in unison",
-      "Samuhanrtyanta nartakam: Concentric circle formation similar to Garba",
-      "Drill: Practice the side-to-side transition in a row formation"
+      "Samuhanrtyanta nartakam: Concentric circle formation similar to Garba"
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo",
@@ -451,8 +451,7 @@
      "narration": [
       "Step A, then Step B, without stopping. Slow first.",
       "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: Respond to a whistle signal to change direction"
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
      ],
      "on_screen": [
       "Split screen: front view / back view",
@@ -470,14 +469,10 @@
       "Teachers of this dance warn against: ungli upar hit na ho"
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Perform the rhythmic striking of the Lezim instrument while seated, focusing on arm movements and upper body rotation. · For children: A 'follow the leader' game where children must change their step immediately upon hearing the whistle."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Perform the rhythmic striking of the Lezim instrument while seated, focusing on arm movements and upper body rotation.",
-      "For children: A 'follow the leader' game where children must change their step immediately upon hearing the whistle."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -490,7 +485,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 140 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -499,7 +494,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Synchronized Stepping.",
+      "You can now: the building the dance of Lezim.",
       "While individual dancers are rarely named in folk traditions, the 400 Maharashtrian players who performed at the 1982 Asian Games in Delhi are cited as a significant collective that brought the dance to international attention.",
       "Next: Chapter 3."
      ],
@@ -514,16 +509,16 @@
   {
    "chapter": 3,
    "title": "Dancing it fully",
-   "goal": "The Circle Formation",
-   "level": "3",
+   "goal": "the dancing it fully of Lezim",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 3 — Dancing it fully. Today: The Circle Formation.",
-      "Level: 3. Difficulty of the dance overall: intermediate."
+      "Chapter 3 — Dancing it fully. Today: the dancing it fully of Lezim.",
+      "Level: advanced. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -555,9 +550,12 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 98 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
@@ -565,8 +563,7 @@
      "duration_s": 150,
      "narration": [
       "Step 1: Execute a rhythmic crouch or 'baithak' while striking the instrument",
-      "Step 2: Transition into a circle formation, twirling the body while maintaining the rhythmic strike",
-      "Drill: Maintain the rhythm while walking in a circle"
+      "Step 2: Transition into a circle formation, twirling the body while maintaining the rhythmic strike"
      ],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
@@ -582,8 +579,7 @@
      "duration_s": 150,
      "narration": [
       "Nartakasamuhanni: A single circle formation where dancers move in unison",
-      "Samuhanrtyanta nartakam: Concentric circle formation similar to Garba",
-      "Drill: Execute a twirl while striking the Lezim"
+      "Samuhanrtyanta nartakam: Concentric circle formation similar to Garba"
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo",
@@ -600,8 +596,7 @@
      "narration": [
       "Step A, then Step B, without stopping. Slow first.",
       "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: Perform a mock-combat strike with a partner"
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
      ],
      "on_screen": [
       "Split screen: front view / back view",
@@ -619,14 +614,10 @@
       "Teachers of this dance warn against: ungli upar hit na ho"
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Perform the rhythmic striking of the Lezim instrument while seated, focusing on arm movements and upper body rotation. · For children: A 'follow the leader' game where children must change their step immediately upon hearing the whistle."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Perform the rhythmic striking of the Lezim instrument while seated, focusing on arm movements and upper body rotation.",
-      "For children: A 'follow the leader' game where children must change their step immediately upon hearing the whistle."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -639,7 +630,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 140 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -648,7 +639,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: The Circle Formation.",
+      "You can now: the dancing it fully of Lezim.",
       "Lezim is classified as an Indian folk dance and a 'game and martial dance.' It shares formation characteristics with the Garba of Gujarat, particularly in its concentric circle variants (samuhanrtyanta nartakam).",
       "You know the dance. Go and dance it with people."
      ],
@@ -665,7 +656,7 @@
   "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
   "rights_status": "not_assessed",
   "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
-  "tempo_bpm": 140,
+  "tempo_bpm": null,
   "meter": "4/4 or 2/4",
   "rhythm_pattern": "Steady, driving eighth-note pulses from the dholki punctuated by the metallic jingle of the Lezim",
   "instruments": [
@@ -685,7 +676,7 @@
   ],
   "sound_description": "A dense, percussive soundscape dominated by the deep, resonant thuds of the dholki drum and the sharp, shimmering metallic clatter of dozens of Lezim instruments striking in unison.",
   "listen_before_composing": [],
-  "prompt": "Original instrumental composition in the musical world of Lezim (India). Meter 4/4 or 2/4. Tempo about 140 bpm. Rhythm pattern: Steady, driving eighth-note pulses from the dholki punctuated by the metallic jingle of the Lezim. Instruments: Lezim (wooden idiophone), Dholki (drum), Halagi (carmavadya), Cymbals (talasarakhe). Vocal style: Primarily instrumental; occasional rhythmic shouts or whistle signals. Form: Sectional, with rhythmic shifts every few beats as signaled by the leader. Mood: vigorous, energetic, martial, rhythmic, celebratory. It should sound like this: A dense, percussive soundscape dominated by the deep, resonant thuds of the dholki drum and the sharp, shimmering metallic clatter of dozens of Lezim instruments striking in unison. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "prompt": "Original instrumental composition in the musical world of Lezim (India). Meter 4/4 or 2/4. Rhythm pattern: Steady, driving eighth-note pulses from the dholki punctuated by the metallic jingle of the Lezim. Instruments: Lezim (wooden idiophone), Dholki (drum), Halagi (carmavadya), Cymbals (talasarakhe). Vocal style: Primarily instrumental; occasional rhythmic shouts or whistle signals. Form: Sectional, with rhythmic shifts every few beats as signaled by the leader. Mood: vigorous, energetic, martial, rhythmic, celebratory. It should sound like this: A dense, percussive soundscape dominated by the deep, resonant thuds of the dholki drum and the sharp, shimmering metallic clatter of dozens of Lezim instruments striking in unison. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
   "tracks": [
    {
     "id": "theme",
@@ -701,13 +692,13 @@
     "id": "lesson_slow",
     "use": "chapters: step practice",
     "length_s": 240,
-    "tempo_bpm": 98
+    "tempo_bpm": null
    },
    {
     "id": "lesson_full",
     "use": "chapters: dance it to the music",
     "length_s": 240,
-    "tempo_bpm": 140
+    "tempo_bpm": null
    }
   ],
   "rules": [
@@ -826,6 +817,7 @@
   ]
  },
  "gaps": [
+  "tempo (bpm)",
   "a verified recording to listen to",
   "licensed images (3 needed)",
   "licensed reference footage"
@@ -839,6 +831,6 @@
  "claims_verified": 7,
  "claims": 8,
  "polished": false,
- "input_fingerprint": "0324119bfd114fc156ddc4b85bbb490ee17720707c988b23bc87be46ae3b02a7",
+ "input_fingerprint": "75ac7b4fc7b0db67938c2fcd8f6a6db712794119a2290ac023a31c39adfde707",
  "hero_checked": "pass"
 }

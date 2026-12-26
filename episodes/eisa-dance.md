@@ -2,7 +2,7 @@
 
 *Status: withheld-chapters · built 2026-12-26 · judge 10.0 · 9/9 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): a verified recording to listen to; a hero video
+**Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; a hero video
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** none: the teaching of this dance is withheld
@@ -45,12 +45,13 @@ MUSIC: diegetic (the video's own sound), underscore under narration
 NARRATION: Accompanied by sanshin, vocal chanting, and drumming.
 NARRATION: Three drum types are used: ōdaiko (large barrel drum), shimedaiko (medium tied drum), and paarankuu (small hand drum).
 NARRATION: Listen for the Sanshin, Ōdaiko, Shimedaiko, Paarankuu.
-NARRATION: The pulse is 4/4 at about 115 beats a minute.
+NARRATION: The pulse is 4/4.
 NARRATION: A resonant blend of metallic sanshin melodies, rhythmic vocal exclamations, and powerful layered drumming ranging from deep ōdaiko booms to sharp paarankuu snaps.
 ON SCREEN: Instrument names on screen as each is mentioned
 ON SCREEN: Listen later: Mirukumunari — Hidekatsu
 ON SCREEN: Waveform or rhythm-pattern graphic: Steady driving pulse marked by deep ōdaiko rim/head strikes and crisp paarankuu hits accompanying sanshin strum patterns
 MUSIC: the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original
+NEEDS: tempo
 
 ### 6. The costume and the setting (60 s) · `costume`
 NARRATION: Dancers wear brightly colored traditional or modern costumes featuring a distinct colorful knotted turban, specialized vests, leggings, and footwear.
@@ -88,9 +89,9 @@ MUSIC: theme (20 s)
 
 ## Music brief (original, copyright-free)
 
-Original instrumental composition in the musical world of Eisa (dance) (Japan). Meter 4/4. Tempo about 115 bpm. Rhythm pattern: Steady driving pulse marked by deep ōdaiko rim/head strikes and crisp paarankuu hits accompanying sanshin strum patterns. Instruments: Sanshin, Ōdaiko, Shimedaiko, Paarankuu, Hand gongs, Yotsutake. Vocal style: High-spirited call-and-response chanting, rhythmic exclamations ('Eisa Eisa Hiyargaesa'), and narrative nembutsu singing. Form: Sequential suite of traditional nembutsu songs transitioning into regional folk or contemporary Ryukyuan pop songs. Mood: Vibrant, Ancestral, Rhythmic, Exuberant, Processional. It should sound like this: A resonant blend of metallic sanshin melodies, rhythmic vocal exclamations, and powerful layered drumming ranging from deep ōdaiko booms to sharp paarankuu snaps. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
+Original instrumental composition in the musical world of Eisa (dance) (Japan). Meter 4/4. Rhythm pattern: Steady driving pulse marked by deep ōdaiko rim/head strikes and crisp paarankuu hits accompanying sanshin strum patterns. Instruments: Sanshin, Ōdaiko, Shimedaiko, Paarankuu, Hand gongs, Yotsutake. Vocal style: High-spirited call-and-response chanting, rhythmic exclamations ('Eisa Eisa Hiyargaesa'), and narrative nembutsu singing. Form: Sequential suite of traditional nembutsu songs transitioning into regional folk or contemporary Ryukyuan pop songs. Mood: Vibrant, Ancestral, Rhythmic, Exuberant, Processional. It should sound like this: A resonant blend of metallic sanshin melodies, rhythmic vocal exclamations, and powerful layered drumming ranging from deep ōdaiko booms to sharp paarankuu snaps. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
 
-Tracks: theme (cold open and closing, 30 s); underscore (narration bed, low dynamics, 180 s); lesson_slow (chapters: step practice, 240 s, 80 bpm); lesson_full (chapters: dance it to the music, 240 s, 115 bpm)
+Tracks: theme (cold open and closing, 30 s); underscore (narration bed, low dynamics, 180 s); lesson_slow (chapters: step practice, 240 s); lesson_full (chapters: dance it to the music, 240 s)
 
 Listen before composing (never copy): Mirukumunari — Hidekatsu
 

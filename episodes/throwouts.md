@@ -80,11 +80,11 @@ NARRATION: Sources: 3 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the 5-6 count release. · 13 min
+## Chapter 1 · First steps — the first steps of Throwouts · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the 5-6 count release..
-NARRATION: Level: Beginner. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Throwouts.
+NARRATION: Level: beginner. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -105,7 +105,6 @@ NEEDS: tempo, meter
 NARRATION: Step 1: Begin in a comearound position.
 NARRATION: Step 2: On counts 5-6, the lead releases the right arm.
 NARRATION: Footwork from the sources: On counts 7-8, lead and follow may kick and hold in the swing out variation.
-NARRATION: Drill: Practice the comearound.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -113,7 +112,6 @@ MUSIC: lesson_slow
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Allow the follower to move to arm's distance.
 NARRATION: Step 4: On count 7, begin the next variation.
-NARRATION: Drill: Focus on the timing of the right-hand release.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 
@@ -127,9 +125,7 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 ON SCREEN: Correction withheld until evidence is available
-ON SCREEN: Options card: Seated or supported option: Perform the arm release and follow-through while seated. · For children: Mirroring game where partners release hands on a signal.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the arm release and follow-through while seated. · For children: Mirroring game where partners release hands on a signal. (options are derived teaching suggestions, not facts from the sources)
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
@@ -140,17 +136,17 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the 5-6 count release..
+NARRATION: You can now: the first steps of Throwouts.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Execute the swing out variation. · 13 min
+## Chapter 2 · Building the dance — the building the dance of Throwouts · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Execute the swing out variation..
-NARRATION: Level: Intermediate. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Throwouts.
+NARRATION: Level: intermediate. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -170,7 +166,6 @@ NEEDS: tempo, meter
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Begin in a comearound position.
 NARRATION: Step 2: On counts 5-6, the lead releases the right arm.
-NARRATION: Drill: Practice the kick and hold on 7-8.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -180,7 +175,6 @@ NARRATION: Step 3: Allow the follower to move to arm's distance.
 NARRATION: Step 4: On count 7, begin the next variation.
 NARRATION: Swing out: Lead and follow kick and hold on 7-8, close on 3-4, and release to open on 7-8.
 NARRATION: Outer turn: Lead brings follow forward, blocks on 1, and leads an outer or double turn.
-NARRATION: Drill: Transition from open to closed position.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -195,9 +189,7 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 ON SCREEN: Correction withheld until evidence is available
-ON SCREEN: Options card: Seated or supported option: Perform the arm release and follow-through while seated. · For children: Mirroring game where partners release hands on a signal.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the arm release and follow-through while seated. · For children: Mirroring game where partners release hands on a signal. (options are derived teaching suggestions, not facts from the sources)
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
@@ -208,17 +200,17 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Execute the swing out variation..
+NARRATION: You can now: the building the dance of Throwouts.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Integrate the outer turn. · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Throwouts · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Integrate the outer turn..
-NARRATION: Level: Advanced. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Throwouts.
+NARRATION: Level: advanced. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -238,14 +230,12 @@ NEEDS: tempo, meter
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Allow the follower to move to arm's distance.
 NARRATION: Step 2: On count 7, begin the next variation.
-NARRATION: Drill: Practice the block on count 1.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Follow shine: Lead moves around the follow on 7, 8, 1, and 2, then does a comearound on 3.
-NARRATION: Drill: Lead the follower into a double turn.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -260,9 +250,7 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 ON SCREEN: Correction withheld until evidence is available
-ON SCREEN: Options card: Seated or supported option: Perform the arm release and follow-through while seated. · For children: Mirroring game where partners release hands on a signal.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the arm release and follow-through while seated. · For children: Mirroring game where partners release hands on a signal. (options are derived teaching suggestions, not facts from the sources)
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
@@ -273,7 +261,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Integrate the outer turn..
+NARRATION: You can now: the dancing it fully of Throwouts.
 NARRATION: Throwouts are a variation of the Balboa swing dance.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

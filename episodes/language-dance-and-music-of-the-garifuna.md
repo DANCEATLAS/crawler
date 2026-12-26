@@ -2,7 +2,7 @@
 
 *Status: withheld-chapters · built 2026-12-26 · judge 9.5 · 5/6 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): the hero video's vision check; licensed images (3 needed); licensed reference footage
+**Gaps** (handed to the research queue): tempo (bpm); the hero video's vision check; licensed images (3 needed); licensed reference footage
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** none: the teaching of this dance is withheld
@@ -46,12 +46,13 @@ MUSIC: diegetic (the video's own sound), underscore under narration
 NARRATION: Drums form the rhythmic backbone of Garifuna dance, particularly the Segunda bass drum and lead drums hollowed from mahogany or mayflower wood logs and fitted with deer, goat, or peccary skin.
 NARRATION: Maracas and conch shells (caracolas) provide complementary percussion.
 NARRATION: Listen for the Segunda (bass drum), Mahogany or Mayflower wood hand drums, Maracas, Caracolas (conch shells).
-NARRATION: The pulse is 2/4, 4/4 in secular Punta; 3/4 or 6/8 in sacred Dügü at about 115 beats a minute.
+NARRATION: The pulse is 2/4, 4/4 in secular Punta; 3/4 or 6/8 in sacred Dügü.
 NARRATION: Resonant deep bass strokes from mahogany Segunda drums anchor the music, punctuated by crisp hand-drum syncopation, shaking maracas, and rich call-and-response group singing in the Garifuna language.
 ON SCREEN: Instrument names on screen as each is mentioned
 ON SCREEN: Listen later: Wátina — Andy Palacio & The Garifuna Collective; Laru Beya — Aurelio Martínez; Wátina — Andy Palacio, The Garifuna Collective (2007)
 ON SCREEN: Waveform or rhythm-pattern graphic: Steady Segunda bass drum pulse layered with syncopated lead drum accents and maraca shakers
 MUSIC: the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original
+NEEDS: tempo
 
 ### 6. The costume and the setting (60 s) · `costume`
 NARRATION: Garifuna performance settings include open-air town plazas, coastal beach yards, and sacred communal spaces.
@@ -91,9 +92,9 @@ MUSIC: theme (20 s)
 
 ## Music brief (original, copyright-free)
 
-Original instrumental composition in the musical world of Language, dance and music of the Garifuna (Belize). Meter 2/4, 4/4 in secular Punta; 3/4 or 6/8 in sacred Dügü. Tempo about 115 bpm. Rhythm pattern: Steady Segunda bass drum pulse layered with syncopated lead drum accents and maraca shakers. Instruments: Segunda (bass drum), Mahogany or Mayflower wood hand drums, Maracas, Caracolas (conch shells). Vocal style: Call-and-response vocal delivery in Garifuna language, rich in tonal storytelling and melodic satire. Form: Strophic call-and-response with driving drum improvisations. Mood: energetic, ancestral, rhythmic, communal, spiritual. It should sound like this: Resonant deep bass strokes from mahogany Segunda drums anchor the music, punctuated by crisp hand-drum syncopation, shaking maracas, and rich call-and-response group singing in the Garifuna language. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
+Original instrumental composition in the musical world of Language, dance and music of the Garifuna (Belize). Meter 2/4, 4/4 in secular Punta; 3/4 or 6/8 in sacred Dügü. Rhythm pattern: Steady Segunda bass drum pulse layered with syncopated lead drum accents and maraca shakers. Instruments: Segunda (bass drum), Mahogany or Mayflower wood hand drums, Maracas, Caracolas (conch shells). Vocal style: Call-and-response vocal delivery in Garifuna language, rich in tonal storytelling and melodic satire. Form: Strophic call-and-response with driving drum improvisations. Mood: energetic, ancestral, rhythmic, communal, spiritual. It should sound like this: Resonant deep bass strokes from mahogany Segunda drums anchor the music, punctuated by crisp hand-drum syncopation, shaking maracas, and rich call-and-response group singing in the Garifuna language. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
 
-Tracks: theme (cold open and closing, 30 s); underscore (narration bed, low dynamics, 180 s); lesson_slow (chapters: step practice, 240 s, 80 bpm); lesson_full (chapters: dance it to the music, 240 s, 115 bpm)
+Tracks: theme (cold open and closing, 30 s); underscore (narration bed, low dynamics, 180 s); lesson_slow (chapters: step practice, 240 s); lesson_full (chapters: dance it to the music, 240 s)
 
 Listen before composing (never copy): Wátina — Andy Palacio & The Garifuna Collective; Laru Beya — Aurelio Martínez; Wátina — Andy Palacio, The Garifuna Collective (2007)
 

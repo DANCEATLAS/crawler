@@ -2,7 +2,7 @@
 
 *Status: draft · built 2026-12-26 · judge 10.0 · 8/8 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): a verified recording to listen to
+**Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)
@@ -47,12 +47,13 @@ MUSIC: diegetic (the video's own sound), underscore under narration
 NARRATION: Traditional hora music spans diverse instrumental ensembles, meters, and tempos depending on the regional context.
 NARRATION: Romanian and Moldovan hore are accompanied by traditional folk instruments including the cymbalom, accordion, violin, viola, double bass, saxophone, trumpet, and pan pipes.
 NARRATION: Listen for the cymbalom, accordion, violin, viola.
-NARRATION: The pulse is 2/4, 3/8, or complex Balkan additive meters at about 100 beats a minute.
+NARRATION: The pulse is 2/4, 3/8, or complex Balkan additive meters.
 NARRATION: Bright accordion melodies supported by driving acoustic bass and cymbalom strums, accompanied by resonant brass, soaring pan pipes, or drums while dancers sing in unison.
 ON SCREEN: Instrument names on screen as each is mentioned
 ON SCREEN: Listen later: Hora Unirii — Traditional Romanian Ensemble; Hava Nagila — Traditional Jewish Klezmer Ensemble; Hora — Avi Toledano
 ON SCREEN: Waveform or rhythm-pattern graphic: Three steps forward, one step back, or limping triple gait transitioning to brisk duple meter
 MUSIC: the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original
+NEEDS: tempo
 
 ### 6. The costume and the setting (60 s) · `costume`
 NARRATION: The hora is traditionally danced on open village squares, city boulevards, public halls, and private celebration venues.
@@ -93,11 +94,11 @@ NARRATION: Sources: 5 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the core step sequence · 13 min
+## Chapter 1 · First steps — the first steps of Hora (dance) · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the core step sequence.
-NARRATION: Level: Basic. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Hora (dance).
+NARRATION: Level: beginner. Difficulty of the dance overall: beginner.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -113,14 +114,14 @@ NARRATION: Count: 1-2-3-4-5-6-7-8. The meter is 2/4, 3/8, or complex Balkan addi
 NARRATION: Rhythm pattern: Three steps forward, one step back, or limping triple gait transitioning to brisk duple meter.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 70 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Hold hands or interlock arms in a large circle formation
 NARRATION: Step 2: Step diagonally forward to the left with the right foot
 NARRATION: Footwork from the sources: Three steps forward diagonally followed by one step back, or sequences ranging from 3-8 steps forward and 1-6 steps back
-NARRATION: Drill: Practice holding hand-to-hand connections in a stationary line
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -129,7 +130,6 @@ COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Follow with the left foot
 NARRATION: Step 4: Step back with the right foot
-NARRATION: Drill: Execute three steps forward diagonally to the left
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
@@ -138,7 +138,6 @@ COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Execute one step back to reset weight
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -149,30 +148,28 @@ NARRATION: Teachers of this dance warn against: nu încrucișați picioarele
 NARRATION: Teachers of this dance warn against: nu încrucișați brațele
 NARRATION: Teachers of this dance warn against: mixing up the irregular beats and directional changes
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the arm-holding connections and tap foot sequence (three steps forward tap, one step back tap) while seated in a supportive circle. · For children: Create a spinning spiral game where the lead dancer winds the group into a snail shape and unwinds them without breaking hands.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the arm-holding connections and tap foot sequence (three steps forward tap, one step back tap) while seated in a supportive circle. · For children: Create a spinning spiral game where the lead dancer winds the group into a snail shape and unwinds them without breaking hands. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4-5-6-7-8.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 100 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the core step sequence.
+NARRATION: You can now: the first steps of Hora (dance).
 NARRATION: Across all regional traditions, the hora functions as an inclusive social ritual that unites entire communities.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Maintain group cadence in motion · 13 min
+## Chapter 2 · Building the dance — the building the dance of Hora (dance) · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Maintain group cadence in motion.
-NARRATION: Level: Intermediate. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Hora (dance).
+NARRATION: Level: intermediate. Difficulty of the dance overall: beginner.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -188,12 +185,12 @@ NARRATION: Count: 1-2-3-4-5-6-7-8. The meter is 2/4, 3/8, or complex Balkan addi
 NARRATION: Rhythm pattern: Three steps forward, one step back, or limping triple gait transitioning to brisk duple meter.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 70 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Follow with the left foot to reset position while moving counterclockwise
-NARRATION: Drill: Travel continuously counterclockwise in a tight circle
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -202,7 +199,6 @@ COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Hora Spiral: The leader pulls the open line into a winding concentric spiral that tightens before unwinding.
 NARRATION: Chair Lift: In Jewish diaspora weddings, honorees sit on chairs lifted into the center of the spinning circle.
-NARRATION: Drill: Transition smooth footwork as tempo gradually accelerates
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -222,30 +218,28 @@ NARRATION: Teachers of this dance warn against: nu încrucișați picioarele
 NARRATION: Teachers of this dance warn against: nu încrucișați brațele
 NARRATION: Teachers of this dance warn against: mixing up the irregular beats and directional changes
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the arm-holding connections and tap foot sequence (three steps forward tap, one step back tap) while seated in a supportive circle. · For children: Create a spinning spiral game where the lead dancer winds the group into a snail shape and unwinds them without breaking hands.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the arm-holding connections and tap foot sequence (three steps forward tap, one step back tap) while seated in a supportive circle. · For children: Create a spinning spiral game where the lead dancer winds the group into a snail shape and unwinds them without breaking hands. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4-5-6-7-8.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Large closed or open circle moving counterclockwise or clockwise, spiraling inner loops, or serpentine open lines
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 100 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Maintain group cadence in motion.
+NARRATION: You can now: the building the dance of Hora (dance).
 NARRATION: Baruch Agadati, born in the Bessarabia Governorate, choreographed the Hora Agadati in 1924 based on Moldavian folk traditions.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Lead spiral formations and intricate step counts · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Hora (dance) · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Lead spiral formations and intricate step counts.
-NARRATION: Level: Advanced. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Hora (dance).
+NARRATION: Level: advanced. Difficulty of the dance overall: beginner.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -261,13 +255,13 @@ NARRATION: Count: 1-2-3-4-5-6-7-8. The meter is 2/4, 3/8, or complex Balkan addi
 NARRATION: Rhythm pattern: Three steps forward, one step back, or limping triple gait transitioning to brisk duple meter.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 70 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Step back with the right foot
 NARRATION: Step 2: Follow with the left foot to reset position while moving counterclockwise
-NARRATION: Drill: Lead an open line into an inward spiral and unwind it
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -276,7 +270,6 @@ COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Hora Spiral: The leader pulls the open line into a winding concentric spiral that tightens before unwinding.
 NARRATION: Chair Lift: In Jewish diaspora weddings, honorees sit on chairs lifted into the center of the spinning circle.
-NARRATION: Drill: Perform complex Bulgarian regional footwork counts (7 steps forward, 3 back)
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -296,19 +289,17 @@ NARRATION: Teachers of this dance warn against: nu încrucișați picioarele
 NARRATION: Teachers of this dance warn against: nu încrucișați brațele
 NARRATION: Teachers of this dance warn against: mixing up the irregular beats and directional changes
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the arm-holding connections and tap foot sequence (three steps forward tap, one step back tap) while seated in a supportive circle. · For children: Create a spinning spiral game where the lead dancer winds the group into a snail shape and unwinds them without breaking hands.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the arm-holding connections and tap foot sequence (three steps forward tap, one step back tap) while seated in a supportive circle. · For children: Create a spinning spiral game where the lead dancer winds the group into a snail shape and unwinds them without breaking hands. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4-5-6-7-8.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Large closed or open circle moving counterclockwise or clockwise, spiraling inner loops, or serpentine open lines
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 100 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Lead spiral formations and intricate step counts.
+NARRATION: You can now: the dancing it fully of Hora (dance).
 NARRATION: The hora traces its linguistic and structural origins to the ancient Greek khoros circle dances.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts
@@ -317,9 +308,9 @@ MUSIC: theme (10 s)
 
 ## Music brief (original, copyright-free)
 
-Original instrumental composition in the musical world of Hora (dance) (Romania). Meter 2/4, 3/8, or complex Balkan additive meters. Tempo about 100 bpm. Rhythm pattern: Three steps forward, one step back, or limping triple gait transitioning to brisk duple meter. Instruments: cymbalom, accordion, violin, viola, double bass, saxophone, trumpet, pan pipes. Vocal style: Group unison singing by participants accompanying live instruments. Form: Continuous repeating melody loops accelerating over 10 to 15 minutes. Mood: joyful, celebratory, communal, spirited, festive. It should sound like this: Bright accordion melodies supported by driving acoustic bass and cymbalom strums, accompanied by resonant brass, soaring pan pipes, or drums while dancers sing in unison. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
+Original instrumental composition in the musical world of Hora (dance) (Romania). Meter 2/4, 3/8, or complex Balkan additive meters. Rhythm pattern: Three steps forward, one step back, or limping triple gait transitioning to brisk duple meter. Instruments: cymbalom, accordion, violin, viola, double bass, saxophone, trumpet, pan pipes. Vocal style: Group unison singing by participants accompanying live instruments. Form: Continuous repeating melody loops accelerating over 10 to 15 minutes. Mood: joyful, celebratory, communal, spirited, festive. It should sound like this: Bright accordion melodies supported by driving acoustic bass and cymbalom strums, accompanied by resonant brass, soaring pan pipes, or drums while dancers sing in unison. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
 
-Tracks: theme (cold open and closing, 30 s); underscore (narration bed, low dynamics, 180 s); lesson_slow (chapters: step practice, 240 s, 70 bpm); lesson_full (chapters: dance it to the music, 240 s, 100 bpm)
+Tracks: theme (cold open and closing, 30 s); underscore (narration bed, low dynamics, 180 s); lesson_slow (chapters: step practice, 240 s); lesson_full (chapters: dance it to the music, 240 s)
 
 Listen before composing (never copy): Hora Unirii — Traditional Romanian Ensemble; Hava Nagila — Traditional Jewish Klezmer Ensemble; Hora — Avi Toledano
 

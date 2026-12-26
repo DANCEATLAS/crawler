@@ -88,11 +88,11 @@ NARRATION: Sources: 5 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the basic 6/8 traveling paseo step in a communal circle · 13 min
+## Chapter 1 · First steps — the first steps of Muneira · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the basic 6/8 traveling paseo step in a communal circle.
-NARRATION: Level: Level 1: Fundamentals. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Muneira.
+NARRATION: Level: beginner. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -114,7 +114,6 @@ NEEDS: tempo
 NARRATION: Step 1: Paseo: walk rhythmically in circular or parallel formation matching the 6/8 pulse during copla phrases
 NARRATION: Step 2: Punto: execute stationary rhythmic footwork with steps and taps facing your partner or line
 NARRATION: Footwork from the sources: Rhythmic alternation between traveling walking figures (paseos) and rapid foot strikes and taps (puntos) in 6/8 meter
-NARRATION: Drill: Step in place on counts 1 and 4 of the 6/8 meter to internalize compound duple timing
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -123,7 +122,6 @@ COUNTS: the dancers move in sync with the music, but no verbal count · repetiti
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Salto: spring vertically into a jump, synchronising foot landing precisely with the tamboril or bombo strike
 NARRATION: Step 4: Vuelta: rotate smoothly through turning figures to signal phrase transitions between coplas
-NARRATION: Drill: Walk forward four measures in circle formation maintaining upright posture
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: the dancers move in sync with the music, but no verbal count · repetitions: 3
@@ -132,7 +130,6 @@ COUNTS: the dancers move in sync with the music, but no verbal count · repetiti
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Practice pausing smoothly on structural vuelta cues
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -140,9 +137,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid stiff, static footwork; jumps must not drift out of synchronization with the bombo and tamboril strikes
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform traveling paseos as seated marching steps tapping heels to the 6/8 beat; execute puntos by extending alternate feet outward without leaving the chair; replace vertical jumps with celebratory clapping or shoulder lifts. · For children: 'The Miller's Freeze': Children circle together doing rhythmic walking paseos to the bagpipe music, and when the tamboril drum accent sounds, everyone executes a synchronized leap and freezes in a punto pose.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform traveling paseos as seated marching steps tapping heels to the 6/8 beat; execute puntos by extending alternate feet outward without leaving the chair; replace vertical jumps with celebratory clapping or shoulder lifts. · For children: 'The Miller's Freeze': Children circle together doing rhythmic walking paseos to the bagpipe music, and when the tamboril drum accent sounds, everyone executes a synchronized leap and freezes in a punto pose. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: the dancers move in sync with the music, but no verbal count.
@@ -152,18 +147,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the basic 6/8 traveling paseo step in a communal circle.
+NARRATION: You can now: the first steps of Muneira.
 NARRATION: Originally linked to the cooperative labour and social downtime of grinding grain, the muiñeira functions as a gallant, celebratory social dance.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Execute stationary foot tapping patterns and coordinated partner turns · 13 min
+## Chapter 2 · Building the dance — the building the dance of Muneira · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Execute stationary foot tapping patterns and coordinated partner turns.
-NARRATION: Level: Level 2: Puntos and Turns. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Muneira.
+NARRATION: Level: intermediate. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -184,7 +179,6 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Paseo: walk rhythmically in circular or parallel formation matching the 6/8 pulse during copla phrases
 NARRATION: Step 2: Punto: execute stationary rhythmic footwork with steps and taps facing your partner or line
-NARRATION: Drill: Drill basic front-and-back foot points across two 6/8 measures
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -195,7 +189,6 @@ NARRATION: Step 3: Salto: spring vertically into a jump, synchronising foot land
 NARRATION: Step 4: Vuelta: rotate smoothly through turning figures to signal phrase transitions between coplas
 NARRATION: Puntos: Complex, rhythmic footwork patterns performed during melodic copla sections, open to dancer improvisation
 NARRATION: Paseos: Traveling walking steps that advance or rotate the communal circle or parallel sets
-NARRATION: Drill: Practice smooth rotational vueltas without losing orientation in parallel lines
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -205,7 +198,6 @@ COUNTS: the dancers move in sync with the music, but no verbal count · repetiti
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Alternate between four measures of paseo and four measures of punto
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -213,9 +205,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid stiff, static footwork; jumps must not drift out of synchronization with the bombo and tamboril strikes
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform traveling paseos as seated marching steps tapping heels to the 6/8 beat; execute puntos by extending alternate feet outward without leaving the chair; replace vertical jumps with celebratory clapping or shoulder lifts. · For children: 'The Miller's Freeze': Children circle together doing rhythmic walking paseos to the bagpipe music, and when the tamboril drum accent sounds, everyone executes a synchronized leap and freezes in a punto pose.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform traveling paseos as seated marching steps tapping heels to the 6/8 beat; execute puntos by extending alternate feet outward without leaving the chair; replace vertical jumps with celebratory clapping or shoulder lifts. · For children: 'The Miller's Freeze': Children circle together doing rhythmic walking paseos to the bagpipe music, and when the tamboril drum accent sounds, everyone executes a synchronized leap and freezes in a punto pose. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: the dancers move in sync with the music, but no verbal count.
@@ -225,18 +215,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Execute stationary foot tapping patterns and coordinated partner turns.
+NARRATION: You can now: the building the dance of Muneira.
 NARRATION: Key historical and contemporary figures include composer Melchor López, who scored the earliest extant muiñeira in 1786, and scholar Martín Sarmiento, who recorded its earliest written description.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Incorporate synchronized vertical jumps and spontaneous punto variations · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Muneira · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Incorporate synchronized vertical jumps and spontaneous punto variations.
-NARRATION: Level: Level 3: Elevation and Improvisation. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Muneira.
+NARRATION: Level: advanced. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -257,7 +247,6 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Salto: spring vertically into a jump, synchronising foot landing precisely with the tamboril or bombo strike
 NARRATION: Step 2: Vuelta: rotate smoothly through turning figures to signal phrase transitions between coplas
-NARRATION: Drill: Isolate vertical jumps timed directly to snare drum accents
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -266,7 +255,6 @@ COUNTS: the dancers move in sync with the music, but no verbal count · repetiti
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Saltos: Vertical jumps timed precisely to coincide with drum accents from the tamboril or bombo
 NARRATION: Vueltas: Rotational turning movements executed during structural shifts in the musical composition
-NARRATION: Drill: Perform improvised punto footwork while maintaining the group line
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -276,7 +264,6 @@ COUNTS: the dancers move in sync with the music, but no verbal count · repetiti
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Combine paseos, puntos, saltos, and an aturuxo call into a dynamic performance set
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -284,9 +271,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid stiff, static footwork; jumps must not drift out of synchronization with the bombo and tamboril strikes
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform traveling paseos as seated marching steps tapping heels to the 6/8 beat; execute puntos by extending alternate feet outward without leaving the chair; replace vertical jumps with celebratory clapping or shoulder lifts. · For children: 'The Miller's Freeze': Children circle together doing rhythmic walking paseos to the bagpipe music, and when the tamboril drum accent sounds, everyone executes a synchronized leap and freezes in a punto pose.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform traveling paseos as seated marching steps tapping heels to the 6/8 beat; execute puntos by extending alternate feet outward without leaving the chair; replace vertical jumps with celebratory clapping or shoulder lifts. · For children: 'The Miller's Freeze': Children circle together doing rhythmic walking paseos to the bagpipe music, and when the tamboril drum accent sounds, everyone executes a synchronized leap and freezes in a punto pose. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: the dancers move in sync with the music, but no verbal count.
@@ -296,7 +281,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Incorporate synchronized vertical jumps and spontaneous punto variations.
+NARRATION: You can now: the dancing it fully of Muneira.
 NARRATION: Classified within Galician and Celtic musical spheres, the muiñeira shares rhythmic affinities in 6/8 meter with the Irish jig and similarities being researched with the Italian tarantella, though it constitutes an independent dance and musical form.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

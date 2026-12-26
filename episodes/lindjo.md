@@ -90,11 +90,11 @@ NARRATION: Sources: 3 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Understand the spatial circle and musical timing · 13 min
+## Chapter 1 · First steps — the first steps of Linđo · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Understand the spatial circle and musical timing.
-NARRATION: Level: Level 1. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Linđo.
+NARRATION: Level: beginner. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -116,14 +116,12 @@ NEEDS: tempo
 NARRATION: Step 1: Move in a circle in pairs around the seated musician
 NARRATION: Step 2: Execute step sequences following a tripartite metric while the music runs in duple meter
 NARRATION: Footwork from the sources: tripartite metric step sequence with right foot stomping by the musician
-NARRATION: Drill: Listen to the lijerica and right foot stamp
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: count the duple metric (with tripartite step metric) bar out loud, then in pairs of bars · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Drill: Walk in a circle maintaining the duple pulse
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: count the duple metric (with tripartite step metric) bar out loud, then in pairs of bars · repetitions: 3
@@ -139,9 +137,7 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 ON SCREEN: Correction withheld until evidence is available
-ON SCREEN: Options card: Seated or supported option: Seated circle step-tap matching the duple stamp rhythm while upper body imitates turning motions. · For children: A call-and-response circle game where children change partners whenever the caller shouts a rhyming command.
 MUSIC: silence
-OPTIONS: Seated or supported option: Seated circle step-tap matching the duple stamp rhythm while upper body imitates turning motions. · For children: A call-and-response circle game where children change partners whenever the caller shouts a rhyming command. (options are derived teaching suggestions, not facts from the sources)
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
@@ -152,7 +148,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Understand the spatial circle and musical timing.
+NARRATION: You can now: the first steps of Linđo.
 NARRATION: The dance is performed as a vibrant social and cultural expression in Dubrovnik and its surrounding coastal regions.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
@@ -206,9 +202,7 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 ON SCREEN: Correction withheld until evidence is available
-ON SCREEN: Options card: Seated or supported option: Seated circle step-tap matching the duple stamp rhythm while upper body imitates turning motions. · For children: A call-and-response circle game where children change partners whenever the caller shouts a rhyming command.
 MUSIC: silence
-OPTIONS: Seated or supported option: Seated circle step-tap matching the duple stamp rhythm while upper body imitates turning motions. · For children: A call-and-response circle game where children change partners whenever the caller shouts a rhyming command. (options are derived teaching suggestions, not facts from the sources)
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
@@ -273,9 +267,7 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 ON SCREEN: Correction withheld until evidence is available
-ON SCREEN: Options card: Seated or supported option: Seated circle step-tap matching the duple stamp rhythm while upper body imitates turning motions. · For children: A call-and-response circle game where children change partners whenever the caller shouts a rhyming command.
 MUSIC: silence
-OPTIONS: Seated or supported option: Seated circle step-tap matching the duple stamp rhythm while upper body imitates turning motions. · For children: A call-and-response circle game where children change partners whenever the caller shouts a rhyming command. (options are derived teaching suggestions, not facts from the sources)
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`

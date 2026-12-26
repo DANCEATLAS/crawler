@@ -80,11 +80,11 @@ NARRATION: Sources: 8 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the figure-of-eight spatial weave in a group of three · 13 min
+## Chapter 1 · First steps — the first steps of Reel · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the figure-of-eight spatial weave in a group of three.
-NARRATION: Level: Beginner. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Reel.
+NARRATION: Level: beginner. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -106,14 +106,12 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NARRATION: Step 1: Travelling: Walk or skip along a figure-of-eight spatial path weaving between partners (8 bars).
 NARRATION: Step 2: Setting: Face partner in place and execute rhythmic setting steps on the spot (8 bars).
 NARRATION: Footwork from the sources: Travelling steps weaving along a figure-of-eight loop, alternating with precise setting steps danced on the spot.
-NARRATION: Drill: Walk the figure-of-eight pathway solo at a slow tempo
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4-5-6-7 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Drill: Weave continuously in a group of three (Reel of Three) across 8 bars
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4-5-6-7 · repetitions: 3
@@ -123,7 +121,6 @@ NEEDS: teaching steps
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Maintain clear spatial distance without colliding during turns
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -131,9 +128,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Swinging or dotting the rhythm (converting the smooth quavers into a hornpipe feel).
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the figure-of-eight weaving pathway using arm gestures and tap setting rhythms on the floor with alternate feet while seated. · For children: The Weaving Maze: children form groups of three and hold ribbons to trace a figure of eight around two cones, shouting 'Hooch!' on the transition.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the figure-of-eight weaving pathway using arm gestures and tap setting rhythms on the floor with alternate feet while seated. · For children: The Weaving Maze: children form groups of three and hold ribbons to trace a figure of eight around two cones, shouting 'Hooch!' on the transition. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4-5-6-7.
@@ -143,17 +138,17 @@ ON SCREEN: Track: lesson_full at 110 bpm
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the figure-of-eight spatial weave in a group of three.
+NARRATION: You can now: the first steps of Reel.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Combine 8 bars of travelling with 8 bars of setting · 13 min
+## Chapter 2 · Building the dance — the building the dance of Reel · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Combine 8 bars of travelling with 8 bars of setting.
-NARRATION: Level: Intermediate. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Reel.
+NARRATION: Level: intermediate. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -174,7 +169,6 @@ MUSIC: lesson_slow (clicks only until the step lands)
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Travelling: Walk or skip along a figure-of-eight spatial path weaving between partners (8 bars).
 NARRATION: Step 2: Setting: Face partner in place and execute rhythmic setting steps on the spot (8 bars).
-NARRATION: Drill: Execute basic setting steps on the spot for 8 bars
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -183,7 +177,6 @@ COUNTS: 1-2-3-4-5-6-7 · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Reel of Three / Reel of Four: Continuous figure-of-eight weaving path danced simultaneously by three or four dancers over eight bars.
 NARRATION: Setting: Dynamic footwork executed on the spot for eight bars allowing dancers to demonstrate individual agility.
-NARRATION: Drill: Transition smoothly from 8 bars of figure-of-eight travelling to 8 bars of setting
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -193,7 +186,6 @@ COUNTS: 1-2-3-4-5-6-7 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Count and match foot movements strictly to beat 1 and beat 3 musical accents
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -201,9 +193,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Swinging or dotting the rhythm (converting the smooth quavers into a hornpipe feel).
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the figure-of-eight weaving pathway using arm gestures and tap setting rhythms on the floor with alternate feet while seated. · For children: The Weaving Maze: children form groups of three and hold ribbons to trace a figure of eight around two cones, shouting 'Hooch!' on the transition.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the figure-of-eight weaving pathway using arm gestures and tap setting rhythms on the floor with alternate feet while seated. · For children: The Weaving Maze: children form groups of three and hold ribbons to trace a figure of eight around two cones, shouting 'Hooch!' on the transition. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4-5-6-7.
@@ -213,17 +203,17 @@ ON SCREEN: Track: lesson_full at 110 bpm
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Combine 8 bars of travelling with 8 bars of setting.
+NARRATION: You can now: the building the dance of Reel.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Perform fast-tempo treble reel footwork or high-speed Highland reel combinations · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Reel · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Perform fast-tempo treble reel footwork or high-speed Highland reel combinations.
-NARRATION: Level: Advanced. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Reel.
+NARRATION: Level: advanced. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -244,7 +234,6 @@ MUSIC: lesson_slow (clicks only until the step lands)
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Travelling: Walk or skip along a figure-of-eight spatial path weaving between partners (8 bars).
 NARRATION: Step 2: Setting: Face partner in place and execute rhythmic setting steps on the spot (8 bars).
-NARRATION: Drill: Increase tempo up to 110-120 bpm while maintaining clear setting articulation
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -253,7 +242,6 @@ COUNTS: 1-2-3-4-5-6-7 · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Reel of Three / Reel of Four: Continuous figure-of-eight weaving path danced simultaneously by three or four dancers over eight bars.
 NARRATION: Setting: Dynamic footwork executed on the spot for eight bars allowing dancers to demonstrate individual agility.
-NARRATION: Drill: Incorporate traditional vocal shouts ('Hooch!') cleanly at figure transitions
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -270,9 +258,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Swinging or dotting the rhythm (converting the smooth quavers into a hornpipe feel).
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the figure-of-eight weaving pathway using arm gestures and tap setting rhythms on the floor with alternate feet while seated. · For children: The Weaving Maze: children form groups of three and hold ribbons to trace a figure of eight around two cones, shouting 'Hooch!' on the transition.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the figure-of-eight weaving pathway using arm gestures and tap setting rhythms on the floor with alternate feet while seated. · For children: The Weaving Maze: children form groups of three and hold ribbons to trace a figure of eight around two cones, shouting 'Hooch!' on the transition. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4-5-6-7.
@@ -282,7 +268,7 @@ ON SCREEN: Track: lesson_full at 110 bpm
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Perform fast-tempo treble reel footwork or high-speed Highland reel combinations.
+NARRATION: You can now: the dancing it fully of Reel.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card

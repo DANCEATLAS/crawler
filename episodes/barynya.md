@@ -89,11 +89,11 @@ NARRATION: Sources: 2 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the basic stomp and rhythm · 13 min
+## Chapter 1 · First steps — the first steps of Barynya · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the basic stomp and rhythm.
-NARRATION: Level: 1. Difficulty of the dance overall: advanced.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Barynya.
+NARRATION: Level: beginner. Difficulty of the dance overall: advanced.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -115,7 +115,6 @@ NEEDS: tempo
 NARRATION: Step 1: Stomping in rhythm with the balalaika
 NARRATION: Step 2: Alternating between singing chastushka verses and dancing
 NARRATION: Footwork from the sources: Stomping and squat-kicks (prisyadka)
-NARRATION: Drill: Rhythmic stomping to the 2/4 beat
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -124,7 +123,6 @@ COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Executing the prisyadka (squat-kick)
 NARRATION: Step 4: Rapid rotations and jumps during the instrumental breaks
-NARRATION: Drill: Learning the 'Barynya' vocal refrain
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
@@ -133,16 +131,13 @@ COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Basic weight shifts for speed
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 ON SCREEN: Correction withheld until evidence is available
-ON SCREEN: Options card: Seated or supported option: Perform the rhythmic stomping and arm movements while seated to avoid knee strain from squats. · For children: A 'call and response' game where children sing the refrain and then try to copy a 'leader' dancer's jump.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the rhythmic stomping and arm movements while seated to avoid knee strain from squats. · For children: A 'call and response' game where children sing the refrain and then try to copy a 'leader' dancer's jump. (options are derived teaching suggestions, not facts from the sources)
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
@@ -153,18 +148,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the basic stomp and rhythm.
+NARRATION: You can now: the first steps of Barynya.
 NARRATION: The dance is a form of social expression that combines humor and physical prowess.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Introduce rotations and level changes · 13 min
+## Chapter 2 · Building the dance — the building the dance of Barynya · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Introduce rotations and level changes.
-NARRATION: Level: 2. Difficulty of the dance overall: advanced.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Barynya.
+NARRATION: Level: intermediate. Difficulty of the dance overall: advanced.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -185,7 +180,6 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Stomping in rhythm with the balalaika
 NARRATION: Step 2: Alternating between singing chastushka verses and dancing
-NARRATION: Drill: Controlled spins in place
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -196,7 +190,6 @@ NARRATION: Step 3: Executing the prisyadka (squat-kick)
 NARRATION: Step 4: Rapid rotations and jumps during the instrumental breaks
 NARRATION: Prisyadka: Traditional Russian squatting and kicking movements
 NARRATION: Rotations: Rapid spins performed during instrumental breaks
-NARRATION: Drill: Low-impact squatting preparation
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -206,16 +199,13 @@ COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Coordinating the transition from singing to moving
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 ON SCREEN: Correction withheld until evidence is available
-ON SCREEN: Options card: Seated or supported option: Perform the rhythmic stomping and arm movements while seated to avoid knee strain from squats. · For children: A 'call and response' game where children sing the refrain and then try to copy a 'leader' dancer's jump.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the rhythmic stomping and arm movements while seated to avoid knee strain from squats. · For children: A 'call and response' game where children sing the refrain and then try to copy a 'leader' dancer's jump. (options are derived teaching suggestions, not facts from the sources)
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
@@ -226,18 +216,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Introduce rotations and level changes.
+NARRATION: You can now: the building the dance of Barynya.
 NARRATION: The sources mention that a number of Russian folkloric dance ensembles bear the name 'Barynya', though individual historical choreographers are not listed.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Execute the full prisyadka · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Barynya · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Execute the full prisyadka.
-NARRATION: Level: 3. Difficulty of the dance overall: advanced.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Barynya.
+NARRATION: Level: advanced. Difficulty of the dance overall: advanced.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -258,7 +248,6 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Executing the prisyadka (squat-kick)
 NARRATION: Step 2: Rapid rotations and jumps during the instrumental breaks
-NARRATION: Drill: Full squat-kicks with balance
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -267,7 +256,6 @@ COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Prisyadka: Traditional Russian squatting and kicking movements
 NARRATION: Rotations: Rapid spins performed during instrumental breaks
-NARRATION: Drill: High-speed jumps
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -277,16 +265,13 @@ COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Improvising a sequence of moves over 16 bars
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 ON SCREEN: Correction withheld until evidence is available
-ON SCREEN: Options card: Seated or supported option: Perform the rhythmic stomping and arm movements while seated to avoid knee strain from squats. · For children: A 'call and response' game where children sing the refrain and then try to copy a 'leader' dancer's jump.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the rhythmic stomping and arm movements while seated to avoid knee strain from squats. · For children: A 'call and response' game where children sing the refrain and then try to copy a 'leader' dancer's jump. (options are derived teaching suggestions, not facts from the sources)
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
@@ -297,7 +282,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Execute the full prisyadka.
+NARRATION: You can now: the dancing it fully of Barynya.
 NARRATION: Barynya is a subclass of the Russian plyaska and the Belarusian folk dance tradition.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

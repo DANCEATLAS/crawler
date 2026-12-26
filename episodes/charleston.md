@@ -92,11 +92,11 @@ NARRATION: Sources: 7 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master basic solo footwork and weight shifts · 13 min
+## Chapter 1 · First steps — the first steps of Charleston · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master basic solo footwork and weight shifts.
-NARRATION: Level: Beginner. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Charleston.
+NARRATION: Level: beginner. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -120,7 +120,6 @@ NEEDS: tempo
 NARRATION: Step 1: Touch left foot behind without shifting weight on counts 1-2
 NARRATION: Step 2: Return feet to standing position and shift weight on counts 3-4
 NARRATION: Footwork from the sources: Feet turned inward and outward in alternating X and O leg positions, stepping and touching on counts.
-NARRATION: Drill: In-place walking weight shifts
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 8
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -129,7 +128,6 @@ COUNTS: 5-6-7-8 · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Touch right foot in front without shifting weight on counts 5-6
 NARRATION: Step 4: Return feet to standing position and shift weight on counts 7-8
-NARRATION: Drill: Arm swing coordination opposite to legs
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 5-6-7-8 · repetitions: 3
@@ -138,7 +136,6 @@ COUNTS: 5-6-7-8 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Basic toe-touch and step-weight drill
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -147,9 +144,7 @@ MUSIC: lesson_slow then lesson_full
 NARRATION: Stiff torso, locked knees, rigid non-swinging arms.
 NARRATION: Teachers of this dance warn against: leaning upper body backward instead of keeping continuous body position to the front
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Seated foot twists and arm swings · For children: Call-and-response freeze dance matching the Charleston rhythm
 MUSIC: silence
-OPTIONS: Seated or supported option: Seated foot twists and arm swings · For children: Call-and-response freeze dance matching the Charleston rhythm (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 5-6-7-8.
@@ -159,18 +154,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master basic solo footwork and weight shifts.
+NARRATION: You can now: the first steps of Charleston.
 NARRATION: During the Roaring Twenties, the Charleston functioned as a symbol of youth rebellion, carefree diversion following World War I, and a rejection of Victorian social norms.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Partnered Charleston connections · 13 min
+## Chapter 2 · Building the dance — the building the dance of Charleston · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Partnered Charleston connections.
-NARRATION: Level: Intermediate. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Charleston.
+NARRATION: Level: intermediate. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -193,7 +188,6 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Touch left foot behind without shifting weight on counts 1-2
 NARRATION: Step 2: Return feet to standing position and shift weight on counts 3-4
-NARRATION: Drill: Closed position mirror stepping
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 8
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -204,7 +198,6 @@ NARRATION: Step 3: Touch right foot in front without shifting weight on counts 5
 NARRATION: Step 4: Return feet to standing position and shift weight on counts 7-8
 NARRATION: X-O Legs: Alternating turning knees and feet inward and outward.
 NARRATION: Side-by-Side Charleston: Partners open out from closed position, touching at the hips while swinging arms and legs in unison.
-NARRATION: Drill: Side-by-side transition drill
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -214,7 +207,6 @@ COUNTS: 5-6-7-8 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Tandem hold arm-swing unison
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -223,9 +215,7 @@ MUSIC: lesson_slow then lesson_full
 NARRATION: Stiff torso, locked knees, rigid non-swinging arms.
 NARRATION: Teachers of this dance warn against: leaning upper body backward instead of keeping continuous body position to the front
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Seated foot twists and arm swings · For children: Call-and-response freeze dance matching the Charleston rhythm
 MUSIC: silence
-OPTIONS: Seated or supported option: Seated foot twists and arm swings · For children: Call-and-response freeze dance matching the Charleston rhythm (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 5-6-7-8.
@@ -235,18 +225,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Partnered Charleston connections.
+NARRATION: You can now: the building the dance of Charleston.
 NARRATION: Key figures include composer James P. Johnson, ragtime pioneer Willie 'The Lion' Smith, performer Josephine Baker, stage and film actress Bessie Love, dance champion Ann Pennington, and later swing innovators like Frankie Manning who integrated Charleston into Lindy Hop at the Savoy Ballroom.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — High-tempo solo improvisation · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Charleston · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: High-tempo solo improvisation.
-NARRATION: Level: Advanced. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Charleston.
+NARRATION: Level: advanced. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -269,7 +259,6 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Touch right foot in front without shifting weight on counts 5-6
 NARRATION: Step 2: Return feet to standing position and shift weight on counts 7-8
-NARRATION: Drill: Jam circle entry and traveling steps
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 8
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -278,7 +267,6 @@ COUNTS: 5-6-7-8 · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: X-O Legs: Alternating turning knees and feet inward and outward.
 NARRATION: Side-by-Side Charleston: Partners open out from closed position, touching at the hips while swinging arms and legs in unison.
-NARRATION: Drill: Speed endurance drill at 250 BPM
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -288,7 +276,6 @@ COUNTS: 5-6-7-8 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: X-O leg isolation variations
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -297,9 +284,7 @@ MUSIC: lesson_slow then lesson_full
 NARRATION: Stiff torso, locked knees, rigid non-swinging arms.
 NARRATION: Teachers of this dance warn against: leaning upper body backward instead of keeping continuous body position to the front
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Seated foot twists and arm swings · For children: Call-and-response freeze dance matching the Charleston rhythm
 MUSIC: silence
-OPTIONS: Seated or supported option: Seated foot twists and arm swings · For children: Call-and-response freeze dance matching the Charleston rhythm (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 5-6-7-8.
@@ -309,7 +294,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: High-tempo solo improvisation.
+NARRATION: You can now: the dancing it fully of Charleston.
 NARRATION: The Charleston descends directly from African-American plantation and dock dances, including the Juba and cakewalk.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

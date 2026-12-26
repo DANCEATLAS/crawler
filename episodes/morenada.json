@@ -2,7 +2,7 @@
  "slug": "morenada",
  "name": "Morenada",
  "pack_version": "e2",
- "built_at": "2026-12-26T03:48:18Z",
+ "built_at": "2026-12-26T07:57:20Z",
  "researched_at": "2026-12-13T01:50:01Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -123,7 +123,7 @@
     "duration_s": 70,
     "narration": [
      "Listen for the Brass band (trumpets, trombones, tubas), Bass drum, Matraca (wooden ratchet).",
-     "The pulse is 2/4 at about 90 beats a minute.",
+     "The pulse is 2/4.",
      "A booming Andean brass band playing a slow 2/4 march rhythm under continuous, sharp clacking from hundreds of wooden matracas spun by dancers."
     ],
     "on_screen": [
@@ -133,7 +133,8 @@
     ],
     "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
     "needs": [
-     "music_and_instruments"
+     "music_and_instruments",
+     "tempo"
     ]
    },
    {
@@ -215,16 +216,16 @@
   {
    "chapter": 1,
    "title": "First steps",
-   "goal": "Master the basic processional march step",
-   "level": "Beginner",
+   "goal": "the first steps of Morenada",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 1 — First steps. Today: Master the basic processional march step.",
-      "Level: Beginner. Difficulty of the dance overall: intermediate."
+      "Chapter 1 — First steps. Today: the first steps of Morenada.",
+      "Level: beginner. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -256,9 +257,12 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 62 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
@@ -267,8 +271,7 @@
      "narration": [
       "Step 1: Processional heavy step forward",
       "Step 2: Synchronized turn of the wooden matraca ratchet",
-      "Footwork from the sources: Slow, heavy cadenced stepping, shuffling forward in marching cadence.",
-      "Drill: Counted duple step forward"
+      "Footwork from the sources: Slow, heavy cadenced stepping, shuffling forward in marching cadence."
      ],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
@@ -283,8 +286,7 @@
      "title": "Step B — the next layer",
      "duration_s": 150,
      "narration": [
-      "Step 3: Rhythmic swaying of barrel skirt costume",
-      "Drill: Side-to-side torso weight transfer"
+      "Step 3: Rhythmic swaying of barrel skirt costume"
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo"
@@ -316,14 +318,10 @@
       "Avoid rapid turnarounds or sudden stops that could cause loss of balance under heavy costume weight."
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Perform arm movements and handheld matraca spinning while seated in a rhythmic 2/4 tempo. · For children: Follow-the-leader processional march where children spin lightweight toy ratchets in beat."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Perform arm movements and handheld matraca spinning while seated in a rhythmic 2/4 tempo.",
-      "For children: Follow-the-leader processional march where children spin lightweight toy ratchets in beat."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -336,7 +334,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 90 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -345,7 +343,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Master the basic processional march step.",
+      "You can now: the first steps of Morenada.",
       "Next: Chapter 2."
      ],
      "on_screen": [
@@ -359,16 +357,16 @@
   {
    "chapter": 2,
    "title": "Building the dance",
-   "goal": "Integrate hand matraca rotation with footwork",
-   "level": "Intermediate",
+   "goal": "the building the dance of Morenada",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 2 — Building the dance. Today: Integrate hand matraca rotation with footwork.",
-      "Level: Intermediate. Difficulty of the dance overall: intermediate."
+      "Chapter 2 — Building the dance. Today: the building the dance of Morenada.",
+      "Level: intermediate. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -400,9 +398,12 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 62 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
@@ -410,8 +411,7 @@
      "duration_s": 150,
      "narration": [
       "Step 1: Processional heavy step forward",
-      "Step 2: Synchronized turn of the wooden matraca ratchet",
-      "Drill: Matraca spin on beat 1"
+      "Step 2: Synchronized turn of the wooden matraca ratchet"
      ],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
@@ -427,8 +427,7 @@
      "duration_s": 150,
      "narration": [
       "Step 3: Rhythmic swaying of barrel skirt costume",
-      "Matraca spin: Rhythmic mechanical rotation of a wooden hand-held ratchet synchronized with the brass bass drum beat.",
-      "Drill: Synchronized march and ratchet turn in line"
+      "Matraca spin: Rhythmic mechanical rotation of a wooden hand-held ratchet synchronized with the brass bass drum beat."
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo",
@@ -461,14 +460,10 @@
       "Avoid rapid turnarounds or sudden stops that could cause loss of balance under heavy costume weight."
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Perform arm movements and handheld matraca spinning while seated in a rhythmic 2/4 tempo. · For children: Follow-the-leader processional march where children spin lightweight toy ratchets in beat."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Perform arm movements and handheld matraca spinning while seated in a rhythmic 2/4 tempo.",
-      "For children: Follow-the-leader processional march where children spin lightweight toy ratchets in beat."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -481,7 +476,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 90 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -490,7 +485,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Integrate hand matraca rotation with footwork.",
+      "You can now: the building the dance of Morenada.",
       "Next: Chapter 3."
      ],
      "on_screen": [
@@ -545,9 +540,12 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 62 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
@@ -603,14 +601,10 @@
       "Avoid rapid turnarounds or sudden stops that could cause loss of balance under heavy costume weight."
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Perform arm movements and handheld matraca spinning while seated in a rhythmic 2/4 tempo. · For children: Follow-the-leader processional march where children spin lightweight toy ratchets in beat."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Perform arm movements and handheld matraca spinning while seated in a rhythmic 2/4 tempo.",
-      "For children: Follow-the-leader processional march where children spin lightweight toy ratchets in beat."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -623,7 +617,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 90 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -648,7 +642,7 @@
   "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
   "rights_status": "not_assessed",
   "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
-  "tempo_bpm": 90,
+  "tempo_bpm": null,
   "meter": "2/4",
   "rhythm_pattern": "Heavy processional march beat accentuated by bass drum and matraca hand ratchets",
   "instruments": [
@@ -666,7 +660,7 @@
   ],
   "sound_description": "A booming Andean brass band playing a slow 2/4 march rhythm under continuous, sharp clacking from hundreds of wooden matracas spun by dancers.",
   "listen_before_composing": [],
-  "prompt": "Original instrumental composition in the musical world of Morenada (Bolivia). Meter 2/4. Tempo about 90 bpm. Rhythm pattern: Heavy processional march beat accentuated by bass drum and matraca hand ratchets. Instruments: Brass band (trumpets, trombones, tubas), Bass drum, Matraca (wooden ratchet). Vocal style: Group festive chanting or brass fanfares with devotional lyrics. Form: Strophic repeating processional march sections. Mood: Devotional, Solemn, Majestic, Heavy. It should sound like this: A booming Andean brass band playing a slow 2/4 march rhythm under continuous, sharp clacking from hundreds of wooden matracas spun by dancers. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "prompt": "Original instrumental composition in the musical world of Morenada (Bolivia). Meter 2/4. Rhythm pattern: Heavy processional march beat accentuated by bass drum and matraca hand ratchets. Instruments: Brass band (trumpets, trombones, tubas), Bass drum, Matraca (wooden ratchet). Vocal style: Group festive chanting or brass fanfares with devotional lyrics. Form: Strophic repeating processional march sections. Mood: Devotional, Solemn, Majestic, Heavy. It should sound like this: A booming Andean brass band playing a slow 2/4 march rhythm under continuous, sharp clacking from hundreds of wooden matracas spun by dancers. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
   "tracks": [
    {
     "id": "theme",
@@ -682,13 +676,13 @@
     "id": "lesson_slow",
     "use": "chapters: step practice",
     "length_s": 240,
-    "tempo_bpm": 62
+    "tempo_bpm": null
    },
    {
     "id": "lesson_full",
     "use": "chapters: dance it to the music",
     "length_s": 240,
-    "tempo_bpm": 90
+    "tempo_bpm": null
    }
   ],
   "rules": [
@@ -870,6 +864,7 @@
   ]
  },
  "gaps": [
+  "tempo (bpm)",
   "a verified recording to listen to",
   "the origins & history section",
   "the occasions & meaning section",
@@ -891,6 +886,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "9e7d8a1e4640c38024543c64b4b12940006644be101e7c5e2cd1e9b00c6dfc23",
+ "input_fingerprint": "e90d9f8de79fef1f7c68fd861582e1fd7893a06e01ac76c3e0b384bf71e4c368",
  "hero_checked": "pass"
 }

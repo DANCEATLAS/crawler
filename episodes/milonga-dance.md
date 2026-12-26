@@ -90,11 +90,11 @@ NARRATION: Sources: 3 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Execute basic rhythmic walking steps on every beat (milonga lisa). · 13 min
+## Chapter 1 · First steps — the first steps of Milonga (dance) · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Execute basic rhythmic walking steps on every beat (milonga lisa)..
-NARRATION: Level: Beginner. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Milonga (dance).
+NARRATION: Level: beginner. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -116,14 +116,12 @@ NEEDS: tempo
 NARRATION: Step 1: Rhythmic walking step on every beat (milonga lisa)
 NARRATION: Step 2: Traspiés or contrapasos (weight changes from one foot to the other in double time or three steps in two beats)
 NARRATION: Footwork from the sources: Rhythmic walking without complicated figures, stepping on every beat (milonga lisa) or executing double-time weight changes (milonga con traspié)
-NARRATION: Drill: Walk to a steady 2/4 or syncopated beat
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 2
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-and-2 / quick-quick-slow · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Drill: Practice relaxed upper body posture with partner connection
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-and-2 / quick-quick-slow · repetitions: 3
@@ -133,7 +131,6 @@ NEEDS: teaching steps
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Maintain continuous movement without pauses
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -144,9 +141,7 @@ NARRATION: Teachers of this dance warn against: walking on the follower's right 
 NARRATION: Teachers of this dance warn against: rotating hips too much instead of crossing
 NARRATION: Teachers of this dance warn against: leaders drifting into the center of the floor during ochos
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Seated rhythmic tapping and upper body weight shifts following the syncopated 8-count beat. · For children: A rhythmic stepping game mimicking tiny animal walks and pauses to match the syncopated beat.
 MUSIC: silence
-OPTIONS: Seated or supported option: Seated rhythmic tapping and upper body weight shifts following the syncopated 8-count beat. · For children: A rhythmic stepping game mimicking tiny animal walks and pauses to match the syncopated beat. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-and-2 / quick-quick-slow.
@@ -156,18 +151,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Execute basic rhythmic walking steps on every beat (milonga lisa)..
+NARRATION: You can now: the first steps of Milonga (dance).
 NARRATION: Originally associated with lower-class Buenos Aires society, cart-driver wakes, and marginalized groups like compadres and compadritos.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Master milonga con traspié with double-time weight changes. · 13 min
+## Chapter 2 · Building the dance — the building the dance of Milonga (dance) · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Master milonga con traspié with double-time weight changes..
-NARRATION: Level: Intermediate. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Milonga (dance).
+NARRATION: Level: intermediate. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -188,7 +183,6 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Rhythmic walking step on every beat (milonga lisa)
 NARRATION: Step 2: Traspiés or contrapasos (weight changes from one foot to the other in double time or three steps in two beats)
-NARRATION: Drill: Practice weight changes from one foot to the other in double time
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 2
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -197,7 +191,6 @@ COUNTS: 1-and-2 / quick-quick-slow · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Quebradas: Improvised, jerky, semi-athletic contortions
 NARRATION: Cortes: A suggestive pause or sudden break in the figures of the dance
-NARRATION: Drill: Execute three steps in two beats
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -207,7 +200,6 @@ COUNTS: 1-and-2 / quick-quick-slow · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Incorporate tiny exaggerated steps and playful directional shifts
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -218,9 +210,7 @@ NARRATION: Teachers of this dance warn against: walking on the follower's right 
 NARRATION: Teachers of this dance warn against: rotating hips too much instead of crossing
 NARRATION: Teachers of this dance warn against: leaders drifting into the center of the floor during ochos
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Seated rhythmic tapping and upper body weight shifts following the syncopated 8-count beat. · For children: A rhythmic stepping game mimicking tiny animal walks and pauses to match the syncopated beat.
 MUSIC: silence
-OPTIONS: Seated or supported option: Seated rhythmic tapping and upper body weight shifts following the syncopated 8-count beat. · For children: A rhythmic stepping game mimicking tiny animal walks and pauses to match the syncopated beat. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-and-2 / quick-quick-slow.
@@ -230,7 +220,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master milonga con traspié with double-time weight changes..
+NARRATION: You can now: the building the dance of Milonga (dance).
 NARRATION: Robert Farris Thompson, Queen Nzinga, Ventura Lynch, José Gobello, Czar Nicholas II, Kaiser Wilhelm II.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
@@ -289,9 +279,7 @@ NARRATION: Teachers of this dance warn against: walking on the follower's right 
 NARRATION: Teachers of this dance warn against: rotating hips too much instead of crossing
 NARRATION: Teachers of this dance warn against: leaders drifting into the center of the floor during ochos
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Seated rhythmic tapping and upper body weight shifts following the syncopated 8-count beat. · For children: A rhythmic stepping game mimicking tiny animal walks and pauses to match the syncopated beat.
 MUSIC: silence
-OPTIONS: Seated or supported option: Seated rhythmic tapping and upper body weight shifts following the syncopated 8-count beat. · For children: A rhythmic stepping game mimicking tiny animal walks and pauses to match the syncopated beat. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-and-2 / quick-quick-slow.

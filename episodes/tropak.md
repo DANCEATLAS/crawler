@@ -2,7 +2,7 @@
 
 *Status: draft · built 2026-12-26 · judge 10.0 · 8/8 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): a verified recording to listen to; licensed images (3 needed); licensed reference footage
+**Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; licensed images (3 needed); licensed reference footage
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)
@@ -46,12 +46,13 @@ MUSIC: diegetic (the video's own sound), underscore under narration
 NARRATION: Music for the tropak is set in a brisk 2/4 allegro major key, built largely upon alternating tonic and dominant chords.
 NARRATION: Unlike the related hopak, the tropak is characterized by a gradual, continuous acceleration of tempo over the course of the dance.
 NARRATION: Listen for the Accordion, Violin, Bandura, Kobza.
-NARRATION: The pulse is 2/4 at about 140 beats a minute.
+NARRATION: The pulse is 2/4.
 NARRATION: A driving 2/4 allegro built on simple alternating dominant and tonic chords, driven by accordion bellows or folk strings, steadily building speed into a feverish pace.
 ON SCREEN: Instrument names on screen as each is mentioned
 ON SCREEN: Listen later: Tropak (1928 Orchestra & Soprano Arrangement) — Louis Katzman
 ON SCREEN: Waveform or rhythm-pattern graphic: Brisk duple meter with syncopated stamps and progressive acceleration
 MUSIC: the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original
+NEEDS: tempo
 
 ### 6. The costume and the setting (60 s) · `costume`
 NARRATION: danced at social Cossack gatherings and festive village occasions, the tropak requires an open floor or central circle space.
@@ -93,11 +94,11 @@ NARRATION: Sources: 6 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the entrance stance and syncopated walking stamp · 13 min
+## Chapter 1 · First steps — the first steps of tropak · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the entrance stance and syncopated walking stamp.
-NARRATION: Level: Beginner. Difficulty of the dance overall: advanced.
+NARRATION: Chapter 1 — First steps. Today: the first steps of tropak.
+NARRATION: Level: beginner. Difficulty of the dance overall: advanced.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -113,14 +114,14 @@ NARRATION: Count: 1-2, 1-2 (two beats a bar; practice pulse only). The meter is 
 NARRATION: Rhythm pattern: Brisk duple meter with syncopated stamps and progressive acceleration.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 98 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Concentration stance with hands on hips or crossed on chest
 NARRATION: Step 2: Sole strike to the ground with broad arm gesture (right arm higher than left)
 NARRATION: Footwork from the sources: Simple walking step with syncopated stamps, rapid squat steps, and outward directional kicks.
-NARRATION: Drill: Practice static entry posture with chest broad and arms crossed
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -129,7 +130,6 @@ COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Syncopated walking step with foot stamp
 NARRATION: Step 4: Knee drops and low squatting leg kicks
-NARRATION: Drill: Execute 2/4 walking cadence with heel-sole syncopated stamps
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
@@ -145,30 +145,28 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid rushing the initial static stance; ensure proper knee alignment during rapid low-squat leg thrusts.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform syncopated foot taps and heel strikes from a chair while executing broad arm sweeps and shoulder shifts. · For children: A freeze-and-duel circle game where children freeze in strong postures when the music stops and execute squat kicks when it accelerates.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform syncopated foot taps and heel strikes from a chair while executing broad arm sweeps and shoulder shifts. · For children: A freeze-and-duel circle game where children freeze in strong postures when the music stops and execute squat kicks when it accelerates. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 140 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the entrance stance and syncopated walking stamp.
+NARRATION: You can now: the first steps of tropak.
 NARRATION: Originating as a Cossack social tradition, the tropak embodies festive celebration, athletic display, and informal movement duels.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Build lower-body strength for low squat transitions · 13 min
+## Chapter 2 · Building the dance — the building the dance of tropak · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Build lower-body strength for low squat transitions.
-NARRATION: Level: Intermediate. Difficulty of the dance overall: advanced.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of tropak.
+NARRATION: Level: intermediate. Difficulty of the dance overall: advanced.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -184,12 +182,12 @@ NARRATION: Count: 1-2, 1-2 (two beats a bar; practice pulse only). The meter is 
 NARRATION: Rhythm pattern: Brisk duple meter with syncopated stamps and progressive acceleration.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 98 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Split leaps and high-velocity spinning
-NARRATION: Drill: Perform controlled squat holds with alternating arm sweeps
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -198,7 +196,6 @@ COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Syncopated Stamp Walk: Simple forward walking step featuring an accented syncopated foot stamp.
 NARRATION: Hockschritte: Squat steps performed low to the ground with alternating leg extensions.
-NARRATION: Drill: Practice basic Hockschritte squat-stepping in place
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -215,30 +212,28 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid rushing the initial static stance; ensure proper knee alignment during rapid low-squat leg thrusts.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform syncopated foot taps and heel strikes from a chair while executing broad arm sweeps and shoulder shifts. · For children: A freeze-and-duel circle game where children freeze in strong postures when the music stops and execute squat kicks when it accelerates.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform syncopated foot taps and heel strikes from a chair while executing broad arm sweeps and shoulder shifts. · For children: A freeze-and-duel circle game where children freeze in strong postures when the music stops and execute squat kicks when it accelerates. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).
 NARRATION: Full tempo, the whole sequence, twice. Formation: Circle layout; dancers occupy center space stationary or moving in dueling pathways.
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 140 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Build lower-body strength for low squat transitions.
+NARRATION: You can now: the building the dance of tropak.
 NARRATION: Classical composers heavily adapted the tropak into orchestral repertoire.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Combine accelerating footwork with dynamic leaps and kicks · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of tropak · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Combine accelerating footwork with dynamic leaps and kicks.
-NARRATION: Level: Advanced. Difficulty of the dance overall: advanced.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of tropak.
+NARRATION: Level: advanced. Difficulty of the dance overall: advanced.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -254,13 +249,13 @@ NARRATION: Count: 1-2, 1-2 (two beats a bar; practice pulse only). The meter is 
 NARRATION: Rhythm pattern: Brisk duple meter with syncopated stamps and progressive acceleration.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 98 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Knee drops and low squatting leg kicks
 NARRATION: Step 2: Split leaps and high-velocity spinning
-NARRATION: Drill: Drill low squat leg thrusts while accelerating tempo
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -268,7 +263,6 @@ COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Spagatsprünge: Dynamic split leaps executed from squatting or running momentum.
-NARRATION: Drill: Execute split leaps landing smoothly into ground control
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -285,19 +279,17 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid rushing the initial static stance; ensure proper knee alignment during rapid low-squat leg thrusts.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform syncopated foot taps and heel strikes from a chair while executing broad arm sweeps and shoulder shifts. · For children: A freeze-and-duel circle game where children freeze in strong postures when the music stops and execute squat kicks when it accelerates.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform syncopated foot taps and heel strikes from a chair while executing broad arm sweeps and shoulder shifts. · For children: A freeze-and-duel circle game where children freeze in strong postures when the music stops and execute squat kicks when it accelerates. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).
 NARRATION: Full tempo, the whole sequence, twice. Formation: Circle layout; dancers occupy center space stationary or moving in dueling pathways.
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 140 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Combine accelerating footwork with dynamic leaps and kicks.
+NARRATION: You can now: the dancing it fully of tropak.
 NARRATION: Subclass of Russian plyaska and Ukrainian folk dance, closely related to the Hopak and Kozachok, originating in Cossack military-farmer communities.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts
@@ -306,9 +298,9 @@ MUSIC: theme (10 s)
 
 ## Music brief (original, copyright-free)
 
-Original instrumental composition in the musical world of tropak (Ukraine, Russia). Meter 2/4. Tempo about 140 bpm. Rhythm pattern: Brisk duple meter with syncopated stamps and progressive acceleration. Instruments: Accordion, Violin, Bandura, Kobza. Vocal style: Ukrainian folk lyrics (solo female or paired mentions). Form: Allegro in major key featuring alternating tonic and dominant chords. Mood: Brisk, Enthusiastic, Accelerating, Festive, Fiery. It should sound like this: A driving 2/4 allegro built on simple alternating dominant and tonic chords, driven by accordion bellows or folk strings, steadily building speed into a feverish pace. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
+Original instrumental composition in the musical world of tropak (Ukraine, Russia). Meter 2/4. Rhythm pattern: Brisk duple meter with syncopated stamps and progressive acceleration. Instruments: Accordion, Violin, Bandura, Kobza. Vocal style: Ukrainian folk lyrics (solo female or paired mentions). Form: Allegro in major key featuring alternating tonic and dominant chords. Mood: Brisk, Enthusiastic, Accelerating, Festive, Fiery. It should sound like this: A driving 2/4 allegro built on simple alternating dominant and tonic chords, driven by accordion bellows or folk strings, steadily building speed into a feverish pace. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
 
-Tracks: theme (cold open and closing, 30 s); underscore (narration bed, low dynamics, 180 s); lesson_slow (chapters: step practice, 240 s, 98 bpm); lesson_full (chapters: dance it to the music, 240 s, 140 bpm)
+Tracks: theme (cold open and closing, 30 s); underscore (narration bed, low dynamics, 180 s); lesson_slow (chapters: step practice, 240 s); lesson_full (chapters: dance it to the music, 240 s)
 
 Listen before composing (never copy): Tropak (1928 Orchestra & Soprano Arrangement) — Louis Katzman
 

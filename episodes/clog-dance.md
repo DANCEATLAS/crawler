@@ -88,11 +88,11 @@ NARRATION: Sources: 5 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master precise floor strikes · 13 min
+## Chapter 1 · First steps — the first steps of clog dance · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master precise floor strikes.
-NARRATION: Level: Beginner. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 1 — First steps. Today: the first steps of clog dance.
+NARRATION: Level: beginner. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -116,7 +116,6 @@ NEEDS: tempo
 NARRATION: Step 1: Rigid foot strike on hard floor
 NARRATION: Step 2: Rhythmic step accentuation
 NARRATION: Footwork from the sources: Definite percussive steps striking hard ground with wooden soles
-NARRATION: Drill: Single foot heel-toe taps on hard surface
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -124,7 +123,6 @@ COUNTS: go-two-three / step-brush-toe · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Large torso balance adjustment
-NARRATION: Drill: Maintaining steady 120 BPM rhythm
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: go-two-three / step-brush-toe · repetitions: 3
@@ -140,9 +138,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Disregarding pantomime and dramatic spirit, reducing movement to mere mechanical exercise
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform rhythmic heel and toe strikes while seated in a sturdy chair to preserve percussive rhythm without balance stress. · For children: Rhythm copycat game: replicate short percussive foot patterns tapped out by the leader.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform rhythmic heel and toe strikes while seated in a sturdy chair to preserve percussive rhythm without balance stress. · For children: Rhythm copycat game: replicate short percussive foot patterns tapped out by the leader. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: go-two-three / step-brush-toe.
@@ -152,7 +148,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master precise floor strikes.
+NARRATION: You can now: the first steps of clog dance.
 NARRATION: Practised historically in community settings, educational physical culture, and stage entertainments, combining athletic training with joyful rhythmic expression.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
@@ -210,9 +206,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Disregarding pantomime and dramatic spirit, reducing movement to mere mechanical exercise
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform rhythmic heel and toe strikes while seated in a sturdy chair to preserve percussive rhythm without balance stress. · For children: Rhythm copycat game: replicate short percussive foot patterns tapped out by the leader.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform rhythmic heel and toe strikes while seated in a sturdy chair to preserve percussive rhythm without balance stress. · For children: Rhythm copycat game: replicate short percussive foot patterns tapped out by the leader. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: go-two-three / step-brush-toe.
@@ -279,9 +273,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Disregarding pantomime and dramatic spirit, reducing movement to mere mechanical exercise
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform rhythmic heel and toe strikes while seated in a sturdy chair to preserve percussive rhythm without balance stress. · For children: Rhythm copycat game: replicate short percussive foot patterns tapped out by the leader.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform rhythmic heel and toe strikes while seated in a sturdy chair to preserve percussive rhythm without balance stress. · For children: Rhythm copycat game: replicate short percussive foot patterns tapped out by the leader. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: go-two-three / step-brush-toe.

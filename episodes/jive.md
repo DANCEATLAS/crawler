@@ -92,11 +92,11 @@ NARRATION: Sources: 7 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the basic 6-count rhythm · 13 min
+## Chapter 1 · First steps — the first steps of Jive · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the basic 6-count rhythm.
-NARRATION: Level: Beginner. Difficulty of the dance overall: advanced.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Jive.
+NARRATION: Level: beginner. Difficulty of the dance overall: advanced.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -119,7 +119,6 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NARRATION: Step 1: Rock step (back-replace)
 NARRATION: Step 2: Chassé to the left
 NARRATION: Footwork from the sources: Steps are placed on the ball and inside edge of the feet; constant weight shifting.
-NARRATION: Drill: Rock step in place
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -128,7 +127,6 @@ COUNTS: 1-2-3-a-4-5-6 · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Chassé to the right
 NARRATION: Step 4: Kicks and flicks
-NARRATION: Drill: Side-to-side chassé without partner
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-2-3-a-4-5-6 · repetitions: 3
@@ -137,7 +135,6 @@ COUNTS: 1-2-3-a-4-5-6 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Combining rock step and chassé
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -147,9 +144,7 @@ NARRATION: Avoid flat-footed steps or landing on heels, which can cause injury a
 NARRATION: Teachers of this dance warn against: slouching and lacking posture
 NARRATION: Teachers of this dance warn against: not timing the quarter beat correctly
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the rock step and chassé movements with the feet while seated, focusing on the 2 and 4 rhythm with hand claps. · For children: A 'freeze dance' version where kids must perform 'jive kicks' until the music stops.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the rock step and chassé movements with the feet while seated, focusing on the 2 and 4 rhythm with hand claps. · For children: A 'freeze dance' version where kids must perform 'jive kicks' until the music stops. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-a-4-5-6.
@@ -159,18 +154,18 @@ ON SCREEN: Track: lesson_full at 176 bpm
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the basic 6-count rhythm.
+NARRATION: You can now: the first steps of Jive.
 NARRATION: Originally a social dance for the youth, Jive now serves as the 'stamina test' in international Latin dance competitions, always performed last to showcase the dancers' endurance.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Introduce partner turns and hip action · 13 min
+## Chapter 2 · Building the dance — the building the dance of Jive · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Introduce partner turns and hip action.
-NARRATION: Level: Intermediate. Difficulty of the dance overall: advanced.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Jive.
+NARRATION: Level: intermediate. Difficulty of the dance overall: advanced.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -191,7 +186,6 @@ MUSIC: lesson_slow (clicks only until the step lands)
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Underarm turns
-NARRATION: Drill: Underarm turn lead/follow
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -200,7 +194,6 @@ COUNTS: 1-2-3-a-4-5-6 · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Chassé: A triple step performed with syncopated timing.
 NARRATION: Rock Step: A weight transfer to the back foot and back to the front foot.
-NARRATION: Drill: Merengue hip action isolation
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -210,7 +203,6 @@ COUNTS: 1-2-3-a-4-5-6 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Change of places
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -220,9 +212,7 @@ NARRATION: Avoid flat-footed steps or landing on heels, which can cause injury a
 NARRATION: Teachers of this dance warn against: slouching and lacking posture
 NARRATION: Teachers of this dance warn against: not timing the quarter beat correctly
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the rock step and chassé movements with the feet while seated, focusing on the 2 and 4 rhythm with hand claps. · For children: A 'freeze dance' version where kids must perform 'jive kicks' until the music stops.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the rock step and chassé movements with the feet while seated, focusing on the 2 and 4 rhythm with hand claps. · For children: A 'freeze dance' version where kids must perform 'jive kicks' until the music stops. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-a-4-5-6.
@@ -232,18 +222,18 @@ ON SCREEN: Track: lesson_full at 176 bpm
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Introduce partner turns and hip action.
+NARRATION: You can now: the building the dance of Jive.
 NARRATION: Cab Calloway popularized the term and the associated culture; Glenn Miller recorded 'Doin' the Jive' in 1937.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — High-speed kicks and stamina · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Jive · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: High-speed kicks and stamina.
-NARRATION: Level: Advanced. Difficulty of the dance overall: advanced.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Jive.
+NARRATION: Level: advanced. Difficulty of the dance overall: advanced.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -265,7 +255,6 @@ MUSIC: lesson_slow (clicks only until the step lands)
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Kicks and flicks
 NARRATION: Step 2: Underarm turns
-NARRATION: Drill: Flick-ball-change sequences
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -274,7 +263,6 @@ COUNTS: 1-2-3-a-4-5-6 · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Chassé: A triple step performed with syncopated timing.
 NARRATION: Rock Step: A weight transfer to the back foot and back to the front foot.
-NARRATION: Drill: 176 BPM endurance rounds
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -284,7 +272,6 @@ COUNTS: 1-2-3-a-4-5-6 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Competitive Jive kicks
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -294,9 +281,7 @@ NARRATION: Avoid flat-footed steps or landing on heels, which can cause injury a
 NARRATION: Teachers of this dance warn against: slouching and lacking posture
 NARRATION: Teachers of this dance warn against: not timing the quarter beat correctly
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the rock step and chassé movements with the feet while seated, focusing on the 2 and 4 rhythm with hand claps. · For children: A 'freeze dance' version where kids must perform 'jive kicks' until the music stops.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the rock step and chassé movements with the feet while seated, focusing on the 2 and 4 rhythm with hand claps. · For children: A 'freeze dance' version where kids must perform 'jive kicks' until the music stops. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-a-4-5-6.
@@ -306,7 +291,7 @@ ON SCREEN: Track: lesson_full at 176 bpm
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: High-speed kicks and stamina.
+NARRATION: You can now: the dancing it fully of Jive.
 NARRATION: Jive is a descendant of Lindy Hop and jitterbug.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

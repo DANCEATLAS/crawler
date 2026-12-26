@@ -90,11 +90,11 @@ NARRATION: Sources: 5 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Join the ring and master the basic footwork pulse · 13 min
+## Chapter 1 · First steps — the first steps of Ciranda · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Join the ring and master the basic footwork pulse.
-NARRATION: Level: Beginner. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Ciranda.
+NARRATION: Level: beginner. Difficulty of the dance overall: beginner.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -116,7 +116,6 @@ NEEDS: tempo
 NARRATION: Step 1: Hold hands in a circle facing the center
 NARRATION: Step 2: Step clockwise around the ring
 NARRATION: Footwork from the sources: pisan forte com o pé esquerdo à frente, dois passos para trás e dois passos para a frente
-NARRATION: Drill: Hand-holding circle formation
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -125,7 +124,6 @@ COUNTS: 1-2-3-4 · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Stamp firmly with the left foot forward on the zabumba downbeat
 NARRATION: Step 4: Take two steps backward
-NARRATION: Drill: Clockwise walking step
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4 · repetitions: 3
@@ -134,7 +132,6 @@ COUNTS: 1-2-3-4 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Left-foot forward stamp on the heavy beat
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -143,9 +140,7 @@ MUSIC: lesson_slow then lesson_full
 NARRATION: Teachers of this dance warn against: confusing the front and back stepping sequence
 NARRATION: Teachers of this dance warn against: ficar fazendo o passo da ciranda sem sair do lugar
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Sit in a circle holding hands or a light cloth tether, tapping the left foot forward on the beat.
 MUSIC: silence
-OPTIONS: Seated or supported option: Sit in a circle holding hands or a light cloth tether, tapping the left foot forward on the beat. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4.
@@ -155,7 +150,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Join the ring and master the basic footwork pulse.
+NARRATION: You can now: the first steps of Ciranda.
 NARRATION: Ciranda functions as an egalitarian community ritual and celebratory gathering free of social, racial, or economic prejudice.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
@@ -210,9 +205,7 @@ MUSIC: lesson_slow then lesson_full
 NARRATION: Teachers of this dance warn against: confusing the front and back stepping sequence
 NARRATION: Teachers of this dance warn against: ficar fazendo o passo da ciranda sem sair do lugar
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Sit in a circle holding hands or a light cloth tether, tapping the left foot forward on the beat.
 MUSIC: silence
-OPTIONS: Seated or supported option: Sit in a circle holding hands or a light cloth tether, tapping the left foot forward on the beat. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4.
@@ -278,9 +271,7 @@ MUSIC: lesson_slow then lesson_full
 NARRATION: Teachers of this dance warn against: confusing the front and back stepping sequence
 NARRATION: Teachers of this dance warn against: ficar fazendo o passo da ciranda sem sair do lugar
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Sit in a circle holding hands or a light cloth tether, tapping the left foot forward on the beat.
 MUSIC: silence
-OPTIONS: Seated or supported option: Sit in a circle holding hands or a light cloth tether, tapping the left foot forward on the beat. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4.

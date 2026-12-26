@@ -1,33 +1,7 @@
 {
   "candidate_material": {
-    "adaptations": {
-      "derived": true,
-      "withheld": "sacred or restricted dance: no teaching adaptations"
-    },
-    "interaction_profile": {
-      "feedback_rules": [],
-      "learning_units": [],
-      "prerequisites": [],
-      "social_formats": []
-    },
-    "movement_profile": {
-      "arms_and_hands": "clapping hands in unison",
-      "difficulty": "beginner",
-      "footwork": "simple movements in counter-clockwise circles, building to a frenzied whirling",
-      "formation_and_space": "concentric circles moving counter-clockwise around a central garbo pot or goddess image",
-      "hips_and_torso": "not described in sources",
-      "levels_and_jumps": "not described in sources",
-      "partnering": "group circle formation, open to all ages and genders",
-      "posture": "not described in sources",
-      "signature_moves": [
-        {
-          "description": "Walking in a ring around the central lamp while clapping in unison.",
-          "name": "Counter-clockwise circle walk"
-        }
-      ],
-      "tempo_feel": "starts slow and builds to a fast, frenzied pace",
-      "what_to_avoid": "not described in sources"
-    },
+    "interaction_profile": {},
+    "movement_profile": {},
     "music_profile": {
       "instruments": [
         "dhol",
@@ -48,15 +22,10 @@
       "tempo_bpm": "",
       "vocal_style": "singing in unison, tuneful songs"
     },
-    "teaching": {
-      "basic_steps": [],
-      "formation": "Concentric circles moving around a central illuminated earthen pot (garbo) or goddess image",
-      "level_notes": "Begins with slow circular movements and simple clapping, building to a faster tempo",
-      "rhythm": "not described in sources"
-    }
+    "teaching": {}
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "a2a66cb222bad4537b01b766e66b50cd62fb3ca1595956cb03d83a5e198d6983",
+  "fingerprint": "65dad1a1f2cc9a043f2af1c74196ad10086c0c7c60ad4a680e081397b2811fb8",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -81,7 +50,10 @@
     "rights": [
       "Two musically reviewed choices with composition AND recording rights for intended uses"
     ],
-    "video": []
+    "video": [
+      "Timestamped movement and teaching evidence with observation limits",
+      "Compare independent teachers/variants; preserve unique methods"
+    ]
   },
   "id": "atlas:garba-india",
   "kind": "atlas",
@@ -120,16 +92,5 @@
     "https://archive.org/details/celebrationoflif0000pani"
   ],
   "state": "teaching_withheld",
-  "video_evidence": [
-    {
-      "file": "pedagogy/videos/NJWvOmWRnCo.json",
-      "status": "candidate_unreviewed",
-      "url": "https://www.youtube.com/watch?v=NJWvOmWRnCo"
-    },
-    {
-      "file": "pedagogy/videos/pbdv917Enns.json",
-      "status": "candidate_unreviewed",
-      "url": "https://www.youtube.com/watch?v=pbdv917Enns"
-    }
-  ]
+  "video_evidence": []
 }

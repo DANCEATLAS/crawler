@@ -93,11 +93,11 @@ NARRATION: Sources: 2 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the Omal monon 6-step walking pattern and 'W' hand grip frame. · 13 min
+## Chapter 1 · First steps — the first steps of Pontic Greek Folk Dance · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the Omal monon 6-step walking pattern and 'W' hand grip frame..
-NARRATION: Level: Beginner. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Pontic Greek Folk Dance.
+NARRATION: Level: beginner. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -121,7 +121,6 @@ NEEDS: tempo
 NARRATION: Step 1: Tik diplon 10-step sequence: Form line or circle holding hands in 'W' grip with elbows bent.
 NARRATION: Step 2: Step laterally to the right while maintaining upper body frame.
 NARRATION: Footwork from the sources: Precise lateral steps, rhythmic knee bends, short jumps, foot stamps, and quick direction shifts.
-NARRATION: Drill: Practice holding the 'W' grip frame in a stationary line without collapsing elbows.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -130,7 +129,6 @@ COUNTS: count the 5/8, 7/16, 9/8, 2/4, 7/8 bar out loud, then in pairs of bars �
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Perform rhythmic bends of the knee (tik so gonaton) on designated counts in 5/8 meter.
 NARRATION: Step 4: Execute synchronized shoulder tremors (tromachton) during steady traveling steps.
-NARRATION: Drill: Step right in 2/4 meter, keeping footwork smooth and unhurried.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: count the 5/8, 7/16, 9/8, 2/4, 7/8 bar out loud, then in pairs of bars · repetitions: 3
@@ -146,9 +144,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid loose upper body grips; maintain continuous tension in 'W' or 'T' arm holds to keep line synchronization.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform seated upper-body movements: maintain 'W' grip arm frame, execute rhythmic torso shimmying, and practice shoulder tromachton tremors to 2/4 Omal music. · For children: 'Follow the Serra Leader': Children form a chain using the shoulder 'T' grip, mimicking the leader's cues to walk, bend, or freeze like statues on abrupt musical pauses.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform seated upper-body movements: maintain 'W' grip arm frame, execute rhythmic torso shimmying, and practice shoulder tromachton tremors to 2/4 Omal music. · For children: 'Follow the Serra Leader': Children form a chain using the shoulder 'T' grip, mimicking the leader's cues to walk, bend, or freeze like statues on abrupt musical pauses. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: count the 5/8, 7/16, 9/8, 2/4, 7/8 bar out loud, then in pairs of bars.
@@ -158,18 +154,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the Omal monon 6-step walking pattern and 'W' hand grip frame..
+NARRATION: You can now: the first steps of Pontic Greek Folk Dance.
 NARRATION: Dance is integral to Pontian group identity, emotion, and collective memory, serving as a medium to commemorate the loss of their historical homeland in Pontos.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Execute the 10-step Tik diplon with knee bends in 5/8 time. · 13 min
+## Chapter 2 · Building the dance — the building the dance of Pontic Greek Folk Dance · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Execute the 10-step Tik diplon with knee bends in 5/8 time..
-NARRATION: Level: Intermediate. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Pontic Greek Folk Dance.
+NARRATION: Level: intermediate. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -192,7 +188,6 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Tik diplon 10-step sequence: Form line or circle holding hands in 'W' grip with elbows bent.
 NARRATION: Step 2: Step laterally to the right while maintaining upper body frame.
-NARRATION: Drill: Count 5/8 asymmetric meter while pulsing knees on key beats.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -203,7 +198,6 @@ NARRATION: Step 3: Perform rhythmic bends of the knee (tik so gonaton) on design
 NARRATION: Step 4: Execute synchronized shoulder tremors (tromachton) during steady traveling steps.
 NARRATION: Tromachton: Rapid, controlled trembling or shaking of the shoulders performed during continuous footwork.
 NARRATION: Tik so gonaton: Rhythmic, pronounced sinking and flexing of the knee on specific metric counts.
-NARRATION: Drill: Perform lateral traveling steps counterclockwise with synchronized knee flexions.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -220,9 +214,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid loose upper body grips; maintain continuous tension in 'W' or 'T' arm holds to keep line synchronization.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform seated upper-body movements: maintain 'W' grip arm frame, execute rhythmic torso shimmying, and practice shoulder tromachton tremors to 2/4 Omal music. · For children: 'Follow the Serra Leader': Children form a chain using the shoulder 'T' grip, mimicking the leader's cues to walk, bend, or freeze like statues on abrupt musical pauses.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform seated upper-body movements: maintain 'W' grip arm frame, execute rhythmic torso shimmying, and practice shoulder tromachton tremors to 2/4 Omal music. · For children: 'Follow the Serra Leader': Children form a chain using the shoulder 'T' grip, mimicking the leader's cues to walk, bend, or freeze like statues on abrupt musical pauses. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: count the 5/8, 7/16, 9/8, 2/4, 7/8 bar out loud, then in pairs of bars.
@@ -232,18 +224,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Execute the 10-step Tik diplon with knee bends in 5/8 time..
+NARRATION: You can now: the building the dance of Pontic Greek Folk Dance.
 NARRATION: Alexia Ioannidou, a Pontian Greek scholar whose research led to the inclusion of the Serra dance in Greece's National Index of Intangible Cultural Heritage in 2022.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Perform fast-paced Tik tromachton shoulder shimmers and Serra kneeling shifts. · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Pontic Greek Folk Dance · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Perform fast-paced Tik tromachton shoulder shimmers and Serra kneeling shifts..
-NARRATION: Level: Advanced. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Pontic Greek Folk Dance.
+NARRATION: Level: advanced. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -266,7 +258,6 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Perform rhythmic bends of the knee (tik so gonaton) on designated counts in 5/8 meter.
 NARRATION: Step 2: Execute synchronized shoulder tremors (tromachton) during steady traveling steps.
-NARRATION: Drill: Isolate rapid shoulder trembling (tromachton) while maintaining steady foot counts.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -275,7 +266,6 @@ COUNTS: count the 5/8, 7/16, 9/8, 2/4, 7/8 bar out loud, then in pairs of bars �
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Tromachton: Rapid, controlled trembling or shaking of the shoulders performed during continuous footwork.
 NARRATION: Tik so gonaton: Rhythmic, pronounced sinking and flexing of the knee on specific metric counts.
-NARRATION: Drill: Execute the Serra floor drop transition safely, rising dynamically on cue.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -292,9 +282,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid loose upper body grips; maintain continuous tension in 'W' or 'T' arm holds to keep line synchronization.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform seated upper-body movements: maintain 'W' grip arm frame, execute rhythmic torso shimmying, and practice shoulder tromachton tremors to 2/4 Omal music. · For children: 'Follow the Serra Leader': Children form a chain using the shoulder 'T' grip, mimicking the leader's cues to walk, bend, or freeze like statues on abrupt musical pauses.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform seated upper-body movements: maintain 'W' grip arm frame, execute rhythmic torso shimmying, and practice shoulder tromachton tremors to 2/4 Omal music. · For children: 'Follow the Serra Leader': Children form a chain using the shoulder 'T' grip, mimicking the leader's cues to walk, bend, or freeze like statues on abrupt musical pauses. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: count the 5/8, 7/16, 9/8, 2/4, 7/8 bar out loud, then in pairs of bars.
@@ -304,7 +292,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Perform fast-paced Tik tromachton shoulder shimmers and Serra kneeling shifts..
+NARRATION: You can now: the dancing it fully of Pontic Greek Folk Dance.
 NARRATION: Derived from Ancient Greek forms (including the 8th-century BC Pyrrhichios) alongside Byzantine, Laz, Caucasian (Armenian), and Turkish communal dances.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

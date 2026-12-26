@@ -92,11 +92,11 @@ NARRATION: Sources: 5 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the basic Highland stance and initial shedding movement. · 13 min
+## Chapter 1 · First steps — the first steps of Highland dance · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the basic Highland stance and initial shedding movement..
-NARRATION: Level: Level 1 (Foundation). Difficulty of the dance overall: advanced.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Highland dance.
+NARRATION: Level: beginner. Difficulty of the dance overall: advanced.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -119,7 +119,6 @@ NEEDS: tempo
 NARRATION: Step 1: Shedding
 NARRATION: Step 2: Double shake and rock
 NARRATION: Footwork from the sources: Intricate springing, shedding, and back-stepping on the balls of the feet with 45-degree turnout, stepping dexterously into intervals between crossed blades without touching them.
-NARRATION: Drill: Practice rising and balancing on the balls of the feet with a 45-degree external turnout.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -128,7 +127,6 @@ COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Second back-stepping
 NARRATION: Step 4: Last shedding
-NARRATION: Drill: Hold arms in codified position raised above the shoulders.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
@@ -137,7 +135,6 @@ COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Execute the basic first shedding step while maintaining vertical posture.
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -145,9 +142,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid dancing flat-footed, dropping arms to the sides, crossing feet without turnout as in Irish dance, touching crossed sword blades, or using non-standardized early-20th-century variations in modern competition.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform shedding and back-stepping gestures using the feet from a sturdy chair, maintaining 45-degree leg turnout and elevated arm framing above shoulders. · For children: Floor tape sword challenge: place crossed paper tape strips on the ground and practice landing in each quadrant without stepping on the tape lines.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform shedding and back-stepping gestures using the feet from a sturdy chair, maintaining 45-degree leg turnout and elevated arm framing above shoulders. · For children: Floor tape sword challenge: place crossed paper tape strips on the ground and practice landing in each quadrant without stepping on the tape lines. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4-5-6-7-8.
@@ -157,18 +152,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the basic Highland stance and initial shedding movement..
+NARRATION: You can now: the first steps of Highland dance.
 NARRATION: Originally rooted in displays of warrior agility, martial readiness, and assembly entertainments, Highland dance became an institutionalized competitive discipline in the 19th and 20th centuries.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Integrate stepping sequences and rhythm changes. · 13 min
+## Chapter 2 · Building the dance — the building the dance of Highland dance · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Integrate stepping sequences and rhythm changes..
-NARRATION: Level: Level 2 (Combinations). Difficulty of the dance overall: advanced.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Highland dance.
+NARRATION: Level: intermediate. Difficulty of the dance overall: advanced.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -190,7 +185,6 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Shedding
 NARRATION: Step 2: Double shake and rock
-NARRATION: Drill: Combine shedding with the double shake and rock step.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -201,7 +195,6 @@ NARRATION: Step 3: Second back-stepping
 NARRATION: Step 4: Last shedding
 NARRATION: Shedding: A fundamental Highland footwork movement used as opening and closing steps in dances like the Highland Fling.
 NARRATION: Double shake and rock: A named competition step sequence featuring rapid leg shaking and rocking transfers of weight.
-NARRATION: Drill: Execute second back-stepping drill in strict time to a bagpipe strathspey rhythm.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -211,7 +204,6 @@ COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Perform continuous springing footwork without dropping heels to the floor.
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -219,9 +211,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid dancing flat-footed, dropping arms to the sides, crossing feet without turnout as in Irish dance, touching crossed sword blades, or using non-standardized early-20th-century variations in modern competition.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform shedding and back-stepping gestures using the feet from a sturdy chair, maintaining 45-degree leg turnout and elevated arm framing above shoulders. · For children: Floor tape sword challenge: place crossed paper tape strips on the ground and practice landing in each quadrant without stepping on the tape lines.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform shedding and back-stepping gestures using the feet from a sturdy chair, maintaining 45-degree leg turnout and elevated arm framing above shoulders. · For children: Floor tape sword challenge: place crossed paper tape strips on the ground and practice landing in each quadrant without stepping on the tape lines. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4-5-6-7-8.
@@ -231,18 +221,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Integrate stepping sequences and rhythm changes..
+NARRATION: You can now: the building the dance of Highland dance.
 NARRATION: Jenny Douglas (with Lorna Mitchell also cited in historical accounts) broke the all-male competitive barrier in the late 19th century by entering a competition, initiating the shift toward female participation.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Execute precision footwork over crossed floor patterns. · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Highland dance · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Execute precision footwork over crossed floor patterns..
-NARRATION: Level: Level 3 (Championship Polish). Difficulty of the dance overall: advanced.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Highland dance.
+NARRATION: Level: advanced. Difficulty of the dance overall: advanced.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -264,7 +254,6 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Second back-stepping
 NARRATION: Step 2: Last shedding
-NARRATION: Drill: Map the four intervals of crossed lines without touching sword markers.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -273,7 +262,6 @@ COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Second back-stepping: A codified stepping movement placing the active foot behind while maintaining elevation on the balls of the feet.
 NARRATION: Gillie Callum sword crossing: Dexterous footwork stepping nimbly into the four intervals between two crossed, uncovered sword blades on the floor.
-NARRATION: Drill: Transition between solo steps and figure-of-eight intertwined travelling paths.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -283,7 +271,6 @@ COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Complete a full four-step Highland Fling sequence (1st, 7th, 5th alternative, and last shedding) at competition tempo.
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -291,9 +278,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid dancing flat-footed, dropping arms to the sides, crossing feet without turnout as in Irish dance, touching crossed sword blades, or using non-standardized early-20th-century variations in modern competition.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform shedding and back-stepping gestures using the feet from a sturdy chair, maintaining 45-degree leg turnout and elevated arm framing above shoulders. · For children: Floor tape sword challenge: place crossed paper tape strips on the ground and practice landing in each quadrant without stepping on the tape lines.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform shedding and back-stepping gestures using the feet from a sturdy chair, maintaining 45-degree leg turnout and elevated arm framing above shoulders. · For children: Floor tape sword challenge: place crossed paper tape strips on the ground and practice landing in each quadrant without stepping on the tape lines. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4-5-6-7-8.
@@ -303,7 +288,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Execute precision footwork over crossed floor patterns..
+NARRATION: You can now: the dancing it fully of Highland dance.
 NARRATION: Highland dance evolved from Gaelic folk solo step dancing and medieval weapon dances, formalised in the 18th and 19th centuries by Scottish dancing masters who incorporated classical French ballet technique.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

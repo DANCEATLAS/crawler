@@ -182,7 +182,7 @@
    "level_notes": "Requires high endurance, flexibility, and leg strength; over 120 cataloged steps exist."
   },
   "music_profile": {
-   "tempo_bpm": "150",
+   "tempo_bpm": "not described in sources",
    "meter": "2/4",
    "rhythm_pattern": "Highly syncopated, binary marching rhythm with rapid brass flourishes",
    "instruments": [
@@ -274,42 +274,14 @@
     "The music: a brass section playing 'Vassourinhas' at breakneck speed.",
     "The modern stage: SpokFrevo Orquestra bringing the street sound to a global concert hall."
    ],
-   "lesson_ladder": [
-    {
-     "level": "Beginner",
-     "goal": "Master the basic bounce and umbrella balance",
-     "drills": [
-      "Marching in place to a 2/4 beat",
-      "Holding the umbrella while shifting weight",
-      "Basic low-squat bounce"
-     ]
-    },
-    {
-     "level": "Intermediate",
-     "goal": "Introduce leg flexions and umbrella passes",
-     "drills": [
-      "Passing the umbrella under one leg while hopping",
-      "Rapid alternating kicks (tesoura)",
-      "Deep knee bends in rhythm"
-     ]
-    },
-    {
-     "level": "Advanced",
-     "goal": "Acrobatic jumps and speed",
-     "drills": [
-      "High jumps with mid-air leg tucks",
-      "Umbrella tosses and catches",
-      "Full-speed improvisation to 'Vassourinhas'"
-     ]
-    }
-   ],
+   "lesson_ladder": [],
    "visual_motifs": [
     "The tiny multicolored umbrella spinning",
     "Steam or heat waves (representing 'boiling')",
     "The giant Rooster statue of Galo da Madrugada",
     "Brass instruments gleaming in the sun"
    ],
-   "instructor_persona": "A high-energy 'passista' veteran, wearing bright colors, emphasizing strength and the 'boiling' spirit.",
+   "instructor_persona": "",
    "music_cue": "The opening brass blast of 'Vassourinhas'."
   },
   "connections": [
@@ -331,26 +303,7 @@
   ],
   "tradition_status": "living",
   "adaptations": {
-   "seniors": {
-    "seated_version": "Perform rhythmic foot tapping and umbrella arm movements while seated in a sturdy chair.",
-    "standing_version": "Gentle marching in place while holding a chair for balance instead of an umbrella.",
-    "tempo_and_range": "Reduce tempo by 50%; limit leg movements to low heights.",
-    "counts": "Simple 1-2 marching counts.",
-    "avoid": [
-     "Deep squats",
-     "Jumps",
-     "Rapid weight shifts"
-    ]
-   },
-   "children": {
-    "game_version": "Umbrella Relay: Pass the umbrella between legs while moving to the music.",
-    "duration_minutes": "15",
-    "counts": "Simplified 1-2-3-4 counts.",
-    "avoid": [
-     "Complex acrobatics",
-     "High-impact tumbling"
-    ]
-   },
+   "withheld": "not written: nothing in the sources teaches it",
    "derived": true
   },
   "confidence": 1.0,
@@ -528,5 +481,10 @@
   "url": "https://ich.unesco.org/en/RL/00603"
  },
  "coords": null,
- "llm_calls": 63
+ "llm_calls": 63,
+ "tempo_check": {
+  "on": "2026-12-26",
+  "stands_in_the_sources": false,
+  "was": "150"
+ }
 }

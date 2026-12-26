@@ -232,42 +232,14 @@
     "The influence of Landler on classical masters like Schubert and Mahler",
     "A modern folk club in Zurich where young dancers keep the 1930s 'Landler King' style alive"
    ],
-   "lesson_ladder": [
-    {
-     "level": "The Groundwork",
-     "goal": "Master the 3/4 step-hop",
-     "drills": [
-      "Walking to 3/4 time with a heavy first step",
-      "Adding a small hop on the first beat",
-      "Practicing the 'Stampfen' (stamp) on the downbeat"
-     ]
-    },
-    {
-     "level": "The Connection",
-     "goal": "Basic partner turning",
-     "drills": [
-      "Holding hands in an open position while moving in a circle",
-      "Simple under-arm turns while maintaining the step-hop",
-      "Coordinating the stamp with the partner's movement"
-     ]
-    },
-    {
-     "level": "The Weave",
-     "goal": "Execute complex arm figures",
-     "drills": [
-      "Slow-motion arm weaving without footwork",
-      "Combining arm figures with the 83 bpm tempo",
-      "Transitioning from arm figures into a closed waltz hold"
-     ]
-    }
-   ],
+   "lesson_ladder": [],
    "visual_motifs": [
     "The bellows of a Schwyzerörgeli expanding and contracting",
     "Dust rising from a wooden floor during a heavy stamp",
     "Intricate embroidery on a Swiss Tracht (costume)",
     "The circular motion of many couples moving in unison"
    ],
-   "instructor_persona": "A seasoned Swiss 'Landler' musician and dancer who emphasizes rhythm and regional pride.",
+   "instructor_persona": "",
    "music_cue": "A traditional 16-bar Landler melody featuring clarinet and accordion at 83 bpm."
   },
   "connections": [
@@ -289,26 +261,7 @@
   ],
   "tradition_status": "living",
   "adaptations": {
-   "seniors": {
-    "seated_version": "Perform the 3/4 rhythm using lap-clapping and foot-tapping while seated.",
-    "standing_version": "Focus on the rhythmic stepping without the hops to protect joints.",
-    "tempo_and_range": "Maintain the 83 bpm tempo but reduce the force of the stamps.",
-    "counts": "1-2-3, 1-2-3",
-    "avoid": [
-     "Hops",
-     "Rapid spinning",
-     "Complex arm weaving that requires high shoulder mobility"
-    ]
-   },
-   "children": {
-    "game_version": "A 'follow the leader' style where children mimic the stamping and arm turns.",
-    "duration_minutes": "15",
-    "counts": "Step, hop, step",
-    "avoid": [
-     "Heavy hobnail boots",
-     "Overly complex arm figures that might lead to tangled limbs"
-    ]
-   },
+   "withheld": "not written: nothing in the sources teaches it",
    "derived": true
   },
   "confidence": 0.95,
@@ -407,5 +360,13 @@
  "unesco_ref": null,
  "unesco_related": null,
  "coords": null,
- "llm_calls": 18
+ "llm_calls": 18,
+ "tempo_check": {
+  "on": "2026-12-26",
+  "stands_in_the_sources": true,
+  "where": {
+   "in": "https://de.wikipedia.org/wiki/Ländler",
+   "words": "können. Das Tempo bewegt sich von 60 (Oberösterreich) über 83 (Innerschweiz), 120 (am häufigsten) bis 180 (Tirol) Viertel"
+  }
+ }
 }

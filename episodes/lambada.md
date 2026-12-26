@@ -2,7 +2,7 @@
 
 *Status: draft · built 2026-12-26 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): a verified recording to listen to; licensed images (3 needed)
+**Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; licensed images (3 needed)
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)
@@ -45,12 +45,13 @@ MUSIC: diegetic (the video's own sound), underscore under narration
 NARRATION: The musical genre combines carimbó drum patterns, guitarrada electric guitars, metallic Caribbean percussion, and electronic synths.
 NARRATION: Following the decline of classic lambada recordings after 1994, dancers adapted their movement to French Caribbean zouk, flamenco rumba, and forró tracks.
 NARRATION: Listen for the Electric guitar (guitarrada), Carimbó drums, Synthesizer, Brass section.
-NARRATION: The pulse is 4/4 at about 135 beats a minute.
+NARRATION: The pulse is 4/4.
 NARRATION: Fast-paced tropical syncopation driven by prominent hand drums or synth percussion, layered with rhythmic guitarrada riffs and bright vocal melodies.
 ON SCREEN: Instrument names on screen as each is mentioned
 ON SCREEN: Listen later: Lambada (Sambão) — Pinduca; Lambada das Quebradas — Mestre Vieira; Chorando se foi (Lambada) — Kaoma
 ON SCREEN: Waveform or rhythm-pattern graphic: Syncopated 2-beat or 4-beat pulse with strong percussion accent on the offbeat
 MUSIC: the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original
+NEEDS: tempo
 
 ### 6. The costume and the setting (60 s) · `costume`
 NARRATION: Lambada became strongly associated with short swirling skirts for women and long trousers for men, popularized in beach cabanas such as Boca da Barra in Porto Seguro and urban lambaterias like Lambar in São Paulo.
@@ -89,11 +90,11 @@ NARRATION: Sources: 6 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the side-to-side weight shift and hip isolation. · 13 min
+## Chapter 1 · First steps — the first steps of Lambada · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the side-to-side weight shift and hip isolation..
-NARRATION: Level: Beginner. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Lambada.
+NARRATION: Level: beginner. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -109,14 +110,14 @@ NARRATION: Count: 1-2-3. The meter is 4/4.
 NARRATION: Rhythm pattern: Syncopated 2-beat or 4-beat pulse with strong percussion accent on the offbeat.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 94 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Stand in close partner embrace with arched knees and interlocked legs.
 NARRATION: Step 2: Step weight onto side leg on count 1 (quick).
 NARRATION: Footwork from the sources: Side-to-side stepping without stepping front-to-back; quick weight transfers with reactive outer leg rotation.
-NARRATION: Drill: Practice Quick-Quick-Slow weight shifts in place with soft knees.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -125,7 +126,6 @@ COUNTS: 1-2-3 · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Step supporting leg alongside on count 2 (quick).
 NARRATION: Step 4: Shift weight fully onto initial side with hip elevation on count 3 (slow).
-NARRATION: Drill: Isolate lateral hip movements while keeping shoulders stationary.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-2-3 · repetitions: 3
@@ -141,30 +141,28 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid stepping front-to-back in basic steps; avoid jerking the neck without chest support during head rolls.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform side-to-side torso sways and gentle head releases while seated upright in a supportive chair. · For children: Wave Freeze Game: children dance side-to-side wave motions in small pairs and freeze when music stops.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform side-to-side torso sways and gentle head releases while seated upright in a supportive chair. · For children: Wave Freeze Game: children dance side-to-side wave motions in small pairs and freeze when music stops. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 135 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the side-to-side weight shift and hip isolation..
+NARRATION: You can now: the first steps of Lambada.
 NARRATION: Performed at summer carnivals, beach resorts, and social lambaterias, Lambada carried sensory and intimate associations, earning the popular tag 'forbidden dance' due to its close torso contact and lineage from maxixe.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Integrate close embrace and lead-follow turn turns. · 13 min
+## Chapter 2 · Building the dance — the building the dance of Lambada · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Integrate close embrace and lead-follow turn turns..
-NARRATION: Level: Intermediate. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Lambada.
+NARRATION: Level: intermediate. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -180,13 +178,13 @@ NARRATION: Count: 1-2-3. The meter is 4/4.
 NARRATION: Rhythm pattern: Syncopated 2-beat or 4-beat pulse with strong percussion accent on the offbeat.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 94 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Initiate torso wave without altering upper shoulder alignment.
 NARRATION: Step 2: Repeat basic step to opposite side.
-NARRATION: Drill: Maintain chest contact while executing 180-degree couple rotations.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -195,7 +193,6 @@ COUNTS: 1-2-3 · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Balão apagado: Follower rotates head loosely in a continuous circular sweep while spinning.
 NARRATION: Peão (Boneca): Follower swings head side-to-side or in figure-eight patterns guided by upper torso motion.
-NARRATION: Drill: Lead two-handed overhead turns while keeping side footwork consistent.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -212,30 +209,28 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid stepping front-to-back in basic steps; avoid jerking the neck without chest support during head rolls.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform side-to-side torso sways and gentle head releases while seated upright in a supportive chair. · For children: Wave Freeze Game: children dance side-to-side wave motions in small pairs and freeze when music stops.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform side-to-side torso sways and gentle head releases while seated upright in a supportive chair. · For children: Wave Freeze Game: children dance side-to-side wave motions in small pairs and freeze when music stops. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Stationary to tight circular spatial path in couples embrace.
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 135 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Integrate close embrace and lead-follow turn turns..
+NARRATION: You can now: the building the dance of Lambada.
 NARRATION: Key historical figures include musicians Pinduca and Mestre Vieira, dancers Braz Dos Santos, Didi Dos Santos, and Rebeca Lang, singer Loalwa Braz, and French promoter Olivier Lamotte d'Incamps.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Execute head movements and boneca figures safely. · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Lambada · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Execute head movements and boneca figures safely..
-NARRATION: Level: Advanced. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Lambada.
+NARRATION: Level: advanced. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -251,13 +246,13 @@ NARRATION: Count: 1-2-3. The meter is 4/4.
 NARRATION: Rhythm pattern: Syncopated 2-beat or 4-beat pulse with strong percussion accent on the offbeat.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 94 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Initiate torso wave without altering upper shoulder alignment.
 NARRATION: Step 2: Repeat basic step to opposite side.
-NARRATION: Drill: Practice follower upper-chest extensions supporting neck releases.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -266,7 +261,6 @@ COUNTS: 1-2-3 · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Balão apagado: Follower rotates head loosely in a continuous circular sweep while spinning.
 NARRATION: Peão (Boneca): Follower swings head side-to-side or in figure-eight patterns guided by upper torso motion.
-NARRATION: Drill: Drill balão apagado rotations within continuous partner turning.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -283,19 +277,17 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid stepping front-to-back in basic steps; avoid jerking the neck without chest support during head rolls.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform side-to-side torso sways and gentle head releases while seated upright in a supportive chair. · For children: Wave Freeze Game: children dance side-to-side wave motions in small pairs and freeze when music stops.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform side-to-side torso sways and gentle head releases while seated upright in a supportive chair. · For children: Wave Freeze Game: children dance side-to-side wave motions in small pairs and freeze when music stops. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Stationary to tight circular spatial path in couples embrace.
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 135 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Execute head movements and boneca figures safely..
+NARRATION: You can now: the dancing it fully of Lambada.
 NARRATION: Derived from carimbó, guitarrada, maxixe, and forró; directly parented modern Brazilian Zouk and LambaZouk.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts
@@ -304,9 +296,9 @@ MUSIC: theme (10 s)
 
 ## Music brief (original, copyright-free)
 
-Original instrumental composition in the musical world of Lambada (Brazil). Meter 4/4. Tempo about 135 bpm. Rhythm pattern: Syncopated 2-beat or 4-beat pulse with strong percussion accent on the offbeat. Instruments: Electric guitar (guitarrada), Carimbó drums, Synthesizer, Brass section, Bass guitar. Vocal style: Upbeat, melodic, syncopated vocals in Portuguese. Form: Verse-chorus structure with bright instrumental bridges. Mood: energetic, sensual, tropical, driving, festive. It should sound like this: Fast-paced tropical syncopation driven by prominent hand drums or synth percussion, layered with rhythmic guitarrada riffs and bright vocal melodies. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
+Original instrumental composition in the musical world of Lambada (Brazil). Meter 4/4. Rhythm pattern: Syncopated 2-beat or 4-beat pulse with strong percussion accent on the offbeat. Instruments: Electric guitar (guitarrada), Carimbó drums, Synthesizer, Brass section, Bass guitar. Vocal style: Upbeat, melodic, syncopated vocals in Portuguese. Form: Verse-chorus structure with bright instrumental bridges. Mood: energetic, sensual, tropical, driving, festive. It should sound like this: Fast-paced tropical syncopation driven by prominent hand drums or synth percussion, layered with rhythmic guitarrada riffs and bright vocal melodies. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
 
-Tracks: theme (cold open and closing, 30 s); underscore (narration bed, low dynamics, 180 s); lesson_slow (chapters: step practice, 240 s, 94 bpm); lesson_full (chapters: dance it to the music, 240 s, 135 bpm)
+Tracks: theme (cold open and closing, 30 s); underscore (narration bed, low dynamics, 180 s); lesson_slow (chapters: step practice, 240 s); lesson_full (chapters: dance it to the music, 240 s)
 
 Listen before composing (never copy): Lambada (Sambão) — Pinduca; Lambada das Quebradas — Mestre Vieira; Chorando se foi (Lambada) — Kaoma
 

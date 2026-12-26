@@ -89,11 +89,11 @@ NARRATION: Sources: 2 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Establish the 3-person connection · 13 min
+## Chapter 1 · First steps — the first steps of Double bugg · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Establish the 3-person connection.
-NARRATION: Level: The Trio Anchor. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Double bugg.
+NARRATION: Level: beginner. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -115,7 +115,6 @@ NEEDS: tempo
 NARRATION: Step 1: Establish a trio connection with a central leader and two followers
 NARRATION: Step 2: Execute basic Bugg footwork in a 4/4 rhythm
 NARRATION: Footwork from the sources: Derived from Swedish Bugg and Lindy Hop
-NARRATION: Drill: Static trio hold in a triangle
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -124,7 +123,6 @@ COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Rotate positions to form a triangle
 NARRATION: Step 4: Transition from a triangle into a linear formation
-NARRATION: Drill: Basic weight transfer in unison
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
@@ -133,7 +131,6 @@ COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Simple 4-count pulse as a group
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -141,9 +138,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Colliding with the second follower during turns; losing the geometric formation
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Three chairs arranged in a triangle; dancers perform arm movements and hand-clapping patterns to simulate the formation changes. · For children: A 'follow the leader' game where the trio must stay in their triangle shape while navigating an obstacle course.
 MUSIC: silence
-OPTIONS: Seated or supported option: Three chairs arranged in a triangle; dancers perform arm movements and hand-clapping patterns to simulate the formation changes. · For children: A 'follow the leader' game where the trio must stay in their triangle shape while navigating an obstacle course. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).
@@ -153,18 +148,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Establish the 3-person connection.
+NARRATION: You can now: the first steps of Double bugg.
 NARRATION: Originally a social solution for a lack of partners, it is now a competitive discipline that emphasizes formation, coordination, and the creative adaptation of swing movements for a trio.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Move between formations · 13 min
+## Chapter 2 · Building the dance — the building the dance of Double bugg · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Move between formations.
-NARRATION: Level: The Shape Shifter. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Double bugg.
+NARRATION: Level: intermediate. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -184,7 +179,6 @@ NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Perform a place-change where the leader moves between the two followers
-NARRATION: Drill: Walking from a triangle to a line in 8 counts
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -193,7 +187,6 @@ COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Formation change: The trio shifts between geometric shapes like triangles and lines
 NARRATION: Place changing: Dancers swap positions within the trio while maintaining the dance flow
-NARRATION: Drill: Rotating the triangle 90 degrees
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -203,7 +196,6 @@ COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Leader passing between followers
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -211,9 +203,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Colliding with the second follower during turns; losing the geometric formation
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Three chairs arranged in a triangle; dancers perform arm movements and hand-clapping patterns to simulate the formation changes. · For children: A 'follow the leader' game where the trio must stay in their triangle shape while navigating an obstacle course.
 MUSIC: silence
-OPTIONS: Seated or supported option: Three chairs arranged in a triangle; dancers perform arm movements and hand-clapping patterns to simulate the formation changes. · For children: A 'follow the leader' game where the trio must stay in their triangle shape while navigating an obstacle course. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).
@@ -223,18 +213,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Move between formations.
+NARRATION: You can now: the building the dance of Double bugg.
 NARRATION: The dance is administered by the Swedish Dancesport Federation (DSF) and the World Rock'n'Roll Confederation (WRRC).
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Integrate Bugg footwork · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Double bugg · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Integrate Bugg footwork.
-NARRATION: Level: The Swing Sync. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Double bugg.
+NARRATION: Level: advanced. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -255,7 +245,6 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Transition from a triangle into a linear formation
 NARRATION: Step 2: Perform a place-change where the leader moves between the two followers
-NARRATION: Drill: Basic Bugg steps in a line formation
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -264,7 +253,6 @@ COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Formation change: The trio shifts between geometric shapes like triangles and lines
 NARRATION: Place changing: Dancers swap positions within the trio while maintaining the dance flow
-NARRATION: Drill: Underarm turns for both followers simultaneously
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -274,7 +262,6 @@ COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Continuous formation changes at full tempo
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -282,9 +269,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Colliding with the second follower during turns; losing the geometric formation
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Three chairs arranged in a triangle; dancers perform arm movements and hand-clapping patterns to simulate the formation changes. · For children: A 'follow the leader' game where the trio must stay in their triangle shape while navigating an obstacle course.
 MUSIC: silence
-OPTIONS: Seated or supported option: Three chairs arranged in a triangle; dancers perform arm movements and hand-clapping patterns to simulate the formation changes. · For children: A 'follow the leader' game where the trio must stay in their triangle shape while navigating an obstacle course. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).
@@ -294,7 +279,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Integrate Bugg footwork.
+NARRATION: You can now: the dancing it fully of Double bugg.
 NARRATION: Double bugg is a descendant of Bugg, which itself originated from Lindy Hop (Jitterbug).
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

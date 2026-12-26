@@ -91,11 +91,11 @@ NARRATION: Sources: 3 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master side-to-side foot coordination · 13 min
+## Chapter 1 · First steps — the first steps of Passinho do Jamal · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master side-to-side foot coordination.
-NARRATION: Level: Beginner. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Passinho do Jamal.
+NARRATION: Level: beginner. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -119,7 +119,6 @@ NEEDS: tempo, meter
 NARRATION: Step 1: Step laterally to one side while swinging the matching arm in rhythm
 NARRATION: Step 2: Step laterally to the opposite side with matching arm swing
 NARRATION: Footwork from the sources: Lateral steps moving one step left, one step right, followed by three quick return steps in a syncopated cadence
-NARRATION: Drill: Practice moving one step right, one step left at a slow tempo
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 8
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -128,7 +127,6 @@ COUNTS: pisa-pisa-pisa-marcha · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Execute three quick returning steps while keeping arms synchronized with the foot rhythm
 NARRATION: Step 4: Maintain a light body sway through the upper torso without heavy hip movements
-NARRATION: Drill: Add three quick return steps while keeping balance centered
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: pisa-pisa-pisa-marcha · repetitions: 3
@@ -146,9 +144,7 @@ NARRATION: Avoid heavy hip isolations, which belong to other brega funk styles r
 NARRATION: Teachers of this dance warn against: moving same arm and leg instead of opposite
 NARRATION: Teachers of this dance warn against: andar com braço esquerdo e perna esquerda separados em vez de juntos
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the side-to-side arm swinging patterns while seated, matching the beat with alternate toe taps. · For children: Follow-the-leader marching game matching arm swings and leg steps to fast percussion beats.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the side-to-side arm swinging patterns while seated, matching the beat with alternate toe taps. · For children: Follow-the-leader marching game matching arm swings and leg steps to fast percussion beats. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: pisa-pisa-pisa-marcha.
@@ -158,18 +154,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master side-to-side foot coordination.
+NARRATION: You can now: the first steps of Passinho do Jamal.
 NARRATION: Initially practiced during casual neighborhood gatherings and brega funk meets (muvucão), the dance serves as a playful expression of youth identity from Recife's periphery.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Integrate arm gestures with footwork · 13 min
+## Chapter 2 · Building the dance — the building the dance of Passinho do Jamal · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Integrate arm gestures with footwork.
-NARRATION: Level: Intermediate. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Passinho do Jamal.
+NARRATION: Level: intermediate. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -192,7 +188,6 @@ NEEDS: tempo, meter
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Step laterally to one side while swinging the matching arm in rhythm
 NARRATION: Step 2: Step laterally to the opposite side with matching arm swing
-NARRATION: Drill: Coordinate arm swings with lateral foot placement
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 8
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -202,7 +197,6 @@ COUNTS: pisa-pisa-pisa-marcha · repetitions: 3
 NARRATION: Step 3: Execute three quick returning steps while keeping arms synchronized with the foot rhythm
 NARRATION: Step 4: Maintain a light body sway through the upper torso without heavy hip movements
 NARRATION: Dois prum lado e dois pro outro: Lateral two-step side movement coordinated with swinging arm gestures
-NARRATION: Drill: Maintain a light body sway without over-emphasizing hip rotation
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -221,9 +215,7 @@ NARRATION: Avoid heavy hip isolations, which belong to other brega funk styles r
 NARRATION: Teachers of this dance warn against: moving same arm and leg instead of opposite
 NARRATION: Teachers of this dance warn against: andar com braço esquerdo e perna esquerda separados em vez de juntos
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the side-to-side arm swinging patterns while seated, matching the beat with alternate toe taps. · For children: Follow-the-leader marching game matching arm swings and leg steps to fast percussion beats.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the side-to-side arm swinging patterns while seated, matching the beat with alternate toe taps. · For children: Follow-the-leader marching game matching arm swings and leg steps to fast percussion beats. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: pisa-pisa-pisa-marcha.
@@ -233,18 +225,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Integrate arm gestures with footwork.
+NARRATION: You can now: the building the dance of Passinho do Jamal.
 NARRATION: The dance was created by Romero Silva Oliveira Júnior (Jamal) and Pedro Henrique (Eo Chapa).
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Perform at full brega funk tempo · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Passinho do Jamal · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Perform at full brega funk tempo.
-NARRATION: Level: Advanced. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Passinho do Jamal.
+NARRATION: Level: advanced. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -267,7 +259,6 @@ NEEDS: tempo, meter
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Execute three quick returning steps while keeping arms synchronized with the foot rhythm
 NARRATION: Step 2: Maintain a light body sway through the upper torso without heavy hip movements
-NARRATION: Drill: Execute the full sequence to 'Toma Botada' in precise synchronization
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 8
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -275,7 +266,6 @@ COUNTS: pisa-pisa-pisa-marcha · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Dois prum lado e dois pro outro: Lateral two-step side movement coordinated with swinging arm gestures
-NARRATION: Drill: Practice directional changes while maintaining crisp arm alignment
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -294,9 +284,7 @@ NARRATION: Avoid heavy hip isolations, which belong to other brega funk styles r
 NARRATION: Teachers of this dance warn against: moving same arm and leg instead of opposite
 NARRATION: Teachers of this dance warn against: andar com braço esquerdo e perna esquerda separados em vez de juntos
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the side-to-side arm swinging patterns while seated, matching the beat with alternate toe taps. · For children: Follow-the-leader marching game matching arm swings and leg steps to fast percussion beats.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the side-to-side arm swinging patterns while seated, matching the beat with alternate toe taps. · For children: Follow-the-leader marching game matching arm swings and leg steps to fast percussion beats. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: pisa-pisa-pisa-marcha.
@@ -306,7 +294,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Perform at full brega funk tempo.
+NARRATION: You can now: the dancing it fully of Passinho do Jamal.
 NARRATION: Passinho do Jamal descends from Recife's brega funk dance tradition and broader Brazilian passinho street dance styles.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

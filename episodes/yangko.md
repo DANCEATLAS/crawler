@@ -91,11 +91,11 @@ NARRATION: Sources: 4 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the core Struggle Yangge traveling step on flat ground · 13 min
+## Chapter 1 · First steps — the first steps of Yangko · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the core Struggle Yangge traveling step on flat ground.
-NARRATION: Level: Level 1: The Cadence. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Yangko.
+NARRATION: Level: beginner. Difficulty of the dance overall: beginner.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -119,7 +119,6 @@ NEEDS: tempo, meter
 NARRATION: Step 1: Step forward briskly on the leading foot
 NARRATION: Step 2: Step forward briskly on the alternating foot
 NARRATION: Footwork from the sources: Three quick steps forward, one step backward, pause and repeat
-NARRATION: Drill: Step forward three paces (left, right, left) on brisk counts
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -128,7 +127,6 @@ COUNTS: 5-6-7-8 / 1-2-3-4-5-6-7-8 · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Step forward briskly on the first foot
 NARRATION: Step 4: Step backward one pace
-NARRATION: Drill: Step backward one pace (right) and hold for one pause count
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 5-6-7-8 / 1-2-3-4-5-6-7-8 · repetitions: 3
@@ -137,7 +135,6 @@ COUNTS: 5-6-7-8 / 1-2-3-4-5-6-7-8 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Continuous traveling repetition along a straight line
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -147,9 +144,7 @@ NARRATION: Elimination of sexually suggestive torso swinging, flirtatious gestur
 NARRATION: Teachers of this dance warn against: 注意我们的胳膊肘不是伸直的，要有和一个圆弧形
 NARRATION: Teachers of this dance warn against: the hands should not swing back and forth
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the three-forward, one-back stepping sequence with seated foot taps (tap right, tap left, tap right, tap right back, pause) while executing full torso sways and fan waves. · For children: Follow the Leader: Children follow an 'umbrella head' along winding floor pathways like the 'Dragon Waves Its Tail', mimicking the forward-and-back stepping count.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the three-forward, one-back stepping sequence with seated foot taps (tap right, tap left, tap right, tap right back, pause) while executing full torso sways and fan waves. · For children: Follow the Leader: Children follow an 'umbrella head' along winding floor pathways like the 'Dragon Waves Its Tail', mimicking the forward-and-back stepping count. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 5-6-7-8 / 1-2-3-4-5-6-7-8.
@@ -159,18 +154,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the core Struggle Yangge traveling step on flat ground.
+NARRATION: You can now: the first steps of Yangko.
 NARRATION: Traditionally staged during rural New Year celebrations to express happiness, rural yangko celebrated everyday village life, agriculture, and courtship through sung dialogues.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Coordinate lateral torso swings with handheld waist ribbons or fans · 13 min
+## Chapter 2 · Building the dance — the building the dance of Yangko · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Coordinate lateral torso swings with handheld waist ribbons or fans.
-NARRATION: Level: Level 2: The Body Swing. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Yangko.
+NARRATION: Level: intermediate. Difficulty of the dance overall: beginner.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -193,7 +188,6 @@ NEEDS: tempo, meter
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Pause in place before repeating the four-step cycle
 NARRATION: Step 2: Swing the torso laterally in time with the percussive drum and gong strikes
-NARRATION: Drill: Stationary torso sway matching alternating percussive beats
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -202,7 +196,6 @@ COUNTS: 5-6-7-8 / 1-2-3-4-5-6-7-8 · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Struggle Step Pattern: Three quick steps forward, one step backward, and a brief pause before repeating.
 NARRATION: Dragon Waves Its Tail: A snakelike, winding group procession through the performance area.
-NARRATION: Drill: Synchronizing torso swinging across the three-forward, one-back footwork
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -212,7 +205,6 @@ COUNTS: 5-6-7-8 / 1-2-3-4-5-6-7-8 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Adding two-handed fan or ribbon waves on the forward paces
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -222,9 +214,7 @@ NARRATION: Elimination of sexually suggestive torso swinging, flirtatious gestur
 NARRATION: Teachers of this dance warn against: 注意我们的胳膊肘不是伸直的，要有和一个圆弧形
 NARRATION: Teachers of this dance warn against: the hands should not swing back and forth
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the three-forward, one-back stepping sequence with seated foot taps (tap right, tap left, tap right, tap right back, pause) while executing full torso sways and fan waves. · For children: Follow the Leader: Children follow an 'umbrella head' along winding floor pathways like the 'Dragon Waves Its Tail', mimicking the forward-and-back stepping count.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the three-forward, one-back stepping sequence with seated foot taps (tap right, tap left, tap right, tap right back, pause) while executing full torso sways and fan waves. · For children: Follow the Leader: Children follow an 'umbrella head' along winding floor pathways like the 'Dragon Waves Its Tail', mimicking the forward-and-back stepping count. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 5-6-7-8 / 1-2-3-4-5-6-7-8.
@@ -234,18 +224,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Coordinate lateral torso swings with handheld waist ribbons or fans.
+NARRATION: You can now: the building the dance of Yangko.
 NARRATION: Notable figures connected to yangko include Y.C. James Yen and Li Jinghan, who surveyed and recorded yangko plays during the Ding Xian Experiment in the 1920s and 1930s; Sidney D. Gamble, who published an anthology of Dingxian village plays in 1970; and the santou (umbrella head), the traditional lead dancer who directs the troupe's path and leads improvised call-and-response singing.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Execute collective floor pathways in procession · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Yangko · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Execute collective floor pathways in procession.
-NARRATION: Level: Level 3: Group Geometry. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Yangko.
+NARRATION: Level: advanced. Difficulty of the dance overall: beginner.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -268,7 +258,6 @@ NEEDS: tempo, meter
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Pause in place before repeating the four-step cycle
 NARRATION: Step 2: Swing the torso laterally in time with the percussive drum and gong strikes
-NARRATION: Drill: Following a lead dancer in single-file circle formations
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -277,7 +266,6 @@ COUNTS: 5-6-7-8 / 1-2-3-4-5-6-7-8 · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Double Cabbage Heart: A spiraling, inward-coiling collective movement designed to incorporate crowds.
 NARRATION: Jiaxiang: A static pyramid formation of various poses performed on stilts in Liaoning.
-NARRATION: Drill: Weaving the serpentine track of Dragon Waves Its Tail
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -287,7 +275,6 @@ COUNTS: 5-6-7-8 / 1-2-3-4-5-6-7-8 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Coiling into the inward spiral of Double Cabbage Heart
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -297,9 +284,7 @@ NARRATION: Elimination of sexually suggestive torso swinging, flirtatious gestur
 NARRATION: Teachers of this dance warn against: 注意我们的胳膊肘不是伸直的，要有和一个圆弧形
 NARRATION: Teachers of this dance warn against: the hands should not swing back and forth
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the three-forward, one-back stepping sequence with seated foot taps (tap right, tap left, tap right, tap right back, pause) while executing full torso sways and fan waves. · For children: Follow the Leader: Children follow an 'umbrella head' along winding floor pathways like the 'Dragon Waves Its Tail', mimicking the forward-and-back stepping count.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the three-forward, one-back stepping sequence with seated foot taps (tap right, tap left, tap right, tap right back, pause) while executing full torso sways and fan waves. · For children: Follow the Leader: Children follow an 'umbrella head' along winding floor pathways like the 'Dragon Waves Its Tail', mimicking the forward-and-back stepping count. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 5-6-7-8 / 1-2-3-4-5-6-7-8.
@@ -309,7 +294,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Execute collective floor pathways in procession.
+NARRATION: You can now: the dancing it fully of Yangko.
 NARRATION: Derived from the Song dynasty Village Music (Cuntian Yue), yangko gave rise to theatrical village plays and formal Yangge Opera (yanggeju), such as the 1942 Yan'an opera 'Brothers and Sisters Opening up the Wasteland' which helped establish the China National Opera.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

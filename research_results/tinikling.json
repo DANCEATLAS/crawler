@@ -141,7 +141,7 @@
    "level_notes": "Beginners start with a slow 3/4 count, focusing on the 'out-in-in' or 'in-in-out' footwork patterns before the tempo increases."
   },
   "music_profile": {
-   "tempo_bpm": "100",
+   "tempo_bpm": "not described in sources",
    "meter": "3/4",
    "rhythm_pattern": "Two ground taps followed by one pole clash (tap-tap-clack).",
    "instruments": [
@@ -218,42 +218,14 @@
     "The music accelerates; the clappers and dancers reach a blur of motion.",
     "A modern classroom in the US using PVC pipes, showing the dance's global reach."
    ],
-   "lesson_ladder": [
-    {
-     "level": "The Rhythm",
-     "goal": "Master the 3-beat clapper rhythm",
-     "drills": [
-      "Tap floor twice, clap hands once",
-      "Kneeling: tap poles on floor twice, strike together once",
-      "Maintain steady 3/4 tempo"
-     ]
-    },
-    {
-     "level": "The Basic Step",
-     "goal": "In-and-out footwork",
-     "drills": [
-      "Step outside, step inside, step inside (1-2-3)",
-      "Hop on one foot inside the poles",
-      "Practice the 'Singles' step without moving poles"
-     ]
-    },
-    {
-     "level": "The Speed Challenge",
-     "goal": "Dance with moving poles at high tempo",
-     "drills": [
-      "Coordinate steps with active clappers",
-      "Execute a turn while jumping between poles",
-      "Hold hands with a partner while maintaining speed"
-     ]
-    }
-   ],
+   "lesson_ladder": [],
    "visual_motifs": [
     "Bamboo poles clashing",
     "Bare feet on wooden floors",
     "The arched sleeves of the Balintawak dress",
     "The tikling bird's long legs"
    ],
-   "instructor_persona": "A senior member of a folk dance troupe, emphasizing both the 'legendary grace' of the bird and the athletic precision of the feet.",
+   "instructor_persona": "",
    "music_cue": "A traditional rondalla piece that starts at 80 BPM and accelerates to 140+ BPM."
   },
   "connections": [
@@ -275,27 +247,7 @@
   ],
   "tradition_status": "living",
   "adaptations": {
-   "seniors": {
-    "seated_version": "Participants sit in chairs and tap their feet in the 1-2-3 rhythm while clappers move poles slowly at floor level.",
-    "standing_version": "Use a walker or barre for balance while stepping over stationary poles on the floor.",
-    "tempo_and_range": "Maintain a slow, constant tempo; avoid the accelerando.",
-    "counts": "Slow 1-2-3 count.",
-    "avoid": [
-     "Jumping",
-     "Rapid acceleration",
-     "Barefoot dancing if balance is an issue"
-    ]
-   },
-   "children": {
-    "game_version": "Use 'Jump Rope' style elastic bands tied to ankles of two students instead of heavy bamboo.",
-    "duration_minutes": "5",
-    "counts": "4/4 rhythm (easier for modern music) or traditional 3/4.",
-    "avoid": [
-     "Heavy bamboo poles (use PVC or foam)",
-     "Spiked poles from legends",
-     "High-speed clashing"
-    ]
-   },
+   "withheld": "not written: nothing in the sources teaches it",
    "derived": true
   },
   "confidence": 1.0,
@@ -464,5 +416,10 @@
  "unesco_ref": null,
  "unesco_related": null,
  "coords": null,
- "llm_calls": 49
+ "llm_calls": 49,
+ "tempo_check": {
+  "on": "2026-12-26",
+  "stands_in_the_sources": false,
+  "was": "100"
+ }
 }

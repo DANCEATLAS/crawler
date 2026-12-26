@@ -2,7 +2,7 @@
 
 *Status: draft · built 2026-12-26 · judge 9.1 · 7/7 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): licensed reference footage
+**Gaps** (handed to the research queue): tempo (bpm); licensed reference footage
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)
@@ -47,12 +47,13 @@ MUSIC: diegetic (the video's own sound), underscore under narration
 NARRATION: The music is defined by a rapid tempo and shifting meters, typically alternating 2/4 and 3/4 time.
 NARRATION: A common structure is three duple units followed by two triple units (2+2+2+3+3/4).
 NARRATION: Listen for the Violin, Clarinet, Double bass, Piano (classical).
-NARRATION: The pulse is Mixed (2/4 and 3/4) at about 140 beats a minute.
+NARRATION: The pulse is Mixed (2/4 and 3/4).
 NARRATION: A rapid, energetic sound characterized by sudden shifts in accentuation that make a triple-meter pulse feel like duple units. The melody is often rising and dramatic, supported by a stomping, rhythmic bass.
 ON SCREEN: Instrument names on screen as each is mentioned
 ON SCREEN: Listen later: Slavonic Dances Op. 46, No. 1 & 8 — Antonín Dvořák; The Bartered Bride: Furiant — Bedřich Smetana; Czech Dances — Bedřich Smetana, Emil Leichner (1995)
 ON SCREEN: Waveform or rhythm-pattern graphic: 
 MUSIC: the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original
+NEEDS: tempo
 
 ### 6. The costume and the setting (60 s) · `costume`
 NARRATION: The dance is rooted in Bohemian rural life, specifically associated with the 'sedlák' (farmer).
@@ -112,8 +113,9 @@ MUSIC: silence
 NARRATION: Count: count the Mixed (2/4 and 3/4) bar out loud, then in pairs of bars. The meter is Mixed (2/4 and 3/4).
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 98 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Male: Heavy stomps and jumps in place with hands on waist
@@ -147,7 +149,7 @@ MUSIC: silence
 NARRATION: Count-in: count the Mixed (2/4 and 3/4) bar out loud, then in pairs of bars.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 140 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
@@ -177,8 +179,9 @@ MUSIC: silence
 NARRATION: Count: count the Mixed (2/4 and 3/4) bar out loud, then in pairs of bars. The meter is Mixed (2/4 and 3/4).
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 98 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Male: Heavy stomps and jumps in place with hands on waist
@@ -214,7 +217,7 @@ MUSIC: silence
 NARRATION: Count-in: count the Mixed (2/4 and 3/4) bar out loud, then in pairs of bars.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Pairs; female circles male; combined rotation in space.
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 140 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
@@ -244,8 +247,9 @@ MUSIC: silence
 NARRATION: Count: count the Mixed (2/4 and 3/4) bar out loud, then in pairs of bars. The meter is Mixed (2/4 and 3/4).
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 98 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Female: Light stepping while circling the male partner
@@ -280,7 +284,7 @@ MUSIC: silence
 NARRATION: Count-in: count the Mixed (2/4 and 3/4) bar out loud, then in pairs of bars.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Pairs; female circles male; combined rotation in space.
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 140 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
@@ -293,9 +297,9 @@ MUSIC: theme (10 s)
 
 ## Music brief (original, copyright-free)
 
-Original instrumental composition in the musical world of Furiant (Czech Republic). Meter Mixed (2/4 and 3/4). Tempo about 140 bpm. Instruments: Violin, Clarinet, Double bass, Piano (classical), Orchestra (classical). Vocal style: Light and humorous, often repeating disyllabic words. Form: Often A-B-A or 8-measure phrases. Mood: fiery, humorous, boastful, rapid, volatile. It should sound like this: A rapid, energetic sound characterized by sudden shifts in accentuation that make a triple-meter pulse feel like duple units. The melody is often rising and dramatic, supported by a stomping, rhythmic bass. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
+Original instrumental composition in the musical world of Furiant (Czech Republic). Meter Mixed (2/4 and 3/4). Instruments: Violin, Clarinet, Double bass, Piano (classical), Orchestra (classical). Vocal style: Light and humorous, often repeating disyllabic words. Form: Often A-B-A or 8-measure phrases. Mood: fiery, humorous, boastful, rapid, volatile. It should sound like this: A rapid, energetic sound characterized by sudden shifts in accentuation that make a triple-meter pulse feel like duple units. The melody is often rising and dramatic, supported by a stomping, rhythmic bass. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
 
-Tracks: theme (cold open and closing, 30 s); underscore (narration bed, low dynamics, 180 s); lesson_slow (chapters: step practice, 240 s, 98 bpm); lesson_full (chapters: dance it to the music, 240 s, 140 bpm)
+Tracks: theme (cold open and closing, 30 s); underscore (narration bed, low dynamics, 180 s); lesson_slow (chapters: step practice, 240 s); lesson_full (chapters: dance it to the music, 240 s)
 
 Listen before composing (never copy): Slavonic Dances Op. 46, No. 1 & 8 — Antonín Dvořák; The Bartered Bride: Furiant — Bedřich Smetana; Czech Dances — Bedřich Smetana, Emil Leichner (1995)
 

@@ -96,11 +96,11 @@ NARRATION: Sources: 7 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the timing of the pointing gesture and the two-beat rest. · 13 min
+## Chapter 1 · First steps — the first steps of Varsovienne · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the timing of the pointing gesture and the two-beat rest..
-NARRATION: Level: Level 1: The Pause. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Varsovienne.
+NARRATION: Level: beginner. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -122,7 +122,6 @@ NEEDS: tempo
 NARRATION: Step 1: Glissé with the left foot to the side (count 1)
 NARRATION: Step 2: Coupé with the right foot (count 2)
 NARRATION: Footwork from the sources: Glissé, coupé, jeté, assemblé, polka redowa step, mazurka steps, and pointing the toe or heel into second position with a held rest.
-NARRATION: Drill: Count 3/4 meter aloud over six beats.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -131,7 +130,6 @@ COUNTS: 1-2-3 · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Jeté with the left foot followed by assemblé with the right foot (count 3)
 NARRATION: Step 4: Point right toe in second position (count 4)
-NARRATION: Drill: Step side on one, point right toe to second position on four, hold five and six.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-2-3 · repetitions: 3
@@ -140,7 +138,6 @@ COUNTS: 1-2-3 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Repeat to the opposite side starting on the right foot.
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -148,9 +145,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Failing to hold the pause on beats five and six, which breaks the synchronization with the musical phrasing.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the arm and foot gestures from a seated position: slide the left foot along the floor for counts 1-3, point the right toe forward on count 4, and hold still for counts 5-6. · For children: Play 'Statue on Beat Four': children glide across counts 1-3 and must freeze like statues the instant they point their toe on beat 4, holding perfectly still through counts 5 and 6.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the arm and foot gestures from a seated position: slide the left foot along the floor for counts 1-3, point the right toe forward on count 4, and hold still for counts 5-6. · For children: Play 'Statue on Beat Four': children glide across counts 1-3 and must freeze like statues the instant they point their toe on beat 4, holding perfectly still through counts 5 and 6. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3.
@@ -160,18 +155,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the timing of the pointing gesture and the two-beat rest..
+NARRATION: You can now: the first steps of Varsovienne.
 NARRATION: Conceived as a popular 19th-century social ballroom dance, the Varsovienne served both recreation and pedagogical purposes.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Execute the first figure sequence in eight measures. · 13 min
+## Chapter 2 · Building the dance — the building the dance of Varsovienne · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Execute the first figure sequence in eight measures..
-NARRATION: Level: Level 2: The Redowa Combination. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Varsovienne.
+NARRATION: Level: intermediate. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -192,7 +187,6 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Hold and rest in pointed position (counts 5-6)
 NARRATION: Step 2: Repeat sequence beginning with the right foot
-NARRATION: Drill: Practice glissé, coupé, jeté, and assemblé across three counts.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -203,7 +197,6 @@ NARRATION: Step 3: Two mazurka steps without turning (counts 1-6)
 NARRATION: Step 4: Turning polka redowa step (counts 1-3) finishing with point in second position and rest (counts 4-6)
 NARRATION: The Pause Motif: Pointing the toe or heel in second position on beat four and holding the position through beats five and six.
 NARRATION: Varsovienne First Figure: A polka redowa step (glissé, coupé, jeté, assemblé) moving sideways followed by an extended point and rest.
-NARRATION: Drill: Chain the redowa step into the point-and-hold on counts four, five, and six.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -213,7 +206,6 @@ COUNTS: 1-2-3 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Repeat alternating left and right across eight measures.
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -221,9 +213,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Failing to hold the pause on beats five and six, which breaks the synchronization with the musical phrasing.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the arm and foot gestures from a seated position: slide the left foot along the floor for counts 1-3, point the right toe forward on count 4, and hold still for counts 5-6. · For children: Play 'Statue on Beat Four': children glide across counts 1-3 and must freeze like statues the instant they point their toe on beat 4, holding perfectly still through counts 5 and 6.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the arm and foot gestures from a seated position: slide the left foot along the floor for counts 1-3, point the right toe forward on count 4, and hold still for counts 5-6. · For children: Play 'Statue on Beat Four': children glide across counts 1-3 and must freeze like statues the instant they point their toe on beat 4, holding perfectly still through counts 5 and 6. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3.
@@ -233,18 +223,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Execute the first figure sequence in eight measures..
+NARRATION: You can now: the building the dance of Varsovienne.
 NARRATION: Spanish-born composer Francisco Alonso (1822–1876) created the original music and choreography.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Complete the full sixteen-bar sequence with turns. · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Varsovienne · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Complete the full sixteen-bar sequence with turns..
-NARRATION: Level: Level 3: The Mazurka Turn. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Varsovienne.
+NARRATION: Level: advanced. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -265,7 +255,6 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Two mazurka steps without turning (counts 1-6)
 NARRATION: Step 2: Turning polka redowa step (counts 1-3) finishing with point in second position and rest (counts 4-6)
-NARRATION: Drill: Execute two consecutive mazurka steps forward without turning.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -273,7 +262,6 @@ COUNTS: 1-2-3 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Mazurka Turn Figure: Two straight mazurka steps followed by a turning polka redowa step and a terminal point-and-rest.
-NARRATION: Drill: Perform a turning polka redowa step.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -283,7 +271,6 @@ COUNTS: 1-2-3 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Arrive squarely on count four with a point and hold through six.
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -291,9 +278,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Failing to hold the pause on beats five and six, which breaks the synchronization with the musical phrasing.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the arm and foot gestures from a seated position: slide the left foot along the floor for counts 1-3, point the right toe forward on count 4, and hold still for counts 5-6. · For children: Play 'Statue on Beat Four': children glide across counts 1-3 and must freeze like statues the instant they point their toe on beat 4, holding perfectly still through counts 5 and 6.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the arm and foot gestures from a seated position: slide the left foot along the floor for counts 1-3, point the right toe forward on count 4, and hold still for counts 5-6. · For children: Play 'Statue on Beat Four': children glide across counts 1-3 and must freeze like statues the instant they point their toe on beat 4, holding perfectly still through counts 5 and 6. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3.
@@ -303,7 +288,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Complete the full sixteen-bar sequence with turns..
+NARRATION: You can now: the dancing it fully of Varsovienne.
 NARRATION: The Varsovienne was constructed in Paris by fusing the rhythmic accents of the Polish mazurka, the steps of the polka and polka redowa, and circular waltz turns.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

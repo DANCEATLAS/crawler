@@ -85,11 +85,11 @@ NARRATION: Sources: 3 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Establish posture and basic foot shuffles · 13 min
+## Chapter 1 · First steps — the first steps of Red River Jig · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Establish posture and basic foot shuffles.
-NARRATION: Level: Level 1. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Red River Jig.
+NARRATION: Level: beginner. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -110,7 +110,6 @@ NEEDS: tempo, meter
 NARRATION: Step 1: Stand perfectly erect on toes facing a partner six feet apart
 NARRATION: Step 2: Execute a single shuffle with the right foot
 NARRATION: Footwork from the sources: Single shuffle by the right foot, followed by one shuffle with the left; every third shuffle or tap, raise the foot backward sufficiently to miss one beat of the music
-NARRATION: Drill: Practice standing erect on toes
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -118,7 +117,6 @@ MUSIC: lesson_slow
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Follow with a single shuffle with the left foot
 NARRATION: Step 4: On every third shuffle or tap, raise the foot backward sufficiently to miss one beat of the music
-NARRATION: Drill: Alternate single shuffles right and left
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 
@@ -126,16 +124,13 @@ MUSIC: lesson_slow
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Match footwork to a steady pulse
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 ON SCREEN: Correction withheld until evidence is available
-ON SCREEN: Options card: Seated or supported option: Perform foot shuffles and alternating toe taps while seated upright in a chair. · For children: A mirror-stepping game where two children face each other six feet apart and mimic alternating shuffles to a steady fiddle rhythm.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform foot shuffles and alternating toe taps while seated upright in a chair. · For children: A mirror-stepping game where two children face each other six feet apart and mimic alternating shuffles to a steady fiddle rhythm. (options are derived teaching suggestions, not facts from the sources)
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
@@ -146,18 +141,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Establish posture and basic foot shuffles.
+NARRATION: You can now: the first steps of Red River Jig.
 NARRATION: The dance served as a negotiating tool and a display of friendship during the fur trade, fostered a competitive environment that supported trading, and is colloquially referred to as the Métis National Anthem.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Incorporate the rhythmic pause · 13 min
+## Chapter 2 · Building the dance — the building the dance of Red River Jig · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Incorporate the rhythmic pause.
-NARRATION: Level: Level 2. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Red River Jig.
+NARRATION: Level: intermediate. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -177,7 +172,6 @@ NEEDS: tempo, meter
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Stand perfectly erect on toes facing a partner six feet apart
 NARRATION: Step 2: Execute a single shuffle with the right foot
-NARRATION: Drill: Count through three shuffles
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -186,7 +180,6 @@ MUSIC: lesson_slow
 NARRATION: Step 3: Follow with a single shuffle with the left foot
 NARRATION: Step 4: On every third shuffle or tap, raise the foot backward sufficiently to miss one beat of the music
 NARRATION: Third Shuffle Tap Rest: Every third shuffle or tap, raise the foot backward sufficiently to miss one beat of the music.
-NARRATION: Drill: Lift the foot backward on the third count to miss a beat
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -195,16 +188,13 @@ MUSIC: lesson_slow
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Maintain posture while executing the third-beat raise
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 ON SCREEN: Correction withheld until evidence is available
-ON SCREEN: Options card: Seated or supported option: Perform foot shuffles and alternating toe taps while seated upright in a chair. · For children: A mirror-stepping game where two children face each other six feet apart and mimic alternating shuffles to a steady fiddle rhythm.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform foot shuffles and alternating toe taps while seated upright in a chair. · For children: A mirror-stepping game where two children face each other six feet apart and mimic alternating shuffles to a steady fiddle rhythm. (options are derived teaching suggestions, not facts from the sources)
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
@@ -215,18 +205,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Incorporate the rhythmic pause.
+NARRATION: You can now: the building the dance of Red River Jig.
 NARRATION: Alexander Begg wrote the first published account of the dance and its tune in 1867.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Partner facing and timing · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Red River Jig · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Partner facing and timing.
-NARRATION: Level: Level 3. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Red River Jig.
+NARRATION: Level: advanced. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -246,14 +236,12 @@ NEEDS: tempo, meter
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Follow with a single shuffle with the left foot
 NARRATION: Step 2: On every third shuffle or tap, raise the foot backward sufficiently to miss one beat of the music
-NARRATION: Drill: Position two dancers six feet apart
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Third Shuffle Tap Rest: Every third shuffle or tap, raise the foot backward sufficiently to miss one beat of the music.
-NARRATION: Drill: Sync shuffling steps with a partner
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -262,16 +250,13 @@ MUSIC: lesson_slow
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Maintain precise timing to the fiddle reel
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 ON SCREEN: Correction withheld until evidence is available
-ON SCREEN: Options card: Seated or supported option: Perform foot shuffles and alternating toe taps while seated upright in a chair. · For children: A mirror-stepping game where two children face each other six feet apart and mimic alternating shuffles to a steady fiddle rhythm.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform foot shuffles and alternating toe taps while seated upright in a chair. · For children: A mirror-stepping game where two children face each other six feet apart and mimic alternating shuffles to a steady fiddle rhythm. (options are derived teaching suggestions, not facts from the sources)
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
@@ -282,7 +267,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Partner facing and timing.
+NARRATION: You can now: the dancing it fully of Red River Jig.
 NARRATION: Derived from traditional dances of First Nations, French, English, Scots, and Orcadian peoples, with similarities to traditional dances of Quebec and Canadian Maritime communities of British Isles heritage.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

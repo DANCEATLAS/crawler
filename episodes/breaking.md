@@ -91,11 +91,11 @@ NARRATION: Sources: 9 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the basic toprock and a simple freeze. · 13 min
+## Chapter 1 · First steps — the first steps of Breaking · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the basic toprock and a simple freeze..
-NARRATION: Level: Beginner. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Breaking.
+NARRATION: Level: beginner. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -119,7 +119,6 @@ NEEDS: tempo
 NARRATION: Step 1: Toprock: Rhythmic standing footwork to establish the beat.
 NARRATION: Step 2: Six-step: A fundamental floorwork pattern involving six distinct steps around the body.
 NARRATION: Footwork from the sources: Circular patterns on the floor using hands and feet for support.
-NARRATION: Drill: Step-touch rhythm drills.
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 5
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -128,7 +127,6 @@ COUNTS: 1-2-3-4-5 · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Baby Freeze: A basic static pose with the body supported by hands and knees.
 NARRATION: Step 4: Windmill: A power move involving continuous rotation on the upper back.
-NARRATION: Drill: Basic weight transfer to hands.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4-5 · repetitions: 3
@@ -137,7 +135,6 @@ COUNTS: 1-2-3-4-5 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Holding a baby freeze for 5 seconds.
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -147,9 +144,7 @@ NARRATION: Improper technique during power moves can lead to wrist, shoulder, an
 NARRATION: Teachers of this dance warn against: landing on shoulder causing windmill burns
 NARRATION: Teachers of this dance warn against: not tucking the shoulder in
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Seated toprock movements focusing on arm and torso rhythm. · For children: Freeze dance game using basic toprock steps.
 MUSIC: silence
-OPTIONS: Seated or supported option: Seated toprock movements focusing on arm and torso rhythm. · For children: Freeze dance game using basic toprock steps. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4-5.
@@ -159,18 +154,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the basic toprock and a simple freeze..
+NARRATION: You can now: the first steps of Breaking.
 NARRATION: Breaking is both a social dance and a competitive sport.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Connect toprock to floorwork. · 13 min
+## Chapter 2 · Building the dance — the building the dance of Breaking · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Connect toprock to floorwork..
-NARRATION: Level: Intermediate. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Breaking.
+NARRATION: Level: intermediate. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -193,7 +188,6 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Toprock: Rhythmic standing footwork to establish the beat.
 NARRATION: Step 2: Six-step: A fundamental floorwork pattern involving six distinct steps around the body.
-NARRATION: Drill: Six-step repetition.
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 5
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -204,7 +198,6 @@ NARRATION: Step 3: Baby Freeze: A basic static pose with the body supported by h
 NARRATION: Step 4: Windmill: A power move involving continuous rotation on the upper back.
 NARRATION: Six-step: A foundational floorwork sequence of six steps.
 NARRATION: Windmill: A power move where the dancer rotates on their upper back.
-NARRATION: Drill: Transitioning from standing to floor.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -214,7 +207,6 @@ COUNTS: 1-2-3-4-5 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Linking two freezes.
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -224,9 +216,7 @@ NARRATION: Improper technique during power moves can lead to wrist, shoulder, an
 NARRATION: Teachers of this dance warn against: landing on shoulder causing windmill burns
 NARRATION: Teachers of this dance warn against: not tucking the shoulder in
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Seated toprock movements focusing on arm and torso rhythm. · For children: Freeze dance game using basic toprock steps.
 MUSIC: silence
-OPTIONS: Seated or supported option: Seated toprock movements focusing on arm and torso rhythm. · For children: Freeze dance game using basic toprock steps. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4-5.
@@ -236,18 +226,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Connect toprock to floorwork..
+NARRATION: You can now: the building the dance of Breaking.
 NARRATION: DJ Kool Herc (pioneer/founder), Crazy Legs (Rock Steady Crew), Ken Swift (Rock Steady Crew), Afrika Bambaataa (Zulu Nation), and modern competitors like Ami Yuasa and Philip Kim.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Execute a power move. · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Breaking · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Execute a power move..
-NARRATION: Level: Advanced. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Breaking.
+NARRATION: Level: advanced. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -270,7 +260,6 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Baby Freeze: A basic static pose with the body supported by hands and knees.
 NARRATION: Step 2: Windmill: A power move involving continuous rotation on the upper back.
-NARRATION: Drill: Flare practice.
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 5
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -279,7 +268,6 @@ COUNTS: 1-2-3-4-5 · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Six-step: A foundational floorwork sequence of six steps.
 NARRATION: Windmill: A power move where the dancer rotates on their upper back.
-NARRATION: Drill: Windmill momentum drills.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -289,7 +277,6 @@ COUNTS: 1-2-3-4-5 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Advanced floorwork combinations.
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -299,9 +286,7 @@ NARRATION: Improper technique during power moves can lead to wrist, shoulder, an
 NARRATION: Teachers of this dance warn against: landing on shoulder causing windmill burns
 NARRATION: Teachers of this dance warn against: not tucking the shoulder in
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Seated toprock movements focusing on arm and torso rhythm. · For children: Freeze dance game using basic toprock steps.
 MUSIC: silence
-OPTIONS: Seated or supported option: Seated toprock movements focusing on arm and torso rhythm. · For children: Freeze dance game using basic toprock steps. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4-5.
@@ -311,7 +296,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Execute a power move..
+NARRATION: You can now: the dancing it fully of Breaking.
 NARRATION: Breaking is a descendant of various African American dance traditions, including jazz dance and the 'Good Foot' style of James Brown, with potential influences from gymnastics, martial arts (Kung Fu films), and Capoeira.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

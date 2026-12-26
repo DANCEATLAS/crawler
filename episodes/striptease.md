@@ -2,7 +2,7 @@
 
 *Status: draft · built 2026-12-26 · judge 9.35 · 7/7 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): a verified recording to listen to; a hero video; licensed reference footage
+**Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; a hero video; licensed reference footage
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)
@@ -46,12 +46,13 @@ MUSIC: diegetic (the video's own sound), underscore under narration
 NARRATION: Music provides the atmospheric frame and tempo for the dancer's physical expression.
 NARRATION: In early vaudeville, burlesque, and British music halls, live pit bands played dramatic orchestrations, blues brass, and jazz beats tailored to the bump 'n grind.
 NARRATION: Listen for the Tenor saxophone, Muted trumpet, Drum kit, Bass guitar.
-NARRATION: The pulse is 4/4 at about 80 beats a minute.
+NARRATION: The pulse is 4/4.
 NARRATION: A slow, low-register brass and saxophone groove accompanied by steady snare backbeats and walking basslines, creating a tension-and-release cadence that mirrors the performer's deliberate undressing.
 ON SCREEN: Instrument names on screen as each is mentioned
 ON SCREEN: Listen later: You Can Leave Your Hat On — Joe Cocker
 ON SCREEN: Waveform or rhythm-pattern graphic: Heavy downbeat with syncopated blues shuffle or driving contemporary percussion accentuating hip thrusts and garment releases.
 MUSIC: the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original
+NEEDS: tempo
 
 ### 6. The costume and the setting (60 s) · `costume`
 NARRATION: Costuming is fundamental to striptease because the dance cannot exist without clothes to discard.
@@ -91,11 +92,11 @@ NARRATION: Sources: 5 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master theatrical posture, eye contact, and the burlesque walk. · 13 min
+## Chapter 1 · First steps — the first steps of Striptease · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master theatrical posture, eye contact, and the burlesque walk..
-NARRATION: Level: Foundations. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Striptease.
+NARRATION: Level: beginner. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -111,14 +112,14 @@ NARRATION: Count: 1-2-3-4 then 5-6-7-8 (eight counts, two bars). The meter is 4/
 NARRATION: Rhythm pattern: Heavy downbeat with syncopated blues shuffle or driving contemporary percussion accentuating hip thrusts and garment releases..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 56 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Stately strut across the floor while establishing unbroken eye contact with the audience
 NARRATION: Step 2: Torso and shoulder roll to loosen outer garments such as coats, capes, or jackets
 NARRATION: Footwork from the sources: Gliding theatrical walks, heel-to-toe struts, slow pivot turns, and grounded stances supporting hip movements.
-NARRATION: Drill: Practice 8-count slow heel-to-toe stage walking with hands resting on hips.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -127,7 +128,6 @@ COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Slow peel and removal of long gloves, pulling each finger rhythmically
 NARRATION: Step 4: Rhythmic hip sway and pelvis isolation into a classic bump and grind movement
-NARRATION: Drill: Hold unbroken gaze with a single focal point while executing slow shoulder rolls.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
@@ -136,7 +136,6 @@ COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Perform standing pelvic tilts and lateral hip grinds to a 75 BPM rhythm.
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -150,22 +149,22 @@ MUSIC: silence
 NARRATION: Count-in: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 80 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master theatrical posture, eye contact, and the burlesque walk..
+NARRATION: You can now: the first steps of Striptease.
 NARRATION: Striptease functions primarily as erotic entertainment, social spectacle, and adult nightlife, though it also appears as sexual play between partners and in private celebrations such as bachelor and bachelorette parties.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Seamlessly integrate clothing removal into fluid physical movement. · 13 min
+## Chapter 2 · Building the dance — the building the dance of Striptease · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Seamlessly integrate clothing removal into fluid physical movement..
-NARRATION: Level: Garment Manipulation. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Striptease.
+NARRATION: Level: intermediate. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -181,13 +180,13 @@ NARRATION: Count: 1-2-3-4 then 5-6-7-8 (eight counts, two bars). The meter is 4/
 NARRATION: Rhythm pattern: Heavy downbeat with syncopated blues shuffle or driving contemporary percussion accentuating hip thrusts and garment releases..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 56 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Shimmy of the shoulders and bust to loosen chest fastenings or unfasten bodices
 NARRATION: Step 2: Strategic delay posture, using detached garments or hands to veil exposed body contours
-NARRATION: Drill: Execute the 4-count glove peel using opposite fingertips while maintaining an arched torso.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -197,7 +196,6 @@ COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
 NARRATION: Step 3: Transition down to a prop chair or floor level for slow leg extensions and stocking removal
 NARRATION: The Bump and Grind: An exaggerated pelvic thrust followed by circular rotational grinding of the hips.
 NARRATION: The Shimmy: Rapid alternating vibration of the shoulders and bust designed to agitate loose fabric.
-NARRATION: Drill: Practice unbuttoning an outer jacket while performing slow hip circles.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -207,7 +205,6 @@ COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Hold a piece of fabric in front of the torso, dropping and catching it on precise musical accents.
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -221,22 +218,22 @@ MUSIC: silence
 NARRATION: Count-in: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).
 NARRATION: Full tempo, the whole sequence, twice. Formation: Solo performance occupying a linear stage path, floor circle, or vertical space around a pole or chair.
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 80 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Seamlessly integrate clothing removal into fluid physical movement..
+NARRATION: You can now: the building the dance of Striptease.
 NARRATION: Iconic figures include Dutch dancer Mata Hari, who debuted her progressive disrobing act at the Musée Guimet in 1905; American burlesque legends Gypsy Rose Lee, Sally Rand, and Georgia Sothern; French revue stars Germaine Aymos and Josephine Baker; British theatre producer Phyllis Dixey; San Francisco pioneer Carol Doda; modern burlesque revivalist Dita Von Teese; and male revue companies like the Chippendales.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Coordinate level changes, chair work, and deliberate tease delays. · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Striptease · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Coordinate level changes, chair work, and deliberate tease delays..
-NARRATION: Level: Floorwork and Concealment. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Striptease.
+NARRATION: Level: advanced. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -252,13 +249,13 @@ NARRATION: Count: 1-2-3-4 then 5-6-7-8 (eight counts, two bars). The meter is 4/
 NARRATION: Rhythm pattern: Heavy downbeat with syncopated blues shuffle or driving contemporary percussion accentuating hip thrusts and garment releases..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 56 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Strategic delay posture, using detached garments or hands to veil exposed body contours
 NARRATION: Step 2: Transition down to a prop chair or floor level for slow leg extensions and stocking removal
-NARRATION: Drill: Descend gracefully to a seated chair position while sustaining leg extensions.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -267,7 +264,6 @@ COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: The Fan Concealment: Manipulating large feather fans to alternately reveal and shield the nude body while holding static poses.
 NARRATION: The Glove Peel: Slow, methodical removal of satin gloves using teeth or gentle fingertip tugs in time with the music.
-NARRATION: Drill: Perform a burlesque shimmy while gradually loosening an inner strap or tie.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -277,7 +273,6 @@ COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Transition from floor back to standing using a chair or prop without breaking performance rhythm.
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -291,11 +286,11 @@ MUSIC: silence
 NARRATION: Count-in: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).
 NARRATION: Full tempo, the whole sequence, twice. Formation: Solo performance occupying a linear stage path, floor circle, or vertical space around a pole or chair.
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 80 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Coordinate level changes, chair work, and deliberate tease delays..
+NARRATION: You can now: the dancing it fully of Striptease.
 NARRATION: Tracing lines through theatrical pantomime, Ottoman-era Ghawazee dances documented by French travelers, and 19th-century hoochie-coochie fairground shows, striptease evolved into early 20th-century American burlesque and Parisian cabaret effeuillage.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts
@@ -304,9 +299,9 @@ MUSIC: theme (10 s)
 
 ## Music brief (original, copyright-free)
 
-Original instrumental composition in the musical world of Striptease (France, United States, United Kingdom). Meter 4/4. Tempo about 80 bpm. Rhythm pattern: Heavy downbeat with syncopated blues shuffle or driving contemporary percussion accentuating hip thrusts and garment releases.. Instruments: Tenor saxophone, Muted trumpet, Drum kit, Bass guitar, Brass section, Synthesizer. Vocal style: Sensual, raspy, or theatrical vocals, often absent during solo instrumental breaks.. Form: Verse-chorus or 12-bar blues progression featuring distinct musical swells and climaxes aligned with costume reveals.. Mood: seductive, playful, taunting, rhythmic, theatrical. It should sound like this: A slow, low-register brass and saxophone groove accompanied by steady snare backbeats and walking basslines, creating a tension-and-release cadence that mirrors the performer's deliberate undressing. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
+Original instrumental composition in the musical world of Striptease (France, United States, United Kingdom). Meter 4/4. Rhythm pattern: Heavy downbeat with syncopated blues shuffle or driving contemporary percussion accentuating hip thrusts and garment releases.. Instruments: Tenor saxophone, Muted trumpet, Drum kit, Bass guitar, Brass section, Synthesizer. Vocal style: Sensual, raspy, or theatrical vocals, often absent during solo instrumental breaks.. Form: Verse-chorus or 12-bar blues progression featuring distinct musical swells and climaxes aligned with costume reveals.. Mood: seductive, playful, taunting, rhythmic, theatrical. It should sound like this: A slow, low-register brass and saxophone groove accompanied by steady snare backbeats and walking basslines, creating a tension-and-release cadence that mirrors the performer's deliberate undressing. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
 
-Tracks: theme (cold open and closing, 30 s); underscore (narration bed, low dynamics, 180 s); lesson_slow (chapters: step practice, 240 s, 56 bpm); lesson_full (chapters: dance it to the music, 240 s, 80 bpm)
+Tracks: theme (cold open and closing, 30 s); underscore (narration bed, low dynamics, 180 s); lesson_slow (chapters: step practice, 240 s); lesson_full (chapters: dance it to the music, 240 s)
 
 Listen before composing (never copy): You Can Leave Your Hat On — Joe Cocker
 

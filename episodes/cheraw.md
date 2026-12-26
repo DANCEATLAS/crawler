@@ -87,11 +87,11 @@ NARRATION: Sources: 2 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master steady in-and-out stepping timing over stationary floor markers · 13 min
+## Chapter 1 · First steps — the first steps of Cheraw (Bamboo dance) · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master steady in-and-out stepping timing over stationary floor markers.
-NARRATION: Level: Beginner. Difficulty of the dance overall: advanced.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Cheraw (Bamboo dance).
+NARRATION: Level: beginner. Difficulty of the dance overall: advanced.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -115,7 +115,6 @@ NEEDS: tempo, meter
 NARRATION: Step 1: Step into the opening between horizontal bamboo staves as they part
 NARRATION: Step 2: Perform a controlled hop on one foot inside the bamboo box
 NARRATION: Footwork from the sources: Stepping in and out of opening bamboo poles, crossing over staves, controlled hops, slides, and glides
-NARRATION: Drill: Counted stepping drill entering and exiting a marked floor box on beat 1 and 3
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -123,7 +122,6 @@ MUSIC: lesson_slow
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Slide foot outward past the bamboo before the staves close
 NARRATION: Step 4: Execute a gliding step across the parallel poles in time with the percussion beat
-NARRATION: Drill: Side-to-side gliding drill over stationary lines
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 
@@ -138,9 +136,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Stepping out of sync with the bamboo strike pattern to prevent ankles from being caught between clashing staves
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform arm swaying movements mimicking tree branches and bird flight from a seated chair position while tapping feet to the bamboo rhythm without physical staves. · For children: Jump-the-Grid game using soft foam sticks or marked floor squares instead of heavy bamboo poles.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform arm swaying movements mimicking tree branches and bird flight from a seated chair position while tapping feet to the bamboo rhythm without physical staves. · For children: Jump-the-Grid game using soft foam sticks or marked floor squares instead of heavy bamboo poles. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: .
@@ -150,18 +146,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master steady in-and-out stepping timing over stationary floor markers.
+NARRATION: You can now: the first steps of Cheraw (Bamboo dance).
 NARRATION: Cheraw is showcased during community gatherings, weddings, and national events across Mizoram as a prominent cultural symbol of Mizo identity.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Synchronize hops and slides with slow-moving bamboo staves · 13 min
+## Chapter 2 · Building the dance — the building the dance of Cheraw (Bamboo dance) · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Synchronize hops and slides with slow-moving bamboo staves.
-NARRATION: Level: Intermediate. Difficulty of the dance overall: advanced.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Cheraw (Bamboo dance).
+NARRATION: Level: intermediate. Difficulty of the dance overall: advanced.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -184,7 +180,6 @@ NEEDS: tempo, meter
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Step into the opening between horizontal bamboo staves as they part
 NARRATION: Step 2: Perform a controlled hop on one foot inside the bamboo box
-NARRATION: Drill: Low-speed bamboo clapping entry and exit drill
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -194,7 +189,6 @@ NARRATION: Step 3: Slide foot outward past the bamboo before the staves close
 NARRATION: Step 4: Execute a gliding step across the parallel poles in time with the percussion beat
 NARRATION: Tree Sway: Arm and torso movements imitating the natural swaying of trees
 NARRATION: Bird Flight: Choreographic gestures representing the flight of birds
-NARRATION: Drill: Tree sway arm alignment while maintaining lower body step cadence
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -210,9 +204,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Stepping out of sync with the bamboo strike pattern to prevent ankles from being caught between clashing staves
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform arm swaying movements mimicking tree branches and bird flight from a seated chair position while tapping feet to the bamboo rhythm without physical staves. · For children: Jump-the-Grid game using soft foam sticks or marked floor squares instead of heavy bamboo poles.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform arm swaying movements mimicking tree branches and bird flight from a seated chair position while tapping feet to the bamboo rhythm without physical staves. · For children: Jump-the-Grid game using soft foam sticks or marked floor squares instead of heavy bamboo poles. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: .
@@ -222,17 +214,17 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Synchronize hops and slides with slow-moving bamboo staves.
+NARRATION: You can now: the building the dance of Cheraw (Bamboo dance).
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Execute full speed accelerating footwork and natural mimicry gestures · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Cheraw (Bamboo dance) · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Execute full speed accelerating footwork and natural mimicry gestures.
-NARRATION: Level: Advanced. Difficulty of the dance overall: advanced.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Cheraw (Bamboo dance).
+NARRATION: Level: advanced. Difficulty of the dance overall: advanced.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -255,7 +247,6 @@ NEEDS: tempo, meter
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Slide foot outward past the bamboo before the staves close
 NARRATION: Step 2: Execute a gliding step across the parallel poles in time with the percussion beat
-NARRATION: Drill: Accelerating bamboo tempo drill up to peak speed
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -263,7 +254,6 @@ MUSIC: lesson_slow
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Tree Sway: Arm and torso movements imitating the natural swaying of trees
 NARRATION: Bird Flight: Choreographic gestures representing the flight of birds
-NARRATION: Drill: Bird flight arm movements integrated with rapid hops and glides
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -279,9 +269,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Stepping out of sync with the bamboo strike pattern to prevent ankles from being caught between clashing staves
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform arm swaying movements mimicking tree branches and bird flight from a seated chair position while tapping feet to the bamboo rhythm without physical staves. · For children: Jump-the-Grid game using soft foam sticks or marked floor squares instead of heavy bamboo poles.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform arm swaying movements mimicking tree branches and bird flight from a seated chair position while tapping feet to the bamboo rhythm without physical staves. · For children: Jump-the-Grid game using soft foam sticks or marked floor squares instead of heavy bamboo poles. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: .
@@ -291,7 +279,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Execute full speed accelerating footwork and natural mimicry gestures.
+NARRATION: You can now: the dancing it fully of Cheraw (Bamboo dance).
 NARRATION: Cheraw belongs to the broader tradition of Indian folk dances and bamboo pole dances practiced across Northeast India and South Asia.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

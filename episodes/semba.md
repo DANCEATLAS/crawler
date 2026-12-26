@@ -91,11 +91,11 @@ NARRATION: Sources: 6 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Establish the basic connection and partner frame · 13 min
+## Chapter 1 · First steps — the first steps of Semba · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Establish the basic connection and partner frame.
-NARRATION: Level: Beginner. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Semba.
+NARRATION: Level: beginner. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -119,7 +119,6 @@ NEEDS: tempo
 NARRATION: Step 1: Partner embrace with the man's hand on the woman's waist
 NARRATION: Step 2: Rapid forward and lateral walking steps for the woman
 NARRATION: Footwork from the sources: Rapid walking steps for the woman paired with playful steps and caprioles by the man
-NARRATION: Drill: Posture and hold alignment
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -128,7 +127,6 @@ COUNTS: 1-2-together · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Playful leading steps and caprioles executed by the man
 NARRATION: Step 4: The umbigada belly-contact movement
-NARRATION: Drill: Basic weight transfer to rhythm
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-2-together · repetitions: 3
@@ -145,9 +143,7 @@ MUSIC: lesson_slow then lesson_full
 NARRATION: Teachers of this dance warn against: staggering feet when bringing them together
 NARRATION: Teachers of this dance warn against: having space between the feet
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Seated upper-body and arm framing version focusing on rhythm and shoulder gestures · For children: A playful rhythm-following partner game focusing on quick steps and responsive movement
 MUSIC: silence
-OPTIONS: Seated or supported option: Seated upper-body and arm framing version focusing on rhythm and shoulder gestures · For children: A playful rhythm-following partner game focusing on quick steps and responsive movement (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-together.
@@ -157,18 +153,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Establish the basic connection and partner frame.
+NARRATION: You can now: the first steps of Semba.
 NARRATION: The lyrics of semba function as witty rhetoric, cautionary tales, and storytelling reflections on daily life and social events.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Execute rapid walking steps and lead dynamics · 13 min
+## Chapter 2 · Building the dance — the building the dance of Semba · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Execute rapid walking steps and lead dynamics.
-NARRATION: Level: Intermediate. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Semba.
+NARRATION: Level: intermediate. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -191,7 +187,6 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Partner embrace with the man's hand on the woman's waist
 NARRATION: Step 2: Rapid forward and lateral walking steps for the woman
-NARRATION: Drill: Woman's rapid walking footwork
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -202,7 +197,6 @@ NARRATION: Step 3: Playful leading steps and caprioles executed by the man
 NARRATION: Step 4: The umbigada belly-contact movement
 NARRATION: Umbigada: The man pulls his partner close by the waist until their bellies touch.
 NARRATION: Caprioles and playful steps: Dynamic, entertaining footwork executed by the man while the woman walks rapidly.
-NARRATION: Drill: Man's playful steps
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -220,9 +214,7 @@ MUSIC: lesson_slow then lesson_full
 NARRATION: Teachers of this dance warn against: staggering feet when bringing them together
 NARRATION: Teachers of this dance warn against: having space between the feet
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Seated upper-body and arm framing version focusing on rhythm and shoulder gestures · For children: A playful rhythm-following partner game focusing on quick steps and responsive movement
 MUSIC: silence
-OPTIONS: Seated or supported option: Seated upper-body and arm framing version focusing on rhythm and shoulder gestures · For children: A playful rhythm-following partner game focusing on quick steps and responsive movement (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-together.
@@ -232,18 +224,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Execute rapid walking steps and lead dynamics.
+NARRATION: You can now: the building the dance of Semba.
 NARRATION: Key historical and modern figures include guitarist Liceu Vieira Dias of N'gola Ritmos, singer Carlos Burity, and internationally acclaimed artist Barceló de Carvalho, known as Bonga.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Incorporate the umbigada and musicality · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Semba · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Incorporate the umbigada and musicality.
-NARRATION: Level: Advanced. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Semba.
+NARRATION: Level: advanced. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -266,7 +258,6 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Playful leading steps and caprioles executed by the man
 NARRATION: Step 2: The umbigada belly-contact movement
-NARRATION: Drill: Timing the close-pull belly touch
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -275,7 +266,6 @@ COUNTS: 1-2-together · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Umbigada: The man pulls his partner close by the waist until their bellies touch.
 NARRATION: Caprioles and playful steps: Dynamic, entertaining footwork executed by the man while the woman walks rapidly.
-NARRATION: Drill: Improvisation with percussive breaks
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -293,9 +283,7 @@ MUSIC: lesson_slow then lesson_full
 NARRATION: Teachers of this dance warn against: staggering feet when bringing them together
 NARRATION: Teachers of this dance warn against: having space between the feet
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Seated upper-body and arm framing version focusing on rhythm and shoulder gestures · For children: A playful rhythm-following partner game focusing on quick steps and responsive movement
 MUSIC: silence
-OPTIONS: Seated or supported option: Seated upper-body and arm framing version focusing on rhythm and shoulder gestures · For children: A playful rhythm-following partner game focusing on quick steps and responsive movement (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-together.
@@ -305,7 +293,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Incorporate the umbigada and musicality.
+NARRATION: You can now: the dancing it fully of Semba.
 NARRATION: Semba is closely related to Kazukuta and Kabetula (carnival music), and serves as the direct predecessor to kizomba, kuduro, and Angolan rumba.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

@@ -2,7 +2,7 @@
  "slug": "garba",
  "name": "Garba",
  "pack_version": "e2",
- "built_at": "2026-12-26T03:48:17Z",
+ "built_at": "2026-12-26T07:57:19Z",
  "researched_at": "2026-12-21T20:07:46Z",
  "qc_score": 10.0,
  "status": "withheld-chapters",
@@ -125,7 +125,7 @@
      "Traditional Garba music relies on a combination of percussive and melodic instrumentation.",
      "Central percussion is provided by the *dhol* and *dholak* (Indian double-headed drums), accompanied by metallic cymbals.",
      "Listen for the dhol, dholak, cymbals, shehnai.",
-     "The pulse is 4/4 or 2/4 cyclic percussive meter at about 80 beats a minute.",
+     "The pulse is 4/4 or 2/4 cyclic percussive meter.",
      "Garba music is defined by heavy percussive beats on the dhol and dholak, accompanied by high-pitched shehnai melody lines and clapped unison singing that steadily speeds up throughout the performance."
     ],
     "on_screen": [
@@ -133,7 +133,10 @@
      "Verified recording — MISSING",
      "Waveform or rhythm-pattern graphic: Driving percussive dhol/dholak rhythm with metallic cymbal syncopation building in tempo."
     ],
-    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original"
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "tempo"
+    ]
    },
    {
     "code": "costume",
@@ -214,7 +217,7 @@
   "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
   "rights_status": "not_assessed",
   "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
-  "tempo_bpm": 80,
+  "tempo_bpm": null,
   "meter": "4/4 or 2/4 cyclic percussive meter",
   "rhythm_pattern": "Driving percussive dhol/dholak rhythm with metallic cymbal syncopation building in tempo.",
   "instruments": [
@@ -234,7 +237,7 @@
   ],
   "sound_description": "Garba music is defined by heavy percussive beats on the dhol and dholak, accompanied by high-pitched shehnai melody lines and clapped unison singing that steadily speeds up throughout the performance.",
   "listen_before_composing": [],
-  "prompt": "Original instrumental composition in the musical world of Garba (India). Meter 4/4 or 2/4 cyclic percussive meter. Tempo about 80 bpm. Rhythm pattern: Driving percussive dhol/dholak rhythm with metallic cymbal syncopation building in tempo.. Instruments: dhol, dholak, cymbals, shehnai. Vocal style: Unison devotional singing of traditional Garba lyrics.. Form: Devotional verse-chorus structure accelerating continuously from slow introduction to fast climax.. Mood: devotional, festive, energetic, joyous, inclusive. It should sound like this: Garba music is defined by heavy percussive beats on the dhol and dholak, accompanied by high-pitched shehnai melody lines and clapped unison singing that steadily speeds up throughout the performance. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "prompt": "Original instrumental composition in the musical world of Garba (India). Meter 4/4 or 2/4 cyclic percussive meter. Rhythm pattern: Driving percussive dhol/dholak rhythm with metallic cymbal syncopation building in tempo.. Instruments: dhol, dholak, cymbals, shehnai. Vocal style: Unison devotional singing of traditional Garba lyrics.. Form: Devotional verse-chorus structure accelerating continuously from slow introduction to fast climax.. Mood: devotional, festive, energetic, joyous, inclusive. It should sound like this: Garba music is defined by heavy percussive beats on the dhol and dholak, accompanied by high-pitched shehnai melody lines and clapped unison singing that steadily speeds up throughout the performance. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
   "tracks": [
    {
     "id": "theme",
@@ -250,13 +253,13 @@
     "id": "lesson_slow",
     "use": "chapters: step practice",
     "length_s": 240,
-    "tempo_bpm": 56
+    "tempo_bpm": null
    },
    {
     "id": "lesson_full",
     "use": "chapters: dance it to the music",
     "length_s": 240,
-    "tempo_bpm": 80
+    "tempo_bpm": null
    }
   ],
   "rules": [
@@ -358,6 +361,7 @@
  },
  "teaching_formula": null,
  "gaps": [
+  "tempo (bpm)",
   "a verified recording to listen to",
   "two or more connections"
  ],
@@ -371,6 +375,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "4fa3e1bf4b88c1f48f0d6d90ea93736b3e72b88f97a8dcd8378a0192f006ae5d",
+ "input_fingerprint": "e9bf14cffa7351750b10659a29b5d24d3dfaf2226322f605b97912c2323ba2f5",
  "hero_checked": "pass"
 }

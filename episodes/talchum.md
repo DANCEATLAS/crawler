@@ -92,11 +92,11 @@ NARRATION: Sources: 5 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Mastering the Hansam · 13 min
+## Chapter 1 · First steps — the first steps of Talchum · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Mastering the Hansam.
-NARRATION: Level: 1. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Talchum.
+NARRATION: Level: beginner. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -119,7 +119,6 @@ NEEDS: tempo, meter
 NARRATION: Step 1: Sangjwachum (Ritual purification dance)
 NARRATION: Step 2: Hansam-nori (Flicking long sleeve extensions)
 NARRATION: Footwork from the sources: Rhythmic stepping coordinated with drum beats; includes jumping in the lion dance.
-NARRATION: Drill: Basic sleeve flicking
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -128,7 +127,6 @@ COUNTS: 1-2-3-4 · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Mime-based character walks
 NARRATION: Step 4: Sajachum (Coordinated lion movement)
-NARRATION: Drill: Coordinating arm tosses with a steady beat
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4 · repetitions: 3
@@ -144,9 +142,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid performing without the appropriate mask for the specific character role.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Focus on the 'hansam' sleeve movements and upper body gestures while seated. · For children: A 'follow the leader' game where children mimic the walks of different animals or characters.
 MUSIC: silence
-OPTIONS: Seated or supported option: Focus on the 'hansam' sleeve movements and upper body gestures while seated. · For children: A 'follow the leader' game where children mimic the walks of different animals or characters. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4.
@@ -156,18 +152,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Mastering the Hansam.
+NARRATION: You can now: the first steps of Talchum.
 NARRATION: Traditionally performed on the First Full Moon, Buddha's Birthday, Dano, and Chuseok.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Character Walks · 13 min
+## Chapter 2 · Building the dance — the building the dance of Talchum · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Character Walks.
-NARRATION: Level: 2. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Talchum.
+NARRATION: Level: intermediate. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -189,7 +185,6 @@ NEEDS: tempo, meter
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Sangjwachum (Ritual purification dance)
 NARRATION: Step 2: Hansam-nori (Flicking long sleeve extensions)
-NARRATION: Drill: The 'Monk's bounce'
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -200,7 +195,6 @@ NARRATION: Step 3: Mime-based character walks
 NARRATION: Step 4: Sajachum (Coordinated lion movement)
 NARRATION: Hansam-nori: Rhythmic flicking and tossing of long sleeve extensions to emphasize gestures.
 NARRATION: Sajachum: A two-person lion dance mimicking the movements of a beast.
-NARRATION: Drill: The 'Aristocrat's exaggerated stride'
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -217,9 +211,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid performing without the appropriate mask for the specific character role.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Focus on the 'hansam' sleeve movements and upper body gestures while seated. · For children: A 'follow the leader' game where children mimic the walks of different animals or characters.
 MUSIC: silence
-OPTIONS: Seated or supported option: Focus on the 'hansam' sleeve movements and upper body gestures while seated. · For children: A 'follow the leader' game where children mimic the walks of different animals or characters. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4.
@@ -229,18 +221,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Character Walks.
+NARRATION: You can now: the building the dance of Talchum.
 NARRATION: Historical figures include the Silla-era Cheoyong, whose face became a mask to ward off the smallpox spirit.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Ensemble Interaction · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Talchum · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Ensemble Interaction.
-NARRATION: Level: 3. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Talchum.
+NARRATION: Level: advanced. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -262,7 +254,6 @@ NEEDS: tempo, meter
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Mime-based character walks
 NARRATION: Step 2: Sajachum (Coordinated lion movement)
-NARRATION: Drill: Call and response with an audience
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -271,7 +262,6 @@ COUNTS: 1-2-3-4 · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Hansam-nori: Rhythmic flicking and tossing of long sleeve extensions to emphasize gestures.
 NARRATION: Sajachum: A two-person lion dance mimicking the movements of a beast.
-NARRATION: Drill: Basic two-person lion coordination
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -288,9 +278,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid performing without the appropriate mask for the specific character role.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Focus on the 'hansam' sleeve movements and upper body gestures while seated. · For children: A 'follow the leader' game where children mimic the walks of different animals or characters.
 MUSIC: silence
-OPTIONS: Seated or supported option: Focus on the 'hansam' sleeve movements and upper body gestures while seated. · For children: A 'follow the leader' game where children mimic the walks of different animals or characters. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4.
@@ -300,7 +288,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Ensemble Interaction.
+NARRATION: You can now: the dancing it fully of Talchum.
 NARRATION: The tradition descends from Silla-era mask plays and Goryeo court dramas.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

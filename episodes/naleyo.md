@@ -88,11 +88,11 @@ NARRATION: Sources: 2 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Establish facing orientation and prepare the body for spring mechanics. · 13 min
+## Chapter 1 · First steps — the first steps of Naleyo · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Establish facing orientation and prepare the body for spring mechanics..
-NARRATION: Level: Level 1: Line Alignment and Posture. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Naleyo.
+NARRATION: Level: beginner. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -114,7 +114,6 @@ NEEDS: tempo, meter
 NARRATION: Step 1: Form two opposing, parallel lines with men in one line and women in the other, directly facing across the floor.
 NARRATION: Step 2: Engage the core and bend both knees to prepare an explosive vertical rebound.
 NARRATION: Footwork from the sources: Two-footed takeoff and landing executing continuous high vertical jumps facing an opposing line.
-NARRATION: Drill: Stand facing an opposite partner at a distance of three meters with shoulders relaxed.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -122,7 +121,6 @@ MUSIC: lesson_slow
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Jump straight up off both feet, driving vertically into the air while keeping the torso upright and maintaining eye contact with the opposite line.
 NARRATION: Step 4: Land softly on the balls of both feet with knees flexed, keeping the rhythm steady.
-NARRATION: Drill: Practice rhythmic knee bounces and ankle pre-loading without leaving the floor.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 
@@ -130,7 +128,6 @@ MUSIC: lesson_slow
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Maintain direct forward gaze to simulate courtship engagement across the line.
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -138,9 +135,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid stiff-legged landings or collapsing forward at the waist; ensure joint absorption on each descent.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform seated rhythmic torso lifts and alternating heel stomps to match the drum cadence, accompanied by forward-reaching courtship arm gestures. · For children: A mirror-jumping partner game where children face each other in two lines and take turns leading leaps while matching jump heights.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform seated rhythmic torso lifts and alternating heel stomps to match the drum cadence, accompanied by forward-reaching courtship arm gestures. · For children: A mirror-jumping partner game where children face each other in two lines and take turns leading leaps while matching jump heights. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: .
@@ -150,18 +145,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Establish facing orientation and prepare the body for spring mechanics..
+NARRATION: You can now: the first steps of Naleyo.
 NARRATION: Naleyo is held annually after the harvest season as a wooing and courtship celebration.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Execute clean vertical jumps with controlled landings. · 13 min
+## Chapter 2 · Building the dance — the building the dance of Naleyo · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Execute clean vertical jumps with controlled landings..
-NARRATION: Level: Level 2: The Vertical Rebound. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Naleyo.
+NARRATION: Level: intermediate. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -181,14 +176,12 @@ NEEDS: tempo, meter
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Women step forward from their line to designate and dance facing their chosen partner.
-NARRATION: Drill: Perform two-foot vertical jumps focusing on upward spring rather than horizontal distance.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: High courtship leap: A vigorous vertical jump performed while directly facing an opposing partner across the dancing lines.
-NARRATION: Drill: Drill soft toe-to-heel landings with knee absorption to protect joints.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -197,7 +190,6 @@ MUSIC: lesson_slow
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Coordinate elevation cycles to the pulse of drum strikes.
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -205,9 +197,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid stiff-legged landings or collapsing forward at the waist; ensure joint absorption on each descent.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform seated rhythmic torso lifts and alternating heel stomps to match the drum cadence, accompanied by forward-reaching courtship arm gestures. · For children: A mirror-jumping partner game where children face each other in two lines and take turns leading leaps while matching jump heights.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform seated rhythmic torso lifts and alternating heel stomps to match the drum cadence, accompanied by forward-reaching courtship arm gestures. · For children: A mirror-jumping partner game where children face each other in two lines and take turns leading leaps while matching jump heights. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: .
@@ -217,17 +207,17 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Execute clean vertical jumps with controlled landings..
+NARRATION: You can now: the building the dance of Naleyo.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Integrate line-based partner selection with continuous elevation. · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Naleyo · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Integrate line-based partner selection with continuous elevation..
-NARRATION: Level: Level 3: Partner Selection and Synchronization. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Naleyo.
+NARRATION: Level: advanced. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -248,14 +238,12 @@ NEEDS: tempo, meter
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Land softly on the balls of both feet with knees flexed, keeping the rhythm steady.
 NARRATION: Step 2: Women step forward from their line to designate and dance facing their chosen partner.
-NARRATION: Drill: Execute facing jumps while mirroring the elevation timing of the opposing line partner.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: High courtship leap: A vigorous vertical jump performed while directly facing an opposing partner across the dancing lines.
-NARRATION: Drill: Incorporate advancing steps for lead dancers to establish partner pairing.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -264,7 +252,6 @@ MUSIC: lesson_slow
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Sustain continuous jump sequences over extended musical phrases.
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -272,9 +259,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid stiff-legged landings or collapsing forward at the waist; ensure joint absorption on each descent.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform seated rhythmic torso lifts and alternating heel stomps to match the drum cadence, accompanied by forward-reaching courtship arm gestures. · For children: A mirror-jumping partner game where children face each other in two lines and take turns leading leaps while matching jump heights.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform seated rhythmic torso lifts and alternating heel stomps to match the drum cadence, accompanied by forward-reaching courtship arm gestures. · For children: A mirror-jumping partner game where children face each other in two lines and take turns leading leaps while matching jump heights. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: .
@@ -284,7 +269,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Integrate line-based partner selection with continuous elevation..
+NARRATION: You can now: the dancing it fully of Naleyo.
 NARRATION: Categorized as a Ugandan folk dance within the Nilotic agro-pastoral heritage of the Karamajong people of North Eastern Uganda.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

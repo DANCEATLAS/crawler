@@ -91,11 +91,11 @@ NARRATION: Sources: 5 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the seated posture and upper-body shoulder isolation. · 13 min
+## Chapter 1 · First steps — the first steps of Mongol Biyelgee · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the seated posture and upper-body shoulder isolation..
-NARRATION: Level: Foundation. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Mongol Biyelgee.
+NARRATION: Level: beginner. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -119,7 +119,6 @@ NEEDS: tempo, meter
 NARRATION: Step 1: Assume a cross-legged, half-seated, or deep squatting position before the central floor area.
 NARRATION: Step 2: Incline upper torso slightly forward while maintaining a stable seated base.
 NARRATION: Footwork from the sources: Feet remain stationary on the ground without traveling steps due to restricted ger hearth space.
-NARRATION: Drill: Practice sitting cross-legged while keeping the spine neutral and head steady.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -127,7 +126,6 @@ MUSIC: lesson_slow
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Execute rhythmic shoulder isolations (rolling forward and backward to the musical beat).
 NARRATION: Step 4: Extend arms outward, using wrist flicking and finger articulation to mimic household gestures such as milking or sewing.
-NARRATION: Drill: Perform alternating forward and backward shoulder rolls to rhythmic counts.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 
@@ -135,7 +133,6 @@ MUSIC: lesson_slow
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Combine chest flexes with steady breathing while grounded.
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -143,9 +140,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid moving feet across the floor or using room-wide traveling steps, as traditional execution is spatially restricted.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform cross-legged or in a standard chair, focusing strictly on shoulder rolls, chest movements, and hand gestures. · For children: Pantomime nomadic daily tasks (milking, cooking, sewing) in a seated circle to the rhythm of string music.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform cross-legged or in a standard chair, focusing strictly on shoulder rolls, chest movements, and hand gestures. · For children: Pantomime nomadic daily tasks (milking, cooking, sewing) in a seated circle to the rhythm of string music. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: .
@@ -155,18 +150,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the seated posture and upper-body shoulder isolation..
+NARRATION: You can now: the first steps of Mongol Biyelgee.
 NARRATION: Biyelgee is performed during major family and community events, including weddings, seasonal feasts, labor celebrations, and ethnic gatherings.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Integrate hand and arm gestures representing nomadic daily tasks. · 13 min
+## Chapter 2 · Building the dance — the building the dance of Mongol Biyelgee · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Integrate hand and arm gestures representing nomadic daily tasks..
-NARRATION: Level: Expression. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Mongol Biyelgee.
+NARRATION: Level: intermediate. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -189,7 +184,6 @@ NEEDS: tempo, meter
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Assume a cross-legged, half-seated, or deep squatting position before the central floor area.
 NARRATION: Step 2: Incline upper torso slightly forward while maintaining a stable seated base.
-NARRATION: Drill: Practice wrist turns mimicking hand-milking motions.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -199,7 +193,6 @@ NARRATION: Step 3: Execute rhythmic shoulder isolations (rolling forward and bac
 NARRATION: Step 4: Extend arms outward, using wrist flicking and finger articulation to mimic household gestures such as milking or sewing.
 NARRATION: Airag Cup Balance: Balancing cups filled with airag on the head, hands, or bent knees while performing upper-body shoulder isolations.
 NARRATION: Zakhchin Squat: Dancing while maintaining a low squat posture with the upper body inclined forward.
-NARRATION: Drill: Execute fluid arm sweeps representing sewing and weaving movements.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -215,9 +208,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid moving feet across the floor or using room-wide traveling steps, as traditional execution is spatially restricted.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform cross-legged or in a standard chair, focusing strictly on shoulder rolls, chest movements, and hand gestures. · For children: Pantomime nomadic daily tasks (milking, cooking, sewing) in a seated circle to the rhythm of string music.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform cross-legged or in a standard chair, focusing strictly on shoulder rolls, chest movements, and hand gestures. · For children: Pantomime nomadic daily tasks (milking, cooking, sewing) in a seated circle to the rhythm of string music. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: .
@@ -227,17 +218,17 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Integrate hand and arm gestures representing nomadic daily tasks..
+NARRATION: You can now: the building the dance of Mongol Biyelgee.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Perform regional prop-balancing techniques. · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Mongol Biyelgee · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Perform regional prop-balancing techniques..
-NARRATION: Level: Balance. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Mongol Biyelgee.
+NARRATION: Level: advanced. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -260,7 +251,6 @@ NEEDS: tempo, meter
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Execute rhythmic shoulder isolations (rolling forward and backward to the musical beat).
 NARRATION: Step 2: Extend arms outward, using wrist flicking and finger articulation to mimic household gestures such as milking or sewing.
-NARRATION: Drill: Maintain a stable head position while balancing a flat prop while isolating shoulders.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -268,7 +258,6 @@ MUSIC: lesson_slow
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Airag Cup Balance: Balancing cups filled with airag on the head, hands, or bent knees while performing upper-body shoulder isolations.
 NARRATION: Zakhchin Squat: Dancing while maintaining a low squat posture with the upper body inclined forward.
-NARRATION: Drill: Practice bent-knee outward positioning while maintaining steady upper-body rhythm.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -284,9 +273,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid moving feet across the floor or using room-wide traveling steps, as traditional execution is spatially restricted.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform cross-legged or in a standard chair, focusing strictly on shoulder rolls, chest movements, and hand gestures. · For children: Pantomime nomadic daily tasks (milking, cooking, sewing) in a seated circle to the rhythm of string music.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform cross-legged or in a standard chair, focusing strictly on shoulder rolls, chest movements, and hand gestures. · For children: Pantomime nomadic daily tasks (milking, cooking, sewing) in a seated circle to the rhythm of string music. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: .
@@ -296,7 +283,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Perform regional prop-balancing techniques..
+NARRATION: You can now: the dancing it fully of Mongol Biyelgee.
 NARRATION: Biyelgee represents the core historical lineage of Mongolian body dance, nurtured primarily by the Western Mongolian Oirat groups in Khovd and Uvs provinces.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

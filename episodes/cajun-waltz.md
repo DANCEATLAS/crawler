@@ -91,11 +91,11 @@ NARRATION: Sources: 7 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the grounded 1-2-3 footwork without vertical rise · 13 min
+## Chapter 1 · First steps — the first steps of Cajun Waltz · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the grounded 1-2-3 footwork without vertical rise.
-NARRATION: Level: Level 1. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Cajun Waltz.
+NARRATION: Level: beginner. Difficulty of the dance overall: beginner.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -119,7 +119,6 @@ NEEDS: tempo
 NARRATION: Step 1: Step forward or side on beat 1 with a smooth, level foot plant, keeping knees slightly softened to prevent vertical rise
 NARRATION: Step 2: Step on beat 2 with the opposite foot, matching the continuous gliding level
 NARRATION: Footwork from the sources: Smooth, flat gliding 1-2-3 steps without exaggerated heel leads or toe extensions
-NARRATION: Drill: Solo forward walking on beats 1-2-3 keeping a book or flat object balanced on the head
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -128,7 +127,6 @@ COUNTS: 1-2-3, 2-2-3 (three counts a bar) · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Close or step on beat 3, completing the 1-2-3 basic metric cell smoothly
 NARRATION: Step 4: Progress counterclockwise along the line of dance while executing slow couple rotations cheek-to-cheek
-NARRATION: Drill: Triangle pulse practice stepping deliberately on beat 1 followed by beats 2 and 3
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-2-3, 2-2-3 (three counts a bar) · repetitions: 3
@@ -137,7 +135,6 @@ COUNTS: 1-2-3, 2-2-3 (three counts a bar) · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Gliding weight transfers across the floor without bouncing on the balls of the feet
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -145,9 +142,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid vertical rise-and-fall bouncing, excessive theatrical arm pumping, or staying confined to a small static square.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform 1-2-3 toe-heel taps while seated, matching the 3/4 meter with gentle upper-torso sways in partner hold. · For children: Train Dance Waltz: Children pair up or form a train, gliding like flat boats across a bayou in 1-2-3 rhythm without lifting their heels off the floor.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform 1-2-3 toe-heel taps while seated, matching the 3/4 meter with gentle upper-torso sways in partner hold. · For children: Train Dance Waltz: Children pair up or form a train, gliding like flat boats across a bayou in 1-2-3 rhythm without lifting their heels off the floor. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3, 2-2-3 (three counts a bar).
@@ -157,18 +152,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the grounded 1-2-3 footwork without vertical rise.
+NARRATION: You can now: the first steps of Cajun Waltz.
 NARRATION: The waltz was central to Saturday night dances and family celebrations celebrating love and family life.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Establish the close partner frame and counterclockwise travel · 13 min
+## Chapter 2 · Building the dance — the building the dance of Cajun Waltz · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Establish the close partner frame and counterclockwise travel.
-NARRATION: Level: Level 2. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Cajun Waltz.
+NARRATION: Level: intermediate. Difficulty of the dance overall: beginner.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -191,7 +186,6 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Step forward or side on beat 1 with a smooth, level foot plant, keeping knees slightly softened to prevent vertical rise
 NARRATION: Step 2: Step on beat 2 with the opposite foot, matching the continuous gliding level
-NARRATION: Drill: Partner closed-frame hold alignment practice without stepping
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -202,7 +196,6 @@ NARRATION: Step 3: Close or step on beat 3, completing the 1-2-3 basic metric ce
 NARRATION: Step 4: Progress counterclockwise along the line of dance while executing slow couple rotations cheek-to-cheek
 NARRATION: Cheek-to-Cheek Glide: Smooth 1-2-3 travel step executed with faces touching or in very close proximity without bouncing
 NARRATION: Floor-Covering Turn: Rotational waltz step navigating the outer perimeter of the dancehall floor
-NARRATION: Drill: Travelling 1-2-3 along the perimeter line of dance in closed hold
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -212,7 +205,6 @@ COUNTS: 1-2-3, 2-2-3 (three counts a bar) · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Synchronizing steps cheek-to-cheek while maintaining steady chest contact
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -220,9 +212,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid vertical rise-and-fall bouncing, excessive theatrical arm pumping, or staying confined to a small static square.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform 1-2-3 toe-heel taps while seated, matching the 3/4 meter with gentle upper-torso sways in partner hold. · For children: Train Dance Waltz: Children pair up or form a train, gliding like flat boats across a bayou in 1-2-3 rhythm without lifting their heels off the floor.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform 1-2-3 toe-heel taps while seated, matching the 3/4 meter with gentle upper-torso sways in partner hold. · For children: Train Dance Waltz: Children pair up or form a train, gliding like flat boats across a bayou in 1-2-3 rhythm without lifting their heels off the floor. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3, 2-2-3 (three counts a bar).
@@ -232,18 +222,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Establish the close partner frame and counterclockwise travel.
+NARRATION: You can now: the building the dance of Cajun Waltz.
 NARRATION: Key musicians who established and preserved Cajun waltz music include Joe Falcon and Cléoma Breaux, who made the first commercial recording in 1928; Iry LeJeune, whose 1948 recording of 'La Valse du Pont d'Amour' helped launch a post-war traditional renaissance; and prominent traditional figures such as Amédé Ardoin, Dewey Segura, Wade Frugé, the Breaux Brothers, and Michael Doucet of BeauSoleil.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Execute smooth partner turns along the line of dance · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Cajun Waltz · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Execute smooth partner turns along the line of dance.
-NARRATION: Level: Level 3. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Cajun Waltz.
+NARRATION: Level: advanced. Difficulty of the dance overall: beginner.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -266,7 +256,6 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Close or step on beat 3, completing the 1-2-3 basic metric cell smoothly
 NARRATION: Step 2: Progress counterclockwise along the line of dance while executing slow couple rotations cheek-to-cheek
-NARRATION: Drill: Slow half-rotation turns across two measures of 3/4 time
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -275,7 +264,6 @@ COUNTS: 1-2-3, 2-2-3 (three counts a bar) · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Cheek-to-Cheek Glide: Smooth 1-2-3 travel step executed with faces touching or in very close proximity without bouncing
 NARRATION: Floor-Covering Turn: Rotational waltz step navigating the outer perimeter of the dancehall floor
-NARRATION: Drill: Navigating around other couples while maintaining continuous forward travel
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -285,7 +273,6 @@ COUNTS: 1-2-3, 2-2-3 (three counts a bar) · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Dancing through a complete live waltz arrangement with instrumental bridge transitions
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -293,9 +280,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid vertical rise-and-fall bouncing, excessive theatrical arm pumping, or staying confined to a small static square.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform 1-2-3 toe-heel taps while seated, matching the 3/4 meter with gentle upper-torso sways in partner hold. · For children: Train Dance Waltz: Children pair up or form a train, gliding like flat boats across a bayou in 1-2-3 rhythm without lifting their heels off the floor.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform 1-2-3 toe-heel taps while seated, matching the 3/4 meter with gentle upper-torso sways in partner hold. · For children: Train Dance Waltz: Children pair up or form a train, gliding like flat boats across a bayou in 1-2-3 rhythm without lifting their heels off the floor. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3, 2-2-3 (three counts a bar).
@@ -305,7 +290,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Execute smooth partner turns along the line of dance.
+NARRATION: You can now: the dancing it fully of Cajun Waltz.
 NARRATION: Derived from Acadian ballad traditions adapted in colonial Louisiana, combined with French folk dance roots and 19th-century European couple waltz forms, heavily shaped by the importation of German diatonic accordions and cross-cultural exchanges with Creole musicians in southwest Louisiana.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

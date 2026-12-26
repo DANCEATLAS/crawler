@@ -87,11 +87,11 @@ NARRATION: Sources: 3 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Learn basic shuffling and footwork · 13 min
+## Chapter 1 · First steps — the first steps of Litefeet · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Learn basic shuffling and footwork.
-NARRATION: Level: 1. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Litefeet.
+NARRATION: Level: beginner. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -112,7 +112,6 @@ NEEDS: meter
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: shuffling
 NARRATION: Step 2: Tone Wop
-NARRATION: Drill: shuffling footwork drill
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 8
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -137,9 +136,7 @@ MUSIC: lesson_slow then lesson_full
 NARRATION: Teachers of this dance warn against: doing a shuffle instead of a place
 NARRATION: Teachers of this dance warn against: the teacher mentions that the right foot can be raised or kept on the ground, and that the hand movements for the 'rock in' step are flexible
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Seated shuffling and upper body movements inspired by Litefeet. · For children: A fun rhythm game mimicking the weightless footwork of Litefeet.
 MUSIC: silence
-OPTIONS: Seated or supported option: Seated shuffling and upper body movements inspired by Litefeet. · For children: A fun rhythm game mimicking the weightless footwork of Litefeet. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4-5-6-7-8.
@@ -149,7 +146,7 @@ ON SCREEN: Track: lesson_full at 105 bpm
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Learn basic shuffling and footwork.
+NARRATION: You can now: the first steps of Litefeet.
 NARRATION: The dance has been embraced as a symbol of the urban musical social scene of Harlem.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
@@ -208,9 +205,7 @@ MUSIC: lesson_slow then lesson_full
 NARRATION: Teachers of this dance warn against: doing a shuffle instead of a place
 NARRATION: Teachers of this dance warn against: the teacher mentions that the right foot can be raised or kept on the ground, and that the hand movements for the 'rock in' step are flexible
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Seated shuffling and upper body movements inspired by Litefeet. · For children: A fun rhythm game mimicking the weightless footwork of Litefeet.
 MUSIC: silence
-OPTIONS: Seated or supported option: Seated shuffling and upper body movements inspired by Litefeet. · For children: A fun rhythm game mimicking the weightless footwork of Litefeet. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4-5-6-7-8.
@@ -278,9 +273,7 @@ MUSIC: lesson_slow then lesson_full
 NARRATION: Teachers of this dance warn against: doing a shuffle instead of a place
 NARRATION: Teachers of this dance warn against: the teacher mentions that the right foot can be raised or kept on the ground, and that the hand movements for the 'rock in' step are flexible
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Seated shuffling and upper body movements inspired by Litefeet. · For children: A fun rhythm game mimicking the weightless footwork of Litefeet.
 MUSIC: silence
-OPTIONS: Seated or supported option: Seated shuffling and upper body movements inspired by Litefeet. · For children: A fun rhythm game mimicking the weightless footwork of Litefeet. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4-5-6-7-8.

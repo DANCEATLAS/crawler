@@ -91,11 +91,11 @@ NARRATION: Sources: 3 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the basic circle step and clap. · 13 min
+## Chapter 1 · First steps — the first steps of Attan · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the basic circle step and clap..
-NARRATION: Level: Beginner. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Attan.
+NARRATION: Level: beginner. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -118,7 +118,6 @@ NEEDS: tempo
 NARRATION: Step 1: Form a circle with other dancers.
 NARRATION: Step 2: Step in rhythm with the dhol beat.
 NARRATION: Footwork from the sources: Stepping in a circular path, increasing in speed.
-NARRATION: Drill: Walking in a circle to a steady beat.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -127,7 +126,6 @@ COUNTS: count the Consistent rhythmic beat. bar out loud, then in pairs of bars 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Clap hands inside the circle on the beat.
 NARRATION: Step 4: Gradually increase the speed of steps and claps.
-NARRATION: Drill: Clapping on the downbeat.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: count the Consistent rhythmic beat. bar out loud, then in pairs of bars · repetitions: 3
@@ -142,9 +140,7 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 ON SCREEN: Correction withheld until evidence is available
-ON SCREEN: Options card: Seated or supported option: Perform the clapping rhythm and arm movements while seated. · For children: A simplified circle game focusing on following the leader's clap.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the clapping rhythm and arm movements while seated. · For children: A simplified circle game focusing on following the leader's clap. (options are derived teaching suggestions, not facts from the sources)
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
@@ -155,7 +151,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the basic circle step and clap..
+NARRATION: You can now: the first steps of Attan.
 NARRATION: Attan is performed at weddings, engagements, birthdays, and national events.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
@@ -213,9 +209,7 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 ON SCREEN: Correction withheld until evidence is available
-ON SCREEN: Options card: Seated or supported option: Perform the clapping rhythm and arm movements while seated. · For children: A simplified circle game focusing on following the leader's clap.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the clapping rhythm and arm movements while seated. · For children: A simplified circle game focusing on following the leader's clap. (options are derived teaching suggestions, not facts from the sources)
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
@@ -281,9 +275,7 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 ON SCREEN: Correction withheld until evidence is available
-ON SCREEN: Options card: Seated or supported option: Perform the clapping rhythm and arm movements while seated. · For children: A simplified circle game focusing on following the leader's clap.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the clapping rhythm and arm movements while seated. · For children: A simplified circle game focusing on following the leader's clap. (options are derived teaching suggestions, not facts from the sources)
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`

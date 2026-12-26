@@ -2,7 +2,7 @@
 
 *Status: draft · built 2026-12-26 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): a verified recording to listen to; licensed images (3 needed); licensed reference footage
+**Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; licensed images (3 needed); licensed reference footage
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)
@@ -46,12 +46,13 @@ MUSIC: diegetic (the video's own sound), underscore under narration
 NARRATION: Music for the rigaudon is defined by bright duple time, animated tempo, and clear, balanced eight-bar phrasing.
 NARRATION: The structure often features an expressive quarter-note pickup followed by regular quarter- and eighth-note rhythmic patterns.
 NARRATION: Listen for the Harpsichord, Violin, Baroque orchestra, Folk voice.
-NARRATION: The pulse is 2/2, 2/4, or alla breve at about 120 beats a minute.
+NARRATION: The pulse is 2/2, 2/4, or alla breve.
 NARRATION: Bright, quick duple-time music opening on an upbeat, characterized by driving quarter and eighth notes structured in balanced eight-bar phrases.
 ON SCREEN: Instrument names on screen as each is mentioned
 ON SCREEN: Listen later: Rigaudon de Dardanus — Jean-Philippe Rameau; Riggadoon in C major (Z. 653) — Henry Purcell
 ON SCREEN: Waveform or rhythm-pattern graphic: Quarter-note anacrusis followed by brisk quarter- and eighth-note hopping pulses.
 MUSIC: the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original
+NEEDS: tempo
 
 ### 6. The costume and the setting (60 s) · `costume`
 NARRATION: Courtly performances of the rigaudon during the 17th and 18th centuries demanded formal French Baroque attire, including structured doublets, embroidered coats, side-hooped gowns, and hard-soled dancing shoes capable of executing precise jumping steps.
@@ -91,11 +92,11 @@ NARRATION: Sources: 8 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the duple pulse and upbeat pickup · 13 min
+## Chapter 1 · First steps — the first steps of Rigaudon · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the duple pulse and upbeat pickup.
-NARRATION: Level: Beginner. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Rigaudon.
+NARRATION: Level: beginner. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -111,14 +112,14 @@ NARRATION: Count: count the 2/2, 2/4, or alla breve bar out loud, then in pairs 
 NARRATION: Rhythm pattern: Quarter-note anacrusis followed by brisk quarter- and eighth-note hopping pulses..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 84 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Begin with a light quarter-note pickup step (anacrusis) on the upbeat.
 NARRATION: Step 2: Execute hopping or spring steps (pas de rigaudon) keeping the feet tight and controlled.
 NARRATION: Footwork from the sources: Crisp hopping steps (pas de rigaudon) performed primarily in place without drifting.
-NARRATION: Drill: Count 2/2 metre while stepping on beat one after an upbeat impulse
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -127,7 +128,6 @@ COUNTS: count the 2/2, 2/4, or alla breve bar out loud, then in pairs of bars ·
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Maintain step patterns in place without excessive forward or backward drift.
 NARRATION: Step 4: Finish movement phrases crisply at the end of eight-bar musical sections.
-NARRATION: Drill: Practice small in-place ankle bounces on quarter notes
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: count the 2/2, 2/4, or alla breve bar out loud, then in pairs of bars · repetitions: 3
@@ -143,30 +143,28 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid heavy, flat-footed landings or sprawling spatial travel.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform rhythmic foot taps and light heel lifts in duple count while seated. · For children: Play a freeze-hop game stopping instantly when the 8-bar phrase ends.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform rhythmic foot taps and light heel lifts in duple count while seated. · For children: Play a freeze-hop game stopping instantly when the 8-bar phrase ends. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: count the 2/2, 2/4, or alla breve bar out loud, then in pairs of bars.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 120 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the duple pulse and upbeat pickup.
+NARRATION: You can now: the first steps of Rigaudon.
 NARRATION: Historically, the rigaudon bridged high art and seasonal community life.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Execute the classic pas de rigaudon hopping step · 13 min
+## Chapter 2 · Building the dance — the building the dance of Rigaudon · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Execute the classic pas de rigaudon hopping step.
-NARRATION: Level: Intermediate. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Rigaudon.
+NARRATION: Level: intermediate. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -182,13 +180,13 @@ NARRATION: Count: count the 2/2, 2/4, or alla breve bar out loud, then in pairs 
 NARRATION: Rhythm pattern: Quarter-note anacrusis followed by brisk quarter- and eighth-note hopping pulses..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 84 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Begin with a light quarter-note pickup step (anacrusis) on the upbeat.
 NARRATION: Step 2: Execute hopping or spring steps (pas de rigaudon) keeping the feet tight and controlled.
-NARRATION: Drill: Combine small spring leaps with clean foot placement in place
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -198,7 +196,6 @@ COUNTS: count the 2/2, 2/4, or alla breve bar out loud, then in pairs of bars ·
 NARRATION: Step 3: Maintain step patterns in place without excessive forward or backward drift.
 NARRATION: Step 4: Finish movement phrases crisply at the end of eight-bar musical sections.
 NARRATION: Pas de rigaudon: A rapid hopping step executed virtually in place to mark phrase endings.
-NARRATION: Drill: Dance 8-bar phrases turning to face partner on measure eight
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -215,19 +212,17 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid heavy, flat-footed landings or sprawling spatial travel.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform rhythmic foot taps and light heel lifts in duple count while seated. · For children: Play a freeze-hop game stopping instantly when the 8-bar phrase ends.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform rhythmic foot taps and light heel lifts in duple count while seated. · For children: Play a freeze-hop game stopping instantly when the 8-bar phrase ends. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: count the 2/2, 2/4, or alla breve bar out loud, then in pairs of bars.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Circle or double-line partner formations dancing within localized boundaries.
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 120 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Execute the classic pas de rigaudon hopping step.
+NARRATION: You can now: the building the dance of Rigaudon.
 NARRATION: Historical figures associated with the rigaudon include Paris dance-master M. Rigaud, credited by Rousseau with its invention, and Madame de Sévigné, who documented her admiration for the dance in provincial high society in 1672.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
@@ -254,8 +249,9 @@ NARRATION: Count: count the 2/2, 2/4, or alla breve bar out loud, then in pairs 
 NARRATION: Rhythm pattern: Quarter-note anacrusis followed by brisk quarter- and eighth-note hopping pulses..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 84 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Maintain step patterns in place without excessive forward or backward drift.
@@ -283,15 +279,13 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid heavy, flat-footed landings or sprawling spatial travel.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform rhythmic foot taps and light heel lifts in duple count while seated. · For children: Play a freeze-hop game stopping instantly when the 8-bar phrase ends.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform rhythmic foot taps and light heel lifts in duple count while seated. · For children: Play a freeze-hop game stopping instantly when the 8-bar phrase ends. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: count the 2/2, 2/4, or alla breve bar out loud, then in pairs of bars.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Circle or double-line partner formations dancing within localized boundaries.
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 120 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
@@ -304,9 +298,9 @@ MUSIC: theme (10 s)
 
 ## Music brief (original, copyright-free)
 
-Original instrumental composition in the musical world of Rigaudon (France). Meter 2/2, 2/4, or alla breve. Tempo about 120 bpm. Rhythm pattern: Quarter-note anacrusis followed by brisk quarter- and eighth-note hopping pulses.. Instruments: Harpsichord, Violin, Baroque orchestra, Folk voice, Organ. Vocal style: Clear, rhythmic folk singing or vocal calling for social dancing.. Form: Regular eight-measure phrases, often binary A-B or repeating couplets.. Mood: sprightly, lively, festive, cheerful, galant. It should sound like this: Bright, quick duple-time music opening on an upbeat, characterized by driving quarter and eighth notes structured in balanced eight-bar phrases. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
+Original instrumental composition in the musical world of Rigaudon (France). Meter 2/2, 2/4, or alla breve. Rhythm pattern: Quarter-note anacrusis followed by brisk quarter- and eighth-note hopping pulses.. Instruments: Harpsichord, Violin, Baroque orchestra, Folk voice, Organ. Vocal style: Clear, rhythmic folk singing or vocal calling for social dancing.. Form: Regular eight-measure phrases, often binary A-B or repeating couplets.. Mood: sprightly, lively, festive, cheerful, galant. It should sound like this: Bright, quick duple-time music opening on an upbeat, characterized by driving quarter and eighth notes structured in balanced eight-bar phrases. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
 
-Tracks: theme (cold open and closing, 30 s); underscore (narration bed, low dynamics, 180 s); lesson_slow (chapters: step practice, 240 s, 84 bpm); lesson_full (chapters: dance it to the music, 240 s, 120 bpm)
+Tracks: theme (cold open and closing, 30 s); underscore (narration bed, low dynamics, 180 s); lesson_slow (chapters: step practice, 240 s); lesson_full (chapters: dance it to the music, 240 s)
 
 Listen before composing (never copy): Rigaudon de Dardanus — Jean-Philippe Rameau; Riggadoon in C major (Z. 653) — Henry Purcell
 

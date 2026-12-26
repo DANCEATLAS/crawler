@@ -84,11 +84,11 @@ NARRATION: Sources: 2 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the palm grip with hands crossed down in a circle formation · 13 min
+## Chapter 1 · First steps — the first steps of Apanomeritis · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the palm grip with hands crossed down in a circle formation.
-NARRATION: Level: Level 1: Circle Hold & Grip. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Apanomeritis.
+NARRATION: Level: beginner. Difficulty of the dance overall: beginner.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -110,7 +110,6 @@ NEEDS: tempo
 NARRATION: Step 1: Form a circle holding hands with adjacent dancers, palms joined and arms crossed down.
 NARRATION: Step 2: Execute the repeating ten-step sequence moving along the circle.
 NARRATION: Footwork from the sources: Ten-step walking and stamping sequence; dancers stamp their feet on the ground
-NARRATION: Drill: Join palms with neighbors to either side with arms crossed downward
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -118,7 +117,6 @@ COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Incorporate the characteristic foot stamp against the floor mimicking nervous sheep.
-NARRATION: Drill: Maintain uniform distance and arm tension while static
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
@@ -127,7 +125,6 @@ COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Practice shifting weight gently side to side without breaking the arm line
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -135,9 +132,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid releasing the crossed hand hold or dropping the distinct foot stamp on the floor
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the ten-step sequence seated by tapping feet alternately on the floor, replacing full-body weight stamps with gentle sole taps while holding hands crossed down with neighbors. · For children: Play the 'Sheep Dance' game where children mimic sheep gathering in a pasture, stamping their hooves together on the ten-count cue.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the ten-step sequence seated by tapping feet alternately on the floor, replacing full-body weight stamps with gentle sole taps while holding hands crossed down with neighbors. · For children: Play the 'Sheep Dance' game where children mimic sheep gathering in a pasture, stamping their hooves together on the ten-count cue. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).
@@ -147,18 +142,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the palm grip with hands crossed down in a circle formation.
+NARRATION: You can now: the first steps of Apanomeritis.
 NARRATION: The dance is alternatively known as provatinistikos ('sheep dance') because the stamping footwork reflects the way sheep stamp when agitated or nervous.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Execute the continuous ten-step sequence in 2/4 time · 13 min
+## Chapter 2 · Building the dance — the building the dance of Apanomeritis · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Execute the continuous ten-step sequence in 2/4 time.
-NARRATION: Level: Level 2: The Ten Steps. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Apanomeritis.
+NARRATION: Level: intermediate. Difficulty of the dance overall: beginner.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -179,7 +174,6 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Form a circle holding hands with adjacent dancers, palms joined and arms crossed down.
 NARRATION: Step 2: Execute the repeating ten-step sequence moving along the circle.
-NARRATION: Drill: Count out the 2/4 meter aloud
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -188,7 +182,6 @@ COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Incorporate the characteristic foot stamp against the floor mimicking nervous sheep.
 NARRATION: Provatinistikos stamp: Foot stamp on the ground imitating the nervous stamping of sheep
-NARRATION: Drill: Walk through the ten steps slowly without stamping
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -198,7 +191,6 @@ COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Link the ten steps in continuous circular cycles
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -206,9 +198,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid releasing the crossed hand hold or dropping the distinct foot stamp on the floor
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the ten-step sequence seated by tapping feet alternately on the floor, replacing full-body weight stamps with gentle sole taps while holding hands crossed down with neighbors. · For children: Play the 'Sheep Dance' game where children mimic sheep gathering in a pasture, stamping their hooves together on the ten-count cue.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the ten-step sequence seated by tapping feet alternately on the floor, replacing full-body weight stamps with gentle sole taps while holding hands crossed down with neighbors. · For children: Play the 'Sheep Dance' game where children mimic sheep gathering in a pasture, stamping their hooves together on the ten-count cue. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).
@@ -218,17 +208,17 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Execute the continuous ten-step sequence in 2/4 time.
+NARRATION: You can now: the building the dance of Apanomeritis.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Integrate the sheep-mimicking foot stamp cleanly into the ten-step rhythm · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Apanomeritis · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Integrate the sheep-mimicking foot stamp cleanly into the ten-step rhythm.
-NARRATION: Level: Level 3: The Provatinistikos Stamp. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Apanomeritis.
+NARRATION: Level: advanced. Difficulty of the dance overall: beginner.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -249,7 +239,6 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Execute the repeating ten-step sequence moving along the circle.
 NARRATION: Step 2: Incorporate the characteristic foot stamp against the floor mimicking nervous sheep.
-NARRATION: Drill: Isolate the single foot stamp on the floor in place
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -257,7 +246,6 @@ COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Provatinistikos stamp: Foot stamp on the ground imitating the nervous stamping of sheep
-NARRATION: Drill: Insert the stamp into its precise place within the ten-step sequence
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -267,7 +255,6 @@ COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Coordinate the full movement sequence while chanting mantinades lines
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -275,9 +262,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid releasing the crossed hand hold or dropping the distinct foot stamp on the floor
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the ten-step sequence seated by tapping feet alternately on the floor, replacing full-body weight stamps with gentle sole taps while holding hands crossed down with neighbors. · For children: Play the 'Sheep Dance' game where children mimic sheep gathering in a pasture, stamping their hooves together on the ten-count cue.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the ten-step sequence seated by tapping feet alternately on the floor, replacing full-body weight stamps with gentle sole taps while holding hands crossed down with neighbors. · For children: Play the 'Sheep Dance' game where children mimic sheep gathering in a pasture, stamping their hooves together on the ten-count cue. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).
@@ -287,7 +272,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Integrate the sheep-mimicking foot stamp cleanly into the ten-step rhythm.
+NARRATION: You can now: the dancing it fully of Apanomeritis.
 NARRATION: Apanomeritis belongs to the broader lineage of Greek folk dances and Cretan circle dances, sharing connections with rural pastoral movement traditions.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

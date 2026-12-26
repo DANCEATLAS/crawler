@@ -91,11 +91,11 @@ NARRATION: Sources: 7 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the Paseo and basic Sicá walking step inside the circle. · 13 min
+## Chapter 1 · First steps — the first steps of Bomba · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the Paseo and basic Sicá walking step inside the circle..
-NARRATION: Level: Beginner. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Bomba.
+NARRATION: Level: beginner. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -119,7 +119,6 @@ NEEDS: tempo
 NARRATION: Step 1: Paseo: Stroll around the batey circle to establish spatial presence, mark territory, and bow in front of the primo drum.
 NARRATION: Step 2: Piquete: Execute improvised rhythmic footwork and body gestures with elegance and firmness, initiating a direct dialogue with the lead drummer.
 NARRATION: Footwork from the sources: Piquetes consisting of sharp, improvised foot strikes, heel-toe accents, rapid steps, and rhythm accelerations.
-NARRATION: Drill: Practice walking the circle perimeter in time with the buleador beat.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -128,7 +127,6 @@ COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Sicá Basic Step: Execute the fundamental walking step characteristic of the 3-3-2 Sicá rhythm.
 NARRATION: Step 4: Cuembé Sungueo: Perform the stylized hips-and-torso basic step used in the flirtatious Cuembé style.
-NARRATION: Drill: Execute basic Sicá step while maintaining upright, firm posture.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
@@ -144,9 +142,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid lifting the skirt above the chest level or letting it drag on the ground; avoid dancing out of sync with the buleador rhythm.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform arm gestures, torso shifts, and seated foot taps matching the 2/4 Sicá pulse while seated in a firm chair. · For children: The Drum Mirror: One child plays the dancer executing simple foot taps or arm freezes while another child acts as the drum matching every movement.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform arm gestures, torso shifts, and seated foot taps matching the 2/4 Sicá pulse while seated in a firm chair. · For children: The Drum Mirror: One child plays the dancer executing simple foot taps or arm freezes while another child acts as the drum matching every movement. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).
@@ -156,18 +152,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the Paseo and basic Sicá walking step inside the circle..
+NARRATION: You can now: the first steps of Bomba.
 NARRATION: Historically performed on sugar estates to release emotional distress and secretly coordinate slave revolts, bomba also served as celebratory music for baptisms and marriages.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Incorporate skirt manipulation and execute basic piquetes. · 13 min
+## Chapter 2 · Building the dance — the building the dance of Bomba · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Incorporate skirt manipulation and execute basic piquetes..
-NARRATION: Level: Intermediate. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Bomba.
+NARRATION: Level: intermediate. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -190,7 +186,6 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Cuembé Marcha: Perform the marching basic step alternative for the Cuembé rhythm.
 NARRATION: Step 2: Yuba Sencillo: Execute the single basic footwork pattern for 6/8 Yubá rhythms.
-NARRATION: Drill: Practice holding skirt hem between waist and chest height.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -200,7 +195,6 @@ COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
 NARRATION: Step 3: Yuba Doble: Execute the double basic footwork pattern for 6/8 Yubá rhythms.
 NARRATION: Piquetes: Improvised rhythmic steps and body gestures executed by the dancer to challenge the lead drummer.
 NARRATION: Paseo: Initial promenade around the batey to set up spatial boundaries and salute the primo drum.
-NARRATION: Drill: Execute sharp front-tap and side-step piquetes in 2/4 timing.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -217,9 +211,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid lifting the skirt above the chest level or letting it drag on the ground; avoid dancing out of sync with the buleador rhythm.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform arm gestures, torso shifts, and seated foot taps matching the 2/4 Sicá pulse while seated in a firm chair. · For children: The Drum Mirror: One child plays the dancer executing simple foot taps or arm freezes while another child acts as the drum matching every movement.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform arm gestures, torso shifts, and seated foot taps matching the 2/4 Sicá pulse while seated in a firm chair. · For children: The Drum Mirror: One child plays the dancer executing simple foot taps or arm freezes while another child acts as the drum matching every movement. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).
@@ -229,18 +221,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Incorporate skirt manipulation and execute basic piquetes..
+NARRATION: You can now: the building the dance of Bomba.
 NARRATION: Key historic and contemporary figures include the Cepeda family of Santurce, led by patriarch Rafael Cepeda who introduced bomba to radio and stage; the Ayala family of Loíza; the Alduén family of Mayagüez; legendary dancers La Ponchinela, Andrés Laguer, and Pablo Lind; mid-20th century bandleader Rafael Cortijo and vocalist Ismael Rivera; and the Emmanuelli Náter brothers (José, Jorge, and Víctor), founders of CICRE who originated public Bombazos in the 1990s.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Engage in full improvisational dialogue with the subidor drummer. · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Bomba · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Engage in full improvisational dialogue with the subidor drummer..
-NARRATION: Level: Advanced. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Bomba.
+NARRATION: Level: advanced. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -263,7 +255,6 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Yuba Sencillo: Execute the single basic footwork pattern for 6/8 Yubá rhythms.
 NARRATION: Step 2: Yuba Doble: Execute the double basic footwork pattern for 6/8 Yubá rhythms.
-NARRATION: Drill: Sequence 3-4 distinct piquete combinations with accelerating tempo.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -271,7 +262,6 @@ COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Subir ritmo: Progressive acceleration of step complexity and speed to build musical intensity.
-NARRATION: Drill: Execute dynamic 'subir ritmo' transitions ending in a crisp closing bow.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -288,9 +278,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid lifting the skirt above the chest level or letting it drag on the ground; avoid dancing out of sync with the buleador rhythm.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform arm gestures, torso shifts, and seated foot taps matching the 2/4 Sicá pulse while seated in a firm chair. · For children: The Drum Mirror: One child plays the dancer executing simple foot taps or arm freezes while another child acts as the drum matching every movement.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform arm gestures, torso shifts, and seated foot taps matching the 2/4 Sicá pulse while seated in a firm chair. · For children: The Drum Mirror: One child plays the dancer executing simple foot taps or arm freezes while another child acts as the drum matching every movement. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).
@@ -300,7 +288,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Engage in full improvisational dialogue with the subidor drummer..
+NARRATION: You can now: the dancing it fully of Bomba.
 NARRATION: Bomba originated in 17th-century Afro-Puerto Rican plantation communities, drawing roots from West African Akan and Bantu traditions, alongside Congolese and Afro-French Caribbean elements.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

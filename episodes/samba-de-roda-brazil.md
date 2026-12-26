@@ -90,11 +90,11 @@ NARRATION: Sources: 7 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the syncopated clap · 13 min
+## Chapter 1 · First steps — the first steps of Samba de Roda · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the syncopated clap.
-NARRATION: Level: 1. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Samba de Roda.
+NARRATION: Level: beginner. Difficulty of the dance overall: beginner.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -118,7 +118,6 @@ NEEDS: tempo
 NARRATION: Step 1: Form a circle with other participants
 NARRATION: Step 2: Clap hands in a syncopated 2/4 rhythm
 NARRATION: Footwork from the sources: The 'miudinho' involves a subtle va-et-vient of the feet kept glued to the ground.
-NARRATION: Drill: Listen for the 'absent beat' in the 2/4 rhythm
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -127,7 +126,6 @@ COUNTS: 1-2-3-4 / um-dois-três-quatro · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Execute the miudinho: small, rapid steps with feet close to the floor
 NARRATION: Step 4: Incorporate fluid hip swaying (requebrando)
-NARRATION: Drill: Practice the basic hand-clapping pattern used by the circle
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4 / um-dois-três-quatro · repetitions: 3
@@ -143,9 +141,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid breaking the circle structure; do not enter the center without being invited by an umbigada.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the responsorial singing and hand-clapping while seated; use upper body swaying to mimic the 'requebrando'. · For children: A 'follow the leader' game where the child in the center performs a move and uses a gentle belly-tap to pick the next leader.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the responsorial singing and hand-clapping while seated; use upper body swaying to mimic the 'requebrando'. · For children: A 'follow the leader' game where the child in the center performs a move and uses a gentle belly-tap to pick the next leader. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4 / um-dois-três-quatro.
@@ -155,18 +151,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the syncopated clap.
+NARRATION: You can now: the first steps of Samba de Roda.
 NARRATION: It is performed during religious festivals, Candomblé de Caboclo, and spontaneous social gatherings.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — The Miudinho step · 13 min
+## Chapter 2 · Building the dance — the building the dance of Samba de Roda · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: The Miudinho step.
-NARRATION: Level: 2. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Samba de Roda.
+NARRATION: Level: intermediate. Difficulty of the dance overall: beginner.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -188,7 +184,6 @@ NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Perform the umbigada to invite a new person into the center
-NARRATION: Drill: Keep feet flat and close together
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -197,7 +192,6 @@ COUNTS: 1-2-3-4 / um-dois-três-quatro · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Umbigada: A 'belly bump' or navel-to-navel gesture used to invite the next dancer.
 NARRATION: Miudinho: Subtle, rapid footwork and hip movements performed in the center of the circle.
-NARRATION: Drill: Shift weight rapidly to create a vibration in the hips
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -207,7 +201,6 @@ COUNTS: 1-2-3-4 / um-dois-três-quatro · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Maintain a relaxed upper body while the lower body moves
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -215,9 +208,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid breaking the circle structure; do not enter the center without being invited by an umbigada.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the responsorial singing and hand-clapping while seated; use upper body swaying to mimic the 'requebrando'. · For children: A 'follow the leader' game where the child in the center performs a move and uses a gentle belly-tap to pick the next leader.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the responsorial singing and hand-clapping while seated; use upper body swaying to mimic the 'requebrando'. · For children: A 'follow the leader' game where the child in the center performs a move and uses a gentle belly-tap to pick the next leader. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4 / um-dois-três-quatro.
@@ -227,18 +218,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: The Miudinho step.
+NARRATION: You can now: the building the dance of Samba de Roda.
 NARRATION: Dona Edith do Prato, known for playing the plate and knife; Dona Dalva, who founded a samba school to preserve the tradition; and Dona Damiana de Freitas, a key teacher in the Recôncavo.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — The Roda transition · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Samba de Roda · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: The Roda transition.
-NARRATION: Level: 3. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Samba de Roda.
+NARRATION: Level: advanced. Difficulty of the dance overall: beginner.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -261,7 +252,6 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Incorporate fluid hip swaying (requebrando)
 NARRATION: Step 2: Perform the umbigada to invite a new person into the center
-NARRATION: Drill: Practice the umbigada gesture with a partner
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -270,7 +260,6 @@ COUNTS: 1-2-3-4 / um-dois-três-quatro · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Umbigada: A 'belly bump' or navel-to-navel gesture used to invite the next dancer.
 NARRATION: Miudinho: Subtle, rapid footwork and hip movements performed in the center of the circle.
-NARRATION: Drill: Enter and exit the circle in time with the responsorial singing
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -287,9 +276,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid breaking the circle structure; do not enter the center without being invited by an umbigada.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the responsorial singing and hand-clapping while seated; use upper body swaying to mimic the 'requebrando'. · For children: A 'follow the leader' game where the child in the center performs a move and uses a gentle belly-tap to pick the next leader.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the responsorial singing and hand-clapping while seated; use upper body swaying to mimic the 'requebrando'. · For children: A 'follow the leader' game where the child in the center performs a move and uses a gentle belly-tap to pick the next leader. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4 / um-dois-três-quatro.
@@ -299,7 +286,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: The Roda transition.
+NARRATION: You can now: the dancing it fully of Samba de Roda.
 NARRATION: Derived from African 'semba' and 'batuque' traditions; it is the direct ancestor of urban Rio samba and influenced modern genres like Bossa Nova and Samba-Reggae.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

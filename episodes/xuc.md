@@ -94,11 +94,11 @@ NARRATION: Sources: 4 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the Xuc pulse · 13 min
+## Chapter 1 · First steps — the first steps of Xuc · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the Xuc pulse.
-NARRATION: Level: 1. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Xuc.
+NARRATION: Level: beginner. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -122,7 +122,6 @@ NEEDS: tempo
 NARRATION: Step 1: Heel-toe-heel position with the right foot
 NARRATION: Step 2: Heel-toe-heel position with the left foot
 NARRATION: Footwork from the sources: Heel-toe-heel positions alternating feet, combined with small jumps; feet move back and forth in a crossed fashion while jumping.
-NARRATION: Drill: Marching to the 2/4 'xuc-xuc' rhythm
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -131,7 +130,6 @@ COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Small jumps combined with the heel-toe sequence
 NARRATION: Step 4: Crossed foot movement (back and forth) with short distance jumps
-NARRATION: Drill: Basic heel-toe-heel tap without jumps
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
@@ -147,9 +145,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Losing the 'xuc' beat during the jumping sequences; men should avoid taking hands out of pockets if following traditional styling.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the heel-toe-heel sequence while seated, tapping the floor without the jumps. · For children: A 'follow the leader' circle game where children must keep their hands in their pockets (boys) or hold their 'skirts' (girls) while jumping.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the heel-toe-heel sequence while seated, tapping the floor without the jumps. · For children: A 'follow the leader' circle game where children must keep their hands in their pockets (boys) or hold their 'skirts' (girls) while jumping. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).
@@ -159,18 +155,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the Xuc pulse.
+NARRATION: You can now: the first steps of Xuc.
 NARRATION: Xuc is a celebratory dance associated with Salvadoran national pride and local harvests.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Add the bounce · 13 min
+## Chapter 2 · Building the dance — the building the dance of Xuc · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Add the bounce.
-NARRATION: Level: 2. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Xuc.
+NARRATION: Level: intermediate. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -192,7 +188,6 @@ NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Circular formation (wheel) with arms stretched holding hands
-NARRATION: Drill: Combining the heel-toe-heel with small vertical jumps
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -201,7 +196,6 @@ COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Talón-punta-talón: A heel-toe-heel sequence combined with small jumps.
 NARRATION: The Wheel: Dancers hold hands with arms stretched wide, moving in a circle.
-NARRATION: Drill: Practicing the crossed-foot jumping walk
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -218,9 +212,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Losing the 'xuc' beat during the jumping sequences; men should avoid taking hands out of pockets if following traditional styling.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the heel-toe-heel sequence while seated, tapping the floor without the jumps. · For children: A 'follow the leader' circle game where children must keep their hands in their pockets (boys) or hold their 'skirts' (girls) while jumping.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the heel-toe-heel sequence while seated, tapping the floor without the jumps. · For children: A 'follow the leader' circle game where children must keep their hands in their pockets (boys) or hold their 'skirts' (girls) while jumping. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).
@@ -230,18 +222,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Add the bounce.
+NARRATION: You can now: the building the dance of Xuc.
 NARRATION: Francisco 'Paquito' Palaviccini is the creator and primary popularizer of the genre.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Styling and Formation · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Xuc · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Styling and Formation.
-NARRATION: Level: 3. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Xuc.
+NARRATION: Level: advanced. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -264,7 +256,6 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Crossed foot movement (back and forth) with short distance jumps
 NARRATION: Step 2: Circular formation (wheel) with arms stretched holding hands
-NARRATION: Drill: Women: Skirt manipulation while jumping
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -273,7 +264,6 @@ COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Talón-punta-talón: A heel-toe-heel sequence combined with small jumps.
 NARRATION: The Wheel: Dancers hold hands with arms stretched wide, moving in a circle.
-NARRATION: Drill: Men: Maintaining hands in pockets during footwork
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -283,7 +273,6 @@ COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Group: Maintaining the circle with stretched arms
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -291,9 +280,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Losing the 'xuc' beat during the jumping sequences; men should avoid taking hands out of pockets if following traditional styling.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the heel-toe-heel sequence while seated, tapping the floor without the jumps. · For children: A 'follow the leader' circle game where children must keep their hands in their pockets (boys) or hold their 'skirts' (girls) while jumping.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the heel-toe-heel sequence while seated, tapping the floor without the jumps. · For children: A 'follow the leader' circle game where children must keep their hands in their pockets (boys) or hold their 'skirts' (girls) while jumping. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).
@@ -303,7 +290,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Styling and Formation.
+NARRATION: You can now: the dancing it fully of Xuc.
 NARRATION: Xuc is a 20th-century creation that synthesized rural indigenous and mestizo instrumental sounds (like the juco and teponahuaste) into a popular orchestral folk genre.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

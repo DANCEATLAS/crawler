@@ -87,11 +87,11 @@ NARRATION: Sources: 6 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the knee-bounce · 13 min
+## Chapter 1 · First steps — the first steps of pachanga · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the knee-bounce.
-NARRATION: Level: Beginner. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 1 — First steps. Today: the first steps of pachanga.
+NARRATION: Level: beginner. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -114,7 +114,6 @@ NEEDS: tempo
 NARRATION: Step 1: Double-bend and straighten knees to establish the bounce.
 NARRATION: Step 2: Shift weight from one foot to the other while maintaining the knee bend.
 NARRATION: Footwork from the sources: Double-bending and straightening of the knees; gliding weight transfers.
-NARRATION: Drill: Rhythmic knee bending in place
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -122,7 +121,6 @@ COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Execute a glide on the weight transfer to mimic a moonwalk.
-NARRATION: Drill: Maintaining a constant bend
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
@@ -141,9 +139,7 @@ NARRATION: Teachers of this dance warn against: having two heels on the ground a
 NARRATION: Teachers of this dance warn against: doing squats (going down and up)
 NARRATION: Teachers of this dance warn against: making big movements
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the knee-bounce and upper body rock while seated. · For children: Follow-the-leader game focusing on the knee-bounce.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the knee-bounce and upper body rock while seated. · For children: Follow-the-leader game focusing on the knee-bounce. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4-5-6-7-8.
@@ -153,18 +149,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the knee-bounce.
+NARRATION: You can now: the first steps of pachanga.
 NARRATION: Historically a social dance craze in 1950s/60s ballrooms, it is now a performance element in salsa shines.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Execute the gliding weight transfer · 13 min
+## Chapter 2 · Building the dance — the building the dance of pachanga · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Execute the gliding weight transfer.
-NARRATION: Level: Intermediate. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of pachanga.
+NARRATION: Level: intermediate. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -186,7 +182,6 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Double-bend and straighten knees to establish the bounce.
 NARRATION: Step 2: Shift weight from one foot to the other while maintaining the knee bend.
-NARRATION: Drill: Weight shift with knee bounce
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -195,7 +190,6 @@ COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Execute a glide on the weight transfer to mimic a moonwalk.
 NARRATION: Bronx Hop: An improvised move created by Johnny Pacheco at the Triton Club.
-NARRATION: Drill: Gliding step transition
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -215,9 +209,7 @@ NARRATION: Teachers of this dance warn against: having two heels on the ground a
 NARRATION: Teachers of this dance warn against: doing squats (going down and up)
 NARRATION: Teachers of this dance warn against: making big movements
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the knee-bounce and upper body rock while seated. · For children: Follow-the-leader game focusing on the knee-bounce.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the knee-bounce and upper body rock while seated. · For children: Follow-the-leader game focusing on the knee-bounce. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4-5-6-7-8.
@@ -227,7 +219,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Execute the gliding weight transfer.
+NARRATION: You can now: the building the dance of pachanga.
 NARRATION: Eduardo Davidson (composer), José Fajardo (bandleader), Johnny Pacheco (creator of the Bronx Hop), Charlie Palmieri (musician), Eddie Torres (instructor).
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
@@ -286,9 +278,7 @@ NARRATION: Teachers of this dance warn against: having two heels on the ground a
 NARRATION: Teachers of this dance warn against: doing squats (going down and up)
 NARRATION: Teachers of this dance warn against: making big movements
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the knee-bounce and upper body rock while seated. · For children: Follow-the-leader game focusing on the knee-bounce.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the knee-bounce and upper body rock while seated. · For children: Follow-the-leader game focusing on the knee-bounce. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4-5-6-7-8.

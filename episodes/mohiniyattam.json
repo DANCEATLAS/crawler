@@ -2,7 +2,7 @@
  "slug": "mohiniyattam",
  "name": "Mohiniyattam",
  "pack_version": "e2",
- "built_at": "2026-12-26T03:48:18Z",
+ "built_at": "2026-12-26T07:57:20Z",
  "researched_at": "2026-12-14T01:38:16Z",
  "qc_score": 10.0,
  "status": "withheld-chapters",
@@ -125,7 +125,7 @@
      "Music for Mohiniyattam follows the Carnatic system executed in the local Sopana style, characterized by a slow, step-like melodic delivery.",
      "Lyrics are composed in Manipravalam, a hybrid of Sanskrit and Malayalam.",
      "Listen for the Mridangam, Madhalam, Idakka, Flute.",
-     "The pulse is Flexible Carnatic meters (often 4/4 or 8/4 slow cycles) at about 75 beats a minute.",
+     "The pulse is Flexible Carnatic meters (often 4/4 or 8/4 slow cycles).",
      "A slow, melodic vocal line in Sopana style accompanied by the soft resonance of the Idakka drum, flute, and rhythmic Kuzhitalam cymbals."
     ],
     "on_screen": [
@@ -133,7 +133,10 @@
      "Verified recording — MISSING",
      "Waveform or rhythm-pattern graphic: Slow, undulating drum pattern featuring rhythmic variations called chollu"
     ],
-    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original"
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "tempo"
+    ]
    },
    {
     "code": "costume",
@@ -212,7 +215,7 @@
   "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
   "rights_status": "not_assessed",
   "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
-  "tempo_bpm": 75,
+  "tempo_bpm": null,
   "meter": "Flexible Carnatic meters (often 4/4 or 8/4 slow cycles)",
   "rhythm_pattern": "Slow, undulating drum pattern featuring rhythmic variations called chollu",
   "instruments": [
@@ -234,7 +237,7 @@
   ],
   "sound_description": "A slow, melodic vocal line in Sopana style accompanied by the soft resonance of the Idakka drum, flute, and rhythmic Kuzhitalam cymbals.",
   "listen_before_composing": [],
-  "prompt": "Original instrumental composition in the musical world of Mohiniyattam (India). Meter Flexible Carnatic meters (often 4/4 or 8/4 slow cycles). Tempo about 75 bpm. Rhythm pattern: Slow, undulating drum pattern featuring rhythmic variations called chollu. Instruments: Mridangam, Madhalam, Idakka, Flute, Veena, Kuzhitalam. Vocal style: Carnatic singing in Sopana style using Manipravalam text. Form: Sequential classical suite: Cholkettu, Swarajeti, Varnam, Padam, Tillana, Shlokam, Saptam. Mood: Devotional, Graceful, Sensual, Calming, Serene. It should sound like this: A slow, melodic vocal line in Sopana style accompanied by the soft resonance of the Idakka drum, flute, and rhythmic Kuzhitalam cymbals. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "prompt": "Original instrumental composition in the musical world of Mohiniyattam (India). Meter Flexible Carnatic meters (often 4/4 or 8/4 slow cycles). Rhythm pattern: Slow, undulating drum pattern featuring rhythmic variations called chollu. Instruments: Mridangam, Madhalam, Idakka, Flute, Veena, Kuzhitalam. Vocal style: Carnatic singing in Sopana style using Manipravalam text. Form: Sequential classical suite: Cholkettu, Swarajeti, Varnam, Padam, Tillana, Shlokam, Saptam. Mood: Devotional, Graceful, Sensual, Calming, Serene. It should sound like this: A slow, melodic vocal line in Sopana style accompanied by the soft resonance of the Idakka drum, flute, and rhythmic Kuzhitalam cymbals. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
   "tracks": [
    {
     "id": "theme",
@@ -250,13 +253,13 @@
     "id": "lesson_slow",
     "use": "chapters: step practice",
     "length_s": 240,
-    "tempo_bpm": 52
+    "tempo_bpm": null
    },
    {
     "id": "lesson_full",
     "use": "chapters: dance it to the music",
     "length_s": 240,
-    "tempo_bpm": 75
+    "tempo_bpm": null
    }
   ],
   "rules": [
@@ -412,6 +415,7 @@
  },
  "teaching_formula": null,
  "gaps": [
+  "tempo (bpm)",
   "a verified recording to listen to"
  ],
  "sources": [
@@ -425,6 +429,6 @@
  "claims_verified": 8,
  "claims": 8,
  "polished": false,
- "input_fingerprint": "3a7cb2a9e2535ec6b2ea3db599f914a8abf9436741913f3aba5c7e1f1a27c336",
+ "input_fingerprint": "dd5f30a4d1e4b8d1985e802d440444f30e6b74a38a13a01d40136b923cab7841",
  "hero_checked": "pass"
 }

@@ -84,11 +84,11 @@ NARRATION: Sources: 2 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the walking step and rise. · 13 min
+## Chapter 1 · First steps — the first steps of Walking Boston · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the walking step and rise..
-NARRATION: Level: Beginner. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Walking Boston.
+NARRATION: Level: beginner. Difficulty of the dance overall: beginner.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -111,7 +111,6 @@ NEEDS: tempo
 NARRATION: Step 1: Step forward (man) or backward (lady) on the count of one, two, three.
 NARRATION: Step 2: Rise on toes with each step.
 NARRATION: Footwork from the sources: Walking steps, balancing, skipping, and pivoting.
-NARRATION: Drill: Walk in place to 3/4 time.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -120,7 +119,6 @@ COUNTS: 1-2-3, 2-2-3 (three counts a bar) · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Balance by shifting weight between feet without bringing the trailing foot forward or backward.
 NARRATION: Step 4: Pivot on the man's right foot (lady's left) to perform turns.
-NARRATION: Drill: Practice rising on toes on the third count.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-2-3, 2-2-3 (three counts a bar) · repetitions: 3
@@ -136,9 +134,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Do not bring the trailing foot forward when balancing forward, and do not bring the forward foot backward when balancing backward.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the walking steps with feet while seated, focusing on the weight shift of the balance. · For children: A 'follow the leader' walking game where children practice the one-two-three rhythm.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the walking steps with feet while seated, focusing on the weight shift of the balance. · For children: A 'follow the leader' walking game where children practice the one-two-three rhythm. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3, 2-2-3 (three counts a bar).
@@ -148,18 +144,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the walking step and rise..
+NARRATION: You can now: the first steps of Walking Boston.
 NARRATION: It is a social ballroom dance intended for pleasure and the display of graceful figures.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Execute the balance and pivot. · 13 min
+## Chapter 2 · Building the dance — the building the dance of Walking Boston · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Execute the balance and pivot..
-NARRATION: Level: Intermediate. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Walking Boston.
+NARRATION: Level: intermediate. Difficulty of the dance overall: beginner.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -181,7 +177,6 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Step forward (man) or backward (lady) on the count of one, two, three.
 NARRATION: Step 2: Rise on toes with each step.
-NARRATION: Drill: Practice weight transfer without moving the trailing foot.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -192,7 +187,6 @@ NARRATION: Step 3: Balance by shifting weight between feet without bringing the 
 NARRATION: Step 4: Pivot on the man's right foot (lady's left) to perform turns.
 NARRATION: Balance: Throwing weight successively onto one foot and then the other.
 NARRATION: Skipping: Making every other step a skipping step.
-NARRATION: Drill: Perform a quarter turn pivot.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -209,9 +203,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Do not bring the trailing foot forward when balancing forward, and do not bring the forward foot backward when balancing backward.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the walking steps with feet while seated, focusing on the weight shift of the balance. · For children: A 'follow the leader' walking game where children practice the one-two-three rhythm.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the walking steps with feet while seated, focusing on the weight shift of the balance. · For children: A 'follow the leader' walking game where children practice the one-two-three rhythm. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3, 2-2-3 (three counts a bar).
@@ -221,7 +213,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Execute the balance and pivot..
+NARRATION: You can now: the building the dance of Walking Boston.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
@@ -277,9 +269,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Do not bring the trailing foot forward when balancing forward, and do not bring the forward foot backward when balancing backward.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the walking steps with feet while seated, focusing on the weight shift of the balance. · For children: A 'follow the leader' walking game where children practice the one-two-three rhythm.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the walking steps with feet while seated, focusing on the weight shift of the balance. · For children: A 'follow the leader' walking game where children practice the one-two-three rhythm. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3, 2-2-3 (three counts a bar).

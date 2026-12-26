@@ -91,11 +91,11 @@ NARRATION: Sources: 2 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the Syrto Sta Dio · 13 min
+## Chapter 1 · First steps — the first steps of Horos Tis Nifis or Lipothimarikos · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the Syrto Sta Dio.
-NARRATION: Level: 1. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Horos Tis Nifis or Lipothimarikos.
+NARRATION: Level: beginner. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -119,7 +119,6 @@ NEEDS: tempo
 NARRATION: Step 1: Begin with the group in a line or circle holding hands.
 NARRATION: Step 2: Execute the Syrto Sta Dio (two-step) pattern in unison.
 NARRATION: Footwork from the sources: Syrto Sta Dio steps (a variation of the 'two-step' common in Greek dance).
-NARRATION: Drill: Practice the basic two-step rhythm in a circle.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -128,7 +127,6 @@ COUNTS: count the Alternates between 2/4 (Syrto Sta Dio) and unmetered free melo
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Leader: On the musical cue (free melody), begin mimetic swaying and collapse to the floor.
 NARRATION: Step 4: Group: Stop dancing and gather around the leader, performing 'revival' gestures (miming splashing water or light slaps).
-NARRATION: Drill: Maintain hand-hold tension while moving laterally.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: count the Alternates between 2/4 (Syrto Sta Dio) and unmetered free melody bar out loud, then in pairs of bars · repetitions: 3
@@ -144,9 +142,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid actual injury during the fall; the 'slapping' must remain light and joking.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the Syrto steps with feet while seated; instead of falling, the leader can lean forward or drop their head to the knees. · For children: A 'musical statues' style game where children must 'faint' when the music changes and wait for a friend to 'wake' them with a high-five.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the Syrto steps with feet while seated; instead of falling, the leader can lean forward or drop their head to the knees. · For children: A 'musical statues' style game where children must 'faint' when the music changes and wait for a friend to 'wake' them with a high-five. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: count the Alternates between 2/4 (Syrto Sta Dio) and unmetered free melody bar out loud, then in pairs of bars.
@@ -156,18 +152,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the Syrto Sta Dio.
+NARRATION: You can now: the first steps of Horos Tis Nifis or Lipothimarikos.
 NARRATION: It is performed exclusively at wedding receptions.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — The Mimetic Fall · 13 min
+## Chapter 2 · Building the dance — the building the dance of Horos Tis Nifis or Lipothimarikos · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: The Mimetic Fall.
-NARRATION: Level: 2. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Horos Tis Nifis or Lipothimarikos.
+NARRATION: Level: intermediate. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -190,7 +186,6 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Leader: On the musical cue (return to rhythm), jump up immediately.
 NARRATION: Step 2: Resume the Syrto Sta Dio steps as a group.
-NARRATION: Drill: Practice a controlled descent to the floor on a musical cue.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -199,7 +194,6 @@ COUNTS: count the Alternates between 2/4 (Syrto Sta Dio) and unmetered free melo
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: The Faint: The leader mimics losing consciousness and falling to the ground to represent a tired bride.
 NARRATION: The Revival: The group uses water or joking slaps to bring the leader back to consciousness.
-NARRATION: Drill: Maintain a 'limp' posture while lying still.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -216,9 +210,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid actual injury during the fall; the 'slapping' must remain light and joking.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the Syrto steps with feet while seated; instead of falling, the leader can lean forward or drop their head to the knees. · For children: A 'musical statues' style game where children must 'faint' when the music changes and wait for a friend to 'wake' them with a high-five.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the Syrto steps with feet while seated; instead of falling, the leader can lean forward or drop their head to the knees. · For children: A 'musical statues' style game where children must 'faint' when the music changes and wait for a friend to 'wake' them with a high-five. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: count the Alternates between 2/4 (Syrto Sta Dio) and unmetered free melody bar out loud, then in pairs of bars.
@@ -228,17 +220,17 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: The Mimetic Fall.
+NARRATION: You can now: the building the dance of Horos Tis Nifis or Lipothimarikos.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — The Explosive Recovery · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Horos Tis Nifis or Lipothimarikos · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: The Explosive Recovery.
-NARRATION: Level: 3. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Horos Tis Nifis or Lipothimarikos.
+NARRATION: Level: advanced. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -261,7 +253,6 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Leader: On the musical cue (return to rhythm), jump up immediately.
 NARRATION: Step 2: Resume the Syrto Sta Dio steps as a group.
-NARRATION: Drill: Practice jumping from a prone position directly into the first step of the Syrto.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -270,7 +261,6 @@ COUNTS: count the Alternates between 2/4 (Syrto Sta Dio) and unmetered free melo
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: The Faint: The leader mimics losing consciousness and falling to the ground to represent a tired bride.
 NARRATION: The Revival: The group uses water or joking slaps to bring the leader back to consciousness.
-NARRATION: Drill: Coordinate the jump with a sudden change in music.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -287,9 +277,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid actual injury during the fall; the 'slapping' must remain light and joking.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the Syrto steps with feet while seated; instead of falling, the leader can lean forward or drop their head to the knees. · For children: A 'musical statues' style game where children must 'faint' when the music changes and wait for a friend to 'wake' them with a high-five.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the Syrto steps with feet while seated; instead of falling, the leader can lean forward or drop their head to the knees. · For children: A 'musical statues' style game where children must 'faint' when the music changes and wait for a friend to 'wake' them with a high-five. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: count the Alternates between 2/4 (Syrto Sta Dio) and unmetered free melody bar out loud, then in pairs of bars.
@@ -299,7 +287,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: The Explosive Recovery.
+NARRATION: You can now: the dancing it fully of Horos Tis Nifis or Lipothimarikos.
 NARRATION: The dance is a derivative or specialized version of the Syrto Sta Dio, incorporating mimetic elements specific to wedding folklore.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

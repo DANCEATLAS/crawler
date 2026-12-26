@@ -89,11 +89,11 @@ NARRATION: Sources: 3 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the continuous scraping drag of the foot on the floor. · 13 min
+## Chapter 1 · First steps — the first steps of Xaxado · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the continuous scraping drag of the foot on the floor..
-NARRATION: Level: Level 1: The Sandal Drag. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Xaxado.
+NARRATION: Level: beginner. Difficulty of the dance overall: beginner.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -114,7 +114,6 @@ NEEDS: tempo, meter
 NARRATION: Step 1: Step laterally to the right side with the right foot.
 NARRATION: Step 2: Drag the left foot across the floor toward the right foot, producing an audible scraping sound.
 NARRATION: Footwork from the sources: Lateral step with the right foot followed by a dragging slide of the left foot along the ground.
-NARRATION: Drill: Practice right-foot lateral step in place.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -123,7 +122,6 @@ COUNTS: 1-2-3 · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Ground the step with a firm rhythmic posture or downward strike of a prop simulating a rifle butt.
 NARRATION: Step 4: Advance along the circular path or single file line while maintaining the lateral-slide pattern.
-NARRATION: Drill: Add the trailing drag of the left foot to produce an audible floor scrape.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-2-3 · repetitions: 3
@@ -132,7 +130,6 @@ COUNTS: 1-2-3 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Link lateral steps and drags continuously in a straight line.
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -140,9 +137,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid lifting the left foot cleanly off the floor, which destroys the foundational scraping sound.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the right-foot lateral tap and left-foot floor drag while seated firmly in an armless chair. · For children: Play 'Follow the Cangaceiro', where dancers march in single file trying to match the leader's scraping sound on paper or smooth flooring.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the right-foot lateral tap and left-foot floor drag while seated firmly in an armless chair. · For children: Play 'Follow the Cangaceiro', where dancers march in single file trying to match the leader's scraping sound on paper or smooth flooring. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3.
@@ -152,18 +147,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the continuous scraping drag of the foot on the floor..
+NARRATION: You can now: the first steps of Xaxado.
 NARRATION: In its earliest context, xaxado served as a martial celebration performed by cangaceiros following victorious clashes or successful evasions of regional police forces.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Maintain sliding cadence within line and circle formations. · 13 min
+## Chapter 2 · Building the dance — the building the dance of Xaxado · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Maintain sliding cadence within line and circle formations..
-NARRATION: Level: Level 2: Spatial Paths. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Xaxado.
+NARRATION: Level: intermediate. Difficulty of the dance overall: beginner.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -183,7 +178,6 @@ NEEDS: tempo, meter
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Step laterally to the right side with the right foot.
 NARRATION: Step 2: Drag the left foot across the floor toward the right foot, producing an audible scraping sound.
-NARRATION: Drill: Follow a leader in single file (fila indiana) maintaining uniform step spacing.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -194,7 +188,6 @@ NARRATION: Step 3: Ground the step with a firm rhythmic posture or downward stri
 NARRATION: Step 4: Advance along the circular path or single file line while maintaining the lateral-slide pattern.
 NARRATION: Arraste lateral: Lateral step of the right foot followed by a dragging slide of the left foot creating a scraping sound.
 NARRATION: Batida de fuzil: Percussive downward strike of a rifle butt onto the ground in sync with the footwork.
-NARRATION: Drill: Transition file into a closed circle while sustaining the lateral slide.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -204,7 +197,6 @@ COUNTS: 1-2-3 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Coordinate step timing to an external baião pulse.
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -212,9 +204,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid lifting the left foot cleanly off the floor, which destroys the foundational scraping sound.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the right-foot lateral tap and left-foot floor drag while seated firmly in an armless chair. · For children: Play 'Follow the Cangaceiro', where dancers march in single file trying to match the leader's scraping sound on paper or smooth flooring.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the right-foot lateral tap and left-foot floor drag while seated firmly in an armless chair. · For children: Play 'Follow the Cangaceiro', where dancers march in single file trying to match the leader's scraping sound on paper or smooth flooring. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3.
@@ -224,18 +214,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Maintain sliding cadence within line and circle formations..
+NARRATION: You can now: the building the dance of Xaxado.
 NARRATION: The historical outlaw leader Lampião (Virgulino Ferreira da Silva) was instrumental in establishing and popularizing the dance among his cangaceiro band.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Synchronize upper-body rhythmic strikes with lower-body sliding steps. · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Xaxado · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Synchronize upper-body rhythmic strikes with lower-body sliding steps..
-NARRATION: Level: Level 3: Prop Percussion. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Xaxado.
+NARRATION: Level: advanced. Difficulty of the dance overall: beginner.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -255,7 +245,6 @@ NEEDS: tempo, meter
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Ground the step with a firm rhythmic posture or downward strike of a prop simulating a rifle butt.
 NARRATION: Step 2: Advance along the circular path or single file line while maintaining the lateral-slide pattern.
-NARRATION: Drill: Hold a simulated staff or prop upright while stepping.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -264,7 +253,6 @@ COUNTS: 1-2-3 · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Arraste lateral: Lateral step of the right foot followed by a dragging slide of the left foot creating a scraping sound.
 NARRATION: Batida de fuzil: Percussive downward strike of a rifle butt onto the ground in sync with the footwork.
-NARRATION: Drill: Strike the prop butt against the floor in unison with the right foot placement.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -274,7 +262,6 @@ COUNTS: 1-2-3 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Perform complete sequence in mixed-gender group formation with costume elements.
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -282,9 +269,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid lifting the left foot cleanly off the floor, which destroys the foundational scraping sound.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the right-foot lateral tap and left-foot floor drag while seated firmly in an armless chair. · For children: Play 'Follow the Cangaceiro', where dancers march in single file trying to match the leader's scraping sound on paper or smooth flooring.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the right-foot lateral tap and left-foot floor drag while seated firmly in an armless chair. · For children: Play 'Follow the Cangaceiro', where dancers march in single file trying to match the leader's scraping sound on paper or smooth flooring. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3.
@@ -294,7 +279,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Synchronize upper-body rhythmic strikes with lower-body sliding steps..
+NARRATION: You can now: the dancing it fully of Xaxado.
 NARRATION: Originating among cangaço groups in Pernambuco, the dance evolved from an isolated male warrior tradition into an open, mixed-gender Brazilian folk dance integrated into the baião and forró musical lineages.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

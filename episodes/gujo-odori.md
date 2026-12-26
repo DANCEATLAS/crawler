@@ -88,11 +88,11 @@ NARRATION: Sources: 2 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Join the circle and find the pulse · 13 min
+## Chapter 1 · First steps — the first steps of Gujō Odori · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Join the circle and find the pulse.
-NARRATION: Level: The Entry. Difficulty of the dance overall: beginner.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Gujō Odori.
+NARRATION: Level: beginner. Difficulty of the dance overall: beginner.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -113,7 +113,6 @@ NEEDS: tempo, meter
 NARRATION: Step 1: Join the circular formation around the central stage
 NARRATION: Step 2: Observe the 'Kawasaki' or 'Harukoma' steps from experienced dancers
 NARRATION: Footwork from the sources: Circular motion in line dance formation
-NARRATION: Drill: Walk in a circle following the person in front
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -122,7 +121,6 @@ COUNTS: 1-2-3-4 · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Follow the line movement in a clockwise or counter-clockwise direction as established
 NARRATION: Step 4: Maintain the rhythm of the group's collective footwork
-NARRATION: Drill: Match the rhythmic 'clack' of the geta sandals
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4 · repetitions: 3
@@ -131,7 +129,6 @@ COUNTS: 1-2-3-4 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Identify the change in music between the 10 different dances
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -141,9 +138,7 @@ NARRATION: Teachers of this dance warn against: upper and lower body movements b
 NARRATION: Teachers of this dance warn against: moving in the wrong direction
 NARRATION: Teachers of this dance warn against: moving the hands too much
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the rhythmic arm gestures of 'Kawasaki' while seated in a circle. · For children: Follow-the-leader in a circle, mimicking the horse-riding movements of 'Harukoma'.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the rhythmic arm gestures of 'Kawasaki' while seated in a circle. · For children: Follow-the-leader in a circle, mimicking the horse-riding movements of 'Harukoma'. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4.
@@ -153,7 +148,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Join the circle and find the pulse.
+NARRATION: You can now: the first steps of Gujō Odori.
 NARRATION: The festival is held annually for thirty-two nights from mid-July to early September.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
@@ -209,9 +204,7 @@ NARRATION: Teachers of this dance warn against: upper and lower body movements b
 NARRATION: Teachers of this dance warn against: moving in the wrong direction
 NARRATION: Teachers of this dance warn against: moving the hands too much
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the rhythmic arm gestures of 'Kawasaki' while seated in a circle. · For children: Follow-the-leader in a circle, mimicking the horse-riding movements of 'Harukoma'.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the rhythmic arm gestures of 'Kawasaki' while seated in a circle. · For children: Follow-the-leader in a circle, mimicking the horse-riding movements of 'Harukoma'. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4.
@@ -276,9 +269,7 @@ NARRATION: Teachers of this dance warn against: upper and lower body movements b
 NARRATION: Teachers of this dance warn against: moving in the wrong direction
 NARRATION: Teachers of this dance warn against: moving the hands too much
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the rhythmic arm gestures of 'Kawasaki' while seated in a circle. · For children: Follow-the-leader in a circle, mimicking the horse-riding movements of 'Harukoma'.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the rhythmic arm gestures of 'Kawasaki' while seated in a circle. · For children: Follow-the-leader in a circle, mimicking the horse-riding movements of 'Harukoma'. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4.

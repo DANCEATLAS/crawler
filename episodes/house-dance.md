@@ -89,11 +89,11 @@ NARRATION: Sources: 6 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Learn the basic jacking torso movement · 13 min
+## Chapter 1 · First steps — the first steps of House Dance · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Learn the basic jacking torso movement.
-NARRATION: Level: Beginner. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 1 — First steps. Today: the first steps of House Dance.
+NARRATION: Level: beginner. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -116,7 +116,6 @@ NEEDS: tempo, meter
 NARRATION: Step 1: Jacking (torso rippling and swaying)
 NARRATION: Step 2: Footwork (standing weight transfers, shuffles, and steps)
 NARRATION: Footwork from the sources: fast and complex foot-oriented steps performed mostly standing up, following subtle rhythms and riffs
-NARRATION: Drill: Isolate the torso rippling motion
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -124,7 +123,6 @@ COUNTS: 1-2-3-4 and 1-2-3-4 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Lofting (floor work and sweeps)
-NARRATION: Drill: Match torso waves to continuous electronic beats
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4 and 1-2-3-4 · repetitions: 3
@@ -133,7 +131,6 @@ COUNTS: 1-2-3-4 and 1-2-3-4 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Practice jacking within a stationary stance
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -141,9 +138,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: forgetting the music to perform high difficulty moves; if a dancer forgets the music, they are not dancing house.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform jacking torso movements from a stable seated position in a chair. · For children: A call-and-response circle game where participants match the instructor's torso wave and step rhythm.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform jacking torso movements from a stable seated position in a chair. · For children: A call-and-response circle game where participants match the instructor's torso wave and step rhythm. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4 and 1-2-3-4.
@@ -153,18 +148,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Learn the basic jacking torso movement.
+NARRATION: You can now: the first steps of House Dance.
 NARRATION: House dance functions as a social dance before being a competitive one, emphasizing unity, connection, and collective experience.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Execute basic standing footwork · 13 min
+## Chapter 2 · Building the dance — the building the dance of House Dance · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Execute basic standing footwork.
-NARRATION: Level: Intermediate. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of House Dance.
+NARRATION: Level: intermediate. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -186,7 +181,6 @@ NEEDS: tempo, meter
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Jacking (torso rippling and swaying)
 NARRATION: Step 2: Footwork (standing weight transfers, shuffles, and steps)
-NARRATION: Drill: Practice weight transfers between feet
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -196,7 +190,6 @@ COUNTS: 1-2-3-4 and 1-2-3-4 · repetitions: 3
 NARRATION: Step 3: Lofting (floor work and sweeps)
 NARRATION: Jacking: Ecstatic, sex-driven rippling movement of the torso and hips.
 NARRATION: Footwork: Fast and complex foot-oriented steps, weight changes, jumps, and turns performed standing.
-NARRATION: Drill: Sync footwork with subtle musical riffs
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -206,7 +199,6 @@ COUNTS: 1-2-3-4 and 1-2-3-4 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Combine shuffle and step variations
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -214,9 +206,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: forgetting the music to perform high difficulty moves; if a dancer forgets the music, they are not dancing house.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform jacking torso movements from a stable seated position in a chair. · For children: A call-and-response circle game where participants match the instructor's torso wave and step rhythm.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform jacking torso movements from a stable seated position in a chair. · For children: A call-and-response circle game where participants match the instructor's torso wave and step rhythm. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4 and 1-2-3-4.
@@ -226,18 +216,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Execute basic standing footwork.
+NARRATION: You can now: the building the dance of House Dance.
 NARRATION: Instrumental pioneers include Ejoe Wilson, Brian 'Footwork' Green, Tony McGregor, Marjory Smarth, Caleaf Sellers, 'Brooklyn' Terry Wright, Kim D. Holmes, Shannon Mabra, Tony 'Sekou' Williams, Shannon Selby, Voodoo Ray, Chris Sawyer, Bravo, Karate Kris, Archie Burnett, and Manny.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Integrate lofting and floor work · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of House Dance · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Integrate lofting and floor work.
-NARRATION: Level: Advanced. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of House Dance.
+NARRATION: Level: advanced. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -259,7 +249,6 @@ NEEDS: tempo, meter
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Footwork (standing weight transfers, shuffles, and steps)
 NARRATION: Step 2: Lofting (floor work and sweeps)
-NARRATION: Drill: Transition smoothly from standing footwork to floor
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -267,7 +256,6 @@ COUNTS: 1-2-3-4 and 1-2-3-4 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Lofting: Floor movements with influences from capoeira de Angola and jazz solo.
-NARRATION: Drill: Incorporate capoeira-inspired floor sweeps
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -277,7 +265,6 @@ COUNTS: 1-2-3-4 and 1-2-3-4 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Improvise freely within a dance circle
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -285,9 +272,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: forgetting the music to perform high difficulty moves; if a dancer forgets the music, they are not dancing house.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform jacking torso movements from a stable seated position in a chair. · For children: A call-and-response circle game where participants match the instructor's torso wave and step rhythm.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform jacking torso movements from a stable seated position in a chair. · For children: A call-and-response circle game where participants match the instructor's torso wave and step rhythm. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4 and 1-2-3-4.
@@ -297,7 +282,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Integrate lofting and floor work.
+NARRATION: You can now: the dancing it fully of House Dance.
 NARRATION: Rooted in 1970s underground disco scenes including The Loft, Sanctuary, Paradise Garage, and Studio 54, with direct movement influences drawn from Black social dances, salsa, tap, hip hop, afro, jazz, and capoeira de Angola.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

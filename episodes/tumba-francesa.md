@@ -2,7 +2,7 @@
 
 *Status: draft · built 2026-12-26 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): a verified recording to listen to; licensed reference footage
+**Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; licensed reference footage
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)
@@ -47,12 +47,13 @@ MUSIC: diegetic (the video's own sound), underscore under narration
 NARRATION: The ensemble is led by the catá, a hollowed wooden log struck with two sticks.
 NARRATION: It is accompanied by three single-headed hand drums: the premier (the largest, lead drum), the bulá, and the segón.
 NARRATION: Listen for the Catá, Premier (Manma), Bulá, Segón.
-NARRATION: The pulse is 4/4 or 6/8 at about 110 beats a minute.
+NARRATION: The pulse is 4/4 or 6/8.
 NARRATION: A sharp, wooden clacking of the catá provides the backbone, over which deep, resonant hand drums and metallic shakers layer. The vocals are high-pitched and melodic, often switching between languages.
 ON SCREEN: Instrument names on screen as each is mentioned
 ON SCREEN: Listen later: Antología de la música afrocubana VII — Various (Produced by Danilo Orozco)
 ON SCREEN: Waveform or rhythm-pattern graphic: Catá establishes a steady pulse; tumbas provide syncopated counter-rhythms.
 MUSIC: the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original
+NEEDS: tempo
 
 ### 6. The costume and the setting (60 s) · `costume`
 NARRATION: Dancers wear long, colorful colonial-era dresses (batas) often accessorized with fine shawls, silk handkerchiefs, and necklaces.
@@ -93,11 +94,11 @@ NARRATION: Sources: 7 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the Deslizado · 13 min
+## Chapter 1 · First steps — the first steps of Tumba Francesa · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the Deslizado.
-NARRATION: Level: Beginner. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Tumba Francesa.
+NARRATION: Level: beginner. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -113,14 +114,14 @@ NARRATION: Count: 1-2-3-4 then 5-6-7-8 (eight counts, two bars). The meter is 4/
 NARRATION: Rhythm pattern: Catá establishes a steady pulse; tumbas provide syncopated counter-rhythms..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 77 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Paso básico: Advance right foot, bring left foot to meet it, repeat.
 NARRATION: Step 2: Deslizado: Short, rapid sliding steps without lifting feet from the floor.
 NARRATION: Footwork from the sources: Gliding steps (deslizado) and basic walking steps (paso básico) that do not leave the floor.
-NARRATION: Drill: Practice the 'arrollao' slide without lifting heels.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -129,7 +130,6 @@ COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Molinete: Circular figure performed by couples using the basic step.
 NARRATION: Step 4: Túnel: Couples form an arch for others to pass through.
-NARRATION: Drill: Walking the 'paso básico' in a 4-count square.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
@@ -138,7 +138,6 @@ COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Holding a scarf with a rigid, upright posture.
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -146,30 +145,28 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid lifting the feet high off the ground; avoid excessive hip movement during the masón section.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the arm movements and scarf waving while seated; tap the 'paso básico' rhythm with feet. · For children: The 'Cinta' ribbon dance: children braid and unbraid ribbons around a central pole.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the arm movements and scarf waving while seated; tap the 'paso básico' rhythm with feet. · For children: The 'Cinta' ribbon dance: children braid and unbraid ribbons around a central pole. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 110 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the Deslizado.
+NARRATION: You can now: the first steps of Tumba Francesa.
 NARRATION: Tumba Francesa is a secular celebration of Afro-Haitian identity in Cuba.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Quadrille Figures · 13 min
+## Chapter 2 · Building the dance — the building the dance of Tumba Francesa · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Quadrille Figures.
-NARRATION: Level: Intermediate. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Tumba Francesa.
+NARRATION: Level: intermediate. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -185,12 +182,12 @@ NARRATION: Count: 1-2-3-4 then 5-6-7-8 (eight counts, two bars). The meter is 4/
 NARRATION: Rhythm pattern: Catá establishes a steady pulse; tumbas provide syncopated counter-rhythms..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 77 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Frenté: Improvised solo steps performed directly in front of the premier drum.
-NARRATION: Drill: Executing the 'túnel' arch with a partner.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -199,7 +196,6 @@ COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Deslizado: Quick, short displacements where feet stay in contact with the ground.
 NARRATION: Frenté: A competitive improvisation performed directly in front of the lead drum.
-NARRATION: Drill: Switching between masón and yubá rhythms.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -209,7 +205,6 @@ COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Responding to the Mayora's vocal cues.
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -217,30 +212,28 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid lifting the feet high off the ground; avoid excessive hip movement during the masón section.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the arm movements and scarf waving while seated; tap the 'paso básico' rhythm with feet. · For children: The 'Cinta' ribbon dance: children braid and unbraid ribbons around a central pole.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the arm movements and scarf waving while seated; tap the 'paso básico' rhythm with feet. · For children: The 'Cinta' ribbon dance: children braid and unbraid ribbons around a central pole. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).
 NARRATION: Full tempo, the whole sequence, twice. Formation: Quadrille-style figures including circles, tunnels, and chains.
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 110 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Quadrille Figures.
+NARRATION: You can now: the building the dance of Tumba Francesa.
 NARRATION: The 'composé' is the lead male singer who initiates the performance.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — The Frenté Dialogue · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Tumba Francesa · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: The Frenté Dialogue.
-NARRATION: Level: Advanced. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Tumba Francesa.
+NARRATION: Level: advanced. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -256,13 +249,13 @@ NARRATION: Count: 1-2-3-4 then 5-6-7-8 (eight counts, two bars). The meter is 4/
 NARRATION: Rhythm pattern: Catá establishes a steady pulse; tumbas provide syncopated counter-rhythms..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 77 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Túnel: Couples form an arch for others to pass through.
 NARRATION: Step 2: Frenté: Improvised solo steps performed directly in front of the premier drum.
-NARRATION: Drill: Improvising footwork to the premier drum's accents.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -271,7 +264,6 @@ COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Deslizado: Quick, short displacements where feet stay in contact with the ground.
 NARRATION: Frenté: A competitive improvisation performed directly in front of the lead drum.
-NARRATION: Drill: Maintaining elegance while increasing tempo.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -281,7 +273,6 @@ COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Leading a call-and-response verse.
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -289,19 +280,17 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid lifting the feet high off the ground; avoid excessive hip movement during the masón section.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the arm movements and scarf waving while seated; tap the 'paso básico' rhythm with feet. · For children: The 'Cinta' ribbon dance: children braid and unbraid ribbons around a central pole.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the arm movements and scarf waving while seated; tap the 'paso básico' rhythm with feet. · For children: The 'Cinta' ribbon dance: children braid and unbraid ribbons around a central pole. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).
 NARRATION: Full tempo, the whole sequence, twice. Formation: Quadrille-style figures including circles, tunnels, and chains.
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 110 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: The Frenté Dialogue.
+NARRATION: You can now: the dancing it fully of Tumba Francesa.
 NARRATION: The dance is a direct descendant of the Haitian 'affranchi' style.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts
@@ -310,9 +299,9 @@ MUSIC: theme (10 s)
 
 ## Music brief (original, copyright-free)
 
-Original instrumental composition in the musical world of Tumba Francesa (Cuba). Meter 4/4 or 6/8. Tempo about 110 bpm. Rhythm pattern: Catá establishes a steady pulse; tumbas provide syncopated counter-rhythms.. Instruments: Catá, Premier (Manma), Bulá, Segón, Tamborita, Chachá (Maruga). Vocal style: Call-and-response in Spanish and French-Haitian patois.. Form: Introductory solo (composé), followed by instrumental entry and choral response.. Mood: elegant, pulsating, festive, rhythmic. It should sound like this: A sharp, wooden clacking of the catá provides the backbone, over which deep, resonant hand drums and metallic shakers layer. The vocals are high-pitched and melodic, often switching between languages. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
+Original instrumental composition in the musical world of Tumba Francesa (Cuba). Meter 4/4 or 6/8. Rhythm pattern: Catá establishes a steady pulse; tumbas provide syncopated counter-rhythms.. Instruments: Catá, Premier (Manma), Bulá, Segón, Tamborita, Chachá (Maruga). Vocal style: Call-and-response in Spanish and French-Haitian patois.. Form: Introductory solo (composé), followed by instrumental entry and choral response.. Mood: elegant, pulsating, festive, rhythmic. It should sound like this: A sharp, wooden clacking of the catá provides the backbone, over which deep, resonant hand drums and metallic shakers layer. The vocals are high-pitched and melodic, often switching between languages. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
 
-Tracks: theme (cold open and closing, 30 s); underscore (narration bed, low dynamics, 180 s); lesson_slow (chapters: step practice, 240 s, 77 bpm); lesson_full (chapters: dance it to the music, 240 s, 110 bpm)
+Tracks: theme (cold open and closing, 30 s); underscore (narration bed, low dynamics, 180 s); lesson_slow (chapters: step practice, 240 s); lesson_full (chapters: dance it to the music, 240 s)
 
 Listen before composing (never copy): Antología de la música afrocubana VII — Various (Produced by Danilo Orozco)
 

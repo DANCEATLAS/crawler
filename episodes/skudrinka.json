@@ -2,7 +2,7 @@
  "slug": "skudrinka",
  "name": "Skudrinka",
  "pack_version": "e2",
- "built_at": "2026-12-26T03:48:19Z",
+ "built_at": "2026-12-26T07:57:21Z",
  "researched_at": "2026-11-27T19:47:14Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -122,7 +122,7 @@
      "Skudrinka is danced to a 2/4 meter rhythm.",
      "Specific traditional instruments for the Dolna Reka region are not detailed in the available primary source text, though performance groups execute the piece to traditional Macedonian folk arrangements.",
      "Listen for the Traditional Macedonian folk instruments.",
-     "The pulse is 2/4 at about 105 beats a minute.",
+     "The pulse is 2/4.",
      "A steady, driving 2/4 Balkan folk rhythm designed to support synchronized half-foot steps, turns, and jumps in a line formation."
     ],
     "on_screen": [
@@ -130,7 +130,10 @@
      "Verified recording — MISSING",
      "Waveform or rhythm-pattern graphic: Simple duple 2/4 meter"
     ],
-    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original"
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "tempo"
+    ]
    },
    {
     "code": "costume",
@@ -212,16 +215,16 @@
   {
    "chapter": 1,
    "title": "First steps",
-   "goal": "Master the half-circle line alignment and horizontal stick grip.",
-   "level": "Beginner",
+   "goal": "the first steps of Skudrinka",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 1 — First steps. Today: Master the half-circle line alignment and horizontal stick grip..",
-      "Level: Beginner. Difficulty of the dance overall: intermediate."
+      "Chapter 1 — First steps. Today: the first steps of Skudrinka.",
+      "Level: beginner. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -253,9 +256,12 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 73 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
@@ -264,8 +270,7 @@
      "narration": [
       "Step 1: Form a half-circle line holding a wooden stick horizontally between neighboring dancers.",
       "Step 2: Execute steady stepping movements weight-centered on the half-feet (balls of the feet).",
-      "Footwork from the sources: Steady movements on the half-feet (balls of the feet) with turns and jumps.",
-      "Drill: Practice standing in line holding a stick horizontally with a partner."
+      "Footwork from the sources: Steady movements on the half-feet (balls of the feet) with turns and jumps."
      ],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); three repetitions",
@@ -281,8 +286,7 @@
      "duration_s": 150,
      "narration": [
       "Step 3: Perform deliberate turnings around while maintaining the horizontal stick grip.",
-      "Step 4: Incorporate upward jumps coordinated with the 2/4 rhythm.",
-      "Drill: March in place in 2/4 time on the balls of the feet."
+      "Step 4: Incorporate upward jumps coordinated with the 2/4 rhythm."
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo"
@@ -314,14 +318,10 @@
       "Dropping the horizontal arm line or losing grip on the shared connecting stick."
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Seated in a semi-circle, participants hold a lightweight dowel or stick between them horizontally, tapping heels and toes in 2/4 rhythm without jumping. · For children: The 'Stick-Pass Circle': Children hold colorful sticks in a half-circle, trying not to drop the stick while taking steady half-foot steps and jumping together on count 2."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Seated in a semi-circle, participants hold a lightweight dowel or stick between them horizontally, tapping heels and toes in 2/4 rhythm without jumping.",
-      "For children: The 'Stick-Pass Circle': Children hold colorful sticks in a half-circle, trying not to drop the stick while taking steady half-foot steps and jumping together on count 2."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -334,7 +334,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 105 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -343,7 +343,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Master the half-circle line alignment and horizontal stick grip..",
+      "You can now: the first steps of Skudrinka.",
       "Skudrinka is a traditional community oro (folk dance).",
       "Next: Chapter 2."
      ],
@@ -358,16 +358,16 @@
   {
    "chapter": 2,
    "title": "Building the dance",
-   "goal": "Combine half-foot stepping with synchronized 180-degree turns.",
-   "level": "Intermediate",
+   "goal": "the building the dance of Skudrinka",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 2 — Building the dance. Today: Combine half-foot stepping with synchronized 180-degree turns..",
-      "Level: Intermediate. Difficulty of the dance overall: intermediate."
+      "Chapter 2 — Building the dance. Today: the building the dance of Skudrinka.",
+      "Level: intermediate. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -399,9 +399,12 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 73 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
@@ -409,8 +412,7 @@
      "duration_s": 150,
      "narration": [
       "Step 1: Form a half-circle line holding a wooden stick horizontally between neighboring dancers.",
-      "Step 2: Execute steady stepping movements weight-centered on the half-feet (balls of the feet).",
-      "Drill: Execute half-foot turns while maintaining horizontal arm alignment."
+      "Step 2: Execute steady stepping movements weight-centered on the half-feet (balls of the feet)."
      ],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); three repetitions",
@@ -428,8 +430,7 @@
       "Step 3: Perform deliberate turnings around while maintaining the horizontal stick grip.",
       "Step 4: Incorporate upward jumps coordinated with the 2/4 rhythm.",
       "Stick hold position: Dancers maintain horizontal hand positions holding shared wooden sticks between them.",
-      "Half-foot turn and jump: Turning step executed on the balls of the feet punctuated by a vertical jump.",
-      "Drill: Practice half-circle lateral movement in duple meter."
+      "Half-foot turn and jump: Turning step executed on the balls of the feet punctuated by a vertical jump."
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo",
@@ -462,14 +463,10 @@
       "Dropping the horizontal arm line or losing grip on the shared connecting stick."
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Seated in a semi-circle, participants hold a lightweight dowel or stick between them horizontally, tapping heels and toes in 2/4 rhythm without jumping. · For children: The 'Stick-Pass Circle': Children hold colorful sticks in a half-circle, trying not to drop the stick while taking steady half-foot steps and jumping together on count 2."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Seated in a semi-circle, participants hold a lightweight dowel or stick between them horizontally, tapping heels and toes in 2/4 rhythm without jumping.",
-      "For children: The 'Stick-Pass Circle': Children hold colorful sticks in a half-circle, trying not to drop the stick while taking steady half-foot steps and jumping together on count 2."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -482,7 +479,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 105 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -491,7 +488,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Combine half-foot stepping with synchronized 180-degree turns..",
+      "You can now: the building the dance of Skudrinka.",
       "Mihailo Dimovski documented and published the notation for Skudrinka in 1977 (pages 86–91 of Macedonian Folk Dances).",
       "Next: Chapter 3."
      ],
@@ -506,16 +503,16 @@
   {
    "chapter": 3,
    "title": "Dancing it fully",
-   "goal": "Integrate jumps and full dynamic turns into the line sequence.",
-   "level": "Advanced",
+   "goal": "the dancing it fully of Skudrinka",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 3 — Dancing it fully. Today: Integrate jumps and full dynamic turns into the line sequence..",
-      "Level: Advanced. Difficulty of the dance overall: intermediate."
+      "Chapter 3 — Dancing it fully. Today: the dancing it fully of Skudrinka.",
+      "Level: advanced. Difficulty of the dance overall: intermediate."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -547,9 +544,12 @@
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 73 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
     },
     {
      "code": "step_a",
@@ -557,8 +557,7 @@
      "duration_s": 150,
      "narration": [
       "Step 1: Perform deliberate turnings around while maintaining the horizontal stick grip.",
-      "Step 2: Incorporate upward jumps coordinated with the 2/4 rhythm.",
-      "Drill: Perform full sequence including jumps without disrupting the neighbor's stick grip."
+      "Step 2: Incorporate upward jumps coordinated with the 2/4 rhythm."
      ],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); three repetitions",
@@ -607,14 +606,10 @@
       "Dropping the horizontal arm line or losing grip on the shared connecting stick."
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Seated in a semi-circle, participants hold a lightweight dowel or stick between them horizontally, tapping heels and toes in 2/4 rhythm without jumping. · For children: The 'Stick-Pass Circle': Children hold colorful sticks in a half-circle, trying not to drop the stick while taking steady half-foot steps and jumping together on count 2."
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Seated in a semi-circle, participants hold a lightweight dowel or stick between them horizontally, tapping heels and toes in 2/4 rhythm without jumping.",
-      "For children: The 'Stick-Pass Circle': Children hold colorful sticks in a half-circle, trying not to drop the stick while taking steady half-foot steps and jumping together on count 2."
-     ],
+     "options": [],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -627,7 +622,7 @@
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 105 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -636,7 +631,7 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Integrate jumps and full dynamic turns into the line sequence..",
+      "You can now: the dancing it fully of Skudrinka.",
       "Skudrinka is classified as a subclass of the Macedonian oro folk dance tradition.",
       "You know the dance. Go and dance it with people."
      ],
@@ -653,7 +648,7 @@
   "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
   "rights_status": "not_assessed",
   "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
-  "tempo_bpm": 105,
+  "tempo_bpm": null,
   "meter": "2/4",
   "rhythm_pattern": "Simple duple 2/4 meter",
   "instruments": [
@@ -669,7 +664,7 @@
   ],
   "sound_description": "A steady, driving 2/4 Balkan folk rhythm designed to support synchronized half-foot steps, turns, and jumps in a line formation.",
   "listen_before_composing": [],
-  "prompt": "Original instrumental composition in the musical world of Skudrinka (North Macedonia). Meter 2/4. Tempo about 105 bpm. Rhythm pattern: Simple duple 2/4 meter. Instruments: Traditional Macedonian folk instruments. Vocal style: Instrumental dance music. Form: Cyclic Balkan oro form. Mood: steady, energetic, rhythmic, traditional. It should sound like this: A steady, driving 2/4 Balkan folk rhythm designed to support synchronized half-foot steps, turns, and jumps in a line formation. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "prompt": "Original instrumental composition in the musical world of Skudrinka (North Macedonia). Meter 2/4. Rhythm pattern: Simple duple 2/4 meter. Instruments: Traditional Macedonian folk instruments. Vocal style: Instrumental dance music. Form: Cyclic Balkan oro form. Mood: steady, energetic, rhythmic, traditional. It should sound like this: A steady, driving 2/4 Balkan folk rhythm designed to support synchronized half-foot steps, turns, and jumps in a line formation. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
   "tracks": [
    {
     "id": "theme",
@@ -685,13 +680,13 @@
     "id": "lesson_slow",
     "use": "chapters: step practice",
     "length_s": 240,
-    "tempo_bpm": 73
+    "tempo_bpm": null
    },
    {
     "id": "lesson_full",
     "use": "chapters: dance it to the music",
     "length_s": 240,
-    "tempo_bpm": 105
+    "tempo_bpm": null
    }
   ],
   "rules": [
@@ -749,6 +744,7 @@
   "steps_as_taught": []
  },
  "gaps": [
+  "tempo (bpm)",
   "a verified recording to listen to",
   "the hero video's vision check",
   "licensed images (3 needed)",
@@ -763,6 +759,6 @@
  "claims_verified": 7,
  "claims": 7,
  "polished": false,
- "input_fingerprint": "ce3b994ce1192f92d6201865fadd9fe9430c681adbe99920f9f890037fba2b4d",
+ "input_fingerprint": "64f1d5fd531da6a8ed01ee7a5b2303d15e6c67701660ffb7e95727a8b99910d3",
  "hero_checked": "fail"
 }

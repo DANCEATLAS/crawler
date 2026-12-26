@@ -93,11 +93,11 @@ NARRATION: Sources: 8 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the basic guapea step. · 13 min
+## Chapter 1 · First steps — the first steps of Casino · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the basic guapea step..
-NARRATION: Level: Beginner. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Casino.
+NARRATION: Level: beginner. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -121,14 +121,12 @@ NEEDS: tempo
 NARRATION: Step 1: Guapea (leader drags left foot backward)
 NARRATION: Step 2: Pausa (a tap or pause on the 4th and 8th beats)
 NARRATION: Footwork from the sources: Guapea (dragging left foot backward), stepping on 1, 2, 3 and 5, 6, 7.
-NARRATION: Drill: Weight shifting practice
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4-5-6-7-8 / quick-quick-slow · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Drill: Dragging the left foot back
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4-5-6-7-8 / quick-quick-slow · repetitions: 3
@@ -138,7 +136,6 @@ NEEDS: teaching steps
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Maintaining rhythm with the clave
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -159,18 +156,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the basic guapea step..
+NARRATION: You can now: the first steps of Casino.
 NARRATION: Casino is an expression of Cuban social culture, centering on music and community.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Execute basic partner turns. · 13 min
+## Chapter 2 · Building the dance — the building the dance of Casino · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Execute basic partner turns..
-NARRATION: Level: Intermediate. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Casino.
+NARRATION: Level: intermediate. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -193,7 +190,6 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Guapea (leader drags left foot backward)
 NARRATION: Step 2: Pausa (a tap or pause on the 4th and 8th beats)
-NARRATION: Drill: Open position connection
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -202,7 +198,6 @@ COUNTS: 1-2-3-4-5-6-7-8 / quick-quick-slow · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Guapea: Leader drags left foot backward from an advanced position.
 NARRATION: Despelote: Advanced styling where partners dance close without touching, using hip and shoulder isolations.
-NARRATION: Drill: Leading a basic turn
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -212,7 +207,6 @@ COUNTS: 1-2-3-4-5-6-7-8 / quick-quick-slow · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Maintaining circular path
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -233,17 +227,17 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Execute basic partner turns..
+NARRATION: You can now: the building the dance of Casino.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Incorporate Afro-Cuban styling. · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Casino · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Incorporate Afro-Cuban styling..
-NARRATION: Level: Advanced. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Casino.
+NARRATION: Level: advanced. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -266,7 +260,6 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Guapea (leader drags left foot backward)
 NARRATION: Step 2: Pausa (a tap or pause on the 4th and 8th beats)
-NARRATION: Drill: Shoulder and hip isolations
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -275,7 +268,6 @@ COUNTS: 1-2-3-4-5-6-7-8 / quick-quick-slow · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Guapea: Leader drags left foot backward from an advanced position.
 NARRATION: Despelote: Advanced styling where partners dance close without touching, using hip and shoulder isolations.
-NARRATION: Drill: Rumba-inspired gestures
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -285,7 +277,6 @@ COUNTS: 1-2-3-4-5-6-7-8 / quick-quick-slow · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Despelote practice
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -306,7 +297,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Incorporate Afro-Cuban styling..
+NARRATION: You can now: the dancing it fully of Casino.
 NARRATION: Direct descendant of Son Cubano; influenced by Mambo, Cha-cha-cha, Rumba Guaguancó, and North American Jive.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

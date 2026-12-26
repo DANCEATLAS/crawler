@@ -89,11 +89,11 @@ NARRATION: Sources: 3 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the basic posture and shoulder thrusts to a syncopated rhythm. · 13 min
+## Chapter 1 · First steps — the first steps of Bhangra · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the basic posture and shoulder thrusts to a syncopated rhythm..
-NARRATION: Level: Foundation. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Bhangra.
+NARRATION: Level: beginner. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -117,7 +117,6 @@ NEEDS: tempo, meter
 NARRATION: Step 1: Vigorous leg kicks
 NARRATION: Step 2: Leaps and explosive jumps
 NARRATION: Footwork from the sources: Vigorous kicks, leaps, and dynamic stepping patterns synchronized to drum beats
-NARRATION: Drill: Soft knee bounce maintaining a steady pulse
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -126,7 +125,6 @@ COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Body bends with torso action
 NARRATION: Step 4: Upraised and thrusting arm movements
-NARRATION: Drill: Single shoulder shrugging on the beat
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
@@ -135,7 +133,6 @@ COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Arm raise and thrust coordination
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -144,9 +141,7 @@ MUSIC: lesson_slow then lesson_full
 NARRATION: Teachers of this dance warn against: slouching while doing bhangra
 NARRATION: Teachers of this dance warn against: not keeping knees bent
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Seated arm thrusts, shoulder rolls, and torso bends matching the vocal boliyan rhythm · For children: Call-and-response shouting of refrains like Bale-Bale with rhythmic marching
 MUSIC: silence
-OPTIONS: Seated or supported option: Seated arm thrusts, shoulder rolls, and torso bends matching the vocal boliyan rhythm · For children: Call-and-response shouting of refrains like Bale-Bale with rhythmic marching (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4-5-6-7-8.
@@ -156,18 +151,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the basic posture and shoulder thrusts to a syncopated rhythm..
+NARRATION: You can now: the first steps of Bhangra.
 NARRATION: Bhangra is especially associated with the vernal Vaisakhi harvest festival between April and May, and was historically performed on full moon nights after sowing wheat seeds.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Integrate vigorous leg kicks and forward bends. · 13 min
+## Chapter 2 · Building the dance — the building the dance of Bhangra · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Integrate vigorous leg kicks and forward bends..
-NARRATION: Level: Development. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Bhangra.
+NARRATION: Level: intermediate. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -189,7 +184,6 @@ NEEDS: tempo, meter
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Shoulder shrugging and thrusting
-NARRATION: Drill: Controlled low leg extensions
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -198,7 +192,6 @@ COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Vigorous Kicks and Leaps: Explosive leg extensions and high jumps paired with upward arm thrusts
 NARRATION: Shoulder Thrusts: Rhythmic shrugging and thrusting of the shoulders to the beat of the dhol
-NARRATION: Drill: Torso bends paired with arm swings
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -208,7 +201,6 @@ COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: combining shoulder action with stepping
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -217,9 +209,7 @@ MUSIC: lesson_slow then lesson_full
 NARRATION: Teachers of this dance warn against: slouching while doing bhangra
 NARRATION: Teachers of this dance warn against: not keeping knees bent
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Seated arm thrusts, shoulder rolls, and torso bends matching the vocal boliyan rhythm · For children: Call-and-response shouting of refrains like Bale-Bale with rhythmic marching
 MUSIC: silence
-OPTIONS: Seated or supported option: Seated arm thrusts, shoulder rolls, and torso bends matching the vocal boliyan rhythm · For children: Call-and-response shouting of refrains like Bale-Bale with rhythmic marching (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4-5-6-7-8.
@@ -229,18 +219,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Integrate vigorous leg kicks and forward bends..
+NARRATION: You can now: the building the dance of Bhangra.
 NARRATION: Key figures include the Deepak family of Sunam (Manohar, Avtar, and Gurbachan) and dhol player Bhana Ram Sunami, who pioneered staged bhangra in the 1950s, as well as freestyle skater Janvi Jindal, who innovated 'Bhangra on Skates'.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Execute high-energy leaps and vocal refrains. · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Bhangra · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Execute high-energy leaps and vocal refrains..
-NARRATION: Level: Performance. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Bhangra.
+NARRATION: Level: advanced. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -263,7 +253,6 @@ NEEDS: tempo, meter
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Upraised and thrusting arm movements
 NARRATION: Step 2: Shoulder shrugging and thrusting
-NARRATION: Drill: Small explosive jumps in place
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -272,7 +261,6 @@ COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Vigorous Kicks and Leaps: Explosive leg extensions and high jumps paired with upward arm thrusts
 NARRATION: Shoulder Thrusts: Rhythmic shrugging and thrusting of the shoulders to the beat of the dhol
-NARRATION: Drill: Adding shouted refrains of Bale-Bale
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -282,7 +270,6 @@ COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Full circle choreography drill
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -291,9 +278,7 @@ MUSIC: lesson_slow then lesson_full
 NARRATION: Teachers of this dance warn against: slouching while doing bhangra
 NARRATION: Teachers of this dance warn against: not keeping knees bent
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Seated arm thrusts, shoulder rolls, and torso bends matching the vocal boliyan rhythm · For children: Call-and-response shouting of refrains like Bale-Bale with rhythmic marching
 MUSIC: silence
-OPTIONS: Seated or supported option: Seated arm thrusts, shoulder rolls, and torso bends matching the vocal boliyan rhythm · For children: Call-and-response shouting of refrains like Bale-Bale with rhythmic marching (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4-5-6-7-8.
@@ -303,7 +288,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Execute high-energy leaps and vocal refrains..
+NARRATION: You can now: the dancing it fully of Bhangra.
 NARRATION: Bhangra traces its roots to Punjabi agricultural celebrations and martial practices linked to dances like the bagha, and has heavily influenced modern global popular music and hip-hop fusions.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

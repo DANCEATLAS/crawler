@@ -88,11 +88,11 @@ NARRATION: Sources: 2 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Learn basic cudgel handling and rhythm matching · 13 min
+## Chapter 1 · First steps — the first steps of Yingge dance · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Learn basic cudgel handling and rhythm matching.
-NARRATION: Level: Beginner. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Yingge dance.
+NARRATION: Level: beginner. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -115,14 +115,12 @@ NEEDS: tempo, meter
 NARRATION: Step 1: Marching in rhythm to bass drums
 NARRATION: Step 2: Executing cudgel strikes coordinated with drumbeats
 NARRATION: Footwork from the sources: footwork being the most important as it drives all other techniques
-NARRATION: Drill: Hold the 50cm cudgel with Taiji pattern ends
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Adopting the Da Zhan Ma stance
-NARRATION: Drill: March to basic bass drum beats
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 
@@ -130,7 +128,6 @@ MUSIC: lesson_slow
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Practice simple rhythmic strikes
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -138,9 +135,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Teachers of this dance warn against: incorrect leg height during the 'fierce stance'
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Seated cudgel striking using upper body movements and modified hand drums. · For children: A rhythmic matching game using short colored sticks to mimic cudgel strikes.
 MUSIC: silence
-OPTIONS: Seated or supported option: Seated cudgel striking using upper body movements and modified hand drums. · For children: A rhythmic matching game using short colored sticks to mimic cudgel strikes. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: .
@@ -150,7 +145,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Learn basic cudgel handling and rhythm matching.
+NARRATION: You can now: the first steps of Yingge dance.
 NARRATION: The dances depict legendary outlaws from the Water Margin attacking Daming Prefecture to rescue Lu Junyi or Song Jiang.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
@@ -205,9 +200,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Teachers of this dance warn against: incorrect leg height during the 'fierce stance'
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Seated cudgel striking using upper body movements and modified hand drums. · For children: A rhythmic matching game using short colored sticks to mimic cudgel strikes.
 MUSIC: silence
-OPTIONS: Seated or supported option: Seated cudgel striking using upper body movements and modified hand drums. · For children: A rhythmic matching game using short colored sticks to mimic cudgel strikes. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: .
@@ -271,9 +264,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Teachers of this dance warn against: incorrect leg height during the 'fierce stance'
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Seated cudgel striking using upper body movements and modified hand drums. · For children: A rhythmic matching game using short colored sticks to mimic cudgel strikes.
 MUSIC: silence
-OPTIONS: Seated or supported option: Seated cudgel striking using upper body movements and modified hand drums. · For children: A rhythmic matching game using short colored sticks to mimic cudgel strikes. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: .

@@ -2,7 +2,7 @@
 
 *Status: draft · built 2026-12-26 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): a verified recording to listen to; licensed images (3 needed); licensed reference footage; the origins & history section; the occasions & meaning section; the how-it-is-danced section; the music & instruments section; the costume & setting section; notable figures; lineage; teaching steps written out
+**Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; licensed images (3 needed); licensed reference footage; the origins & history section; the occasions & meaning section; the how-it-is-danced section; the music & instruments section; the costume & setting section; notable figures; lineage; teaching steps written out
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)
@@ -39,13 +39,13 @@ NEEDS: how_it_is_danced
 
 ### 5. Listen (70 s) · `music`
 NARRATION: Listen for the accordion, fiddle, brass, clarinet.
-NARRATION: The pulse is Alternating 3/4 and 2/4 at about 180 beats a minute.
+NARRATION: The pulse is Alternating 3/4 and 2/4.
 NARRATION: Bright folk ensemble music featuring sudden, crisp shifts between fluid 3/4 waltz feel and driving 2/4 march/pivot rhythm, frequently supported by vocal mnemonic rhymes.
 ON SCREEN: Instrument names on screen as each is mentioned
 ON SCREEN: Verified recording — MISSING
 ON SCREEN: Waveform or rhythm-pattern graphic: Shifting pattern of 3/4 waltz measures and 2/4 Dreher measures (e.g. W W D D or D D D W W)
 MUSIC: the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original
-NEEDS: music_and_instruments
+NEEDS: music_and_instruments, tempo
 
 ### 6. The costume and the setting (60 s) · `costume`
 ON SCREEN: Images — MISSING
@@ -80,11 +80,11 @@ NARRATION: Sources: 4 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master basic Dreher pivot steps in 2/4 time · 13 min
+## Chapter 1 · First steps — the first steps of Zwiefacher · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master basic Dreher pivot steps in 2/4 time.
-NARRATION: Level: Beginner. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Zwiefacher.
+NARRATION: Level: beginner. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -100,21 +100,20 @@ NARRATION: Count: count the Alternating 3/4 and 2/4 bar out loud, then in pairs 
 NARRATION: Rhythm pattern: Shifting pattern of 3/4 waltz measures and 2/4 Dreher measures (e.g. W W D D or D D D W W).
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 125 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Walzerschritt: Smooth three-beat step used during 3/4 meter bars, executing turning movement.
 NARRATION: Step 2: Dreherschritt: Flat walking pivot step executed on every beat during 2/4 meter bars to accelerate couple rotation.
 NARRATION: Footwork from the sources: Alternating between 3-beat waltz steps (Walzerschritte) and 2-beat walking pivot steps (Dreherschritte)
-NARRATION: Drill: Solo walking pivot steps in 2/4 count
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: count the Alternating 3/4 and 2/4 bar out loud, then in pairs of bars · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Drill: Partnered turning in 2/4 closed hold
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: count the Alternating 3/4 and 2/4 bar out loud, then in pairs of bars · repetitions: 3
@@ -131,29 +130,27 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Losing hold during meter transitions or miscounting beat patterns.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform arm framing and foot tapping in place, alternating 3 counts (waltz) and 2 counts (Dreher). · For children: Sing mnemonic lyrics out loud while switching step types on musical cues.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform arm framing and foot tapping in place, alternating 3 counts (waltz) and 2 counts (Dreher). · For children: Sing mnemonic lyrics out loud while switching step types on musical cues. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: count the Alternating 3/4 and 2/4 bar out loud, then in pairs of bars.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 180 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master basic Dreher pivot steps in 2/4 time.
+NARRATION: You can now: the first steps of Zwiefacher.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Seamless transition between 3/4 waltz and 2/4 Dreher · 13 min
+## Chapter 2 · Building the dance — the building the dance of Zwiefacher · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Seamless transition between 3/4 waltz and 2/4 Dreher.
-NARRATION: Level: Intermediate. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Zwiefacher.
+NARRATION: Level: intermediate. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -169,13 +166,13 @@ NARRATION: Count: count the Alternating 3/4 and 2/4 bar out loud, then in pairs 
 NARRATION: Rhythm pattern: Shifting pattern of 3/4 waltz measures and 2/4 Dreher measures (e.g. W W D D or D D D W W).
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 125 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Walzerschritt: Smooth three-beat step used during 3/4 meter bars, executing turning movement.
 NARRATION: Step 2: Dreherschritt: Flat walking pivot step executed on every beat during 2/4 meter bars to accelerate couple rotation.
-NARRATION: Drill: Counting mnemonic patterns out loud while stepping
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -184,7 +181,6 @@ COUNTS: count the Alternating 3/4 and 2/4 bar out loud, then in pairs of bars ·
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Dreher pivot: Rapid walking pivot step executed in 2/4 time bars to spin the couple tightly.
 NARRATION: Waltz turn: Fluid 3/4 time turning step matching odd-meter bars.
-NARRATION: Drill: Executing 2 bars of waltz followed by 2 bars of Dreher with a partner
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -201,19 +197,17 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Losing hold during meter transitions or miscounting beat patterns.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform arm framing and foot tapping in place, alternating 3 counts (waltz) and 2 counts (Dreher). · For children: Sing mnemonic lyrics out loud while switching step types on musical cues.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform arm framing and foot tapping in place, alternating 3 counts (waltz) and 2 counts (Dreher). · For children: Sing mnemonic lyrics out loud while switching step types on musical cues. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: count the Alternating 3/4 and 2/4 bar out loud, then in pairs of bars.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Couples turning on place or moving counterclockwise around the room
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 180 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Seamless transition between 3/4 waltz and 2/4 Dreher.
+NARRATION: You can now: the building the dance of Zwiefacher.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
@@ -239,8 +233,9 @@ NARRATION: Count: count the Alternating 3/4 and 2/4 bar out loud, then in pairs 
 NARRATION: Rhythm pattern: Shifting pattern of 3/4 waltz measures and 2/4 Dreher measures (e.g. W W D D or D D D W W).
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 125 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Walzerschritt: Smooth three-beat step used during 3/4 meter bars, executing turning movement.
@@ -269,15 +264,13 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Losing hold during meter transitions or miscounting beat patterns.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform arm framing and foot tapping in place, alternating 3 counts (waltz) and 2 counts (Dreher). · For children: Sing mnemonic lyrics out loud while switching step types on musical cues.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform arm framing and foot tapping in place, alternating 3 counts (waltz) and 2 counts (Dreher). · For children: Sing mnemonic lyrics out loud while switching step types on musical cues. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: count the Alternating 3/4 and 2/4 bar out loud, then in pairs of bars.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Couples turning on place or moving counterclockwise around the room
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 180 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
@@ -289,9 +282,9 @@ MUSIC: theme (10 s)
 
 ## Music brief (original, copyright-free)
 
-Original instrumental composition in the musical world of Zwiefacher (Germany). Meter Alternating 3/4 and 2/4. Tempo about 180 bpm. Rhythm pattern: Shifting pattern of 3/4 waltz measures and 2/4 Dreher measures (e.g. W W D D or D D D W W). Instruments: accordion, fiddle, brass, clarinet. Vocal style: Mnemonic song texts sung by dancers or performers to track rhythmic changes. Form: Sectional with alternating metric phrases. Mood: lively, brisk, playful, rhythmic. It should sound like this: Bright folk ensemble music featuring sudden, crisp shifts between fluid 3/4 waltz feel and driving 2/4 march/pivot rhythm, frequently supported by vocal mnemonic rhymes. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
+Original instrumental composition in the musical world of Zwiefacher (Germany). Meter Alternating 3/4 and 2/4. Rhythm pattern: Shifting pattern of 3/4 waltz measures and 2/4 Dreher measures (e.g. W W D D or D D D W W). Instruments: accordion, fiddle, brass, clarinet. Vocal style: Mnemonic song texts sung by dancers or performers to track rhythmic changes. Form: Sectional with alternating metric phrases. Mood: lively, brisk, playful, rhythmic. It should sound like this: Bright folk ensemble music featuring sudden, crisp shifts between fluid 3/4 waltz feel and driving 2/4 march/pivot rhythm, frequently supported by vocal mnemonic rhymes. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
 
-Tracks: theme (cold open and closing, 30 s); underscore (narration bed, low dynamics, 180 s); lesson_slow (chapters: step practice, 240 s, 125 bpm); lesson_full (chapters: dance it to the music, 240 s, 180 bpm)
+Tracks: theme (cold open and closing, 30 s); underscore (narration bed, low dynamics, 180 s); lesson_slow (chapters: step practice, 240 s); lesson_full (chapters: dance it to the music, 240 s)
 
 Rules: Original composition only — no sampling, no melody of any existing recording, no lyrics from any song. Traditional public-domain tunes may be used only when the profile names them and a public-domain source is on file; otherwise compose new material in the idiom. Keep the proportions true: the meter, the tempo range and the instrument roles the sources describe. Label every generated track with the tool, the date and this brief, so provenance is always clear.
 

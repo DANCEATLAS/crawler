@@ -115,7 +115,7 @@
    "level_notes": "Requires advanced alpine skiing ability, gymnastics agility, balance, and specialized short ski equipment."
   },
   "music_profile": {
-   "tempo_bpm": "Variable based on chosen track; typically 100-140 BPM",
+   "tempo_bpm": "not described in sources",
    "meter": "4/4 or 3/4 depending on musical selection",
    "rhythm_pattern": "Custom rhythm patterns chosen by the athlete to match 90-second choreographies",
    "instruments": [
@@ -221,42 +221,14 @@
     "The height of competition: The 1992 Albertville Olympic demonstration in front of 6,800 spectators.",
     "The sudden end: FIS cancels international competitions in 2000 as snowboarding takes over."
    ],
-   "lesson_ladder": [
-    {
-     "level": "Beginner",
-     "goal": "Master short ski gliding and edge balance",
-     "drills": [
-      "Glide on smooth slope focusing on edge control",
-      "Practice simple leg crossings while stationary on snow",
-      "Perform slow snow-edge turns without poles"
-     ]
-    },
-    {
-     "level": "Intermediate",
-     "goal": "Execute basic spins and jump hops",
-     "drills": [
-      "Perform stationary 360-degree pirouette on short skis",
-      "Practice pole-assisted jump hops on flat snow",
-      "Execute edge crossings while moving down slope"
-     ]
-    },
-    {
-     "level": "Advanced",
-     "goal": "Perform signature tricks to music",
-     "drills": [
-      "Practice pole plant timing for aerial vaulting",
-      "Execute full pole flip somersault onto slope",
-      "Synthesize spins and jumps into a 90-second routine to music"
-     ]
-    }
-   ],
+   "lesson_ladder": [],
    "visual_motifs": [
     "Sequined 1970s retro ski suits glowing against white snow slopes",
     "Short skis carving sharp arc lines into packed snow during a spin",
     "Ski poles planted deep into snow launching a skier into an inverted flip",
     "Judges raising scorecards alongside a packed Olympic snow stadium"
    ],
-   "instructor_persona": "An enthusiastic veteran freestyle skiing historian and coach passionate about retro winter sports innovation.",
+   "instructor_persona": "",
    "music_cue": "Upbeat 1970s rock music transitioning into dramatic classical orchestral cues for acrobatic flips."
   },
   "connections": [
@@ -278,19 +250,7 @@
   ],
   "tradition_status": "historical",
   "adaptations": {
-   "seniors": {
-    "seated_version": "not derivable yet",
-    "standing_version": "not derivable yet",
-    "tempo_and_range": "not derivable yet",
-    "counts": "not derivable yet",
-    "avoid": []
-   },
-   "children": {
-    "game_version": "not derivable yet",
-    "duration_minutes": "0",
-    "counts": "not derivable yet",
-    "avoid": []
-   },
+   "withheld": "not written: nothing in the sources teaches it",
    "derived": true
   },
   "confidence": 0.95,
@@ -383,5 +343,10 @@
  "unesco_ref": null,
  "unesco_related": null,
  "coords": null,
- "llm_calls": 28
+ "llm_calls": 28,
+ "tempo_check": {
+  "on": "2026-12-26",
+  "stands_in_the_sources": false,
+  "was": "Variable based on chosen track; typically 100-140 BPM"
+ }
 }

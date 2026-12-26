@@ -2,7 +2,7 @@
 
 *Status: draft · built 2026-12-26 · judge 9.5 · 7/7 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): a verified recording to listen to; licensed images (3 needed); licensed reference footage
+**Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; licensed images (3 needed); licensed reference footage
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)
@@ -46,12 +46,13 @@ MUSIC: diegetic (the video's own sound), underscore under narration
 NARRATION: The dance is typically accompanied by large brass bands (bandas de bronce) common in Andean carnivals.
 NARRATION: The music is festive and rhythmic, usually in a 2/4 or 6/8 meter, providing a steady pulse for the processional walking steps and shoulder movements.
 NARRATION: Listen for the Trumpets, Trombones, Tubas, Bombo (bass drum).
-NARRATION: The pulse is 2/4 or 6/8 at about 100 beats a minute.
+NARRATION: The pulse is 2/4 or 6/8.
 NARRATION: A powerful, brass-heavy sound with a dominant bass drum pulse. The melodies are often pentatonic or minor-key but played with high energy and bright timbres.
 ON SCREEN: Instrument names on screen as each is mentioned
 ON SCREEN: Listen later: Kullawada Tradicional — Banda Intercontinental Poopó
 ON SCREEN: Waveform or rhythm-pattern graphic: Constant, driving eighth-note pulse typical of Andean brass bands
 MUSIC: the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original
+NEEDS: tempo
 
 ### 6. The costume and the setting (60 s) · `costume`
 NARRATION: The 'kh'ara' (hat) is rectangular and heavily decorated with beads and pearl fringes.
@@ -92,11 +93,11 @@ NARRATION: Sources: 4 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the basic processional walk · 13 min
+## Chapter 1 · First steps — the first steps of Kullawada · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the basic processional walk.
-NARRATION: Level: The Pulse. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Kullawada.
+NARRATION: Level: beginner. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -112,14 +113,14 @@ NARRATION: Count: 1-2-3 / derecho-izquierdo. The meter is 2/4 or 6/8.
 NARRATION: Rhythm pattern: Constant, driving eighth-note pulse typical of Andean brass bands.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 70 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Processional walking step in time with the brass band
 NARRATION: Step 2: Rhythmic shoulder shimmy (moving shoulders forward and back)
 NARRATION: Footwork from the sources: Rhythmic marching steps, often with a slight bounce or lift on the beat.
-NARRATION: Drill: Marching in place to a 2/4 beat
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -128,7 +129,6 @@ COUNTS: 1-2-3 / derecho-izquierdo · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Spinning motion with the kapu (distaff) held in the hands
 NARRATION: Step 4: Side-to-side swaying while maintaining the block formation
-NARRATION: Drill: Walking forward with a slight lift on the 'and' count
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-2-3 / derecho-izquierdo · repetitions: 3
@@ -137,7 +137,6 @@ COUNTS: 1-2-3 / derecho-izquierdo · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Maintaining a straight spine while walking
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -145,30 +144,28 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid leaning forward; the rectangular hat must remain level. Do not drop the kapu.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the 'Hilado' hand motions and 'Hombreo' shoulder shimmies while seated, focusing on upper body rhythm. · For children: A 'weaving' relay where children must mimic the spinning motion while walking to a finish line.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the 'Hilado' hand motions and 'Hombreo' shoulder shimmies while seated, focusing on upper body rhythm. · For children: A 'weaving' relay where children must mimic the spinning motion while walking to a finish line. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3 / derecho-izquierdo.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 100 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the basic processional walk.
+NARRATION: You can now: the first steps of Kullawada.
 NARRATION: It is performed during major Catholic-Andean syncretic festivals such as the Carnival of Oruro, Fiesta del Gran Poder (La Paz), and the Feast of the Virgin of Candelaria (Puno).
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Incorporate the spinning gestures · 13 min
+## Chapter 2 · Building the dance — the building the dance of Kullawada · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Incorporate the spinning gestures.
-NARRATION: Level: The Loom. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Kullawada.
+NARRATION: Level: intermediate. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -184,13 +181,13 @@ NARRATION: Count: 1-2-3 / derecho-izquierdo. The meter is 2/4 or 6/8.
 NARRATION: Rhythm pattern: Constant, driving eighth-note pulse typical of Andean brass bands.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 70 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Processional walking step in time with the brass band
 NARRATION: Step 2: Rhythmic shoulder shimmy (moving shoulders forward and back)
-NARRATION: Drill: Holding an imaginary distaff at chest height
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -201,7 +198,6 @@ NARRATION: Step 3: Spinning motion with the kapu (distaff) held in the hands
 NARRATION: Step 4: Side-to-side swaying while maintaining the block formation
 NARRATION: El Hilado: The circular motion of the hands mimicking the twisting of wool onto a spindle.
 NARRATION: Hombreo: The rapid, rhythmic forward-and-back movement of the shoulders.
-NARRATION: Drill: Circular hand rotations in time with the feet
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -211,7 +207,6 @@ COUNTS: 1-2-3 / derecho-izquierdo · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Synchronizing the 'pulling' motion of the wool with the step
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -219,30 +214,28 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid leaning forward; the rectangular hat must remain level. Do not drop the kapu.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the 'Hilado' hand motions and 'Hombreo' shoulder shimmies while seated, focusing on upper body rhythm. · For children: A 'weaving' relay where children must mimic the spinning motion while walking to a finish line.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the 'Hilado' hand motions and 'Hombreo' shoulder shimmies while seated, focusing on upper body rhythm. · For children: A 'weaving' relay where children must mimic the spinning motion while walking to a finish line. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3 / derecho-izquierdo.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Linear blocks or columns that move through city streets; dancers maintain tight spacing.
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 100 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Incorporate the spinning gestures.
+NARRATION: You can now: the building the dance of Kullawada.
 NARRATION: The 'Waphuri' is the lead character, traditionally a satirical take on a Spanish man with a long-nosed mask.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Add the signature shoulder movement · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Kullawada · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Add the signature shoulder movement.
-NARRATION: Level: The Shimmy. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Kullawada.
+NARRATION: Level: advanced. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -258,13 +251,13 @@ NARRATION: Count: 1-2-3 / derecho-izquierdo. The meter is 2/4 or 6/8.
 NARRATION: Rhythm pattern: Constant, driving eighth-note pulse typical of Andean brass bands.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 70 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Spinning motion with the kapu (distaff) held in the hands
 NARRATION: Step 2: Side-to-side swaying while maintaining the block formation
-NARRATION: Drill: Isolating the shoulders for forward/back movement
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -273,7 +266,6 @@ COUNTS: 1-2-3 / derecho-izquierdo · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: El Hilado: The circular motion of the hands mimicking the twisting of wool onto a spindle.
 NARRATION: Hombreo: The rapid, rhythmic forward-and-back movement of the shoulders.
-NARRATION: Drill: Double-time shoulder shimmies over a slow walk
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -283,7 +275,6 @@ COUNTS: 1-2-3 / derecho-izquierdo · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Combining the kapu motion with the shoulder shimmy
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -291,19 +282,17 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid leaning forward; the rectangular hat must remain level. Do not drop the kapu.
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform the 'Hilado' hand motions and 'Hombreo' shoulder shimmies while seated, focusing on upper body rhythm. · For children: A 'weaving' relay where children must mimic the spinning motion while walking to a finish line.
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform the 'Hilado' hand motions and 'Hombreo' shoulder shimmies while seated, focusing on upper body rhythm. · For children: A 'weaving' relay where children must mimic the spinning motion while walking to a finish line. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3 / derecho-izquierdo.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Linear blocks or columns that move through city streets; dancers maintain tight spacing.
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 100 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Add the signature shoulder movement.
+NARRATION: You can now: the dancing it fully of Kullawada.
 NARRATION: The dance descends from Pre-Hispanic Aymara textile rituals.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts
@@ -312,9 +301,9 @@ MUSIC: theme (10 s)
 
 ## Music brief (original, copyright-free)
 
-Original instrumental composition in the musical world of Kullawada (Bolivia). Meter 2/4 or 6/8. Tempo about 100 bpm. Rhythm pattern: Constant, driving eighth-note pulse typical of Andean brass bands. Instruments: Trumpets, Trombones, Tubas, Bombo (bass drum), Snare drum, Cymbals. Vocal style: Instrumental-focused; occasional group shouts or chants. Form: Binary or Ternary repetitive sections for long-distance procession. Mood: festive, stately, rhythmic, triumphant. It should sound like this: A powerful, brass-heavy sound with a dominant bass drum pulse. The melodies are often pentatonic or minor-key but played with high energy and bright timbres. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
+Original instrumental composition in the musical world of Kullawada (Bolivia). Meter 2/4 or 6/8. Rhythm pattern: Constant, driving eighth-note pulse typical of Andean brass bands. Instruments: Trumpets, Trombones, Tubas, Bombo (bass drum), Snare drum, Cymbals. Vocal style: Instrumental-focused; occasional group shouts or chants. Form: Binary or Ternary repetitive sections for long-distance procession. Mood: festive, stately, rhythmic, triumphant. It should sound like this: A powerful, brass-heavy sound with a dominant bass drum pulse. The melodies are often pentatonic or minor-key but played with high energy and bright timbres. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
 
-Tracks: theme (cold open and closing, 30 s); underscore (narration bed, low dynamics, 180 s); lesson_slow (chapters: step practice, 240 s, 70 bpm); lesson_full (chapters: dance it to the music, 240 s, 100 bpm)
+Tracks: theme (cold open and closing, 30 s); underscore (narration bed, low dynamics, 180 s); lesson_slow (chapters: step practice, 240 s); lesson_full (chapters: dance it to the music, 240 s)
 
 Listen before composing (never copy): Kullawada Tradicional — Banda Intercontinental Poopó
 

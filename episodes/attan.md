@@ -89,11 +89,11 @@ NARRATION: Sources: 3 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Master the basic slow circle step and synchronized clap · 13 min
+## Chapter 1 · First steps — the first steps of Attan · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Master the basic slow circle step and synchronized clap.
-NARRATION: Level: Beginner. Difficulty of the dance overall: advanced.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Attan.
+NARRATION: Level: beginner. Difficulty of the dance overall: advanced.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -117,7 +117,6 @@ NEEDS: tempo, meter
 NARRATION: Step 1: Gather in a circle and take hands or prepare to revolve
 NARRATION: Step 2: Step slowly in a circular path to the initial measured dohol beat
 NARRATION: Footwork from the sources: Slow steps progressing to fast 2 to 10 step combinations, skipping, squatting, and full twists
-NARRATION: Drill: Step in circle to slow dohol beat
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -126,7 +125,6 @@ COUNTS: 3-2-1 · repetitions: 3
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Bring hands outward and clap inside the circle on the drumbeat
 NARRATION: Step 4: Accelerate step speed and transition into multi-clap routines or turns
-NARRATION: Drill: Extend arms outward
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 3-2-1 · repetitions: 3
@@ -135,7 +133,6 @@ COUNTS: 3-2-1 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Clap inside the circle on the beat
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -144,9 +141,7 @@ MUSIC: lesson_slow then lesson_full
 NARRATION: Making errors in step sequences during high-tempo acceleration, which traditionally requires leaving the circle
 NARRATION: Teachers of this dance warn against: losing balance from too many spins
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Seated circle upper-body and arm clapping routine following the rhythm without fast footwork. · For children: A joyful circle-clapping game where children step to a slow drum beat and clap on cue.
 MUSIC: silence
-OPTIONS: Seated or supported option: Seated circle upper-body and arm clapping routine following the rhythm without fast footwork. · For children: A joyful circle-clapping game where children step to a slow drum beat and clap on cue. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 3-2-1.
@@ -156,18 +151,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Master the basic slow circle step and synchronized clap.
+NARRATION: You can now: the first steps of Attan.
 NARRATION: Performed at formal and informal gatherings including weddings, picnics, cultural events, tribal meetings, birthdays, and Nowruz celebrations.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Introduce acceleration and wrist/arm coordination · 13 min
+## Chapter 2 · Building the dance — the building the dance of Attan · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Introduce acceleration and wrist/arm coordination.
-NARRATION: Level: Intermediate. Difficulty of the dance overall: advanced.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Attan.
+NARRATION: Level: intermediate. Difficulty of the dance overall: advanced.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -190,7 +185,6 @@ NEEDS: tempo, meter
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Gather in a circle and take hands or prepare to revolve
 NARRATION: Step 2: Step slowly in a circular path to the initial measured dohol beat
-NARRATION: Drill: Practice 2 to 5 step sequences
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -201,7 +195,6 @@ NARRATION: Step 3: Bring hands outward and clap inside the circle on the drumbea
 NARRATION: Step 4: Accelerate step speed and transition into multi-clap routines or turns
 NARRATION: Hair flick: Men flick their long black hair in a circular motion to the beat.
 NARRATION: Center clap: Dancers project hands outward and bring them together for a clap inside the circle.
-NARRATION: Drill: Speed up footwork as tempo rises
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -211,7 +204,6 @@ COUNTS: 3-2-1 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Incorporate wrist twists and arm scoops
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -220,9 +212,7 @@ MUSIC: lesson_slow then lesson_full
 NARRATION: Making errors in step sequences during high-tempo acceleration, which traditionally requires leaving the circle
 NARRATION: Teachers of this dance warn against: losing balance from too many spins
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Seated circle upper-body and arm clapping routine following the rhythm without fast footwork. · For children: A joyful circle-clapping game where children step to a slow drum beat and clap on cue.
 MUSIC: silence
-OPTIONS: Seated or supported option: Seated circle upper-body and arm clapping routine following the rhythm without fast footwork. · For children: A joyful circle-clapping game where children step to a slow drum beat and clap on cue. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 3-2-1.
@@ -232,18 +222,18 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Introduce acceleration and wrist/arm coordination.
+NARRATION: You can now: the building the dance of Attan.
 NARRATION: King Yama is noted in Zoroastrian folklore as an early practitioner who performed the dance with his warriors.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Execute rapid turns, spotting, and regional styling · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Attan · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Execute rapid turns, spotting, and regional styling.
-NARRATION: Level: Advanced. Difficulty of the dance overall: advanced.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Attan.
+NARRATION: Level: advanced. Difficulty of the dance overall: advanced.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -266,7 +256,6 @@ NEEDS: tempo, meter
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Bring hands outward and clap inside the circle on the drumbeat
 NARRATION: Step 2: Accelerate step speed and transition into multi-clap routines or turns
-NARRATION: Drill: Practice full twists in place
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -274,7 +263,6 @@ COUNTS: 3-2-1 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Spotting and twisting: Rapid turns using spotting techniques, often accentuated with handkerchiefs.
-NARRATION: Drill: Add head snaps and hair flicks
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -284,7 +272,6 @@ COUNTS: 3-2-1 · repetitions: 3
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Maintain balance at high speed without breaking step
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -293,9 +280,7 @@ MUSIC: lesson_slow then lesson_full
 NARRATION: Making errors in step sequences during high-tempo acceleration, which traditionally requires leaving the circle
 NARRATION: Teachers of this dance warn against: losing balance from too many spins
 ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Seated circle upper-body and arm clapping routine following the rhythm without fast footwork. · For children: A joyful circle-clapping game where children step to a slow drum beat and clap on cue.
 MUSIC: silence
-OPTIONS: Seated or supported option: Seated circle upper-body and arm clapping routine following the rhythm without fast footwork. · For children: A joyful circle-clapping game where children step to a slow drum beat and clap on cue. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 3-2-1.
@@ -305,7 +290,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Execute rapid turns, spotting, and regional styling.
+NARRATION: You can now: the dancing it fully of Attan.
 NARRATION: Directly linked to ancient Zoroastrian ritual dances and martial preparation traditions of Pashtun tribes in Afghanistan and Pakistan, with close regional relatives such as the Chapi and Torbati circle dances in Iran.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts
