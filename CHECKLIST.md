@@ -40,7 +40,7 @@ The checklist: every element that BDF and Dance Atlas depend on, as one tree. Ke
 | Part of the product | Rests on | Do not work | In part | Work | Questions | Lines by hand under it that nobody examined or where nothing exists |
 | --- | --- | --- | --- | --- | --- | --- |
 | **L0.1** The best teacher | 271 lines | 48 | 211 | 12 | 78 | T2.3, T2.2, T3.8, T3.7, T3.6, T3.4, T6, T6.m2, T6.m1, T12, T12.m2, T12.m1, T11, T14 |
-| **L0.2** The widest knowledge | 320 lines | 202 | 92 | 26 | 274 | V3, X1.13.9, X1.13.8, X1.13.8.m1, X1.13.7, X1.13.6, X1.13.5, X1.13.5.m1, X1.13.4, X1.13.3, X1.13.2, X1.12, X1.11, X1.10 |
+| **L0.2** The widest knowledge | 320 lines | 200 | 94 | 26 | 277 | V3, X1.13.9, X1.13.8, X1.13.8.m1, X1.13.7, X1.13.6, X1.13.5, X1.13.5.m1, X1.13.4, X1.13.3, X1.13.2, X1.12, X1.11, X1.10 |
 | **L0.3** Its behaviour fitted to each person | 113 lines | 82 | 27 | 4 | 64 | P2, P2.6, P2.5, P2.5.1, P2.4, P2.3, P2.1, P4, P4.5, P4.3, P4.2, P4.1, P4.1.1, P8 |
 | **L0.4** People want to keep using it | 63 lines | 53 | 8 | 2 | 43 | R1, R1.m1, R1.3, R1.2, R1.1, R5, R5.4, R5.2, R5.1, R6, K1, R4, R7.1, R8 |
 
@@ -87,7 +87,7 @@ The checklist: every element that BDF and Dance Atlas depend on, as one tree. Ke
 
 ### What he said, by what has become of it
 
-Of 186 things the owner said, **56 stand on lines where nothing exists**, 129 on lines of which something exists in part, 1 on lines that all work. The oldest that stands at nothing is 46 days old.
+Of 187 things the owner said, **55 stand on lines where nothing exists**, 131 on lines of which something exists in part, 1 on lines that all work. The oldest that stands at nothing is 46 days old.
 
 - 2026-11-11 · **W2** V01 Welcoming, conversational discovery *(lines: P2)*
 - 2026-11-11 · **W6** V05 Lifelong, age-appropriate participation *(lines: P4)*
@@ -104,11 +104,11 @@ Of 186 things the owner said, **56 stand on lines where nothing exists**, 129 on
 - 2026-11-21 · **W110** The best feeling of ease and openness to learning; learning joined with movement; an activity with a side of study and a side of company *(lines: T21, T4, K11)*
 - 2026-11-30 · **W34** Which other abilities does a mentor have that no single teacher has? *(lines: T15)*
 - 2026-11-30 · **W36** The intelligence picture *(lines: A11)*
-- and 41 more, newer.
+- and 40 more, newer.
 
 ### The chat, message by message
 
-89 messages of the owner are indexed (the last on 2026-12-27): 62 with words, 23 that are a step of the work only, 4 documents he passed on. **0 are carried by no entry of what he said.** 0 were last compared with the list more than 30 days ago; the last comparison was on 2026-12-27.
+90 messages of the owner are indexed (the last on 2026-12-27): 63 with words, 23 that are a step of the work only, 4 documents he passed on. **0 are carried by no entry of what he said.** 0 were last compared with the list more than 30 days ago; the last comparison was on 2026-12-27.
 Entries of what he said that no message is named for: W38.
 
 ### What only the owner can decide, and waits (5: 1 put to him, 4 never put)
@@ -138,10 +138,10 @@ The night feeds 381 lines (counted by the machine and standing at least in part)
 | **W** The worlds | 38 | 71% | 8 | 0 |
 | **C** Care and law | 35 | 66% | 3 | 6 |
 | **X** Truth | 189 | 66% | 21 | 26 |
-| **N** The machine | 186 | 64% | 52 | 15 |
+| **N** The machine | 188 | 64% | 52 | 15 |
 | **D** Devices and platforms | 19 | 63% | 2 | 2 |
 | **M** The music school | 93 | 57% | 33 | 1 |
-| **A** The library | 117 | 49% | 17 | 9 |
+| **A** The library | 117 | 47% | 17 | 11 |
 | **O** Money and organisation | 54 | 28% | 2 | 4 |
 | **T** The mentor: how dancing is taught | 266 | 17% | 203 | 62 |
 
@@ -180,7 +180,7 @@ Lines written by hand that are said to work, or to work in part, where nothing i
 - **L.months.10** What takes months: The names and the body: whether "Dance Atlas" and "BDF" are free to use, and the legal form. Not started
 - **L.months.11** What takes months: People: a first circle that tries it and a community take months to gather, and by rule nothing gathers them now
 
-### Ties that can be judged today (183; the first 12)
+### Ties that can be judged today (186; the first 12)
 
 Both ends exist at least in part and nobody wrote what makes the tie hold or why it does not fit. A session, not the machine, writes that.
 
@@ -199,13 +199,13 @@ Both ends exist at least in part and nobody wrote what makes the tie hold or why
 
 ## The picture on 2026-12-27
 
-- **1375 lines**: 622 written by hand, 736 counted by the machine, 17 proposed by the machine and confirmed by a second model. The list grew by 14 since 2026-12-26.
-- **779 do not work, 474 work in part, 122 work.** By state: nightly 95, kept 27, partial 474, unknown 113, nothing 365, paper 102, gap 199.
-- **849 questions nobody has answered** are written on the lines by sessions; 102 more were asked by the machine.
-- **The list works on itself:** 18 nights so far, the last on 2026-12-26; 63 lines gone over, 13 documents read, 31 of the red team's candidates judged; its checker failed the control 2 times. In the last seven days 62 lines moved up, 9 fell back, 126 are new, 0 are gone.
+- **1377 lines**: 622 written by hand, 738 counted by the machine, 17 proposed by the machine and confirmed by a second model. The list grew by 16 since 2026-12-26.
+- **779 do not work, 476 work in part, 122 work.** By state: nightly 95, kept 27, partial 476, unknown 114, nothing 365, paper 100, gap 200.
+- **852 questions nobody has answered** are written on the lines by sessions; 102 more were asked by the machine.
+- **The list works on itself:** 18 nights so far, the last on 2026-12-26; 63 lines gone over, 13 documents read, 31 of the red team's candidates judged; its checker failed the control 2 times. In the last seven days 64 lines moved up, 9 fell back, 128 are new, 0 are gone.
 - **Ties: 1192 declared. 12 hold, with what made them hold. 38 do not fit. 1142 are open.** In 391 of the open ones a line is ahead of the line it needs. 87 lines written by hand are tied to nothing.
 - **Every line is reached from a line of the launch.** That says which part of the product or which condition of the gate a line serves. It does not say that the tie holds.
-- **809 lines were never gone over by a session**; 0 were gone over more than 30 days ago; 403 are still one line; 93 say nothing of what is not understood.
+- **811 lines were never gone over by a session**; 0 were gone over more than 30 days ago; 403 are still one line; 93 say nothing of what is not understood.
 - **Documents: 37 in the repository; 9 read for this list, 19 never read for it, 8 made by the machine.** Outside the repository 3 were never read for it.
 - **From outside: of the watch's 17 subjects, 0 were answered by a search of the web, 8 are read in studies, and no open index answers 6.** 41 readings of studies are kept, bearing on 24 lines: 1 speak against a line, 0 are about something the list lacks.
 - **Forecasts: 11 made, 0 due.** The next comes due on 2027-02-20.
@@ -227,10 +227,10 @@ Both ends exist at least in part and nobody wrote what makes the tie hold or why
 | **W** The worlds | 38 | 17 | 27 (71%) | 8 | 3 | 7 | 0 |
 | **C** Care and law | 35 | 25 | 23 (66%) | 6 | 6 | 26 | 0 |
 | **X** Truth | 189 | 102 | 125 (66%) | 58 | 6 | 234 | 0 |
-| **N** The machine | 186 | 23 | 119 (64%) | 28 | 39 | 39 | 0 |
+| **N** The machine | 188 | 23 | 121 (64%) | 28 | 39 | 39 | 0 |
 | **D** Devices and platforms | 19 | 14 | 12 (63%) | 4 | 3 | 13 | 0 |
 | **M** The music school | 93 | 28 | 53 (57%) | 37 | 3 | 13 | 0 |
-| **A** The library | 117 | 94 | 57 (49%) | 43 | 17 | 133 | 0 |
+| **A** The library | 117 | 94 | 55 (47%) | 45 | 17 | 136 | 0 |
 | **O** Money and organisation | 54 | 50 | 15 (28%) | 14 | 25 | 43 | 0 |
 | **T** The mentor: how dancing is taught | 266 | 44 | 44 (17%) | 210 | 12 | 76 | 0 |
 
@@ -681,13 +681,17 @@ Every other tie is open: 1142 of them. A tie is not taken to hold because both o
 - **A11.18.2** (partial) needs **B3** (unknown): Joints read from films under an open licence: which foot, how fast, how far, the rise and fall, as numbers ← Motion that exists: who holds it, for which dances, under which rights
 - **A11.18.2** (partial) needs **A11.18.3** (nothing): Joints read from films under an open licence: which foot, how fast, how far, the rise and fall, as numbers ← The first demonstration: a plain figure plays a dance's numbers, made from many witnesses and copied from no one film
 - **A11.22** (partial) needs **A11.18.4** (nothing): The writer fills nothing its sources do not say: its contract names what may not be filled, and a rule holds every profile to it ← A joint counts as seen where two readers of different make put it in the same place, and no body is read that no body makes
-- **A11.18.7** (partial) needs **A11.18.5** (paper): The feet test: the same windows read again every month and at every new reader; its numbers say when the door of the platforms opens ← The inner film: one file a dance for a mentor to enter: the count, the steps, the rows and the drawn frames, each line with its witnesses
-- **A11.22** (partial) needs **A11.18.5** (paper): The writer fills nothing its sources do not say: its contract names what may not be filled, and a rule holds every profile to it ← The inner film: one file a dance for a mentor to enter: the count, the steps, the rows and the drawn frames, each line with its witnesses
+- **A11.18.5** (partial) needs **A11.18.1** (nothing): The inner film: one file a dance for a mentor to enter: the count, the steps, the rows and the drawn frames, each line with its witnesses ← The movement file: the dance count by count, each statement with who says it and how many kinds of witness agree
+- **A11.18.6** (partial) needs **O5.1** (paper): The examination: an agent given one inner film and nothing else answers from it, and says not known where the file ends ← An answer to the owner is one he can steer by: the road in its four links, the wall with whose it is to move, and his next action: one, prepared, or none
 - **A11.18.7** (partial) needs **F5.5** (paper): The feet test: the same windows read again every month and at every new reader; its numbers say when the door of the platforms opens ← A model anyone may use makes the motion of a named dance outside the genres it learned, recognisable to two readers, on our own test of ten dances
 - **A11.18.7** (partial) needs **L1.1** (nothing): The feet test: the same windows read again every month and at every new reader; its numbers say when the door of the platforms opens ← A device exists on which the experience can be given whole: talk answered at the speed of talk, places and people shown, music played, a person seen standing up and stepping
 
 ## What moved (the newest first)
 
+- 2026-12-27 · **N.open.60** is new (by what the machine counts). Open work 60: The inner film, the examination and the feet test: tools, and where the knowledge really stands
+- 2026-12-27 · **A11.18.6** moved up: paper → partial. The examination: an agent given one inner film and nothing else answers from it, and says not known where the file ends
+- 2026-12-27 · **A11.18.5** moved up: paper → partial. The inner film: one file a dance for a mentor to enter: the count, the steps, the rows and the drawn frames, each line with its witnesses
+- 2026-12-27 · **N.stage.feet** is new (by what the machine counts). The night's stage: feet
 - 2026-12-27 · **A11.18.7** is new (by a session). The feet test: the same windows read again every month and at every new reader; its numbers say when the door of the platforms opens
 - 2026-12-27 · **A11.18.6** is new (by a session). The examination: an agent given one inner film and nothing else answers from it, and says not known where the file ends
 - 2026-12-27 · **A11.18.5** is new (by a session). The inner film: one file a dance for a mentor to enter: the count, the steps, the rows and the drawn frames, each line with its witnesses
@@ -744,10 +748,6 @@ Every other tie is open: 1142 of them. A tie is not taken to hold because both o
 - 2026-12-25 · **N.stage.pedagogy** moved up: partial → nightly. The night's stage: pedagogy
 - 2026-12-24 · **X.chair.glasses_engineer** moved up: nothing → partial. The red team's chair: glasses engineer
 - 2026-12-24 · **N.stage.pedagogy** fell back: nightly → partial. The night's stage: pedagogy
-- 2026-12-23 · **X1.13.8.m1** is new (by the machine's proposal). A structured way to hold two valid regional variations of a dance side by side without conflict.
-- 2026-12-23 · **T2.5** moved up: partial → nightly. The reader of studies asks the index that holds its subject: teaching and the learner's side are asked of the index of education research
-- 2026-12-23 · **T.topic.a_figure_almost_human** moved up: nothing → partial. The science of learning movement: a figure almost human
-- 2026-12-23 · **T.topic.how_a_figure_moves_when_it_talks** moved up: nothing → partial. The science of learning movement: how a figure moves when it talks
 
 ## What the watch read outside (41 readings of studies; the newest first)
 
@@ -855,7 +855,7 @@ Each is one model's reading of one abstract, checked against it by a second mode
 - the window's platform, the project instructions saved there: read for this list; carried by N11.1. read on 13 December: it held the revision of 21 November; replaced the same day by the revision of 13 December
 - this chat, everything the owner wrote before 7 December: **never read for this list**; carried by X14. known through PRODUCT_VISION.md and the session's own summaries, not from the chat itself
 
-## What the owner said, and the lines that carry it (186)
+## What the owner said, and the lines that carry it (187)
 
 - 2026-11-11 · Active Profiles and human BDFs (the vision of 11 November) → A5, K9
 - 2026-11-11 · V01 Welcoming, conversational discovery → P2
@@ -1043,6 +1043,7 @@ Each is one model's reading of one abstract, checked against it by a second mode
 - 2026-12-27 · This idea must stand in the ledger of every platform so that any AI understands: there is our advantage, once the whole picture of every dance is built, and there is our disadvantage, we cannot move until every source is joined into information the BDF can reach and work with in very high confidence that it represents the dance rightly. → N12, X1, A11.18
 - 2026-12-27 · What you bring me now I look at as a report, not as operative tools. Do we have steps we can go and check today? Do you enter in the ledger the need to check the developments in this field on a monthly basis? → A11.18.7, X15.9, N12
 - 2026-12-27 · We need to reach the point where, the moment it becomes very simple to be on the video platforms and take from them what we need (the movements of the feet, crossed with other films; hands, legs, body), it is turned into code the BDF can reach: an inner film with points of movement in the body that the BDF knows exactly how to translate into the dance, a film in the background that we produce and that gives the dance and the knowledge of it. To know how the developments stand, what can be done today to be most ready, for free, and so that it is clear beyond any doubt that the BDF can work with this information and derive the teaching of a dance from it at once. → A11.18.5, A11.18.6, A11.18.1, F5.5
+- 2026-12-27 · Is what you are building something I need; does it work for free; does it give what we need when it must reflect reality absolutely: the best guide to a dance in the world, better than any film online, because it reads the film, updates itself on nuances and other ways to understand the dance, can dance it and so teach it best. Have we reached that place, does this technology exist, or do you act from inertia and waste my tokens. I look for both free and absolute knowledge: does it exist, is it built, will it happen from the impulse of the machine that reads the ledger and understands that this is our most important need. → A11.18.7, A11.18.5, X15.9, N12
 
 ## The lines
 
@@ -2948,7 +2949,7 @@ Grants and no investors, costs, continuity, the handover from one AI to the next
 
 ### N. The machine
 
-The nightly work, its engines, its window, its records. *186 lines: 119 do not work, 28 in part, 39 work; 39 questions.*
+The nightly work, its engines, its window, its records. *188 lines: 121 do not work, 28 in part, 39 work; 39 questions.*
 
 - [~] **N1** The night runs by itself; a failure is seen and said — *partial*
   - ? 21 December: the night's first step is the self-test. Every test in it is a way for the night to stop itself: one of them measured a page that the night itself makes longer (J40). The list's other tests were gone over that day: they measure what only a session adds (stages, holes, open items, documents). The tests of the other stages were not gone over for the same fault.
@@ -2995,7 +2996,7 @@ The nightly work, its engines, its window, its records. *186 lines: 119 do not w
   - [ ] **N.hole.J19** A film is shown and counted before anything has watched it. — *gap*; a named gap of the register (VULNERABILITIES.md, J19)
   - [ ] **N.hole.J27** A waiting run is cancelled when a second one comes to wait. — *gap*; a named gap of the register (VULNERABILITIES.md, J27)
   - [ ] **N.hole.J28** Two nights in one day of the provider: the second gets nothing from the cheap models. — *gap*; a named gap of the register (VULNERABILITIES.md, J28)
-  - 48 lines counted by the machine (stage): 4 do not work, 12 in part, 32 work. Those that do not: activation; bootstrap; door; readiness.
+  - 49 lines counted by the machine (stage): 5 do not work, 12 in part, 32 work. Those that do not: activation; bootstrap; door; feet; readiness.
 - [ ] **N10** The records stay short enough to be read — *nothing*
   - ? Nothing limits the ledger (127,000 characters), the vision file (89,000) or CHECKLIST.md (325,000): they only grow.
   - ? Since 16 December one page is made to be read in full, and its length is counted (N10.1). The longer records are read in part.
@@ -3029,7 +3030,7 @@ The nightly work, its engines, its window, its records. *186 lines: 119 do not w
   - [ ] **N.board.board_on_site** This board on the site — *nothing*; the board: level 0; no fact written
 - [ ] **N12** The open work written in the ledger (36 items) is tied to the lines of this list — *nothing*
   - ? Not tied yet: the ledger's items and this list are two lists.
-  - 59 lines counted by the machine (ledger): 59 do not work, 0 in part, 0 work. Those that do not: open 1; open 2; open 3; open 4; open 5; open 6; open 7; open 8; open 9; open 10; open 11; open 12; open 13; open 14; open 15; open 16; open 17; open 18; open 19; open 20; open 21; open 22; open 23; open 24; open 25; open 26; open 27; open 28; open 29; open 30; open 31; open 32; open 33; open 34; open 35; open 36; open 37; open 38; open 39; open 40; open 41; open 42; open 43; open 44; open 45; open 46; open 47; open 48; open 49; open 50; open 51; open 52; open 53; open 54; open 55; open 56; open 57; open 58; open 59.
+  - 60 lines counted by the machine (ledger): 60 do not work, 0 in part, 0 work. Those that do not: open 1; open 2; open 3; open 4; open 5; open 6; open 7; open 8; open 9; open 10; open 11; open 12; open 13; open 14; open 15; open 16; open 17; open 18; open 19; open 20; open 21; open 22; open 23; open 24; open 25; open 26; open 27; open 28; open 29; open 30; open 31; open 32; open 33; open 34; open 35; open 36; open 37; open 38; open 39; open 40; open 41; open 42; open 43; open 44; open 45; open 46; open 47; open 48; open 49; open 50; open 51; open 52; open 53; open 54; open 55; open 56; open 57; open 58; open 59; open 60.
 - [~] **N13** The board of every pillar and element is gone over in every session — *partial*
   - ? The board and this list hold the same elements twice.
   - with: X10
@@ -3142,7 +3143,7 @@ Where the technology, the market, the science and the law are going; forecasts t
 
 ### A. The library
 
-Every dance of the world: listed, researched, published, ready. *117 lines: 57 do not work, 43 in part, 17 work; 133 questions.*
+Every dance of the world: listed, researched, published, ready. *117 lines: 55 do not work, 45 in part, 17 work; 136 questions.*
 
 - [ ] **A0** What developing a dance means: the road it travels and the seven fronts that never close — *paper*
   - [~] **F.board.never_ends** What never ends: seven fronts, each with a meter — *partial*; the board: level 2; written 7 December at the head of the register; five of the seven meters run every night, two are not built
@@ -3230,15 +3231,18 @@ Every dance of the world: listed, researched, published, ready. *117 lines: 57 d
     - [ ] **A11.18.4** A joint counts as seen where two readers of different make put it in the same place, and no body is read that no body makes — *nothing*
       - ? Which second reader runs on the night's machine for no money under a licence that allows it: not searched yet.
       - with: A11.18.2, A11.22
-    - [ ] **A11.18.5** The inner film: one file a dance for a mentor to enter: the count, the steps, the rows and the drawn frames, each line with its witnesses — *paper*
-      - ? 27 December: of four whole patterns two readers wrote the same, a body can do one. Two readers of one make write the same wrong rows; the drawing shows it and the rows are then not taught.
-      - ? Not known: how many true rows the films of lessons hold. The question of rows was asked of 30 windows only; the question does not ask where a foot lands beside the other foot, so a drawing from it is a guess of the path.
+    - [~] **A11.18.5** The inner film: one file a dance for a mentor to enter: the count, the steps, the rows and the drawn frames, each line with its witnesses — *partial*
+      - ? 27 December, the owner: has the place been reached where the machine understands every move of a dance. No: the files hold a count and named steps, almost no rows and no joints. Told him in those words.
+      - ? Two readers of one make write the same wrong rows; the drawing shows it and the rows are then marked as not to be taught. How many rows of the 60 are true is not known: none was set beside the screen.
+      - ? The question of rows does not ask where a foot lands beside the other foot, so a drawing from it is a guess of the path. To be added when the question is asked of every lesson (open item 60).
       - with: A11.18.1, A11.18.7, A11.22
-    - [ ] **A11.18.6** The examination: an agent given one inner film and nothing else answers from it, and says not known where the file ends — *paper*
+    - [~] **A11.18.6** The examination: an agent given one inner film and nothing else answers from it, and says not known where the file ends — *partial*
       - ? A pass shows the file is enough to answer from and to stop at. It does not show the file is true.
+      - ? The agent's first lessons were written from one reader's words where the file has no more: the file marks them so, and the examination does not yet mark a lesson for it.
       - with: A11.18.5, O5.1
     - [~] **A11.18.7** The feet test: the same windows read again every month and at every new reader; its numbers say when the door of the platforms opens — *partial*
-      - ? The gate (nine counts of ten, and patterns a body can do) is a decision of 27 December, not a measured need: no reading has been set beside the screen.
+      - ? The gate (nine counts of ten on fifty counts; three whole patterns, each one a body can do) is a decision of 27 December, not a measured need: no reading has been set beside the screen.
+      - ? The night's own reading has not run yet: its first is due on 19 January 2027.
       - with: A11.18.5, F5.5, L1.1
   - [ ] **A11.19** The conditions that shaped the movement: why the dance is danced as it is: the room and the crowd, the floor, the shoes and the dress, who was allowed to dance with whom and when — *unknown*
     - ? A row of the plan of 30 November; not re-read against what was built since.

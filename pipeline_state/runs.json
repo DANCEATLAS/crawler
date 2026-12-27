@@ -1,51 +1,5 @@
 [
  {
-  "stage": "survival",
-  "started": "2026-12-20T17:44:39Z",
-  "finished": "2026-12-20T17:44:40Z",
-  "counters": {
-   "things_on_record": 9006,
-   "new_tonight": 254,
-   "lost_tonight": 74,
-   "back_tonight": 0,
-   "dances_with_three_films": 463,
-   "dances_with_no_film": 132,
-   "dances_with_three_lessons": 151,
-   "dances_with_no_lesson": 1242,
-   "dances_with_three_pictures": 482,
-   "dances_with_no_picture": 767,
-   "dances_with_three_recordings": 48,
-   "dances_with_no_recording": 1573
-  },
-  "notes": [],
-  "errors": [],
-  "version": "v3.3"
- },
- {
-  "stage": "films",
-  "started": "2026-12-20T17:44:40Z",
-  "finished": "2026-12-20T17:44:50Z",
-  "counters": {
-   "requests": 39,
-   "asked": 143,
-   "comments_read_for": 36,
-   "comments_closed": 8,
-   "the_service_did_not_answer": 1,
-   "films_the_door_holds": 3930,
-   "known_so_far": 3930,
-   "waiting_for_another_night": 0,
-   "gone_and_still_in_the_door": 6,
-   "may_not_be_shown_inside_a_page": 0,
-   "three_years_old_or_more": 3383,
-   "with_chapters": 131,
-   "lessons_with_comments_read": 923,
-   "lessons_where_learners_point_to_a_moment": 298
-  },
-  "notes": [],
-  "errors": [],
-  "version": "v3.3"
- },
- {
   "stage": "moves",
   "started": "2026-12-20T17:44:50Z",
   "finished": "2026-12-20T17:44:55Z",
@@ -11870,6 +11824,81 @@
   },
   "notes": [
    "the feet test, the model moving along the film itself: 6 windows, readers gemini-3.5-flash-lite, gemini-3.8-flash; refused: none; between two readers the same foot on 0 of 0 counts, the same direction on 0 of 0"
+  ],
+  "errors": [],
+  "version": "v3.3"
+ },
+ {
+  "stage": "inner",
+  "started": "2026-12-27T06:48:12Z",
+  "finished": "2026-12-27T06:48:12Z",
+  "counters": {
+   "dances_with_an_inner_film": 479,
+   "with_a_count": 476,
+   "with_a_count_two_teachers_hold": 134,
+   "with_steps_two_readers_wrote_the_same": 101,
+   "steps": 244,
+   "steps_whose_first_foot_two_readers_name_the_same": 97,
+   "steps_on_which_the_readers_name_different_feet": 18,
+   "with_rows_count_by_count": 17,
+   "rows": 60,
+   "with_a_whole_pattern_drawn_as_frames": 1,
+   "patterns_two_readers_wrote_the_same_that_a_body_cannot_do": 3
+  },
+  "notes": [
+   "inner films: 479 dances; a count two teachers hold for 134; steps two readers wrote the same for 101; rows count by count for 17; a whole pattern drawn for 1; joints for 0"
+  ],
+  "errors": [],
+  "version": "v3.3"
+ },
+ {
+  "stage": "checklist",
+  "started": "2026-12-27T06:48:12Z",
+  "finished": "2026-12-27T06:48:12Z",
+  "counters": {
+   "page_read_in_full_characters": 76330,
+   "lines": 1377,
+   "written_by_hand": 622,
+   "proposed_by_the_machine": 17,
+   "moved_in_7_days_better": 64,
+   "moved_in_7_days_worse": 9,
+   "moved_in_7_days_new": 128,
+   "moved_in_7_days_gone": 0,
+   "do_not_work": 779,
+   "work_in_part": 476,
+   "work": 122,
+   "questions_nobody_has_answered": 852,
+   "ties_declared": 1192,
+   "ties_that_hold": 12,
+   "ties_that_do_not_fit": 38,
+   "ties_open": 1142,
+   "never_gone_over_by_a_session": 811,
+   "still_one_line": 403,
+   "not_reached_from_the_launch": 0,
+   "documents_never_read_for_the_list": 19,
+   "not_on_the_list": 0,
+   "bound_to_something_that_is_gone": 0,
+   "forecasts_due": 0,
+   "faults_of_the_source": 0,
+   "shield_weakest_links": 202,
+   "shield_said_and_every_line_at_nothing": 55,
+   "shield_oldest_said_at_nothing_days": 46,
+   "shield_messages_of_the_chat": 90,
+   "shield_messages_carried_by_no_entry": 0,
+   "shield_messages_compared_long_ago": 0,
+   "shield_asked_of_the_owner_and_open": 5,
+   "shield_decisions_of_his_never_put_to_him": 4,
+   "shield_weak_domains_the_night_feeds_nothing_in": 2,
+   "shield_states_on_the_word_of_a_session": 98,
+   "shield_launch_lines_with_no_measure_of_good_enough": 16,
+   "shield_dances_that_answer_the_whole_scene": 0,
+   "shield_long_lead_items_not_begun": 6,
+   "shield_ties_that_can_be_judged_today": 186,
+   "grew_by": 16
+  },
+  "notes": [
+   "weakest links: C1 (7 parts of the launch rest on it); B1 (6 parts of the launch rest on it); C3 (6 parts of the launch rest on it)",
+   "weakest domains: B The mentor's body (18 of 19 lines do not work); E The mentor's eyes and ears (15 of 16 lines do not work); K Community (19 of 22 lines do not work)"
   ],
   "errors": [],
   "version": "v3.3"

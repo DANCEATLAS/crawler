@@ -73,7 +73,7 @@ The product, as the owner defined it on 13 December: the best teacher, with the 
 | part | state | lines it rests on | work | in part | do not |
 |---|---|---|---|---|---|
 | **L0.1** The best teacher | partial | 271 | 12 | 211 | 48 |
-| **L0.2** The widest knowledge | partial | 320 | 26 | 92 | 202 |
+| **L0.2** The widest knowledge | partial | 320 | 26 | 94 | 200 |
 | **L0.3** Its behaviour fitted to each person | nothing | 113 | 4 | 27 | 82 |
 | **L0.4** People want to keep using it | nothing | 63 | 2 | 8 | 53 |
 
@@ -111,7 +111,9 @@ _Counted every night by `places` from the map kept by hand (`pipeline_state/plac
 
 ## What moved in the last seven days
 
-better: 62, worse: 9, new: 126, gone: 0
+better: 64, worse: 9, new: 128, gone: 0
+- better: **A11.18.6** from paper to partial (2026-12-27)
+- better: **A11.18.5** from paper to partial (2026-12-27)
 - better: **A11.18.2** from nothing to partial (2026-12-27)
 - better: **O14.26** from paper to nightly (2026-12-27)
 - better: **A11.25** from paper to nightly (2026-12-27)
@@ -120,9 +122,7 @@ better: 62, worse: 9, new: 126, gone: 0
 - better: **C7.5** from paper to nightly (2026-12-27)
 - better: **M6.3** from partial to nightly (2026-12-27)
 - better: **X.chair.voice_agent_engineer** from nothing to partial (2026-12-26)
-- worse: **P.need.a_workout** from partial to nothing (2026-12-26)
-- better: **N1.10** from partial to nightly (2026-12-26)
-- and 61 more: `CHECKLIST.md` has each
+- and 63 more: `CHECKLIST.md` has each
 
 ## What waits for a session
 
@@ -134,7 +134,7 @@ better: 62, worse: 9, new: 126, gone: 0
   - **X1.6.1.m1** Each fact carries its precise geographic place, date of record, cultural group, and specific dance variant version.
   - and 12 more: `CHECKLIST.md` has each
 - Candidates of the red team waiting for a judgement: 48.
-- Lines never gone over by a session: 809.
+- Lines never gone over by a session: 811.
 - What only the owner can decide, and is not decided:
   - **Q3** How many dances must stand ready at the launch: all that may be taught, or a first set that is whole? (never put to him)
   - **Q4** In which countries first? (never put to him)
@@ -582,7 +582,7 @@ better: 62, worse: 9, new: 126, gone: 0
     - [ ] **F8.1.5** A reading marked 'about something the list lacks' becomes a line of the list
 - [~] **F9** The technology watch: six capabilities last checked on 11 November; devices and the platforms an agent runs on were read again on 13 …
 
-### A. The library (92 lines: 3 work, 40 in part, 49 do not)
+### A. The library (92 lines: 3 work, 42 in part, 47 do not)
   - [~] **A.line.1** On the starting line a dance has: passed every quality gate and the independent judge
   - [~] **A.line.2** On the starting line a dance has: origins, meaning and occasions, dress and setting — written from sources
   - [~] **A.line.3** On the starting line a dance has: known to be living, revived or historical
@@ -610,8 +610,8 @@ better: 62, worse: 9, new: 126, gone: 0
     - [~] **A11.18.2** Joints read from films under an open licence: which foot, how fast, how far, the rise and fall, as numbers
     - [ ] **A11.18.3** The first demonstration: a plain figure plays a dance's numbers, made from many witnesses and copied from no one film
     - [ ] **A11.18.4** A joint counts as seen where two readers of different make put it in the same place, and no body is read that no body makes
-    - [ ] **A11.18.5** The inner film: one file a dance for a mentor to enter: the count, the steps, the rows and the drawn frames, each line with its witnesses
-    - [ ] **A11.18.6** The examination: an agent given one inner film and nothing else answers from it, and says not known where the file ends
+    - [~] **A11.18.5** The inner film: one file a dance for a mentor to enter: the count, the steps, the rows and the drawn frames, each line with its witnesses
+    - [~] **A11.18.6** The examination: an agent given one inner film and nothing else answers from it, and says not known where the file ends
     - [~] **A11.18.7** The feet test: the same windows read again every month and at every new reader; its numbers say when the door of the platforms opens
   - [ ] **A11.19** The conditions that shaped the movement: why the dance is danced as it is: the room and the crowd, the floor, the shoes and the dress, who …
   - [~] **A11.20** The dossier is counted: for every published dance, which kinds of source say something about each subject, and whether anything compares …
@@ -653,14 +653,14 @@ better: 62, worse: 9, new: 126, gone: 0
 - [ ] **A8** Teaching for the dances nobody filmed a lesson of: from written descriptions
 - [~] **A9** The films each dance rests on: still there, how old, the moments to show
 
-## The lines the machine counts (736), by kind
+## The lines the machine counts (738), by kind
 
 Each is bound to a thing the machine makes or keeps (a stage of the night, a subject of study, a hole, an open item of the ledger) and takes its state from it. `CHECKLIST.md` writes each one out.
 - `topic`: 147 lines: 0 work, 144 in part, 3 do not
 - `hole`: 128 lines: 0 work, 0 in part, 128 do not
 - `board`: 110 lines: 41 work, 35 in part, 34 do not
-- `ledger`: 90 lines: 0 work, 0 in part, 90 do not
-- `stage`: 48 lines: 32 work, 12 in part, 4 do not
+- `ledger`: 91 lines: 0 work, 0 in part, 91 do not
+- `stage`: 49 lines: 32 work, 12 in part, 5 do not
 - `need`: 44 lines: 0 work, 15 in part, 29 do not
 - `practice`: 43 lines: 0 work, 43 in part, 0 do not
 - `drill`: 40 lines: 4 work, 18 in part, 18 do not
@@ -669,4 +669,4 @@ Each is bound to a thing the machine makes or keeps (a stage of the night, a sub
 - `watch`: 17 lines: 0 work, 8 in part, 9 do not
 - `workflow`: 13 lines: 0 work, 0 in part, 13 do not
 
-_This page is 76166 characters long. The limit a session chose for it is 80000: past that, it is no longer read in full by rule, and the page or the limit has to change._
+_This page is 76158 characters long. The limit a session chose for it is 80000: past that, it is no longer read in full by rule, and the page or the limit has to change._
