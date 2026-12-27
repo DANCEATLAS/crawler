@@ -27,6 +27,7 @@ import re
 import subprocess
 import sys
 import tempfile
+import urllib.parse
 import urllib.request
 
 from . import common
@@ -37,6 +38,11 @@ FILMS = 12                 # films of the trial, one for a dance
 SECONDS = 40               # of each film
 RATE = 10                  # frames a second handed to the reader
 MOST_BYTES = 90_000_000    # a film larger than this is left
+TALLEST = 480              # lines of the rendering asked of the archive: the reader works on a small picture
+ARCHIVE = "https://commons.wikimedia.org/w/api.php"
+# What the reader's own library asks of the machine, and the package that brings it. The first run of the trial (27 December) read no film:
+# the night's machine has no screen and lacked these two.
+SYSTEM_LIBRARIES = (("libEGL.so.1", "libegl1"), ("libGLESv2.so.2", "libgles2"))
 MODELS = ("https://storage.googleapis.com/mediapipe-models/pose_landmarker/pose_landmarker_full/float16/latest/pose_landmarker_full.task",
           "https://storage.googleapis.com/mediapipe-models/pose_landmarker/pose_landmarker_full/float16/1/pose_landmarker_full.task",
           "https://storage.googleapis.com/mediapipe-models/pose_landmarker/pose_landmarker_lite/float16/latest/pose_landmarker_lite.task")
@@ -162,6 +168,18 @@ def track(samples, keep=TRACK_KEPT):
 
 
 # ------------------------------------------------------------------ the film and the reader (network and a library: the night's machine only)
+def lacking():
+    """The packages of the system the reader's library asks for and this machine does not have."""
+    import ctypes
+    out = []
+    for name, package in SYSTEM_LIBRARIES:
+        try:
+            ctypes.CDLL(name)
+        except OSError:
+            out.append(package)
+    return out
+
+
 def ensure():
     """The reader's library, installed for this run when the machine does not have it. Returns (cv2, mediapipe)."""
     try:
@@ -171,7 +189,37 @@ def ensure():
             if subprocess.run([sys.executable, "-m", "pip", "install", "--quiet", *extra, "mediapipe", "opencv-python-headless"], capture_output=True).returncode == 0:
                 break
         import cv2, mediapipe          # noqa: E401
+    need = lacking()
+    if need and os.environ.get("GITHUB_ACTIONS") == "true":
+        # The night's machine is made anew for every run: what is put on it here is gone with the run.
+        put = ["sudo", "-n", "apt-get", "install", "-y", "-qq", "--no-install-recommends", *need]
+        if subprocess.run(put, capture_output=True, timeout=300).returncode != 0:
+            subprocess.run(["sudo", "-n", "apt-get", "update", "-qq"], capture_output=True, timeout=300)
+            subprocess.run(put, capture_output=True, timeout=300)
+        need = lacking()
+    if need:
+        raise OSError("this machine lacks %s, which the reader's library asks for" % ", ".join(need))
     return cv2, mediapipe
+
+
+def renderings(url, tallest=TALLEST):
+    """The archive keeps smaller renderings of a film beside the film itself. The addresses to try, in order: the tallest rendering of
+    no more than `tallest` lines, the smaller ones after it, and last the film itself. Five of the trial's first twelve films were
+    larger than a run may fetch; their renderings are not."""
+    name = urllib.parse.unquote(url.split("?")[0].rsplit("/", 1)[-1])
+    out = []
+    try:
+        ask = ARCHIVE + "?" + urllib.parse.urlencode({"action": "query", "titles": "File:" + name, "prop": "videoinfo", "viprop": "derivatives",
+                                                      "format": "json", "formatversion": "2"})
+        pages = ((common.get_json(ask) or {}).get("query") or {}).get("pages") or []
+        made = [d for d in (((pages[0] if pages else {}).get("videoinfo") or [{}])[0].get("derivatives") or [])
+                if d.get("transcodekey") and str(d.get("type") or "").startswith("video/") and 0 < int(d.get("height") or 0) <= tallest
+                and "upload.wikimedia.org" in str(d.get("src") or "")]
+        made.sort(key=lambda d: (-int(d["height"]), 0 if "webm" in str(d.get("type")) else 1))
+        out = [("%sp" % d["height"], str(d["src"])) for d in made]
+    except Exception:                               # noqa: BLE001 (the archive did not answer: the film itself is tried)
+        out = []
+    return out + [("the film itself", url)]
 
 
 def fetch(url, into, most=MOST_BYTES):
@@ -180,6 +228,9 @@ def fetch(url, into, most=MOST_BYTES):
     req = urllib.request.Request(url, headers={"User-Agent": common.UA})
     size = 0
     with urllib.request.urlopen(req, timeout=120) as r, open(into, "wb") as f:
+        stated = str(getattr(r, "headers", None) and r.headers.get("Content-Length") or "")
+        if stated.isdigit() and int(stated) > most:
+            raise ValueError("the film is larger than %d MB" % (most // 1_000_000))
         while True:
             chunk = r.read(1 << 20)
             if not chunk:
@@ -201,19 +252,20 @@ def read(path, model_path, seconds=SECONDS, rate=RATE):
         raise ValueError("the film could not be opened")
     fps = cap.get(cv2.CAP_PROP_FPS) or 25.0
     fps = fps if 5 <= fps <= 120 else 25.0
-    total = cap.get(cv2.CAP_PROP_FRAME_COUNT) or 0
+    total = max(0.0, cap.get(cv2.CAP_PROP_FRAME_COUNT) or 0.0)
     long = total / fps if total else 0
     start = min(5.0, long / 10.0) if long else 0.0
     every = max(1, int(round(fps / rate)))
     reader = vision.PoseLandmarker.create_from_options(vision.PoseLandmarkerOptions(
         base_options=tasks.BaseOptions(model_asset_path=model_path), running_mode=vision.RunningMode.VIDEO, num_poses=2))
-    samples, n, about = [], 0, {"frames_a_second_of_the_film": round(fps, 2), "seconds_of_the_film": round(long, 1), "read_from_second": round(start, 1)}
+    samples, n, last_ms, about = [], 0, -1, {"frames_a_second_of_the_film": round(fps, 2), "seconds_of_the_film": round(long, 1), "read_from_second": round(start, 1)}
     try:
         while True:
             ok, frame = cap.read()
             if not ok:
                 break
-            t = n / fps
+            at = cap.get(cv2.CAP_PROP_POS_MSEC)     # the film's own clock, where the file states it
+            t = at / 1000.0 if at and at > 0 else n / fps
             n += 1
             if t < start or (n - 1) % every:
                 continue
@@ -224,7 +276,8 @@ def read(path, model_path, seconds=SECONDS, rate=RATE):
                 k = 720.0 / max(h, w)
                 frame = cv2.resize(frame, (int(w * k), int(h * k)))
                 h, w = frame.shape[:2]
-            found = reader.detect_for_video(mp.Image(image_format=mp.ImageFormat.SRGB, data=cv2.cvtColor(frame, cv2.COLOR_BGR2RGB)), int(t * 1000))
+            last_ms = max(int(t * 1000), last_ms + 1)   # the reader refuses a clock that does not go forward
+            found = reader.detect_for_video(mp.Image(image_format=mp.ImageFormat.SRGB, data=cv2.cvtColor(frame, cv2.COLOR_BGR2RGB)), last_ms)
             bodies = getattr(found, "pose_landmarks", None) or []
             s = {"t": round(t - start, 2), "bodies": len(bodies)}
             if bodies:
@@ -242,6 +295,9 @@ def read(path, model_path, seconds=SECONDS, rate=RATE):
         cap.release()
         reader.close()
     about["picture"] = [w, h] if samples else None
+    # A film of 25 frames a second read every second frame is read 12.5 times a second, not 10: the arithmetic is given the true figure.
+    span = samples[-1]["t"] - samples[0]["t"] if len(samples) > 1 else 0
+    about["samples_a_second"] = round((len(samples) - 1) / span, 2) if span > 0 else round(fps / every, 2)
     return samples, about
 
 
@@ -274,14 +330,23 @@ def run(root=".", films=FILMS):
         for n, film in enumerate(todo if model else []):
             row = dict(film)
             try:
-                path = os.path.join(tmp, "film%d%s" % (n, os.path.splitext(film["url"].split("?")[0])[1] or ".webm"))
-                row["bytes"] = fetch(film["url"], path)
+                path, last = None, None
+                for which, address in renderings(film["url"]):
+                    path = os.path.join(tmp, "film%d%s" % (n, os.path.splitext(address.split("?")[0])[1] or ".webm"))
+                    try:
+                        row["bytes"], row["read_from"] = fetch(address, path), which
+                        break
+                    except Exception as e:          # noqa: BLE001 (the next rendering is tried)
+                        path, last = None, e
+                if not path:
+                    raise last
                 samples, about = read(path, model)
                 row.update(about)
-                row.update(measure(samples))
+                rate = about.get("samples_a_second") or RATE
+                row.update(measure(samples, rate))
                 if row.get("read") and "the_movement_in_numbers" not in doc and row.get("with_both_feet", 0) >= 0.6 * max(1, row.get("frames", 1)) and not row.get("with_two_bodies"):
                     doc["the_movement_in_numbers"] = {"dance": film["dance"], "film": film["film"], "page": film["page"], "licence": film["licence"], "by": film["by"],
-                                                      "what_this_is": "the joints of this film five times a second, each as [x, y] in the picture divided by its height: what a plain figure would be moved by",
+                                                      "what_this_is": "the joints of this film %s times a second, each as [x, y] in the picture divided by its height: what a plain figure would be moved by" % round(rate / 2.0, 2),
                                                       "joints": track(samples)}
                 os.remove(path)
                 rep.inc("films_read")
@@ -300,5 +365,8 @@ def run(root=".", films=FILMS):
                       "one_film_kept_as_numbers": bool(doc.get("the_movement_in_numbers"))}
     os.makedirs(os.path.dirname(os.path.join(root, FILE)), exist_ok=True)
     jsave(os.path.join(root, FILE), doc)
+    if doc["films"] and all(f.get("error") for f in doc["films"]):
+        # A run in which no film was read is not a run that passed (the first run of 27 December was green and had read nothing).
+        rep.error("no film of the trial could be read; the first reason: %s" % doc["films"][0]["error"])
     rep.note("joints trial: %d films chosen, %d read, steps counted in %d" % (len(todo), len([f for f in doc["films"] if "error" not in f]), len(good)))
     return rep.finish()
