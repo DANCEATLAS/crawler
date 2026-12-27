@@ -1,0 +1,240 @@
+"""The inner film (27 December 2026): one file for a dance that a mentor enters, the dance count by count as a figure does it.
+
+The owner, 27 December, 11:49: what he was given that morning read as a report and not as tools. The day the films of the video
+platforms can be read simply, everything has to be ready to take what they give, cross it and turn it into code: "a film in the
+background that we produce", with points of the body the BDF can translate into the dance; and it has to be clear that the BDF
+can work with that information at once.
+
+So this stage builds the place that knowledge of movement is received in, out of what is already held, every night, for no
+money, and says of every line who says it and how many witnesses agree:
+
+  the count    how teachers count the dance aloud (crossref: held when two teachers count the same)
+  the steps    the steps of a studied lesson with the teacher's own counts, where two readers of the film wrote the same steps.
+               The words about the feet are ONE reader's; which foot begins a step is kept only where both readers' words name
+               the same foot, and where they name different feet that is written down as not known
+  the rows     count by count: which foot, what it does, where it goes, whether the weight is on it. Only the counts on which
+               two readers of one film wrote the same foot and the same direction (the trial of close watching, deepwatch)
+  the frames   the film in the background, feet only: where a plain figure's two feet stand after each count. DRAWN by rule from
+               the rows of a pattern two readers wrote the same from its first count to its last: a drawing of what the
+               witnesses say, not a measurement, and it says so
+  the joints   numbers measured from a film under an open licence. None enters until two readers of joints agree on them and a
+               session has set the film beside the screen (LEDGER.md, open item 59): the list is empty, and it is there
+
+Nothing is written for a dance whose teaching is withheld, and the door counts every night that nothing is. Nothing here is
+taught to anyone yet. What an agent can do with a file is not assumed: it is examined (pipeline/examine.py).
+"""
+import glob
+import os
+import re
+
+from .common import Report, jload, jsave, today
+
+CONTRACT = "da_inner_film_v0"
+FOLDER = os.path.join("public", "catalog", "inner")
+INDEX = os.path.join("public", "catalog", "inner.json")
+TRIAL = os.path.join("pipeline_state", "deepwatch_trial.json")
+NOT_TAUGHT = ("teaching_withheld", "story_ready_teaching_withheld", "not_published", "listed")
+FOOT = re.compile(r"\b(left|right)\b", re.I)
+STEP, APART = 1.0, 0.4          # in the drawing: the length of a step, and how far apart two feet stand side by side
+MOVES = {"forward": (0.0, STEP), "back": (0.0, -STEP), "left": (-STEP, 0.0), "right": (STEP, 0.0), "in place": (0.0, 0.0)}
+MOST_APART = 2.0                # steps between the two feet: a deep lunge. Beyond it the rows are not something a body does
+WAYS = ("far", "close", "itself")
+WHAT = ("The dance as a figure does it, count by count, for a mentor to enter. Every line says who says it and how many witnesses agree. "
+        "\"the_frames\" are drawn by rule from rows two readers wrote the same: a drawing of what the witnesses say, not a measurement. "
+        "What is not known is listed under \"not_known_yet\" and must be answered as not known.")
+
+
+def first_foot(words):
+    """The foot a reader's words name first: "left", "right", or None."""
+    m = FOOT.search(str(words or ""))
+    return m.group(1).lower() if m else None
+
+
+def steps_of(lesson):
+    """The steps of one studied lesson that two readers of its film wrote the same (the same moment, the same counts). Each
+    with the teacher's counts and one reader's words; "begins_with" only where both readers' words name the same foot."""
+    from . import pedagogy
+    study = lesson.get("steps_study") or {}
+    readings = [r for r in (study.get("readings") or []) if isinstance(r, dict)]
+    if study.get("status") != "ok" or len(readings) < 2:
+        return []
+    one = study.get("agree") == "one_step"
+    try:
+        pairs = pedagogy.same_moments(readings[0], readings[1], strong=one)
+    except Exception:                               # noqa: BLE001 (a study in an older form: it gives no step and stops nothing)
+        pairs = []
+    out = []
+    for a, b in pairs[:1] if one else pairs:
+        fa, fb = first_foot(a.get("feet")), first_foot(b.get("feet"))
+        step = {"name": str(a.get("name") or b.get("name") or "")[:80], "counts": str(a.get("counts") or "")[:40], "at": a.get("t"),
+                "feet_in_one_readers_words": str(a.get("feet") or "")[:200], "body_in_one_readers_words": str(a.get("body") or "")[:200]}
+        if fa and fb and fa == fb:
+            step["begins_with"] = fa
+        elif fa and fb:
+            step["the_readers_differ_on_the_foot"] = [fa, fb]
+        out.append(step)
+    return out
+
+
+def rows_of(window):
+    """The counts of one window of a lesson on which two readers wrote the same foot and the same direction, in the way of
+    watching that gave most of them. -> (rows, way, whole): whole when both readers wrote the same counts and agree on every one."""
+    from . import deepwatch
+    best, best_way, best_whole = [], None, False
+    for way in WAYS:
+        two = [r for r in ((window.get("readings") or {}).get(way) or {}).values() if isinstance(r, dict)][:2]
+        if len(two) < 2:
+            continue
+        a, b = deepwatch.by_label(two[0].get("counts") or []), deepwatch.by_label(two[1].get("counts") or [])
+        rows = []
+        for k, x in a.items():
+            y = b.get(k)
+            if y and x.get("foot") in ("left", "right", "both") and x["foot"] == y.get("foot") and x.get("where") in MOVES and x["where"] == y.get("where"):
+                rows.append({"count": k[0], "turn": k[1], "foot": x["foot"], "where": x["where"],
+                             "does": x.get("does") if x.get("does") == y.get("does") and x.get("does") != deepwatch.NOT_TOLD else None,
+                             "weight": {"yes": True, "no": False}.get(x.get("weight")) if x.get("weight") == y.get("weight") else None})
+        if len(rows) > len(best):
+            best, best_way, best_whole = rows, way, len(rows) >= 2 and len(rows) == len(a) == len(b)
+    return best, best_way, best_whole
+
+
+def frames(rows):
+    """The film in the background, feet only: where a plain figure's two feet stand after each count, drawn by rule from the rows
+    of a whole pattern. x grows to the dancer's right and y forward, in steps; the figure begins with its feet side by side."""
+    at = {"left": [-APART / 2, 0.0], "right": [APART / 2, 0.0]}
+    out = [{"count": "start", "left": list(at["left"]), "right": list(at["right"]), "moved": None, "weight_on": None}]
+    for r in rows:
+        dx, dy = MOVES[r["where"]]
+        for foot in (("left", "right") if r["foot"] == "both" else (r["foot"],)):
+            other = "right" if foot == "left" else "left"
+            if r.get("does") == "closes":           # the foot is brought beside the other
+                at[foot] = [at[other][0] + (-APART if foot == "left" else APART), at[other][1]]
+            else:
+                at[foot] = [at[foot][0] + dx, at[foot][1] + dy]
+        out.append({"count": r["count"], "left": [round(v, 2) for v in at["left"]], "right": [round(v, 2) for v in at["right"]],
+                    "moved": r["foot"], "weight_on": r["foot"] if r.get("weight") else None})
+    return out
+
+
+def cannot(drawn):
+    """Why a body cannot do the pattern these frames draw; None when it can. Two readers of one make can write the same wrong
+    rows (27 December, the first inner films: a basic step read the same by both, in which one foot walks forward for ever and
+    the other back). The drawing shows it: feet that end further apart than a body reaches are not a dance's pattern."""
+    far = max(((f["left"][0] - f["right"][0]) ** 2 + (f["left"][1] - f["right"][1]) ** 2) ** 0.5 for f in drawn)
+    return None if far <= MOST_APART else "the feet come %.1f steps apart" % far
+
+
+def film_of(slug, name, counted, lessons, windows, day):
+    """One dance's inner film from what is held about it; None when nothing is."""
+    doc = {"contract": CONTRACT, "slug": slug, "name": name, "updated": day, "what_this_is": WHAT,
+           "the_count": None, "the_steps": [], "the_rows": [], "the_joints": [], "not_known_yet": []}
+    if isinstance(counted, dict) and counted.get("count"):
+        doc["the_count"] = {"says": counted.get("says"), "count": counted.get("count"), "teachers_who_count_it_so": counted.get("held_by") or 0,
+                            "teachers_who_count_otherwise": counted.get("against") or 0, "held": bool(counted.get("held")),
+                            "witnesses": [{"teacher": str(w.get("teacher") or "").strip(), "lesson": w.get("lesson"), "says": w.get("says")}
+                                          for w in (counted.get("witnesses") or [])[:6] if isinstance(w, dict)]}
+    for lesson in lessons:
+        steps = steps_of(lesson)
+        if steps:
+            doc["the_steps"].append({"lesson": lesson.get("youtube_id"), "teacher": str(lesson.get("channel") or "").strip(), "read_by": 2,
+                                     "the_readers_wrote_the_same": (lesson.get("steps_study") or {}).get("agree"), "steps": steps})
+    for w in windows:
+        rows, way, whole = rows_of(w)
+        if rows:
+            drawn = frames(rows) if whole else None
+            no = cannot(drawn) if drawn else None
+            doc["the_rows"].append({"lesson": w.get("youtube_id"), "from_second": w.get("start_s"), "to_second": w.get("end_s"), "read_by": 2, "watched": way,
+                                    "left_and_right_of_where": "as the readers wrote them; the question did not say whose left",
+                                    "whole_pattern": whole, "a_body_cannot_do_it": no, "rows": rows,
+                                    "the_frames": {"drawn_by_rule_from_the_rows": True, "measured_from_a_film": False, "frames": drawn} if drawn and not no else None})
+    if not (doc["the_count"] or doc["the_steps"] or doc["the_rows"]):
+        return None
+    steps = [s for block in doc["the_steps"] for s in block["steps"]]
+    can = {"how_it_is_counted": bool(doc["the_count"]), "its_steps_by_name_and_count": bool(steps),
+           "which_foot_begins_a_step": any(s.get("begins_with") for s in steps), "a_count_by_count_row": any(not b["a_body_cannot_do_it"] for b in doc["the_rows"]),
+           "a_whole_pattern_as_frames": any(b["the_frames"] for b in doc["the_rows"]), "joints_measured_from_a_film": False}
+    doc["an_agent_can_say"] = can
+    missing = doc["not_known_yet"]
+    if not doc["the_count"]:
+        missing.append("how teachers count this dance aloud")
+    elif not doc["the_count"]["held"]:
+        missing.append("whether a second teacher counts it the same: one teacher's count is all there is")
+    if not steps:
+        missing.append("its steps by name and count: no lesson of it was read the same by two readers")
+    for s in steps:
+        if s.get("the_readers_differ_on_the_foot"):
+            missing.append("which foot begins the step \"%s\": the two readers of the film name different feet" % s["name"])
+        elif not s.get("begins_with"):
+            missing.append("which foot begins the step \"%s\"" % s["name"])
+    if not doc["the_rows"]:
+        missing.append("what each foot does on each count: no part of a lesson was read count by count by two readers")
+    else:
+        for b in doc["the_rows"]:
+            if b["a_body_cannot_do_it"]:
+                missing.append("what each foot does on each count: the two readers of lesson %s wrote the same rows and a body cannot do them (%s); those rows are not to be taught"
+                               % (b["lesson"], b["a_body_cannot_do_it"]))
+        if not can["a_whole_pattern_as_frames"]:
+            missing.append("a whole pattern from its first count to its last that a body can do")
+    missing.append("how fast the music is: not joined to this file yet")
+    missing.append("the joints of the body as numbers: none measured that two readers agree on")
+    return doc
+
+
+def run(root="."):
+    rep, day = Report("inner"), today()
+    P = lambda *a: os.path.join(root, *a)
+    rows = (jload(P("public", "catalog", "index.json"), {}) or {}).get("dances") or {}
+    if isinstance(rows, list):
+        rows = {r.get("slug"): r for r in rows if isinstance(r, dict)}
+    from . import restriction
+    styles = (jload(P("public", "catalog", "dances.app.json"), {}) or {}).get("styles") or {}
+    held = {s for s, v in styles.items() if isinstance(v, dict) and v.get(restriction.HELD)}       # the door's own word for a withheld dance, beside the list's state
+    taught = {s: r for s, r in rows.items() if isinstance(r, dict) and r.get("state") and r.get("state") not in NOT_TAUGHT and s not in held}
+    counted = (jload(P("public", "catalog", "crossref.json"), {}) or {}).get("dances") or {}
+    lessons = {}
+    for path in sorted(glob.glob(P("pedagogy", "videos", "*.json"))):
+        rec = jload(path, None)
+        if isinstance(rec, dict) and (rec.get("steps_study") or {}).get("status") == "ok" and rec.get("slug") in taught:
+            lessons.setdefault(rec["slug"], []).append(rec)
+    windows = {}
+    for w in ((jload(P(TRIAL), {}) or {}).get("windows") or []):
+        if isinstance(w, dict) and w.get("slug") in taught:
+            windows.setdefault(w["slug"], []).append(w)
+    os.makedirs(P(FOLDER), exist_ok=True)
+    index, made = {}, set()
+    for slug in sorted(taught):
+        doc = film_of(slug, taught[slug].get("name") or slug, (counted.get(slug) or {}).get("counted"), lessons.get(slug) or [], windows.get(slug) or [], day)
+        if not doc:
+            continue
+        before = jload(P(FOLDER, slug + ".json"), None)
+        if not isinstance(before, dict) or dict(before, updated=None) != dict(doc, updated=None):
+            jsave(P(FOLDER, slug + ".json"), doc)       # a file whose content did not change keeps its day
+            rep.inc("files_written")
+        made.add(slug)
+        steps = [s for b in doc["the_steps"] for s in b["steps"]]
+        index[slug] = {"name": doc["name"], "count_held_by_two_teachers": bool(doc["the_count"] and doc["the_count"]["held"]), "steps": len(steps),
+                       "steps_with_the_first_foot": sum(1 for s in steps if s.get("begins_with")), "rows": sum(len(b["rows"]) for b in doc["the_rows"]),
+                       "whole_patterns_as_frames": sum(1 for b in doc["the_rows"] if b["the_frames"]),
+                       "patterns_a_body_cannot_do": sum(1 for b in doc["the_rows"] if b["a_body_cannot_do_it"]), "not_known_yet": len(doc["not_known_yet"])}
+        rep.inc("dances_with_an_inner_film")
+        rep.inc("with_a_count", 1 if doc["the_count"] else 0)
+        rep.inc("with_a_count_two_teachers_hold", 1 if index[slug]["count_held_by_two_teachers"] else 0)
+        rep.inc("with_steps_two_readers_wrote_the_same", 1 if steps else 0)
+        rep.inc("steps", len(steps))
+        rep.inc("steps_whose_first_foot_two_readers_name_the_same", index[slug]["steps_with_the_first_foot"])
+        rep.inc("steps_on_which_the_readers_name_different_feet", sum(1 for s in steps if s.get("the_readers_differ_on_the_foot")))
+        rep.inc("with_rows_count_by_count", 1 if doc["the_rows"] else 0)
+        rep.inc("rows", index[slug]["rows"])
+        rep.inc("with_a_whole_pattern_drawn_as_frames", 1 if index[slug]["whole_patterns_as_frames"] else 0)
+        rep.inc("patterns_two_readers_wrote_the_same_that_a_body_cannot_do", index[slug]["patterns_a_body_cannot_do"])
+    for path in glob.glob(P(FOLDER, "*.json")):         # a dance that left the list, or whose teaching is now withheld, keeps no file
+        if os.path.basename(path)[:-5] not in made:
+            os.remove(path)
+            rep.inc("files_of_dances_that_left_removed")
+    counts = dict(rep.counters) if isinstance(getattr(rep, "counters", None), dict) else {}
+    jsave(P(INDEX), {"contract": CONTRACT, "updated": day, "what_this_is": WHAT, "file": "inner/{slug}.json",
+                     "counts": {k: v for k, v in counts.items() if not k.startswith("files_")}, "with_joints_measured_from_a_film": 0, "dances": index})
+    rep.note("inner films: %d dances; a count two teachers hold for %d; steps two readers wrote the same for %d; rows count by count for %d; a whole pattern drawn for %d; joints for 0"
+             % (len(index), counts.get("with_a_count_two_teachers_hold", 0), counts.get("with_steps_two_readers_wrote_the_same", 0),
+                counts.get("with_rows_count_by_count", 0), counts.get("with_a_whole_pattern_drawn_as_frames", 0)))
+    return rep.finish()

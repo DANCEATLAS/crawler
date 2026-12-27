@@ -399,7 +399,7 @@ class WhatTheRepositoryHoldsOfAWithheldDance(unittest.TestCase):
             put("tutorial_results.json", {"held": {"lessons": [{"youtube_id": "L1"}]}, "open": {"lessons": [{"youtube_id": "L2"}]}})
             put("research_results/held.json", {"slug": "held", "profile": {"teaching": {"basic_steps": ["Step to the side"]}}})
             put("public/catalog/crossref.json", {"dances": {"held": {"counted": {"count": 8}}, "open": {"counted": {"count": 8}}}})
-            self.assertEqual(closed.withheld_holds(root, {"held"}), {"records_with_steps": 1, "lesson_studies": 1, "found_lessons": 1, "counts_set_side_by_side": 1})
+            self.assertEqual(closed.withheld_holds(root, {"held"}), {"records_with_steps": 1, "lesson_studies": 1, "found_lessons": 1, "counts_set_side_by_side": 1, "inner_films": 0})
             self.assertEqual(closed.set_aside_for_withheld(root, {"held"}), {"lesson_studies_set_aside": 1, "dances_whose_found_lessons_were_emptied": 1, "counts_no_longer_set_side_by_side": 1})
             self.assertFalse(os.path.exists(os.path.join(root, "pedagogy/videos/L1.json")))
             self.assertTrue(os.path.exists(os.path.join(root, "pedagogy/videos/L2.json")))
@@ -409,9 +409,9 @@ class WhatTheRepositoryHoldsOfAWithheldDance(unittest.TestCase):
                 self.assertEqual(json.load(f), {"held": {"lessons": []}, "open": {"lessons": [{"youtube_id": "L2"}]}})
             with open(os.path.join(root, "public/catalog/crossref.json"), encoding="utf-8") as f:
                 self.assertEqual(json.load(f), {"dances": {"held": {}, "open": {"counted": {"count": 8}}}})
-            self.assertEqual(closed.withheld_holds(root, {"held"}), {"records_with_steps": 1, "lesson_studies": 0, "found_lessons": 0, "counts_set_side_by_side": 0})   # the record is the build's own to clean
+            self.assertEqual(closed.withheld_holds(root, {"held"}), {"records_with_steps": 1, "lesson_studies": 0, "found_lessons": 0, "counts_set_side_by_side": 0, "inner_films": 0})   # the record is the build's own to clean
             self.assertEqual(closed.set_aside_for_withheld(root, {"held"}), {"lesson_studies_set_aside": 0, "dances_whose_found_lessons_were_emptied": 0, "counts_no_longer_set_side_by_side": 0})   # a second night changes nothing
-            self.assertEqual(closed.withheld_holds(root, set()), {"records_with_steps": 0, "lesson_studies": 0, "found_lessons": 0, "counts_set_side_by_side": 0})
+            self.assertEqual(closed.withheld_holds(root, set()), {"records_with_steps": 0, "lesson_studies": 0, "found_lessons": 0, "counts_set_side_by_side": 0, "inner_films": 0})
 
 
 class APageAboutSomethingElse(unittest.TestCase):

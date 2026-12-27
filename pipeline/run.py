@@ -29,9 +29,9 @@ def _env_int(k, d):
     except Exception:
         return d
 
-DAILY = ["bootstrap", "health", "audit", "pairs", "discover", "research", "qc", "hero_qc", "build", "teaching", "craft", "for_whom", "pedagogy", "footage", "pictures", "canon", "music", "free_music", "tempo", "episodes", "translate", "readiness", "activation", "door", "near", "survival", "films", "moves", "witness", "crossref", "pairs", "dossier", "teaching_music", "music_orders", "person", "fit", "bundle", "experience", "choices", "redteam", "returns", "watch", "places", "checklist_work", "checklist", "outside", "sync", "report"]
+DAILY = ["bootstrap", "health", "audit", "pairs", "discover", "research", "qc", "hero_qc", "build", "teaching", "craft", "for_whom", "pedagogy", "footage", "pictures", "canon", "music", "free_music", "tempo", "episodes", "translate", "readiness", "activation", "door", "near", "survival", "films", "moves", "witness", "crossref", "inner", "pairs", "dossier", "teaching_music", "music_orders", "person", "fit", "bundle", "experience", "choices", "redteam", "returns", "watch", "places", "checklist_work", "checklist", "outside", "sync", "report"]
 
-BY_HAND = ("deepwatch", "joints")      # 21 December 2026: trials a session runs by hand and the night never does; a thing is tried before it is built into the night (the list, X15.9)
+BY_HAND = ("deepwatch", "joints", "itself", "examine")      # 21 December 2026: trials a session runs by hand and the night never does; a thing is tried before it is built into the night (the list, X15.9)
 
 
 def stages_of(stage):
@@ -169,6 +169,12 @@ def main(argv=None):
                 from . import report; results[st] = report.run()
             elif st == "joints":           # 27 December 2026, by hand only: the joints of a few films under an open licence, read on this machine, and what they say by rule
                 from . import joints; results[st] = joints.run()
+            elif st == "inner":            # 27 December 2026: the inner film, one file for a dance that a mentor enters: the count, the steps, the rows count by count and the frames
+                from . import inner; results[st] = inner.run()                      # drawn from them, each line with its witnesses; out of what is held, for no money (the ledger, open item 60)
+            elif st == "examine":          # 27 December 2026, by hand only: an agent is given one inner film and nothing else, and is marked by rule against the file
+                from . import examine; results[st] = examine.run()
+            elif st == "itself":           # 27 December 2026, by hand only: the feet test asked in the service's other way of watching, in which the model moves along the film itself
+                from . import deepwatch; results[st] = deepwatch.run_itself()
             elif st == "deepwatch":        # 21 December 2026, by hand only: is a step seen when the window of a lesson is watched at eight frames a second and in full detail, by two readers
                 from . import deepwatch; results[st] = deepwatch.run()
             elif st == "selftest":

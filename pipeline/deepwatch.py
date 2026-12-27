@@ -314,3 +314,120 @@ def run(root=".", llm=None, pace=None):
     if hasattr(llm, "record"):
         llm.record(rep)
     return rep.finish()
+
+
+# ------------------------------------------------------------------ the feet test (27 December 2026)
+FEET_TEST = os.path.join("pipeline_state", "feet_test.json")
+# The models the service's own page names for its other way of watching, in which the model moves along the film itself (read 27 December 2026).
+ITSELF = re.compile(r"3\.5-flash-lite|3\.6-flash|3\.8-flash|argon")
+ITSELF_WINDOWS = 6
+THE_GATE = ("The films of a video platform, watched by their address, become a source of the inner films when on these windows two readers name the same "
+            "foot on nine counts of ten AND the whole patterns they write the same are patterns a body can do. Until then what readers see of the feet "
+            "is a candidate and enters nothing that is taught.")
+ADDED = ("compared", "same_foot", "mirrored", "where_compared", "same_where")
+
+
+def added(pairs):
+    """Comparisons of two readings added up."""
+    return {k: sum((p or {}).get(k) or 0 for p in pairs) for k in ADDED}
+
+
+def patterns(readings_of_windows, way):
+    """Of the windows two readers read in one way: (whole patterns both wrote the same, of them patterns a body can do)."""
+    from . import inner
+    whole = able = 0
+    for two in readings_of_windows:
+        rows, _, is_whole = inner.rows_of({"readings": {way: two}})
+        if is_whole:
+            whole += 1
+            able += 0 if inner.cannot(inner.frames(rows)) else 1
+    return whole, able
+
+
+def feet_test(root="."):
+    """The feet test so far: one file, a line for every time the same windows were read. Begun from the trial of 22 December."""
+    doc = jload(os.path.join(root, FEET_TEST), None)
+    if isinstance(doc, dict) and isinstance(doc.get("tests"), list):
+        return doc
+    trial = jload(os.path.join(root, FILE), {}) or {}
+    tests = []
+    for way in ("far", "close"):
+        sm = (trial.get("summary") or {}).get(way) or {}
+        if sm.get("compared"):
+            whole, able = patterns([(w.get("readings") or {}).get(way) or {} for w in trial.get("windows") or []], way)
+            tests.append({"on": trial.get("on"), "way": way, "readers": trial.get("readers"), "windows_read_by_two": (trial.get("summary") or {}).get("read_both_ways_by_two"),
+                          "between_two_readers": {k: sm.get(k) for k in ADDED}, "whole_patterns_both_wrote_the_same": whole, "of_them_a_body_can_do": able})
+    return {"what_this_is": "The feet test: the same windows of the same lessons, the same question (which foot moves on each count, and where), read again "
+                            "whenever a reader or a way of watching is new, and at least once a month. Its numbers say when the door opens.",
+            "the_gate": THE_GATE, "tests": tests}
+
+
+def run_itself(root=".", llm=None, pace=None, windows=None):
+    """By hand: the windows of the trial, the same question, asked in the service's other way of watching. Nobody knew on 27 December whether
+    the free lane takes a film's address in that way at all: a refusal is an answer to that, and is written down in the service's words."""
+    from .common import HttpError
+    rep, day = Report("itself"), today()
+    if llm is None:
+        from .common import LLM
+        llm = LLM()
+    pace = PACE if pace is None else pace
+    trial = jload(os.path.join(root, FILE), {}) or {}
+    todo = [w for w in (trial.get("windows") or []) if isinstance(w, dict) and len((w.get("readings") or {}).get("far") or {}) == 2]
+    todo = todo[:ITSELF_WINDOWS if windows is None else windows]
+    names = list(dict.fromkeys(list(llm.gemini_models(False)) + list(llm.gemini_models(True))))
+    readers = [m for m in names if ITSELF.search(m)][:2]
+    test = {"on": day, "way": "itself", "what_was_asked": "the same question as on 22 December, the film given by its address, the model left to move along it itself "
+                                                          "and told in words which seconds to watch", "readers": readers, "windows": [], "refused": {}, "no_answer": 0}
+    system, last = SYSTEM + "\nRespond with a single JSON object only.", 0.0
+    for w in todo:
+        row = {"slug": w.get("slug"), "youtube_id": w.get("youtube_id"), "start_s": w.get("start_s"), "end_s": w.get("end_s"), "readings": {}}
+        for model in readers:
+            if model in test["refused"]:
+                continue
+            wait = pace - (time.time() - last)
+            if wait > 0:
+                time.sleep(wait)
+            reading = None
+            try:
+                txt = llm._gemini(model, system, "THE PART OF THE LESSON: from second %d to second %d of the film. Go to that part and watch the feet there closely."
+                                  % (row["start_s"], row["end_s"]), temperature=0.0, max_tokens=1800, timeout=600,
+                                  video_url="https://www.youtube.com/watch?v=%s" % row["youtube_id"], video_itself=True)
+                reading = tidy(llm.parse_json(txt))
+            except HttpError as e:
+                said = re.sub(r"\s+", " ", str(e.body or ""))
+                key = str(getattr(llm, "gemini_key", "") or "")
+                said = (said.replace(key, "") if key else said)[:240]
+                if e.code in (400, 403, 404):       # this model does not take the question in this way: it is not asked again
+                    test["refused"][model] = "%s: %s" % (e.code, said)
+                    rep.inc("readers_that_refused_the_way")
+                else:
+                    test["no_answer"] += 1
+            except Exception:                       # noqa: BLE001 (an answer that cannot be read is no answer)
+                test["no_answer"] += 1
+            last = time.time()
+            rep.inc("questions")
+            if reading:
+                row["readings"][model] = reading
+                rep.inc("readings")
+        far = (w.get("readings") or {}).get("far") or {}
+        two = list(row["readings"].values())[:2]
+        row["compare"] = {"between_two_readers": agree(*two) if len(two) == 2 else None,
+                          "the_same_reader_both_ways": {m: agree(r, far[m]) for m, r in row["readings"].items() if m in far}}
+        test["windows"].append(row)
+        rep.inc("windows")
+    read_by_two = [w for w in test["windows"] if (w["compare"] or {}).get("between_two_readers")]
+    test["windows_read_by_two"] = len(read_by_two)
+    test["between_two_readers"] = added([w["compare"]["between_two_readers"] for w in read_by_two])
+    test["the_same_reader_both_ways"] = added([c for w in test["windows"] for c in w["compare"]["the_same_reader_both_ways"].values()])
+    test["whole_patterns_both_wrote_the_same"], test["of_them_a_body_can_do"] = patterns([w["readings"] for w in read_by_two], "itself")
+    doc = feet_test(root)
+    doc["the_gate"] = THE_GATE
+    doc["tests"].append(test)
+    jsave(os.path.join(root, FEET_TEST), doc)
+    if todo and readers and not any(w["readings"] for w in test["windows"]) and not test["refused"]:
+        rep.error("the other way of watching was asked %d times and gave no reading and no refusal" % rep.counters.get("questions", 0))
+    b = test["between_two_readers"]
+    rep.note("the feet test, the model moving along the film itself: %d windows, readers %s; refused: %s; between two readers the same foot on %d of %d counts, the same direction on %d of %d"
+             % (len(test["windows"]), ", ".join(readers) or "none", "; ".join("%s (%s)" % (m, v[:80]) for m, v in test["refused"].items()) or "none",
+                b["same_foot"], b["compared"], b["same_where"], b["where_compared"]))
+    return rep.finish()
