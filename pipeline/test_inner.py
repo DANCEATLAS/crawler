@@ -219,5 +219,76 @@ class TheOtherWayOfWatching(unittest.TestCase):
         self.assertFalse(report.return_value.error.called)
 
 
+class TheNightsOwnTurnAtTheFeetTest(unittest.TestCase):
+    def world(self, root, windows=12, last="2026-11-20"):
+        os.makedirs(os.path.join(root, "pipeline_state"))
+        far = {"reader-a": reading(*FOR_EVER), "reader-b": reading(*FOR_EVER)}
+        json.dump({"on": last, "trial": 2, "readers": list(far), "summary": {"read_both_ways_by_two": windows, "far": {"compared": 4, "same_foot": 2, "mirrored": 2, "where_compared": 4, "same_where": 2}},
+                   "windows": [{"slug": "dance%d" % i, "youtube_id": "film%07d" % i, "start_s": 10, "end_s": 30, "readings": {"far": dict(far), "close": {}}} for i in range(windows)]},
+                  open(os.path.join(root, D.FILE), "w"))
+
+    def agent(self):
+        class L:
+            def gemini_models(self, strong=False):
+                return ["reader-a-lite", "reader-b-lite"]
+            def askable(self, **more):
+                return ["reader-a-lite", "reader-b-lite"]
+        return L()
+
+    def night(self, root, answer, day="2026-12-27", force=False):
+        asked = []
+        def watch(llm, yid, start, end, close, only):
+            asked.append((yid, only, close))
+            return answer(yid, only), only
+        with patch.object(D, "Report") as report, patch.object(D, "today", return_value=day), patch.object(D, "watch", side_effect=watch):
+            report.return_value.counters = {}
+            report.return_value.inc.side_effect = lambda k, n=1: report.return_value.counters.__setitem__(k, report.return_value.counters.get(k, 0) + n)
+            D.run_feet(root, llm=self.agent(), pace=0, force=force)
+            return asked, report.return_value
+
+    def test_a_night_on_which_the_test_is_not_due_asks_nothing(self):
+        with tempfile.TemporaryDirectory() as root:
+            self.world(root, last="2026-12-22")
+            asked, report = self.night(root, lambda yid, model: reading(*IN_PLACE))
+            self.assertEqual(asked, [])
+            self.assertEqual([t["on"] for t in json.load(open(os.path.join(root, D.FEET_TEST)))["tests"]], ["2026-12-22"])
+            asked, _ = self.night(root, lambda yid, model: reading(*IN_PLACE), force=True)
+            self.assertEqual(len(asked), 24)
+
+    def test_after_four_weeks_the_night_reads_the_windows_again_and_says_whether_the_gate_is_passed(self):
+        with tempfile.TemporaryDirectory() as root:
+            self.world(root)
+            asked, report = self.night(root, lambda yid, model: reading(*IN_PLACE))
+            self.assertEqual((len(asked), {close for _, _, close in asked}), (24, {False}))
+            doc = json.load(open(os.path.join(root, D.FEET_TEST)))
+            test = doc["tests"][-1]
+            self.assertEqual((test["on"], test["read_by"], test["windows_read_by_two"], test["between_two_readers"]["same_foot"], test["between_two_readers"]["compared"]),
+                             ("2026-12-27", "the night itself", 12, 48, 48))
+            self.assertEqual((test["whole_patterns_both_wrote_the_same"], test["of_them_a_body_can_do"], test["the_gate_is_passed"]), (12, 12, False))    # 48 counts are fewer than fifty
+            trial = json.load(open(os.path.join(root, D.FILE)))
+            self.assertEqual((trial["on"], trial["earlier"][-1]["on"], trial["windows"][0]["readings"]["far"]["reader-a-lite"]["counts"][0]["where"]), ("2026-12-27", "2026-11-20", "in place"))
+            self.assertEqual(report.counters["the_gate_is_passed"], 0)
+
+    def test_the_gate_asks_for_nine_counts_of_ten_and_for_patterns_a_body_can_do(self):
+        good = {"between_two_readers": {"compared": 100, "same_foot": 92}, "whole_patterns_both_wrote_the_same": 5, "of_them_a_body_can_do": 5}
+        self.assertTrue(D.gate(good))
+        self.assertFalse(D.gate(dict(good, between_two_readers={"compared": 100, "same_foot": 89})))
+        self.assertFalse(D.gate(dict(good, of_them_a_body_can_do=4)))
+        self.assertFalse(D.gate(dict(good, whole_patterns_both_wrote_the_same=2, of_them_a_body_can_do=2)))
+        self.assertFalse(D.gate(dict(good, between_two_readers={"compared": 40, "same_foot": 40})))
+
+    def test_a_night_that_reads_too_few_windows_leaves_the_readings_that_stand(self):
+        with tempfile.TemporaryDirectory() as root:
+            self.world(root)
+            asked, report = self.night(root, lambda yid, model: reading(*IN_PLACE) if yid < "film0000003" else None)
+            trial = json.load(open(os.path.join(root, D.FILE)))
+            self.assertEqual((trial["on"], trial["windows"][0]["readings"]["far"]["reader-a"]["counts"][0]["where"]), ("2026-11-20", "forward"))
+            self.assertFalse(os.path.exists(os.path.join(root, D.FEET_TEST)))
+
+    def test_the_night_reads_it_early_while_two_readers_have_questions_left(self):
+        self.assertEqual(R.DAILY.index("feet"), R.DAILY.index("health") + 1)
+        self.assertNotIn("feet", R.BY_HAND)
+
+
 if __name__ == "__main__":
     unittest.main()
