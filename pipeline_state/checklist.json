@@ -2742,6 +2742,27 @@
     "A11.18"
    ],
    "says": "This idea must stand in the ledger of every platform so that any AI understands: there is our advantage, once the whole picture of every dance is built, and there is our disadvantage, we cannot move until every source is joined into information the BDF can reach and work with in very high confidence that it represents the dance rightly."
+  },
+  {
+   "id": "W185",
+   "on": "2026-12-27",
+   "lines": [
+    "A11.18.7",
+    "X15.9",
+    "N12"
+   ],
+   "says": "What you bring me now I look at as a report, not as operative tools. Do we have steps we can go and check today? Do you enter in the ledger the need to check the developments in this field on a monthly basis?"
+  },
+  {
+   "id": "W186",
+   "on": "2026-12-27",
+   "lines": [
+    "A11.18.5",
+    "A11.18.6",
+    "A11.18.1",
+    "F5.5"
+   ],
+   "says": "We need to reach the point where, the moment it becomes very simple to be on the video platforms and take from them what we need (the movements of the feet, crossed with other films; hands, legs, body), it is turned into code the BDF can reach: an inner film with points of movement in the body that the BDF knows exactly how to translate into the dance, a film in the background that we produce and that gives the dance and the knowledge of it. To know how the developments stand, what can be done today to be most ready, for free, and so that it is clear beyond any doubt that the BDF can work with this information and derive the teaching of a dance from it at once."
   }
  ],
  "items": [
@@ -6176,6 +6197,33 @@
     "ref": "what_dancing_does"
    },
    "added": "2026-12-16"
+  },
+  {
+   "id": "F.watch.eyes_for_movement",
+   "parent": "F8",
+   "bound": {
+    "kind": "watch",
+    "ref": "eyes_for_movement"
+   },
+   "added": "2026-12-27"
+  },
+  {
+   "id": "F.watch.joints_from_one_camera",
+   "parent": "F8",
+   "bound": {
+    "kind": "watch",
+    "ref": "joints_from_one_camera"
+   },
+   "added": "2026-12-27"
+  },
+  {
+   "id": "F.watch.doors_of_the_video_platforms",
+   "parent": "F8",
+   "bound": {
+    "kind": "watch",
+    "ref": "doors_of_the_video_platforms"
+   },
+   "added": "2026-12-27"
   },
   {
    "id": "A5",
@@ -15006,7 +15054,8 @@
    "not_understood": [
     "38 stages run every night. On 14 December nine of the eleven automations measured gave little for what they spent, and each had reported no error for weeks (rule 17).",
     "19 December: an instrument was built on a service that no longer existed (J37). The search that would have shown it was made after the build, and a line that said so had been read before it and not followed.",
-    "21 December: his question of that day was answered with a study and a list kept by hand, and no stage. The list is to be tried on sources before anything asks it at night."
+    "21 December: his question of that day was answered with a study and a list kept by hand, and no stage. The list is to be tried on sources before anything asks it at night.",
+    "27 December: message 171 was again answered by a stage (inner) and two trials by hand. What keeps them from being one more unread instrument: the index's counts stand on the list every night, an agent is examined on the files, and the feet test names the number that changes the work."
    ],
    "with": [
     "A16",
@@ -15014,7 +15063,7 @@
     "N1"
    ],
    "added": "2026-12-14",
-   "examined": "2026-12-21",
+   "examined": "2026-12-27",
    "shown_by": "pipeline_state/returns.json"
   },
   {
@@ -17466,6 +17515,15 @@
    "added": "2026-12-20"
   },
   {
+   "id": "N.stage.inner",
+   "parent": "N1",
+   "bound": {
+    "kind": "stage",
+    "ref": "inner"
+   },
+   "added": "2026-12-27"
+  },
+  {
    "id": "N.open.53",
    "parent": "N12",
    "bound": {
@@ -18134,6 +18192,57 @@
    "with": [
     "A11.18.2",
     "A11.22"
+   ],
+   "added": "2026-12-27",
+   "examined": "2026-12-27"
+  },
+  {
+   "id": "A11.18.5",
+   "parent": "A11.18",
+   "text": "The inner film: one file a dance for a mentor to enter: the count, the steps, the rows and the drawn frames, each line with its witnesses",
+   "state": "paper",
+   "shown_by": "pipeline/inner.py, a stage of the night after the counts are crossed (pull request 136); public/catalog/inner/{slug}.json and inner.json. Built on a copy of the published state on 27 December: 479 dances; a count two teachers hold for 134; steps two readers wrote the same for 101; rows count by count for 17; one whole pattern drawn; joints for none. Not yet run by a night.",
+   "not_understood": [
+    "27 December: of four whole patterns two readers wrote the same, a body can do one. Two readers of one make write the same wrong rows; the drawing shows it and the rows are then not taught.",
+    "Not known: how many true rows the films of lessons hold. The question of rows was asked of 30 windows only; the question does not ask where a foot lands beside the other foot, so a drawing from it is a guess of the path."
+   ],
+   "with": [
+    "A11.18.1",
+    "A11.18.7",
+    "A11.22"
+   ],
+   "added": "2026-12-27",
+   "examined": "2026-12-27"
+  },
+  {
+   "id": "A11.18.6",
+   "parent": "A11.18",
+   "text": "The examination: an agent given one inner film and nothing else answers from it, and says not known where the file ends",
+   "state": "paper",
+   "shown_by": "pipeline/examine.py, by hand (`python -m pipeline.run examine`); questions made by rule from the file, answers marked by rule; an answer the file does not give is counted apart (pull request 136). Not yet run.",
+   "not_understood": [
+    "A pass shows the file is enough to answer from and to stop at. It does not show the file is true."
+   ],
+   "with": [
+    "A11.18.5",
+    "O5.1"
+   ],
+   "added": "2026-12-27",
+   "examined": "2026-12-27"
+  },
+  {
+   "id": "A11.18.7",
+   "parent": "A11.18",
+   "text": "The feet test: the same windows read again every month and at every new reader; its numbers say when the door of the platforms opens",
+   "state": "partial",
+   "shown_by": "pipeline_state/feet_test.json (begun from the trial of 22 December: at one frame a second two readers name the same foot on 68 of 97 counts and the same direction on 52; of the whole patterns both wrote the same a body can do 1 of 2). The gate is written in the file and in LEDGER.md, open item 60. The service's other way of watching is asked by hand with `itself` (pull request 136).",
+   "not_understood": [
+    "The gate (nine counts of ten, and patterns a body can do) is a decision of 27 December, not a measured need: no reading has been set beside the screen."
+   ],
+   "with": [
+    "A11.18.5",
+    "F5.5",
+    "L1.1"
    ],
    "added": "2026-12-27",
    "examined": "2026-12-27"
@@ -19091,6 +19200,17 @@
    ],
    "compared_on": "2026-12-27",
    "gist": "10:32, in Hebrew. The idea must stand in the ledger of every platform, understood by any AI: the joined picture of every dance is the advantage, and its absence is the wall nothing moves past"
+  },
+  {
+   "n": 171,
+   "on": "2026-12-27",
+   "kind": "says",
+   "carried_by": [
+    "W185",
+    "W186"
+   ],
+   "compared_on": "2026-12-27",
+   "gist": "11:49, in Hebrew. The morning's answer reads as a report, not as tools: what can be checked today, is a monthly check of this field in the ledger; be ready for the day the platforms' films can be read simply; an inner film with points of the body the BDF translates into the dance; free; beyond doubt usable by the BDF"
   }
  ],
  "asked_of_the_owner": [
