@@ -17,7 +17,203 @@
     "count": 8,
     "held_by": 3
    },
-   "error": "ValueError: the film is larger than 90 MB"
+   "bytes": 35015347,
+   "read_from": "480p",
+   "frames_a_second_of_the_film": 60.0,
+   "seconds_of_the_film": 175.3,
+   "read_from_second": 5.0,
+   "picture": [
+    720,
+    404
+   ],
+   "samples_a_second": 9.99,
+   "frames": 400,
+   "with_a_body": 377,
+   "with_two_bodies": 33,
+   "with_both_feet": 299,
+   "read": true,
+   "seconds_with_both_feet": 29.9,
+   "body_height_in_the_picture": 0.549,
+   "steps": 71,
+   "steps_a_minute": 142.3,
+   "left": 36,
+   "right": 35,
+   "feet_take_turns": 0.73,
+   "rise_and_fall": 0.17,
+   "travel_across_the_picture": 2.66,
+   "a_hand_above_its_shoulder": 0.28,
+   "knee_most_bent": 89,
+   "knee_usual": 164,
+   "first_steps": [
+    {
+     "t": 3.05,
+     "foot": "left",
+     "dx": -0.58,
+     "dy": 0.09,
+     "lasts": 0.1
+    },
+    {
+     "t": 3.05,
+     "foot": "right",
+     "dx": -0.32,
+     "dy": 0.05,
+     "lasts": 0.1
+    },
+    {
+     "t": 5.42,
+     "foot": "right",
+     "dx": 0.58,
+     "dy": -0.01,
+     "lasts": 0.6
+    },
+    {
+     "t": 6.02,
+     "foot": "left",
+     "dx": -0.6,
+     "dy": -0.17,
+     "lasts": 1.8
+    },
+    {
+     "t": 6.17,
+     "foot": "right",
+     "dx": -0.09,
+     "dy": 0.09,
+     "lasts": 0.5
+    },
+    {
+     "t": 7.12,
+     "foot": "right",
+     "dx": -0.79,
+     "dy": -0.01,
+     "lasts": 0.6
+    },
+    {
+     "t": 7.32,
+     "foot": "left",
+     "dx": 0.22,
+     "dy": 0.01,
+     "lasts": 0.2
+    },
+    {
+     "t": 8.12,
+     "foot": "left",
+     "dx": 0.35,
+     "dy": -0.02,
+     "lasts": 0.8
+    },
+    {
+     "t": 8.37,
+     "foot": "right",
+     "dx": 0.25,
+     "dy": 0.03,
+     "lasts": 1.3
+    },
+    {
+     "t": 9.07,
+     "foot": "left",
+     "dx": 0.18,
+     "dy": 0.04,
+     "lasts": 0.3
+    },
+    {
+     "t": 9.32,
+     "foot": "right",
+     "dx": 0.33,
+     "dy": -0.04,
+     "lasts": 0.4
+    },
+    {
+     "t": 9.72,
+     "foot": "right",
+     "dx": -0.3,
+     "dy": 0.09,
+     "lasts": 0.2
+    },
+    {
+     "t": 9.92,
+     "foot": "left",
+     "dx": -0.21,
+     "dy": 0.08,
+     "lasts": 0.8
+    },
+    {
+     "t": 10.02,
+     "foot": "right",
+     "dx": 0.0,
+     "dy": -0.06,
+     "lasts": 0.2
+    },
+    {
+     "t": 10.27,
+     "foot": "right",
+     "dx": -0.25,
+     "dy": -0.09,
+     "lasts": 0.1
+    },
+    {
+     "t": 10.77,
+     "foot": "right",
+     "dx": 0.31,
+     "dy": 0.12,
+     "lasts": 0.1
+    },
+    {
+     "t": 10.87,
+     "foot": "left",
+     "dx": -0.42,
+     "dy": -0.07,
+     "lasts": 0.3
+    },
+    {
+     "t": 11.52,
+     "foot": "right",
+     "dx": -0.05,
+     "dy": -0.1,
+     "lasts": 1.0
+    },
+    {
+     "t": 11.77,
+     "foot": "left",
+     "dx": 0.6,
+     "dy": -0.08,
+     "lasts": 1.3
+    },
+    {
+     "t": 12.32,
+     "foot": "right",
+     "dx": 0.05,
+     "dy": -0.03,
+     "lasts": 0.2
+    },
+    {
+     "t": 13.22,
+     "foot": "left",
+     "dx": -0.57,
+     "dy": 0.06,
+     "lasts": 0.8
+    },
+    {
+     "t": 13.22,
+     "foot": "right",
+     "dx": -0.37,
+     "dy": -0.05,
+     "lasts": 0.8
+    },
+    {
+     "t": 14.07,
+     "foot": "left",
+     "dx": 0.32,
+     "dy": 0.14,
+     "lasts": 0.3
+    },
+    {
+     "t": 14.82,
+     "foot": "left",
+     "dx": 0.35,
+     "dy": -0.05,
+     "lasts": 0.8
+    }
+   ]
   },
   {
    "slug": "jhumar-pakistan",
@@ -47,8 +243,203 @@
     "count": 8,
     "held_by": 3
    },
-   "bytes": 61470792,
-   "error": "OSError: libEGL.so.1: cannot open shared object file: No such file or directory"
+   "bytes": 29151533,
+   "read_from": "480p",
+   "frames_a_second_of_the_film": 30.0,
+   "seconds_of_the_film": 217.7,
+   "read_from_second": 5.0,
+   "picture": [
+    720,
+    404
+   ],
+   "samples_a_second": 10.0,
+   "frames": 401,
+   "with_a_body": 401,
+   "with_two_bodies": 347,
+   "with_both_feet": 276,
+   "read": true,
+   "seconds_with_both_feet": 27.6,
+   "body_height_in_the_picture": 0.378,
+   "steps": 54,
+   "steps_a_minute": 117.4,
+   "left": 22,
+   "right": 32,
+   "feet_take_turns": 0.75,
+   "rise_and_fall": 0.17,
+   "travel_across_the_picture": 2.3,
+   "a_hand_above_its_shoulder": 0.06,
+   "knee_most_bent": 93,
+   "knee_usual": 169,
+   "first_steps": [
+    {
+     "t": 0.6,
+     "foot": "right",
+     "dx": 0.1,
+     "dy": 0.04,
+     "lasts": 0.4
+    },
+    {
+     "t": 1.55,
+     "foot": "right",
+     "dx": 0.0,
+     "dy": -0.05,
+     "lasts": 0.5
+    },
+    {
+     "t": 2.1,
+     "foot": "left",
+     "dx": 0.01,
+     "dy": 0.02,
+     "lasts": 0.4
+    },
+    {
+     "t": 2.2,
+     "foot": "right",
+     "dx": -0.01,
+     "dy": -0.0,
+     "lasts": 0.2
+    },
+    {
+     "t": 2.75,
+     "foot": "right",
+     "dx": 0.1,
+     "dy": 0.07,
+     "lasts": 0.3
+    },
+    {
+     "t": 5.6,
+     "foot": "left",
+     "dx": -0.01,
+     "dy": 0.01,
+     "lasts": 0.2
+    },
+    {
+     "t": 5.6,
+     "foot": "right",
+     "dx": -0.0,
+     "dy": -0.01,
+     "lasts": 0.2
+    },
+    {
+     "t": 8.95,
+     "foot": "right",
+     "dx": -0.14,
+     "dy": 0.03,
+     "lasts": 0.1
+    },
+    {
+     "t": 9.55,
+     "foot": "left",
+     "dx": -0.11,
+     "dy": 0.03,
+     "lasts": 0.3
+    },
+    {
+     "t": 9.7,
+     "foot": "right",
+     "dx": -0.04,
+     "dy": 0.02,
+     "lasts": 0.2
+    },
+    {
+     "t": 11.85,
+     "foot": "right",
+     "dx": -0.22,
+     "dy": 0.03,
+     "lasts": 0.3
+    },
+    {
+     "t": 13.6,
+     "foot": "left",
+     "dx": 0.13,
+     "dy": 0.0,
+     "lasts": 0.2
+    },
+    {
+     "t": 13.6,
+     "foot": "right",
+     "dx": 0.05,
+     "dy": 0.01,
+     "lasts": 0.2
+    },
+    {
+     "t": 15.1,
+     "foot": "left",
+     "dx": -0.38,
+     "dy": -0.01,
+     "lasts": 0.2
+    },
+    {
+     "t": 15.25,
+     "foot": "right",
+     "dx": -0.3,
+     "dy": -0.07,
+     "lasts": 0.7
+    },
+    {
+     "t": 15.85,
+     "foot": "left",
+     "dx": -0.46,
+     "dy": -0.01,
+     "lasts": 0.9
+    },
+    {
+     "t": 16.1,
+     "foot": "right",
+     "dx": -0.48,
+     "dy": -0.07,
+     "lasts": 0.8
+    },
+    {
+     "t": 17.0,
+     "foot": "right",
+     "dx": -0.12,
+     "dy": 0.01,
+     "lasts": 0.2
+    },
+    {
+     "t": 17.85,
+     "foot": "right",
+     "dx": 0.17,
+     "dy": -0.01,
+     "lasts": 0.3
+    },
+    {
+     "t": 18.4,
+     "foot": "left",
+     "dx": 0.02,
+     "dy": -0.02,
+     "lasts": 0.2
+    },
+    {
+     "t": 18.4,
+     "foot": "right",
+     "dx": 0.03,
+     "dy": 0.01,
+     "lasts": 0.2
+    },
+    {
+     "t": 19.0,
+     "foot": "right",
+     "dx": -0.07,
+     "dy": -0.01,
+     "lasts": 0.2
+    },
+    {
+     "t": 19.6,
+     "foot": "right",
+     "dx": 0.35,
+     "dy": 0.03,
+     "lasts": 0.4
+    },
+    {
+     "t": 19.8,
+     "foot": "left",
+     "dx": 0.32,
+     "dy": 0.13,
+     "lasts": 0.8
+    }
+   ]
   },
   {
    "slug": "passacaglia",
@@ -63,8 +454,77 @@
     "count": 4,
     "held_by": 3
    },
-   "bytes": 30129220,
-   "error": "OSError: libEGL.so.1: cannot open shared object file: No such file or directory"
+   "bytes": 4177797,
+   "read_from": "480p",
+   "frames_a_second_of_the_film": 29.6,
+   "seconds_of_the_film": 40.3,
+   "read_from_second": 4.0,
+   "picture": [
+    270,
+    480
+   ],
+   "samples_a_second": 9.87,
+   "frames": 357,
+   "with_a_body": 335,
+   "with_two_bodies": 29,
+   "with_both_feet": 30,
+   "read": true,
+   "seconds_with_both_feet": 3.0,
+   "body_height_in_the_picture": 0.587,
+   "steps": 6,
+   "steps_a_minute": 118.4,
+   "left": 3,
+   "right": 3,
+   "feet_take_turns": 0.8,
+   "rise_and_fall": 0.1,
+   "travel_across_the_picture": 0.14,
+   "a_hand_above_its_shoulder": 0.93,
+   "knee_most_bent": 32,
+   "knee_usual": 60,
+   "first_steps": [
+    {
+     "t": 2.26,
+     "foot": "left",
+     "dx": -0.1,
+     "dy": 0.09,
+     "lasts": 0.2
+    },
+    {
+     "t": 2.26,
+     "foot": "right",
+     "dx": -0.11,
+     "dy": -0.01,
+     "lasts": 0.2
+    },
+    {
+     "t": 3.52,
+     "foot": "left",
+     "dx": -0.02,
+     "dy": 0.03,
+     "lasts": 0.71
+    },
+    {
+     "t": 3.58,
+     "foot": "right",
+     "dx": -0.04,
+     "dy": 0.06,
+     "lasts": 1.01
+    },
+    {
+     "t": 4.95,
+     "foot": "right",
+     "dx": -0.19,
+     "dy": 0.04,
+     "lasts": 0.71
+    },
+    {
+     "t": 5.09,
+     "foot": "left",
+     "dx": -0.03,
+     "dy": 0.01,
+     "lasts": 0.41
+    }
+   ]
   },
   {
    "slug": "salsa",
@@ -79,8 +539,203 @@
     "count": 7,
     "held_by": 3
    },
-   "bytes": 23647412,
-   "error": "OSError: libEGL.so.1: cannot open shared object file: No such file or directory"
+   "bytes": 10106541,
+   "read_from": "480p",
+   "frames_a_second_of_the_film": 29.97,
+   "seconds_of_the_film": 119.5,
+   "read_from_second": 5.0,
+   "picture": [
+    720,
+    404
+   ],
+   "samples_a_second": 9.99,
+   "frames": 400,
+   "with_a_body": 366,
+   "with_two_bodies": 136,
+   "with_both_feet": 268,
+   "read": true,
+   "seconds_with_both_feet": 26.8,
+   "body_height_in_the_picture": 0.44,
+   "steps": 64,
+   "steps_a_minute": 143.1,
+   "left": 34,
+   "right": 30,
+   "feet_take_turns": 0.79,
+   "rise_and_fall": 0.19,
+   "travel_across_the_picture": 2.32,
+   "a_hand_above_its_shoulder": 0.1,
+   "knee_most_bent": 1,
+   "knee_usual": 162,
+   "first_steps": [
+    {
+     "t": 0.41,
+     "foot": "left",
+     "dx": -0.08,
+     "dy": 0.07,
+     "lasts": 0.21
+    },
+    {
+     "t": 1.26,
+     "foot": "left",
+     "dx": -0.09,
+     "dy": -0.15,
+     "lasts": 0.3
+    },
+    {
+     "t": 1.31,
+     "foot": "right",
+     "dx": -0.04,
+     "dy": -0.06,
+     "lasts": 0.2
+    },
+    {
+     "t": 2.31,
+     "foot": "left",
+     "dx": -0.16,
+     "dy": 0.1,
+     "lasts": 0.2
+    },
+    {
+     "t": 2.31,
+     "foot": "right",
+     "dx": 0.2,
+     "dy": -0.01,
+     "lasts": 0.2
+    },
+    {
+     "t": 2.81,
+     "foot": "left",
+     "dx": -0.77,
+     "dy": 0.06,
+     "lasts": 0.2
+    },
+    {
+     "t": 2.81,
+     "foot": "right",
+     "dx": -0.62,
+     "dy": 0.07,
+     "lasts": 0.2
+    },
+    {
+     "t": 3.16,
+     "foot": "left",
+     "dx": 0.09,
+     "dy": -0.08,
+     "lasts": 0.1
+    },
+    {
+     "t": 3.66,
+     "foot": "right",
+     "dx": 0.01,
+     "dy": -0.01,
+     "lasts": 0.3
+    },
+    {
+     "t": 3.71,
+     "foot": "left",
+     "dx": -0.17,
+     "dy": 0.06,
+     "lasts": 0.4
+    },
+    {
+     "t": 4.26,
+     "foot": "left",
+     "dx": 0.37,
+     "dy": 0.09,
+     "lasts": 0.5
+    },
+    {
+     "t": 4.26,
+     "foot": "right",
+     "dx": 0.33,
+     "dy": 0.1,
+     "lasts": 0.5
+    },
+    {
+     "t": 6.16,
+     "foot": "left",
+     "dx": 0.3,
+     "dy": 0.15,
+     "lasts": 0.3
+    },
+    {
+     "t": 6.16,
+     "foot": "right",
+     "dx": -0.41,
+     "dy": -0.18,
+     "lasts": 0.3
+    },
+    {
+     "t": 7.76,
+     "foot": "left",
+     "dx": -0.01,
+     "dy": 0.18,
+     "lasts": 0.3
+    },
+    {
+     "t": 7.76,
+     "foot": "right",
+     "dx": 0.24,
+     "dy": 0.39,
+     "lasts": 0.3
+    },
+    {
+     "t": 8.56,
+     "foot": "right",
+     "dx": -0.27,
+     "dy": -0.16,
+     "lasts": 0.7
+    },
+    {
+     "t": 8.61,
+     "foot": "left",
+     "dx": -0.13,
+     "dy": -0.08,
+     "lasts": 0.6
+    },
+    {
+     "t": 9.56,
+     "foot": "right",
+     "dx": 0.42,
+     "dy": 0.81,
+     "lasts": 0.5
+    },
+    {
+     "t": 9.62,
+     "foot": "left",
+     "dx": -1.09,
+     "dy": 1.11,
+     "lasts": 0.81
+    },
+    {
+     "t": 10.22,
+     "foot": "right",
+     "dx": -0.0,
+     "dy": -0.13,
+     "lasts": 0.4
+    },
+    {
+     "t": 11.92,
+     "foot": "right",
+     "dx": -0.05,
+     "dy": 0.03,
+     "lasts": 0.2
+    },
+    {
+     "t": 11.97,
+     "foot": "left",
+     "dx": -0.08,
+     "dy": 0.05,
+     "lasts": 0.3
+    },
+    {
+     "t": 12.27,
+     "foot": "left",
+     "dx": -0.03,
+     "dy": -0.15,
+     "lasts": 0.1
+    }
+   ]
   },
   {
    "slug": "sevillanas",
@@ -95,8 +750,119 @@
     "count": 6,
     "held_by": 3
    },
-   "bytes": 21949247,
-   "error": "OSError: libEGL.so.1: cannot open shared object file: No such file or directory"
+   "bytes": 7579480,
+   "read_from": "480p",
+   "frames_a_second_of_the_film": 29.97,
+   "seconds_of_the_film": 60.0,
+   "read_from_second": 5.0,
+   "picture": [
+    720,
+    404
+   ],
+   "samples_a_second": 9.99,
+   "frames": 400,
+   "with_a_body": 341,
+   "with_two_bodies": 145,
+   "with_both_feet": 87,
+   "read": true,
+   "seconds_with_both_feet": 8.7,
+   "body_height_in_the_picture": 0.419,
+   "steps": 12,
+   "steps_a_minute": 82.7,
+   "left": 6,
+   "right": 6,
+   "feet_take_turns": 0.73,
+   "rise_and_fall": 0.53,
+   "travel_across_the_picture": 3.91,
+   "a_hand_above_its_shoulder": 0.89,
+   "knee_most_bent": 10,
+   "knee_usual": 171,
+   "first_steps": [
+    {
+     "t": 6.86,
+     "foot": "right",
+     "dx": -0.19,
+     "dy": 0.02,
+     "lasts": 0.1
+    },
+    {
+     "t": 7.16,
+     "foot": "left",
+     "dx": -0.17,
+     "dy": 0.02,
+     "lasts": 0.5
+    },
+    {
+     "t": 7.26,
+     "foot": "right",
+     "dx": 0.19,
+     "dy": -0.02,
+     "lasts": 0.3
+    },
+    {
+     "t": 15.27,
+     "foot": "right",
+     "dx": -0.05,
+     "dy": -0.08,
+     "lasts": 0.7
+    },
+    {
+     "t": 17.77,
+     "foot": "left",
+     "dx": -0.27,
+     "dy": 0.44,
+     "lasts": 0.3
+    },
+    {
+     "t": 17.77,
+     "foot": "right",
+     "dx": -0.2,
+     "dy": 0.43,
+     "lasts": 0.3
+    },
+    {
+     "t": 27.63,
+     "foot": "left",
+     "dx": -0.02,
+     "dy": 0.01,
+     "lasts": 0.2
+    },
+    {
+     "t": 29.03,
+     "foot": "left",
+     "dx": -0.02,
+     "dy": -0.01,
+     "lasts": 0.2
+    },
+    {
+     "t": 34.69,
+     "foot": "left",
+     "dx": -0.19,
+     "dy": -0.28,
+     "lasts": 0.1
+    },
+    {
+     "t": 34.79,
+     "foot": "right",
+     "dx": -0.3,
+     "dy": -0.23,
+     "lasts": 0.3
+    },
+    {
+     "t": 36.24,
+     "foot": "left",
+     "dx": -0.03,
+     "dy": 0.21,
+     "lasts": 0.8
+    },
+    {
+     "t": 36.39,
+     "foot": "right",
+     "dx": -0.02,
+     "dy": 0.23,
+     "lasts": 0.5
+    }
+   ]
   },
   {
    "slug": "shim-sham",
@@ -111,7 +877,203 @@
     "count": 8,
     "held_by": 3
    },
-   "error": "ValueError: the film is larger than 90 MB"
+   "bytes": 12467222,
+   "read_from": "480p",
+   "frames_a_second_of_the_film": 25.0,
+   "seconds_of_the_film": 73.6,
+   "read_from_second": 5.0,
+   "picture": [
+    720,
+    404
+   ],
+   "samples_a_second": 12.5,
+   "frames": 500,
+   "with_a_body": 345,
+   "with_two_bodies": 133,
+   "with_both_feet": 233,
+   "read": true,
+   "seconds_with_both_feet": 18.6,
+   "body_height_in_the_picture": 0.272,
+   "steps": 57,
+   "steps_a_minute": 183.5,
+   "left": 26,
+   "right": 31,
+   "feet_take_turns": 0.77,
+   "rise_and_fall": 0.69,
+   "travel_across_the_picture": 5.82,
+   "a_hand_above_its_shoulder": 0.31,
+   "knee_most_bent": 8,
+   "knee_usual": 174,
+   "first_steps": [
+    {
+     "t": 2.92,
+     "foot": "left",
+     "dx": -0.43,
+     "dy": -0.42,
+     "lasts": 0.16
+    },
+    {
+     "t": 2.92,
+     "foot": "right",
+     "dx": -0.51,
+     "dy": -0.53,
+     "lasts": 0.16
+    },
+    {
+     "t": 3.56,
+     "foot": "right",
+     "dx": -0.1,
+     "dy": -0.24,
+     "lasts": 0.16
+    },
+    {
+     "t": 4.0,
+     "foot": "right",
+     "dx": -0.11,
+     "dy": -0.01,
+     "lasts": 0.08
+    },
+    {
+     "t": 4.08,
+     "foot": "left",
+     "dx": 0.17,
+     "dy": 1.19,
+     "lasts": 0.24
+    },
+    {
+     "t": 4.16,
+     "foot": "right",
+     "dx": -0.04,
+     "dy": 0.82,
+     "lasts": 0.08
+    },
+    {
+     "t": 4.6,
+     "foot": "left",
+     "dx": 0.38,
+     "dy": -0.74,
+     "lasts": 0.32
+    },
+    {
+     "t": 4.6,
+     "foot": "right",
+     "dx": 0.46,
+     "dy": -0.45,
+     "lasts": 0.32
+    },
+    {
+     "t": 5.4,
+     "foot": "right",
+     "dx": -5.0,
+     "dy": 1.06,
+     "lasts": 0.48
+    },
+    {
+     "t": 5.44,
+     "foot": "left",
+     "dx": -4.52,
+     "dy": 1.87,
+     "lasts": 0.56
+    },
+    {
+     "t": 6.96,
+     "foot": "right",
+     "dx": 0.03,
+     "dy": 0.1,
+     "lasts": 0.24
+    },
+    {
+     "t": 7.24,
+     "foot": "right",
+     "dx": 0.0,
+     "dy": -0.04,
+     "lasts": 0.16
+    },
+    {
+     "t": 8.16,
+     "foot": "right",
+     "dx": 0.08,
+     "dy": -0.14,
+     "lasts": 0.24
+    },
+    {
+     "t": 8.92,
+     "foot": "right",
+     "dx": 0.03,
+     "dy": -0.04,
+     "lasts": 0.16
+    },
+    {
+     "t": 9.52,
+     "foot": "right",
+     "dx": -0.0,
+     "dy": -0.09,
+     "lasts": 0.24
+    },
+    {
+     "t": 11.0,
+     "foot": "left",
+     "dx": -0.0,
+     "dy": -0.03,
+     "lasts": 0.32
+    },
+    {
+     "t": 11.04,
+     "foot": "right",
+     "dx": 0.05,
+     "dy": -0.06,
+     "lasts": 0.24
+    },
+    {
+     "t": 11.96,
+     "foot": "left",
+     "dx": 0.03,
+     "dy": 0.09,
+     "lasts": 0.16
+    },
+    {
+     "t": 12.0,
+     "foot": "right",
+     "dx": 0.11,
+     "dy": 0.11,
+     "lasts": 0.24
+    },
+    {
+     "t": 12.44,
+     "foot": "left",
+     "dx": -0.02,
+     "dy": 0.03,
+     "lasts": 0.32
+    },
+    {
+     "t": 12.6,
+     "foot": "right",
+     "dx": -0.08,
+     "dy": 0.11,
+     "lasts": 0.64
+    },
+    {
+     "t": 12.8,
+     "foot": "left",
+     "dx": 0.02,
+     "dy": 0.13,
+     "lasts": 0.24
+    },
+    {
+     "t": 13.4,
+     "foot": "left",
+     "dx": 0.08,
+     "dy": 0.15,
+     "lasts": 0.48
+    },
+    {
+     "t": 13.4,
+     "foot": "right",
+     "dx": -0.0,
+     "dy": 0.09,
+     "lasts": 0.48
+    }
+   ]
   },
   {
    "slug": "tranky-doo",
@@ -126,8 +1088,22 @@
     "count": 8,
     "held_by": 3
    },
-   "bytes": 47328964,
-   "error": "OSError: libEGL.so.1: cannot open shared object file: No such file or directory"
+   "bytes": 2783458,
+   "read_from": "480p",
+   "frames_a_second_of_the_film": 30.0,
+   "seconds_of_the_film": 16.4,
+   "read_from_second": 1.6,
+   "picture": [
+    720,
+    404
+   ],
+   "samples_a_second": 10.0,
+   "frames": 145,
+   "with_a_body": 90,
+   "with_two_bodies": 40,
+   "with_both_feet": 11,
+   "read": false,
+   "why": "both feet were seen in too few frames"
   },
   {
    "slug": "voguing",
@@ -142,7 +1118,203 @@
     "count": 8,
     "held_by": 3
    },
-   "error": "ValueError: the film is larger than 90 MB"
+   "bytes": 5720912,
+   "read_from": "480p",
+   "frames_a_second_of_the_film": 23.98,
+   "seconds_of_the_film": 148.5,
+   "read_from_second": 5.0,
+   "picture": [
+    720,
+    404
+   ],
+   "samples_a_second": 11.99,
+   "frames": 480,
+   "with_a_body": 439,
+   "with_two_bodies": 104,
+   "with_both_feet": 358,
+   "read": true,
+   "seconds_with_both_feet": 29.9,
+   "body_height_in_the_picture": 0.296,
+   "steps": 69,
+   "steps_a_minute": 138.7,
+   "left": 33,
+   "right": 36,
+   "feet_take_turns": 0.79,
+   "rise_and_fall": 0.93,
+   "travel_across_the_picture": 2.8,
+   "a_hand_above_its_shoulder": 0.38,
+   "knee_most_bent": 11,
+   "knee_usual": 151,
+   "first_steps": [
+    {
+     "t": 1.59,
+     "foot": "right",
+     "dx": -0.23,
+     "dy": 0.12,
+     "lasts": 0.16
+    },
+    {
+     "t": 1.96,
+     "foot": "left",
+     "dx": 0.11,
+     "dy": -0.06,
+     "lasts": 0.09
+    },
+    {
+     "t": 2.21,
+     "foot": "right",
+     "dx": -0.08,
+     "dy": 0.01,
+     "lasts": 0.59
+    },
+    {
+     "t": 2.38,
+     "foot": "left",
+     "dx": 0.02,
+     "dy": 0.11,
+     "lasts": 0.25
+    },
+    {
+     "t": 2.96,
+     "foot": "left",
+     "dx": -0.12,
+     "dy": 0.12,
+     "lasts": 0.25
+    },
+    {
+     "t": 2.96,
+     "foot": "right",
+     "dx": -0.0,
+     "dy": 0.07,
+     "lasts": 0.25
+    },
+    {
+     "t": 3.38,
+     "foot": "left",
+     "dx": -0.29,
+     "dy": -0.05,
+     "lasts": 0.09
+    },
+    {
+     "t": 3.38,
+     "foot": "right",
+     "dx": -0.15,
+     "dy": 0.04,
+     "lasts": 0.09
+    },
+    {
+     "t": 4.76,
+     "foot": "left",
+     "dx": 0.8,
+     "dy": -0.06,
+     "lasts": 0.5
+    },
+    {
+     "t": 4.96,
+     "foot": "right",
+     "dx": -0.96,
+     "dy": 0.09,
+     "lasts": 0.25
+    },
+    {
+     "t": 5.46,
+     "foot": "left",
+     "dx": -0.04,
+     "dy": -0.03,
+     "lasts": 0.75
+    },
+    {
+     "t": 5.51,
+     "foot": "right",
+     "dx": 0.28,
+     "dy": 0.13,
+     "lasts": 0.66
+    },
+    {
+     "t": 7.1,
+     "foot": "left",
+     "dx": 0.57,
+     "dy": -0.03,
+     "lasts": 1.0
+    },
+    {
+     "t": 7.1,
+     "foot": "right",
+     "dx": 0.79,
+     "dy": -0.03,
+     "lasts": 1.0
+    },
+    {
+     "t": 8.3,
+     "foot": "right",
+     "dx": -0.28,
+     "dy": -0.07,
+     "lasts": 0.25
+    },
+    {
+     "t": 9.05,
+     "foot": "left",
+     "dx": -0.57,
+     "dy": -0.06,
+     "lasts": 1.75
+    },
+    {
+     "t": 9.34,
+     "foot": "right",
+     "dx": -0.37,
+     "dy": -0.04,
+     "lasts": 1.17
+    },
+    {
+     "t": 11.64,
+     "foot": "right",
+     "dx": 0.18,
+     "dy": -0.01,
+     "lasts": 1.08
+    },
+    {
+     "t": 12.64,
+     "foot": "left",
+     "dx": -0.62,
+     "dy": -0.03,
+     "lasts": 3.09
+    },
+    {
+     "t": 13.39,
+     "foot": "right",
+     "dx": -0.32,
+     "dy": -0.01,
+     "lasts": 2.09
+    },
+    {
+     "t": 14.36,
+     "foot": "left",
+     "dx": -0.07,
+     "dy": -0.03,
+     "lasts": 0.17
+    },
+    {
+     "t": 14.89,
+     "foot": "left",
+     "dx": 0.65,
+     "dy": 0.02,
+     "lasts": 0.41
+    },
+    {
+     "t": 15.31,
+     "foot": "right",
+     "dx": 0.49,
+     "dy": -0.03,
+     "lasts": 0.75
+    },
+    {
+     "t": 15.73,
+     "foot": "left",
+     "dx": 0.52,
+     "dy": -0.03,
+     "lasts": 0.58
+    }
+   ]
   },
   {
    "slug": "adowa",
@@ -157,8 +1329,203 @@
     "count": 3,
     "held_by": 2
    },
-   "bytes": 51956838,
-   "error": "OSError: libEGL.so.1: cannot open shared object file: No such file or directory"
+   "bytes": 12015111,
+   "read_from": "480p",
+   "frames_a_second_of_the_film": 25.0,
+   "seconds_of_the_film": 69.3,
+   "read_from_second": 5.0,
+   "picture": [
+    720,
+    404
+   ],
+   "samples_a_second": 12.5,
+   "frames": 500,
+   "with_a_body": 412,
+   "with_two_bodies": 169,
+   "with_both_feet": 313,
+   "read": true,
+   "seconds_with_both_feet": 25.0,
+   "body_height_in_the_picture": 0.444,
+   "steps": 78,
+   "steps_a_minute": 186.9,
+   "left": 40,
+   "right": 38,
+   "feet_take_turns": 0.82,
+   "rise_and_fall": 0.66,
+   "travel_across_the_picture": 3.7,
+   "a_hand_above_its_shoulder": 0.14,
+   "knee_most_bent": 94,
+   "knee_usual": 172,
+   "first_steps": [
+    {
+     "t": 0.24,
+     "foot": "left",
+     "dx": 0.03,
+     "dy": 0.24,
+     "lasts": 0.24
+    },
+    {
+     "t": 0.24,
+     "foot": "right",
+     "dx": 0.09,
+     "dy": 0.42,
+     "lasts": 0.24
+    },
+    {
+     "t": 1.84,
+     "foot": "right",
+     "dx": 0.16,
+     "dy": 0.05,
+     "lasts": 0.08
+    },
+    {
+     "t": 2.6,
+     "foot": "left",
+     "dx": 0.91,
+     "dy": 0.9,
+     "lasts": 0.16
+    },
+    {
+     "t": 2.6,
+     "foot": "right",
+     "dx": 0.63,
+     "dy": 0.11,
+     "lasts": 0.16
+    },
+    {
+     "t": 3.96,
+     "foot": "left",
+     "dx": -1.57,
+     "dy": 0.03,
+     "lasts": 0.32
+    },
+    {
+     "t": 4.52,
+     "foot": "right",
+     "dx": -1.31,
+     "dy": -0.03,
+     "lasts": 1.12
+    },
+    {
+     "t": 5.0,
+     "foot": "left",
+     "dx": -0.09,
+     "dy": -0.02,
+     "lasts": 0.16
+    },
+    {
+     "t": 5.4,
+     "foot": "right",
+     "dx": -0.2,
+     "dy": -0.27,
+     "lasts": 0.48
+    },
+    {
+     "t": 6.44,
+     "foot": "left",
+     "dx": -1.43,
+     "dy": -0.7,
+     "lasts": 0.16
+    },
+    {
+     "t": 6.44,
+     "foot": "right",
+     "dx": -1.42,
+     "dy": -0.56,
+     "lasts": 0.16
+    },
+    {
+     "t": 8.44,
+     "foot": "left",
+     "dx": 1.44,
+     "dy": 0.22,
+     "lasts": 0.8
+    },
+    {
+     "t": 8.68,
+     "foot": "right",
+     "dx": 1.48,
+     "dy": 0.17,
+     "lasts": 1.28
+    },
+    {
+     "t": 9.56,
+     "foot": "left",
+     "dx": -0.1,
+     "dy": 0.23,
+     "lasts": 0.32
+    },
+    {
+     "t": 9.6,
+     "foot": "right",
+     "dx": -0.1,
+     "dy": 0.24,
+     "lasts": 0.4
+    },
+    {
+     "t": 10.24,
+     "foot": "left",
+     "dx": -0.45,
+     "dy": 0.14,
+     "lasts": 0.08
+    },
+    {
+     "t": 10.24,
+     "foot": "right",
+     "dx": -0.73,
+     "dy": 0.25,
+     "lasts": 0.08
+    },
+    {
+     "t": 12.64,
+     "foot": "left",
+     "dx": -0.05,
+     "dy": 0.02,
+     "lasts": 0.24
+    },
+    {
+     "t": 13.2,
+     "foot": "right",
+     "dx": 0.0,
+     "dy": -0.05,
+     "lasts": 0.4
+    },
+    {
+     "t": 13.4,
+     "foot": "left",
+     "dx": -0.03,
+     "dy": -0.07,
+     "lasts": 0.16
+    },
+    {
+     "t": 14.0,
+     "foot": "left",
+     "dx": 0.08,
+     "dy": -0.06,
+     "lasts": 0.4
+    },
+    {
+     "t": 15.44,
+     "foot": "left",
+     "dx": -0.03,
+     "dy": -0.04,
+     "lasts": 0.24
+    },
+    {
+     "t": 15.64,
+     "foot": "right",
+     "dx": -0.12,
+     "dy": 0.01,
+     "lasts": 0.32
+    },
+    {
+     "t": 15.72,
+     "foot": "left",
+     "dx": -0.1,
+     "dy": -0.0,
+     "lasts": 0.16
+    }
+   ]
   },
   {
    "slug": "alegras",
@@ -173,8 +1540,203 @@
     "count": 12,
     "held_by": 2
    },
-   "bytes": 16675316,
-   "error": "OSError: libEGL.so.1: cannot open shared object file: No such file or directory"
+   "bytes": 36537577,
+   "read_from": "288p",
+   "frames_a_second_of_the_film": 25.0,
+   "seconds_of_the_film": 206.7,
+   "read_from_second": 5.0,
+   "picture": [
+    384,
+    288
+   ],
+   "samples_a_second": 12.5,
+   "frames": 500,
+   "with_a_body": 314,
+   "with_two_bodies": 0,
+   "with_both_feet": 106,
+   "read": true,
+   "seconds_with_both_feet": 8.5,
+   "body_height_in_the_picture": 0.558,
+   "steps": 28,
+   "steps_a_minute": 198.1,
+   "left": 12,
+   "right": 16,
+   "feet_take_turns": 0.74,
+   "rise_and_fall": 0.09,
+   "travel_across_the_picture": 0.57,
+   "a_hand_above_its_shoulder": 0.68,
+   "knee_most_bent": 126,
+   "knee_usual": 169,
+   "first_steps": [
+    {
+     "t": 20.52,
+     "foot": "right",
+     "dx": -0.29,
+     "dy": 0.02,
+     "lasts": 0.32
+    },
+    {
+     "t": 20.56,
+     "foot": "left",
+     "dx": 0.3,
+     "dy": 0.01,
+     "lasts": 0.4
+    },
+    {
+     "t": 21.72,
+     "foot": "left",
+     "dx": -0.01,
+     "dy": -0.02,
+     "lasts": 0.32
+    },
+    {
+     "t": 22.04,
+     "foot": "right",
+     "dx": 0.07,
+     "dy": -0.03,
+     "lasts": 0.16
+    },
+    {
+     "t": 22.16,
+     "foot": "left",
+     "dx": 0.11,
+     "dy": -0.05,
+     "lasts": 0.4
+    },
+    {
+     "t": 22.72,
+     "foot": "right",
+     "dx": -0.36,
+     "dy": -0.03,
+     "lasts": 0.56
+    },
+    {
+     "t": 22.8,
+     "foot": "left",
+     "dx": 0.24,
+     "dy": 0.04,
+     "lasts": 0.72
+    },
+    {
+     "t": 23.96,
+     "foot": "right",
+     "dx": -0.02,
+     "dy": -0.01,
+     "lasts": 0.16
+    },
+    {
+     "t": 24.12,
+     "foot": "left",
+     "dx": 0.09,
+     "dy": -0.05,
+     "lasts": 0.48
+    },
+    {
+     "t": 26.24,
+     "foot": "right",
+     "dx": 0.07,
+     "dy": 0.04,
+     "lasts": 0.4
+    },
+    {
+     "t": 26.8,
+     "foot": "right",
+     "dx": 0.05,
+     "dy": -0.02,
+     "lasts": 0.24
+    },
+    {
+     "t": 29.16,
+     "foot": "left",
+     "dx": -0.08,
+     "dy": 0.1,
+     "lasts": 0.32
+    },
+    {
+     "t": 29.28,
+     "foot": "right",
+     "dx": -0.02,
+     "dy": 0.1,
+     "lasts": 0.56
+    },
+    {
+     "t": 30.72,
+     "foot": "right",
+     "dx": -0.12,
+     "dy": -0.01,
+     "lasts": 0.88
+    },
+    {
+     "t": 31.04,
+     "foot": "left",
+     "dx": -0.12,
+     "dy": -0.03,
+     "lasts": 0.24
+    },
+    {
+     "t": 31.92,
+     "foot": "left",
+     "dx": -0.03,
+     "dy": 0.02,
+     "lasts": 0.24
+    },
+    {
+     "t": 32.2,
+     "foot": "right",
+     "dx": -0.04,
+     "dy": 0.01,
+     "lasts": 0.48
+    },
+    {
+     "t": 32.44,
+     "foot": "left",
+     "dx": 0.0,
+     "dy": -0.02,
+     "lasts": 0.48
+    },
+    {
+     "t": 32.6,
+     "foot": "right",
+     "dx": -0.07,
+     "dy": -0.02,
+     "lasts": 0.16
+    },
+    {
+     "t": 32.84,
+     "foot": "right",
+     "dx": 0.08,
+     "dy": -0.0,
+     "lasts": 0.16
+    },
+    {
+     "t": 33.92,
+     "foot": "left",
+     "dx": 0.01,
+     "dy": -0.02,
+     "lasts": 0.4
+    },
+    {
+     "t": 33.96,
+     "foot": "right",
+     "dx": -0.18,
+     "dy": -0.04,
+     "lasts": 0.48
+    },
+    {
+     "t": 34.32,
+     "foot": "right",
+     "dx": 0.08,
+     "dy": 0.06,
+     "lasts": 0.08
+    },
+    {
+     "t": 34.68,
+     "foot": "right",
+     "dx": 0.44,
+     "dy": -0.02,
+     "lasts": 0.32
+    }
+   ]
   },
   {
    "slug": "armenian-dance",
@@ -189,18 +1751,236 @@
     "count": 8,
     "held_by": 2
    },
-   "error": "ValueError: the film is larger than 90 MB"
+   "bytes": 67418162,
+   "read_from": "360p",
+   "frames_a_second_of_the_film": 25.0,
+   "seconds_of_the_film": 557.3,
+   "read_from_second": 5.0,
+   "picture": [
+    640,
+    360
+   ],
+   "samples_a_second": 12.5,
+   "frames": 500,
+   "with_a_body": 325,
+   "with_two_bodies": 88,
+   "with_both_feet": 258,
+   "read": true,
+   "seconds_with_both_feet": 20.6,
+   "body_height_in_the_picture": 0.245,
+   "steps": 49,
+   "steps_a_minute": 142.4,
+   "left": 21,
+   "right": 28,
+   "feet_take_turns": 0.71,
+   "rise_and_fall": 0.93,
+   "travel_across_the_picture": 4.98,
+   "a_hand_above_its_shoulder": 0.3,
+   "knee_most_bent": 88,
+   "knee_usual": 170,
+   "first_steps": [
+    {
+     "t": 6.56,
+     "foot": "right",
+     "dx": -0.04,
+     "dy": 0.08,
+     "lasts": 0.24
+    },
+    {
+     "t": 6.64,
+     "foot": "left",
+     "dx": -0.07,
+     "dy": 0.13,
+     "lasts": 0.24
+    },
+    {
+     "t": 6.92,
+     "foot": "right",
+     "dx": -0.03,
+     "dy": 0.03,
+     "lasts": 0.16
+    },
+    {
+     "t": 7.0,
+     "foot": "left",
+     "dx": -0.0,
+     "dy": 0.09,
+     "lasts": 0.32
+    },
+    {
+     "t": 7.6,
+     "foot": "left",
+     "dx": -0.06,
+     "dy": 0.05,
+     "lasts": 0.24
+    },
+    {
+     "t": 7.72,
+     "foot": "right",
+     "dx": -0.24,
+     "dy": 0.35,
+     "lasts": 1.12
+    },
+    {
+     "t": 8.08,
+     "foot": "left",
+     "dx": -0.04,
+     "dy": 0.12,
+     "lasts": 0.4
+    },
+    {
+     "t": 8.68,
+     "foot": "left",
+     "dx": -0.07,
+     "dy": 0.15,
+     "lasts": 0.48
+    },
+    {
+     "t": 8.84,
+     "foot": "right",
+     "dx": 0.17,
+     "dy": 0.01,
+     "lasts": 0.16
+    },
+    {
+     "t": 9.2,
+     "foot": "right",
+     "dx": -0.08,
+     "dy": 0.14,
+     "lasts": 0.4
+    },
+    {
+     "t": 9.84,
+     "foot": "left",
+     "dx": -0.09,
+     "dy": 0.0,
+     "lasts": 0.24
+    },
+    {
+     "t": 9.84,
+     "foot": "right",
+     "dx": -0.1,
+     "dy": -0.12,
+     "lasts": 0.24
+    },
+    {
+     "t": 20.4,
+     "foot": "right",
+     "dx": 1.47,
+     "dy": 0.21,
+     "lasts": 0.24
+    },
+    {
+     "t": 20.52,
+     "foot": "left",
+     "dx": 1.07,
+     "dy": 0.29,
+     "lasts": 0.32
+    },
+    {
+     "t": 20.88,
+     "foot": "left",
+     "dx": -0.04,
+     "dy": 0.04,
+     "lasts": 0.24
+    },
+    {
+     "t": 20.88,
+     "foot": "right",
+     "dx": -0.52,
+     "dy": 0.13,
+     "lasts": 0.4
+    },
+    {
+     "t": 21.56,
+     "foot": "left",
+     "dx": -0.5,
+     "dy": 0.06,
+     "lasts": 0.8
+    },
+    {
+     "t": 21.72,
+     "foot": "right",
+     "dx": -0.52,
+     "dy": 0.01,
+     "lasts": 0.96
+    },
+    {
+     "t": 22.52,
+     "foot": "left",
+     "dx": -0.43,
+     "dy": -0.06,
+     "lasts": 0.48
+    },
+    {
+     "t": 22.68,
+     "foot": "right",
+     "dx": -0.05,
+     "dy": 0.0,
+     "lasts": 0.16
+    },
+    {
+     "t": 23.08,
+     "foot": "right",
+     "dx": -0.27,
+     "dy": 0.03,
+     "lasts": 0.32
+    },
+    {
+     "t": 23.12,
+     "foot": "left",
+     "dx": -0.2,
+     "dy": 0.04,
+     "lasts": 0.4
+    },
+    {
+     "t": 23.4,
+     "foot": "right",
+     "dx": -0.17,
+     "dy": 0.01,
+     "lasts": 0.16
+    },
+    {
+     "t": 23.68,
+     "foot": "right",
+     "dx": -0.09,
+     "dy": 0.03,
+     "lasts": 0.24
+    }
+   ]
   }
  ],
  "summary": {
   "films": 12,
-  "read": 0,
-  "failed": 12,
-  "a_body_in_nine_frames_of_ten": 0,
-  "both_feet_in_six_frames_of_ten": 0,
-  "more_than_one_body_seen": 0,
-  "steps_a_minute": [],
-  "feet_take_turns": [],
+  "read": 10,
+  "failed": 1,
+  "a_body_in_nine_frames_of_ten": 5,
+  "both_feet_in_six_frames_of_ten": 5,
+  "more_than_one_body_seen": 10,
+  "steps_a_minute": [
+   82.7,
+   117.4,
+   118.4,
+   138.7,
+   142.3,
+   142.4,
+   143.1,
+   183.5,
+   186.9,
+   198.1
+  ],
+  "feet_take_turns": [
+   0.71,
+   0.73,
+   0.73,
+   0.74,
+   0.75,
+   0.77,
+   0.79,
+   0.79,
+   0.8,
+   0.82
+  ],
   "one_film_kept_as_numbers": false
  },
  "reader": "pose_landmarker_full.task"
