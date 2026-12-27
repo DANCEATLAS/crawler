@@ -665,7 +665,7 @@ def mb_search_release_group(artist, title):
     u = MB_API + "/release-group/?" + urllib.parse.urlencode({"query": q, "fmt": "json", "limit": "5"})
     def fetch():
         time.sleep(1.05)
-        j = get_json(u, headers={"User-Agent": "DancingAtlasPipeline/3.0 (edan@dancingatlas; contact via github.com/DANCEATLAS)"})
+        j = get_json(u)        # the project's own header (common.UA); until 27 December 2026 this request carried a personal-looking contact of its own
         best = None
         for rg in j.get("release-groups") or []:
             score = rg.get("score") or 0

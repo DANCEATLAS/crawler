@@ -1,0 +1,304 @@
+"""Is the movement read as numbers from a film we may hold? A trial, run by hand (27 December 2026).
+
+The owner, that day: every source about a dance joined into one source of how the dance is done, in very high confidence,
+as a file the BDF can enter; "the bottleneck", "the highest priority", "the basis of our intelligence" (LEDGER.md, "The
+advantage and the wall"; open item 59).
+
+What was known. A film reader of the free kind does not see which foot moves: watched at eight frames a second on the
+step's own window, two readers named the same foot on 56 of 106 counts, and half of what differed was left taken for
+right (pipeline/deepwatch.py, 22 December). A reader of JOINTS does not turn a picture round in its head: it marks the
+body's own left ankle and right ankle in every frame, and which foot moved is then arithmetic. Such a reader is free and
+runs on an ordinary processor. It needs the film itself, so it may read only films we may hold: the films under an open
+licence at the door (526 from the open media archive on that day). A film of a video service is never fetched.
+
+The trial asks one thing before a stage is built. On a handful of such films, of dances that are taught: is a body found,
+are both feet seen, and do steps counted by rule from the ankles give figures a person can set beside what the teachers
+of that dance count aloud? Its answer may be no: dance archives defeat such readers by blur and by feet against a floor
+of the same tone, and a reader of one body is lost among many dancers.
+
+It is not a stage of the night: `python -m pipeline.run joints` runs it once and writes pipeline_state/joints_trial.json.
+Nothing it writes enters a profile. What it measures is a candidate nobody has checked against the screen. The film's
+licence and the name of who made it stay beside every number taken from it.
+"""
+import glob
+import math
+import os
+import re
+import subprocess
+import sys
+import tempfile
+import urllib.request
+
+from . import common
+from .common import Report, jload, jsave, today
+
+FILE = os.path.join("pipeline_state", "joints_trial.json")
+FILMS = 12                 # films of the trial, one for a dance
+SECONDS = 40               # of each film
+RATE = 10                  # frames a second handed to the reader
+MOST_BYTES = 90_000_000    # a film larger than this is left
+MODELS = ("https://storage.googleapis.com/mediapipe-models/pose_landmarker/pose_landmarker_full/float16/latest/pose_landmarker_full.task",
+          "https://storage.googleapis.com/mediapipe-models/pose_landmarker/pose_landmarker_full/float16/1/pose_landmarker_full.task",
+          "https://storage.googleapis.com/mediapipe-models/pose_landmarker/pose_landmarker_lite/float16/latest/pose_landmarker_lite.task")
+FILM_ENDINGS = (".webm", ".ogv", ".ogg", ".mp4", ".mov", ".mpg", ".mpeg", ".m4v")
+OPEN_LICENCE = ("cc by", "cc-by", "cc0", "cc 0", "public domain", "pd-", "creativecommons.org/licenses/by", "creativecommons.org/publicdomain")
+NOT_TAUGHT = ("teaching_withheld", "story_ready_teaching_withheld", "not_published", "listed")
+# the reader's own numbering of the body's points (the same in every version of it)
+POINTS = {"l_shoulder": 11, "r_shoulder": 12, "l_wrist": 15, "r_wrist": 16, "l_hip": 23, "r_hip": 24, "l_knee": 25, "r_knee": 26,
+          "l_ankle": 27, "r_ankle": 28, "l_heel": 29, "r_heel": 30, "l_toe": 31, "r_toe": 32}
+SEEN = 0.5                 # a point is seen when the reader gives it this much
+MOVES, RESTS = 0.6, 0.3    # a foot moves above this many body heights a second, and rests below
+TRACK_KEPT = 150           # samples of one film's joints kept whole, as the movement in numbers
+
+
+# ------------------------------------------------------------------ which films
+def open_licence(row):
+    """A licence that lets anyone reuse the film, also changed: not one that forbids trade (NC) or change (ND), and not an unknown one."""
+    text = (str(row.get("license") or "") + " " + str(row.get("license_url") or "")).lower()
+    return any(k in text for k in OPEN_LICENCE) and not re.search(r"(?:^|[^a-z])(?:nc|nd)(?:[^a-z]|$)", text)
+
+
+def chosen(root=".", films=FILMS):
+    """Films of the trial: from the open media archive, under an open licence, of dances that are taught, one for a dance;
+    first the dances whose count two teachers hold, so there is a figure to set beside. The same list every time."""
+    index = jload(os.path.join(root, "public", "catalog", "index.json"), {}) or {}
+    rows = index.get("dances") or []
+    state = {r.get("slug"): r.get("state") for r in rows if isinstance(r, dict)} if isinstance(rows, list) else {s: (r or {}).get("state") for s, r in rows.items()}
+    counted = (jload(os.path.join(root, "public", "catalog", "crossref.json"), {}) or {}).get("dances") or {}
+    out = []
+    for path in sorted(glob.glob(os.path.join(root, "public", "catalog", "d", "*.json"))):
+        doc = jload(path, {}) or {}
+        slug = doc.get("slug") or os.path.basename(path)[:-5]
+        if state.get(slug) in NOT_TAUGHT or state.get(slug) is None:
+            continue
+        for row in ((doc.get("profile") or {}).get("footage") or []):
+            url = str(row.get("url") or "")
+            if row.get("source") == "commons" and open_licence(row) and url.split("?")[0].lower().endswith(FILM_ENDINGS) and "upload.wikimedia.org" in url:
+                c = (counted.get(slug) or {}).get("counted") or {}
+                out.append({"slug": slug, "dance": doc.get("name") or slug, "film": row.get("title"), "url": url, "page": row.get("source_page"),
+                            "licence": row.get("license"), "by": row.get("attribution"),
+                            "beside": {"teachers_count": c.get("says"), "count": c.get("count"), "held_by": c.get("held_by") or 0}})
+                break
+    out.sort(key=lambda f: (-(f["beside"]["held_by"] or 0), f["slug"]))
+    return out[:films]
+
+
+# ------------------------------------------------------------------ the arithmetic (no library, no network)
+def _mid(a, b):
+    return ((a[0] + b[0]) / 2.0, (a[1] + b[1]) / 2.0)
+
+
+def _far(a, b):
+    return math.hypot(a[0] - b[0], a[1] - b[1])
+
+
+def _angle(a, b, c):
+    """The angle at b, in degrees."""
+    v, w = (a[0] - b[0], a[1] - b[1]), (c[0] - b[0], c[1] - b[1])
+    n = math.hypot(*v) * math.hypot(*w)
+    return None if not n else math.degrees(math.acos(max(-1.0, min(1.0, (v[0] * w[0] + v[1] * w[1]) / n))))
+
+
+def _median(xs):
+    xs = sorted(xs)
+    return None if not xs else xs[len(xs) // 2] if len(xs) % 2 else (xs[len(xs) // 2 - 1] + xs[len(xs) // 2]) / 2.0
+
+
+def _seen(sample, *names):
+    return all((sample.get(n) or (0, 0, 0))[2] >= SEEN for n in names)
+
+
+def measure(samples, rate=RATE):
+    """What a film's joints say, by rule. samples: [{"t": seconds, "bodies": n, "<point>": (x, y, seen)}] with x and y in
+    the picture, both divided by the picture's height (x grows to the picture's right, y grows downward); a frame with no
+    body has only "t". Lengths come out in the dancer's own height (shoulders to ankles), so a dancer near the camera and
+    a dancer far from it give the same figures. A step is one foot's journey between two rests. "left" and "right" are the
+    dancer's own, as the reader marks the body."""
+    out = {"frames": len(samples), "with_a_body": sum(1 for s in samples if "l_hip" in s), "with_two_bodies": sum(1 for s in samples if (s.get("bodies") or 0) > 1)}
+    feet = [s for s in samples if _seen(s, "l_ankle", "r_ankle", "l_shoulder", "r_shoulder")]
+    out["with_both_feet"] = len(feet)
+    height = _median([_far(_mid(s["l_shoulder"], s["r_shoulder"]), _mid(s["l_ankle"], s["r_ankle"])) for s in feet])
+    if len(feet) < 2 * rate or not height or height < 0.05:
+        return dict(out, read=False, why="both feet were seen in too few frames" if len(feet) < 2 * rate else "the body is too small in the picture")
+    steps = []
+    for side in ("l", "r"):
+        run, last = [], None
+        for s in feet + [None]:
+            here = None if s is None else (s["t"], s[side + "_ankle"][0], s[side + "_ankle"][1])
+            speed = None
+            if here and last and 0 < here[0] - last[0] <= 2.5 / rate:
+                speed = _far(here[1:], last[1:]) / height / (here[0] - last[0])
+            if speed is not None and (speed >= MOVES or (run and speed >= RESTS)):
+                run.append((last, here, speed))
+            else:
+                if len(run) >= 2 or (run and max(r[2] for r in run) >= 2 * MOVES):
+                    a, b = run[0][0], run[-1][1]
+                    steps.append({"t": round((a[0] + b[0]) / 2.0, 2), "foot": "left" if side == "l" else "right",
+                                  "dx": round((b[1] - a[1]) / height, 2), "dy": round((b[2] - a[2]) / height, 2), "lasts": round(b[0] - a[0], 2)})
+                run = []
+            last = here
+    steps.sort(key=lambda x: x["t"])
+    seconds = len(feet) / float(rate)
+    hips = [_mid(s["l_hip"], s["r_hip"]) for s in feet if _seen(s, "l_hip", "r_hip")]
+    ys = sorted(h[1] for h in hips)
+    knees = [a for a in (_angle(s[k + "_hip"][:2], s[k + "_knee"][:2], s[k + "_ankle"][:2]) for s in feet for k in ("l", "r") if _seen(s, k + "_hip", k + "_knee")) if a is not None]
+    arms = [s for s in feet if _seen(s, "l_wrist", "r_wrist")]
+    out.update(read=True, seconds_with_both_feet=round(seconds, 1), body_height_in_the_picture=round(height, 3), steps=len(steps),
+               steps_a_minute=round(len(steps) / seconds * 60.0, 1), left=sum(1 for x in steps if x["foot"] == "left"), right=sum(1 for x in steps if x["foot"] == "right"),
+               feet_take_turns=round(sum(1 for a, b in zip(steps, steps[1:]) if a["foot"] != b["foot"]) / float(len(steps) - 1), 2) if len(steps) > 1 else None,
+               rise_and_fall=round((ys[int(len(ys) * 0.95) - 1] - ys[int(len(ys) * 0.05)]) / height, 2) if len(ys) >= 20 else None,
+               travel_across_the_picture=round((max(h[0] for h in hips) - min(h[0] for h in hips)) / height, 2) if hips else None,
+               a_hand_above_its_shoulder=round(sum(1 for s in arms if s["l_wrist"][1] < s["l_shoulder"][1] or s["r_wrist"][1] < s["r_shoulder"][1]) / float(len(arms)), 2) if arms else None,
+               knee_most_bent=round(min(knees)) if knees else None, knee_usual=round(_median(knees)) if knees else None, first_steps=steps[:24])
+    return out
+
+
+def track(samples, keep=TRACK_KEPT):
+    """The joints of one film as numbers, thinned to five a second: what a plain figure would be moved by."""
+    out = []
+    for s in [x for x in samples if "l_hip" in x][::2][:keep]:
+        out.append({"t": s["t"], **{k: [round(s[k][0], 3), round(s[k][1], 3)] for k in POINTS if k in s and s[k][2] >= SEEN}})
+    return out
+
+
+# ------------------------------------------------------------------ the film and the reader (network and a library: the night's machine only)
+def ensure():
+    """The reader's library, installed for this run when the machine does not have it. Returns (cv2, mediapipe)."""
+    try:
+        import cv2, mediapipe          # noqa: E401
+    except ImportError:
+        for extra in ([], ["--break-system-packages"]):
+            if subprocess.run([sys.executable, "-m", "pip", "install", "--quiet", *extra, "mediapipe", "opencv-python-headless"], capture_output=True).returncode == 0:
+                break
+        import cv2, mediapipe          # noqa: E401
+    return cv2, mediapipe
+
+
+def fetch(url, into, most=MOST_BYTES):
+    """A file brought to this machine, never more than `most` bytes. Returns its size."""
+    common.refuse_in_selftest(url)
+    req = urllib.request.Request(url, headers={"User-Agent": common.UA})
+    size = 0
+    with urllib.request.urlopen(req, timeout=120) as r, open(into, "wb") as f:
+        while True:
+            chunk = r.read(1 << 20)
+            if not chunk:
+                break
+            size += len(chunk)
+            if size > most:
+                raise ValueError("the film is larger than %d MB" % (most // 1_000_000))
+            f.write(chunk)
+    return size
+
+
+def read(path, model_path, seconds=SECONDS, rate=RATE):
+    """The film's joints, `rate` times a second for `seconds`, from a little after its beginning. Returns (samples, about)."""
+    cv2, mp = ensure()
+    from mediapipe.tasks import python as tasks
+    from mediapipe.tasks.python import vision
+    cap = cv2.VideoCapture(path)
+    if not cap.isOpened():
+        raise ValueError("the film could not be opened")
+    fps = cap.get(cv2.CAP_PROP_FPS) or 25.0
+    fps = fps if 5 <= fps <= 120 else 25.0
+    total = cap.get(cv2.CAP_PROP_FRAME_COUNT) or 0
+    long = total / fps if total else 0
+    start = min(5.0, long / 10.0) if long else 0.0
+    every = max(1, int(round(fps / rate)))
+    reader = vision.PoseLandmarker.create_from_options(vision.PoseLandmarkerOptions(
+        base_options=tasks.BaseOptions(model_asset_path=model_path), running_mode=vision.RunningMode.VIDEO, num_poses=2))
+    samples, n, about = [], 0, {"frames_a_second_of_the_film": round(fps, 2), "seconds_of_the_film": round(long, 1), "read_from_second": round(start, 1)}
+    try:
+        while True:
+            ok, frame = cap.read()
+            if not ok:
+                break
+            t = n / fps
+            n += 1
+            if t < start or (n - 1) % every:
+                continue
+            if t > start + seconds:
+                break
+            h, w = frame.shape[:2]
+            if max(h, w) > 720:
+                k = 720.0 / max(h, w)
+                frame = cv2.resize(frame, (int(w * k), int(h * k)))
+                h, w = frame.shape[:2]
+            found = reader.detect_for_video(mp.Image(image_format=mp.ImageFormat.SRGB, data=cv2.cvtColor(frame, cv2.COLOR_BGR2RGB)), int(t * 1000))
+            bodies = getattr(found, "pose_landmarks", None) or []
+            s = {"t": round(t - start, 2), "bodies": len(bodies)}
+            if bodies:
+                marks = bodies[0]
+                for name, i in POINTS.items():
+                    m = marks[i]
+                    seen = getattr(m, "visibility", None)
+                    if seen is None:                # a version of the reader that does not say how well a point is seen
+                        seen = getattr(m, "presence", None)
+                    if seen is None:
+                        seen = 1.0 if 0.0 <= m.x <= 1.0 and 0.0 <= m.y <= 1.0 else 0.0
+                    s[name] = (m.x * w / float(h), m.y, float(seen))
+            samples.append(s)
+    finally:
+        cap.release()
+        reader.close()
+    about["picture"] = [w, h] if samples else None
+    return samples, about
+
+
+def run(root=".", films=FILMS):
+    rep = Report("joints")
+    todo = chosen(root, films)
+    rep.inc("films_chosen", len(todo))
+    doc = {"what_this_is": "A trial by hand (27 December 2026): the joints of a few films under an open licence, read by an open reader on this machine, and what "
+                           "they say by rule: is a body found, are both feet seen, how many steps a minute, which foot, how far. Set beside what the teachers of "
+                           "the same dance count aloud. Nothing here has entered a profile and nobody has checked a figure against the screen.",
+           "on": today(), "frames_a_second": RATE, "seconds_of_each_film": SECONDS, "films": [], "summary": {}}
+    with tempfile.TemporaryDirectory() as tmp:
+        model, why = None, None
+        if todo:
+            try:
+                ensure()
+                for i, url in enumerate(MODELS):
+                    try:
+                        model = os.path.join(tmp, "reader.task")
+                        if fetch(url, model, 60_000_000) > 1_000_000:
+                            doc["reader"] = url.rsplit("/", 1)[-1]
+                            break
+                        model = None
+                    except Exception as e:          # noqa: BLE001 (the next address is tried, the last reason is kept)
+                        model, why = None, "%s: %s" % (type(e).__name__, str(e)[:160])
+            except Exception as e:                  # noqa: BLE001
+                why = "%s: %s" % (type(e).__name__, str(e)[:200])
+        if todo and not model:
+            rep.error("the reader of joints could not be made ready: %s" % why)
+        for n, film in enumerate(todo if model else []):
+            row = dict(film)
+            try:
+                path = os.path.join(tmp, "film%d%s" % (n, os.path.splitext(film["url"].split("?")[0])[1] or ".webm"))
+                row["bytes"] = fetch(film["url"], path)
+                samples, about = read(path, model)
+                row.update(about)
+                row.update(measure(samples))
+                if row.get("read") and "the_movement_in_numbers" not in doc and row.get("with_both_feet", 0) >= 0.6 * max(1, row.get("frames", 1)) and not row.get("with_two_bodies"):
+                    doc["the_movement_in_numbers"] = {"dance": film["dance"], "film": film["film"], "page": film["page"], "licence": film["licence"], "by": film["by"],
+                                                      "what_this_is": "the joints of this film five times a second, each as [x, y] in the picture divided by its height: what a plain figure would be moved by",
+                                                      "joints": track(samples)}
+                os.remove(path)
+                rep.inc("films_read")
+                rep.inc("films_where_the_steps_were_counted" if row.get("read") else "films_where_the_feet_were_not_seen")
+            except Exception as e:                  # noqa: BLE001 (one film that fails is written down and the next is read)
+                row["error"] = "%s: %s" % (type(e).__name__, str(e)[:200])
+                rep.inc("films_that_failed")
+            doc["films"].append(row)
+    good = [f for f in doc["films"] if f.get("read")]
+    doc["summary"] = {"films": len(doc["films"]), "read": len(good), "failed": sum(1 for f in doc["films"] if f.get("error")),
+                      "a_body_in_nine_frames_of_ten": sum(1 for f in doc["films"] if f.get("frames") and f.get("with_a_body", 0) >= 0.9 * f["frames"]),
+                      "both_feet_in_six_frames_of_ten": sum(1 for f in doc["films"] if f.get("frames") and f.get("with_both_feet", 0) >= 0.6 * f["frames"]),
+                      "more_than_one_body_seen": sum(1 for f in doc["films"] if f.get("with_two_bodies")),
+                      "steps_a_minute": sorted(f["steps_a_minute"] for f in good),
+                      "feet_take_turns": sorted(f["feet_take_turns"] for f in good if f.get("feet_take_turns") is not None),
+                      "one_film_kept_as_numbers": bool(doc.get("the_movement_in_numbers"))}
+    os.makedirs(os.path.dirname(os.path.join(root, FILE)), exist_ok=True)
+    jsave(os.path.join(root, FILE), doc)
+    rep.note("joints trial: %d films chosen, %d read, steps counted in %d" % (len(todo), len([f for f in doc["films"] if "error" not in f]), len(good)))
+    return rep.finish()
