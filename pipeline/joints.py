@@ -34,7 +34,7 @@ from . import common
 from .common import Report, jload, jsave, today
 
 FILE = os.path.join("pipeline_state", "joints_trial.json")
-FILMS = 12                 # films of the trial, one for a dance
+FILMS = 24                 # films of the trial, one for a dance (twelve at first: ten of them showed more than one body)
 SECONDS = 40               # of each film
 RATE = 10                  # frames a second handed to the reader
 MOST_BYTES = 90_000_000    # a film larger than this is left
@@ -55,6 +55,7 @@ POINTS = {"l_shoulder": 11, "r_shoulder": 12, "l_wrist": 15, "r_wrist": 16, "l_h
 SEEN = 0.5                 # a point is seen when the reader gives it this much
 MOVES, RESTS = 0.6, 0.3    # a foot moves above this many body heights a second, and rests below
 TRACK_KEPT = 150           # samples of one film's joints kept whole, as the movement in numbers
+LEAP = 0.5                 # of the body's own height between two samples: no dancer moves so; the film was cut or another body is read
 
 
 # ------------------------------------------------------------------ which films
@@ -120,7 +121,8 @@ def measure(samples, rate=RATE):
     body has only "t". Lengths come out in the dancer's own height (shoulders to ankles), so a dancer near the camera and
     a dancer far from it give the same figures. A step is one foot's journey between two rests. "left" and "right" are the
     dancer's own, as the reader marks the body."""
-    out = {"frames": len(samples), "with_a_body": sum(1 for s in samples if "l_hip" in s), "with_two_bodies": sum(1 for s in samples if (s.get("bodies") or 0) > 1)}
+    out = {"frames": len(samples), "with_a_body": sum(1 for s in samples if "l_hip" in s), "with_two_bodies": sum(1 for s in samples if (s.get("bodies") or 0) > 1),
+           "cuts_or_another_body": sum(1 for s in samples if s.get("cut"))}
     feet = [s for s in samples if _seen(s, "l_ankle", "r_ankle", "l_shoulder", "r_shoulder")]
     out["with_both_feet"] = len(feet)
     height = _median([_far(_mid(s["l_shoulder"], s["r_shoulder"]), _mid(s["l_ankle"], s["r_ankle"])) for s in feet])
@@ -128,9 +130,17 @@ def measure(samples, rate=RATE):
         return dict(out, read=False, why="both feet were seen in too few frames" if len(feet) < 2 * rate else "the body is too small in the picture")
     steps = []
     for side in ("l", "r"):
+        # One sample that jumps and comes back is the reader's tremor, not a foot: each place is the middle one of three neighbours.
+        raw = [(s["t"], s[side + "_ankle"][0], s[side + "_ankle"][1], bool(s.get("cut"))) for s in feet]
+        calm = []
+        for i, (t, x, y, cut) in enumerate(raw):
+            near = i and i + 1 < len(raw) and not cut and not raw[i + 1][3] and t - raw[i - 1][0] <= 2.5 / rate and raw[i + 1][0] - t <= 2.5 / rate
+            calm.append((t, sorted((raw[i - 1][1], x, raw[i + 1][1]))[1], sorted((raw[i - 1][2], y, raw[i + 1][2]))[1], cut) if near else (t, x, y, cut))
         run, last = [], None
-        for s in feet + [None]:
-            here = None if s is None else (s["t"], s[side + "_ankle"][0], s[side + "_ankle"][1])
+        for s in calm + [None]:
+            here = None if s is None else s[:3]
+            if s is not None and s[3]:
+                last = None                 # the film was cut here, or another body is read: what lies between is not a foot's journey
             speed = None
             if here and last and 0 < here[0] - last[0] <= 2.5 / rate:
                 speed = _far(here[1:], last[1:]) / height / (here[0] - last[0])
@@ -155,7 +165,7 @@ def measure(samples, rate=RATE):
                rise_and_fall=round((ys[int(len(ys) * 0.95) - 1] - ys[int(len(ys) * 0.05)]) / height, 2) if len(ys) >= 20 else None,
                travel_across_the_picture=round((max(h[0] for h in hips) - min(h[0] for h in hips)) / height, 2) if hips else None,
                a_hand_above_its_shoulder=round(sum(1 for s in arms if s["l_wrist"][1] < s["l_shoulder"][1] or s["r_wrist"][1] < s["r_shoulder"][1]) / float(len(arms)), 2) if arms else None,
-               knee_most_bent=round(min(knees)) if knees else None, knee_usual=round(_median(knees)) if knees else None, first_steps=steps[:24])
+               knee_most_bent=round(sorted(knees)[int(len(knees) * 0.05)]) if knees else None, knee_usual=round(_median(knees)) if knees else None, first_steps=steps[:24])
     return out
 
 
@@ -165,6 +175,23 @@ def track(samples, keep=TRACK_KEPT):
     for s in [x for x in samples if "l_hip" in x][::2][:keep]:
         out.append({"t": s["t"], **{k: [round(s[k][0], 3), round(s[k][1], 3)] for k in POINTS if k in s and s[k][2] >= SEEN}})
     return out
+
+
+def follow(bodies, wide, last):
+    """The body to read in this frame. The reader names the bodies of a frame in no lasting order: read as they come, the feet of
+    two dancers become one dancer's (the first run that read films, 27 December: both ankles leapt together in film after film).
+    So: at the start the largest body, afterwards the one nearest to where the body read last was. bodies: for each, the reader's
+    marks (each with x and y, parts of the picture's width and height); wide: the picture's width divided by its height;
+    last: (where, tall) of the body read last, or None. Returns (marks, (where, tall), leapt)."""
+    def place(m):
+        mid = lambda a, b: ((m[POINTS[a]].x + m[POINTS[b]].x) / 2.0 * wide, (m[POINTS[a]].y + m[POINTS[b]].y) / 2.0)
+        return mid("l_hip", "r_hip"), _far(mid("l_shoulder", "r_shoulder"), mid("l_ankle", "r_ankle"))
+    at = [place(m) + (m,) for m in bodies]
+    if last is None:
+        where, tall, marks = max(at, key=lambda b: b[1])
+        return marks, (where, tall), False
+    where, tall, marks = min(at, key=lambda b: _far(b[0], last[0]))
+    return marks, (where, tall), _far(where, last[0]) > LEAP * max(last[1], 0.05)
 
 
 # ------------------------------------------------------------------ the film and the reader (network and a library: the night's machine only)
@@ -258,6 +285,7 @@ def read(path, model_path, seconds=SECONDS, rate=RATE):
     every = max(1, int(round(fps / rate)))
     reader = vision.PoseLandmarker.create_from_options(vision.PoseLandmarkerOptions(
         base_options=tasks.BaseOptions(model_asset_path=model_path), running_mode=vision.RunningMode.VIDEO, num_poses=2))
+    followed, unseen = None, 0
     samples, n, last_ms, about = [], 0, -1, {"frames_a_second_of_the_film": round(fps, 2), "seconds_of_the_film": round(long, 1), "read_from_second": round(start, 1)}
     try:
         while True:
@@ -280,8 +308,15 @@ def read(path, model_path, seconds=SECONDS, rate=RATE):
             found = reader.detect_for_video(mp.Image(image_format=mp.ImageFormat.SRGB, data=cv2.cvtColor(frame, cv2.COLOR_BGR2RGB)), last_ms)
             bodies = getattr(found, "pose_landmarks", None) or []
             s = {"t": round(t - start, 2), "bodies": len(bodies)}
+            if not bodies:
+                unseen += 1
+                if unseen > rate:               # a second with no body: whoever is found next is read from the start
+                    followed = None
             if bodies:
-                marks = bodies[0]
+                marks, followed, leapt = follow(bodies, w / float(h), followed)
+                unseen = 0
+                if leapt:
+                    s["cut"] = True
                 for name, i in POINTS.items():
                     m = marks[i]
                     seen = getattr(m, "visibility", None)
@@ -327,6 +362,7 @@ def run(root=".", films=FILMS):
                 why = "%s: %s" % (type(e).__name__, str(e)[:200])
         if todo and not model:
             rep.error("the reader of joints could not be made ready: %s" % why)
+        best = -9.0
         for n, film in enumerate(todo if model else []):
             row = dict(film)
             try:
@@ -344,10 +380,15 @@ def run(root=".", films=FILMS):
                 row.update(about)
                 rate = about.get("samples_a_second") or RATE
                 row.update(measure(samples, rate))
-                if row.get("read") and "the_movement_in_numbers" not in doc and row.get("with_both_feet", 0) >= 0.6 * max(1, row.get("frames", 1)) and not row.get("with_two_bodies"):
+                share = lambda k: row.get(k, 0) / float(max(1, row.get("frames", 1)))
+                clear = share("with_both_feet") - share("with_two_bodies") - 5 * share("cuts_or_another_body")
+                if row.get("read") and share("with_both_feet") >= 0.6 and clear > best:
+                    # One film's joints are kept whole: the film where the feet are seen most and one dancer is alone most.
+                    best = clear
                     doc["the_movement_in_numbers"] = {"dance": film["dance"], "film": film["film"], "page": film["page"], "licence": film["licence"], "by": film["by"],
                                                       "what_this_is": "the joints of this film %s times a second, each as [x, y] in the picture divided by its height: what a plain figure would be moved by" % round(rate / 2.0, 2),
-                                                      "joints": track(samples)}
+                                                      "read_from": row.get("read_from"), "t_is_seconds_after_second": about.get("read_from_second"),
+                                                      "the_steps_counted": row.get("first_steps"), "joints": track(samples)}
                 os.remove(path)
                 rep.inc("films_read")
                 rep.inc("films_where_the_steps_were_counted" if row.get("read") else "films_where_the_feet_were_not_seen")
@@ -360,6 +401,7 @@ def run(root=".", films=FILMS):
                       "a_body_in_nine_frames_of_ten": sum(1 for f in doc["films"] if f.get("frames") and f.get("with_a_body", 0) >= 0.9 * f["frames"]),
                       "both_feet_in_six_frames_of_ten": sum(1 for f in doc["films"] if f.get("frames") and f.get("with_both_feet", 0) >= 0.6 * f["frames"]),
                       "more_than_one_body_seen": sum(1 for f in doc["films"] if f.get("with_two_bodies")),
+                      "one_body_alone_in_nine_frames_of_ten": sum(1 for f in doc["films"] if f.get("frames") and f.get("with_two_bodies", 0) <= 0.1 * f["frames"]),
                       "steps_a_minute": sorted(f["steps_a_minute"] for f in good),
                       "feet_take_turns": sorted(f["feet_take_turns"] for f in good if f.get("feet_take_turns") is not None),
                       "one_film_kept_as_numbers": bool(doc.get("the_movement_in_numbers"))}
