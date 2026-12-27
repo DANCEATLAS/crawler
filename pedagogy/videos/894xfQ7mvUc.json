@@ -1,0 +1,189 @@
+{
+ "youtube_id": "894xfQ7mvUc",
+ "slug": "red-river-jig",
+ "dance": "Red River Jig",
+ "title": "Cultural Video Series: Indigenous - How to Métis Jig",
+ "channel": "City of Surrey",
+ "viewer_ratio": 0.5,
+ "analysed_at": "2026-12-27T17:11:06Z",
+ "url": "https://www.youtube.com/watch?v=894xfQ7mvUc",
+ "evidence_version": 2,
+ "identity_card": true,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 480,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "extraction": {
+  "teacher_style": "The teachers are a pair of siblings who provide clear, step-by-step instructions for the dance. They maintain an encouraging and lighthearted tone throughout the lesson.",
+  "language": "English",
+  "level": "beginner",
+  "lesson_structure": [
+   {
+    "t": "0:08",
+    "segment": "intro",
+    "note": "The teachers introduce themselves and the dance."
+   },
+   {
+    "t": "0:33",
+    "segment": "context",
+    "note": "The fiddler provides a brief history of the Red River Jig."
+   },
+   {
+    "t": "0:49",
+    "segment": "breakdown",
+    "note": "The teachers break down the basic step and the fancy step."
+   },
+   {
+    "t": "1:43",
+    "segment": "slow_practice",
+    "note": "The teachers practice the steps slowly with the fiddler."
+   },
+   {
+    "t": "3:14",
+    "segment": "music_practice",
+    "note": "The teachers practice the steps at a faster tempo with the fiddler."
+   }
+  ],
+  "counting_scheme": "1-2-3 / 1-2-3-kick",
+  "cues": [
+   "One two three",
+   "One two three kick"
+  ],
+  "metaphors": [],
+  "demonstration": {
+   "angles": [
+    "front"
+   ],
+   "tempo_progression": [
+    "slow",
+    "full"
+   ],
+   "repetitions_per_step": null
+  },
+  "common_mistakes": [],
+  "safety": [],
+  "steps_taught": [
+   {
+    "name": "Basic step",
+    "counts": "1-2-3",
+    "description": "A simple three-step sequence performed in place."
+   },
+   {
+    "name": "Kick step",
+    "counts": "1-2-3-kick",
+    "description": "A three-step sequence followed by a kick."
+   },
+   {
+    "name": "Side-to-side step",
+    "counts": "1-2-3-4",
+    "description": "A step sequence moving side to side while keeping one foot in the middle."
+   }
+  ],
+  "absorbability": {
+   "what_works": [
+    "The breakdown of the steps into simple, manageable parts.",
+    "The use of a live fiddler to help the students understand the rhythm."
+   ],
+   "what_hinders": [
+    "The lack of close-up shots for the footwork during the faster segments."
+   ]
+  },
+  "quotes": [
+   {
+    "t": "0:23",
+    "text": "Three easy steps, two sections."
+   },
+   {
+    "t": "1:26",
+    "text": "That's our basic step."
+   },
+   {
+    "t": "1:52",
+    "text": "Don't be afraid to get up and just give her."
+   },
+   {
+    "t": "3:14",
+    "text": "Now we're going to show you how we do it in our kitchen."
+   }
+  ],
+  "evidence_segments": [
+   {
+    "start_s": 57,
+    "end_s": 65,
+    "topic": "movement",
+    "observation": "The teacher demonstrates the basic step by stepping back and forth in place.",
+    "viewpoint": "front",
+    "cannot_infer": "",
+    "verification": "model_candidate"
+   },
+   {
+    "start_s": 116,
+    "end_s": 125,
+    "topic": "movement",
+    "observation": "The teacher demonstrates the kick step.",
+    "viewpoint": "front",
+    "cannot_infer": "",
+    "verification": "model_candidate"
+   },
+   {
+    "start_s": 137,
+    "end_s": 142,
+    "topic": "movement",
+    "observation": "The teacher demonstrates the side-to-side step.",
+    "viewpoint": "front",
+    "cannot_infer": "",
+    "verification": "model_candidate"
+   }
+  ],
+  "distinctive_method": "The teachers use a live fiddler to provide the music and context for the dance, which helps students connect the steps to the rhythm and history of the dance."
+ },
+ "attempts": 1,
+ "steps_study": {
+  "version": 3,
+  "asked_at": "2026-12-27T17:18:31Z",
+  "window": {
+   "start_s": 29,
+   "end_s": 509,
+   "resolution": "low"
+  },
+  "human_verified": false,
+  "readings": [
+   {
+    "teaches_steps": true,
+    "counts_aloud": true,
+    "counting": "1-2-3 / 1-2-3-kick",
+    "steps": [
+     {
+      "t": "1:02",
+      "name": "basic step",
+      "counts": "1-2-3",
+      "feet": "step on left, step on right, step on left; then step on right, step on left, step on right",
+      "body": "upright posture, arms at sides"
+     },
+     {
+      "t": "1:17",
+      "name": "basic step with kick",
+      "counts": "1-2-3-kick",
+      "feet": "step on left, step on right, step on left, kick right foot forward; then step on right, step on left, step on right, kick left foot forward",
+      "body": "upright posture, arms at sides"
+     },
+     {
+      "t": "1:38",
+      "name": "side to side",
+      "counts": "",
+      "feet": "step left foot to the side, tap right foot in the middle, step right foot to the side, tap left foot in the middle",
+      "body": "upright posture, arms at sides"
+     }
+    ],
+    "pattern": "The basic step and the side-to-side step are repeated throughout the dance.",
+    "cannot_tell": "The speed of the dance varies as the music speeds up.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "status": "one_reading"
+ }
+}

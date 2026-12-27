@@ -327,10 +327,10 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Basis: this dance. 1 tutorial(s) of this dance studied · videos studied: 1
+Basis: this dance. 2 tutorial(s) of this dance studied · videos studied: 2
 Counting: the teacher uses verbal cues like 'tup-tup-ja' and 'tu-wa-ga
-Demonstration: views used by most teachers: front, mirror; tempo progression: slow
-Cues: kepalanya ke kiri; tup-tup-ja; tu-wa-ga-pat
+Demonstration: views used by most teachers: front, mirror; tempo progression: slow → full
+Cues: kepalanya ke kiri; tup-tup-ja; tu-wa-ga-pat; kanan; kiri; pendek
 Common mistakes the studied teachers name: incorrect head and neck alignment; improper arm and hand positioning
 
 Sources (7): https://en.wikipedia.org/wiki/Legong; https://www.wikidata.org/wiki/Q1209720; https://es.wikipedia.org/wiki/Legong; https://fr.wikipedia.org/wiki/Legong; https://de.wikipedia.org/wiki/Legong_(Tanz); https://it.wikipedia.org/wiki/Legong; https://archive.org/details/20131117program

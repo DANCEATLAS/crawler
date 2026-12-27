@@ -142,6 +142,7 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Teachers of this dance warn against: jumping instead of stepping down
+NARRATION: Teachers of this dance warn against: moving the torso or legs instead of isolating the hips during hip circles
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
@@ -209,6 +210,7 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Teachers of this dance warn against: jumping instead of stepping down
+NARRATION: Teachers of this dance warn against: moving the torso or legs instead of isolating the hips during hip circles
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
@@ -277,6 +279,7 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Teachers of this dance warn against: jumping instead of stepping down
+NARRATION: Teachers of this dance warn against: moving the torso or legs instead of isolating the hips during hip circles
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
@@ -320,10 +323,10 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Basis: this dance. 3 tutorial(s) of this dance studied · videos studied: 3
+Basis: this dance. 4 tutorial(s) of this dance studied · videos studied: 4
 Counting: 1-2-3 / 1-2-3-4-5-6-7-8
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → full; repetitions per step: about 4
-Cues: flexiona las piernas; mueve las caderas; abre bien los brazos; golpea pelvis y torso; no vayan a saltar; adelante; atrs; kimba; calentamos; arriba; estira
-Common mistakes the studied teachers name: jumping instead of stepping down
+Cues: flexiona las piernas; mueve las caderas; abre bien los brazos; golpea pelvis y torso; no vayan a saltar; un dos tres cuatro; encera pule; dobla las rodillas; derecha izquierda; adelante; atrs; kimba
+Common mistakes the studied teachers name: jumping instead of stepping down; moving the torso or legs instead of isolating the hips during hip circles
 
 Sources (5): https://en.wikipedia.org/wiki/Festejo; https://www.wikidata.org/wiki/Q5445668; https://es.wikipedia.org/wiki/Festejo; https://fr.wikipedia.org/wiki/Festejo; https://it.wikipedia.org/wiki/Festejo

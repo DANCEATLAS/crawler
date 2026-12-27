@@ -1,0 +1,160 @@
+{
+ "slug": "belly-dance",
+ "version": 4,
+ "fingerprint": "7a20f2a3d3e17364",
+ "asked_at": "2026-12-27T17:41:16Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Belly_dance",
+   "kind": "encyclopedia",
+   "chars": 16000
+  },
+  {
+   "url": "https://es.wikipedia.org/wiki/Danza_del_vientre",
+   "kind": "encyclopedia",
+   "chars": 7999
+  },
+  {
+   "url": "https://fr.wikipedia.org/wiki/Danse_orientale",
+   "kind": "encyclopedia",
+   "chars": 8000
+  },
+  {
+   "url": "https://pt.wikipedia.org/wiki/Dança_do_ventre",
+   "kind": "encyclopedia",
+   "chars": 7999
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Orientalischer_Tanz",
+   "kind": "encyclopedia",
+   "chars": 8000
+  },
+  {
+   "url": "https://doi.org/10.15294/active.v14i2.23591",
+   "kind": "study",
+   "chars": 1292,
+   "index": "doaj",
+   "title": "Body Mass Index (BMI) and Waist Circumference Levels of Belly Dance Participants at Purnama Studio"
+  },
+  {
+   "url": "https://hal.science/hal-03464857v1",
+   "kind": "study",
+   "chars": 2642,
+   "index": "hal",
+   "title": "Women pride through bellydance : feminist empowerment and cultural debates in western Oriental dance"
+  },
+  {
+   "url": "https://eric.ed.gov/?id=EJ1076245",
+   "kind": "study",
+   "chars": 922,
+   "index": "eric",
+   "title": "Shake It Out! Belly Dance in Physical Education"
+  },
+  {
+   "url": "https://doi.org/10.30595/medisains.v19i3.11812",
+   "kind": "study",
+   "chars": 1672,
+   "index": "doaj",
+   "title": "Combination pelvic rocking exercises with belly dance to reduce labor pain"
+  },
+  {
+   "url": "https://universite-paris-saclay.hal.science/tel-04443943v1",
+   "kind": "study",
+   "chars": 3000,
+   "index": "hal",
+   "title": "Effet de l’expertise en danse orientale sur le contrôle et les coordinations du tronc lors de mouvements rythmiques du bassin / Effect of belly dance expertise on trunk control and coordination during"
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of this dance with its year changed",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "The term 'belly dance' is a translation of the French 'danse du ventre' first appearing in 1864.",
+   "stands_on": "https://en.wikipedia.org/wiki/Belly_dance",
+   "said_too": [],
+   "said_otherwise": [
+    {
+     "source": "https://es.wikipedia.org/wiki/Danza_del_vientre",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "aunque también pudo traducir literalmente el término francés danse du ventre como se llamaba en Francia desde 1860 después de haberlas visto en Argelia"
+    }
+   ]
+  },
+  {
+   "text": "Belly dance is primarily a torso-driven dance focusing on muscle isolations.",
+   "stands_on": "https://en.wikipedia.org/wiki/Belly_dance",
+   "said_too": [],
+   "said_otherwise": [
+    {
+     "source": "https://de.wikipedia.org/wiki/Orientalischer_Tanz",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Der Begriff „Bauchtanz“ reduziert die Vielfalt des orientalischen Tanzes und den Auftritt der Tänzerinnen auf den Bauch, die Hüfte oder das Gesäß, doch umfasst der Tanz genauso Arme, Beine, den Kopf und mitunter die Brüste."
+    }
+   ]
+  },
+  {
+   "text": "In Egypt, the dance has two contexts: professional Raqs Sharqi and social Raqs Baladi.",
+   "stands_on": "https://en.wikipedia.org/wiki/Belly_dance",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The modern Egyptian style was significantly influenced by dancers in Badia's Casinos.",
+   "stands_on": "https://en.wikipedia.org/wiki/Belly_dance",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The dance was popularized in the US at the 1893 Chicago World's Fair.",
+   "stands_on": "https://en.wikipedia.org/wiki/Belly_dance",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The tradition is living and practiced today across the globe.",
+   "stands_on": "https://en.wikipedia.org/wiki/Belly_dance",
+   "said_too": [],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 4,
+  "names_nothing": 0,
+  "from_its_own_source": 0,
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 5,
+  "same": 0,
+  "otherwise": 2,
+  "part": 1,
+  "no": 0,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [
+  {
+   "statement": 4,
+   "source": "https://es.wikipedia.org/wiki/Danza_del_vientre",
+   "quote": "suele atribuirse a Sol Bloom, director de espectáculos en la Exposición Universal de Chicago de 1893",
+   "why": "part"
+  }
+ ],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 10,
+  "hal": 7,
+  "eric": 1
+ }
+}

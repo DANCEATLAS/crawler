@@ -2,12 +2,12 @@
  "contract": "da_music_card_v1",
  "slug": "haka",
  "name": "Haka",
- "on_the_starting_line": false,
+ "on_the_starting_line": true,
  "what_this_is": "the music card of this dance; music_cards.json says what a card is, what would fill each missing point, and what is never done",
  "points": {
   "held": 0,
-  "one_witness": 14,
-  "missing": 15
+  "one_witness": 15,
+  "missing": 14
  },
  "a_first_piece_could_be_asked_for": false,
  "the_music": {
@@ -74,7 +74,42 @@
    "state": "missing"
   },
   "where_the_steps_land": {
-   "state": "missing"
+   "state": "one witness",
+   "value": [
+    {
+     "step": "Stance for Tāne",
+     "counts": "chant rhythm",
+     "teacher": "Haka Record",
+     "lesson": "P7WzqoTTwoI"
+    },
+    {
+     "step": "Ka mate, ka mate / ka ora, ka ora",
+     "counts": "chant rhythm",
+     "teacher": "Haka Record",
+     "lesson": "P7WzqoTTwoI"
+    },
+    {
+     "step": "Tēnei te tangata pūhuruhuru",
+     "counts": "chant rhythm",
+     "teacher": "Haka Record",
+     "lesson": "P7WzqoTTwoI"
+    },
+    {
+     "step": "Nāna i tiki mai whakawhiti te rā",
+     "counts": "chant rhythm",
+     "teacher": "Haka Record",
+     "lesson": "P7WzqoTTwoI"
+    },
+    {
+     "step": "Upane ka upane / whiti te rā",
+     "counts": "chant rhythm",
+     "teacher": "Haka Record",
+     "lesson": "P7WzqoTTwoI"
+    }
+   ],
+   "witnesses": [
+    "the teacher Haka Record, in a filmed lesson"
+   ]
   },
   "beat_grids": {
    "state": "one witness",
@@ -216,5 +251,5 @@
   "the_tradition_is_named": "New Zealand, Pacific",
   "inscribed_by_unesco": null
  },
- "updated": "2026-12-26"
+ "updated": "2026-12-27"
 }

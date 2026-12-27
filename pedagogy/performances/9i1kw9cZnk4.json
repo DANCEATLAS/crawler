@@ -1,0 +1,77 @@
+{
+ "youtube_id": "9i1kw9cZnk4",
+ "slug": "yankadi-macru",
+ "dance": "Yankadi & Macru",
+ "kind": "performance",
+ "analysed_at": "2026-12-27T17:21:21Z",
+ "url": "https://www.youtube.com/watch?v=9i1kw9cZnk4",
+ "identity_card": false,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 300,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "observation": {
+  "setting": "a dance studio with wooden floors, mirrored walls, and practice barres",
+  "dancers": "a group of women with one male instructor leading them",
+  "formation_and_space": "group arranged in staggered rows facing the front mirror, dancing in place with minor shifting",
+  "posture": "torso leans forward slightly with a soft, pliable spine; knees bent and bouncing with weight shifting between feet",
+  "footwork": "fast, light alternating steps, heel-toe bounces, and quick lifts matching the percussion rhythm",
+  "arms_and_hands": "arms move dynamically, gesturing outward, overhead, or close to the chest with loose wrists and open hands",
+  "hips_and_torso": "bouncing and undulating hips and torso coordinated with knee bends and steps",
+  "partnering": "none",
+  "levels_jumps_turns": "low to medium level with deep knee bends, occasional small leaps and hops, and pivot turns",
+  "costume_and_props": "informal workout attire including tank tops, t-shirts, leggings, and shorts; barefoot or in socks",
+  "cannot_infer": "exact acoustic details beyond percussion and chorus; subtle foot contact sounds",
+  "music_heard": {
+   "instruments": [
+    "djembe",
+    "percussion"
+   ],
+   "vocals": "chorus",
+   "tempo_feel": "fast",
+   "meter_feel": "duple"
+  },
+  "signature_moments": [
+   {
+    "start_s": 7,
+    "end_s": 15,
+    "what": "instructor extends one arm high while stepping side to side with deep knee bounces and torso tilts"
+   },
+   {
+    "start_s": 35,
+    "end_s": 47,
+    "what": "dancers perform alternating knee lifts and arm sweeps in sync with the percussion beat"
+   },
+   {
+    "start_s": 147,
+    "end_s": 157,
+    "what": "dancers dip low toward the floor with sweeping arm movements and rapid foot steps"
+   }
+  ]
+ },
+ "verification": "model_candidate",
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-27T17:22:02Z",
+  "readings": [
+   {
+    "verdict": "another",
+    "shows": "a fitness or dance class routine set to West African percussion",
+    "why": "The video shows a solo fitness-style class without the essential courtship pairing, scarf ritual, or the transition between the two distinct dance rhythms.",
+    "model": "gemini-3.1-flash-lite"
+   },
+   {
+    "verdict": "this_dance",
+    "shows": "a dance class practicing Yankadi and Macru",
+    "why": "The video shows a studio class dancing to djembe music and practicing the steps of Yankadi and Macru.",
+    "model": "gemini-3.5-flash-lite"
+   }
+  ],
+  "verdict": "unsure"
+ }
+}

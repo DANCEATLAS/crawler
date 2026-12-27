@@ -1,7 +1,34 @@
 {
   "candidate_material": {
-    "interaction_profile": {},
-    "movement_profile": {},
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": [
+        {
+          "description": "Group performance with dancers in a row facing seated singers.",
+          "source": "https://archive.org/details/yumanyaquimusic00dens"
+        }
+      ]
+    },
+    "movement_profile": {
+      "arms_and_hands": "not described in sources",
+      "difficulty": "intermediate",
+      "footwork": "Moving backward and forward over a distance of about 15 feet.",
+      "formation_and_space": "Dancers stand in a row facing the singers.",
+      "hips_and_torso": "not described in sources",
+      "levels_and_jumps": "not described in sources",
+      "partnering": "None; dancers move as a collective row.",
+      "posture": "not described in sources",
+      "signature_moves": [
+        {
+          "description": "The dancers move as a single line, advancing and retreating over a 15-foot path.",
+          "name": "Back-and-forth row"
+        }
+      ],
+      "tempo_feel": "Rhythmic and steady, following the rattle.",
+      "what_to_avoid": "not described in sources"
+    },
     "music_profile": {
       "instruments": [
         "Gourd rattle"
@@ -20,10 +47,15 @@
       "tempo_bpm": "not described in sources",
       "vocal_style": "Begun softly and gradually increasing in volume; lyrics in 'old language'."
     },
-    "teaching": {}
+    "teaching": {
+      "basic_steps": [],
+      "formation": "A row of dancers facing seated singers.",
+      "level_notes": "",
+      "rhythm": "Rhythmic pulse provided by gourd rattles, sometimes in 5-8 time or featuring syncopation."
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "9bc843468c993d131b666772d7efbe57731a641bd258b04a19d3207c64937e14",
+  "fingerprint": "43ec5b6231172f84cad20f0a4584d88e993f4b22644f1bfe8bf245772b7498d6",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -90,6 +122,6 @@
     "https://pt.wikipedia.org/wiki/Dança_moderna",
     "https://archive.org/details/yumanyaquimusic00dens"
   ],
-  "state": "teaching_withheld",
+  "state": "researching",
   "video_evidence": []
 }

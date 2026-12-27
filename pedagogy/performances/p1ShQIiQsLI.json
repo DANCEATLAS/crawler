@@ -1,0 +1,71 @@
+{
+ "youtube_id": "p1ShQIiQsLI",
+ "slug": "bourree",
+ "dance": "Bourree",
+ "kind": "performance",
+ "analysed_at": "2026-12-27T17:19:58Z",
+ "url": "https://www.youtube.com/watch?v=p1ShQIiQsLI",
+ "identity_card": false,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 300,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "observation": {
+  "setting": "outdoors under a white tent pavilion on a paved dance floor, with seated audience members watching on the periphery",
+  "dancers": "group of mixed adult men and women, approximately 10-12 dancers",
+  "formation_and_space": "initially holding hands in a large circle formation, rotating and occasionally breaking into pairs or smaller clusters while maintaining overall circle awareness",
+  "posture": "upright torso, slight knee bend during stepping and hopping motions, weight shifting dynamically on feet",
+  "footwork": "quick stepping pattern including hops, steps, and small leaps on the beat, moving in a circular direction around the floor",
+  "arms_and_hands": "hands held in a ring with neighbors, arms extended at about waist/chest height; arms swing or raise during turns and figures",
+  "hips_and_torso": "minimal isolated hip movement, torso remains upright and follows the travelling direction of the step",
+  "partnering": "hand-in-hand circle formation with brief partner interactions and twirls",
+  "levels_jumps_turns": "frequent small hops and leaps on the spot and in travel, ending in kneeling or bowing poses",
+  "costume_and_props": "medieval-style historical costumes: women in long gowns with veils and headdresses, men in tunics, doublets, tights, and one in jester-style hat",
+  "cannot_infer": "exact foot placement and precise weight shifts are obscured by wide camera framing and resolution limitations",
+  "music_heard": {
+   "instruments": [
+    "accordion",
+    "percussion"
+   ],
+   "vocals": "none",
+   "tempo_feel": "moderate",
+   "meter_feel": "duple"
+  },
+  "signature_moments": [
+   {
+    "start_s": 22,
+    "end_s": 30,
+    "what": "dancers hold hands in a circle and travel sideways with quick hopping steps to the left"
+   },
+   {
+    "start_s": 48,
+    "end_s": 58,
+    "what": "circle rotates with vigorous stepping while individual pairs spin under raised arms"
+   },
+   {
+    "start_s": 205,
+    "end_s": 214,
+    "what": "dancers drop to one knee in a synchronized ending pose while others circle around"
+   }
+  ]
+ },
+ "verification": "model_candidate",
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-27T17:22:19Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "A group folk dance performance in historical costumes.",
+    "why": "The description of circular formations, quick stepping, and partner interactions aligns with traditional French folk bourree variants.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
+}

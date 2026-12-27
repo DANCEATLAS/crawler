@@ -143,6 +143,8 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid 'parodying' gestures or performing the whetero (tongue protrusion) if female; avoid lack of facial intensity as the face is central to the message.
 NARRATION: Teachers of this dance warn against: bending over instead of standing straight
+NARRATION: Teachers of this dance warn against: raising hands above shoulders
+NARRATION: Teachers of this dance warn against: stretching arms too far out and pulling back
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
@@ -211,6 +213,8 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid 'parodying' gestures or performing the whetero (tongue protrusion) if female; avoid lack of facial intensity as the face is central to the message.
 NARRATION: Teachers of this dance warn against: bending over instead of standing straight
+NARRATION: Teachers of this dance warn against: raising hands above shoulders
+NARRATION: Teachers of this dance warn against: stretching arms too far out and pulling back
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
@@ -279,6 +283,8 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid 'parodying' gestures or performing the whetero (tongue protrusion) if female; avoid lack of facial intensity as the face is central to the message.
 NARRATION: Teachers of this dance warn against: bending over instead of standing straight
+NARRATION: Teachers of this dance warn against: raising hands above shoulders
+NARRATION: Teachers of this dance warn against: stretching arms too far out and pulling back
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
@@ -322,10 +328,10 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Basis: this dance. 1 tutorial(s) of this dance studied · videos studied: 1
+Basis: this dance. 2 tutorial(s) of this dance studied · videos studied: 2
 Counting: the teacher counts by lines of the chant rather than numeric
-Demonstration: views used by most teachers: front; tempo progression: full; repetitions per step: about 3
-Cues: ringa pakia; ka mate ka mate; tenei te tangata; whaka whiti te ra; a upane ka upane
-Common mistakes the studied teachers name: bending over instead of standing straight
+Demonstration: views used by most teachers: front; tempo progression: slow → full; repetitions per step: about 3
+Cues: ringa pakia; ka mate ka mate; tenei te tangata; whaka whiti te ra; a upane ka upane; legs low and wide; back straight eyes forward; keep your hands around the middle of your body
+Common mistakes the studied teachers name: bending over instead of standing straight; raising hands above shoulders; stretching arms too far out and pulling back
 
 Sources (7): https://en.wikipedia.org/wiki/Haka; https://www.wikidata.org/wiki/Q3595586; https://es.wikipedia.org/wiki/Haka; https://fr.wikipedia.org/wiki/Haka; https://pt.wikipedia.org/wiki/Haka; https://de.wikipedia.org/wiki/Haka; https://archive.org/details/NPCM19311208

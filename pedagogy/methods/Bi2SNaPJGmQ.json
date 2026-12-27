@@ -6,9 +6,9 @@
  "teacher": "Doodance - Online Tanzen lernen!",
  "teacher_key": "doodance-online-tanzen-lernen",
  "teacher_score": 32.6,
- "analysed_at": "2026-11-26T20:45:02Z",
+ "analysed_at": "2026-12-27T17:02:06Z",
  "url": "https://www.youtube.com/watch?v=Bi2SNaPJGmQ",
- "comments_read": 58,
+ "comments_read": 0,
  "schema": 3,
  "window": {
   "start_s": 0,
@@ -17,12 +17,12 @@
   "human_verified": false
  },
  "method": {
-  "teacher_system": "The teacher breaks the dance into two distinct elements: steps and taps. They then combine these elements into a basic step and teach the correct dance posture. Finally, they provide three practical tips to help beginners refine their movement.",
-  "signature": "The teacher uses a mirror-view technique, where they perform the steps in reverse so the learner can copy them directly without having to mentally flip the movements.",
+  "teacher_system": "The teacher breaks down the basic Discofox step into individual movements and taps, practices them solo with verbal counts, and then combines them in dance hold with music.",
+  "signature": "",
   "screen": {
    "views": [
     "front",
-    "mirror"
+    "side"
    ],
    "on_screen": [
     "step_names"
@@ -33,46 +33,40 @@
    {
     "tag": "chunking",
     "t": "1:26",
-    "what": "The teacher has the learner walk in place to practice the basic step movement."
+    "what": "Walk in place together to learn the first basic movement."
    },
    {
     "tag": "chunking",
-    "t": "2:16",
-    "what": "The teacher isolates the tap movement, having the learner practice tapping while keeping their weight on the standing leg."
+    "t": "2:22",
+    "what": "Practice tapping on the spot while keeping body weight on one leg."
    },
    {
-    "tag": "chunking",
+    "tag": "counts_and_rhythm",
     "t": "3:34",
-    "what": "The teacher combines the steps and taps into a single sequence, counting aloud for the learner."
+    "what": "Combine steps and taps together with spoken counts."
    },
    {
-    "tag": "repetition",
-    "t": "5:34",
-    "what": "The teacher leads a follow-along session of the full basic step with music."
+    "tag": "music_early",
+    "t": "4:15",
+    "what": "Practice the combined steps and taps together with music."
    }
   ],
-  "adaptations": [
-   {
-    "t": "4:56",
-    "difficulty": "The learner's height affects the hand placement on the partner's arm.",
-    "adjustment": "If the learner is small, they can grip lower; if tall, they can grip higher.",
-    "kind": "different_body"
-   }
-  ],
+  "adaptations": [],
   "entry_points": [
    "feet_first"
   ],
   "pace": {
    "talk_vs_move": "balanced",
-   "seconds_before_first_movement": 126,
-   "pieces_taught": 4
+   "seconds_before_first_movement": 85,
+   "pieces_taught": 2
   },
   "mentor": {
    "voice": [
     "precise",
     "patient",
     "warm",
-    "playful"
+    "playful",
+    "direct"
    ],
    "beliefs": [
     {
@@ -90,7 +84,7 @@
     {
      "t": "0:08",
      "feeling": "awkward",
-     "response": "The teacher assures the learners they are in the right place if they feel insecure on the dance floor."
+     "response": "The teacher welcomes learners who feel insecure on the dance floor and assures them they are in the right place."
     }
    ],
    "moments": [
@@ -128,50 +122,16 @@
    "what_stays": "The teacher leaves the learner feeling capable, confident, and ready to dance the discofox basic step."
   },
   "learner_voice": {
-   "struggles": [
-    {
-     "theme": "difficulty with rhythm and coordination",
-     "tag": "other",
-     "count": 1
-    },
-    {
-     "theme": "distracting background music",
-     "tag": "other",
-     "count": 1
-    }
-   ],
-   "clicked": [
-    {
-     "theme": "clear and simple explanations",
-     "tag": "other",
-     "count": 10
-    },
-    {
-     "theme": "easy to follow along at home",
-     "tag": "other",
-     "count": 2
-    }
-   ],
-   "requests": [
-    {
-     "theme": "requests for different dance styles",
-     "tag": "other",
-     "count": 1
-    }
-   ],
-   "meant": [
-    {
-     "theme": "feeling prepared for social events like weddings",
-     "tag": "other",
-     "count": 5
-    }
-   ]
+   "struggles": [],
+   "clicked": [],
+   "requests": [],
+   "meant": []
   },
-  "limits": "The video does not show the teacher's perspective on how to handle mistakes, nor does it provide a specific practice plan for the learner to follow after the video ends."
+  "limits": "No learner comments were supplied to analyze viewer feedback."
  },
  "kind": "lesson",
  "status": "ok",
- "attempts": 1,
+ "attempts": 2,
  "mentor_look": {
   "at": "2026-11-27T20:27:05Z",
   "attempts": 1,

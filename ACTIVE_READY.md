@@ -2,7 +2,7 @@
 
 _Measured 2026-12-27 by `pipeline/readiness.py` (standard AR-2); no model calls. The goal: many thousands._
 
-## 252 profiles are active-ready
+## 254 profiles are active-ready
 
 Active-ready means the machine has gathered and source-checked everything an AI teaching service needs to write the lesson for that dance. It is not human-reviewed, rights-cleared or platform-tested: that comes after this line (ACTIVE_PROFILE_STANDARD.md).
 
@@ -14,35 +14,35 @@ Since 30 November 2026 a studied video is read against what the dance is (`pipel
 |---|---:|
 | In the atlas | 1,888 |
 | Researched from sources (in the atlas) | 1,815 |
-| Published (passed every gate) | 1,604 |
-| **Active-ready** | **252** |
+| Published (passed every gate) | 1,605 |
+| **Active-ready** | **254** |
 | One item short | 205 |
-| Two items short | 177 |
-| Three to five short | 388 |
-| Story-ready, teaching withheld (sacred or restricted) | 259 |
+| Two items short | 180 |
+| Three to five short | 387 |
+| Story-ready, teaching withheld (sacred or restricted) | 258 |
 
-Video studied so far: 1,131 lessons, 1,133 performances.
+Video studied so far: 1,144 lessons, 1,146 performances.
 
-Pace over the last two weeks: +41 active-ready a week.
-Pace over the last two weeks: +250 published a week.
+Pace over the last two weeks: +42 active-ready a week.
+Pace over the last two weeks: +251 published a week.
 
 ## What holds profiles back most
 
 | Missing item | Profiles |
 |---|---:|
-| the steps with their counts | 695 |
-| a lesson the machine studied, with timestamps | 594 |
-| what to avoid: common mistakes or safety | 389 |
+| the steps with their counts | 692 |
+| a lesson the machine studied, with timestamps | 593 |
+| what to avoid: common mistakes or safety | 391 |
 | ordered basic steps or a lesson ladder | 320 |
 | a licensed picture or licensed footage | 290 |
-| a hero video that passed the vision check | 226 |
+| a hero video that passed the vision check | 224 |
 | two or more signature moves | 154 |
-| posture | 110 |
+| posture | 111 |
 | origins, meaning and occasions, dress and setting — written from sources | 105 |
-| arms and hands | 104 |
-| tempo, meter or the teacher's count | 95 |
-| the instruments and what the music sounds like | 84 |
-| formation and use of space | 46 |
+| arms and hands | 105 |
+| tempo, meter or the teacher's count | 97 |
+| the instruments and what the music sounds like | 86 |
+| formation and use of space | 45 |
 | known to be living, revived or historical | 2 |
 
 ## Closest to the line

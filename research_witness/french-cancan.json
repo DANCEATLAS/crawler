@@ -1,0 +1,154 @@
+{
+ "slug": "french-cancan",
+ "version": 4,
+ "fingerprint": "99da7067835a1f1d",
+ "asked_at": "2026-12-27T17:44:54Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Can-can",
+   "kind": "encyclopedia",
+   "chars": 6422
+  },
+  {
+   "url": "https://fr.wikipedia.org/wiki/Cancan",
+   "kind": "encyclopedia",
+   "chars": 8000
+  },
+  {
+   "url": "https://es.wikipedia.org/wiki/Cancán",
+   "kind": "encyclopedia",
+   "chars": 8000
+  },
+  {
+   "url": "https://pt.wikipedia.org/wiki/Cancã",
+   "kind": "encyclopedia",
+   "chars": 4816
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Cancan",
+   "kind": "encyclopedia",
+   "chars": 4969
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of this dance with its year changed",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "The cancan is a high-energy, physically demanding dance that became a popular music-hall dance in the 1840s and continues in French cabaret today.",
+   "stands_on": "https://en.wikipedia.org/wiki/Can-can",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The cancan evolved from the final figure of the quadrille, a social dance for four or more couples.",
+   "stands_on": "https://en.wikipedia.org/wiki/Can-can",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Nineteenth-century women wore open-crotch pantalettes, making the cancan't high kicks intentionally revealing and controversial.",
+   "stands_on": "https://en.wikipedia.org/wiki/Can-can",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Choreographer Pierre Sandrini synthesized the modern French Cancan routine at the Moulin Rouge and Bal Tabarin in the 1920s.",
+   "stands_on": "https://en.wikipedia.org/wiki/Can-can",
+   "said_too": [
+    {
+     "source": "https://es.wikipedia.org/wiki/Cancán",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Estas mujeres desarrollaron los variados movimientos de cancán que luego fueron incorporados por el coreógrafo Pierre Sandrini en el espectáculo \"Cancán francés\", que presentó en el Moulin Rouge en los años 1920 y en su propio Bal Tabarin a partir de 1928."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "Key steps of the French cancan include the battement, rond de jambe, port d'armes, cartwheel, and grand écart.",
+   "stands_on": "https://en.wikipedia.org/wiki/Can-can",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "In 1850 at Paris's Bal Mabille, star dancer Céleste Mogador invented the naturalistic quadrille.",
+   "stands_on": "https://fr.wikipedia.org/wiki/Cancan",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The cancan is danced in 2/4 meter and is performed in modern venues by a chorus line on a stage.",
+   "stands_on": "https://es.wikipedia.org/wiki/Cancán",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The cancan continues to be performed in modern Parisian cabaret revues like Paris Merveilles at the Lido de Paris.",
+   "stands_on": "https://fr.wikipedia.org/wiki/Cancan",
+   "said_too": [],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 7,
+  "names_nothing": 0,
+  "from_its_own_source": 1,
+  "not_in_the_source": 1,
+  "reached_the_second_reader": 6,
+  "same": 1,
+  "otherwise": 0,
+  "part": 2,
+  "no": 0,
+  "the_two_differed": 2,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [
+  {
+   "statement": 4,
+   "source": "https://es.wikipedia.org/wiki/Cancán",
+   "quote": "Los principales movimientos son la patada alta o battement, el rond de jambe (rápido movimiento rotativo de la pantorrilla con la Rrodilla levantada y la falda sostenida a lo alto), el port d'armes (girar sobre una pierna, mientras se sosti",
+   "why": "not in the source word for word"
+  },
+  {
+   "statement": 1,
+   "source": "https://es.wikipedia.org/wiki/Cancán",
+   "quote": "Era una versión más animada del galope, un baile rápido en un compás de 2/4, el cual solía ser la figura final en la cuadrilla.",
+   "why": "the two readers differed"
+  },
+  {
+   "statement": 2,
+   "source": "https://fr.wikipedia.org/wiki/Cancan",
+   "quote": "À l'époque, les femmes portaient sous leurs jupons des culottes fendues.",
+   "why": "part"
+  },
+  {
+   "statement": 5,
+   "source": "https://pt.wikipedia.org/wiki/Cancã",
+   "quote": "Desde 1850, Céleste Mogador, dançarina vedete do Bal Mabille, em Paris - que mais tarde se juntaria a orquestra do cabaré Moulin Rouge - inventou uma dança nova, a quadrilha",
+   "why": "the two readers differed"
+  },
+  {
+   "statement": 6,
+   "source": "https://de.wikipedia.org/wiki/Cancan",
+   "quote": "Der Cancan ist ein schneller französischer Tanz im 2/4-Takt",
+   "why": "part"
+  }
+ ],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 0,
+  "hal": 0,
+  "eric": 0
+ }
+}

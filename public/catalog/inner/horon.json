@@ -7,18 +7,40 @@
  "the_count": {
   "says": "teachers count it aloud to twelve",
   "count": 10,
-  "teachers_who_count_it_so": 1,
+  "teachers_who_count_it_so": 2,
   "teachers_who_count_otherwise": 0,
-  "held": false,
+  "held": true,
   "witnesses": [
    {
     "teacher": "Dance with Devrim",
     "lesson": "-f_uw9jXw2k",
     "says": "1-2-3-4-5-6-7-8-9-10"
+   },
+   {
+    "teacher": "Folklor Kültür ve Sanat",
+    "lesson": "37SBbKuXKyA",
+    "says": "1-2-3-4-5-6-7-8-9-10"
    }
   ]
  },
- "the_steps": [],
+ "the_steps": [
+  {
+   "lesson": "37SBbKuXKyA",
+   "teacher": "Folklor Kültür ve Sanat",
+   "read_by": 2,
+   "the_readers_wrote_the_same": "one_step",
+   "steps": [
+    {
+     "name": "Extended step 6 counts",
+     "counts": "1-2-3-4-5-6",
+     "at": "1:09",
+     "feet_in_one_readers_words": "Step right, lift left, step left, step right, step left back, step right back",
+     "body_in_one_readers_words": "Arms relaxed at sides",
+     "begins_with": "right"
+    }
+   ]
+  }
+ ],
  "the_rows": [],
  "the_music": null,
  "the_clock": {
@@ -27,8 +49,6 @@
  },
  "the_joints": [],
  "not_known_yet": [
-  "whether a second teacher counts it the same: one teacher's count is all there is",
-  "its steps by name and count: no lesson of it was read the same by two readers",
   "what each foot does on each count: no part of a lesson was read count by count by two readers",
   "how fast the music is",
   "how a count of the dance sits on the beats of its music: which beat is the one",
@@ -38,8 +58,8 @@
  ],
  "an_agent_can_say": {
   "how_it_is_counted": true,
-  "its_steps_by_name_and_count": false,
-  "which_foot_begins_a_step": false,
+  "its_steps_by_name_and_count": true,
+  "which_foot_begins_a_step": true,
   "a_count_by_count_row": false,
   "a_whole_pattern_as_frames": false,
   "how_fast_the_music_runs": false,

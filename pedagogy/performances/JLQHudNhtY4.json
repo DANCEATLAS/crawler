@@ -1,0 +1,76 @@
+{
+ "youtube_id": "JLQHudNhtY4",
+ "slug": "purpuri",
+ "dance": "Purpuri",
+ "kind": "performance",
+ "analysed_at": "2026-12-27T17:20:08Z",
+ "url": "https://www.youtube.com/watch?v=JLQHudNhtY4",
+ "identity_card": false,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 300,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "observation": {
+  "setting": "stage with blue floor and dark background, public performance",
+  "dancers": "12 dancers: 6 men and 6 women, mixed group of adults",
+  "formation_and_space": "starts in a circle holding hands, transitions to pairs and smaller groups moving in circular and linear patterns across the stage",
+  "posture": "upright torso, relaxed knees, weight shifting actively on the beat",
+  "footwork": "bouncy stepping and walking on the beat, occasional hops and heel-toe steps; exact micro-weight transfer is obscured by distance and low resolution",
+  "arms_and_hands": "hands held in a circle, raised in partner holds, or extended outwards; clapping hands at 01:32",
+  "hips_and_torso": "minimal hip movement, torso upright and stable",
+  "partnering": "closed and open partner holds, couple turns, lead and follow in pairs",
+  "levels_jumps_turns": "occasional small hops and jumps, turning in pairs, no floor work",
+  "costume_and_props": "traditional Finnish folk costumes: women wear skirts, aprons, white blouses, and head coverings; men wear dark trousers, white shirts, vests, and neckwear",
+  "cannot_infer": "exact foot placement details and precise weight distribution cannot be seen due to wide camera angle and video resolution",
+  "music_heard": {
+   "instruments": [
+    "accordion",
+    "violin"
+   ],
+   "vocals": "chorus",
+   "tempo_feel": "moderate",
+   "meter_feel": "duple"
+  },
+  "signature_moments": [
+   {
+    "start_s": 5,
+    "end_s": 15,
+    "what": "Dancers hold hands in a large circle and step-hop clockwise around the stage"
+   },
+   {
+    "start_s": 40,
+    "end_s": 55,
+    "what": "Pairs form closed dance holds and spin together in place while moving in a circle"
+   },
+   {
+    "start_s": 132,
+    "end_s": 145,
+    "what": "Dancers release hands in the circle, clap overhead on the beat, and spin individually or in pairs"
+   },
+   {
+    "start_s": 228,
+    "end_s": 242,
+    "what": "Couples break into smaller lines and perform synchronized stepping and turning across the floor"
+   }
+  ]
+ },
+ "verification": "model_candidate",
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-27T17:22:23Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "a staged performance of a Finnish folk dance suite",
+    "why": "The video features a group in traditional Finnish folk costumes performing a sequence of figure dances, consistent with the ceremonial Purpuri tradition.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
+}

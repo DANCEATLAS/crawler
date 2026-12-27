@@ -2,7 +2,7 @@
  "slug": "carinosa-philippines",
  "name": "Cariñosa",
  "pack_version": "e2",
- "built_at": "2026-12-27T03:48:50Z",
+ "built_at": "2026-12-27T17:35:45Z",
  "researched_at": "2026-12-22T18:06:52Z",
  "qc_score": 9.85,
  "status": "draft",
@@ -66,7 +66,7 @@
      "This is Cariñosa. Spanish colonial era."
     ],
     "on_screen": [
-     "Hero video — MISSING",
+     "Hero video, first 10 seconds (QKEyBmk6D_g)",
      "Title card: Cariñosa · Philippines · Spanish colonial era"
     ],
     "music": "theme (30 s)"
@@ -108,7 +108,7 @@
      "Watch for Hide-and-seek."
     ],
     "on_screen": [
-     "Hero video — MISSING",
+     "Hero video full screen, 30–45 s (QKEyBmk6D_g)",
      "Captions name each signature move as it appears",
      "Formation: Partners face each other, moving through a romance scenario involving pursuit and retreat."
     ],
@@ -691,7 +691,11 @@
   ]
  },
  "visual_brief": {
-  "hero_video": null,
+  "hero_video": {
+   "youtube_id": "QKEyBmk6D_g",
+   "checked_by_vision_model": true,
+   "title": "Cariñosa - Philippine Folk Dance"
+  },
   "wardrobe": {
    "policy": "neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred",
    "dress_the_narrator": false,
@@ -749,7 +753,6 @@
   "tempo (bpm)",
   "instruments",
   "a verified recording to listen to",
-  "a hero video",
   "licensed images (3 needed)",
   "licensed reference footage",
   "the how-it-is-danced section",
@@ -762,6 +765,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "ec07f8ddd8d26952386af1cf818f78e03ef43ee1f506c9ab16372db41089c527",
- "hero_checked": "fail"
+ "input_fingerprint": "4f7123e55e352044564a56cea8227af21a8fd3fef99022608d4d9f673282e71f",
+ "hero_checked": "pass"
 }

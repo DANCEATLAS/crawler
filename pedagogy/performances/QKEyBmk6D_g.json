@@ -1,0 +1,85 @@
+{
+ "youtube_id": "QKEyBmk6D_g",
+ "slug": "carinosa-philippines",
+ "dance": "Cariñosa",
+ "kind": "performance",
+ "analysed_at": "2026-12-27T17:19:10Z",
+ "url": "https://www.youtube.com/watch?v=QKEyBmk6D_g",
+ "identity_card": false,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 300,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "observation": {
+  "setting": "classroom, likely a school performance",
+  "dancers": "one male and one female",
+  "formation_and_space": "the dancers face each other and move in a small, defined area",
+  "posture": "upright, with the male occasionally bending his knees",
+  "footwork": "the dancers perform small, rhythmic steps, including side-to-side movements and turns",
+  "arms_and_hands": "the dancers use their arms and hands to hold and manipulate props, such as a fan and a handkerchief",
+  "hips_and_torso": "the dancers maintain a relatively upright torso, with some subtle swaying",
+  "partnering": "the dancers interact with each other, using props to create a playful and flirtatious dynamic",
+  "levels_jumps_turns": "the dancers perform turns and the male occasionally kneels",
+  "costume_and_props": "the female wears a traditional Filipiniana dress with a fan, and the male wears a barong tagalog with a handkerchief",
+  "cannot_infer": "the exact footwork and weight transfer are difficult to see due to the low resolution of the video",
+  "music_heard": {
+   "instruments": [
+    "string instruments"
+   ],
+   "vocals": "none",
+   "tempo_feel": "moderate",
+   "meter_feel": "triple"
+  },
+  "signature_moments": [
+   {
+    "start_s": 0,
+    "end_s": 10,
+    "what": "the dancers perform a series of steps while holding and manipulating their props, such as the fan and handkerchief"
+   },
+   {
+    "start_s": 15,
+    "end_s": 25,
+    "what": "the dancers move around each other, using their props to create a playful and flirtatious dynamic"
+   },
+   {
+    "start_s": 35,
+    "end_s": 45,
+    "what": "the dancers perform a series of turns and steps, with the male occasionally kneeling"
+   },
+   {
+    "start_s": 55,
+    "end_s": 65,
+    "what": "the dancers interact with each other, using their props to create a playful and flirtatious dynamic"
+   },
+   {
+    "start_s": 75,
+    "end_s": 85,
+    "what": "the dancers perform a series of steps and turns, with the male occasionally kneeling"
+   },
+   {
+    "start_s": 105,
+    "end_s": 115,
+    "what": "the dancers perform a final series of steps and turns, with the male kneeling and the female holding a handkerchief"
+   }
+  ]
+ },
+ "verification": "model_candidate",
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-27T17:21:32Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "A traditional Philippine Cariñosa courtship dance performance.",
+    "why": "The video features the characteristic props, costumes, and flirtatious hide-and-seek movements between a couple that define the Cariñosa.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
+}

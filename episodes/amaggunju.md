@@ -1,14 +1,14 @@
 # Amaggunju — episode pack
 
-*Status: withheld-chapters · built 2026-12-26 · judge 8.95 · 8/8 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-27 · judge 8.95 · 8/8 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed reference footage; the how-it-is-danced section; signature moves; the costume & setting section
+**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed reference footage; posture, arms and hands; the how-it-is-danced section; signature moves; the costume & setting section; teaching steps written out; what to avoid / common mistakes
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
-**Instructor:** none: the teaching of this dance is withheld
+**Instructor:** not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)
 **Say it:** Amaggunju, Maggunju
 
-## Episode 1 · Meet Amaggunju · 8 min
+## Episode 1 · Meet Amaggunju · 9 min
 
 ### 1. Cold open (35 s) · `hook`
 NARRATION: Rhythms for the Kabaka
@@ -67,10 +67,11 @@ NARRATION: Amaggunju is child of Kadongo Kamu: Kadongo Kamu arose out of traditi
 ON SCREEN: Graph: the connections with their relation labels
 MUSIC: underscore
 
-### 9. A respectful note (30 s) · `first_step`
-NARRATION: Amaggunju is a sacred or restricted dance. We watch, listen and learn its story; we do not teach its steps.
-ON SCREEN: Calm wide shot, no demonstration
-MUSIC: underscore
+### 9. Try one step (60 s) · `first_step`
+ON SCREEN: Instructor, front view, slow
+ON SCREEN: Count on screen
+MUSIC: lesson_slow
+NEEDS: teaching steps
 
 ### 10. Until next time (25 s) · `close`
 NARRATION: Inside the royal court of Buganda, exclusive drum rhythms and palace dances were cultivated for the king.
@@ -78,7 +79,185 @@ NARRATION: Sources: 4 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapters — withheld: sacred or restricted dance — Episode 1 only
+## Chapter 1 · First steps — the first steps of Amaggunju · 13 min
+
+### 1. Welcome (45 s) · `welcome`
+NARRATION: Chapter 1 — First steps. Today: the first steps of Amaggunju.
+NARRATION: Level: beginner. Difficulty of the dance overall: intermediate.
+ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
+MUSIC: theme (10 s) then silence
+
+### 2. Body and posture (60 s) · `body`
+ON SCREEN: Demonstration withheld until posture is sourced
+MUSIC: silence
+NEEDS: posture
+
+### 3. Count and rhythm (60 s) · `count`
+NARRATION: Count: .
+NARRATION: Clap it first, then step it in place.
+ON SCREEN: Counts on screen, flashing on the beat
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
+MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo, meter
+
+### 4. Step A — slowly (150 s) · `step_a`
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
+ON SCREEN: Counts on screen
+MUSIC: lesson_slow
+NEEDS: teaching steps
+
+### 5. Step B — the next layer (150 s) · `step_b`
+ON SCREEN: Instructor front and back view; slow, then half tempo
+MUSIC: lesson_slow
+NEEDS: teaching steps
+
+### 6. Put it together (120 s) · `combine`
+NARRATION: Step A, then Step B, without stopping. Slow first.
+NARRATION: Now half tempo. Now full tempo.
+NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
+ON SCREEN: Split screen: front view / back view
+ON SCREEN: Tempo label changes: slow → half → full
+MUSIC: lesson_slow then lesson_full
+
+### 7. Common mistakes and what to avoid (60 s) · `mistakes`
+ON SCREEN: Correction withheld until evidence is available
+MUSIC: silence
+NEEDS: what_to_avoid
+
+### 8. Dance it to the music (120 s) · `music_run`
+NARRATION: Count-in: .
+NARRATION: Full tempo, the whole sequence, twice.
+ON SCREEN: Wide shot, instructor and two students
+ON SCREEN: Track: lesson_full (tempo MISSING)
+MUSIC: lesson_full
+
+### 9. Recap (40 s) · `close`
+NARRATION: You can now: the first steps of Amaggunju.
+NARRATION: Native music and dance in Uganda are primarily functional, tied to specific community and state occasions such as royal festivals, marriages, initiations, harvests, and war.
+NARRATION: Next: Chapter 2.
+ON SCREEN: Recap card with the counts
+ON SCREEN: Next chapter card
+MUSIC: theme (10 s)
+
+## Chapter 2 · Building the dance — the building the dance of Amaggunju · 13 min
+
+### 1. Welcome (45 s) · `welcome`
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Amaggunju.
+NARRATION: Level: intermediate. Difficulty of the dance overall: intermediate.
+ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
+MUSIC: theme (10 s) then silence
+
+### 2. Body and posture (60 s) · `body`
+ON SCREEN: Demonstration withheld until posture is sourced
+MUSIC: silence
+NEEDS: posture
+
+### 3. Count and rhythm (60 s) · `count`
+NARRATION: Count: .
+NARRATION: Clap it first, then step it in place.
+ON SCREEN: Counts on screen, flashing on the beat
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
+MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo, meter
+
+### 4. Step A — slowly (150 s) · `step_a`
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
+ON SCREEN: Counts on screen
+MUSIC: lesson_slow
+NEEDS: teaching steps
+
+### 5. Step B — the next layer (150 s) · `step_b`
+ON SCREEN: Instructor front and back view; slow, then half tempo
+MUSIC: lesson_slow
+NEEDS: signature moves
+
+### 6. Put it together (120 s) · `combine`
+NARRATION: Step A, then Step B, without stopping. Slow first.
+NARRATION: Now half tempo. Now full tempo.
+NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
+ON SCREEN: Split screen: front view / back view
+ON SCREEN: Tempo label changes: slow → half → full
+MUSIC: lesson_slow then lesson_full
+
+### 7. Common mistakes and what to avoid (60 s) · `mistakes`
+ON SCREEN: Correction withheld until evidence is available
+MUSIC: silence
+NEEDS: what_to_avoid
+
+### 8. Dance it to the music (120 s) · `music_run`
+NARRATION: Count-in: .
+NARRATION: Full tempo, the whole sequence, twice.
+ON SCREEN: Wide shot, instructor and two students
+ON SCREEN: Track: lesson_full (tempo MISSING)
+MUSIC: lesson_full
+
+### 9. Recap (40 s) · `close`
+NARRATION: You can now: the building the dance of Amaggunju.
+NARRATION: Key figures associated with the preservation and performance of traditional Baganda music and court dances include master musicians Albert Ssempeke, Evalisto Muyinda, Nandujja, and Elly Wamala.
+NARRATION: Next: Chapter 3.
+ON SCREEN: Recap card with the counts
+ON SCREEN: Next chapter card
+MUSIC: theme (10 s)
+
+## Chapter 3 · Dancing it fully — the dancing it fully of Amaggunju · 13 min
+
+### 1. Welcome (45 s) · `welcome`
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Amaggunju.
+NARRATION: Level: advanced. Difficulty of the dance overall: intermediate.
+ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
+MUSIC: theme (10 s) then silence
+
+### 2. Body and posture (60 s) · `body`
+ON SCREEN: Demonstration withheld until posture is sourced
+MUSIC: silence
+NEEDS: posture
+
+### 3. Count and rhythm (60 s) · `count`
+NARRATION: Count: .
+NARRATION: Clap it first, then step it in place.
+ON SCREEN: Counts on screen, flashing on the beat
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
+MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo, meter
+
+### 4. Step A — slowly (150 s) · `step_a`
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
+ON SCREEN: Counts on screen
+MUSIC: lesson_slow
+NEEDS: teaching steps
+
+### 5. Step B — the next layer (150 s) · `step_b`
+ON SCREEN: Instructor front and back view; slow, then half tempo
+MUSIC: lesson_slow
+NEEDS: signature moves
+
+### 6. Put it together (120 s) · `combine`
+NARRATION: Step A, then Step B, without stopping. Slow first.
+NARRATION: Now half tempo. Now full tempo.
+NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
+ON SCREEN: Split screen: front view / back view
+ON SCREEN: Tempo label changes: slow → half → full
+MUSIC: lesson_slow then lesson_full
+
+### 7. Common mistakes and what to avoid (60 s) · `mistakes`
+ON SCREEN: Correction withheld until evidence is available
+MUSIC: silence
+NEEDS: what_to_avoid
+
+### 8. Dance it to the music (120 s) · `music_run`
+NARRATION: Count-in: .
+NARRATION: Full tempo, the whole sequence, twice.
+ON SCREEN: Wide shot, instructor and two students
+ON SCREEN: Track: lesson_full (tempo MISSING)
+MUSIC: lesson_full
+
+### 9. Recap (40 s) · `close`
+NARRATION: You can now: the dancing it fully of Amaggunju.
+NARRATION: Amaggunju is part of the traditional suite of Baganda dances, which also includes bakisimba and nankasa.
+NARRATION: You know the dance. Go and dance it with people.
+ON SCREEN: Recap card with the counts
+ON SCREEN: Next chapter card
+MUSIC: theme (10 s)
 
 ## Music brief (original, copyright-free)
 
@@ -103,6 +282,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-None: the teaching of this dance is withheld.
+Basis: family. no lesson of this dance has been studied; what the studied teachers of its family (classical-court) do stands in pedagogy/teaching_patterns.json (by_family) and is not copied here
+Counting: 
 
 Sources (4): https://en.wikipedia.org/wiki/Music_of_Uganda; https://www.wikidata.org/wiki/Q3868597; https://es.wikipedia.org/wiki/Música_de_Uganda; https://it.wikipedia.org/wiki/Musica_dell'Uganda

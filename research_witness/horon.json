@@ -1,0 +1,156 @@
+{
+ "slug": "horon",
+ "version": 4,
+ "fingerprint": "6d3742ae9a33e1a9",
+ "asked_at": "2026-12-27T17:37:56Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Horon",
+   "kind": "encyclopedia",
+   "chars": 1676
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Horon_(Tanz)",
+   "kind": "encyclopedia",
+   "chars": 2116
+  },
+  {
+   "url": "https://doi.org/10.24193/subbmusica.2024.spiss1.17",
+   "kind": "study",
+   "chars": 1585,
+   "index": "doaj",
+   "title": "A Multilevel Analysis of Fazil Say’s Sonata for Violin and Piano Op.7"
+  },
+  {
+   "url": "https://shs.hal.science/halshs-00722322v1",
+   "kind": "study",
+   "chars": 944,
+   "index": "hal",
+   "title": "À propos de violence. Étude d'une danse communautaire du Nord-Est de la Turquie"
+  },
+  {
+   "url": "https://doi.org/10.13075/ijomeh.1896.01398",
+   "kind": "study",
+   "chars": 1668,
+   "index": "doaj",
+   "title": "Traumatic knee injury patterns in Anatolian folk dancers: a case series and literature review"
+  },
+  {
+   "url": "https://doi.org/10.5152/rss.2021.21005",
+   "kind": "study",
+   "chars": 2258,
+   "index": "doaj",
+   "title": "Creation of a New Water Exercise Model Including Folk Dances Practices for Adult Groups"
+  },
+  {
+   "url": "https://doi.org/10.26650/JGEOG2024-1233423",
+   "kind": "study",
+   "chars": 1488,
+   "index": "doaj",
+   "title": "Mythological Foundations of Highland Festivals: The Case of The Kadırga Otcu Festival"
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of this dance with its year changed",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "Horon is a group of traditional folk dances from the Eastern Black Sea Region in Turkey.",
+   "stands_on": "https://en.wikipedia.org/wiki/Horon",
+   "said_too": [
+    {
+     "source": "https://de.wikipedia.org/wiki/Horon_(Tanz)",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Horon (türkisch; griechisch χορός, chorós, „Tanz“) ist ein traditioneller türkischer Volkstanz, der an der östlichen Schwarzmeerküste der Türkei verbreitet ist."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "The term horon derives from the Greek word choros, with its earliest Turkic appearance in 1303.",
+   "stands_on": "https://en.wikipedia.org/wiki/Horon",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "In Ordu and Giresun provinces, the dance is called horan.",
+   "stands_on": "https://en.wikipedia.org/wiki/Horon",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Over 50 variations of horon have been identified in a single region.",
+   "stands_on": "https://en.wikipedia.org/wiki/Horon",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Horon involves fast shoulder shimmy, trembling of the entire body, and sudden squats.",
+   "stands_on": "https://en.wikipedia.org/wiki/Horon",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Horon was traditionally danced mainly by fishermen along the Eastern Black Sea coast.",
+   "stands_on": "https://de.wikipedia.org/wiki/Horon_(Tanz)",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Male dancers traditionally wear pitch-black costumes with silver sashes and hoods.",
+   "stands_on": "https://de.wikipedia.org/wiki/Horon_(Tanz)",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Dancers link hands in a line or circle, accelerating as the musician plays faster on the kemençe.",
+   "stands_on": "https://de.wikipedia.org/wiki/Horon_(Tanz)",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The shoulder movements are popularly believed to be inspired by anchovies twitching in nets.",
+   "stands_on": "https://de.wikipedia.org/wiki/Horon_(Tanz)",
+   "said_too": [],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 6,
+  "names_nothing": 0,
+  "from_its_own_source": 4,
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 3,
+  "same": 1,
+  "otherwise": 0,
+  "part": 0,
+  "no": 1,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [
+  {
+   "statement": 4,
+   "source": "https://de.wikipedia.org/wiki/Horon_(Tanz)",
+   "quote": "Der Tanz beginnt meist damit, dass die Tänzer eine gerade Linie oder einen Kreis bilden, sich an den Händen halten und zunächst vor- und zurück schreiten und dabei immer schneller werden. Danach schwingen sie ihre Arme scheinbar willkürlich",
+   "why": "no"
+  }
+ ],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 4,
+  "hal": 1,
+  "eric": 0
+ }
+}

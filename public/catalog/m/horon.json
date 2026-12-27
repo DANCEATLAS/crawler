@@ -2,12 +2,12 @@
  "contract": "da_music_card_v1",
  "slug": "horon",
  "name": "Horon",
- "on_the_starting_line": false,
+ "on_the_starting_line": true,
  "what_this_is": "the music card of this dance; music_cards.json says what a card is, what would fill each missing point, and what is never done",
  "points": {
-  "held": 0,
-  "one_witness": 10,
-  "missing": 19
+  "held": 2,
+  "one_witness": 9,
+  "missing": 18
  },
  "a_first_piece_could_be_asked_for": false,
  "the_music": {
@@ -45,10 +45,11 @@
    "state": "missing"
   },
   "counted": {
-   "state": "one witness",
+   "state": "held",
    "value": "teachers count it aloud to twelve",
    "witnesses": [
-    "the teacher Dance with Devrim , in a filmed lesson"
+    "the teacher Dance with Devrim , in a filmed lesson",
+    "the teacher Folklor Kültür ve Sanat, in a filmed lesson"
    ],
    "count": 10,
    "say_otherwise": 0
@@ -64,17 +65,30 @@
    "state": "missing"
   },
   "where_the_steps_land": {
-   "state": "one witness",
+   "state": "held",
    "value": [
     {
      "step": "Düz Horon",
      "counts": "1-10",
      "teacher": "Dance with Devrim ",
      "lesson": "-f_uw9jXw2k"
+    },
+    {
+     "step": "Step 4",
+     "counts": "1-2-3-4-5-6",
+     "teacher": "Folklor Kültür ve Sanat",
+     "lesson": "37SBbKuXKyA"
+    },
+    {
+     "step": "Basic footwork",
+     "counts": "1-2-3-4-5-6-7-8-9-10",
+     "teacher": "Folklor Kültür ve Sanat",
+     "lesson": "37SBbKuXKyA"
     }
    ],
    "witnesses": [
-    "the teacher Dance with Devrim , in a filmed lesson"
+    "the teacher Dance with Devrim , in a filmed lesson",
+    "the teacher Folklor Kültür ve Sanat, in a filmed lesson"
    ]
   },
   "beat_grids": {
@@ -148,6 +162,10 @@
    "state": "one witness",
    "value": [
     {
+     "call": "1-2-3-4-5-6-7-8-9-10",
+     "teachers": 1
+    },
+    {
      "call": "Sekiz, dokuz, on",
      "teachers": 1
     }
@@ -165,7 +183,13 @@
  },
  "judgement": {
   "by_measure": {
-   "state": "missing"
+   "state": "one witness",
+   "value": [
+    "it is counted as teachers count the dance"
+   ],
+   "witnesses": [
+    "what this card holds twice"
+   ]
   },
   "by_those_who_know": {
    "state": "missing"
@@ -178,5 +202,5 @@
   "the_tradition_is_named": "Turkey, Eastern Black Sea (Pontic)",
   "inscribed_by_unesco": null
  },
- "updated": "2026-12-26"
+ "updated": "2026-12-27"
 }

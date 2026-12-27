@@ -1,0 +1,116 @@
+{
+ "slug": "bulgarian-folk-dance",
+ "version": 4,
+ "fingerprint": "e0177b2c0e5987d5",
+ "asked_at": "2026-12-27T17:41:42Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Bulgarian_folk_dance",
+   "kind": "encyclopedia",
+   "chars": 12462
+  },
+  {
+   "url": "https://fr.wikipedia.org/wiki/Danse_bulgare",
+   "kind": "encyclopedia",
+   "chars": 3909
+  },
+  {
+   "url": "https://doi.org/10.56032/2523-4684.2025.3.15.22",
+   "kind": "study",
+   "chars": 1390,
+   "index": "doaj",
+   "title": "ONTOLOGY FOR DIGITAL TRANSFORMATION OF BULGARIAN DANCE FOLKLORE"
+  },
+  {
+   "url": "http://aawmjournal.com/articles/2019b/Goldberg_AAWM_Vol_7_2.pdf",
+   "kind": "study",
+   "chars": 2214,
+   "index": "doaj",
+   "title": "What’s the Meter of Elenino Horo? Rhythm and Timing in Drumming for a Bulgarian Folk Dance"
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of another dance",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "Bulgarian folk dances are characterized by asymmetrical meters built from combinations of quick and slow beats.",
+   "stands_on": "https://en.wikipedia.org/wiki/Bulgarian_folk_dance",
+   "said_too": [
+    {
+     "source": "https://fr.wikipedia.org/wiki/Danse_bulgare",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Leur caractéristique essentielle est leurs mesures asymétriques, bâties autour de combinaisons variées de temps courts et de temps longs."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "Many Bulgarian dances are line dances where dancers hold hands in straight or curved lines facing the center.",
+   "stands_on": "https://en.wikipedia.org/wiki/Bulgarian_folk_dance",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Dancers use the belt hold (na lesa) by holding the front of the belt of adjacent dancers left arm over right.",
+   "stands_on": "https://en.wikipedia.org/wiki/Bulgarian_folk_dance",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Bulgaria is divided into seven ethnographic regions with distinct dance styles.",
+   "stands_on": "https://en.wikipedia.org/wiki/Bulgarian_folk_dance",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "It is bad manners for new dancers to join a dance line at the head in front of the leader.",
+   "stands_on": "https://en.wikipedia.org/wiki/Bulgarian_folk_dance",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The basic paydushko horo consists of four hop-steps right, four cross steps left, and four hop-steps backward.",
+   "stands_on": "https://en.wikipedia.org/wiki/Bulgarian_folk_dance",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Ensemble Zora in Paris performs choreographies by renowned Bulgarian folk figures Kiril Haralmpiev and Ivan Donev.",
+   "stands_on": "https://fr.wikipedia.org/wiki/Danse_bulgare",
+   "said_too": [],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 1,
+  "names_nothing": 0,
+  "from_its_own_source": 0,
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 2,
+  "same": 1,
+  "otherwise": 0,
+  "part": 0,
+  "no": 0,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 2,
+  "hal": 0,
+  "eric": 0
+ }
+}

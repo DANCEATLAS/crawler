@@ -305,10 +305,10 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Basis: this dance. 1 tutorial(s) of this dance studied · videos studied: 1
+Basis: this dance. 2 tutorial(s) of this dance studied · videos studied: 2
 Counting: 1-2-3-4-5-6-7-8-9-10
-Demonstration: views used by most teachers: back, front; tempo progression: slow → full
-Cues: sa bas sol at sol bas sa at; sa' vur sol havada; sekiz dokuz on
+Demonstration: views used by most teachers: front, back; tempo progression: slow → full
+Cues: sa bas sol at sol bas sa at; sa' vur sol havada; sekiz dokuz on; sa bastm sol ektim; 1-2-3-4-5-6-7-8-9-10
 Common mistakes the studied teachers name: kalçadan atmayın
 
 Sources (3): https://en.wikipedia.org/wiki/Horon; https://www.wikidata.org/wiki/Q3567511; https://de.wikipedia.org/wiki/Horon_(Tanz)

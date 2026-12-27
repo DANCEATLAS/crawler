@@ -95,7 +95,12 @@
     "https://europepmc.org/article/MED/43196329",
     "https://europepmc.org/article/MED/43189016",
     "https://europepmc.org/article/MED/43148143",
-    "https://europepmc.org/article/MED/43106173"
+    "https://europepmc.org/article/MED/43106173",
+    "https://europepmc.org/article/MED/43219571",
+    "https://arxiv.org/abs/2611.23147",
+    "https://europepmc.org/article/MED/43013336",
+    "https://europepmc.org/article/MED/43002740",
+    "https://arxiv.org/abs/2611.10406"
    ],
    "what_dancing_does": [
     "https://europepmc.org/article/MED/42494249",
@@ -112,7 +117,7 @@
    "makers_of_music": "2026-12-24",
    "children_and_devices": "2026-12-25",
    "natural_behaviour_with_a_person": "2026-12-26",
-   "machines_that_befriend": "2026-12-19",
+   "machines_that_befriend": "2026-12-27",
    "what_dancing_does": "2026-12-20"
   },
   "read": {
@@ -122,7 +127,7 @@
    "makers_of_music": 10,
    "children_and_devices": 10,
    "natural_behaviour_with_a_person": 10,
-   "machines_that_befriend": 5,
+   "machines_that_befriend": 10,
    "what_dancing_does": 5
   },
   "kept": {
@@ -132,7 +137,7 @@
    "makers_of_music": 6,
    "children_and_devices": 5,
    "natural_behaviour_with_a_person": 4,
-   "machines_that_befriend": 4,
+   "machines_that_befriend": 9,
    "what_dancing_does": 3
   },
   "found": [
@@ -791,6 +796,86 @@
      "read": "gemini-3.5-flash-lite",
      "confirmed": "gemini-3.1-flash-lite"
     }
+   },
+   {
+    "on": "2026-12-27",
+    "subject": "machines_that_befriend",
+    "title": "Functional outcomes for naturalistic engagement with a purpose-built conversational AI for mental health",
+    "published": "2026-12-12",
+    "journal": "Internet interventions",
+    "address": "https://europepmc.org/article/MED/43219571",
+    "says": "Real-world users of a mental health conversational AI (n = 2071) showed small within-person improvements across functioning indicators and working alliance over four weeks, with active days associated with outcomes.",
+    "touches": "L12.4",
+    "how": "supports",
+    "why": "Shows conversational AI use correlates with small improvements in psychological functioning.",
+    "by": {
+     "read": "gemini-3.5-flash-lite",
+     "confirmed": "gemini-3.1-flash-lite"
+    }
+   },
+   {
+    "on": "2026-12-27",
+    "subject": "machines_that_befriend",
+    "title": "AI Companions for Young Adult Caregivers: Practical Advice, Emotional Depth, and the Limits of Metric Evaluation",
+    "published": "2026-11-17",
+    "journal": "arXiv (a preprint: not reviewed)",
+    "address": "https://arxiv.org/abs/2611.23147",
+    "says": "Fine-tuning an AI companion for young adult caregivers increased practical advice but reduced perceived emotional support compared to the base model, revealing a discrepancy between metric evaluation and user perception.",
+    "touches": "T4",
+    "how": "against",
+    "why": "Highlights the difficulty of balancing practical help and emotional depth in AI companions.",
+    "by": {
+     "read": "gemini-3.5-flash-lite",
+     "confirmed": "gemini-3.1-flash-lite"
+    }
+   },
+   {
+    "on": "2026-12-27",
+    "subject": "machines_that_befriend",
+    "title": "Psychosocial Correlates of AI Chatbot Use for Emotional Support Among Young Adults: Cross-Sectional Study",
+    "published": "2026-11-11",
+    "journal": "JMIR mental health",
+    "address": "https://europepmc.org/article/MED/43013336",
+    "says": "Among young adults in Japan (n = 820), 46.5% reported emotional self-disclosure and 41% reported mental health support via AI chatbots, with greater mental health symptoms associated with increased use.",
+    "touches": "C10",
+    "how": "supports",
+    "why": "Demonstrates that individuals with mental health symptoms frequently turn to AI for emotional disclosure.",
+    "by": {
+     "read": "gemini-3.5-flash-lite",
+     "confirmed": "gemini-3.1-flash-lite"
+    }
+   },
+   {
+    "on": "2026-12-27",
+    "subject": "machines_that_befriend",
+    "title": "Engagement, Feasibility, and Perceived Alliance With a Large Language Model-Enabled Mental Health Voice and Chatbot: Exploratory Longitudinal Observational Study",
+    "published": "2026-11-09",
+    "journal": "JMIR formative research",
+    "address": "https://europepmc.org/article/MED/43002740",
+    "says": "An exploratory longitudinal study of self-referred adults (n = 527) interacting with a multimodal conversational agent tracked engagement, working alliance, and mental health measures over 4 and 8 weeks.",
+    "touches": "L12.4",
+    "how": "supports",
+    "why": "Provides longitudinal data on users engaging with a conversational agent for mental health support.",
+    "by": {
+     "read": "gemini-3.5-flash-lite",
+     "confirmed": "gemini-3.1-flash-lite"
+    }
+   },
+   {
+    "on": "2026-12-27",
+    "subject": "machines_that_befriend",
+    "title": "Early Signals of Problematic AI Use: The Longitudinal Roles of Motivation and Emotional Engagement",
+    "published": "2026-11-07",
+    "journal": "arXiv (a preprint: not reviewed)",
+    "address": "https://arxiv.org/abs/2611.10406",
+    "says": "In a survey of 114 adults, high baseline motivations for engaging with conversational AI predicted later problematic AI use, especially when turning to AI for managing feelings and overcoming difficulties.",
+    "touches": "R5",
+    "how": "supports",
+    "why": "Warns of the risk of unhealthy attachment when AI is used for emotional management.",
+    "by": {
+     "read": "gemini-3.5-flash-lite",
+     "confirmed": "gemini-3.1-flash-lite"
+    }
    }
   ],
   "nights": [
@@ -998,8 +1083,23 @@
     ],
     "how": "read",
     "kept": 3
+   },
+   {
+    "day": "2026-12-27",
+    "subject": "machines_that_befriend",
+    "from_the_second_index": 25,
+    "in_the_index": 50,
+    "given_newest_first": false,
+    "new": 5,
+    "readings": 5,
+    "models": [
+     "gemini-3.5-flash-lite",
+     "gemini-3.1-flash-lite"
+    ],
+    "how": "read",
+    "kept": 5
    }
   ],
-  "turn": 14
+  "turn": 15
  }
 }

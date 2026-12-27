@@ -1,0 +1,116 @@
+{
+ "slug": "country-swing-dance",
+ "version": 4,
+ "fingerprint": "9d2342feb33d4e53",
+ "asked_at": "2026-12-27T17:43:00Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Country_Swing_(dance)",
+   "kind": "encyclopedia",
+   "chars": 1183
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Country_Swing",
+   "kind": "encyclopedia",
+   "chars": 662
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of another dance",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "Country Swing is a country style partner dance danced mostly, but not exclusively, to the Western swing music.",
+   "stands_on": "https://en.wikipedia.org/wiki/Country_Swing_(dance)",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The footwork is simpler compared to mainstream swing dances: quick, quick, slow.",
+   "stands_on": "https://en.wikipedia.org/wiki/Country_Swing_(dance)",
+   "said_too": [
+    {
+     "source": "https://de.wikipedia.org/wiki/Country_Swing",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Country Swing verwendet dieselben Körperbewegungen wie der Jitterbug (eine Vier-Schritt-Version vom East Coast Swing), jedoch mit einer vereinfachten Fußarbeit: schnell, schnell, langsam."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "Country swing is a stationary, rotational partner dance, while two-step is a traditional traveling partner dance that moves counterclockwise around the dance floor in a circle.",
+   "stands_on": "https://en.wikipedia.org/wiki/Country_Swing_(dance)",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "It is danced in a small space, often in crowded spaces, such as bars, and relies on improvisation more than fixed patterns.",
+   "stands_on": "https://en.wikipedia.org/wiki/Country_Swing_(dance)",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Country Swing verwendet dieselben Körperbewegungen wie der Jitterbug (eine Vier-Schritt-Version vom East Coast Swing), jedoch mit einer vereinfachten Fußarbeit: schnell, schnell, langsam.",
+   "stands_on": "https://de.wikipedia.org/wiki/Country_Swing",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Die Einfachheit der Schritte wird durch die häufige Verwendung verschiedener Bewegungen ausgeglichen, bei denen der Partner in die Luft gehoben wird (im Swing als Aerials bekannt, im Country-Tanz, einschließlich Country Swing, als Lifts).",
+   "stands_on": "https://de.wikipedia.org/wiki/Country_Swing",
+   "said_too": [
+    {
+     "source": "https://en.wikipedia.org/wiki/Country_Swing_(dance)",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "The simplicity of the steps is compensated by the extensive use of various movements with the partner lifting into the air (known in swing dancing as Aerials, but in country dancing, including country swing, these movements are called Lifts)."
+    }
+   ],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 4,
+  "names_nothing": 0,
+  "from_its_own_source": 0,
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 5,
+  "same": 2,
+  "otherwise": 0,
+  "part": 1,
+  "no": 1,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [
+  {
+   "statement": 3,
+   "source": "https://de.wikipedia.org/wiki/Country_Swing",
+   "quote": "Er wird auf kleinem Raum getanzt.",
+   "why": "part"
+  },
+  {
+   "statement": 4,
+   "source": "https://en.wikipedia.org/wiki/Country_Swing_(dance)",
+   "quote": "The footwork is simpler compared to mainstream swing dances: quick, quick, slow.",
+   "why": "no"
+  }
+ ],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 0,
+  "hal": 0,
+  "eric": 0
+ }
+}

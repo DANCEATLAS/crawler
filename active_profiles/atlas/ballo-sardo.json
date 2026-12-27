@@ -1,7 +1,29 @@
 {
   "candidate_material": {
-    "interaction_profile": {},
-    "movement_profile": {},
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": [
+        {
+          "description": "Dancers perform collectively in linked closed or open circles and chain formations during communal celebrations.",
+          "source": "https://en.wikipedia.org/wiki/Music_of_Sardinia"
+        }
+      ]
+    },
+    "movement_profile": {
+      "arms_and_hands": "not described in sources",
+      "difficulty": "beginner",
+      "footwork": "not described in sources",
+      "formation_and_space": "Closed or open circle and chain formations.",
+      "hips_and_torso": "not described in sources",
+      "levels_and_jumps": "not described in sources",
+      "partnering": "Group circle holding or open line chain formation.",
+      "posture": "not described in sources",
+      "signature_moves": [],
+      "tempo_feel": "not described in sources",
+      "what_to_avoid": "not described in sources"
+    },
     "music_profile": {
       "instruments": [
         "launeddas",
@@ -25,10 +47,15 @@
       "tempo_bpm": "not described in sources",
       "vocal_style": "Polyphonic throat singing (cantu a tenore with bassu, contra, mesa boghe, boghe) or monodic singing."
     },
-    "teaching": {}
+    "teaching": {
+      "basic_steps": [],
+      "formation": "Closed circle, open circle, or chain formation.",
+      "level_notes": "",
+      "rhythm": "Accompanying music uses continuous melodic variations, polyphonic throat-singing rhythms, or diatonic accordion measures."
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "4c773882466cc618f35dfdc19d8895197bd448d69e0bdf4802fef50795daff9b",
+  "fingerprint": "08152be2c6980ce1d1921298147b8f5098e4a93477e81ab83cd6239b0cffe8ad",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -93,6 +120,6 @@
     "https://it.wikipedia.org/wiki/Musica_della_Sardegna",
     "https://fr.wikipedia.org/wiki/Musique_sarde"
   ],
-  "state": "teaching_withheld",
+  "state": "researching",
   "video_evidence": []
 }

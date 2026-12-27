@@ -1,0 +1,149 @@
+{
+ "slug": "classical-ballet",
+ "version": 4,
+ "fingerprint": "3da941646471a6af",
+ "asked_at": "2026-12-27T17:42:02Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Classical_ballet",
+   "kind": "encyclopedia",
+   "chars": 11529
+  },
+  {
+   "url": "https://es.wikipedia.org/wiki/Ballet_clásico",
+   "kind": "encyclopedia",
+   "chars": 6680
+  },
+  {
+   "url": "https://it.wikipedia.org/wiki/Danza_accademica",
+   "kind": "encyclopedia",
+   "chars": 7999
+  },
+  {
+   "url": "https://doi.org/10.12697/SSS.2003.31.2.05",
+   "kind": "study",
+   "chars": 1891,
+   "index": "doaj",
+   "title": "Об общих графических закономерностях восприятия живописи и балета: мнемоническая форма танца [On some graphic regularities of perception in painting and dance: Mnemonic form of dance]"
+  },
+  {
+   "url": "https://theses.hal.science/tel-03495805v1",
+   "kind": "study",
+   "chars": 3000,
+   "index": "hal",
+   "title": "Entre essence et historicité de la danse classique : le « néo-classique » du XX e siècle à nos jours / Between essence and historicity of classical dance: the “neo-classical” from the 20th century to "
+  },
+  {
+   "url": "https://eric.ed.gov/?id=EJ851733",
+   "kind": "study",
+   "chars": 784,
+   "index": "eric",
+   "title": "Laban Movement Analysis Approach to Classical Ballet Pedagogy"
+  },
+  {
+   "url": "http://www.rbne.com.br/index.php/rbne/article/view/533",
+   "kind": "study",
+   "chars": 2932,
+   "index": "doaj",
+   "title": "Consumo alimentar, perfil antropométrico e imagem corporal de bailarinas clássicas do Vale do São Francisco"
+  },
+  {
+   "url": "https://eric.ed.gov/?id=ED288756",
+   "kind": "study",
+   "chars": 1479,
+   "index": "eric",
+   "title": "Public Participation in Classical Ballet: A Special Analysis of the Ballet Data Collected in the 1982 and 1985 Survey of Public Participation in the Arts."
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of this dance with its year changed",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "Classical ballet is any of the traditional, formal styles of ballet that exclusively employ classical ballet technique.",
+   "stands_on": "https://en.wikipedia.org/wiki/Classical_ballet",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The world's first ballet school, the Académie Royale de Danse, was established by King Louis XIV in 1661.",
+   "stands_on": "https://en.wikipedia.org/wiki/Classical_ballet",
+   "said_too": [
+    {
+     "source": "https://es.wikipedia.org/wiki/Ballet_clásico",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Debido a esto, se creó la primera escuela de ballet la Académie Royale de Danse, fue establecida por el rey Luis XIV en 1661."
+    },
+    {
+     "source": "https://it.wikipedia.org/wiki/Danza_accademica",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Luigi XIV, tra le tante Accademie istituite per sua volontà, creò nel 1661 anche quella dedicata al ballo, l'Académie Royale de danse."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "Pierre Beauchamp revolutionized ballet technique by inventing the five positions (first, second, third, fourth and fifth) of ballet.",
+   "stands_on": "https://en.wikipedia.org/wiki/Classical_ballet",
+   "said_too": [],
+   "said_otherwise": [
+    {
+     "source": "https://it.wikipedia.org/wiki/Danza_accademica",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Nell'ambito dell'Académie Royale, il maestro e coreografo Pierre Beauchamp codificò la gran parte dei passi principali e le sei posizioni dei piedi e le cinque delle braccia classiche."
+    }
+   ]
+  },
+  {
+   "text": "A distinctive feature of ballet technique is turnout; which is the outward rotation of the legs and feet emanating from the hip.",
+   "stands_on": "https://en.wikipedia.org/wiki/Classical_ballet",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Pointe technique is the part of ballet technique that concerns pointe work, in which a ballet dancer supports all body weight on the tips of fully extended feet.",
+   "stands_on": "https://en.wikipedia.org/wiki/Classical_ballet",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The traditional ballet masters of the eighteenth century played the violin for their own ballet classes.",
+   "stands_on": "https://en.wikipedia.org/wiki/Classical_ballet",
+   "said_too": [],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 6,
+  "names_nothing": 0,
+  "from_its_own_source": 2,
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 5,
+  "same": 2,
+  "otherwise": 1,
+  "part": 0,
+  "no": 0,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 10,
+  "hal": 9,
+  "eric": 8
+ }
+}

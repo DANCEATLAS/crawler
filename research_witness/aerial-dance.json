@@ -1,0 +1,141 @@
+{
+ "slug": "aerial-dance",
+ "version": 4,
+ "fingerprint": "7dcd416257adb0ae",
+ "asked_at": "2026-12-27T17:38:56Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Aerial_dance",
+   "kind": "encyclopedia",
+   "chars": 6865
+  },
+  {
+   "url": "https://es.wikipedia.org/wiki/Danza_aérea",
+   "kind": "encyclopedia",
+   "chars": 8000
+  },
+  {
+   "url": "https://fr.wikipedia.org/wiki/Danse_aérienne",
+   "kind": "encyclopedia",
+   "chars": 7262
+  },
+  {
+   "url": "https://doi.org/10.30958/ajha.3-2-3",
+   "kind": "study",
+   "chars": 942,
+   "index": "doaj",
+   "title": "Realigning Vertical Dance on a Horizontal Continuum"
+  },
+  {
+   "url": "https://eric.ed.gov/?id=EJ1384519",
+   "kind": "study",
+   "chars": 1091,
+   "index": "eric",
+   "title": "The Gift of Embracing Risk: Responsibility as Practice in Aerial Dance"
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of this dance with its year changed",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "Aerial modern dance was first recognized as a subgenre in the United States during the 1970s.",
+   "stands_on": "https://en.wikipedia.org/wiki/Aerial_dance",
+   "said_too": [
+    {
+     "source": "https://fr.wikipedia.org/wiki/Danse_aérienne",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "La danse aérienne est un mouvement reconnu pour la première fois aux États-Unis dans les années 1970."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "Trisha Brown created suspended equipment pieces between 1968 and 1971.",
+   "stands_on": "https://en.wikipedia.org/wiki/Aerial_dance",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Terry Sendgraff invented the motivity trapeze by connecting ropes to a single point.",
+   "stands_on": "https://en.wikipedia.org/wiki/Aerial_dance",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Aerial silks require minimum fabric lengths of 16 meters folded double.",
+   "stands_on": "https://es.wikipedia.org/wiki/Danza_aérea",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Frequent Flyers Productions produces an annual Aerial Dance Festival in Boulder since July 1999.",
+   "stands_on": "https://en.wikipedia.org/wiki/Aerial_dance",
+   "said_too": [
+    {
+     "source": "https://fr.wikipedia.org/wiki/Danse_aérienne",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "À Boulder, Frequent Flyers Productions produit le Festival de danse aérienne qui a lieu chaque année depuis sa création en juillet 1999."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "Aerial dance relies on equipment suspended from ceilings or vertical outdoor walls.",
+   "stands_on": "https://fr.wikipedia.org/wiki/Danse_aérienne",
+   "said_too": [],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 6,
+  "names_nothing": 0,
+  "from_its_own_source": 0,
+  "not_in_the_source": 1,
+  "reached_the_second_reader": 6,
+  "same": 2,
+  "otherwise": 0,
+  "part": 2,
+  "no": 0,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [
+  {
+   "statement": 1,
+   "source": "https://fr.wikipedia.org/wiki/Danse_aérienne",
+   "quote": "Trisha Brown est reconnue comme l'une des chorégraphies fondatrices de la danse aérienne. Elle a qualifié ses danses (1968-1971) de « pièces d'équipement ».",
+   "why": "not in the source word for word"
+  },
+  {
+   "statement": 2,
+   "source": "https://fr.wikipedia.org/wiki/Danse_aérienne",
+   "quote": "Une autre influence précoce sur la danse moderne aérienne, Terry Sendgraff, est crédité d'avoir inventé le trapèze « motricité ».",
+   "why": "part"
+  },
+  {
+   "statement": 5,
+   "source": "https://en.wikipedia.org/wiki/Aerial_dance",
+   "quote": "The choreography incorporates an apparatus that is often attached to the ceiling, allowing performers to explore space in three dimensions.",
+   "why": "part"
+  }
+ ],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 1,
+  "hal": 0,
+  "eric": 1
+ }
+}

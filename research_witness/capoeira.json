@@ -1,8 +1,8 @@
 {
  "slug": "capoeira",
  "version": 4,
- "fingerprint": "a5e2a5e72c4e757c",
- "asked_at": "2026-12-18T19:17:57Z",
+ "fingerprint": "43f02553666f008f",
+ "asked_at": "2026-12-27T17:37:11Z",
  "human_verified": false,
  "read_against": [
   {
@@ -38,7 +38,7 @@
   {
    "url": "https://archive.org/details/ERIC_ED459116",
    "kind": "book",
-   "chars": 4365
+   "chars": 3893
   },
   {
    "url": "https://doi.org/10.62174/avatares.2024.9480",
@@ -87,13 +87,7 @@
  ],
  "statements": [
   {
-   "text": "Capoeira is an Afro-Brazilian martial art and game that includes elements of dance, acrobatics, music, and spirituality.",
-   "stands_on": "https://en.wikipedia.org/wiki/Capoeira",
-   "said_too": [],
-   "said_otherwise": []
-  },
-  {
-   "text": "The art was first mentioned in a judicial document in 1789 as a grave crime.",
+   "text": "Capoeira was first mentioned in a judicial document in 1789 as a grave crime.",
    "stands_on": "https://en.wikipedia.org/wiki/Capoeira",
    "said_too": [],
    "said_otherwise": [
@@ -106,53 +100,52 @@
    ]
   },
   {
-   "text": "In the 19th century, capoeiristas in Rio used straight razors as weapons, sometimes held between their toes.",
+   "text": "In the 19th century, capoeiristas used straight razors integrated into their footwork.",
    "stands_on": "https://en.wikipedia.org/wiki/Capoeira",
    "said_too": [],
    "said_otherwise": []
   },
   {
-   "text": "Mestre Bimba established the first formal capoeira school in 1932.",
+   "text": "Mestre Bimba created the first formal teaching method for capoeira in the 1930s.",
    "stands_on": "https://en.wikipedia.org/wiki/Capoeira",
    "said_too": [],
-   "said_otherwise": [
-    {
-     "source": "https://pt.wikipedia.org/wiki/Capoeira",
-     "kind": "encyclopedia",
-     "the_same_encyclopedia": true,
-     "quote": "Esta última foi criada em Salvador, cidade onde foi fundada a primeira academia/escola de capoeira do Brasil, em 1937."
-    }
-   ]
+   "said_otherwise": []
   },
   {
-   "text": "The Capoeira circle was inscribed on the UNESCO Representative List in 2014.",
+   "text": "Capoeira was legalized and promoted as a national sport in 1937.",
+   "stands_on": "https://en.wikipedia.org/wiki/Capoeira",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The berimbau is the primary instrument that guides the capoeira game.",
+   "stands_on": "https://en.wikipedia.org/wiki/Capoeira",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "UNESCO recognized the capoeira circle as intangible cultural heritage in 2014.",
    "stands_on": "https://ich.unesco.org/en/RL/00892",
    "said_too": [
     {
-     "source": "https://es.wikipedia.org/wiki/Capoeira",
+     "source": "https://pt.wikipedia.org/wiki/Capoeira",
      "kind": "encyclopedia",
      "the_same_encyclopedia": false,
-     "quote": "La Roda de capoeira (círculo de personas haciendo Capoeira) fue declarada Patrimonio Cultural Inmaterial de la Humanidad por la Unesco el 26 de noviembre de 2014."
+     "quote": "E em novembro de 2014, recebeu o título de Patrimônio Cultural Imaterial da Humanidade pela UNESCO."
     }
    ],
-   "said_otherwise": []
-  },
-  {
-   "text": "Capoeira is practiced today as a living tradition worldwide.",
-   "stands_on": "https://en.wikipedia.org/wiki/Capoeira",
-   "said_too": [],
    "said_otherwise": []
   }
  ],
  "tally": {
-  "offered": 5,
+  "offered": 6,
   "names_nothing": 0,
   "from_its_own_source": 0,
-  "not_in_the_source": 1,
-  "reached_the_second_reader": 5,
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 7,
   "same": 1,
-  "otherwise": 2,
-  "part": 0,
+  "otherwise": 1,
+  "part": 3,
   "no": 0,
   "the_two_differed": 0,
   "not_judged": 0,
@@ -160,10 +153,22 @@
  },
  "refused": [
   {
-   "statement": 4,
+   "statement": 2,
+   "source": "https://de.wikipedia.org/wiki/Capoeira",
+   "quote": "Bimba (Capoeira Regional) und Pastinha (Capoeira Angola) ersannen ungefähr gleichzeitig eine systematische Methode, Capoeira zu vermitteln und in Schulen zu lehren; vorher wurden die Techniken durch Nachahmen erlernt.",
+   "why": "part"
+  },
+  {
+   "statement": 3,
    "source": "https://pt.wikipedia.org/wiki/Capoeira",
-   "quote": "E em novembro de 2014, recebeu o título de Patrimônio Cultural Imaterial da Humanidad pela UNESCO.",
-   "why": "not in the source word for word"
+   "quote": "Esta última foi criada em Salvador, cidade onde foi fundada a primeira academia/escola de capoeira do Brasil, em 1937.",
+   "why": "part"
+  },
+  {
+   "statement": 4,
+   "source": "https://es.wikipedia.org/wiki/Capoeira",
+   "quote": "Su práctica se desarrolla con música tradicional de tambores, el berimbau (instrumento musical en forma de arco, procedente del hungu tradicional angoleño), y canto.",
+   "why": "part"
   }
  ],
  "verdict": "read",

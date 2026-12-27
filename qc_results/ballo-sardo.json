@@ -1,6 +1,6 @@
 {
  "slug": "ballo-sardo",
- "qc_at": "2026-12-26T16:28:48Z",
+ "qc_at": "2026-12-27T16:56:43Z",
  "version": "v3.3",
  "judge_version": "j3",
  "publish_gate": "publish",
@@ -84,7 +84,7 @@
   {
    "gate": "sacred_handled",
    "ok": true,
-   "detail": "sacred=True cues=['sacred', 'ceremon', 'religious'] read=None"
+   "detail": "sacred=False cues=['sacred', 'ceremon', 'religious'] read=open"
   }
  ],
  "judge": {
@@ -103,13 +103,12 @@
   "verdict": "publish",
   "notes": "Exceptionally detailed and well-sourced profile adhering closely to all evidence claims."
  },
- "judge_reused": false,
+ "judge_reused": true,
  "duplicate_of": null,
- "is_sacred": true,
- "restriction": null,
+ "is_sacred": false,
+ "restriction": "open",
  "reasons": [
-  "judge_score=9.55",
-  "sacred"
+  "judge_score=9.55"
  ],
  "citation": {
   "claims": 7,

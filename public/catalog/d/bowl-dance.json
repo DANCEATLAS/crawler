@@ -63,7 +63,7 @@
  },
  "readiness": {
   "standard": "AR-2",
-  "have": 2,
+  "have": 8,
   "of": 15,
   "missing": [
    {
@@ -83,30 +83,6 @@
     "label": "the steps with their counts"
    },
    {
-    "key": "posture",
-    "label": "posture"
-   },
-   {
-    "key": "arms",
-    "label": "arms and hands"
-   },
-   {
-    "key": "formation",
-    "label": "formation and use of space"
-   },
-   {
-    "key": "signature_moves",
-    "label": "two or more signature moves"
-   },
-   {
-    "key": "rhythm",
-    "label": "tempo, meter or the teacher's count"
-   },
-   {
-    "key": "sound",
-    "label": "the instruments and what the music sounds like"
-   },
-   {
     "key": "lesson_plan",
     "label": "ordered basic steps or a lesson ladder"
    },
@@ -118,8 +94,67 @@
     "key": "study_video",
     "label": "a lesson the machine studied, with timestamps"
    }
-  ]
+  ],
+  "via": {
+   "posture": "performance",
+   "arms": "performance",
+   "formation": "performance",
+   "signature_moves": "performance",
+   "rhythm": "performance",
+   "sound": "performance"
+  }
  },
- "fingerprint": "4df1cc878f652418",
- "updated": "2026-12-22"
+ "performances": [
+  {
+   "youtube_id": "LLQC_EZZHzQ",
+   "url": "https://www.youtube.com/watch?v=LLQC_EZZHzQ",
+   "analysed_on": "2026-12-27",
+   "observation": {
+    "setting": "stage with dark wooden floor and magenta background screen in a theater",
+    "dancers": "three female dancers in group",
+    "formation_and_space": "horizontal line across the stage, turning and shifting positions",
+    "posture": "upright torso, soft knees, weight centered over feet",
+    "footwork": "gliding steps and rapid turns keeping feet close to the floor; exact weight transfers cannot be clearly seen due to long skirts and camera distance",
+    "arms_and_hands": "arms extended gracefully at shoulder height or curved, holding stacks of bowls on heads and loose bowls in hands",
+    "hips_and_torso": "minimal torso movement, controlled upright posture while turning",
+    "partnering": "none",
+    "levels_jumps_turns": "full circular turns, deep kneeling dips and floor drops to one knee",
+    "costume_and_props": "teal-to-white gradient long-sleeved dresses with flared skirts and decorative belts, hair ornaments; stacks of bowls balanced on head and held in hands",
+    "cannot_infer": "exact footwork details and weight transfers are obscured by long skirts and low camera resolution.",
+    "music_heard": {
+     "instruments": [
+      "stringed instruments",
+      "percussion"
+     ],
+     "vocals": "chorus",
+     "tempo_feel": "moderate",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 27,
+      "end_s": 35,
+      "what": "three dancers spinning in place with arms extended while balancing bowls on their heads"
+     },
+     {
+      "start_s": 105,
+      "end_s": 113,
+      "what": "dancers dropping to one knee while gracefully extending arms and skirts outward"
+     },
+     {
+      "start_s": 242,
+      "end_s": 249,
+      "what": "dancers tossing individual bowls into the air and catching them while holding stacks on their heads"
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
+ "fingerprint": "384280c65b261e9c",
+ "updated": "2026-12-27"
 }

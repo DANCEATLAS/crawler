@@ -1,68 +1,63 @@
 {
   "candidate_material": {
     "interaction_profile": {
-      "feedback_rules": [],
+      "feedback_rules": [
+        {
+          "description": "Dancers must maintain shoulder contact and synchronize figures through shoulder cues without breaking the line.",
+          "source": "https://es.wikipedia.org/wiki/Hasapiko"
+        }
+      ],
       "learning_units": [],
       "prerequisites": [],
-      "social_formats": []
+      "social_formats": [
+        {
+          "description": "Performed by one or more dancers in a row side-by-side using shoulder hold, improvising sequences via shoulder taps.",
+          "source": "https://es.wikipedia.org/wiki/Hasapiko"
+        }
+      ]
     },
     "movement_profile": {
-      "arms_and_hands": "Hands placed on the shoulders of the dancers on either side",
+      "arms_and_hands": "Hands placed directly on the shoulders of neighboring dancers",
       "difficulty": "intermediate",
-      "footwork": "Fast, synchronized steps; specific footwork not detailed in sources beyond its 2/4 timing",
-      "formation_and_space": "Line or open circle; can be stationary or move laterally",
-      "hips_and_torso": "Stable, moving in unison with the line",
+      "footwork": "not described in sources",
+      "formation_and_space": "Stationary side-by-side line formation",
+      "hips_and_torso": "not described in sources",
       "levels_and_jumps": "not described in sources",
-      "partnering": "Group connection via shoulder hold",
-      "posture": "Upright, connected to neighbors through the shoulders",
+      "partnering": "Dancers link across shoulders and communicate step changes via shoulder taps",
+      "posture": "Side-by-side stance with arms extended along neighbors' shoulders",
       "signature_moves": [
         {
-          "description": "The lead dancer taps the shoulder of the next dancer to signal a change in the step variation.",
-          "name": "Shoulder Tap Signal"
+          "description": "Dancers improvise variations and signal sequence changes by tapping on their partners' shoulders.",
+          "name": "Shoulder-tap cues"
         }
       ],
-      "tempo_feel": "Grigoro (fast) and energetic",
-      "what_to_avoid": "Breaking the shoulder-hold connection or falling out of sync with the 2/4 pulse"
+      "tempo_feel": "Fast and energetic",
+      "what_to_avoid": "Failing to maintain the shoulder hold or missing physical shoulder-tap cues that coordinate group changes."
     },
     "music_profile": {
-      "instruments": [
-        "Bouzouki",
-        "Guitar",
-        "Baglamas"
-      ],
+      "instruments": [],
       "meter": "2/4",
       "mood_keywords": [
-        "energetic",
-        "driving",
-        "communal",
-        "fast"
+        "fast",
+        "lively",
+        "driving"
       ],
-      "musical_form": "8-bar phrases with occasional 6-bar insertions",
-      "reference_recordings": [
-        {
-          "artist": "Mikis Theodorakis",
-          "title": "Zorba's Dance"
-        }
-      ],
-      "rhythm_pattern": "Driving 2/4 beat with 8-measure or occasional 6-measure phrases",
-      "sound_description": "A driving, high-tempo 2/4 rhythm led by the sharp, metallic pluck of the bouzouki, creating a sense of accelerating momentum.",
-      "tempo_bpm": "Fast",
-      "vocal_style": "Rebetiko or Laiko style"
+      "musical_form": "Commonly structured around 8-measure phrases, occasionally inserting 6-measure phrases",
+      "reference_recordings": [],
+      "rhythm_pattern": "not described in sources",
+      "sound_description": "not described in sources",
+      "tempo_bpm": "not described in sources",
+      "vocal_style": "not described in sources"
     },
     "teaching": {
-      "basic_steps": [
-        "Stand in a line or open circle",
-        "Place hands on the shoulders of neighbors",
-        "Execute synchronized steps in 2/4 time",
-        "Follow the lead dancer's shoulder-tap signals for variations"
-      ],
-      "formation": "Line or open circle with shoulder hold",
-      "level_notes": "The fast tempo requires agility, but the basic steps are more accessible than the slow, heavy hasapiko.",
+      "basic_steps": [],
+      "formation": "Line of dancers side-by-side with shoulder hold (hands on neighboring dancers' shoulders)",
+      "level_notes": "Execution requires close attention to the lead dancer's shoulder-tap signals to transition through standard step combinations.",
       "rhythm": "2/4 meter"
     }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "c557fafda9377f7b8deae76aba3c31e26ba528d60ea1c7081e2b28339b23ce78",
+  "fingerprint": "306584896780d19a120c2a182e550e828b7e0c5008c0d6d927ef97ea4fbf881e",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -70,8 +65,10 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
-      "Investigate: How do the shoulder-tap signals vary between different regional groups? Evidence needed: https://es.wikipedia.org/wiki/Hasapiko"
+      "movement: footwork",
+      "music_structure: rhythm_pattern, sound_description",
+      "interaction: learning_units, prerequisites",
+      "Investigate: What specific tapping patterns on the shoulder signal which standard step variations to neighboring dancers? Evidence needed: Fieldwork ethnographies or instructional guides documenting Greek guild and urban folk dance signals."
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -86,8 +83,7 @@
       "Two musically reviewed choices with composition AND recording rights for intended uses"
     ],
     "video": [
-      "Compare independent teachers/variants; preserve unique methods",
-      "Investigate: What are the specific 'standard figures' (Grundfiguren) mentioned in the German source? Evidence needed: https://de.wikipedia.org/wiki/Chasapiko"
+      "Compare independent teachers/variants; preserve unique methods"
     ]
   },
   "id": "atlas:hasaposerviko",
@@ -100,22 +96,13 @@
   "name": "Hasaposerviko",
   "open_questions": [
     {
-      "domain": "video",
-      "id": "7610624aed0c43cd",
-      "next_evidence": "https://de.wikipedia.org/wiki/Chasapiko",
-      "question": "What are the specific 'standard figures' (Grundfiguren) mentioned in the German source?",
-      "source": "https://de.wikipedia.org/wiki/Chasapiko",
-      "status": "candidate_unreviewed",
-      "why_needed": "To provide a concrete syllabus for teaching beyond the basic 2/4 pulse."
-    },
-    {
       "domain": "research",
-      "id": "08c2d60d43a322fc",
-      "next_evidence": "https://es.wikipedia.org/wiki/Hasapiko",
-      "question": "How do the shoulder-tap signals vary between different regional groups?",
+      "id": "e8e8b22cba7b4e29",
+      "next_evidence": "Fieldwork ethnographies or instructional guides documenting Greek guild and urban folk dance signals.",
+      "question": "What specific tapping patterns on the shoulder signal which standard step variations to neighboring dancers?",
       "source": "https://es.wikipedia.org/wiki/Hasapiko",
       "status": "candidate_unreviewed",
-      "why_needed": "To understand the improvisational communication system used by lead dancers."
+      "why_needed": "Shoulder taps direct line synchronization and improvised variation order during performance."
     }
   ],
   "research_file": "research_results/hasaposerviko.json",

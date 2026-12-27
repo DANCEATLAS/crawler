@@ -1,0 +1,159 @@
+{
+ "slug": "dangdut",
+ "version": 4,
+ "fingerprint": "7cba3cbbf33e093f",
+ "asked_at": "2026-12-27T17:43:17Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Dangdut",
+   "kind": "encyclopedia",
+   "chars": 6642
+  },
+  {
+   "url": "https://fr.wikipedia.org/wiki/Dangdut",
+   "kind": "encyclopedia",
+   "chars": 898
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Dangdut",
+   "kind": "encyclopedia",
+   "chars": 3360
+  },
+  {
+   "url": "https://doi.org/10.26721/spafajournal.0pzoweu6wt",
+   "kind": "study",
+   "chars": 3000,
+   "index": "doaj",
+   "title": "Can We Dance While Seeing the Screen? Liveness in Three Dangdut Performances During the Covid-19 | Dapatkah kita berjoged sambil Menonton Layar: Liveness pada Tiga Pertunjukan Dangdut selama Covid-19"
+  },
+  {
+   "url": "https://doi.org/10.33153/dewaruci.v6i1.843",
+   "kind": "study",
+   "chars": 1717,
+   "index": "doaj",
+   "title": "KREATIVITAS GUGUM GUMBIRA DALAM PENCIPTAAN JAIPONGAN"
+  },
+  {
+   "url": "https://doi.org/10.3390/rel12040264",
+   "kind": "study",
+   "chars": 1261,
+   "index": "doaj",
+   "title": "Shall We Dance? Defining Sexuality and Controlling the Body in Contemporary Indonesia"
+  },
+  {
+   "url": "https://doi.org/10.22202/mamangan.v9i1.3347",
+   "kind": "study",
+   "chars": 1334,
+   "index": "doaj",
+   "title": "Differrences in The Meaning Dolalak Dance in PurworejoDistrick, Central Java Province"
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of another dance",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "Dangdut is a genre of Indonesian folk music that is partly derived and fused from Hindustani, Arabic, and, to a lesser extent, Javanese, Malay, Minangkabau, Sundanese and local folk music.",
+   "stands_on": "https://en.wikipedia.org/wiki/Dangdut",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The term dangdut is an onomatopoeia for the sound of the tabla (also known as gendang) drum, which is written dang and ndut.",
+   "stands_on": "https://en.wikipedia.org/wiki/Dangdut",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Dangdut is also the name of the dance that one performs while listening to this music.",
+   "stands_on": "https://fr.wikipedia.org/wiki/Dangdut",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Musically, dangdut is characterized by a special rhythm in which the first beat of a 4/4 bar is light and the fourth beat is strongly emphasized.",
+   "stands_on": "https://de.wikipedia.org/wiki/Dangdut",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The popularity of dangdut peaked in the 1970s and 1980s, but emerged in the late 1960s.",
+   "stands_on": "https://en.wikipedia.org/wiki/Dangdut",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Dangdut remains an integral part of Indonesian life and pop culture despite conservative Muslim concerns over the supposed vulgarity of some performances.",
+   "stands_on": "https://en.wikipedia.org/wiki/Dangdut",
+   "said_too": [],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 7,
+  "names_nothing": 0,
+  "from_its_own_source": 1,
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 7,
+  "same": 0,
+  "otherwise": 0,
+  "part": 5,
+  "no": 0,
+  "the_two_differed": 1,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [
+  {
+   "statement": 1,
+   "source": "https://fr.wikipedia.org/wiki/Dangdut",
+   "quote": "Son nom est formé des onomatopées \"dang\", censée reproduire le son d'une frappe du bout des doigts sur le bord de la peau d'un kendang (un tambour) et \"dut\", censée être le son produit par le frottement de la paume sur le milieu de la peau.",
+   "why": "part"
+  },
+  {
+   "statement": 1,
+   "source": "https://de.wikipedia.org/wiki/Dangdut",
+   "quote": "Das Wort dangdut bezieht sich onomatopoetisch auf den charakteristisch schaukelnden geradzahligen Takt, der mit dem Schlagzeug akzentuiert wird.",
+   "why": "the two readers differed"
+  },
+  {
+   "statement": 4,
+   "source": "https://fr.wikipedia.org/wiki/Dangdut",
+   "quote": "Le dangdut est en effet apparu dans les années 1960, comme adaptation de la musique de film indienne.",
+   "why": "part"
+  },
+  {
+   "statement": 4,
+   "source": "https://de.wikipedia.org/wiki/Dangdut",
+   "quote": "Dangdut ist einer der populärsten Stile der indonesischen Musik, der sich zu Beginn der 1970er Jahre in Indonesien sowie in geringerem Maß in Malaysia und Teilen der Philippinen verbreitete.",
+   "why": "part"
+  },
+  {
+   "statement": 5,
+   "source": "https://de.wikipedia.org/wiki/Dangdut",
+   "quote": "Deshalb wurde der Dangdut-Kampungan von Vertretern der Mittelschicht, aber vor allem auch von muslimischen Extremisten als schmutzig oder sogar verboten (haram) bezeichnet.",
+   "why": "part"
+  },
+  {
+   "statement": 5,
+   "source": "https://doi.org/10.3390/rel12040264",
+   "quote": "The condemnation of dangdut singer Inul Daratista, and her ‘drill dance’, is one of many examples of such suppression.",
+   "why": "part"
+  }
+ ],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 4,
+  "hal": 0,
+  "eric": 0
+ }
+}

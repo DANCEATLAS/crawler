@@ -1,0 +1,133 @@
+{
+ "slug": "baladi",
+ "version": 4,
+ "fingerprint": "91096e0f3efb699b",
+ "asked_at": "2026-12-27T17:39:25Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Baladi",
+   "kind": "encyclopedia",
+   "chars": 6162
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Baladi",
+   "kind": "encyclopedia",
+   "chars": 6618
+  },
+  {
+   "url": "https://it.wikipedia.org/wiki/Baladi",
+   "kind": "encyclopedia",
+   "chars": 5879
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of another dance",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "Baladi is a style of Egyptian folk dance from the early 20th century.",
+   "stands_on": "https://en.wikipedia.org/wiki/Baladi",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The dance is more stationary than Raqs Sharqi and focuses on hip movements.",
+   "stands_on": "https://en.wikipedia.org/wiki/Baladi",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The dancer maintains a heavy, grounded feeling.",
+   "stands_on": "https://en.wikipedia.org/wiki/Baladi",
+   "said_too": [
+    {
+     "source": "https://it.wikipedia.org/wiki/Baladi",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "La danza Baladi ha un forte sentimento, con la ballerina che appare rilassata e fortemente legata al terreno."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "A Baladi improvisation typically follows a structured progression.",
+   "stands_on": "https://en.wikipedia.org/wiki/Baladi",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The Masmoudi Sogheir rhythm is frequently referred to as the Baladi rhythm.",
+   "stands_on": "https://en.wikipedia.org/wiki/Baladi",
+   "said_too": [
+    {
+     "source": "https://it.wikipedia.org/wiki/Baladi",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "In Occidente il ritmo Masmoudi Sogheir (\"piccolo Masmoudi\") nella musica araba viene spesso definito \"baladi\", perché è comunemente usato nella musica baladi."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "The dance is considered the 'Blues of Egypt' due to its melancholic nature.",
+   "stands_on": "https://de.wikipedia.org/wiki/Baladi",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The Shamadan variant involves balancing a candelabra on the head.",
+   "stands_on": "https://de.wikipedia.org/wiki/Baladi",
+   "said_too": [],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 7,
+  "names_nothing": 0,
+  "from_its_own_source": 2,
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 6,
+  "same": 2,
+  "otherwise": 0,
+  "part": 3,
+  "no": 0,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [
+  {
+   "statement": 0,
+   "source": "https://it.wikipedia.org/wiki/Baladi",
+   "quote": "Baladi, in arabo بلدي‎? baladī, aggettivo relativo per \"città\", \"locale\", \"rurale\", paragonabile alla parola \"popolare\" in italiano, con una connotazione di classe inferiore, può riferirsi a uno stile musicale egiziano, lo stile popolare de",
+   "why": "part"
+  },
+  {
+   "statement": 1,
+   "source": "https://it.wikipedia.org/wiki/Baladi",
+   "quote": "È più stazionario del raqs sharqi, con un uso limitato delle braccia e l'attenzione è rivolta ai movimenti dell'anca.",
+   "why": "part"
+  },
+  {
+   "statement": 3,
+   "source": "https://it.wikipedia.org/wiki/Baladi",
+   "quote": "Questa è una forma strutturata di improvvisazione musicale, di solito tra un suonatore di tabla e un fisarmonicista o un sassofonista",
+   "why": "part"
+  }
+ ],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 0,
+  "hal": 0,
+  "eric": 0
+ }
+}

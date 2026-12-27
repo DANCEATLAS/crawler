@@ -4,7 +4,6 @@
  "name": "Hasapiko",
  "state": "building",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
- "same_as": "hasaposerviko",
  "countries": [
   "GR"
  ],
@@ -229,27 +228,18 @@
  },
  "readiness": {
   "standard": "AR-2",
-  "have": 11,
+  "have": 14,
   "of": 15,
   "missing": [
-   {
-    "key": "footwork_counts",
-    "label": "the steps with their counts"
-   },
-   {
-    "key": "signature_moves",
-    "label": "two or more signature moves"
-   },
-   {
-    "key": "lesson_plan",
-    "label": "ordered basic steps or a lesson ladder"
-   },
    {
     "key": "picture",
     "label": "a licensed picture or licensed footage"
    }
   ],
   "via": {
+   "footwork_counts": "lesson",
+   "signature_moves": "lesson",
+   "lesson_plan": "lesson",
    "study_video": "lesson"
   }
  },
@@ -285,9 +275,32 @@
    ],
    "steps": [
     {
-     "name": "Hasapiko Vathi",
-     "counts": "1 to 11",
-     "description": "Traditional line dance steps including forward movement, kicks, sweeps, and rocks."
+     "name": "Step forward",
+     "counts": "1-2-3-4",
+     "description": "Left foot steps forward, right foot follows, left foot steps forward, right foot extends forward; Moving forward in a line",
+     "t": "1:21",
+     "seconds": 81
+    },
+    {
+     "name": "Sweep",
+     "counts": "1-2-3-4",
+     "description": "Left foot steps forward, right foot sweeps, left foot steps forward, right foot extends forward; Moving forward in a line",
+     "t": "1:31",
+     "seconds": 91
+    },
+    {
+     "name": "Step and kick",
+     "counts": "1-2-3-4-5-6-7-8-9",
+     "description": "Left foot steps forward, right foot steps forward, left foot steps forward, right foot kicks, left foot steps forward, right foot steps forward, left foot steps forward, right foot kicks, left foot st",
+     "t": "1:54",
+     "seconds": 114
+    },
+    {
+     "name": "Rock",
+     "counts": "1-2-3-4-5-6-7-8-9-10-11",
+     "description": "Left foot steps forward, right foot steps forward, left foot steps forward, right foot kicks, left foot steps forward, right foot kicks, left foot steps forward, right foot steps forward, left foot st",
+     "t": "2:43",
+     "seconds": 163
     }
    ],
    "cues": [
@@ -321,9 +334,181 @@
      "verification": "model_candidate"
     }
    ],
+   "steps_read": {
+    "readings": 2,
+    "by": [
+     "gemini-3.5-flash-lite",
+     "gemini-3.1-flash-lite"
+    ],
+    "counts_alike": 1.0,
+    "from_s": 49,
+    "to_s": 529,
+    "asked_on": "2026-12-27",
+    "checked_by_a_person": false
+   },
    "seen": {
     "from_s": 0,
     "to_s": 480,
+    "checked_by_a_person": false
+   }
+  },
+  {
+   "youtube_id": "e4E9500aY4k",
+   "url": "https://www.youtube.com/watch?v=e4E9500aY4k",
+   "title": "Greek Dance lesson - Hasapiko - part 1",
+   "channel": "ProfitisElias",
+   "analysed_on": "2026-12-27",
+   "level": "beginner",
+   "language": "English",
+   "counting_scheme": "1-2-3",
+   "parts": [
+    {
+     "t": "0:00",
+     "seconds": 0,
+     "segment": "intro",
+     "note": "The teacher introduces the Hasapiko dance and explains its social nature."
+    },
+    {
+     "t": "0:55",
+     "seconds": 55,
+     "segment": "breakdown",
+     "note": "The teacher breaks down the Hasapiko step and the double kick."
+    },
+    {
+     "t": "2:52",
+     "seconds": 172,
+     "segment": "full_demo",
+     "note": "The teacher demonstrates the full routine with hands on shoulders."
+    },
+    {
+     "t": "6:28",
+     "seconds": 388,
+     "segment": "recap",
+     "note": "The teacher summarizes the lesson and mentions there are four parts to the dance."
+    }
+   ],
+   "steps": [
+    {
+     "name": "Hasapiko step",
+     "counts": "1-2-3",
+     "description": "A triangular step pattern on the floor."
+    },
+    {
+     "name": "Double kick",
+     "counts": "1-2",
+     "description": "A forward step followed by a tap and two kicks."
+    }
+   ],
+   "cues": [
+    "Step, tap, kick, kick, back, kick, back, together",
+    "Step, together, step, together, step, together"
+   ],
+   "images": [
+    "The Hasapiko step is like a triangle drawn on the floor",
+    "The first kick is like cycling in reverse"
+   ],
+   "common_mistakes": [
+    "Doing the steps too large at speed"
+   ],
+   "teacher_style": "The teacher provides clear, step-by-step instructions with a focus on breaking down complex movements into manageable parts. He maintains a calm and encouraging tone throughout the lesson, ensuring the viewer understands the structure of the dance.",
+   "distinctive_method": "The teacher emphasizes the social aspect of the dance, warning that others will likely join in at events like weddings.",
+   "what_works": [
+    "Clear, slow-motion demonstrations",
+    "Repetitive practice of each step"
+   ],
+   "what_hinders": [
+    "Lack of music during the breakdown"
+   ],
+   "evidence": [
+    {
+     "start_s": 1,
+     "end_s": 10,
+     "topic": "teaching",
+     "observation": "The teacher stands in front of the camera and explains the dance.",
+     "viewpoint": "front, not mirrored",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 56,
+     "end_s": 65,
+     "topic": "movement",
+     "observation": "The teacher demonstrates the Hasapiko step from the back.",
+     "viewpoint": "back, not mirrored",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 132,
+     "end_s": 140,
+     "topic": "movement",
+     "observation": "The teacher demonstrates the double kick from the side.",
+     "viewpoint": "side, not mirrored",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 252,
+     "end_s": 260,
+     "topic": "movement",
+     "observation": "The teacher demonstrates the full routine with hands on shoulders.",
+     "viewpoint": "back, not mirrored",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 436,
+     "end_s": 445,
+     "topic": "movement",
+     "observation": "The teacher demonstrates the turn.",
+     "viewpoint": "back, not mirrored",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  }
+ ],
+ "performances": [
+  {
+   "youtube_id": "ay8fUVpLyEk",
+   "url": "https://www.youtube.com/watch?v=ay8fUVpLyEk",
+   "analysed_on": "2026-12-27",
+   "observation": {
+    "setting": "A bar or tavern with a brick wall, tables, and chairs; patrons are sitting and watching.",
+    "dancers": "Three dancers: one woman and two men.",
+    "formation_and_space": "A line of three dancers, with the woman in the center, holding each other's shoulders.",
+    "posture": "Upright torso, knees slightly bent, weight shifts between feet.",
+    "footwork": "The dancers perform a series of steps, including side-to-side movements, kicks, and hops, all in sync with the music's rhythm.",
+    "arms_and_hands": "The dancers hold each other's shoulders with arms extended to the sides.",
+    "hips_and_torso": "The torso remains relatively still, with some slight swaying.",
+    "partnering": "The dancers are in a line, holding each other's shoulders, moving as a unit.",
+    "levels_jumps_turns": "The dancers perform squats and hops, maintaining a consistent level.",
+    "costume_and_props": "The woman wears a light-colored dress with a ruffled skirt, and the men wear dark shirts and pants with caps.",
+    "cannot_infer": "The exact weight transfer and footwork details are difficult to discern due to the video's resolution.",
+    "music_heard": {
+     "instruments": [
+      "bouzouki"
+     ],
+     "vocals": "none",
+     "tempo_feel": "moderate",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 20,
+      "end_s": 30,
+      "what": "The dancers move in a line, performing a series of synchronized steps and kicks."
+     },
+     {
+      "start_s": 200,
+      "end_s": 205,
+      "what": "The dancers perform a synchronized squat while holding each other's shoulders."
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
     "checked_by_a_person": false
    }
   }
@@ -337,6 +522,6 @@
   "polished": false,
   "file": "episodes/hasapiko.json"
  },
- "fingerprint": "d06f7d4965ab676f",
- "updated": "2026-12-26"
+ "fingerprint": "8062b1debf0f5732",
+ "updated": "2026-12-27"
 }

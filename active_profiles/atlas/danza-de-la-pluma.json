@@ -1,51 +1,26 @@
 {
   "candidate_material": {
-    "interaction_profile": {
-      "feedback_rules": [],
-      "learning_units": [],
-      "prerequisites": [],
-      "social_formats": []
-    },
-    "movement_profile": {
-      "arms_and_hands": "not described in sources",
-      "difficulty": "not described in sources",
-      "footwork": "not described in sources",
-      "formation_and_space": "not described in sources",
-      "hips_and_torso": "not described in sources",
-      "levels_and_jumps": "not described in sources",
-      "partnering": "not described in sources",
-      "posture": "not described in sources",
-      "signature_moves": [],
-      "tempo_feel": "not described in sources",
-      "what_to_avoid": "not described in sources"
-    },
+    "interaction_profile": {},
+    "movement_profile": {},
     "music_profile": {
-      "instruments": [
-        "wind band",
-        "flute",
-        "drum"
-      ],
+      "instruments": [],
       "meter": "not described in sources",
       "mood_keywords": [
-        "ceremonial",
-        "dramatic"
+        "spiritual",
+        "reverent",
+        "ceremonial"
       ],
       "musical_form": "not described in sources",
       "reference_recordings": [],
       "rhythm_pattern": "not described in sources",
-      "sound_description": "The music is characterized by the use of wind instruments and percussion, blending Spanish and pre-Hispanic influences.",
-      "tempo_bpm": "",
+      "sound_description": "not described in sources",
+      "tempo_bpm": "not described in sources",
       "vocal_style": "not described in sources"
     },
-    "teaching": {
-      "basic_steps": [],
-      "formation": "not described in sources",
-      "level_notes": "not described in sources",
-      "rhythm": "not described in sources"
-    }
+    "teaching": {}
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "d2aea8318f87c431b43c3d209f6e2e581c275f510417be95462a7d0bbab0e8c4",
+  "fingerprint": "27c2c9fe89525b0273e67f6fbe8e45093e191fa9dd64cb39f0a6d128b9ffb740",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -53,10 +28,10 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
-      "Investigate: What are the specific footwork patterns and rhythmic counts used in the Danza de la Pluma? Evidence needed: Ethnographic field studies or instructional manuals from Oaxacan dance schools."
+      "movement: footwork, posture",
+      "music_structure: meter, rhythm_pattern, sound_description",
+      "interaction: learning_units, feedback_rules, prerequisites",
+      "Investigate: What are the exact musical arrangements, meters, and wind band instrumentation used in Oaxacan performances of Danza de la Pluma? Evidence needed: Ethnomusicological documentation and audio transcriptions from traditional Oaxacan brass/wind ensembles."
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -71,7 +46,9 @@
       "Two musically reviewed choices with composition AND recording rights for intended uses"
     ],
     "video": [
-      "Timestamped movement and teaching evidence with observation limits"
+      "Timestamped movement and teaching evidence with observation limits",
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: What specific step patterns, jumps, and turns distinguish Danza de la Pluma from other conquest dances? Evidence needed: Ethnographic video recordings or instructional material from dance masters in Cuilapam de Guerrero or Zaachila, Oaxaca."
     ]
   },
   "id": "atlas:danza-de-la-pluma",
@@ -84,13 +61,22 @@
   "name": "Danza de la Pluma",
   "open_questions": [
     {
-      "domain": "research",
-      "id": "74a74bb5bc291626",
-      "next_evidence": "Ethnographic field studies or instructional manuals from Oaxacan dance schools.",
-      "question": "What are the specific footwork patterns and rhythmic counts used in the Danza de la Pluma?",
-      "source": "https://es.wikipedia.org/wiki/Danza_de_la_Pluma",
+      "domain": "video",
+      "id": "802fcd1e3fd4b3f9",
+      "next_evidence": "Ethnographic video recordings or instructional material from dance masters in Cuilapam de Guerrero or Zaachila, Oaxaca.",
+      "question": "What specific step patterns, jumps, and turns distinguish Danza de la Pluma from other conquest dances?",
+      "source": "https://en.wikipedia.org/wiki/Danza_Mexi%27cayotl",
       "status": "candidate_unreviewed",
-      "why_needed": "The current sources describe the costumes and characters but lack the technical movement data required for instruction."
+      "why_needed": "Choreographic details and footwork counts are absent from available textual sources."
+    },
+    {
+      "domain": "research",
+      "id": "c2da7012c9f61894",
+      "next_evidence": "Ethnomusicological documentation and audio transcriptions from traditional Oaxacan brass/wind ensembles.",
+      "question": "What are the exact musical arrangements, meters, and wind band instrumentation used in Oaxacan performances of Danza de la Pluma?",
+      "source": "https://en.wikipedia.org/wiki/Danza_Mexi%27cayotl",
+      "status": "candidate_unreviewed",
+      "why_needed": "Musical structures and specific tempo counts are not detailed in the provided sources."
     }
   ],
   "research_file": "research_results/danza-de-la-pluma.json",
@@ -104,26 +90,9 @@
   },
   "slug": "danza-de-la-pluma",
   "sources": [
-    "https://en.wikipedia.org/wiki/Mar%C3%ADa_La_Ribot",
-    "https://www.wikidata.org/wiki/Q5799167",
-    "https://es.wikipedia.org/wiki/Danza_de_la_Pluma"
+    "https://en.wikipedia.org/wiki/Danza_Mexi%27cayotl",
+    "https://www.wikidata.org/wiki/Q5221450"
   ],
-  "state": "researching",
-  "video_evidence": [
-    {
-      "file": "pedagogy/videos/4I5XB7-AvHk.json",
-      "status": "candidate_unreviewed",
-      "url": "https://www.youtube.com/watch?v=4I5XB7-AvHk"
-    },
-    {
-      "file": "pedagogy/videos/CI4Fu5Fr2ZY.json",
-      "status": "candidate_unreviewed",
-      "url": "https://www.youtube.com/watch?v=CI4Fu5Fr2ZY"
-    },
-    {
-      "file": "pedagogy/videos/de68emTAdgI.json",
-      "status": "candidate_unreviewed",
-      "url": "https://www.youtube.com/watch?v=de68emTAdgI"
-    }
-  ]
+  "state": "teaching_withheld",
+  "video_evidence": []
 }

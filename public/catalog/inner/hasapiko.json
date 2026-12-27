@@ -8,7 +8,7 @@
   "says": "teachers count it aloud to nine",
   "count": 9,
   "teachers_who_count_it_so": 1,
-  "teachers_who_count_otherwise": 0,
+  "teachers_who_count_otherwise": 1,
   "held": false,
   "witnesses": [
    {
@@ -18,7 +18,48 @@
    }
   ]
  },
- "the_steps": [],
+ "the_steps": [
+  {
+   "lesson": "3OKRx3e5xjc",
+   "teacher": "The Krikos Learning Co.",
+   "read_by": 2,
+   "the_readers_wrote_the_same": "same_moments",
+   "steps": [
+    {
+     "name": "Basic step part 1",
+     "counts": "1-2-3-4",
+     "at": "1:20",
+     "feet_in_one_readers_words": "step left, step right, step left, extend right",
+     "body_in_one_readers_words": "facing away, arms out",
+     "begins_with": "left"
+    },
+    {
+     "name": "Basic step part 2",
+     "counts": "1-2-3-4",
+     "at": "1:31",
+     "feet_in_one_readers_words": "step left, step right, sweep left, extend right",
+     "body_in_one_readers_words": "facing away, arms out",
+     "begins_with": "left"
+    },
+    {
+     "name": "Basic step part 3",
+     "counts": "1-2-3-4-5-6-7-8-9",
+     "at": "1:54",
+     "feet_in_one_readers_words": "step left, step right, step left, step right, step left, step right, step left, step right, sweep left",
+     "body_in_one_readers_words": "facing away, arms out",
+     "begins_with": "left"
+    },
+    {
+     "name": "Basic step part 4",
+     "counts": "1-2-3-4-5-6-7-8-9-10-11",
+     "at": "2:54",
+     "feet_in_one_readers_words": "step left, step right, step left, step right, step left, step right, step left, step right, step left, rock back, rock forward",
+     "body_in_one_readers_words": "facing away, arms out",
+     "begins_with": "left"
+    }
+   ]
+  }
+ ],
  "the_rows": [],
  "the_music": null,
  "the_clock": {
@@ -28,7 +69,6 @@
  "the_joints": [],
  "not_known_yet": [
   "whether a second teacher counts it the same: one teacher's count is all there is",
-  "its steps by name and count: no lesson of it was read the same by two readers",
   "what each foot does on each count: no part of a lesson was read count by count by two readers",
   "how fast the music is",
   "how a count of the dance sits on the beats of its music: which beat is the one",
@@ -38,8 +78,8 @@
  ],
  "an_agent_can_say": {
   "how_it_is_counted": true,
-  "its_steps_by_name_and_count": false,
-  "which_foot_begins_a_step": false,
+  "its_steps_by_name_and_count": true,
+  "which_foot_begins_a_step": true,
   "a_count_by_count_row": false,
   "a_whole_pattern_as_frames": false,
   "how_fast_the_music_runs": false,

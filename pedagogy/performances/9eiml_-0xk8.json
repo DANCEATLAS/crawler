@@ -1,0 +1,70 @@
+{
+ "youtube_id": "9eiml_-0xk8",
+ "slug": "ballo-sardo",
+ "dance": "Ballo Sardo",
+ "kind": "performance",
+ "analysed_at": "2026-12-27T17:18:59Z",
+ "url": "https://www.youtube.com/watch?v=9eiml_-0xk8",
+ "identity_card": false,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 300,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "observation": {
+  "setting": "public stage, evening, folk dance performance",
+  "dancers": "10 dancers, mixed gender, couples",
+  "formation_and_space": "circle, moving counter-clockwise",
+  "posture": "upright torso, knees slightly bent, weight on the balls of the feet",
+  "footwork": "rhythmic, small, precise steps, alternating weight, cannot see exact foot placement due to long skirts and camera distance",
+  "arms_and_hands": "arms linked at the elbows, hands held at waist level",
+  "hips_and_torso": "torso remains relatively still, slight swaying with the movement",
+  "partnering": "linked arms, group contact",
+  "levels_jumps_turns": "no jumps or floor work, constant level, occasional turns",
+  "costume_and_props": "traditional Sardinian folk costumes, including long skirts, vests, and head coverings",
+  "cannot_infer": "exact footwork details are obscured by long skirts and camera distance",
+  "music_heard": {
+   "instruments": [
+    "organetto"
+   ],
+   "vocals": "none",
+   "tempo_feel": "moderate",
+   "meter_feel": "duple"
+  },
+  "signature_moments": [
+   {
+    "start_s": 0,
+    "end_s": 5,
+    "what": "dancers in a circle, arms linked, moving in a rhythmic, small-step pattern"
+   },
+   {
+    "start_s": 103,
+    "end_s": 110,
+    "what": "dancers in a circle, moving counter-clockwise with a consistent, small-step, rhythmic pattern"
+   },
+   {
+    "start_s": 218,
+    "end_s": 225,
+    "what": "dancers in a circle, moving counter-clockwise with a consistent, small-step, rhythmic pattern"
+   }
+  ]
+ },
+ "verification": "model_candidate",
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-27T17:22:10Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "Traditional Sardinian ballu tundu performed by a folk group",
+    "why": "The video features a traditional Sardinian circle dance performed in folk costume, which matches the description of the regional dance ballu tundu.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
+}

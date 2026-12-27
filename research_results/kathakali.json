@@ -1,16 +1,17 @@
 {
  "slug": "kathakali",
  "name": "Kathakali",
- "researched_at": "2026-12-19T15:07:52Z",
+ "researched_at": "2026-12-27T16:39:45Z",
  "evidence": {
-  "fetched_at": "2026-12-19T15:04:57Z",
+  "fetched_at": "2026-12-27T16:38:44Z",
   "sources": [
    "https://en.wikipedia.org/wiki/Kathakali",
    "https://www.wikidata.org/wiki/Q839500",
    "https://es.wikipedia.org/wiki/Kathakali",
    "https://fr.wikipedia.org/wiki/Kathakali",
    "https://de.wikipedia.org/wiki/Kathakali",
-   "https://it.wikipedia.org/wiki/Kathakali"
+   "https://it.wikipedia.org/wiki/Kathakali",
+   "https://archive.org/details/kathakalidance00cent"
   ],
   "wikipedia": {
    "title": "Kathakali",
@@ -103,7 +104,19 @@
     "url": "https://it.wikipedia.org/wiki/Kathakali"
    }
   ],
-  "text_hash": "33520b625166"
+  "books": [
+   {
+    "identifier": "kathakalidance00cent",
+    "title": "Kathakali Dance",
+    "year": 2017,
+    "language": [
+     "eng",
+     "hin"
+    ],
+    "url": "https://archive.org/details/kathakalidance00cent"
+   }
+  ],
+  "text_hash": "be602bf3f1f3"
  },
  "images": [
   {
@@ -212,199 +225,146 @@
   }
  ],
  "status": "researched",
- "evidence_fingerprint": "ad140e6e742b7a1dc886f81a4e91f84ed3899af26fa5c76f4ba7a16616e5ff8d",
+ "evidence_fingerprint": "a9c5df16640b52654f3b97dde2cd0a999087b50a383f98c61509239a3dc0f053",
  "profile": {
   "name": "Kathakali",
   "tagline": "Kerala's epic dance-drama of painted gods, demons, and drumming",
-  "insight": "Dancers build an entire sign lexicon from 24 root mudras and train their facial muscles so precisely that master performers can laugh using only one side of the face.",
-  "profile": "Kathakali is a classical Indian dance-drama originating in Kerala on the southwestern coast of India. Emerging in its distinct form during the 16th and 17th centuries, it draws its physical conditioning and athletic dynamism from the martial art Kalaripayattu. The performance separates vocal narration from dance, allowing actor-dancers to communicate wordlessly through an intricate vocabulary of mudras, footwork, and nine facial expressions known as the navarasas. Supported by vertical chenda, horizontal madhalam, and idakka drums, these monumental dramas traditionally unfold all night around a blazing brass oil lamp.",
-  "profile_long": "Kathakali is an expressive dance-drama native to the Malayalam-speaking state of Kerala in southwestern India. Developed in its fully articulated style during the 16th and 17th centuries, the form emerged through the creative patronage of royal courts and temple festivals across Kerala. Unlike several Indian classical traditions whose core practices developed primarily inside sanctum sanctuaries and monastic institutions, Kathakali was refined in the palaces and regional theatres of Hindu principalities. It traces direct lineage to older temple performance arts, notably Kutiyattam and Krishnanattam, which was sponsored by Sri Manavedan Raja of Calicut between 1585 and 1658 CE. According to tradition, when the ruler of Calicut refused to send his troupe to Kottarakkara Thampuran, the latter devised Ramanattam, dramatizing the Ramayana. This earlier form rapidly diversified beyond epic tales of Rama to encompass wider Hindu literature, establishing the foundation of Kathakali.\n\nThe physical architecture of Kathakali performance is renowned for its intense technical rigor. Drawing physical stamina and conditioning directly from Kalaripayattu, the martial art of Kerala, actor-dancers train from childhood for up to ten years to master precise body control. Performances separate the musical singing from the physical portrayal: while one or more vocalists deliver metered verses, the actor-dancers remain completely silent, apart from occasional ritual shouts. The silent dialogue is articulated through 24 primary hand gestures, or mudras, codified in the text Hastha Lakshanadeepika, which combine into hundreds of visual symbols. Concurrently, performers convey emotional states through the navarasas—nine facial expressions expressing primary emotions such as heroic valor, anger, fear, and wonder. Veteran masters attain such extraordinary control over their facial musculature that they can express laughter on a single side of the face while keeping the other composed.\n\nA classic Kathakali performance is sustained by an ensemble of specialized percussionists and vocalists. Melodic passages are sung in Sanskritised Malayalam and Manipravalam, employing ragas from Carnatic music and the local temple-song style known as sopanam sangitam. Rhythm is driven by a battery of percussive instruments, specifically the cylindrical, vertically struck chenda, the barrel-shaped horizontal madhalam, and the hourglass-shaped idakka drum. The performance structure balances metric verses called sloka, describing narrative action, with lyrical dialogues termed pada. Dance interludes known as kalasham punctuate these scenes, transitioning through rhythmic patterns such as the battle-oriented Chempata rhythm, while complex entrances like the tiranokku build suspense through the teasing manipulation of a held curtain.\n\nThe visual world of Kathakali is among the most elaborate in world theatre. Preparation requires hours of delicate application of rice paste and natural pigments to create specialized makeup archetypes called chutti. Characters are coded by moral and spiritual types rooted in the ancient Guna theory: virtuous gods and heroes wear the radiant green Pachcha; arrogant warriors with evil streaks appear as Kathi, marked by green bases broken by red knife-like cheek patterns; destructive, power-hungry beings wear the black and blood-red Chuvanna Thaadi; while sages, women, and mendicants wear the glowing yellow-orange Minukku. Although traditionally staged out-of-doors under the night sky before a tall brass Kalivilakku lamp fed with coconut oil, modern productions have adapted to proscenium stages and shorter formats, remaining a vivid centerpiece of Kerala's living heritage.",
+  "insight": "Master actors train their facial muscles for up to a decade to express the nine navarasa emotions, enabling some performers to laugh using only one side of their face.",
+  "profile": "Kathakali is a traditional classical dance-drama originating in Kerala on the southwestern coast of India. Emerging as a distinct genre during the 16th and 17th centuries, it synthesizes choreography, vocal narration, complex hand gestures (mudras), and facial expressions based on the Natya Shastra and Hastha Lakshanadeepika treatises. Performance roles are traditionally enacted by male performers who train in physical conditioning derived from the martial art Kalaripayattu. Accompanying musicians play the chenda, madhalam, and idakka drums alongside vocalists delivering metrical verses, traditionally performed overnight before a large brass oil lamp.",
+  "profile_long": "Kathakali developed in the royal courts, principalities, and temple grounds of Kerala during the 16th and 17th centuries, drawing direct structural lineage from older performance forms including Kutiyattam and Krishnanattam. Legend records that when the Zamorin of Calicut refused to send his Krishnanattam performance troupe to the kingdom of Travancore, the Raja of Kottarakkara composed a new drama series called Ramanattam based on the Ramayana epic. Over subsequent decades, these courtly enactments expanded beyond the Ramayana into broader Puranic stories, evolving into the standardized repertoire known as Attakatha.\n\nThe performance technique relies on a total separation between vocal delivery and dramatic movement. Actor-dancers remain silent on stage, conveying dialogue through 24 principal hand mudras detailed in the Hastha Lakshanadeepika treatise while simultaneously displaying one of nine facial expressions (navarasas) derived from the Natya Shastra. Physical training borrows heavily from the athletic and conditioning drills of Kalaripayattu, establishing deep square and rectangular standing postures depicted in 16th-century frescoes at the Mattancheri temple.\n\nA classic Kathakali orchestra features background musicians positioned on the stage, centered around three distinct drum types: the vertical cylindrical chenda, the horizontal barrel drum madhalam, and the hour-glass shaped idakka drum. Vocalists sing verses (Sloka) and dialogues (Pada) composed in Sanskritized Malayalam or Manipravalam, utilizing Carnatic ragas and temple sopanam sangitam singing styles to set the dramatic scene and pace.\n\nCostume and facial makeup (Chutti) form an intricate, color-coded sign system reflecting the Guna personality traits of Samkhya philosophy. Artisans apply rice paste and natural vegetable pigments over several hours before a performance. Noble heroes and divine figures wear bright green base makeup (Pachcha); arrogant anti-heroes combine green bases with red knife-shaped moustaches (Kathi); power-hungry villains sport black faces with crimson beards (Chuvanna Thaadi); while virtuous women and ascetics wear radiant warm yellow bases (Minukku).\n\nTraditionally performed overnight from dusk until dawn in temple courtyards or under temporary open-air structures around a burning brass lamp (Kalivilakku), modern staging includes shortened three- to four-hour performances. The dramatic repertoire spans 101 classic Attakatha plays alongside contemporary adaptations of global literature including Shakespearean tragedies and epic poetry.",
   "sections": {
-   "origins_and_history": "Kathakali originated as a distinct genre of performance art in Kerala during the 16th and 17th centuries, drawing roots from ancient temple and folk forms traceable to the 1st millennium CE. Elements of its dramatic theory, including tandava dance, rasa, bhava, and hand gestures, trace to the Sanskrit treatise Natya Shastra, compiled between 200 BCE and 200 CE. Its immediate predecessor was Krishnanattam, a dance-drama focused on the life of Krishna developed under Sri Manavedan Raja of Calicut (1585–1658 CE). Tradition recounts that Kottarakkara Thampuran established Ramanattam when denied access to a Krishnanattam troupe. Over time, Ramanattam expanded its repertoire beyond the Ramayana to become Kathakali. Unlike older temple traditions where performers also sang, Kathakali separated the vocal narration from the dancing actors. Key structural reforms were later introduced by Kaplingad Narayanan Nambudiri (1739–1789) through his training centers at Vettathu Kalari and later Travancore.",
-   "how_it_is_danced": "The performance combines pure abstract dance with narrative drama, drawing physical conditioning and stances from the martial art Kalaripayattu. The actor-dancers do not speak, expressing dialogue entirely through 24 root mudras outlined in the Hastha Lakshanadeepika text and executing emotional states through the nine facial rasas (navarasas) and eye movements. A traditional staging begins with instrumental tuning, followed by the abstract introductory dances Thodayam (conducted behind a curtain) and Purappadu (performed in full costume). The dramatic progression incorporates four types of expressive choreography: Kalasham, Iratti (used with the Chempata rhythm during battles), Thonkaram, and Nalamiratti for exits and transitions. Entrances vary from direct steps to suspenseful reveals known as tiranokku, where characters peer over a held curtain.",
-   "music_and_instruments": "Kathakali music is sung by vocalists positioned on stage, historically placed forward to project before electronic amplification. The sung text is delivered in Sanskritised Malayalam and Manipravalam, set to Carnatic ragas and the regional sopanam sangitam style based on Vedic hymns. The musical composition is structured into slokas (third-person metrical verses describing dramatic action) and padas (first-person dialogue verses). Accompaniment is provided by percussionists playing the vertically held cylindrical drum (chenda), the horizontal barrel drum (madhalam), and the hourglass drum (idakka). Significant lineages of vocalists emerged from northern and southern institutions, particularly through masters associated with the Kerala Kalamandalam such as Kalamandalam Neelakantan Nambisan.",
-   "costume_and_setting": "Costumes are exceptionally voluminous, featuring tiered headgear (kireetam), broad flared skirts, and layers of vests and ornaments. The makeup (chutti) uses rice paste and mineral pigments applied over several evening hours to construct specific archetypes. Pachcha (green base) denotes noble heroes and gods such as Rama and Krishna; Kathi (green base with red knife markings and white nose knobs) denotes arrogant or flawed warriors; Chuvanna Thaadi (red beard and dark face) denotes vicious, power-hungry characters; Kari (black face) denotes forest dwellers and demonesses; and Minukku (warm yellow or orange) represents sages and noble women. Performances traditionally take place outdoors on bare ground or within temple theatre structures called kuttampalam, centered in front of a huge bronze oil lamp (kalivilakku) burning thick wicks in coconut oil.",
-   "occasions_and_meaning": "Traditionally staged during temple festivals and palace celebrations, Kathakali enactments traditionally began at dusk and ran continuously through dawn, culminating at daybreak with the climactic defeat or slaying of an evil character. The plays dramatize cosmic conflicts between virtue and vice drawn from the Mahabharata, Ramayana, and Bhagavata Purana. The archetypes reflect the Guna philosophical framework of Samkhya: sattva (purity and harmony), rajas (passion and ego), and tamas (darkness and destruction). Modern presentations are often shortened to three or four hours and encompass new literary adaptations, including Shakespearean drama and biblical narratives.",
-   "notable_figures": "Prominent historical figures in the development of Kathakali include playwright and ruler Kottarakkara Thampuran, Kottayathu Thampuran, and the 18th-century reformer Kaplingad Narayanan Nambudiri. Major 20th-century actor-dancers and teachers include Kavungal Chathunni Panicker (born 1922), Ramankutty Nair (1925–2013), Kottakkal Sivaraman (1936–2010), Kalamandalam Gopi (born 1937), Vasu Pisharody (born 1943), K. Radhakrishnan (born 1949), and Kalamandalam Kesavan Namboodiri (born 1955). In music, Kalamandalam Neelakantan Nambisan served as a seminal vocalist who trained an influential generation of singers.",
-   "regional_variants": "Regional styles of Kathakali evolved into distinct northern and southern schools across Kerala, distinguished by differences in vocal phrasing, rhythmic ornamentation, and acting pedagogy. The northern tradition was strongly shaped and institutionalized in the 20th century by the Kerala Kalamandalam, founded near Thrissur, fostering lineages around prominent musicians such as Kalamandalam Neelakantan Nambisan, Unnikrishna Kurup, and Sankaran Embranthiri. The southern traditions, centered around Travancore and Thiruvananthapuram, developed through institutions influenced by the reforms of Kaplingad Narayanan Nambudiri, preserving localized performance habits and stylistic emphases.",
-   "lineage": "Kathakali incorporates technical, aesthetic, and structural elements from older Kerala theatrical and ritual forms, including Kutiyattam, Krishnanattam, and Ashtapadiyattom. It also absorbed ceremonial gestures, makeup motifs, and performance dynamics from ritual traditions such as Mudiyettu, Theyyam, Padayani, and Thiyyattu, as well as the folk drama Porattunatakam. Its physical posture and martial conditioning descend from Kalaripayattu. In turn, Kathakali's codification of mudras and theatrical staging has informed broader modern Indian classical performance and interdisciplinary global theatre."
+   "origins_and_history": "Kathakali emerged in Kerala during the 16th and 17th centuries, tracing ancestral roots to ancient Sanskrit theatre traditions such as Kutiyattam and 16th-century temple forms like Krishnanattam. Historical tradition attributes its immediate creation to Kottarakkara Thampuran, who developed Ramanattam after being denied a performance troupe by the Zamorin of Calicut. Major 18th-century structural refinements were instituted by Kaplingad Narayanan Nambudiri, who standardized facial makeup, costume codes, and performance aesthetics across Kerala's royal courts.",
+   "how_it_is_danced": "Performers dance with deep knee bends establishing square and rectangular body postures. Dialogue is executed wordlessly using a sign lexicon of 24 root hand mudras paired with extreme facial muscle control for nine navarasa emotional states (including Sringara for love, Raudra for anger, and Vira for heroism). Choreography alternates between abstract dance sequences like Thodayam and Purappadu and dramatic dynamic units called Kalasham, Iratti, Thonkaram, and Nalamiratti executed in precise synchronization with drum rhythms.",
+   "music_and_instruments": "Music is driven by a vocal ensemble singing Attakatha literature in metrical verses (Sloka) and dialogues (Pada) set in Manipravalam, using Carnatic ragas and traditional temple sopanam sangitam styles. Rhythmic support is provided by percussionists playing three primary drums: the vertical chenda drum, the horizontal barrel-shaped madhalam drum, and the hourglass-shaped idakka drum.",
+   "costume_and_setting": "Preparations take several hours as makeup artists apply Chutti patterns using rice-paste borders and vegetable dyes. Characters are color-coded: Pachcha (green) for noble gods and kings, Kathi (green face with red cheek lines/knife moustache) for arrogant anti-heroes, Chuvanna Thaadi (black face with red beard) for vicious villains, Kari (black) for demonesses, and Minukku (soft yellow/orange) for women and sages. Enactments traditionally occur around a central oil-burning brass lamp called Kalivilakku.",
+   "occasions_and_meaning": "Kathakali plays dramatize eternal battles between virtue and evil, drawing narrative themes from the Ramayana, Mahabharata, and Bhagavata Purana. Traditionally performed during temple festivals and court celebrations across Kerala, performances run overnight so that dramatic climax scenes—such as the slaying of demonic figures—unfold precisely at dawn.",
+   "notable_figures": "Historical innovators include Kottarakkara Thampuran, Kottayathu Thampuran, and reformer Kaplingad Narayanan Nambudiri. Modern master performers and teachers include Kavungal Chathunni Panicker, Ramankutty Nair, Kottakkal Sivaraman, Kalamandalam Gopi, Vasu Pisharody, K. Radhakrishnan, and Kalamandalam Kesavan Namboodiri.",
+   "regional_variants": "Historically divided between Northern and Southern styles of performance and vocal accompaniment in Kerala. The Northern tradition was widely standardized and disseminated during the 20th century through the Kerala Kalamandalam institution near Thrissur.",
+   "lineage": "Directly influenced by Sanskrit drama (Kutiyattam), devotional dance-drama (Krishnanattam, Ramanattam, Ashtapadiyattom), ritual theatre (Mudiyettu, Theyyam, Padayani), and the physical training systems of the South Indian martial art Kalaripayattu."
   },
-  "era": "17th century",
+  "era": "16th-17th century",
   "country": "India",
   "aliases": [
+   "Katha kali",
    "Attakatha",
    "Ramanattam"
   ],
   "related": [
    "Kutiyattam",
    "Krishnanattam",
+   "Mohiniyattam",
+   "Kalaripayattu",
    "Mudiyettu",
    "Theyyam",
-   "Kalaripayattu"
+   "Padayani"
   ],
   "is_sacred": false,
-  "sacred_note": "While traditionally performed at Hindu temple festivals dramatizing spiritual narratives from Hindu epics, Kathakali is a dramatic theatrical art form and court-developed genre rather than a restricted esoteric ritual.",
+  "sacred_note": "",
   "unesco": false,
   "teaching": {
    "basic_steps": [],
-   "rhythm": "Chempata and traditional tala cycles",
-   "formation": "Proscenium or open ground in front of the brass Kalivilakku oil lamp, with actor-dancers forward and musicians behind/alongside.",
+   "rhythm": "Set to rhythmic drumming patterns on chenda and madhalam accompanying Carnatic ragas and sopanam sangitam style compositions.",
+   "formation": "Solo or small group dramatic staging focused around a central tall brass oil lamp (Kalivilakku).",
    "level_notes": ""
   },
   "music_profile": {
    "tempo_bpm": "not described in sources",
-   "meter": "Traditional Indian classical talas",
-   "rhythm_pattern": "Chempata rhythm and other metered tala cycles corresponding to dramatic action",
+   "meter": "metrical verses structured around Carnatic ragas and rhythmic drum patterns",
+   "rhythm_pattern": "chempata rhythm and stylized percussion patterns matching choreographic sequences",
    "instruments": [
     "chenda",
     "madhalam",
     "idakka"
    ],
-   "vocal_style": "Operatic Sanskritised Malayalam and Manipravalam singing in Carnatic ragas and sopanam sangitam style",
-   "musical_form": "Alternation of sloka (metrical third-person narrative verse) and pada (first-person lyrical dialogue)",
+   "vocal_style": "Sopanam sangitam and Carnatic vocal styles in Sanskritized Malayalam (Manipravalam)",
+   "musical_form": "Operatic narration alternating metrical Sloka (third-person verse) and Pada (character dialogue)",
    "mood_keywords": [
-    "heroic",
     "dramatic",
+    "epic",
+    "reverent",
     "intense",
-    "percussive",
-    "epic"
+    "rhythmic"
    ],
    "reference_recordings": [],
-   "sound_description": "A roaring, textured wall of percussion led by the crisp, piercing strikes of the vertical chenda and the deep resonance of the horizontal madhalam, interwoven with the oscillating tones of the idakka. Above the continuous rhythmic cycles, trained vocalists project sustained, emotive verses in the sopanam style, varying dynamic tension to match heroic battles, sorrowful pleas, and demonic rages."
+   "sound_description": "Resonant dual drumming featuring the deep, resonant strikes of the horizontal madhalam paired with the sharp, driving metallic crack of the vertical chenda, over which high-pitched vocalists chant devotional verses."
   },
   "movement_profile": {
-   "posture": "Low, wide-seated stance influenced by Kalaripayattu, featuring deeply bent knees, outward-turned feet, and an erect, balanced spine.",
-   "footwork": "Rhythmic, precise foot patterns matching the drum cycles, executed with firm floor contact and athletic agility.",
-   "arms_and_hands": "Articulate, codified manual signs using 24 root mudras from the Hastha Lakshanadeepika, held with muscular precision and clear spatial lines.",
-   "hips_and_torso": "Grounded, stable torso capable of athletic lunges, turns, and controlled shifts of weight.",
-   "formation_and_space": "Frontal orientation facing the central oil lamp and audience, moving between deep stage positions and proximity to the light source.",
-   "partnering": "Non-contact dramatic interaction where performers react to each other's gestures, glances, and spatial confrontations.",
-   "tempo_feel": "Varies from slow, measured expressive recitation to rapid, highly energetic martial bursts during combat sequences.",
+   "posture": "Deep square and rectangular standing positions with bent knees, derived from Kalaripayattu martial postures.",
+   "footwork": "not described in sources",
+   "arms_and_hands": "Intricate hand mudras based on 24 root signs from the Hastha Lakshanadeepika treatise.",
+   "hips_and_torso": "Rigid upper torso stability supporting isolated neck, eye, and facial muscle movements.",
+   "formation_and_space": "Proscenium or open ground surrounding a central oil lamp; entry paths include curtain reveals (tiranokku) and audience aisle entries.",
+   "partnering": "Stylized dramatic interaction between characters representing gods, demonesses, kings, and divine beings.",
+   "tempo_feel": "Varies from slow deliberate narrative mime to explosive, high-energy dramatic combat sequences.",
    "signature_moves": [
     {
-     "name": "Kalasham",
-     "description": "A standardized pure dance rhythmic sequence used to conclude or punctuate narrative dialogue verses."
+     "name": "Navarasa facial expressions",
+     "description": "Isolated facial muscle movements depicting nine core emotional states such as love, anger, and mirth."
     },
     {
      "name": "Tiranokku",
-     "description": "The dramatic 'curtain-look' entrance where villainous or fierce characters slowly peer over a hand-held silk sheet."
+     "description": "Character entrance over or around a handheld curtain to build dramatic suspense."
     },
     {
-     "name": "Navarasa display",
-     "description": "Rapid, isolated facial expressions conveying nine distinct emotional states through intense eye and facial muscle manipulation."
+     "name": "Kalasham",
+     "description": "Pure dance dynamic transition sequence executed between narrative dialogue segments."
     }
    ],
-   "levels_and_jumps": "Primarily grounded in a low to mid level, featuring sudden upright rises, martial lunges, and controlled jumps during combat scenes.",
+   "levels_and_jumps": "Ground-bound deep squat postures punctuated by martial jumps and energetic dramatic stances.",
    "difficulty": "advanced",
-   "what_to_avoid": "Casual upright posture; slack finger positioning during mudras; uncontrolled blinking or shifting of the gaze; rushing past rhythmic drum cadences."
+   "what_to_avoid": "Do not attempt expressive facial isolations without proper muscle warm-up and structured physical conditioning."
   },
   "interaction_profile": {
-   "learning_units": [
-    {
-     "description": "Mastery of the 24 root mudras codified in the Hastha Lakshanadeepika to express dramatic dialogue without spoken words.",
-     "source": "https://en.wikipedia.org/wiki/Kathakali"
-    },
-    {
-     "description": "Facial muscle isolation to project the nine navarasas (Sringara, Hasya, Karuna, Raudra, Vira, Bhayanaka, Bibhatsa, Adbhuta, Shanta).",
-     "source": "https://en.wikipedia.org/wiki/Kathakali"
-    },
-    {
-     "description": "Execution of pure dance structural units such as Kalasham and the battle-oriented Iratti in Chempata rhythm.",
-     "source": "https://en.wikipedia.org/wiki/Kathakali"
-    }
-   ],
-   "prerequisites": [
-    {
-     "description": "Physical conditioning and muscular stamina developed through training methods rooted in Kalaripayattu, traditionally requiring years of study.",
-     "source": "https://en.wikipedia.org/wiki/Kathakali"
-    },
-    {
-     "description": "Rigorous facial and ocular muscle discipline capable of isolated, unilateral control.",
-     "source": "https://es.wikipedia.org/wiki/Kathakali"
-    }
-   ],
-   "feedback_rules": [
-    {
-     "description": "Identify errors in hand mudra shapes and alignment relative to the codified Hastha Lakshanadeepika standards.",
-     "source": "https://en.wikipedia.org/wiki/Kathakali"
-    },
-    {
-     "description": "Distinguish correct execution of the nine distinct facial bhavas from unintended facial tension.",
-     "source": "https://en.wikipedia.org/wiki/Kathakali"
-    }
-   ],
-   "social_formats": [
-    {
-     "description": "Ensemble performance where actor-dancers act silently on stage while singers deliver the dialogue and drumming ensembles accompany them.",
-     "source": "https://en.wikipedia.org/wiki/Kathakali"
-    },
-    {
-     "description": "Dramatic interaction staging conflicts between noble archetypes (Pachcha) and villainous or demonic characters (Kathi, Thaadi, Kari).",
-     "source": "https://en.wikipedia.org/wiki/Kathakali"
-    }
-   ]
+   "learning_units": [],
+   "prerequisites": [],
+   "feedback_rules": [],
+   "social_formats": []
   },
   "activation_questions": [
    {
     "question": "What are the precise footwork counts and rhythmic syllabic patterns (vaithari/solkattu) for the Kalasham units danced in Chempata rhythm?",
-    "why_needed": "Essential for providing an interactive stepping and tempo breakdown in digital teaching modules.",
-    "next_evidence": "Textual analysis of Kathakali choreographic manuals and Kalamandalam instructional curricula.",
+    "why_needed": "Required to build interactive step-by-step learning modules and footwork timing validation for Kathakali choreographic units.",
+    "next_evidence": "Textual analysis of Kalamandalam instructional manuals or video-based choreographic breakdowns of Kathakali Kalasham sequences.",
     "source": "https://en.wikipedia.org/wiki/Kathakali",
     "domain": "research",
-    "id": "4c23bf5cf32ce814",
-    "status": "candidate_unreviewed"
-   },
-   {
-    "question": "How are the subtle eye-flicker techniques (drishti bhedas) and unilateral facial muscle contractions documented for high-definition camera tracking?",
-    "why_needed": "Computer vision motion tracking requires clear optical standards to differentiate subtle expressive variation from technical errors in facial acting.",
-    "next_evidence": "Close-up archival footage of Kalamandalam masters executing the navarasas.",
-    "source": "https://es.wikipedia.org/wiki/Kathakali",
-    "domain": "video",
-    "id": "60c8ac2790f9c8f8",
+    "id": "bc7d6129fa6c635c",
     "status": "candidate_unreviewed"
    }
   ],
   "episode_brief": {
-   "title_hook": "The Painted Gods of Kerala",
-   "logline": "Step into the night-long world of Kathakali, where martial acrobatics, drumming, and micro-movements of the eyes bring Hindu epics to life before an ancient brass lamp.",
+   "title_hook": "Unmasking the Gods of Kerala",
+   "logline": "Step behind the flickering brass oil lamp in Kerala to discover how Kathakali actors transform rice paste, hand mudras, and martial conditioning into epic human drama.",
    "beats": [
-    "Open at dusk in Kerala as artists spend hours applying white chutti rice paste and vibrant green pigments by hand.",
-    "The brass Kalivilakku lamp is lit with coconut oil, and the roaring cadence of the chenda drum summons the community.",
-    "Behind the handheld curtain, an actor demonstrates the tiranokku entrance, peering menacingly over the silk.",
-    "An instructor breaks down the isolation of the eye and cheek muscles, demonstrating the nine navarasas.",
-    "A fast-paced combat sequence between hero and demon unfolds through dynamic Kalasham footwork and percussive strikes.",
-    "Dawn breaks as the evil demon falls, resolving the cosmic drama before the flickering oil lamp."
+    "An actor sits in silence for four hours as makeup artists build high-relief rice paste Chutti borders onto his face.",
+    "Musicians strike the vertical chenda and horizontal madhalam to sound the evening call for performance.",
+    "Behind a held silk curtain, a Kathakali actor performs the tiranokku, slowly revealing a painted red-bearded demon face to the audience.",
+    "Close-up tracking shot of an actor's eyes and cheek muscles shifting fluidly through the nine navarasa emotional states.",
+    "An intense dramatic duel scene climaxes under the yellow flame of the brass Kalivilakku lamp as dawn breaks."
    ],
-   "lesson_ladder": [],
    "visual_motifs": [
-    "The warm golden glow of the thick-wicked brass Kalivilakku lamp against the night.",
-    "Close-ups of meticulously crafted white chutti ridges along the actor's jawline.",
-    "Rapid, darting movements of the performers' red-rimmed eyes.",
-    "The vibrant contrast of brilliant green face paint and towering golden kireetam headgear."
+    "Flames of the brass Kalivilakku oil lamp glowing against dark night skies",
+    "Layering of bright green and yellow pigments during facial makeup application",
+    "Intricate finger mudras framed against elaborate wooden headpieces"
    ],
+   "music_cue": "Opening chenda drum solo transitioning into sopanam sangitam vocal chant.",
    "instructor_persona": "",
-   "music_cue": "Thunderous initial chenda rolls shifting into a driving madhalam Chempata rhythm supporting an assertive vocal sloka."
+   "lesson_ladder": []
   },
   "connections": [
    {
     "name": "Kutiyattam",
     "relation": "parent",
-    "note": "Ancient Sanskrit temple drama of Kerala that provided staging conventions, makeup elements, and the ritual Kalivilakku lamp to Kathakali."
+    "note": "Ancient Sanskrit temple theatre form that provided Kathakali's foundational dramatic structure and stage practices."
    },
    {
     "name": "Krishnanattam",
     "relation": "parent",
-    "note": "17th-century devotional dance-drama created by the Zamorin of Calicut, which directly inspired the creation of Ramanattam and Kathakali."
+    "note": "16th-century dance-drama of Calicut that served as the direct precursor to Kathakali's predecessor, Ramanattam."
    },
    {
     "name": "Kalaripayattu",
     "relation": "influence",
-    "note": "Ancient martial art of Kerala from which Kathakali inherited its physical conditioning, low stance, and dynamic choreography."
-   },
-   {
-    "name": "Mudiyettu",
-    "relation": "influence",
-    "note": "Ritual drama of Kerala depicting the battle between the goddess Kali and demon Darika, influencing Kathakali's character design and face paint."
+    "note": "South Indian martial art providing physical conditioning, body balance, and athletic movement techniques."
    }
   ],
   "tradition_status": "living",
@@ -414,12 +374,72 @@
   },
   "confidence": 0.95,
   "gaps": [
-   "Specific footwork step-by-step count breakdown for Kalasham transitions",
-   "Specific metronome tempos (BPM) for standard pieces"
+   "Specific metronome tempos (BPM) for standard pieces not described in sources",
+   "Step-by-step footwork count breakdowns for Kalasham transitions not described in sources"
   ]
  },
  "readiness_question_revision": 1,
  "footage": [
+  {
+   "title": "File:Nivathakavacha Kalakeyavadham aka Kalakeyavadham Kathakali Day 1 held at Mridangasyleshwari Temple, Muzhakkunnu (1).webm",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/9/9d/Nivathakavacha_Kalakeyavadham_aka_Kalakeyavadham_Kathakali_Day_1_held_at_Mridangasyleshwari_Temple%2C_Muzhakkunnu_%281%29.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "attribution": "Vinayaraj / Wikimedia Commons / CC BY-SA 4.0",
+   "description": "Nivathakavacha Kalakeyavadham aka Kalakeyavadham Kathakali Day 1 held at Mridangasyleshwari Temple, Muzhakkunnu",
+   "source_page": "https://commons.wikimedia.org/wiki/File%3ANivathakavacha_Kalakeyavadham_aka_Kalakeyavadham_Kathakali_Day_1_held_at_Mridangasyleshwari_Temple%2C_Muzhakkunnu_%281%29.webm",
+   "source": "commons"
+  },
+  {
+   "title": "File:Nivathakavacha Kalakeyavadham aka Kalakeyavadham Kathakali Day 1 held at Mridangasyleshwari Temple, Muzhakkunnu (2).webm",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/8/85/Nivathakavacha_Kalakeyavadham_aka_Kalakeyavadham_Kathakali_Day_1_held_at_Mridangasyleshwari_Temple%2C_Muzhakkunnu_%282%29.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "attribution": "Vinayaraj / Wikimedia Commons / CC BY-SA 4.0",
+   "description": "Nivathakavacha Kalakeyavadham aka Kalakeyavadham Kathakali Day 1 held at Mridangasyleshwari Temple, Muzhakkunnu (2)",
+   "source_page": "https://commons.wikimedia.org/wiki/File%3ANivathakavacha_Kalakeyavadham_aka_Kalakeyavadham_Kathakali_Day_1_held_at_Mridangasyleshwari_Temple%2C_Muzhakkunnu_%282%29.webm",
+   "source": "commons"
+  },
+  {
+   "title": "File:Nivathakavacha Kalakeyavadham aka Kalakeyavadham Kathakali Day 1 held at Mridangasyleshwari Temple, Muzhakkunnu (3).webm",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/f/f1/Nivathakavacha_Kalakeyavadham_aka_Kalakeyavadham_Kathakali_Day_1_held_at_Mridangasyleshwari_Temple%2C_Muzhakkunnu_%283%29.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "attribution": "Vinayaraj / Wikimedia Commons / CC BY-SA 4.0",
+   "description": "Nivathakavacha Kalakeyavadham aka Kalakeyavadham Kathakali Day 1 held at Mridangasyleshwari Temple, Muzhakkunnu",
+   "source_page": "https://commons.wikimedia.org/wiki/File%3ANivathakavacha_Kalakeyavadham_aka_Kalakeyavadham_Kathakali_Day_1_held_at_Mridangasyleshwari_Temple%2C_Muzhakkunnu_%283%29.webm",
+   "source": "commons"
+  },
+  {
+   "title": "File:Nivathakavacha Kalakeyavadham aka Kalakeyavadham Kathakali Day 1 held at Mridangasyleshwari Temple, Muzhakkunnu (4).webm",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Nivathakavacha_Kalakeyavadham_aka_Kalakeyavadham_Kathakali_Day_1_held_at_Mridangasyleshwari_Temple%2C_Muzhakkunnu_%284%29.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "attribution": "Vinayaraj / Wikimedia Commons / CC BY-SA 4.0",
+   "description": "Nivathakavacha Kalakeyavadham aka Kalakeyavadham Kathakali Day 1 held at Mridangasyleshwari Temple, Muzhakkunnu",
+   "source_page": "https://commons.wikimedia.org/wiki/File%3ANivathakavacha_Kalakeyavadham_aka_Kalakeyavadham_Kathakali_Day_1_held_at_Mridangasyleshwari_Temple%2C_Muzhakkunnu_%284%29.webm",
+   "source": "commons"
+  },
+  {
+   "title": "File:Nivathakavacha Kalakeyavadham aka Kalakeyavadham Kathakali Day 1 held at Mridangasyleshwari Temple, Muzhakkunnu (7).webm",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Nivathakavacha_Kalakeyavadham_aka_Kalakeyavadham_Kathakali_Day_1_held_at_Mridangasyleshwari_Temple%2C_Muzhakkunnu_%287%29.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "attribution": "Vinayaraj / Wikimedia Commons / CC BY-SA 4.0",
+   "description": "Nivathakavacha Kalakeyavadham aka Kalakeyavadham Kathakali Day 1 held at Mridangasyleshwari Temple, Muzhakkunnu",
+   "source_page": "https://commons.wikimedia.org/wiki/File%3ANivathakavacha_Kalakeyavadham_aka_Kalakeyavadham_Kathakali_Day_1_held_at_Mridangasyleshwari_Temple%2C_Muzhakkunnu_%287%29.webm",
+   "source": "commons"
+  },
+  {
+   "title": "File:Nivathakavacha Kalakeyavadham aka Kalakeyavadham Kathakali Day 1 held at Mridangasyleshwari Temple, Muzhakkunnu (9).webm",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Nivathakavacha_Kalakeyavadham_aka_Kalakeyavadham_Kathakali_Day_1_held_at_Mridangasyleshwari_Temple%2C_Muzhakkunnu_%289%29.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "attribution": "Vinayaraj / Wikimedia Commons / CC BY-SA 4.0",
+   "description": "Nivathakavacha Kalakeyavadham aka Kalakeyavadham Kathakali Day 1 held at Mridangasyleshwari Temple, Muzhakkunnu",
+   "source_page": "https://commons.wikimedia.org/wiki/File%3ANivathakavacha_Kalakeyavadham_aka_Kalakeyavadham_Kathakali_Day_1_held_at_Mridangasyleshwari_Temple%2C_Muzhakkunnu_%289%29.webm",
+   "source": "commons"
+  },
   {
    "title": "Kathak ( Dance of India )",
    "url": "https://archive.org/details/kathakdanceofindia",
@@ -439,121 +459,76 @@
    "attribution": "Internet Archive",
    "description": "A Comprehensive Introduction to Bharataʼs Natyasastra, the oldest treatise on performin arts in the world. This 13 Episode Series is a Valuable Set for Dance Students, Teachers, Performers, and for All Lovers of Indian Aesthetics and Performing Arts About the DVD Bharatyam Ardhyam Yashastham goes th",
    "source": "archive"
-  },
-  {
-   "title": "Bharat Ek Khoj, Supplement 08",
-   "url": "https://archive.org/details/HindSwaraj-BEK-S08",
-   "year": 1988,
-   "license": "unknown (Internet Archive)",
-   "license_url": null,
-   "attribution": "Internet Archive",
-   "description": "Bharat Ek Khoj—The Discovery of India A Production of Doordarshan, the Government of India’s Public Service Broadcaster Episode 8: Ramayana, Part II Supplemental Materials [ Return to Episode 08 ] Song, Dance, and the Theatre Arts: Rama and Lakshmana in forest Ramayan Katha Gayan Lakshamana and Shur",
-   "source": "archive"
-  },
-  {
-   "title": "Bharat Ek Khoj, Supplement 06",
-   "url": "https://archive.org/details/HindSwaraj-BEK-S06",
-   "year": 1988,
-   "license": "unknown (Internet Archive)",
-   "license_url": null,
-   "attribution": "Internet Archive",
-   "description": "Bharat Ek Khoj—The Discovery of India A Production of Doordarshan, the Government of India’s Public Service Broadcaster Episode 6: Mahabharata, Part II Supplemental Materials [ Return to Episode 06 ] Song, Dance, and the Theatre Arts: Dushasana vadha in Kathakali style Battle between Bhima and Duryo",
-   "source": "archive"
-  },
-  {
-   "title": "Bharatiya Natyashastra, Vol. 2",
-   "url": "https://archive.org/details/dli.pb.natyashastra.2",
-   "year": 2010,
-   "license": "unknown (Internet Archive)",
-   "license_url": null,
-   "attribution": "Internet Archive",
-   "description": "A Comprehensive Introduction to Bharataʼs Natyasastra, the oldest treatise on performin arts in the world. This 13 Episode Series is a Valuable Set for Dance Students, Teachers, Performers, and for All Lovers of Indian Aesthetics and Performing Arts About the DVD Bharatyam Ardhyam Yashastham goes th",
-   "source": "archive"
-  },
-  {
-   "title": "Bharatanatyam, Vol. 1",
-   "url": "https://archive.org/details/dli.pb.bhartnatyam.1",
-   "year": 2010,
-   "license": "unknown (Internet Archive)",
-   "license_url": null,
-   "attribution": "Internet Archive",
-   "description": "About The Artiste, Essay by Nandini Ramani In my interview, years ago, of Sonal Mansingh, outstanding exponent of Bharatanatyam and Odissi (Odishi), I will always remember this one line of hers, \"A dancer is not just a dancer but a part of this environment. The dancer exists in a society wherein its",
-   "source": "archive"
   }
  ],
  "schema": 5,
- "movie_ready": true,
+ "movie_ready": false,
  "class_checklist": {
-  "have": 16,
-  "of": 18,
+  "have": 15,
+  "of": 17,
   "missing": [
    "footwork_with_counts",
    "recordings"
   ]
  },
- "books": [],
+ "books": [
+  {
+   "identifier": "kathakalidance00cent",
+   "title": "Kathakali Dance",
+   "year": 2017,
+   "url": "https://archive.org/details/kathakalidance00cent"
+  }
+ ],
  "country_code": "IN",
  "region": "South Asia",
  "family": "classical-court",
  "claims": [
   {
-   "text": "Kathakali is native to Kerala and is practiced almost entirely by the Malayali people.",
+   "text": "Kathakali emerged as a distinct genre of performance art in Kerala during the 16th and 17th centuries.",
    "source": "https://en.wikipedia.org/wiki/Kathakali",
-   "quote": "It is native to the Malayalam-speaking state of Kerala and is almost entirely practiced by the Malayali people.",
+   "quote": "Kathakali emerged as a distinct genre of performance art during the 16th and 17th centuries in Kerala.",
    "supported": true
   },
   {
-   "text": "The fully developed style of Kathakali emerged around the 16th century, though its roots trace earlier.",
-   "source": "https://en.wikipedia.org/wiki/Kathakali",
-   "quote": "The fully developed style of Kathakali originated around the 16th century, but its roots are in the temple and folk arts",
-   "supported": true
-  },
-  {
-   "text": "Kottarakkara Thampuran created Ramanattam after his request for a Krishnanattam troupe was denied.",
-   "source": "https://en.wikipedia.org/wiki/Kathakali",
-   "quote": "The traditional legend states that Kottarakkara Thampuran (also known as Vira Kerala Varma) requested the services of a Krishnanattam troupe, but his request was denied. So Kottarakkara Thampuran created another art form based on Krishnanattam, called it Ramanattam",
-   "supported": true
-  },
-  {
-   "text": "Unlike older forms where dancers sang, Kathakali separated the singing from the dancer-actor.",
-   "source": "https://en.wikipedia.org/wiki/Kathakali",
-   "quote": "unlike the older arts where the dancer-actor also had to be the vocal artist, Kathakali separated these roles allowing the dancer-actor to excel in and focus on choreography while the vocal artists focused on delivering their lines.",
-   "supported": true
-  },
-  {
-   "text": "The gesture repertoire in Kathakali centers on 24 primary mudras and closely follows the Hastha Lakshanadeepika manual.",
-   "source": "https://en.wikipedia.org/wiki/Kathakali",
-   "quote": "There are 24 main mudras, and numerous more minor ones in Kathakali.",
-   "supported": true
-  },
-  {
-   "text": "The expressive choreography is divided into four structural types, including Kalasham and Iratti.",
-   "source": "https://en.wikipedia.org/wiki/Kathakali",
-   "quote": "The expressive part of the performance, which constitutes the dance-drama, is split into four types: Kalasham (major and most common), Iratti (special, used with battles-related Chempata rhythm),  Thonkaram (similar to Iratti but different music), and Nalamiratti",
-   "supported": true
-  },
-  {
-   "text": "Master performers possess such control of their facial muscles that they can laugh on only one side of the face.",
+   "text": "Master Kathakali performers possess such precise facial muscle control that some can laugh using only one side of their face.",
    "source": "https://es.wikipedia.org/wiki/Kathakali",
    "quote": "Algunos maestros tienen tan buen control que pueden reírse con un solo lado de la cara.",
    "supported": true
   },
   {
-   "text": "Kathakali performance is accompanied by the chenda, madhalam, and idakka drums.",
-   "source": "https://de.wikipedia.org/wiki/Kathakali",
-   "quote": "üblicherweise die senkrecht gespielte Zylindertrommel chenda, die horizontale Fasstrommel madhalam und die sanduhrförmige idakka.",
+   "text": "The actor-dancers communicate through hand mudras while expressing mood through facial and eye movements.",
+   "source": "https://en.wikipedia.org/wiki/Kathakali",
+   "quote": "The actors speak a \"sign language\", where the word part of the character's dialogue is expressed through \"hand signs (mudras)\", while emotions and mood is expressed through \"facial and eye\" movements.",
    "supported": true
   },
   {
-   "text": "Kathakali remains a vibrant, living art form highly popular across Kerala today.",
+   "text": "Kathakali physical training employs energy and concentration methods drawn from Kalaripayattu martial arts.",
+   "source": "https://fr.wikipedia.org/wiki/Kathakali",
+   "quote": "Le travail de l'acteur de kathakali est très exigeant physiquement et il se maîtrise en employant les méthodes de concentration et d'énergie mises en œuvre dans l'entraînement du Kalarippayatt, l'art martial antique du Kerala.",
+   "supported": true
+  },
+  {
+   "text": "Kathakali remains a living art form widely practiced and celebrated in Kerala.",
    "source": "https://de.wikipedia.org/wiki/Kathakali",
    "quote": "Kathakali ist, obwohl es streng traditionell betrieben wird, eine lebendige Kunstform, und erfreut sich in Kerala großer Beliebtheit.",
+   "supported": true
+  },
+  {
+   "text": "Kathakali performances are accompanied by chenda, madhalam, and idakka drums.",
+   "source": "https://de.wikipedia.org/wiki/Kathakali",
+   "quote": "Begleitet wird die Aufführung immer von zwei oder mehr Musikern, die passend zum Tanz Trommeln schlagen, üblicherweise die senkrecht gespielte Zylindertrommel chenda, die horizontale Fasstrommel madhalam und die sanduhrförmige idakka.",
+   "supported": true
+  },
+  {
+   "text": "Sixteenth-century temple frescoes depict the square and rectangular body positions characteristic of Kathakali posture.",
+   "source": "https://archive.org/details/kathakalidance00cent",
+   "quote": "In the temple sculptures in Kerala and the frescoes in the Mattancheri temple of approximately the 16th century, dance scenes depicting the square and rectangular basic positions so typical to Kathakali are seen.",
    "supported": true
   }
  ],
  "citation": {
-  "claims": 9,
-  "supported": 9,
+  "claims": 7,
+  "supported": 7,
   "rate": 1.0
  },
  "albums": [],
@@ -564,15 +539,14 @@
   "https://es.wikipedia.org/wiki/Kathakali",
   "https://fr.wikipedia.org/wiki/Kathakali",
   "https://de.wikipedia.org/wiki/Kathakali",
-  "https://it.wikipedia.org/wiki/Kathakali"
+  "https://it.wikipedia.org/wiki/Kathakali",
+  "https://archive.org/details/kathakalidance00cent"
  ],
  "sacred_cues": [
   "ritual",
-  "ceremon",
   "temple",
-  "trance",
   "god",
-  "spirit"
+  "devotional"
  ],
  "sacred_cue_flag": true,
  "wikipedia_url": "https://en.wikipedia.org/wiki/Kathakali",
@@ -580,5 +554,10 @@
  "unesco_ref": null,
  "unesco_related": null,
  "coords": null,
- "llm_calls": 2
+ "llm_calls": 10,
+ "tempo_check": {
+  "on": "2026-12-27",
+  "stands_in_the_sources": true,
+  "where": {}
+ }
 }

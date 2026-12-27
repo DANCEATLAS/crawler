@@ -1,10 +1,10 @@
 {
  "slug": "kathakali",
- "qc_at": "2026-12-19T16:57:43Z",
+ "qc_at": "2026-12-27T16:56:30Z",
  "version": "v3.3",
  "judge_version": "j3",
  "publish_gate": "publish",
- "qc_score": 10.0,
+ "qc_score": 9.85,
  "gates": [
   {
    "gate": "has_name",
@@ -19,22 +19,22 @@
   {
    "gate": "insight_len",
    "ok": true,
-   "detail": "166"
+   "detail": "167"
   },
   {
    "gate": "insight_concrete",
-   "ok": true,
-   "detail": "Dancers build an entire sign lexicon from 24 root mudras and train their facial "
+   "ok": false,
+   "detail": "Master actors train their facial muscles for up to a decade to express the nine "
   },
   {
    "gate": "profile_len",
    "ok": true,
-   "detail": "625"
+   "detail": "659"
   },
   {
    "gate": "profile_long_len",
    "ok": true,
-   "detail": "3719"
+   "detail": "2573"
   },
   {
    "gate": "sections_filled",
@@ -44,12 +44,12 @@
   {
    "gate": "citations",
    "ok": true,
-   "detail": "9/9 rate=1.0"
+   "detail": "7/7 rate=1.0"
   },
   {
    "gate": "sources",
    "ok": true,
-   "detail": "6"
+   "detail": "7"
   },
   {
    "gate": "country",
@@ -64,7 +64,7 @@
   {
    "gate": "banned_phrasing",
    "ok": true,
-   "detail": "codified"
+   "detail": ""
   },
   {
    "gate": "ai_tells",
@@ -74,7 +74,7 @@
   {
    "gate": "no_repetition",
    "ok": true,
-   "detail": "4 paras"
+   "detail": "5 paras"
   },
   {
    "gate": "not_duplicate",
@@ -84,14 +84,14 @@
   {
    "gate": "sacred_handled",
    "ok": true,
-   "detail": "sacred=False cues=['ritual', 'ceremon', 'temple', 'trance', 'god', 'spirit'] read=open"
+   "detail": "sacred=False cues=['ritual', 'temple', 'god', 'devotional'] read=open"
   }
  ],
  "judge": {
   "accuracy": 10,
   "respect": 10,
   "specificity": 10,
-  "teaching_value": 10,
+  "teaching_value": 9,
   "is_a_dance": true,
   "factual_doubt": [],
   "harm_or_disrespect": [],
@@ -101,19 +101,20 @@
   "adaptations_safe": true,
   "overall": 10,
   "verdict": "publish",
-  "notes": "Exceptional, highly detailed, and accurate profile with strong teaching structure and safe adaptations."
+  "notes": "Comprehensive, highly specific, and fully verified profile of Kathakali meeting all standards."
  },
  "judge_reused": false,
  "duplicate_of": null,
  "is_sacred": false,
  "restriction": "open",
  "reasons": [
-  "judge_score=10.0"
+  "insight_concrete",
+  "judge_score=9.85"
  ],
  "citation": {
-  "claims": 9,
-  "supported": 9,
+  "claims": 7,
+  "supported": 7,
   "rate": 1.0
  },
- "researched_at": "2026-12-19T15:07:52Z"
+ "researched_at": "2026-12-27T16:39:45Z"
 }

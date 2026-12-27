@@ -1,14 +1,14 @@
 # Bird Dance — episode pack
 
-*Status: withheld-chapters · built 2026-12-26 · judge 9.7 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-27 · judge 9.7 · 6/6 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; licensed reference footage; two or more connections
+**Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; licensed reference footage; posture, arms and hands; two or more connections; teaching steps written out; what to avoid / common mistakes
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
-**Instructor:** none: the teaching of this dance is withheld
+**Instructor:** not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)
 **Say it:** Bird Dance, Cocopa Bird Dance, Mohave Bird Dance
 
-## Episode 1 · Meet Bird Dance · 8 min
+## Episode 1 · Meet Bird Dance · 9 min
 
 ### 1. Cold open (35 s) · `hook`
 NARRATION: The All-Night Migration
@@ -77,10 +77,11 @@ ON SCREEN: Connections — MISSING
 MUSIC: underscore
 NEEDS: connections
 
-### 9. A respectful note (30 s) · `first_step`
-NARRATION: While the songs are in an 'old language' and some are inherited through dreams, the source does not explicitly label the dance as a restricted sacred rite.
-ON SCREEN: Calm wide shot, no demonstration
-MUSIC: underscore
+### 9. Try one step (60 s) · `first_step`
+ON SCREEN: Instructor, front view, slow
+ON SCREEN: Count on screen
+MUSIC: lesson_slow
+NEEDS: teaching steps
 
 ### 10. Until next time (25 s) · `close`
 NARRATION: Follow the Cocopa singers and dancers through a marathon nocturnal ritual where ancient songs guide a rhythmic journey that only ends with the sunrise.
@@ -88,7 +89,197 @@ NARRATION: Sources: 7 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapters — withheld: sacred or restricted dance — Episode 1 only
+## Chapter 1 · First steps — the first steps of Bird Dance · 13 min
+
+### 1. Welcome (45 s) · `welcome`
+NARRATION: Chapter 1 — First steps. Today: the first steps of Bird Dance.
+NARRATION: Level: beginner. Difficulty of the dance overall: intermediate.
+ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
+MUSIC: theme (10 s) then silence
+
+### 2. Body and posture (60 s) · `body`
+ON SCREEN: Demonstration withheld until posture is sourced
+MUSIC: silence
+NEEDS: posture
+
+### 3. Count and rhythm (60 s) · `count`
+NARRATION: Count: count the 5-8 bar out loud, then in pairs of bars. The meter is 5-8.
+NARRATION: Rhythm pattern: Rattle approximately in eighth notes with frequent syncopation..
+NARRATION: Clap it first, then step it in place.
+ON SCREEN: Counts on screen, flashing on the beat
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
+MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
+
+### 4. Step A — slowly (150 s) · `step_a`
+NARRATION: Footwork from the sources: Moving backward and forward over a distance of about 15 feet.
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
+ON SCREEN: Counts on screen
+MUSIC: lesson_slow
+COUNTS: count the 5-8 bar out loud, then in pairs of bars · repetitions: 3
+NEEDS: teaching steps
+
+### 5. Step B — the next layer (150 s) · `step_b`
+ON SCREEN: Instructor front and back view; slow, then half tempo
+MUSIC: lesson_slow
+COUNTS: count the 5-8 bar out loud, then in pairs of bars · repetitions: 3
+NEEDS: teaching steps
+
+### 6. Put it together (120 s) · `combine`
+NARRATION: Step A, then Step B, without stopping. Slow first.
+NARRATION: Now half tempo. Now full tempo.
+NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
+ON SCREEN: Split screen: front view / back view
+ON SCREEN: Tempo label changes: slow → half → full
+MUSIC: lesson_slow then lesson_full
+
+### 7. Common mistakes and what to avoid (60 s) · `mistakes`
+ON SCREEN: Correction withheld until evidence is available
+MUSIC: silence
+NEEDS: what_to_avoid
+
+### 8. Dance it to the music (120 s) · `music_run`
+NARRATION: Count-in: count the 5-8 bar out loud, then in pairs of bars.
+NARRATION: Full tempo, the whole sequence, twice.
+ON SCREEN: Wide shot, instructor and two students
+ON SCREEN: Track: lesson_full (tempo MISSING)
+MUSIC: lesson_full
+
+### 9. Recap (40 s) · `close`
+NARRATION: You can now: the first steps of Bird Dance.
+NARRATION: The Bird Dance can be held before or during social events.
+NARRATION: Next: Chapter 2.
+ON SCREEN: Recap card with the counts
+ON SCREEN: Next chapter card
+MUSIC: theme (10 s)
+
+## Chapter 2 · Building the dance — the building the dance of Bird Dance · 13 min
+
+### 1. Welcome (45 s) · `welcome`
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Bird Dance.
+NARRATION: Level: intermediate. Difficulty of the dance overall: intermediate.
+ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
+MUSIC: theme (10 s) then silence
+
+### 2. Body and posture (60 s) · `body`
+ON SCREEN: Demonstration withheld until posture is sourced
+MUSIC: silence
+NEEDS: posture
+
+### 3. Count and rhythm (60 s) · `count`
+NARRATION: Count: count the 5-8 bar out loud, then in pairs of bars. The meter is 5-8.
+NARRATION: Rhythm pattern: Rattle approximately in eighth notes with frequent syncopation..
+NARRATION: Clap it first, then step it in place.
+ON SCREEN: Counts on screen, flashing on the beat
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
+MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
+
+### 4. Step A — slowly (150 s) · `step_a`
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
+ON SCREEN: Counts on screen
+MUSIC: lesson_slow
+COUNTS: count the 5-8 bar out loud, then in pairs of bars · repetitions: 3
+NEEDS: teaching steps
+
+### 5. Step B — the next layer (150 s) · `step_b`
+NARRATION: Back-and-forth row: The dancers move as a single line, advancing and retreating over a 15-foot path.
+ON SCREEN: Instructor front and back view; slow, then half tempo
+ON SCREEN: Name of the signature move on screen
+MUSIC: lesson_slow
+COUNTS: count the 5-8 bar out loud, then in pairs of bars · repetitions: 3
+
+### 6. Put it together (120 s) · `combine`
+NARRATION: Step A, then Step B, without stopping. Slow first.
+NARRATION: Now half tempo. Now full tempo.
+NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
+ON SCREEN: Split screen: front view / back view
+ON SCREEN: Tempo label changes: slow → half → full
+MUSIC: lesson_slow then lesson_full
+
+### 7. Common mistakes and what to avoid (60 s) · `mistakes`
+ON SCREEN: Correction withheld until evidence is available
+MUSIC: silence
+NEEDS: what_to_avoid
+
+### 8. Dance it to the music (120 s) · `music_run`
+NARRATION: Count-in: count the 5-8 bar out loud, then in pairs of bars.
+NARRATION: Full tempo, the whole sequence, twice. Formation: Dancers stand in a row facing the singers.
+ON SCREEN: Wide shot, instructor and two students
+ON SCREEN: Track: lesson_full (tempo MISSING)
+MUSIC: lesson_full
+
+### 9. Recap (40 s) · `close`
+NARRATION: You can now: the building the dance of Bird Dance.
+NARRATION: Numa’wasoa’t is recorded as a lead singer who learned the Cocopa Bird Dance songs as a helper.
+NARRATION: Next: Chapter 3.
+ON SCREEN: Recap card with the counts
+ON SCREEN: Next chapter card
+MUSIC: theme (10 s)
+
+## Chapter 3 · Dancing it fully — the dancing it fully of Bird Dance · 13 min
+
+### 1. Welcome (45 s) · `welcome`
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Bird Dance.
+NARRATION: Level: advanced. Difficulty of the dance overall: intermediate.
+ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
+MUSIC: theme (10 s) then silence
+
+### 2. Body and posture (60 s) · `body`
+ON SCREEN: Demonstration withheld until posture is sourced
+MUSIC: silence
+NEEDS: posture
+
+### 3. Count and rhythm (60 s) · `count`
+NARRATION: Count: count the 5-8 bar out loud, then in pairs of bars. The meter is 5-8.
+NARRATION: Rhythm pattern: Rattle approximately in eighth notes with frequent syncopation..
+NARRATION: Clap it first, then step it in place.
+ON SCREEN: Counts on screen, flashing on the beat
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
+MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo
+
+### 4. Step A — slowly (150 s) · `step_a`
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
+ON SCREEN: Counts on screen
+MUSIC: lesson_slow
+COUNTS: count the 5-8 bar out loud, then in pairs of bars · repetitions: 3
+NEEDS: teaching steps
+
+### 5. Step B — the next layer (150 s) · `step_b`
+NARRATION: Back-and-forth row: The dancers move as a single line, advancing and retreating over a 15-foot path.
+ON SCREEN: Instructor front and back view; slow, then half tempo
+ON SCREEN: Name of the signature move on screen
+MUSIC: lesson_slow
+COUNTS: count the 5-8 bar out loud, then in pairs of bars · repetitions: 3
+
+### 6. Put it together (120 s) · `combine`
+NARRATION: Step A, then Step B, without stopping. Slow first.
+NARRATION: Now half tempo. Now full tempo.
+NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
+ON SCREEN: Split screen: front view / back view
+ON SCREEN: Tempo label changes: slow → half → full
+MUSIC: lesson_slow then lesson_full
+
+### 7. Common mistakes and what to avoid (60 s) · `mistakes`
+ON SCREEN: Correction withheld until evidence is available
+MUSIC: silence
+NEEDS: what_to_avoid
+
+### 8. Dance it to the music (120 s) · `music_run`
+NARRATION: Count-in: count the 5-8 bar out loud, then in pairs of bars.
+NARRATION: Full tempo, the whole sequence, twice. Formation: Dancers stand in a row facing the singers.
+ON SCREEN: Wide shot, instructor and two students
+ON SCREEN: Track: lesson_full (tempo MISSING)
+MUSIC: lesson_full
+
+### 9. Recap (40 s) · `close`
+NARRATION: You can now: the dancing it fully of Bird Dance.
+NARRATION: The dance belongs to the Yuman cultural complex.
+NARRATION: You know the dance. Go and dance it with people.
+ON SCREEN: Recap card with the counts
+ON SCREEN: Next chapter card
+MUSIC: theme (10 s)
 
 ## Music brief (original, copyright-free)
 
@@ -113,6 +304,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-None: the teaching of this dance is withheld.
+Basis: family. no lesson of this dance has been studied; what the studied teachers of its family (folk-circle) do stands in pedagogy/teaching_patterns.json (by_family) and is not copied here
+Counting: count the 5-8 bar out loud, then in pairs of bars
 
 Sources (7): https://en.wikipedia.org/wiki/Modern_dance; https://www.wikidata.org/wiki/Q850130; https://de.wikipedia.org/wiki/Modern_Dance; https://es.wikipedia.org/wiki/Danza_moderna; https://fr.wikipedia.org/wiki/Danse_moderne; https://pt.wikipedia.org/wiki/Dança_moderna; https://archive.org/details/yumanyaquimusic00dens

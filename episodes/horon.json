@@ -2,7 +2,7 @@
  "slug": "horon",
  "name": "Horon",
  "pack_version": "e2",
- "built_at": "2026-12-27T03:48:50Z",
+ "built_at": "2026-12-27T17:35:45Z",
  "researched_at": "2026-12-23T17:17:36Z",
  "qc_score": 9.85,
  "status": "draft",
@@ -772,26 +772,28 @@
  },
  "teaching_formula": {
   "basis": "this dance",
-  "source": "1 tutorial(s) of this dance studied",
-  "videos_studied": 1,
+  "source": "2 tutorial(s) of this dance studied",
+  "videos_studied": 2,
   "counting": "1-2-3-4-5-6-7-8-9-10",
   "counting_basis": "studied dance-specific tutorial",
   "demonstration": [
-   "views used by most teachers: back, front",
+   "views used by most teachers: front, back",
    "tempo progression: slow → full"
   ],
   "cues": [
    "sa bas sol at sol bas sa at",
    "sa' vur sol havada",
-   "sekiz dokuz on"
+   "sekiz dokuz on",
+   "sa bastm sol ektim",
+   "1-2-3-4-5-6-7-8-9-10"
   ],
   "common_mistakes": [
    "kalçadan atmayın"
   ],
   "segment_order": [
    "intro",
-   "full_demo",
    "breakdown",
+   "full_demo",
    "slow_practice",
    "music_practice"
   ],
@@ -800,6 +802,17 @@
     "name": "Düz Horon",
     "counts": "1-10",
     "description": "A sequence of steps involving forward and backward movement with leg lifts."
+   },
+   {
+    "name": "Step 4",
+    "counts": "1-2-3-4-5-6",
+    "description": "Right foot steps, left foot lifts, left foot steps forward, right foot steps next to left, right foot steps back, left foot steps back; Arms at sides",
+    "t": "1:10"
+   },
+   {
+    "name": "Basic footwork",
+    "counts": "1-2-3-4-5-6-7-8-9-10",
+    "description": "A sequence of stepping forward and backward with rhythmic foot movements."
    }
   ]
  },
@@ -820,6 +833,6 @@
  "claims_verified": 9,
  "claims": 9,
  "polished": false,
- "input_fingerprint": "64ef043045a4b8f6069e06e9537a5d7a4adfec85d474b7e65190ca7f0764f471",
+ "input_fingerprint": "5f98638399bb21e5416b07e7124a6024a2a34478f8921086c13ed7bd71f9119e",
  "hero_checked": "pass"
 }

@@ -297,6 +297,92 @@
  },
  "lessons": [
   {
+   "youtube_id": "6xsqWm7l-Fc",
+   "url": "https://www.youtube.com/watch?v=6xsqWm7l-Fc",
+   "title": "Clocsio | Welsh Clogging - Lesson 7",
+   "channel": "Trac Cymru",
+   "analysed_on": "2026-12-27",
+   "level": "intermediate",
+   "language": "Welsh",
+   "counting_scheme": "1-2-3 / 1-2-3-hop",
+   "parts": [
+    {
+     "t": "0:17",
+     "seconds": 17,
+     "segment": "intro",
+     "note": "Welcoming viewers to lesson 7 of the clogging tutorial series"
+    },
+    {
+     "t": "0:52",
+     "seconds": 52,
+     "segment": "breakdown",
+     "note": "Demonstrating and explaining step variations and patterns"
+    },
+    {
+     "t": "2:23",
+     "seconds": 143,
+     "segment": "slow_practice",
+     "note": "Demonstrating the back step slowly"
+    },
+    {
+     "t": "3:48",
+     "seconds": 228,
+     "segment": "follow_along",
+     "note": "Practicing the step variations with counts"
+    },
+    {
+     "t": "6:37",
+     "seconds": 397,
+     "segment": "follow_along",
+     "note": "Practicing figure-of-eight stepping pattern"
+    }
+   ],
+   "steps": [
+    {
+     "name": "Y cam anol (The back step)",
+     "counts": "1-2-3-hop",
+     "description": "Stepping behind the foot each time in a backward motion"
+    }
+   ],
+   "cues": [
+    "1-2-3 hop"
+   ],
+   "teacher_style": "The instructor explains patterns and variations conversationally in Welsh, demonstrating footwork clearly on a wooden board. She alternates between standing and stepping close-ups to show how to mix different step variations.",
+   "distinctive_method": "Combining dual-angle video where footwork close-ups run side-by-side with full-body instructional delivery.",
+   "what_works": [
+    "Clear close-up views of footwork alongside full-body demonstration",
+    "Breaking down how to substitute and mix steps"
+   ],
+   "what_hinders": [
+    "Language barrier for non-Welsh speakers"
+   ],
+   "evidence": [
+    {
+     "start_s": 52,
+     "end_s": 65,
+     "topic": "teaching",
+     "observation": "Teacher stands in a room talking to camera while a separate frame shows close-up of feet on a wooden board",
+     "viewpoint": "front and side unknown mirror",
+     "cannot_infer": "exact weight distribution between feet in close-up",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 223,
+     "end_s": 229,
+     "topic": "movement",
+     "observation": "Teacher demonstrates stepping backward with clogs making percussive sounds",
+     "viewpoint": "side unknown mirror",
+     "cannot_infer": "exact floor pressure during steps",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  },
+  {
    "youtube_id": "O440aKV2kQU",
    "url": "https://www.youtube.com/watch?v=O440aKV2kQU",
    "title": "Clocsio | Welsh Clogging - Lesson 4",
@@ -525,6 +611,6 @@
   "polished": false,
   "file": "episodes/welsh-stepdance.json"
  },
- "fingerprint": "d1eaa9323b4cba8e",
+ "fingerprint": "ff19b354e5fb782b",
  "updated": "2026-12-27"
 }

@@ -2,7 +2,7 @@
 
 *Status: draft · built 2026-12-27 · judge 9.85 · 7/7 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): instruments; a verified recording to listen to; a hero video; licensed images (3 needed); licensed reference footage; the occasions & meaning section; the music & instruments section; the costume & setting section; notable figures; two or more connections; what to avoid / common mistakes
+**Gaps** (handed to the research queue): instruments; a verified recording to listen to; licensed images (3 needed); licensed reference footage; the occasions & meaning section; the music & instruments section; the costume & setting section; notable figures; two or more connections; what to avoid / common mistakes
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)
@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: The Circle of Tovlama
 NARRATION: This is Tovlama. Traditional.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video, first 10 seconds (2X3ybhU6JrY)
 ON SCREEN: Title card: Tovlama · Iran · Traditional
 MUSIC: theme (30 s)
 
@@ -35,7 +35,7 @@ NARRATION: Dancers hold hands in a 'W' position, facing the center of the circle
 NARRATION: The dance involves specific sequences of leaps, hops, and leg sways.
 NARRATION: In the regular version, dancers cross the right foot over the left, leap and hop on alternating feet, and sway the left leg.
 NARRATION: Watch for Regular Toulama sequence, Two Legged Toulama sequence.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video full screen, 30–45 s (2X3ybhU6JrY)
 ON SCREEN: Captions name each signature move as it appears
 MUSIC: diegetic (the video's own sound), underscore under narration
 
@@ -285,7 +285,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: neutral dress: the sources do not describe the costume yet
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: MISSING
+Hero video: {'youtube_id': '2X3ybhU6JrY', 'checked_by_vision_model': True, 'title': 'Tovlama Azerbaijani Dance - Aylan Dance Group | Tehran 2017 Folklore Festival'}
 Images: 0 licensed
 Footage: MISSING
 Motifs: Circle formation, W-position hands

@@ -258,13 +258,135 @@
    "arms": "performance",
    "formation": "performance",
    "signature_moves": "lesson",
-   "rhythm": "performance",
+   "rhythm": "lesson",
    "sound": "performance",
    "lesson_plan": "lesson",
    "study_video": "lesson"
   }
  },
  "lessons": [
+  {
+   "youtube_id": "-iuwOp00aoA",
+   "url": "https://www.youtube.com/watch?v=-iuwOp00aoA",
+   "title": "Tutorial de Sanjuanero Huilense",
+   "channel": "Will Triviño Pastrana",
+   "analysed_on": "2026-12-27",
+   "level": "beginner",
+   "language": "Spanish",
+   "counting_scheme": "the teacher does not use a specific counting scheme, but des",
+   "parts": [
+    {
+     "t": "0:03",
+     "seconds": 3,
+     "segment": "intro",
+     "note": "The teacher introduces himself and his partner."
+    },
+    {
+     "t": "0:30",
+     "seconds": 30,
+     "segment": "breakdown",
+     "note": "The teacher breaks down the three basic steps: caminado, tres cuartos, and bambuqueo."
+    },
+    {
+     "t": "2:27",
+     "seconds": 147,
+     "segment": "breakdown",
+     "note": "The teacher explains and demonstrates the eight figures of the dance."
+    }
+   ],
+   "steps": [
+    {
+     "name": "Caminado",
+     "description": "Step forward, stretching the tip of the foot, then supporting the heel."
+    },
+    {
+     "name": "Tres cuartos",
+     "description": "Extend one leg to the side while flexing the other leg."
+    },
+    {
+     "name": "Bambuqueo",
+     "description": "Step forward with one leg, then place the tip of the other foot in front, with a slight knee bend."
+    }
+   ],
+   "cues": [
+    "Punta, talón",
+    "Punta del pie, talón",
+    "Punta del pie izquierdo delante del derecho"
+   ],
+   "images": [
+    "El hombre se arrodilla y ella con suavidad avanza alrededor de él"
+   ],
+   "teacher_style": "The teacher provides clear, step-by-step instructions for each figure of the dance. He uses a calm, professional tone and demonstrates the movements alongside his partner.",
+   "distinctive_method": "The teacher uses a combination of verbal explanation and visual demonstration with a partner to teach the dance.",
+   "what_works": [
+    "The teacher breaks down each step and figure clearly.",
+    "The teacher demonstrates the movements with his partner."
+   ],
+   "what_hinders": [
+    "The lack of a specific counting scheme might make it difficult for beginners to follow the rhythm."
+   ],
+   "evidence": [
+    {
+     "start_s": 35,
+     "end_s": 45,
+     "topic": "movement",
+     "observation": "The female dancer demonstrates the 'caminado' step by extending her leg forward, pointing her toe, and then placing her heel down.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 58,
+     "end_s": 65,
+     "topic": "movement",
+     "observation": "The female dancer demonstrates the 'tres cuartos' step by extending one leg to the side and bending the other knee.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 138,
+     "end_s": 148,
+     "topic": "movement",
+     "observation": "The female dancer demonstrates the 'bambuqueo' step by stepping forward and placing the tip of the other foot in front with a slight knee bend.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 234,
+     "end_s": 245,
+     "topic": "movement",
+     "observation": "The male dancer approaches the female dancer with the 'caminado' step and extends his arm to invite her to dance.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 324,
+     "end_s": 335,
+     "topic": "movement",
+     "observation": "The dancers perform the 'arrodillada' figure, where the male dancer kneels and the female dancer circles him.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 415,
+     "end_s": 425,
+     "topic": "movement",
+     "observation": "The dancers perform the 'levantada del pie' figure, where they lift their feet while holding each other.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  },
   {
    "youtube_id": "32tP4292r6A",
    "url": "https://www.youtube.com/watch?v=32tP4292r6A",
@@ -458,6 +580,6 @@
   "polished": false,
   "file": "episodes/sanjuanero.json"
  },
- "fingerprint": "fefa79c92c95b6e2",
- "updated": "2026-12-26"
+ "fingerprint": "03c61b5c3b04b2ae",
+ "updated": "2026-12-27"
 }

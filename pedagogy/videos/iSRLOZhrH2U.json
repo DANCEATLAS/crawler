@@ -1,0 +1,99 @@
+{
+ "youtube_id": "iSRLOZhrH2U",
+ "slug": "jonkonnu",
+ "dance": "Jonkonnu",
+ "title": "Junkanoo dance classes with Henry Higgins",
+ "channel": "Ann Higgins",
+ "viewer_ratio": 0.25,
+ "analysed_at": "2026-12-27T17:12:49Z",
+ "url": "https://www.youtube.com/watch?v=iSRLOZhrH2U",
+ "evidence_version": 2,
+ "identity_card": true,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 480,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "extraction": {
+  "teacher_style": "Henry Higgins explains the steps simply while standing in costume with backup dancers. He demonstrates movements clearly and breaks down the rhythm for the group.",
+  "language": "English",
+  "level": "beginner",
+  "lesson_structure": [
+   {
+    "t": "0:00",
+    "segment": "intro",
+    "note": "Henry Higgins introduces the Jonkonnu dance and its history."
+   },
+   {
+    "t": "0:13",
+    "segment": "breakdown",
+    "note": "Higgins breaks down the simple swing and stop movement."
+   },
+   {
+    "t": "0:36",
+    "segment": "follow_along",
+    "note": "Higgins counts in 5-6-7-8 and dances alongside other costumed performers."
+   }
+  ],
+  "counting_scheme": "5-6-7-8",
+  "cues": [
+   "stop",
+   "swing",
+   "hand and head goes with it"
+  ],
+  "metaphors": [],
+  "demonstration": {
+   "angles": [
+    "front"
+   ],
+   "tempo_progression": [
+    "slow",
+    "full"
+   ],
+   "repetitions_per_step": null
+  },
+  "common_mistakes": [],
+  "safety": [],
+  "steps_taught": [
+   {
+    "name": "Swing and Stop",
+    "counts": "1-2-3-4-5-6-7-8",
+    "description": "Swing the arms and body, stopping on each beat of the rhythm."
+   }
+  ],
+  "absorbability": {
+   "what_works": [
+    "Clear verbal counts and direct demonstration by the teacher in full costume."
+   ],
+   "what_hinders": [
+    "Audio quality makes some spoken explanations difficult to hear clearly over the music."
+   ]
+  },
+  "quotes": [
+   {
+    "t": "0:13",
+    "text": "All you have to do is swing one and you have to stop on a dime so stop stop"
+   },
+   {
+    "t": "0:37",
+    "text": "5 6 7 8"
+   }
+  ],
+  "evidence_segments": [
+   {
+    "start_s": 13,
+    "end_s": 29,
+    "topic": "teaching",
+    "observation": "Instructor demonstrates arm swinging and stopping movements while explaining the step.",
+    "viewpoint": "front view, unknown if mirrored",
+    "cannot_infer": "exact weight transfer of feet",
+    "verification": "model_candidate"
+   }
+  ],
+  "distinctive_method": "Teaching in full traditional masquerade costume alongside a group of performers in a decorated indoor space."
+ },
+ "attempts": 1
+}

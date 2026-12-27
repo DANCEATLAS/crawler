@@ -1,0 +1,62 @@
+{
+ "youtube_id": "bGrZ-umD-jg",
+ "slug": "antipatitis",
+ "dance": "Antipatitis",
+ "kind": "performance",
+ "analysed_at": "2026-12-27T17:20:51Z",
+ "url": "https://www.youtube.com/watch?v=bGrZ-umD-jg",
+ "identity_card": false,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 300,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "observation": {
+  "setting": "stage of a theater with wooden floor and curtains, in front of a seated audience",
+  "dancers": "group of mixed men and women in traditional costumes",
+  "formation_and_space": "open circle line holding shoulders, traveling in a circle across the stage",
+  "posture": "upright torso, slight knee bend, weight distributed on feet",
+  "footwork": "stepping sideways with small steps, hops and lifts on alternate beats; exact foot placement occluded by long skirts and camera distance",
+  "arms_and_hands": "arms extended horizontally holding adjacent dancers' shoulders",
+  "hips_and_torso": "minimal torso movement, natural sway with steps",
+  "partnering": "none, group shoulder hold",
+  "levels_jumps_turns": "low level, small hops and knee lifts, moving in a circle",
+  "costume_and_props": "traditional folk costumes: men in dark breeches, white shirts, vests, and boots; women in long skirts, aprons, headscarves, and traditional shoes",
+  "cannot_infer": "exact foot placement and precise weight shifts are obscured by long skirts and resolution limits",
+  "music_heard": {
+   "instruments": [
+    "lute",
+    "lyra",
+    "drum"
+   ],
+   "vocals": "chorus",
+   "tempo_feel": "moderate",
+   "meter_feel": "duple"
+  },
+  "signature_moments": [
+   {
+    "start_s": 3,
+    "end_s": 12,
+    "what": "dancers standing in a line holding shoulders, stepping gently to the music"
+   }
+  ]
+ },
+ "verification": "model_candidate",
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-27T17:22:55Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "A group performing the traditional Karpathian folk dance Antipatitis on stage.",
+    "why": "The title, traditional Karpathian costumes, and shoulder-hold formation match the specific regional folk dance described.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
+}

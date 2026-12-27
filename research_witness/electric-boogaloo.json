@@ -1,0 +1,96 @@
+{
+ "slug": "electric-boogaloo",
+ "version": 4,
+ "fingerprint": "5eae79c7eaca06ba",
+ "asked_at": "2026-12-27T17:43:32Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Electric_boogaloo_(dance)",
+   "kind": "encyclopedia",
+   "chars": 2625
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Electric_Boogie",
+   "kind": "encyclopedia",
+   "chars": 656
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of this dance with its year changed",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "Electric boogaloo emerged in the mid-1970s as a dance style related to popping and Oakland boogaloo.",
+   "stands_on": "https://en.wikipedia.org/wiki/Electric_boogaloo_(dance)",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The style is characterized by fluid, leg-oriented movements and rolls of the body.",
+   "stands_on": "https://en.wikipedia.org/wiki/Electric_boogaloo_(dance)",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The 'Twist-o-flex' move creates the illusion of unnatural body joints.",
+   "stands_on": "https://en.wikipedia.org/wiki/Electric_boogaloo_(dance)",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The 'Creepin' step was inspired by the cartoon character Goofy.",
+   "stands_on": "https://en.wikipedia.org/wiki/Electric_boogaloo_(dance)",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The 'Slot' movement was created by John Murphy and mimics a pinball machine.",
+   "stands_on": "https://en.wikipedia.org/wiki/Electric_boogaloo_(dance)",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Electric boogaloo is considered part of the Old School hip-hop dance tradition.",
+   "stands_on": "https://de.wikipedia.org/wiki/Electric_Boogie",
+   "said_too": [],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 6,
+  "names_nothing": 0,
+  "from_its_own_source": 4,
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 3,
+  "same": 0,
+  "otherwise": 0,
+  "part": 1,
+  "no": 0,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [
+  {
+   "statement": 0,
+   "source": "https://de.wikipedia.org/wiki/Electric_Boogie",
+   "quote": "Electric Boogie (auch Electric Boogaloo) ist eine um 1975 in Fresno (Kalifornien) entwickelte Tanzrichtung",
+   "why": "part"
+  }
+ ],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 0,
+  "hal": 0,
+  "eric": 0
+ }
+}

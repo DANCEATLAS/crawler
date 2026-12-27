@@ -52,6 +52,27 @@
    "said_otherwise": 0,
    "said_to_anyone": 0,
    "on": "2026-12-26"
+  },
+  {
+   "start": 1200,
+   "end": 1592,
+   "status": "read",
+   "without_the_learner_named": 0,
+   "reader": "gemini-3.5-flash-lite",
+   "proposed": 4,
+   "outside_the_stretch": 0,
+   "limits": "This stretch only shows lunges and cooldown stretching for pregnant women.",
+   "made_for": "Prenatal Cardio Dance Workout for a Fit Pregnancy",
+   "checker": "gemini-3.1-flash-lite",
+   "controls": [
+    "invented",
+    "said elsewhere",
+    "said to anyone"
+   ],
+   "not_said": 0,
+   "said_otherwise": 0,
+   "said_to_anyone": 0,
+   "on": "2026-12-27"
   }
  ],
  "moves": [
@@ -109,10 +130,54 @@
    "reader": "gemini-3.5-flash-lite",
    "checker": "gemini-3.1-flash-lite",
    "stretch": 600
+  },
+  {
+   "t": "20:15",
+   "who": "",
+   "kind": "safety",
+   "says": "The teacher reminds learners to hold onto their belly while doing lunges.",
+   "cue": "Hold on to the belly, ladies",
+   "case": "These learners are pregnant.",
+   "reader": "gemini-3.5-flash-lite",
+   "checker": "gemini-3.1-flash-lite",
+   "stretch": 1200
+  },
+  {
+   "t": "20:19",
+   "who": "",
+   "kind": "about_them",
+   "says": "The teacher makes a lighthearted comment about talking to the baby during the workout.",
+   "cue": "So say hi to the little baby",
+   "case": "These learners are pregnant.",
+   "reader": "gemini-3.5-flash-lite",
+   "checker": "gemini-3.1-flash-lite",
+   "stretch": 1200
+  },
+  {
+   "t": "22:30",
+   "who": "",
+   "kind": "what_they_come_for",
+   "says": "The teacher explains that working out helps with the baby's brain development.",
+   "cue": "babies love for you to workout",
+   "case": "These learners are pregnant.",
+   "reader": "gemini-3.5-flash-lite",
+   "checker": "gemini-3.1-flash-lite",
+   "stretch": 1200
+  },
+  {
+   "t": "24:04",
+   "who": "",
+   "kind": "safety",
+   "says": "The teacher warns them to be careful of losing their balance.",
+   "cue": "Make sure be careful ladies",
+   "case": "These learners may have balance issues while pregnant.",
+   "reader": "gemini-3.5-flash-lite",
+   "checker": "gemini-3.1-flash-lite",
+   "stretch": 1200
   }
  ],
  "tries": {},
- "read_to": 1200,
+ "read_to": 1592,
  "speakers": [],
  "people_of_the_craft": [],
  "made_for": "mummies to be and beginners"

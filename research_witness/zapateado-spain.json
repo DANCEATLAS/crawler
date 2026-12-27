@@ -1,0 +1,167 @@
+{
+ "slug": "zapateado-spain",
+ "version": 4,
+ "fingerprint": "418944db9b7ba11c",
+ "asked_at": "2026-12-27T17:38:43Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Zapateado_(Spain)",
+   "kind": "encyclopedia",
+   "chars": 1230
+  },
+  {
+   "url": "https://es.wikipedia.org/wiki/Zapateado_(España)",
+   "kind": "encyclopedia",
+   "chars": 836
+  },
+  {
+   "url": "https://fr.wikipedia.org/wiki/Zapateado",
+   "kind": "encyclopedia",
+   "chars": 1015
+  },
+  {
+   "url": "https://it.wikipedia.org/wiki/Zapateado",
+   "kind": "encyclopedia",
+   "chars": 5755
+  },
+  {
+   "url": "http://www.flamencoinvestigacion.com/pdf/3(3)-%20Art5-%20PausaFco-Revista%20CIFT%202010.pdf",
+   "kind": "study",
+   "chars": 1395,
+   "index": "doaj",
+   "title": "Biomecánica del baile flamenco. Análisis de los tiempos de pausa y actividadØ)W"
+  },
+  {
+   "url": "https://eric.ed.gov/?id=EJ1435582",
+   "kind": "study",
+   "chars": 779,
+   "index": "eric",
+   "title": "Rhythmic Precision in Zapateado Flamenco: The Influence of Teaching Methods"
+  },
+  {
+   "url": "http://www.flamencoinvestigacion.es/articulos/0911/04-2016-investigacion-podologica-flamenco.pdf",
+   "kind": "study",
+   "chars": 1866,
+   "index": "doaj",
+   "title": "Resultados y prospectiva de la investigación podológica en el baile flamenco."
+  },
+  {
+   "url": "http://www.flamencoinvestigacion.com/pdf/3(3)-%20Art6-%20VejezFco-Revista%20CIFT%202010.pdf",
+   "kind": "study",
+   "chars": 549,
+   "index": "doaj",
+   "title": "Beneficios de la práctica del baile flamenco en la vejez"
+  },
+  {
+   "url": "http://www.flamencoinvestigacion.es/050507-2012/inestabilidad-pie-flamenco.pdf",
+   "kind": "study",
+   "chars": 2536,
+   "index": "doaj",
+   "title": "Foot and ankle instability in flamenco dancing. Inestabilidad del pie y tobillo en el baile flamenco"
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of another dance",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "Zapateado is an Andalusian dance and traditional music style in 6/8 metre with a strongly stressed second beat.",
+   "stands_on": "https://en.wikipedia.org/wiki/Zapateado_(Spain)",
+   "said_too": [
+    {
+     "source": "https://es.wikipedia.org/wiki/Zapateado_(España)",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "El zapateado es tipo de danza y música folclórica de origen andaluz en compás de 6/8, y movimiento vivo, marcado a dos tiempos, el segundo muy acentuado."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "Sixteenth-century humanists claimed zapateado originated from Roman dance forms.",
+   "stands_on": "https://en.wikipedia.org/wiki/Zapateado_(Spain)",
+   "said_too": [
+    {
+     "source": "https://es.wikipedia.org/wiki/Zapateado_(España)",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Los humanistas del siglo XVI afirmaban que el zapateado o taconeo derivaba del lactisma de las danzarinas romanas de los tiempos del Imperio."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "Pablo de Sarasate composed a virtuoso Zapateado for violin and piano as part of Opus 23.",
+   "stands_on": "https://en.wikipedia.org/wiki/Zapateado_(Spain)",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "In flamenco, dancer and guitarists build together from simple taps to complex percussive footwork.",
+   "stands_on": "https://en.wikipedia.org/wiki/Zapateado_(Spain)",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Spanish conquistadors and colonists imported zapateado to Mexico.",
+   "stands_on": "https://fr.wikipedia.org/wiki/Zapateado",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Flamenco dancer Carmen Amaya particularly distinguished herself in the performance of zapateado.",
+   "stands_on": "https://fr.wikipedia.org/wiki/Zapateado",
+   "said_too": [],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 6,
+  "names_nothing": 0,
+  "from_its_own_source": 1,
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 6,
+  "same": 2,
+  "otherwise": 0,
+  "part": 3,
+  "no": 0,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [
+  {
+   "statement": 2,
+   "source": "https://es.wikipedia.org/wiki/Zapateado_(España)",
+   "quote": "El violinista español Pablo Sarasate compuso un famoso Zapateado.",
+   "why": "part"
+  },
+  {
+   "statement": 2,
+   "source": "https://fr.wikipedia.org/wiki/Zapateado",
+   "quote": "Après le folklore andalou et le flamenco, le zapateado est entré dans la musique classique grâce au violoniste Pablo de Sarasate.",
+   "why": "part"
+  },
+  {
+   "statement": 4,
+   "source": "https://it.wikipedia.org/wiki/Zapateado",
+   "quote": "Lo Zapateado è una forma di danza spagnola, dalla quale deriva un genere di musica tradizionale del Messico",
+   "why": "part"
+  }
+ ],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 7,
+  "hal": 0,
+  "eric": 1
+ }
+}

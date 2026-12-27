@@ -2,7 +2,7 @@
  "slug": "sanjuanero",
  "name": "Sanjuanero",
  "pack_version": "e2",
- "built_at": "2026-12-26T03:48:19Z",
+ "built_at": "2026-12-27T17:35:45Z",
  "researched_at": "2026-12-24T18:12:18Z",
  "qc_score": 9.55,
  "status": "draft",
@@ -251,7 +251,7 @@
      "title": "Count and rhythm",
      "duration_s": 60,
      "narration": [
-      "Count: .",
+      "Count: the teacher does not use a specific counting scheme, but des.",
       "Clap it first, then step it in place."
      ],
      "on_screen": [
@@ -274,7 +274,7 @@
       "Counts on screen"
      ],
      "music": "lesson_slow",
-     "counts": "",
+     "counts": "the teacher does not use a specific counting scheme, but des",
      "repetitions": 3,
      "needs": [
       "teaching steps"
@@ -289,7 +289,7 @@
       "Instructor front and back view; slow, then half tempo"
      ],
      "music": "lesson_slow",
-     "counts": "",
+     "counts": "the teacher does not use a specific counting scheme, but des",
      "repetitions": 3,
      "needs": [
       "teaching steps"
@@ -330,7 +330,7 @@
      "title": "Dance it to the music",
      "duration_s": 120,
      "narration": [
-      "Count-in: .",
+      "Count-in: the teacher does not use a specific counting scheme, but des.",
       "Full tempo, the whole sequence, twice."
      ],
      "on_screen": [
@@ -392,7 +392,7 @@
      "title": "Count and rhythm",
      "duration_s": 60,
      "narration": [
-      "Count: .",
+      "Count: the teacher does not use a specific counting scheme, but des.",
       "Clap it first, then step it in place."
      ],
      "on_screen": [
@@ -415,7 +415,7 @@
       "Counts on screen"
      ],
      "music": "lesson_slow",
-     "counts": "",
+     "counts": "the teacher does not use a specific counting scheme, but des",
      "repetitions": 3,
      "needs": [
       "teaching steps"
@@ -430,7 +430,7 @@
       "Instructor front and back view; slow, then half tempo"
      ],
      "music": "lesson_slow",
-     "counts": "",
+     "counts": "the teacher does not use a specific counting scheme, but des",
      "repetitions": 3,
      "needs": [
       "signature moves"
@@ -471,7 +471,7 @@
      "title": "Dance it to the music",
      "duration_s": 120,
      "narration": [
-      "Count-in: .",
+      "Count-in: the teacher does not use a specific counting scheme, but des.",
       "Full tempo, the whole sequence, twice."
      ],
      "on_screen": [
@@ -533,7 +533,7 @@
      "title": "Count and rhythm",
      "duration_s": 60,
      "narration": [
-      "Count: .",
+      "Count: the teacher does not use a specific counting scheme, but des.",
       "Clap it first, then step it in place."
      ],
      "on_screen": [
@@ -556,7 +556,7 @@
       "Counts on screen"
      ],
      "music": "lesson_slow",
-     "counts": "",
+     "counts": "the teacher does not use a specific counting scheme, but des",
      "repetitions": 3,
      "needs": [
       "teaching steps"
@@ -571,7 +571,7 @@
       "Instructor front and back view; slow, then half tempo"
      ],
      "music": "lesson_slow",
-     "counts": "",
+     "counts": "the teacher does not use a specific counting scheme, but des",
      "repetitions": 3,
      "needs": [
       "signature moves"
@@ -612,7 +612,7 @@
      "title": "Dance it to the music",
      "duration_s": 120,
      "narration": [
-      "Count-in: .",
+      "Count-in: the teacher does not use a specific counting scheme, but des.",
       "Full tempo, the whole sequence, twice."
      ],
      "on_screen": [
@@ -742,21 +742,40 @@
  },
  "teaching_formula": {
   "basis": "this dance",
-  "source": "1 tutorial(s) of this dance studied",
-  "videos_studied": 1,
-  "counting": "",
-  "counting_basis": "missing",
+  "source": "2 tutorial(s) of this dance studied",
+  "videos_studied": 2,
+  "counting": "the teacher does not use a specific counting scheme, but des",
+  "counting_basis": "studied dance-specific tutorial",
   "demonstration": [
    "views used by most teachers: front, back, side",
    "tempo progression: slow → full"
   ],
-  "cues": [],
+  "cues": [
+   "punta taln",
+   "punta del pie taln",
+   "punta del pie izquierdo delante del derecho"
+  ],
   "common_mistakes": [],
   "segment_order": [
    "intro",
    "breakdown"
   ],
   "steps_as_taught": [
+   {
+    "name": "Caminado",
+    "counts": "",
+    "description": "Step forward, stretching the tip of the foot, then supporting the heel."
+   },
+   {
+    "name": "Tres cuartos",
+    "counts": "",
+    "description": "Extend one leg to the side while flexing the other leg."
+   },
+   {
+    "name": "Bambuqueo",
+    "counts": "",
+    "description": "Step forward with one leg, then place the tip of the other foot in front, with a slight knee bend."
+   },
    {
     "name": "El Caminado",
     "counts": "",
@@ -793,6 +812,6 @@
  "claims_verified": 8,
  "claims": 8,
  "polished": false,
- "input_fingerprint": "450f4a7e9c91c00ed368ee3a52179974557ca3ab426afa40ab13c6639479fc30",
+ "input_fingerprint": "24ff0a5f6716cb492cd5df3ae8a95a6147770b13ef87a361b574a76e524deade",
  "hero_checked": "pass"
 }

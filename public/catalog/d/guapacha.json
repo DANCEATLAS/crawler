@@ -80,7 +80,7 @@
  },
  "readiness": {
   "standard": "AR-2",
-  "have": 10,
+  "have": 12,
   "of": 15,
   "missing": [
    {
@@ -92,19 +92,56 @@
     "label": "the steps with their counts"
    },
    {
-    "key": "rhythm",
-    "label": "tempo, meter or the teacher's count"
-   },
-   {
-    "key": "sound",
-    "label": "the instruments and what the music sounds like"
-   },
-   {
     "key": "study_video",
     "label": "a lesson the machine studied, with timestamps"
    }
-  ]
+  ],
+  "via": {
+   "rhythm": "performance",
+   "sound": "performance"
+  }
  },
- "fingerprint": "37be1163d6c8aec6",
- "updated": "2026-12-22"
+ "performances": [
+  {
+   "youtube_id": "K0uGtpxuYic",
+   "url": "https://www.youtube.com/watch?v=K0uGtpxuYic",
+   "analysed_on": "2026-12-27",
+   "observation": {
+    "setting": "dance studio with wooden floor, white walls, and a logo on the back wall",
+    "dancers": "one male and one female dancer, couple",
+    "formation_and_space": "couple dancing together, turning and moving across the floor space",
+    "posture": "upright torso, slight knee bend, weight shifting between feet",
+    "footwork": "weight shifts on beat with stepping and quick foot actions described in counting",
+    "arms_and_hands": "held together in dance hold, sometimes separated and moving outwards",
+    "hips_and_torso": "hip movement following steps and turns",
+    "partnering": "closed and open dance hold, lead and follow turns",
+    "levels_jumps_turns": "turns on the spot and traveling",
+    "costume_and_props": "man in black shirt and trousers with vest; woman in black dance top and black skirt with side slit, high-heeled dance shoes",
+    "cannot_infer": "exact foot pressure and subtle weight transfers",
+    "music_heard": {
+     "instruments": [
+      "percussion",
+      "piano"
+     ],
+     "vocals": "none",
+     "tempo_feel": "moderate",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 21,
+      "end_s": 42,
+      "what": "couple dancing side by side and turning with counts of one two three four and"
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
+ "fingerprint": "062d3dbf8d658126",
+ "updated": "2026-12-27"
 }

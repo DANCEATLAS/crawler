@@ -1,5 +1,5 @@
 # QC review queue
-_Generated 2026-12-26T17:57:24Z_
+_Generated 2026-12-27T17:55:15Z_
 
 | slug | gate | score | reasons | duplicate of |
 |---|---|---|---|---|
@@ -10,6 +10,7 @@ _Generated 2026-12-26T17:57:24Z_
 | neo-burlesque | reject | 10.0 | judge_score=10.0, not_a_dance |  |
 | hong-kong-morris | reject | 10.0 | judge_score=10.0, not_a_dance |  |
 | father-daughter-dance | reject | 10.0 | sacred_handled, judge_score=10.0, not_a_dance, sacred |  |
+| pony | reject | 10.0 | judge_score=10.0 |  |
 | the-strictly | reject | 10.0 | judge_score=10.0, not_a_dance |  |
 | bistritsa-babi-bulgaria | reject | 10.0 | judge_score=10.0, not_a_dance, sacred |  |
 | tarantas | reject | 10.0 | judge_score=10.0, not_a_dance |  |
@@ -22,6 +23,7 @@ _Generated 2026-12-26T17:57:24Z_
 | folk-dance-of-mexico | reject | 10.0 | not_duplicate, banned_phrasing, judge_score=10.0, not_a_dance | baile-folklorico |
 | gangnam-style | reject | 10.0 | judge_score=10.0, not_a_dance |  |
 | peruvian-dances | reject | 10.0 | sections_filled, judge_score=10.0, not_a_dance, sacred |  |
+| pony-dance | reject | 10.0 | not_duplicate, judge_score=10.0 | pony |
 | son-music | reject | 10.0 | judge_score=10.0, not_a_dance |  |
 | turn-dance-and-gymnastics | reject | 10.0 | country, judge_score=10.0, not_a_dance |  |
 | turnout-ballet | reject | 10.0 | judge_score=10.0, not_a_dance |  |
@@ -31,14 +33,12 @@ _Generated 2026-12-26T17:57:24Z_
 | abhinavabharati | reject | 10.0 | judge_score=10.0, not_a_dance, sacred |  |
 | folk-dance-forms-of-odisha | reject | 10.0 | judge_score=10.0, not_a_dance |  |
 | gaga-rd | reject | 10.0 | judge_score=10.0, sacred |  |
-| hutsulka | reject | 10.0 | judge_score=10.0 |  |
 | ligo | reject | 10.0 | judge_score=10.0, not_a_dance |  |
 | john-wall-dance | reject | 10.0 | judge_score=10.0, not_a_dance |  |
 | eurythmy | reject | 9.85 | insight_concrete, judge_score=9.85, not_a_dance, sacred |  |
 | feather-step | reject | 9.85 | citations, country, region, judge_score=9.85, not_a_dance |  |
 | fleckerl | reject | 9.85 | judge_score=9.85, not_a_dance |  |
 | turn | reject | 9.85 | country, insight_concrete, sections_filled, judge_score=9.85, not_a_dance |  |
-| danza-prima | reject | 9.85 | judge_score=9.85 |  |
 | kalela | reject | 9.85 | judge_score=9.85 |  |
 | ballet-blanc | reject | 9.85 | judge_score=9.85, not_a_dance |  |
 | meenakshisundaram-pillai | reject | 9.85 | judge_score=9.85, not_a_dance |  |
@@ -261,7 +261,6 @@ _Generated 2026-12-26T17:57:24Z_
 | romania | reject | 8.7 | judge_score=8.7, not_a_dance |  |
 | raboday | reject | 8.7 | judge_score=8.7, not_a_dance |  |
 | tanhu | reject | 8.7 | judge_score=8.7, not_a_dance |  |
-| danza-de-la-pluma | reject | 8.7 | judge_score=8.7 |  |
 | tuljak | reject | 8.7 | judge_score=8.7 |  |
 | party-of-the-people | reject | 8.65 | citations, profile_long_len, sections_filled, judge_score=8.65, not_a_dance |  |
 | the-maid-of-cashmere | reject | 8.65 | sections_filled, sacred_handled, judge_score=8.65, not_a_dance, sacred |  |
@@ -303,6 +302,7 @@ _Generated 2026-12-26T17:57:24Z_
 | red-bull-bc-one | reject | 8.65 | judge_score=8.65, not_a_dance |  |
 | street-dance-of-china | reject | 8.65 | judge_score=8.65, not_a_dance |  |
 | urban-street-jam | reject | 8.65 | judge_score=8.65, not_a_dance |  |
+| la-chapelle-wasteland | reject | 8.65 | judge_score=8.65, not_a_dance |  |
 
 ## Audit: possible duplicates kept live, need a human (1)
 

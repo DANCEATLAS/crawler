@@ -118,5 +118,158 @@
   ],
   "distinctive_method": "Breaking down percussion sequences by associating them with spoken phonetic rhythms (un-dos-tres un-dos)."
  },
- "attempts": 1
+ "attempts": 1,
+ "steps_study": {
+  "version": 3,
+  "asked_at": "2026-12-27T17:12:57Z",
+  "window": {
+   "start_s": 11,
+   "end_s": 491,
+   "resolution": "low"
+  },
+  "human_verified": false,
+  "readings": [
+   {
+    "teaches_steps": true,
+    "counts_aloud": true,
+    "counting": "1-2-3 / 1-2-3 1-2 1-2-3 1-2-3 1-2-3 1-2",
+    "steps": [
+     {
+      "t": "0:52",
+      "name": "tarea de pan",
+      "counts": "1-2-3 1-2",
+      "feet": "left foot strikes forward and back, then right crosses behind and steps, left steps to the side with toes pointing down",
+      "body": "arms at the sides"
+     },
+     {
+      "t": "2:04",
+      "name": "desarrollo de la mudanza part 1",
+      "counts": "1-2-3 1-2-3 1-2-3 1-2",
+      "feet": "left foot strikes forward, back, left crosses behind and left steps down, right swings and toes point down",
+      "body": "arms at the sides"
+     },
+     {
+      "t": "3:46",
+      "name": "desarrollo de la mudanza part 2",
+      "counts": "1-2-3 1-2",
+      "feet": "left foot strikes forward, back, left crosses behind, right crosses behind",
+      "body": "arms at the sides"
+     },
+     {
+      "t": "4:20",
+      "name": "desarrollo de la mudanza part 3",
+      "counts": "1-2-3 1-2-3 1-2",
+      "feet": "right foot strikes to the side, then left foot crosses behind, right foot steps",
+      "body": "arms at the sides"
+     },
+     {
+      "t": "5:08",
+      "name": "cierre",
+      "counts": "1-2-3 1-2-3",
+      "feet": "left foot strikes forward, back, crosses behind, right foot steps",
+      "body": "arms at the sides"
+     }
+    ],
+    "pattern": "The dance combines striking, crossing, and tapping steps counted in groups of three and two.",
+    "cannot_tell": "",
+    "model": "gemini-3.5-flash-lite"
+   },
+   {
+    "teaches_steps": true,
+    "counts_aloud": true,
+    "counting": "1-2-3 / 1-2",
+    "steps": [
+     {
+      "t": "0:53",
+      "name": "1-2-3",
+      "counts": "1-2-3",
+      "feet": "Left foot kicks out, right foot kicks out, left foot crosses over right foot",
+      "body": "Arms at sides"
+     },
+     {
+      "t": "1:05",
+      "name": "1-2-3",
+      "counts": "1-2-3",
+      "feet": "Left foot kicks out, right foot kicks out, left foot crosses over right foot",
+      "body": "Arms at sides"
+     },
+     {
+      "t": "1:20",
+      "name": "1-2",
+      "counts": "1-2",
+      "feet": "Right foot steps down, left foot taps behind",
+      "body": "Arms at sides"
+     },
+     {
+      "t": "2:05",
+      "name": "1-2-3-1",
+      "counts": "1-2-3-1",
+      "feet": "Left foot kicks out, right foot kicks out, left foot crosses over right foot, left foot steps down",
+      "body": "Arms at sides"
+     },
+     {
+      "t": "2:14",
+      "name": "1-2-3",
+      "counts": "1-2-3",
+      "feet": "Right foot steps down, left foot kicks out, right foot steps down",
+      "body": "Arms at sides"
+     },
+     {
+      "t": "2:17",
+      "name": "1-2-3",
+      "counts": "1-2-3",
+      "feet": "Left foot steps down, right foot kicks out, left foot steps down",
+      "body": "Arms at sides"
+     },
+     {
+      "t": "3:17",
+      "name": "1-2-3-1",
+      "counts": "1-2-3-1",
+      "feet": "Left foot jumps, right foot steps down, left foot steps down, right foot steps down",
+      "body": "Arms at sides"
+     },
+     {
+      "t": "3:22",
+      "name": "1-2-3-1",
+      "counts": "1-2-3-1",
+      "feet": "Right foot taps, left foot steps down, right foot steps down, left foot steps down",
+      "body": "Arms at sides"
+     },
+     {
+      "t": "4:11",
+      "name": "1-2-3-1",
+      "counts": "1-2-3-1",
+      "feet": "Right foot taps, left foot steps down, right foot steps down, left foot steps down",
+      "body": "Arms at sides"
+     },
+     {
+      "t": "4:20",
+      "name": "1-2-3-1-2",
+      "counts": "1-2-3-1-2",
+      "feet": "Right foot steps down, left foot steps down, right foot steps down, left foot steps down, right foot steps down",
+      "body": "Arms at sides"
+     },
+     {
+      "t": "5:08",
+      "name": "1-2-3-1-2-3",
+      "counts": "1-2-3-1-2-3",
+      "feet": "Left foot steps down, right foot steps down, left foot steps down, right foot steps down, left foot steps down, right foot steps down",
+      "body": "Arms at sides"
+     },
+     {
+      "t": "5:28",
+      "name": "1-2",
+      "counts": "1-2",
+      "feet": "Left foot steps down, right foot steps down",
+      "body": "Arms at sides"
+     }
+    ],
+    "pattern": "The steps are combined into a sequence that is repeated.",
+    "cannot_tell": "The exact names of the steps are not provided, so they are described by their counts.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "status": "differ",
+  "likeness": 0.33
+ }
 }

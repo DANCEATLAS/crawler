@@ -1,0 +1,145 @@
+{
+ "slug": "discofox",
+ "version": 4,
+ "fingerprint": "cc23ec6352f308f7",
+ "asked_at": "2026-12-27T17:43:24Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Discofox",
+   "kind": "encyclopedia",
+   "chars": 1326
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Discofox",
+   "kind": "encyclopedia",
+   "chars": 8000
+  },
+  {
+   "url": "https://fr.wikipedia.org/wiki/Discofox",
+   "kind": "encyclopedia",
+   "chars": 4114
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of this dance with its year changed",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "Discofox evolved in Europe in the mid-1970s as dancers returned to the dance hold during the solo disco boom.",
+   "stands_on": "https://en.wikipedia.org/wiki/Discofox",
+   "said_too": [],
+   "said_otherwise": [
+    {
+     "source": "https://fr.wikipedia.org/wiki/Discofox",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Elle est apparue au début des années 1970 aux États-Unis, et arriva en Europe quelques années plus tard dans la scène disco dominée par la danse en solo, plus ou moins simultanément à l'apparition du Hustle aux États-Unis."
+    }
+   ]
+  },
+  {
+   "text": "Both Discofox and Hustle were heavily influenced by the 1977 movie Saturday Night Fever.",
+   "stands_on": "https://en.wikipedia.org/wiki/Discofox",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The beginner's count of the basic step in Discofox is step-step-tap.",
+   "stands_on": "https://en.wikipedia.org/wiki/Discofox",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Discofox evolved from foxtrot when television couples began dancing to disco music on Beat-Club around 1967.",
+   "stands_on": "https://de.wikipedia.org/wiki/Discofox",
+   "said_too": [],
+   "said_otherwise": [
+    {
+     "source": "https://fr.wikipedia.org/wiki/Discofox",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Apparue vers la fin des années 1960 ou le début des années 1970 aux Etats-Unis, la danse arrive vers 1974 en Europe."
+    }
+   ]
+  },
+  {
+   "text": "Discofox was officially adopted into the Welttanzprogramm in 1979.",
+   "stands_on": "https://de.wikipedia.org/wiki/Discofox",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The first Discofox World Championship was held in Basel in 1992, organized by the International Dance Organization.",
+   "stands_on": "https://de.wikipedia.org/wiki/Discofox",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Discofox is danced almost on the spot due to the confined space of discothèques.",
+   "stands_on": "https://de.wikipedia.org/wiki/Discofox",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Music for Discofox typically features a regular 4/4 rhythm at roughly 30 measures per minute or 120 BPM.",
+   "stands_on": "https://de.wikipedia.org/wiki/Discofox",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The music typically ranges between 28 and 36 bars per minute (112-144 BPM).",
+   "stands_on": "https://fr.wikipedia.org/wiki/Discofox",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Discofox remains actively practiced today in social dance schools, media programs, and dedicated radio broadcasting.",
+   "stands_on": "https://de.wikipedia.org/wiki/Discofox",
+   "said_too": [],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 5,
+  "names_nothing": 0,
+  "from_its_own_source": 1,
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 5,
+  "same": 0,
+  "otherwise": 2,
+  "part": 2,
+  "no": 0,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [
+  {
+   "statement": 7,
+   "source": "https://fr.wikipedia.org/wiki/Discofox",
+   "quote": "La musique a un tempo d'environ 28 à 36 mesures par minute (112-144 bpm) comme la musique disco contemporaine.",
+   "why": "part"
+  },
+  {
+   "statement": 8,
+   "source": "https://de.wikipedia.org/wiki/Discofox",
+   "quote": "Als Musik eignet sich prinzipiell jede Form der Tanzmusik mit regelmäßigem 4/4-Rhythmus und einer Geschwindigkeit von rund 30 TPM bzw. 120 BPM.",
+   "why": "part"
+  }
+ ],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 0,
+  "hal": 0,
+  "eric": 0
+ }
+}

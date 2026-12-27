@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "danza-de-la-pluma",
  "name": "Danza de la Pluma",
- "state": "not_published",
+ "state": "story_ready_teaching_withheld",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "MX"
@@ -11,12 +11,18 @@
   "slug": "danza-de-la-pluma",
   "name": "Danza de la Pluma",
   "country": "Mexico",
+  "country_code": "MX",
+  "flag_emoji": "🇲🇽",
   "region": "Oaxaca (Zapotec)",
+  "family": "ritual-sacred",
   "era": "16-17th c.",
   "tagline": "The Zapotec Conquest danced in feathers",
   "profile": "The Zapotec Conquest danced in feathers — Danza de la Pluma (Mexico, Oaxaca (Zapotec)). Full sourced 9-field profile in research artifact; concise schema stub pending text expansion.",
   "aliases": [
-   "Danza de la Pluma"
+   "Danza de la Pluma",
+   "Danza de las Plumas",
+   "Danza de la Conquista",
+   "baile de la pluma"
   ],
   "related": [
    "salsa",
@@ -24,44 +30,36 @@
    "lindy-hop",
    "hip-hop"
   ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Danza_Mexi%27cayotl",
+   "https://www.wikidata.org/wiki/Q5221450"
+  ],
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Danza_Mexi%27cayotl",
+  "wikidata_qid": "Q5221450",
   "unesco": false,
   "hero_video_youtube_id": "-2_SMWlKvvs",
   "image_significance": "The Zapotec Conquest danced in feathers. A representative image shows a social-floor or street setting in contemporary dress — Oaxaca (Zapotec), Mexico.",
   "tier": "content_ready",
   "_is_sacred": false,
-  "research_gate": "reject",
-  "qc_score": 8.7,
-  "last_researched_at": "2026-12-16T05:34:53Z",
+  "research_gate": "publish",
+  "qc_score": 7.65,
+  "last_researched_at": "2026-12-27T16:25:54Z",
   "pipeline_version": "v3.3",
+  "profile_long": "Origins and History\nThe conquest dance tradition, including traditions referenced under Danza de Conquista and La Danza Conchera, represents a complex social and spiritual organization rooted in the pre-Columbian heritage of central Mexico. These dance practices draw historical lineage from the Otomi and Chichimeca nations of Querétaro, as well as Nahuatl-speaking Tlaxcaltecan and Mexi'ca communities. On December 12, 1980, at the hill of Tepeyacac in Mexico City—historically a center for the worship of Toci Teteoinan Tonantzin—Capitán Mario E. Aguilar Cuauhtlehcoc Quetzalcoatl was recognized by traditional elders to lead a recognized dance circle. In 1987, this tradition was formally organized under the Mexi'cayotl Indio Cultural Center to preserve living Mesoamerican cultural, linguistic, and spiritual practices.\n\nHow It Is Danced\nThe traditional structure of these conquest dance circles operates as a collective social and spiritual organization. Participants perform within family circles and community groups, maintaining choreographic semiotics passed down through oral and physical traditions. Specific footwork patterns, counts, and formal staging rules for Danza de la Pluma are not described in sources.\n\nMusic and Instruments\nMusic for conquest dance circles relies on traditional oral and musical semiotics passed through generations of practitioners. Specific instruments, musical notation, rhythmic patterns, and tempos for Danza de la Pluma are not described in sources.\n\nCostume and Setting\nSettings for these performances range from sacred historic sites such as Tepeyacac in Mexico City to community gatherings and international inter-tribal ceremonials. Detailed descriptions of traditional feather crowns or specific regalia for Danza de la Pluma are not described in sources.\n\nOccasions and Meaning\nThese dances function as living spiritual and community practices that serve to build identity and preserve indigenous heritage. For Chicano and Latino communities, participating in the dance circle creates a community space that honors indigenous ancestry, social justice, and cultural continuity.\n\nNotable Figures\nKey figures in maintaining this traditional dance lineage include Capitán Mario E. Aguilar Cuauhtlehcoc Quetzalcoatl and his teacher General Florencio Yescas. Other recognized elders within the tradition include Generala Juanita Hernandez, Capitana Rosita Maya Hernandez, Manuel and Mario Andres Pineda, Los Hermanos Placencia of Guadalajara, Miguel Avalos, Felipe Aranda, Eladio Aguillon, and Moises Gonzales Barrios.\n\nRegional Variants\nVariants of conquest dances exist across central Mexico and throughout the Southwestern United States, including dance circles established in San Diego, California, and performance groups that participate in gatherings such as the Gallup Inter-Tribal Indian Ceremonial.\n\nLineage\nThe tradition traces its cultural and spiritual lineage back to pre-Columbian indigenous nations of central Mexico, maintaining continuity through recognized captains and elders who transmit oral and choreographic knowledge to subsequent generations.",
+  "is_sacred": true,
+  "needs_eyes_on": true,
+  "sacred_note": "Rooted in complex social and spiritual traditions derived from pre-Columbian indigenous heritage; sacred traditions and specific spiritual protocols should be respected by non-practitioners.",
+  "movie_ready": false,
+  "tradition_status": "living",
+  "teaching_held": {
+   "why": "own"
+  },
   "hero_source": "crawler:crowd_wisdom_confident",
   "hero_qc": {
    "verdict": "pass",
    "checked_at": "2026-11-04T19:08:38Z",
    "soft_fail": []
   },
-  "tutorials": [
-   {
-    "youtube_id": "4I5XB7-AvHk",
-    "title": "Paso a paso Danza de la Pluma",
-    "channel": "PURO GUAJE ",
-    "level": "general",
-    "lesson_status": "candidate"
-   },
-   {
-    "youtube_id": "de68emTAdgI",
-    "title": "Danza de la pluma, (reseña, vestuario y pasos básicos) Danza folcklorica de Oaxaca, México.",
-    "channel": "Gis y Borrador",
-    "level": "general",
-    "lesson_status": "candidate"
-   },
-   {
-    "youtube_id": "CI4Fu5Fr2ZY",
-    "title": "¡Danza de la pluma! Pasos básicos \"Espacio\"",
-    "channel": "Bray-Brau",
-    "level": "general",
-    "lesson_status": "candidate"
-   }
-  ],
   "related_slugs": [
    "salsa",
    "charleston",
@@ -69,384 +67,121 @@
    "hip-hop"
   ]
  },
- "readiness": {
-  "standard": "AR-2",
-  "have": 13,
-  "of": 15,
-  "missing": [
+ "profile": {
+  "sections": {
+   "origins_and_history": "The conquest dance tradition, including traditions referenced under Danza de Conquista and La Danza Conchera, represents a complex social and spiritual organization rooted in the pre-Columbian heritage of central Mexico. These dance practices draw historical lineage from the Otomi and Chichimeca nations of Querétaro, as well as Nahuatl-speaking Tlaxcaltecan and Mexi'ca communities. On December 12, 1980, at the hill of Tepeyacac in Mexico City—historically a center for the worship of Toci Teteoinan Tonantzin—Capitán Mario E. Aguilar Cuauhtlehcoc Quetzalcoatl was recognized by traditional elders to lead a recognized dance circle. In 1987, this tradition was formally organized under the Mexi'cayotl Indio Cultural Center to preserve living Mesoamerican cultural, linguistic, and spiritual practices.",
+   "how_it_is_danced": "The traditional structure of these conquest dance circles operates as a collective social and spiritual organization. Participants perform within family circles and community groups, maintaining choreographic semiotics passed down through oral and physical traditions. Specific footwork patterns, counts, and formal staging rules for Danza de la Pluma are not described in sources.",
+   "music_and_instruments": "Music for conquest dance circles relies on traditional oral and musical semiotics passed through generations of practitioners. Specific instruments, musical notation, rhythmic patterns, and tempos for Danza de la Pluma are not described in sources.",
+   "costume_and_setting": "Settings for these performances range from sacred historic sites such as Tepeyacac in Mexico City to community gatherings and international inter-tribal ceremonials. Detailed descriptions of traditional feather crowns or specific regalia for Danza de la Pluma are not described in sources.",
+   "occasions_and_meaning": "These dances function as living spiritual and community practices that serve to build identity and preserve indigenous heritage. For Chicano and Latino communities, participating in the dance circle creates a community space that honors indigenous ancestry, social justice, and cultural continuity.",
+   "notable_figures": "Key figures in maintaining this traditional dance lineage include Capitán Mario E. Aguilar Cuauhtlehcoc Quetzalcoatl and his teacher General Florencio Yescas. Other recognized elders within the tradition include Generala Juanita Hernandez, Capitana Rosita Maya Hernandez, Manuel and Mario Andres Pineda, Los Hermanos Placencia of Guadalajara, Miguel Avalos, Felipe Aranda, Eladio Aguillon, and Moises Gonzales Barrios.",
+   "regional_variants": "Variants of conquest dances exist across central Mexico and throughout the Southwestern United States, including dance circles established in San Diego, California, and performance groups that participate in gatherings such as the Gallup Inter-Tribal Indian Ceremonial.",
+   "lineage": "The tradition traces its cultural and spiritual lineage back to pre-Columbian indigenous nations of central Mexico, maintaining continuity through recognized captains and elders who transmit oral and choreographic knowledge to subsequent generations."
+  },
+  "claims": [
    {
-    "key": "published",
-    "label": "passed every quality gate and the independent judge"
+    "text": "La Danza Conchera is also known by the name Danza de Conquista.",
+    "source": "https://en.wikipedia.org/wiki/Danza_Mexi%27cayotl"
    },
    {
-    "key": "footwork_counts",
-    "label": "the steps with their counts"
+    "text": "La Danza Conchera is a social and spiritual organization based on central Mexican indigenous traditions.",
+    "source": "https://en.wikipedia.org/wiki/Danza_Mexi%27cayotl"
+   },
+   {
+    "text": "Danza Mexi'cayotl was founded on December 12, 1980 at Tepeyacac in Mexico City.",
+    "source": "https://en.wikipedia.org/wiki/Danza_Mexi%27cayotl"
+   },
+   {
+    "text": "Mario E. Aguilar Cuauhtlehcoc Quetzalcoatl was recognized by elders of La Danza Azteca/Conchera.",
+    "source": "https://en.wikipedia.org/wiki/Danza_Mexi%27cayotl"
+   },
+   {
+    "text": "Tepeyacac was a pre-Columbian center for worship of Tonantzin.",
+    "source": "https://en.wikipedia.org/wiki/Danza_Mexi%27cayotl"
+   },
+   {
+    "text": "Danza Mexi'cayotl incorporated the Mexi'cayotl Indio Cultural Center in 1987.",
+    "source": "https://en.wikipedia.org/wiki/Danza_Mexi%27cayotl"
    }
   ],
+  "citation": {
+   "claims": 6,
+   "supported": 6,
+   "rate": 1.0
+  },
+  "gaps": [
+   "Specific footwork patterns and rhythmic counts for Danza de la Pluma are not described in the sources.",
+   "Musical notation, tempo BPM, and instrumentation specific to Oaxacan Danza de la Pluma are not detailed in the sources.",
+   "Costume details regarding the traditional feather crown are not described in the sources."
+  ],
+  "confidence": 0.8,
+  "music_profile": {
+   "tempo_bpm": "not described in sources",
+   "meter": "not described in sources",
+   "rhythm_pattern": "not described in sources",
+   "instruments": [],
+   "vocal_style": "not described in sources",
+   "musical_form": "not described in sources",
+   "mood_keywords": [
+    "spiritual",
+    "reverent",
+    "ceremonial"
+   ],
+   "reference_recordings": [],
+   "sound_description": "not described in sources"
+  },
+  "episode_brief": {
+   "title_hook": "The Living Circle of the Conquest Dance",
+   "logline": "Explore how centuries-old conquest dance traditions preserve indigenous identity, memory, and spiritual devotion across borders.",
+   "beats": [
+    "Gathering at historic Tepeyacac in Mexico City, remembering the roots of traditional dance circles.",
+    "Transmission of sacred titles and leadership from elders to new captains.",
+    "Formation of the community dance circle carrying pre-Columbian heritage into urban settings.",
+    "Educational work of community cultural centers preserving living Mesoamerican traditions.",
+    "Performance at sacred gatherings and inter-tribal ceremonials."
+   ],
+   "visual_motifs": [
+    "Community members dancing in a circular formation",
+    "Sacred hill of Tepeyacac",
+    "Intergenerational transmission between elders and youth"
+   ],
+   "music_cue": "Traditional percussion and ceremonial melody following traditional dance circle structures."
+  },
+  "connections": [
+   {
+    "name": "La Danza Conchera",
+    "relation": "parent",
+    "note": "Shares historical lineage and organizational structure of traditional conquest dance circles."
+   }
+  ],
+  "movie_ready": false,
+  "schema": 5,
+  "tradition_status": "living",
+  "researched_at": "2026-12-27T16:25:54Z",
+  "qc_score": 7.65
+ },
+ "readiness": {
+  "standard": "AR-2",
+  "have": 6,
+  "of": 6,
   "via": {
    "posture": "performance",
    "arms": "performance",
-   "formation": "performance",
-   "signature_moves": "lesson",
+   "signature_moves": "performance",
    "rhythm": "performance",
-   "lesson_plan": "lesson",
-   "mistakes": "lesson",
-   "study_video": "lesson"
+   "sound": "performance"
   }
  },
- "lessons": [
-  {
-   "youtube_id": "4I5XB7-AvHk",
-   "url": "https://www.youtube.com/watch?v=4I5XB7-AvHk",
-   "title": "Paso a paso Danza de la Pluma",
-   "channel": "PURO GUAJE ",
-   "analysed_on": "2026-12-18",
-   "level": "beginner",
-   "language": "es",
-   "parts": [
-    {
-     "t": "0:00",
-     "seconds": 0,
-     "segment": "intro",
-     "note": "Title screen and introduction to Danza de la Pluma steps."
-    },
-    {
-     "t": "0:13",
-     "seconds": 13,
-     "segment": "context",
-     "note": "Explanation of posture and hand placement for balance."
-    },
-    {
-     "t": "0:26",
-     "seconds": 26,
-     "segment": "breakdown",
-     "note": "Step-by-step breakdown of the right foot movement."
-    },
-    {
-     "t": "0:50",
-     "seconds": 50,
-     "segment": "breakdown",
-     "note": "Instruction on repeating the step with the left foot."
-    },
-    {
-     "t": "0:58",
-     "seconds": 58,
-     "segment": "context",
-     "note": "Detailed breakdown of the costume elements."
-    },
-    {
-     "t": "2:16",
-     "seconds": 136,
-     "segment": "full_demo",
-     "note": "Full performance footage of dancers on stage."
-    },
-    {
-     "t": "2:35",
-     "seconds": 155,
-     "segment": "other",
-     "note": "Closing remarks and encouragement to practice."
-    }
-   ],
-   "steps": [
-    {
-     "name": "Paso básico con piquete",
-     "description": "Levantar el pie derecho hacia atrás con un pequeño salto, hacer un piquete en el suelo y cambiar de peso."
-    }
-   ],
-   "cues": [
-    "manos en los costados de las costillas",
-    "levantar pie derecho",
-    "piquete en el suelo"
-   ],
-   "safety": [
-    "apretando el abdomen, esencial para mantener el equilibrio y evitar que el peso del penacho nos tambalee"
-   ],
-   "teacher_style": "The teacher breaks down the basic footwork step by step using text overlays on screen. They combine instructional footage with humorous reaction clips and costume breakdown graphics.",
-   "distinctive_method": "Combining traditional step tutorials with meme cutaways and detailed costume explanations using labeled graphics.",
-   "what_works": [
-    "Clear text instructions on screen describing each movement",
-    "Repetition of the steps with alternate legs"
-   ],
-   "what_hinders": [
-    "Meme overlays and rapid cuts can distract from instructional clarity"
-   ],
-   "evidence": [
-    {
-     "start_s": 26,
-     "end_s": 49,
-     "topic": "movement",
-     "observation": "Dancer demonstrates footwork showing weight transfer and jumps in place.",
-     "viewpoint": "front, unknown if mirrored",
-     "cannot_infer": "exact weight distribution under shoes",
-     "verification": "model_candidate"
-    }
-   ],
-   "seen": {
-    "from_s": 0,
-    "to_s": 480,
-    "checked_by_a_person": false
-   }
-  },
-  {
-   "youtube_id": "CI4Fu5Fr2ZY",
-   "url": "https://www.youtube.com/watch?v=CI4Fu5Fr2ZY",
-   "title": "¡Danza de la pluma! Pasos básicos \"Espacio\"",
-   "channel": "Bray-Brau",
-   "analysed_on": "2026-12-17",
-   "level": "beginner",
-   "language": "none",
-   "parts": [
-    {
-     "t": "0:00",
-     "seconds": 0,
-     "segment": "full_demo",
-     "note": "The teacher performs the basic steps of the dance repeatedly."
-    },
-    {
-     "t": "0:24",
-     "seconds": 24,
-     "segment": "breakdown",
-     "note": "The teacher isolates and repeats specific footwork patterns."
-    },
-    {
-     "t": "3:07",
-     "seconds": 187,
-     "segment": "other",
-     "note": "The teacher performs a final, slightly different variation of the step."
-    }
-   ],
-   "steps": [
-    {
-     "name": "Pasos básicos",
-     "description": "A series of rhythmic, percussive footwork patterns involving hops and steps."
-    }
-   ],
-   "teacher_style": "The teacher demonstrates the steps in a repetitive, non-verbal manner, focusing on physical execution. He does not provide verbal explanations or guidance, relying entirely on visual modeling.",
-   "distinctive_method": "The teacher uses a purely observational, non-verbal teaching method, relying entirely on the student's ability to mimic the movements shown.",
-   "what_works": [
-    "The repetitive nature of the demonstration allows for clear observation of the footwork."
-   ],
-   "what_hinders": [
-    "The lack of verbal explanation, counting, or slow-motion breakdown makes it difficult to understand the rhythm and timing."
-   ],
-   "evidence": [
-    {
-     "start_s": 0,
-     "end_s": 10,
-     "topic": "movement",
-     "observation": "The dancer performs a series of rhythmic hops and steps, moving across the floor.",
-     "viewpoint": "front",
-     "cannot_infer": "rhythm and timing",
-     "verification": "model_candidate"
-    },
-    {
-     "start_s": 24,
-     "end_s": 35,
-     "topic": "movement",
-     "observation": "The dancer repeats a specific sequence of footwork, focusing on the placement of the feet.",
-     "viewpoint": "front",
-     "cannot_infer": "rhythm and timing",
-     "verification": "model_candidate"
-    },
-    {
-     "start_s": 40,
-     "end_s": 50,
-     "topic": "movement",
-     "observation": "The dancer performs a variation of the basic step, emphasizing the percussive nature of the movement.",
-     "viewpoint": "front",
-     "cannot_infer": "rhythm and timing",
-     "verification": "model_candidate"
-    },
-    {
-     "start_s": 125,
-     "end_s": 135,
-     "topic": "movement",
-     "observation": "The dancer continues to practice the basic steps, maintaining a consistent pace.",
-     "viewpoint": "front",
-     "cannot_infer": "rhythm and timing",
-     "verification": "model_candidate"
-    },
-    {
-     "start_s": 215,
-     "end_s": 225,
-     "topic": "movement",
-     "observation": "The dancer demonstrates another variation of the footwork, incorporating more complex movements.",
-     "viewpoint": "front",
-     "cannot_infer": "rhythm and timing",
-     "verification": "model_candidate"
-    },
-    {
-     "start_s": 305,
-     "end_s": 313,
-     "topic": "movement",
-     "observation": "The dancer performs a final, distinct sequence of steps before ending the demonstration.",
-     "viewpoint": "front",
-     "cannot_infer": "rhythm and timing",
-     "verification": "model_candidate"
-    }
-   ],
-   "seen": {
-    "from_s": 0,
-    "to_s": 480,
-    "checked_by_a_person": false
-   }
-  },
-  {
-   "youtube_id": "de68emTAdgI",
-   "url": "https://www.youtube.com/watch?v=de68emTAdgI",
-   "title": "Danza de la pluma, (reseña, vestuario y pasos básicos) Danza folcklorica de Oaxaca, México.",
-   "channel": "Gis y Borrador",
-   "analysed_on": "2026-12-16",
-   "level": "beginner",
-   "language": "es",
-   "parts": [
-    {
-     "t": "0:09",
-     "seconds": 9,
-     "segment": "context",
-     "note": "Reseña and history of the dance"
-    },
-    {
-     "t": "1:34",
-     "seconds": 94,
-     "segment": "other",
-     "note": "Vestuario explanation"
-    },
-    {
-     "t": "2:50",
-     "seconds": 170,
-     "segment": "breakdown",
-     "note": "Pasos Básicos demonstrated sequentially (Paso 1 to Paso 6)"
-    }
-   ],
-   "steps": [
-    {
-     "name": "PASO 1",
-     "description": "Basic step demonstrated in white traditional clothing."
-    },
-    {
-     "name": "PASO 2",
-     "description": "Second basic step involving knee drops/squats."
-    },
-    {
-     "name": "PASO 3",
-     "description": "Third basic step with leg lifts and foot taps."
-    },
-    {
-     "name": "PASO 4",
-     "description": "Fourth basic step moving across the floor."
-    },
-    {
-     "name": "PASO 5",
-     "description": "Fifth basic step with crossing footwork."
-    },
-    {
-     "name": "PASO 6",
-     "description": "Sixth basic step featuring intricate footwork."
-    }
-   ],
-   "teacher_style": "The teacher presents the history, costume details, and basic steps of the dance in structured sections. Demonstrations are performed cleanly without spoken narration during the step breakdowns.",
-   "distinctive_method": "Structuring the tutorial into distinct historical context, costume overview, and numbered basic steps with text overlays.",
-   "what_works": [
-    "Clear visual text labels for each step",
-    "Focused demonstrations on a clean studio stage"
-   ],
-   "what_hinders": [
-    "Lack of verbal instruction or counting during step breakdowns"
-   ],
-   "evidence": [
-    {
-     "start_s": 256,
-     "end_s": 331,
-     "topic": "movement",
-     "observation": "Dancer demonstrates step one with high leg lifts and hopping on sandals.",
-     "viewpoint": "front, unknown",
-     "cannot_infer": "exact weight transfer",
-     "verification": "model_candidate"
-    },
-    {
-     "start_s": 331,
-     "end_s": 351,
-     "topic": "movement",
-     "observation": "Dancer demonstrates step two with alternating lunges and kneeling.",
-     "viewpoint": "front, unknown",
-     "cannot_infer": "exact weight transfer",
-     "verification": "model_candidate"
-    }
-   ],
-   "seen": {
-    "from_s": 0,
-    "to_s": 480,
-    "checked_by_a_person": false
-   }
-  }
- ],
- "performances": [
-  {
-   "youtube_id": "-2_SMWlKvvs",
-   "url": "https://www.youtube.com/watch?v=-2_SMWlKvvs",
-   "analysed_on": "2026-11-26",
-   "observation": {
-    "setting": "outdoor public space and historic stone ruins courtyard with arches and columns under a blue sky with clouds",
-    "dancers": "a group of men, approximately 10 dancers",
-    "formation_and_space": "a circle or lines facing inward or moving in a circle around the performance space",
-    "posture": "upright torso, knees bent with energetic stepping and jumping",
-    "footwork": "lively stepping and hopping on the beat, featuring high kicks and jumps, detailed foot placement is obscured by low-resolution motion blur",
-    "arms_and_hands": "arms held near the torso or holding small rattles or objects while dancing",
-    "hips_and_torso": "torso remains upright while the body moves with energetic jumps and bounces",
-    "partnering": "none",
-    "levels_jumps_turns": "frequent energetic jumps and high leaps with bent knees, turns while jumping",
-    "costume_and_props": "elaborate headdresses with large circular arrangements of colorful feathers, tunics, vests, sashes, and patterned trousers with boots",
-    "cannot_infer": "exact footwork details and weight transfer are obscured by video resolution and motion blur.",
-    "music_heard": {
-     "instruments": [
-      "brass band",
-      "percussion"
-     ],
-     "vocals": "chorus",
-     "tempo_feel": "moderate",
-     "meter_feel": "duple"
-    },
-    "signature_moments": [
-     {
-      "start_s": 2,
-      "end_s": 15,
-      "what": "dancers in feathered headdresses perform high knee jumps in place facing outward"
-     },
-     {
-      "start_s": 40,
-      "end_s": 53,
-      "what": "dancers circle the open courtyard with lively high-stepping footwork"
-     },
-     {
-      "start_s": 112,
-      "end_s": 125,
-      "what": "dancers rhythmically step and leap in place amidst stone columns"
-     },
-     {
-      "start_s": 154,
-      "end_s": 165,
-      "what": "a dancer performs a dynamic leaping turn while others maintain a bouncing step"
-     },
-     {
-      "start_s": 200,
-      "end_s": 213,
-      "what": "group moves in unison with lively hopping and jumping across the courtyard space"
-     },
-     {
-      "start_s": 226,
-      "end_s": 240,
-      "what": "dancers face inward and execute coordinated high-knee leaps to the beat"
-     }
-    ]
-   },
-   "seen": {
-    "from_s": 0,
-    "to_s": 300,
-    "checked_by_a_person": false
-   }
-  }
- ],
- "fingerprint": "0444823199f25202",
- "updated": "2026-12-26"
+ "teaching_withheld": "Rooted in complex social and spiritual traditions derived from pre-Columbian indigenous heritage; sacred traditions and specific spiritual protocols should be respected by non-practitioners.",
+ "episodes": {
+  "status": "withheld-chapters",
+  "chapters": 0,
+  "scenes": 10,
+  "gaps": 9,
+  "runtime_min": 9,
+  "polished": false,
+  "file": "episodes/danza-de-la-pluma.json"
+ },
+ "fingerprint": "e23faf8d5a1cf673",
+ "updated": "2026-12-27"
 }

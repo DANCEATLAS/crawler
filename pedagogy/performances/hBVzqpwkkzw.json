@@ -1,10 +1,11 @@
 {
  "youtube_id": "hBVzqpwkkzw",
- "slug": "hivinau",
+ "slug": "hivinau-french-polynesia",
  "dance": "Hivinau",
  "kind": "performance",
- "analysed_at": "2026-11-27T21:03:51Z",
+ "analysed_at": "2026-12-27T17:19:23Z",
  "url": "https://www.youtube.com/watch?v=hBVzqpwkkzw",
+ "identity_card": false,
  "observation_window": {
   "start_s": 0,
   "end_s": 300,
@@ -14,54 +15,63 @@
  },
  "status": "ok",
  "observation": {
-  "setting": "Large outdoor stage at night with colorful stage lighting and a seated live band in the center background, part of the Heiva i Tahiti festival.",
-  "dancers": "Large group of mixed men and women, with some featured soloists dancing near the center.",
-  "formation_and_space": "Massive group arranged in a large U-shape or semicircle around the central band and soloists, with dancers kneeling or sitting in rows and some moving around the central performance area.",
-  "posture": "Upright posture with soft knees, weight shifting between feet for the soloists while seated dancers maintain upright torsos.",
-  "footwork": "Rapid stepping and weight shifts on the beats for the dancing soloists, while the large seated group performs upper body and arm movements without footwork.",
-  "arms_and_hands": "Arms and hands move expressively, sometimes holding green fronds or leafy objects, raised above the head or extended to the sides.",
-  "hips_and_torso": "Active hip rotations and side-to-side movements by the soloists, while seated dancers rotate hips and torso subtly.",
-  "partnering": "Soloists dance near each other without sustained physical contact.",
-  "levels_jumps_turns": "Dancers transition between kneeling/seated levels and standing upright, with occasional small turns.",
-  "costume_and_props": "Traditional-style costumes featuring feathered headdresses, fringed straw or bark skirts (moreu), shell necklaces, and leaf fronds held in hands.",
-  "cannot_infer": "Exact foot placement and micro-weight shifts are obscured by wide camera angles and rapid group motion.",
+  "setting": "large outdoor stage at night, public performance",
+  "dancers": "large group of men and women, mixed",
+  "formation_and_space": "large circle, with some dancers in the center",
+  "posture": "upright torso, knees bent, weight centered",
+  "footwork": "rhythmic stepping, shifting weight from side to side, cannot see feet clearly due to costumes",
+  "arms_and_hands": "arms held out to the sides or raised, hands moving in fluid gestures, some holding green foliage",
+  "hips_and_torso": "hips swaying and rotating, torso remains relatively stable",
+  "partnering": "none",
+  "levels_jumps_turns": "some dancers squatting, some jumping, no floor work or turns",
+  "costume_and_props": "traditional Tahitian costumes, grass skirts, elaborate headpieces, some holding green foliage",
+  "cannot_infer": "cannot see feet clearly due to costumes, cannot determine exact weight transfer, camera cuts make it difficult to follow individual dancers",
   "music_heard": {
    "instruments": [
-    "percussion",
     "drums"
    ],
    "vocals": "chorus",
-   "tempo_feel": "fast",
+   "tempo_feel": "moderate",
    "meter_feel": "duple"
   },
   "signature_moments": [
    {
-    "start_s": 12,
-    "end_s": 17,
-    "what": "A female soloist performs rapid hip shimmies and arm gestures while standing among kneeling group dancers."
+    "start_s": 0,
+    "end_s": 10,
+    "what": "dancers in a large circle, swaying hips while stepping in place"
    },
    {
-    "start_s": 59,
-    "end_s": 65,
-    "what": "A male and female soloist dance side-by-side with energetic hip movements and raised arm gestures holding leafy fronds."
+    "start_s": 15,
+    "end_s": 25,
+    "what": "dancers in the center of the circle performing more energetic movements, including jumps"
    },
    {
-    "start_s": 115,
-    "end_s": 122,
-    "what": "Soloists execute coordinated rapid stepping and hip rotations in front of the seated musicians."
+    "start_s": 45,
+    "end_s": 55,
+    "what": "dancers in the circle squatting and rising in unison"
+   },
+   {
+    "start_s": 135,
+    "end_s": 145,
+    "what": "dancers in the circle raising their arms and swaying their hips"
+   },
+   {
+    "start_s": 230,
+    "end_s": 240,
+    "what": "dancers in the circle moving in a clockwise direction"
    }
   ]
  },
  "verification": "model_candidate",
- "attempts": 1,
+ "attempts": 2,
  "identity": {
   "version": 2,
-  "asked_at": "2026-12-06T20:25:50Z",
+  "asked_at": "2026-12-27T17:21:42Z",
   "readings": [
    {
     "verdict": "this_dance",
-    "shows": "Tahitian Hivinau performance at the Heiva i Tahiti festival",
-    "why": "The video features the characteristic circular formation, call-and-response vocals, and traditional Tahitian movements associated with the Hivinau dance at a major cultural festival.",
+    "shows": "A traditional Tahitian Hivinau performance at the Heiva i Tahiti festival.",
+    "why": "The video features a large group in a circle performing the characteristic choral and rhythmic movements associated with the traditional Tahitian Hivinau dance.",
     "model": "gemini-3.1-flash-lite"
    }
   ],

@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "amaggunju",
  "name": "Amaggunju",
- "state": "story_ready_teaching_withheld",
+ "state": "building",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "UG"
@@ -47,8 +47,8 @@
   ],
   "tier": "content_ready",
   "publish_gate": "publish",
-  "_is_sacred": true,
-  "is_sacred": true,
+  "_is_sacred": false,
+  "is_sacred": false,
   "updated_at": "2026-12-26",
   "origin": "pipeline",
   "research_gate": "publish",
@@ -146,13 +146,8 @@
     "description": "Elly Wamala"
    }
   ],
-  "needs_eyes_on": true,
-  "sacred_note": "not described in sources",
   "movie_ready": false,
   "tradition_status": "living",
-  "teaching_held": {
-   "why": "unread"
-  },
   "hero_source": "crawler:qc_replaced",
   "hero_qc": {
    "verdict": "pass",
@@ -175,6 +170,12 @@
    "notable_figures": "Key figures associated with the preservation and performance of traditional Baganda music and court dances include master musicians Albert Ssempeke, Evalisto Muyinda, Nandujja, and Elly Wamala.",
    "regional_variants": "Amaggunju is specific to the Baganda of central Uganda. Neighbouring groups maintain related royal and traditional arts, such as the Basoga who play the embaire xylophone (corresponding to the Baganda madinda), but regional variants of amaggunju itself are not described in sources.",
    "lineage": "Amaggunju is part of the traditional suite of Baganda dances, which also includes bakisimba and nankasa. These traditional Kiganda musical and rhythmic traditions directly provided the stylistic foundation for modern Ugandan popular music genres, beginning with Kadongo Kamu."
+  },
+  "teaching": {
+   "rhythm": "not described in sources",
+   "formation": "not described in sources",
+   "level_notes": "Technical movement details and instructional progressions are not described in sources.",
+   "steps_not_shown": "The writer's list of steps is not shown: this profile's own sources do not describe the footwork. Steps are in the lessons that were watched, when there are any."
   },
   "claims": [
    {
@@ -352,6 +353,19 @@
    "reference_recordings": [],
    "sound_description": "A dense, polyrhythmic acoustic sound driven by royal drums and the long engalabi, layered with melodic ostinatos from the madinda xylophone, ennanga harp, entongoli lyre, or kadingidi fiddle, accompanied by call-and-response singing."
   },
+  "movement_profile": {
+   "posture": "not described in sources",
+   "footwork": "not described in sources",
+   "arms_and_hands": "not described in sources",
+   "hips_and_torso": "not described in sources",
+   "formation_and_space": "palace court",
+   "partnering": "not described in sources",
+   "tempo_feel": "very lively and animated",
+   "signature_moves": [],
+   "levels_and_jumps": "not described in sources",
+   "difficulty": "intermediate",
+   "what_to_avoid": "not described in sources"
+  },
   "episode_brief": {
    "title_hook": "Rhythms for the Kabaka",
    "logline": "Inside the royal court of Buganda, exclusive drum rhythms and palace dances were cultivated for the king.",
@@ -394,26 +408,94 @@
  },
  "readiness": {
   "standard": "AR-2",
-  "have": 6,
-  "of": 6,
+  "have": 11,
+  "of": 15,
+  "missing": [
+   {
+    "key": "footwork_counts",
+    "label": "the steps with their counts"
+   },
+   {
+    "key": "lesson_plan",
+    "label": "ordered basic steps or a lesson ladder"
+   },
+   {
+    "key": "mistakes",
+    "label": "what to avoid: common mistakes or safety"
+   },
+   {
+    "key": "study_video",
+    "label": "a lesson the machine studied, with timestamps"
+   }
+  ],
   "via": {
    "posture": "performance",
    "arms": "performance",
    "formation": "performance",
    "signature_moves": "performance",
    "rhythm": "performance"
-  }
+  },
+  "ritual_context": true
  },
- "teaching_withheld": "Marked as possibly sacred or restricted and not yet read: the story is told, the dance is not taught until it has been read.",
+ "performances": [
+  {
+   "youtube_id": "xUmlqmwzq2s",
+   "url": "https://www.youtube.com/watch?v=xUmlqmwzq2s",
+   "analysed_on": "2026-12-24",
+   "observation": {
+    "setting": "outdoor, grassy area with trees, likely a cultural performance or event",
+    "dancers": "mixed group of men and women, approximately 10-12 dancers",
+    "formation_and_space": "initially a loose circle, then shifting to lines and smaller groupings, moving within a defined outdoor space",
+    "posture": "upright torso, knees bent, weight shifted frequently between feet",
+    "footwork": "rhythmic, rapid stepping, often involving small jumps and quick weight transfers, synchronized with the drum beats",
+    "arms_and_hands": "arms are held in various positions, often raised or extended, hands are active, sometimes clapping or gesturing",
+    "hips_and_torso": "noticeable hip movement and torso swaying, integrated with the rhythmic footwork",
+    "partnering": "none, the dancers perform as a group",
+    "levels_jumps_turns": "frequent changes in level, including deep squats and some floor work, with occasional jumps and turns",
+    "costume_and_props": "traditional Ugandan attire, including colorful skirts for women and white tunics for men, some dancers wear decorative sashes",
+    "cannot_infer": "the exact nature of the footwork is difficult to determine due to the camera angle and the speed of the movements",
+    "music_heard": {
+     "instruments": [
+      "drums"
+     ],
+     "vocals": "chorus",
+     "tempo_feel": "fast",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 0,
+      "end_s": 5,
+      "what": "dancers in a circle, performing rapid, rhythmic footwork with bent knees and active arm movements"
+     },
+     {
+      "start_s": 25,
+      "end_s": 30,
+      "what": "dancers perform a synchronized, low-level movement, including a brief, controlled drop to the ground"
+     },
+     {
+      "start_s": 110,
+      "end_s": 115,
+      "what": "dancers move into a kneeling position, maintaining the rhythmic flow of the dance"
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
-  "status": "withheld-chapters",
-  "chapters": 0,
-  "scenes": 10,
-  "gaps": 7,
-  "runtime_min": 9,
+  "status": "draft",
+  "chapters": 3,
+  "scenes": 37,
+  "gaps": 10,
+  "runtime_min": 50,
   "polished": false,
   "file": "episodes/amaggunju.json"
  },
- "fingerprint": "8a3f596c0005e376",
- "updated": "2026-12-26"
+ "fingerprint": "cb4c1ba235d9f4c0",
+ "updated": "2026-12-27"
 }

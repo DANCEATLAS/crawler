@@ -1,6 +1,6 @@
 # Hasapiko — episode pack
 
-*Status: draft · built 2026-12-26 · judge 9.7 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-27 · judge 9.7 · 7/7 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; licensed images (3 needed); licensed reference footage; teaching steps written out
 
@@ -107,7 +107,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3-4-5-6-7-8-9. The meter is 4/4 or 2/4.
+NARRATION: Count: 1-2-3. The meter is 4/4 or 2/4.
 NARRATION: Rhythm pattern: 8-measure phrases, occasionally 6-measure phrases.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -117,16 +117,16 @@ NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Footwork from the sources: Synchronized steps that must match the 8-bar musical phrase; variations are improvised
-ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4-5-6-7-8-9 · repetitions: 3
+COUNTS: 1-2-3 · repetitions: 3
 NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4-5-6-7-8-9 · repetitions: 3
+COUNTS: 1-2-3 · repetitions: 3
 NEEDS: teaching steps
 
 ### 6. Put it together (120 s) · `combine`
@@ -139,12 +139,13 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Breaking synchronization with the musical phrase or the rest of the line
+NARRATION: Teachers of this dance warn against: doing the steps too large at speed
 NARRATION: Teachers of this dance warn against: don't grab them here, grab them closer to their neck
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3-4-5-6-7-8-9.
+NARRATION: Count-in: 1-2-3.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -173,7 +174,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3-4-5-6-7-8-9. The meter is 4/4 or 2/4.
+NARRATION: Count: 1-2-3. The meter is 4/4 or 2/4.
 NARRATION: Rhythm pattern: 8-measure phrases, occasionally 6-measure phrases.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -182,10 +183,10 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
-ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4-5-6-7-8-9 · repetitions: 3
+COUNTS: 1-2-3 · repetitions: 3
 NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
@@ -193,7 +194,7 @@ NARRATION: Shoulder Tap: A tactile signal used by dancers to communicate the ord
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4-5-6-7-8-9 · repetitions: 3
+COUNTS: 1-2-3 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -205,12 +206,13 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Breaking synchronization with the musical phrase or the rest of the line
+NARRATION: Teachers of this dance warn against: doing the steps too large at speed
 NARRATION: Teachers of this dance warn against: don't grab them here, grab them closer to their neck
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3-4-5-6-7-8-9.
+NARRATION: Count-in: 1-2-3.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Short line or open circle; can be performed stationary or moving along a circular path
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -239,7 +241,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3-4-5-6-7-8-9. The meter is 4/4 or 2/4.
+NARRATION: Count: 1-2-3. The meter is 4/4 or 2/4.
 NARRATION: Rhythm pattern: 8-measure phrases, occasionally 6-measure phrases.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -248,10 +250,10 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
-ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4-5-6-7-8-9 · repetitions: 3
+COUNTS: 1-2-3 · repetitions: 3
 NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
@@ -259,7 +261,7 @@ NARRATION: Shoulder Tap: A tactile signal used by dancers to communicate the ord
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4-5-6-7-8-9 · repetitions: 3
+COUNTS: 1-2-3 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -271,12 +273,13 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Breaking synchronization with the musical phrase or the rest of the line
+NARRATION: Teachers of this dance warn against: doing the steps too large at speed
 NARRATION: Teachers of this dance warn against: don't grab them here, grab them closer to their neck
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3-4-5-6-7-8-9.
+NARRATION: Count-in: 1-2-3.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Short line or open circle; can be performed stationary or moving along a circular path
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -315,10 +318,10 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Basis: this dance. 1 tutorial(s) of this dance studied · videos studied: 1
-Counting: 1-2-3-4-5-6-7-8-9
-Demonstration: views used by most teachers: front, back; tempo progression: slow → half → full
-Cues: and one two three four; start from the top; let's wrap it up
-Common mistakes the studied teachers name: don't grab them here, grab them closer to their neck
+Basis: this dance. 2 tutorial(s) of this dance studied · videos studied: 2
+Counting: 1-2-3
+Demonstration: views used by most teachers: front, back; tempo progression: slow → half → full; repetitions per step: about 3
+Cues: step tap kick kick back kick back together; step together step together step together; and one two three four; start from the top; let's wrap it up
+Common mistakes the studied teachers name: doing the steps too large at speed; don't grab them here, grab them closer to their neck
 
 Sources (4): https://en.wikipedia.org/wiki/Hasapiko; https://www.wikidata.org/wiki/Q303377; https://es.wikipedia.org/wiki/Hasapiko; https://de.wikipedia.org/wiki/Chasapiko

@@ -1,0 +1,133 @@
+{
+ "slug": "fouette",
+ "version": 4,
+ "fingerprint": "591f7d2d0a0ec532",
+ "asked_at": "2026-12-27T17:44:50Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Turn_(dance_and_gymnastics)",
+   "kind": "encyclopedia",
+   "chars": 7259
+  },
+  {
+   "url": "https://es.wikipedia.org/wiki/Fouetté_en_tournant",
+   "kind": "encyclopedia",
+   "chars": 1369
+  },
+  {
+   "url": "https://it.wikipedia.org/wiki/Fouettés_en_tournant",
+   "kind": "encyclopedia",
+   "chars": 2015
+  },
+  {
+   "url": "https://doi.org/10.52165/sgj.8.1.85-96",
+   "kind": "study",
+   "chars": 1574,
+   "index": "doaj",
+   "title": "TECHNICAL CONTENT OF ELITE RHYTHMIC GYMNASTICS"
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of this dance with its year changed",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "A fouetté turn begins with the performer standing on one flat foot in plié.",
+   "stands_on": "https://en.wikipedia.org/wiki/Turn_(dance_and_gymnastics)",
+   "said_too": [
+    {
+     "source": "https://es.wikipedia.org/wiki/Fouetté_en_tournant",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Una fouetté rond de jambe en tournant es una acción en la que el bailarín se para por un momento sobre un pie plano con la rodilla de apoyo doblada"
+    },
+    {
+     "source": "https://it.wikipedia.org/wiki/Fouettés_en_tournant",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Un fouetté rond de jambe en tournant è un'azione in cui la ballerina si trova momentaneamente a piede piatto con il ginocchio piegato di supporto"
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "The working leg is extended and whipped around to the side and then pulled in to a passe or retiré position.",
+   "stands_on": "https://en.wikipedia.org/wiki/Turn_(dance_and_gymnastics)",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Pierina Legnani performed 32 consecutive fouettés first in Cinderella in 1893.",
+   "stands_on": "https://en.wikipedia.org/wiki/Turn_(dance_and_gymnastics)",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Jeanne Devereaux held the world record of 16 triple fouettés.",
+   "stands_on": "https://en.wikipedia.org/wiki/Turn_(dance_and_gymnastics)",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Skalkovski reported that Legnani performed 32 of them without stopping or traveling.",
+   "stands_on": "https://es.wikipedia.org/wiki/Fouetté_en_tournant",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The 32 fouettés were introduced in the Grand Pas d'azione of Cinderella with music by Baron Boris Vietinghoff-Scheel.",
+   "stands_on": "https://it.wikipedia.org/wiki/Fouettés_en_tournant",
+   "said_too": [],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 6,
+  "names_nothing": 0,
+  "from_its_own_source": 1,
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 6,
+  "same": 2,
+  "otherwise": 0,
+  "part": 2,
+  "no": 1,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [
+  {
+   "statement": 2,
+   "source": "https://es.wikipedia.org/wiki/Fouetté_en_tournant",
+   "quote": "32 fouettés fueron interpretados por primera vez por Pierina Legnani en Cenicienta de Marius Petipa en 1893.",
+   "why": "part"
+  },
+  {
+   "statement": 2,
+   "source": "https://it.wikipedia.org/wiki/Fouettés_en_tournant",
+   "quote": "32 di questi movimenti consecutivi furono eseguiti per la prima volta dalla prima ballerina assoluta del Teatro Mariinskij di San Pietroburgo, Pierina Legnani il 17 dicembre 1893.",
+   "why": "part"
+  },
+  {
+   "statement": 5,
+   "source": "https://es.wikipedia.org/wiki/Fouetté_en_tournant",
+   "quote": "32 fouettés fueron interpretados por primera vez por Pierina Legnani en Cenicienta de Marius Petipa en 1893.",
+   "why": "no"
+  }
+ ],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 1,
+  "hal": 0,
+  "eric": 0
+ }
+}

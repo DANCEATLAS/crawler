@@ -1,6 +1,6 @@
 # Afro fusion — episode pack
 
-*Status: draft · built 2026-12-26 · judge 8.7 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-26 · judge 8.7 · 6/6 claims verified · narration polished by the model and verified*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; posture, arms and hands; signature moves; the costume & setting section; teaching steps written out
 
@@ -11,7 +11,7 @@
 ## Episode 1 · Meet Afro fusion · 9 min
 
 ### 1. Cold open (35 s) · `hook`
-NARRATION: The Rhythm of Resistance: Afro Fusion
+NARRATION: The Rhythm of Resistance: Afro Fusion.
 NARRATION: This is Afro fusion. 20th and 21st century.
 ON SCREEN: Hero video, first 10 seconds (V003vlc4Joo)
 ON SCREEN: Title card: Afro fusion · South Africa · 20th and 21st century
@@ -19,7 +19,7 @@ MUSIC: theme (30 s)
 
 ### 2. Where and when (70 s) · `where`
 NARRATION: Afro fusion emerged in South Africa during the 1970s, pioneered by Sylvia Glasser.
-NARRATION: It was developed as a contemporary dance vocabulary that challenged the racial segregation of the apartheid era.
+NARRATION: It developed as a contemporary dance vocabulary that challenged the racial segregation of the apartheid era.
 NARRATION: The musical style evolved from earlier South African jazz and mbaqanga traditions, gaining institutional support and global recognition by the early 2000s.
 ON SCREEN: Map: South Africa · Africa
 ON SCREEN: Image 1 with attribution
@@ -45,8 +45,8 @@ NEEDS: signature_moves
 ### 5. Listen (70 s) · `music`
 NARRATION: Afro fusion music is an experimental crossover style blending traditional African music with jazz, hip hop, kwaito, reggae, soul, pop, kwela, blues, and rock.
 NARRATION: Songs are frequently multilingual, incorporating African languages alongside English, French, or Spanish.
-NARRATION: Listen for the Guitar, Brass, Percussion.
-NARRATION: A blend of traditional African music with Western genres like jazz, pop, and rock, characterized by multilingual vocals and experimental arrangements.
+NARRATION: Listen for the guitar, brass, and percussion.
+NARRATION: It is a blend of traditional African music with Western genres like jazz, pop, and rock, characterized by multilingual vocals and experimental arrangements.
 ON SCREEN: Instrument names on screen as each is mentioned
 ON SCREEN: Listen later: Waka Waka (This Time for Africa) — Shakira and Freshlyground; Zulu Screams — GoldLink; Diaspora — GoldLink (2019)
 ON SCREEN: Waveform or rhythm-pattern graphic: 
@@ -68,8 +68,8 @@ ON SCREEN: Variant names as a small list
 MUSIC: underscore
 
 ### 8. Family tree (40 s) · `family`
-NARRATION: Afro fusion is influence of Mbaqanga: A foundational South African genre that heavily influenced the musical development of Afro fusion.
-NARRATION: Afro fusion is influence of Pantsula: An indigenous South African dance style incorporated into the Afro fusion movement vocabulary.
+NARRATION: Afro fusion is influenced by Mbaqanga: a foundational South African genre that heavily influenced the musical development of Afro fusion.
+NARRATION: Afro fusion is influenced by Pantsula: an indigenous South African dance style incorporated into the Afro fusion movement vocabulary.
 ON SCREEN: Graph: the connections with their relation labels
 MUSIC: underscore
 

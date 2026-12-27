@@ -1,0 +1,134 @@
+{
+ "slug": "corridinho-portugal",
+ "version": 4,
+ "fingerprint": "d39bd35862d3ad64",
+ "asked_at": "2026-12-27T17:42:56Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Corridinho",
+   "kind": "encyclopedia",
+   "chars": 2217
+  },
+  {
+   "url": "https://pt.wikipedia.org/wiki/Corridinho",
+   "kind": "encyclopedia",
+   "chars": 611
+  },
+  {
+   "url": "https://fr.wikipedia.org/wiki/Corridinho",
+   "kind": "encyclopedia",
+   "chars": 789
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of another dance",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "The corridinho is a form of Portuguese folk dance originating in the Algarve region.",
+   "stands_on": "https://en.wikipedia.org/wiki/Corridinho",
+   "said_too": [
+    {
+     "source": "https://fr.wikipedia.org/wiki/Corridinho",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Le corridinho est une danse traditionnelle portugaise originaire de la région de l'Algarve"
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "The name derives from correr, meaning to run.",
+   "stands_on": "https://en.wikipedia.org/wiki/Corridinho",
+   "said_too": [
+    {
+     "source": "https://fr.wikipedia.org/wiki/Corridinho",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Le corridinho est une danse traditionnelle portugaise originaire de la région de l'Algarve, signifiant « petite course »."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "The oldest recorded instruments were small flutes or fifes and harmonicas before the accordion took over.",
+   "stands_on": "https://en.wikipedia.org/wiki/Corridinho",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The dance is composed of three parts: o corrido, o rodado, and an escovinha.",
+   "stands_on": "https://en.wikipedia.org/wiki/Corridinho",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Women danced on the outside and men on the inside while holding each other in a circle.",
+   "stands_on": "https://pt.wikipedia.org/wiki/Corridinho",
+   "said_too": [],
+   "said_otherwise": [
+    {
+     "source": "https://en.wikipedia.org/wiki/Corridinho",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "They form a circle with the girls inside and the boys on the outside."
+    },
+    {
+     "source": "https://fr.wikipedia.org/wiki/Corridinho",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "La femme reste à l’intérieur, tandis que l'homme trace l’extérieur du cercle."
+    }
+   ]
+  },
+  {
+   "text": "Le corridinho est une danse traditionnelle portugaise originaire de la région de l'Algarve.",
+   "stands_on": "https://fr.wikipedia.org/wiki/Corridinho",
+   "said_too": [
+    {
+     "source": "https://en.wikipedia.org/wiki/Corridinho",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "The corridinho is a form of Portuguese folk dance, namely in the Algarve region."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "The dance bears resemblance to the polka and mazurka.",
+   "stands_on": "https://en.wikipedia.org/wiki/Corridinho",
+   "said_too": [],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 8,
+  "names_nothing": 0,
+  "from_its_own_source": 3,
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 6,
+  "same": 3,
+  "otherwise": 2,
+  "part": 0,
+  "no": 0,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 0,
+  "hal": 0,
+  "eric": 0
+ }
+}

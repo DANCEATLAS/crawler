@@ -1,0 +1,75 @@
+{
+ "youtube_id": "J50AarWNKu4",
+ "slug": "rondeau",
+ "dance": "Rondeau",
+ "kind": "performance",
+ "analysed_at": "2026-12-27T17:21:09Z",
+ "url": "https://www.youtube.com/watch?v=J50AarWNKu4",
+ "identity_card": false,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 300,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "observation": {
+  "setting": "dance studio with mirrored wall and skylights",
+  "dancers": "one couple, a man and a woman",
+  "formation_and_space": "facing each other in couple formation, traveling in a circle and rotating together across the floor",
+  "posture": "upright torso with soft, slightly bent knees",
+  "footwork": "quick alternating stepping and light tapping on the beat; exact foot placement details cannot be clearly seen due to footwear and camera angle",
+  "arms_and_hands": "joined handholds, sometimes raising one partner's arm to turn underneath",
+  "hips_and_torso": "minimal hip movement, torso remains upright and turns with the couple's rotation",
+  "partnering": "coupled dancing with joined hands and occasional close turns",
+  "levels_jumps_turns": "upright level throughout, continuous spinning and turning of the couple",
+  "costume_and_props": "casual practice wear: woman wears a white blouse and dark skirt with dark tights and shoes; man wears a dark t-shirt, shorts, and sneakers",
+  "cannot_infer": "exact footwork, weight shifts, and lower leg articulation are obscured by dark clothing and low camera angles",
+  "music_heard": {
+   "instruments": [
+    "accordion"
+   ],
+   "vocals": "none",
+   "tempo_feel": "moderate",
+   "meter_feel": "duple"
+  },
+  "signature_moments": [
+   {
+    "start_s": 12,
+    "end_s": 20,
+    "what": "couple holding hands and walking in a small circle step pattern while maintaining eye contact"
+   },
+   {
+    "start_s": 47,
+    "end_s": 53,
+    "what": "underarm turn where the woman spins under the joined hands while moving around the man"
+   },
+   {
+    "start_s": 111,
+    "end_s": 117,
+    "what": "close-hold rotation with alternating side steps and pivot turns"
+   },
+   {
+    "start_s": 247,
+    "end_s": 254,
+    "what": "woman turning under the raised handhold with a brisk rotation"
+   }
+  ]
+ },
+ "verification": "model_candidate",
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-27T17:23:04Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "A couple performing a Gascon-style Rondeau in a studio setting.",
+    "why": "The description of circular travel, alternating steps, and underarm turns aligns with the characteristics of the Gascon Rondeau dance.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
+}

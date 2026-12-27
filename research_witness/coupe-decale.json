@@ -1,0 +1,139 @@
+{
+ "slug": "coupe-decale",
+ "version": 4,
+ "fingerprint": "a43fdc031dc9cbb6",
+ "asked_at": "2026-12-27T17:43:09Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Coup%C3%A9-d%C3%A9cal%C3%A9",
+   "kind": "encyclopedia",
+   "chars": 9781
+  },
+  {
+   "url": "https://fr.wikipedia.org/wiki/Coupé-décalé",
+   "kind": "encyclopedia",
+   "chars": 8000
+  },
+  {
+   "url": "https://es.wikipedia.org/wiki/Coupé-décalé",
+   "kind": "encyclopedia",
+   "chars": 3432
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Coupé_Décalé",
+   "kind": "encyclopedia",
+   "chars": 2168
+  },
+  {
+   "url": "https://doi.org/10.4000/146av",
+   "kind": "study",
+   "chars": 1450,
+   "index": "doaj",
+   "title": "Circulaciones culturales de danzas afro urbanas. Redes, representaciones étnico-raciales desde Guadalajara (México)"
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of this dance with its year changed",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "Coupé-décalé was developed around 2001 by a group of young Ivorian club promoters and performers known as the Jet Set, led by Douk Saga.",
+   "stands_on": "https://en.wikipedia.org/wiki/Coupé-décalé",
+   "said_too": [],
+   "said_otherwise": [
+    {
+     "source": "https://de.wikipedia.org/wiki/Coupé_Décalé",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Coupé Décalé (oder Couper-Décaler-Travailler) ist eine Musik- und Tanzform, die 2003 in der Pariser Diaspora von Musikern aus der Elfenbeinküste kreiert wurde"
+    }
+   ]
+  },
+  {
+   "text": "DJ Rams announced Douk Saga's dancing on the microphone at l'Alyzée club in Paris, coining the term coupé-décalé.",
+   "stands_on": "https://fr.wikipedia.org/wiki/Coupé-décalé",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The genre emerged during political unrest following the 2002 outbreak of the First Ivorian Civil War.",
+   "stands_on": "https://en.wikipedia.org/wiki/Coupé-décalé",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "During civil war curfews, bars on Princess Street hosted daytime party sessions starting from 7:00 AM.",
+   "stands_on": "https://fr.wikipedia.org/wiki/Coupé-décalé",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Douk Saga released the genre's breakout hit Sagacité in 2002/2003.",
+   "stands_on": "https://en.wikipedia.org/wiki/Coupé-décalé",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Early dance steps were heavily inspired by Boro Sanguy's coupé-cloué, which added hip-hop and smurf to Congolese ndombolo.",
+   "stands_on": "https://fr.wikipedia.org/wiki/Coupé-décalé",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "DJ Lewis became famous for creating the Grippe Aviaire dance move.",
+   "stands_on": "https://en.wikipedia.org/wiki/Coupé-décalé",
+   "said_too": [
+    {
+     "source": "https://es.wikipedia.org/wiki/Coupé-décalé",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "DJ Lewis es un cantante particularmente conocido, famoso por su bale de la gripe aviar."
+    }
+   ],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 5,
+  "names_nothing": 0,
+  "from_its_own_source": 1,
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 5,
+  "same": 1,
+  "otherwise": 1,
+  "part": 2,
+  "no": 0,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [
+  {
+   "statement": 2,
+   "source": "https://de.wikipedia.org/wiki/Coupé_Décalé",
+   "quote": "Musiker wie der 2006 verstorbene Douk Saga, Molaré oder Lino Versace (sie nennen sich nach einer Pariser Disco und wegen ihres Lebenswandels «la Jet Set») haben Afrika infolge der politischen Instabilität verlassen und sich in Paris niederg",
+   "why": "part"
+  },
+  {
+   "statement": 4,
+   "source": "https://fr.wikipedia.org/wiki/Coupé-décalé",
+   "quote": "Douk Saga sort l'un des premiers tubes du coupé-décalé, un morceau dénommé Sagacité, en 2003",
+   "why": "part"
+  }
+ ],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 1,
+  "hal": 0,
+  "eric": 0
+ }
+}

@@ -602,6 +602,72 @@
     "to_s": 480,
     "checked_by_a_person": false
    }
+  },
+  {
+   "youtube_id": "iSRLOZhrH2U",
+   "url": "https://www.youtube.com/watch?v=iSRLOZhrH2U",
+   "title": "Junkanoo dance classes with Henry Higgins",
+   "channel": "Ann Higgins",
+   "analysed_on": "2026-12-27",
+   "level": "beginner",
+   "language": "English",
+   "counting_scheme": "5-6-7-8",
+   "parts": [
+    {
+     "t": "0:00",
+     "seconds": 0,
+     "segment": "intro",
+     "note": "Henry Higgins introduces the Jonkonnu dance and its history."
+    },
+    {
+     "t": "0:13",
+     "seconds": 13,
+     "segment": "breakdown",
+     "note": "Higgins breaks down the simple swing and stop movement."
+    },
+    {
+     "t": "0:36",
+     "seconds": 36,
+     "segment": "follow_along",
+     "note": "Higgins counts in 5-6-7-8 and dances alongside other costumed performers."
+    }
+   ],
+   "steps": [
+    {
+     "name": "Swing and Stop",
+     "counts": "1-2-3-4-5-6-7-8",
+     "description": "Swing the arms and body, stopping on each beat of the rhythm."
+    }
+   ],
+   "cues": [
+    "stop",
+    "swing",
+    "hand and head goes with it"
+   ],
+   "teacher_style": "Henry Higgins explains the steps simply while standing in costume with backup dancers. He demonstrates movements clearly and breaks down the rhythm for the group.",
+   "distinctive_method": "Teaching in full traditional masquerade costume alongside a group of performers in a decorated indoor space.",
+   "what_works": [
+    "Clear verbal counts and direct demonstration by the teacher in full costume."
+   ],
+   "what_hinders": [
+    "Audio quality makes some spoken explanations difficult to hear clearly over the music."
+   ],
+   "evidence": [
+    {
+     "start_s": 13,
+     "end_s": 29,
+     "topic": "teaching",
+     "observation": "Instructor demonstrates arm swinging and stopping movements while explaining the step.",
+     "viewpoint": "front view, unknown if mirrored",
+     "cannot_infer": "exact weight transfer of feet",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
   }
  ],
  "performances": [
@@ -664,6 +730,6 @@
   "polished": false,
   "file": "episodes/jonkonnu.json"
  },
- "fingerprint": "903e06b40efa92b7",
+ "fingerprint": "baf360fd1b30093f",
  "updated": "2026-12-27"
 }

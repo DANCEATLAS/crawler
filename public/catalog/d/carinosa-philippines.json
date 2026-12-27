@@ -37,6 +37,37 @@
   "wikipedia_url": "https://en.wikipedia.org/wiki/Cari%C3%B1osa",
   "wikidata_qid": "Q5039735",
   "unesco": false,
+  "hero_video_youtube_id": "QKEyBmk6D_g",
+  "video_stack": [
+   {
+    "youtube_id": "QKEyBmk6D_g",
+    "role": "hero",
+    "title": "Cariñosa - Philippine Folk Dance",
+    "channel": "JayRapiz",
+    "hd": true
+   },
+   {
+    "youtube_id": "RRCpi5Akai8",
+    "role": "rendition",
+    "title": "CARIÑOSA | WITH CHOREOGRAPHY",
+    "channel": "Yasha Andoy",
+    "hd": true
+   },
+   {
+    "youtube_id": "cEbC7ttawOg",
+    "role": "rendition",
+    "title": "Cariñosa Folk Dance",
+    "channel": "John Mike Sardeng",
+    "hd": true
+   },
+   {
+    "youtube_id": "YPoYFkaJqpw",
+    "role": "rendition",
+    "title": "Cariñosa || Basic steps || Philippine Folk dance",
+    "channel": "Lydie Daily",
+    "hd": true
+   }
+  ],
   "tier": "content_ready",
   "publish_gate": "publish",
   "_is_sacred": false,
@@ -63,9 +94,10 @@
   ],
   "movie_ready": false,
   "tradition_status": "living",
+  "hero_source": "crawler:crowd_wisdom_confident",
   "hero_qc": {
-   "verdict": "fail",
-   "checked_at": "2026-12-26T17:12:26Z",
+   "verdict": "pass",
+   "checked_at": "2026-12-27T16:56:53Z",
    "soft_fail": []
   },
   "tutorials": [
@@ -231,7 +263,7 @@
  },
  "readiness": {
   "standard": "AR-2",
-  "have": 9,
+  "have": 12,
   "of": 15,
   "missing": [
    {
@@ -239,36 +271,93 @@
     "label": "the steps with their counts"
    },
    {
-    "key": "signature_moves",
-    "label": "two or more signature moves"
-   },
-   {
-    "key": "sound",
-    "label": "the instruments and what the music sounds like"
-   },
-   {
     "key": "mistakes",
     "label": "what to avoid: common mistakes or safety"
-   },
-   {
-    "key": "hero_video",
-    "label": "a hero video that passed the vision check"
    },
    {
     "key": "study_video",
     "label": "a lesson the machine studied, with timestamps"
    }
-  ]
+  ],
+  "via": {
+   "signature_moves": "performance",
+   "sound": "performance"
+  }
  },
+ "performances": [
+  {
+   "youtube_id": "QKEyBmk6D_g",
+   "url": "https://www.youtube.com/watch?v=QKEyBmk6D_g",
+   "analysed_on": "2026-12-27",
+   "observation": {
+    "setting": "classroom, likely a school performance",
+    "dancers": "one male and one female",
+    "formation_and_space": "the dancers face each other and move in a small, defined area",
+    "posture": "upright, with the male occasionally bending his knees",
+    "footwork": "the dancers perform small, rhythmic steps, including side-to-side movements and turns",
+    "arms_and_hands": "the dancers use their arms and hands to hold and manipulate props, such as a fan and a handkerchief",
+    "hips_and_torso": "the dancers maintain a relatively upright torso, with some subtle swaying",
+    "partnering": "the dancers interact with each other, using props to create a playful and flirtatious dynamic",
+    "levels_jumps_turns": "the dancers perform turns and the male occasionally kneels",
+    "costume_and_props": "the female wears a traditional Filipiniana dress with a fan, and the male wears a barong tagalog with a handkerchief",
+    "cannot_infer": "the exact footwork and weight transfer are difficult to see due to the low resolution of the video",
+    "music_heard": {
+     "instruments": [
+      "string instruments"
+     ],
+     "vocals": "none",
+     "tempo_feel": "moderate",
+     "meter_feel": "triple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 0,
+      "end_s": 10,
+      "what": "the dancers perform a series of steps while holding and manipulating their props, such as the fan and handkerchief"
+     },
+     {
+      "start_s": 15,
+      "end_s": 25,
+      "what": "the dancers move around each other, using their props to create a playful and flirtatious dynamic"
+     },
+     {
+      "start_s": 35,
+      "end_s": 45,
+      "what": "the dancers perform a series of turns and steps, with the male occasionally kneeling"
+     },
+     {
+      "start_s": 55,
+      "end_s": 65,
+      "what": "the dancers interact with each other, using their props to create a playful and flirtatious dynamic"
+     },
+     {
+      "start_s": 75,
+      "end_s": 85,
+      "what": "the dancers perform a series of steps and turns, with the male occasionally kneeling"
+     },
+     {
+      "start_s": 105,
+      "end_s": 115,
+      "what": "the dancers perform a final series of steps and turns, with the male kneeling and the female holding a handkerchief"
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
   "scenes": 37,
-  "gaps": 8,
+  "gaps": 7,
   "runtime_min": 50,
   "polished": false,
   "file": "episodes/carinosa-philippines.json"
  },
- "fingerprint": "61a9d5a859f93a52",
+ "fingerprint": "e3990683d15d571f",
  "updated": "2026-12-27"
 }

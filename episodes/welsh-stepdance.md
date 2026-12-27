@@ -308,9 +308,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Basis: this dance. 2 tutorial(s) of this dance studied · videos studied: 2
+Basis: this dance. 3 tutorial(s) of this dance studied · videos studied: 3
 Counting: 1-2-3-4
 Demonstration: views used by most teachers: front, side; tempo progression: slow → full
-Cues: loud; tap; mlain; nl; heelan to; scissors; backstep; pitter patter
+Cues: loud; tap; mlain; nl; heelan to; scissors; backstep; pitter patter; 1-2-3 hop
 
 Sources (2): https://en.wikipedia.org/wiki/Welsh_stepdance; https://www.wikidata.org/wiki/Q111181153

@@ -222,20 +222,12 @@
  },
  "readiness": {
   "standard": "AR-2",
-  "have": 11,
+  "have": 13,
   "of": 15,
   "missing": [
    {
-    "key": "footwork_counts",
-    "label": "the steps with their counts"
-   },
-   {
     "key": "mistakes",
     "label": "what to avoid: common mistakes or safety"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson the machine studied, with timestamps"
    },
    {
     "key": "picture",
@@ -243,11 +235,118 @@
    }
   ],
   "via": {
+   "footwork_counts": "lesson",
    "arms": "performance",
-   "signature_moves": "performance",
-   "rhythm": "performance"
+   "signature_moves": "lesson",
+   "rhythm": "lesson",
+   "study_video": "lesson"
   }
  },
+ "lessons": [
+  {
+   "youtube_id": "894xfQ7mvUc",
+   "url": "https://www.youtube.com/watch?v=894xfQ7mvUc",
+   "title": "Cultural Video Series: Indigenous - How to Métis Jig",
+   "channel": "City of Surrey",
+   "analysed_on": "2026-12-27",
+   "level": "beginner",
+   "language": "English",
+   "counting_scheme": "1-2-3 / 1-2-3-kick",
+   "parts": [
+    {
+     "t": "0:08",
+     "seconds": 8,
+     "segment": "intro",
+     "note": "The teachers introduce themselves and the dance."
+    },
+    {
+     "t": "0:33",
+     "seconds": 33,
+     "segment": "context",
+     "note": "The fiddler provides a brief history of the Red River Jig."
+    },
+    {
+     "t": "0:49",
+     "seconds": 49,
+     "segment": "breakdown",
+     "note": "The teachers break down the basic step and the fancy step."
+    },
+    {
+     "t": "1:43",
+     "seconds": 103,
+     "segment": "slow_practice",
+     "note": "The teachers practice the steps slowly with the fiddler."
+    },
+    {
+     "t": "3:14",
+     "seconds": 194,
+     "segment": "music_practice",
+     "note": "The teachers practice the steps at a faster tempo with the fiddler."
+    }
+   ],
+   "steps": [
+    {
+     "name": "Basic step",
+     "counts": "1-2-3",
+     "description": "A simple three-step sequence performed in place."
+    },
+    {
+     "name": "Kick step",
+     "counts": "1-2-3-kick",
+     "description": "A three-step sequence followed by a kick."
+    },
+    {
+     "name": "Side-to-side step",
+     "counts": "1-2-3-4",
+     "description": "A step sequence moving side to side while keeping one foot in the middle."
+    }
+   ],
+   "cues": [
+    "One two three",
+    "One two three kick"
+   ],
+   "teacher_style": "The teachers are a pair of siblings who provide clear, step-by-step instructions for the dance. They maintain an encouraging and lighthearted tone throughout the lesson.",
+   "distinctive_method": "The teachers use a live fiddler to provide the music and context for the dance, which helps students connect the steps to the rhythm and history of the dance.",
+   "what_works": [
+    "The breakdown of the steps into simple, manageable parts.",
+    "The use of a live fiddler to help the students understand the rhythm."
+   ],
+   "what_hinders": [
+    "The lack of close-up shots for the footwork during the faster segments."
+   ],
+   "evidence": [
+    {
+     "start_s": 57,
+     "end_s": 65,
+     "topic": "movement",
+     "observation": "The teacher demonstrates the basic step by stepping back and forth in place.",
+     "viewpoint": "front",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 116,
+     "end_s": 125,
+     "topic": "movement",
+     "observation": "The teacher demonstrates the kick step.",
+     "viewpoint": "front",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 137,
+     "end_s": 142,
+     "topic": "movement",
+     "observation": "The teacher demonstrates the side-to-side step.",
+     "viewpoint": "front",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "performances": [
   {
    "youtube_id": "5gKRVTub3ng",
@@ -303,6 +402,6 @@
   "polished": false,
   "file": "episodes/red-river-jig.json"
  },
- "fingerprint": "bb3dcaa3dcb9c0c3",
- "updated": "2026-12-26"
+ "fingerprint": "8801eff5ad645906",
+ "updated": "2026-12-27"
 }

@@ -1,89 +1,106 @@
 {
   "candidate_material": {
     "interaction_profile": {
-      "feedback_rules": [],
-      "learning_units": [],
-      "prerequisites": [],
-      "social_formats": []
+      "feedback_rules": [
+        {
+          "description": "The game is a dialogue; movements must respond to the partner's positioning rather than being performed in isolation.",
+          "source": "https://ich.unesco.org/en/RL/00892"
+        }
+      ],
+      "learning_units": [
+        {
+          "description": "Mastering the Ginga: The continuous rocking motion that is the foundation of all capoeira play.",
+          "source": "https://en.wikipedia.org/wiki/Capoeira"
+        }
+      ],
+      "prerequisites": [
+        {
+          "description": "High level of flexibility and core strength for ground-based maneuvers and kicks.",
+          "source": "https://en.wikipedia.org/wiki/Capoeira"
+        }
+      ],
+      "social_formats": [
+        {
+          "description": "The Roda: A circular formation where all participants contribute to the music and energy.",
+          "source": "https://ich.unesco.org/en/RL/00892"
+        }
+      ]
     },
     "movement_profile": {
       "arms_and_hands": "Used for balance, protection of the face, and as support for ground-based maneuvers.",
       "difficulty": "advanced",
-      "footwork": "The ginga involves stepping one foot back into a lunge and returning to a parallel stance in a triangular pattern.",
-      "formation_and_space": "Circular space (roda); players move in a dialogue, circling each other.",
-      "hips_and_torso": "Highly flexible; used to feint (negativa) and generate power for kicks.",
-      "levels_and_jumps": "Frequent transitions between standing, squatting, and inverted (handstand) positions.",
-      "partnering": "Non-contact or limited contact 'game' of questions and answers.",
-      "posture": "Low-centered, fluid, and constantly moving; never static.",
+      "footwork": "The ginga is a triangular footwork pattern where one leg moves back while the other remains bent in front.",
+      "formation_and_space": "Circular (roda), with two players interacting in the center.",
+      "hips_and_torso": "Highly flexible, used to generate power for kicks and to evade strikes.",
+      "levels_and_jumps": "Frequent transitions between standing and ground levels; includes flips and cartwheels.",
+      "partnering": "Non-contact dialogue of movement; players respond to each other's attacks and defenses.",
+      "posture": "Low-centered, fluid, constantly in motion",
       "signature_moves": [
         {
-          "description": "The fundamental triangular footwork that maintains momentum.",
+          "description": "The fundamental rocking step that serves as the base for all other movements.",
           "name": "Ginga"
         },
         {
-          "description": "A spinning heel kick with one or two hands on the ground.",
-          "name": "Meia lua de compasso"
-        },
-        {
-          "description": "A sweeping move intended to unbalance the opponent.",
-          "name": "Rasteira"
+          "description": "A spinning kick performed with one or both hands on the ground.",
+          "name": "Meia-lua de compasso"
         }
       ],
       "tempo_feel": "Varies from slow and deceptive (Angola) to fast and explosive (Regional).",
-      "what_to_avoid": "Avoid fixed stances or 'locking' joints; do not turn your back to the partner without a defensive transition."
+      "what_to_avoid": "Avoid turning your back to your partner or losing eye contact during the game."
     },
     "music_profile": {
       "instruments": [
-        "berimbau",
-        "atabaque",
-        "pandeiro",
-        "agogô",
-        "reco-reco"
+        "Berimbau",
+        "Atabaque",
+        "Pandeiro",
+        "Agogô",
+        "Reco-reco"
       ],
-      "meter": "2/4 or 4/4",
+      "meter": "4/4",
       "mood_keywords": [
         "energetic",
-        "ritualistic",
         "tense",
-        "playful"
+        "rhythmic",
+        "communal"
       ],
-      "musical_form": "Introductory solo (ladainha) followed by collective songs (corridos).",
+      "musical_form": "Cyclical with improvised verses",
       "reference_recordings": [
         {
           "artist": "Mestre Pastinha",
           "title": "Capoeira Angola"
+        },
+        {
+          "artist": "Mestre Bimba",
+          "title": "Curso de Capoeira Regional"
         }
       ],
-      "rhythm_pattern": "Syncopated patterns led by the berimbau's 'toque'.",
-      "sound_description": "A metallic, percussive drone from the berimbau provides the foundation, punctuated by sharp atabaque beats and rhythmic hand-clapping.",
+      "rhythm_pattern": "Syncopated, driven by the berimbau's 'toque'",
+      "sound_description": "A metallic, percussive drone from the berimbau leads the ensemble, supported by the deep pulse of the atabaque and the sharp claps of the pandeiro.",
       "tempo_bpm": "not described in sources",
-      "vocal_style": "Call-and-response (ladainha and corrido)."
+      "vocal_style": "Call-and-response (ladainha and chula)"
     },
     "teaching": {
       "basic_steps": [
-        "Ginga (the fundamental rhythmic sidestep)",
-        "Cadeira (low parallel stance)",
-        "Aú (cartwheel used for movement or evasion)",
-        "Meia lua de frente (front crescent kick)",
+        "Ginga (fundamental rocking step)",
+        "Aú (cartwheel)",
+        "Meia-lua de frente (half-moon kick)",
+        "Rasteira (sweep)",
         "Cocorinha (squatting defense)"
       ],
-      "formation": "Roda (circle) with two players in the center.",
-      "level_notes": "Beginners focus on the ginga and basic evasions (esquivas) before moving to kicks and acrobatics.",
-      "rhythm": "Binary or syncopated, dictated by the berimbau."
+      "formation": "Roda (circle)",
+      "level_notes": "Beginners focus on the ginga and basic escapes before learning kicks and acrobatics.",
+      "rhythm": "Syncopated, dictated by the berimbau"
     }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "0f73c346a65163fea8eff43ece7e7fcedc6154382ed88859d23b2a38e0f1c804",
+  "fingerprint": "7a5b8fa8247ea7788fa768e209f62115aa40ed58ee7d3a710eff41d712643950",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
       "Human BDF consent/matching, moderation and measured session synchronization",
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
-    "research": [
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
-      "Investigate: What are the exact footwork sequences for the 'sequências de ensino' developed by Mestre Bimba? Evidence needed: https://en.wikipedia.org/wiki/Capoeira"
-    ],
+    "research": [],
     "review": [
       "practitioner: current human review with evidence and scope",
       "teaching: current human review with evidence and scope",
@@ -97,9 +114,8 @@
       "Two musically reviewed choices with composition AND recording rights for intended uses"
     ],
     "video": [
-      "Timestamped movement and teaching evidence with observation limits",
       "Compare independent teachers/variants; preserve unique methods",
-      "Investigate: What are the specific visual markers of 'malícia' in a high-level game that a camera system should track? Evidence needed: https://de.wikipedia.org/wiki/Capoeira"
+      "Investigate: What are the exact footwork sequences for the 'sequências de ensino' developed by Mestre Bimba? Evidence needed: https://en.wikipedia.org/wiki/Capoeira"
     ]
   },
   "id": "atlas:capoeira",
@@ -113,21 +129,12 @@
   "open_questions": [
     {
       "domain": "video",
-      "id": "eee9ddca18a5ffb0",
-      "next_evidence": "https://de.wikipedia.org/wiki/Capoeira",
-      "question": "What are the specific visual markers of 'malícia' in a high-level game that a camera system should track?",
-      "source": "https://de.wikipedia.org/wiki/Capoeira",
-      "status": "candidate_unreviewed",
-      "why_needed": "The sources emphasize 'malícia' (cunning) as a central competence, but its physical manifestation (feints, eye contact) needs visual definition for interactive feedback."
-    },
-    {
-      "domain": "research",
-      "id": "2af22f5e404da96e",
+      "id": "172d4dc80912329c",
       "next_evidence": "https://en.wikipedia.org/wiki/Capoeira",
       "question": "What are the exact footwork sequences for the 'sequências de ensino' developed by Mestre Bimba?",
       "source": "https://en.wikipedia.org/wiki/Capoeira",
       "status": "candidate_unreviewed",
-      "why_needed": "The sources mention standardized teaching sequences but do not list the specific steps for a curriculum."
+      "why_needed": "To provide accurate instructional content for the Regional style."
     }
   ],
   "research_file": "research_results/capoeira.json",
@@ -152,6 +159,11 @@
   ],
   "state": "researching",
   "video_evidence": [
+    {
+      "file": "pedagogy/videos/RNMG27bl4kc.json",
+      "status": "candidate_unreviewed",
+      "url": "https://www.youtube.com/watch?v=RNMG27bl4kc"
+    },
     {
       "file": "pedagogy/videos/SYCkpOTcONY.json",
       "status": "candidate_unreviewed",

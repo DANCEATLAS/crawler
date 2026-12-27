@@ -29,16 +29,6 @@
   "tempo": "not described in sources",
   "counted_steps_from_lessons": [
    {
-    "name": "Festejo Basic Step",
-    "counts": "1-8",
-    "from_lesson": "PK2TbtquNr4"
-   },
-   {
-    "name": "Paso básico de festejo",
-    "counts": "3-2-1",
-    "from_lesson": "mD3NusJQ_X8"
-   },
-   {
     "name": "Paso básico de marcación",
     "counts": "1-2-3-4",
     "from_lesson": "pKzy9g8Al8c"
@@ -47,23 +37,35 @@
     "name": "Básico de avance",
     "counts": "1-2-3",
     "from_lesson": "pKzy9g8Al8c"
+   },
+   {
+    "name": "Paso 3",
+    "counts": "1-2-3",
+    "from_lesson": "pKzy9g8Al8c"
+   },
+   {
+    "name": "Paso 4",
+    "counts": "1-2-3-4",
+    "from_lesson": "pKzy9g8Al8c"
    }
   ],
   "avoid": "not described in sources"
  },
  "teach": {
   "what_goes_wrong": [
-   "jumping instead of stepping down"
+   "jumping instead of stepping down",
+   "Moving the torso or legs instead of isolating the hips during hip circles"
   ],
   "what_teachers_say": [
-   "Calentamos",
-   "Arriba",
-   "Estira",
-   "adelante"
+   "Flexiona las piernas",
+   "Mueve las caderas",
+   "Abre bien los brazos",
+   "Golpea pelvis y torso"
   ],
   "pictures_teachers_use": [
    "formar un ocho",
-   "caes porque vas hacia abajo"
+   "caes porque vas hacia abajo",
+   "Como si vas a caminar"
   ],
   "care": [
    "mantener la espalda recta",
@@ -74,25 +76,37 @@
  "show": [
   {
    "what": "breakdown",
-   "youtube_id": "mD3NusJQ_X8",
-   "start": 13,
-   "end": 29,
-   "note": "Teacher explains and demonstrates basic posture.",
-   "from": "the lesson study"
+   "youtube_id": "pKzy9g8Al8c",
+   "start": 21,
+   "end": 61,
+   "note": "Teacher breaks down the basic marking step.",
+   "from": "the lesson study",
+   "part_ends": 72
   },
   {
    "what": "practice",
-   "youtube_id": "PK2TbtquNr4",
-   "start": 115,
-   "end": 155,
-   "note": "Practicing rhythmic movements and foot lifts following the teacher",
-   "from": "the lesson study"
+   "youtube_id": "pKzy9g8Al8c",
+   "start": 297,
+   "end": 337,
+   "note": "Teacher reviews all four steps without music.",
+   "from": "the lesson study",
+   "part_ends": 358
   }
  ],
  "watch": {
   "film": "PK2TbtquNr4",
   "film_published": "2012-07-21",
   "lessons": [
+   {
+    "youtube_id": "pKzy9g8Al8c",
+    "title": "¡4 PASOS DE FESTEJO PARA ROMPERLA EN FIESTAS! Dancefit Tutorials | Paso a paso de básico a",
+    "level": "beginner",
+    "published": "2021-07-26",
+    "minutes": 9,
+    "counting": "1-2-3 / 1-2-3-4-5-6-7-8",
+    "works": "clear verbal cues",
+    "hinders": "fast pace of the final routine"
+   },
    {
     "youtube_id": "PK2TbtquNr4",
     "title": "Marita Flores Teaching Peruvian Festejo Dance in Cañete, Perú - Lesson 1",
@@ -112,14 +126,6 @@
     "counting": "3-2-1",
     "works": "Clear step-by-step progression from posture to footwork to arms and music",
     "hinders": "Lack of back view demonstrations makes complex arm circles harder to mirror precisely"
-   },
-   {
-    "youtube_id": "pKzy9g8Al8c",
-    "title": "¡4 PASOS DE FESTEJO PARA ROMPERLA EN FIESTAS! Dancefit Tutorials | Paso a paso de básico a",
-    "level": "beginner",
-    "counting": "1-2-3 / 1-2-3-4-5-6-7-8",
-    "works": "clear verbal cues",
-    "hinders": "fast pace of the final routine"
    }
   ]
  },
@@ -132,10 +138,11 @@
  },
  "next": {
   "entry": {
-   "score": 52,
+   "score": 62,
    "because": [
     "its profile says of its difficulty: intermediate",
     "a lesson was found",
+    "three lessons or more were found",
     "its steps are on record with counts",
     "its page holds everything on the starting line"
    ],
@@ -194,7 +201,7 @@
    "oldest_since": "2026-12-02"
   },
   "lesson": {
-   "held": 2,
+   "held": 3,
    "oldest_since": "2026-12-25"
   },
   "picture": {
@@ -299,11 +306,15 @@
     ]
    },
    "instruments": {
-    "grade": "not_compared",
+    "grade": "held",
     "kinds": [
      "words",
      "film"
-    ]
+    ],
+    "in_their_words": {
+     "first": "cajón",
+     "second": "cajon"
+    }
    },
    "songs": {
     "grade": "one",
@@ -323,14 +334,14 @@
    }
   },
   "counts": {
-   "held": 1,
+   "held": 2,
    "general": 2,
    "otherwise": 0,
    "read": 5,
-   "not_compared": 1,
+   "not_compared": 0,
    "one": 4
   }
  },
  "more": "d/festejo.json",
- "updated": "2026-12-26"
+ "updated": "2026-12-27"
 }

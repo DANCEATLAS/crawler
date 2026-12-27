@@ -1,10 +1,11 @@
 {
  "youtube_id": "9L7sQHXsvkU",
- "slug": "ghoomar",
+ "slug": "ghoomar-india",
  "dance": "Ghoomar",
  "kind": "performance",
- "analysed_at": "2026-11-27T20:57:12Z",
+ "analysed_at": "2026-12-27T17:19:47Z",
  "url": "https://www.youtube.com/watch?v=9L7sQHXsvkU",
+ "identity_card": false,
  "observation_window": {
   "start_s": 0,
   "end_s": 300,
@@ -14,23 +15,22 @@
  },
  "status": "not_the_dance",
  "observation": {
-  "setting": "spacious hall with marble floors, pillars, large staircase, and multiple crystal chandeliers",
-  "dancers": "one female solo dancer",
-  "formation_and_space": "solo dancer moving freely across the center of the hall",
-  "posture": "upright torso, soft knees, weight shifting across feet",
-  "footwork": "fast turning steps, foot pacing, side steps synchronized to the rhythm",
-  "arms_and_hands": "arms gesturing gracefully, hands holding or adjusting veil, twirling with flowing arm movements",
-  "hips_and_torso": "fluid hip and torso rotation during spins and turns",
+  "setting": "spacious hall with marble floor, tall columns, large chandeliers and a grand staircase in the background",
+  "dancers": "one solo female dancer",
+  "formation_and_space": "solo dancer moving around the center of the hall and stepping up/down the stairs",
+  "posture": "upright torso, relaxed knees, bare feet",
+  "footwork": "fast turns and light stepping on the balls of the feet; exact weight transfer cannot be seen due to dress covering feet",
+  "arms_and_hands": "arms raised, expressive hand gestures, holding and swirling the veil",
+  "hips_and_torso": "fluid hip and torso movements accompanying turns",
   "partnering": "none",
-  "levels_jumps_turns": "continuous fast spins and turns, ending in a low floor drop",
-  "costume_and_props": "red and blue lehenga with gold embroidery, sheer veil with borders, heavy gold jewelry including necklace, earrings, nose ring, bracelets, and hand harness",
-  "cannot_infer": "exact footwork details obscured by heavy skirts and quick camera pans",
+  "levels_jumps_turns": "frequent rapid spinning turns ending with kneeling on the floor",
+  "costume_and_props": "red and blue ghagra choli, veil, ornate jewelry including nose ring, heavy necklace, bangles, and hand jewelry",
+  "cannot_infer": "exact footwork details are obscured by the long heavy skirt",
   "music_heard": {
    "instruments": [
-    "tabla",
-    "sitar",
-    "synth strings",
-    "percussion"
+    "percussion",
+    "string instruments",
+    "keyboard"
    ],
    "vocals": "chorus",
    "tempo_feel": "moderate",
@@ -40,36 +40,41 @@
    {
     "start_s": 42,
     "end_s": 50,
-    "what": "spinning rapidly with arms raised and veil flowing"
+    "what": "spinning rapidly in a full circle with arms raised while the voluminous skirt flares out"
    },
    {
     "start_s": 100,
-    "end_s": 110,
-    "what": "twirling in place with one arm extended high and upper body arching"
+    "end_s": 111,
+    "what": "continuous turning movement while holding and adjusting the veil over the head"
    },
    {
-    "start_s": 227,
-    "end_s": 239,
-    "what": "fast synchronized spins leading into a dramatic drop to the floor"
+    "start_s": 198,
+    "end_s": 208,
+    "what": "fast circular turns traveling across the floor with arms extended"
+   },
+   {
+    "start_s": 234,
+    "end_s": 240,
+    "what": "dropping down to the floor in a low kneel with arms spread wide on the ground"
    }
   ]
  },
  "verification": "model_candidate",
- "attempts": 1,
+ "attempts": 2,
  "identity": {
   "version": 2,
-  "asked_at": "2026-12-06T20:22:17Z",
+  "asked_at": "2026-12-27T17:21:57Z",
   "readings": [
    {
     "verdict": "another",
-    "shows": "Bollywood film-style choreography to the song Ghoomar from Padmaavat",
-    "why": "The video is a choreographed Bollywood performance to a film song, not the traditional Rajasthani folk dance described.",
+    "shows": "Bollywood film-style choreography based on the movie Padmaavat",
+    "why": "The video is a specific Bollywood film choreography, not the traditional Rajasthani folk dance, despite using the same name.",
     "model": "gemini-3.1-flash-lite"
    },
    {
     "verdict": "another",
-    "shows": "Bollywood dance choreography",
-    "why": "The video title and description explicitly state it is a Bollywood dance choreography to the song from Padmaavat, not traditional folk Ghoomar.",
+    "shows": "Bollywood film choreography inspired by Ghoomar",
+    "why": "The video title and description explicitly state it is a Bollywood dance choreography to the song from Padmavati.",
     "model": "gemini-3.5-flash-lite"
    }
   ],

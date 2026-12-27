@@ -271,7 +271,7 @@
     ]
    },
    "occasion": {
-    "grade": "not_compared",
+    "grade": "read",
     "kinds": [
      "words",
      "film"
@@ -281,47 +281,63 @@
     ]
    },
    "dress": {
-    "grade": "not_compared",
+    "grade": "read",
     "kinds": [
      "words",
      "film"
     ]
    },
    "formation": {
-    "grade": "not_compared",
+    "grade": "general",
     "kinds": [
      "words",
      "film"
-    ]
+    ],
+    "in_their_words": {
+     "first": "circular path",
+     "second": "moving around the center"
+    }
    },
    "partnering": {
-    "grade": "not_compared",
+    "grade": "read",
     "kinds": [
      "words",
      "film"
     ]
    },
    "posture": {
-    "grade": "not_compared",
+    "grade": "general",
     "kinds": [
      "words",
      "film"
-    ]
+    ],
+    "in_their_words": {
+     "first": "Upright torso",
+     "second": "upright torso"
+    }
    },
    "arms": {
-    "grade": "not_compared",
+    "grade": "general",
     "kinds": [
      "words",
      "film"
-    ]
+    ],
+    "in_their_words": {
+     "first": "waltz embrace",
+     "second": "partner embrace/dance hold"
+    }
    },
    "steps": {
-    "grade": "not_compared",
+    "grade": "held",
     "kinds": [
      "words",
      "lesson",
      "film"
     ],
+    "in_their_words": {
+     "first": "stomping",
+     "second": "stomping"
+    },
     "grades": [
      "core.basic_steps"
     ]
@@ -346,11 +362,15 @@
     ]
    },
    "instruments": {
-    "grade": "not_compared",
+    "grade": "held",
     "kinds": [
      "words",
      "film"
-    ]
+    ],
+    "in_their_words": {
+     "first": "harp",
+     "second": "harp"
+    }
    },
    "songs": {
     "grade": "not_compared",
@@ -360,7 +380,7 @@
     ]
    },
    "mistakes": {
-    "grade": "not_compared",
+    "grade": "read",
     "kinds": [
      "words",
      "lesson"
@@ -372,14 +392,14 @@
    }
   },
   "counts": {
-   "held": 0,
-   "general": 0,
+   "held": 2,
+   "general": 3,
    "otherwise": 0,
-   "read": 0,
-   "not_compared": 11,
+   "read": 4,
+   "not_compared": 2,
    "one": 2
   }
  },
  "more": "d/joropo.json",
- "updated": "2026-12-26"
+ "updated": "2026-12-27"
 }

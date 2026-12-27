@@ -1,6 +1,6 @@
 # Agbekor — episode pack
 
-*Status: draft · built 2026-12-26 · judge 9.45 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-26 · judge 9.45 · 6/6 claims verified · narration polished by the model and verified*
 
 **Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; the hero video's vision check; licensed images (3 needed); posture, arms and hands; the costume & setting section; notable figures; teaching steps written out
 
@@ -11,43 +11,43 @@
 ## Episode 1 · Meet Agbekor · 9 min
 
 ### 1. Cold open (35 s) · `hook`
-NARRATION: The Drummer's Command
-NARRATION: This is Agbekor. Ancient (originally Atamga).
+NARRATION: The Drummer's Command.
+NARRATION: This is Agbekor, an ancient style originally known as Atamga.
 ON SCREEN: Hero video, first 10 seconds (7NUjDKOiyas)
 ON SCREEN: Title card: Agbekor · Ghana · Ancient (originally Atamga)
 MUSIC: theme (30 s)
 
 ### 2. Where and when (70 s) · `where`
-NARRATION: Originally called Atamga, derived from 'Atam' (oath) and 'Ga' (great), the dance was a sacred ritual performed by Ewe and Fon warriors.
-NARRATION: It served as a preparation for battle where ancestors swore oaths of loyalty and bravery.
-NARRATION: Over time, it evolved into Agbekor, shifting from a military necessity to a cultural performance maintained by communities like Dzogadze in Ghana.
+NARRATION: Dancers first knew this as Atamga, a name joining 'Atam' for oath and 'Ga' for great. It began as a sacred ritual for Ewe and Fon warriors.
+NARRATION: Before battle, ancestors swore oaths of loyalty and bravery through these steps.
+NARRATION: Over time, military necessity gave way to Agbekor, a cultural tradition kept alive by communities like Dzogadze in Ghana.
 ON SCREEN: Map: Ghana · Africa
 ON SCREEN: Image — MISSING
 MUSIC: underscore
 
 ### 3. When it is danced (60 s) · `occasion`
-NARRATION: Historically a war dance, its primary meaning is tied to the 'great oath' taken by ancestors before battle.
-NARRATION: In modern times, it is performed for cultural presentations, serving as a living archive of Ewe and Fon history and a display of musical and physical prowess.
-NARRATION: Today it is a living tradition.
+NARRATION: Historically a war dance, its spirit ties directly to that great oath taken before combat.
+NARRATION: Today, stage presentations honor this history, serving as a living archive of Ewe and Fon tradition and a display of physical and musical skill.
+NARRATION: It remains a living tradition.
 ON SCREEN: Footage: MCC World of Muisc Concert Series Presents: Agbekor Drum and Dance Society (https://archive.org/details/MCC_World_of_Muisc_Concert_Series_Presents_-_Agbekor_Drum_and_Dance_Society)
 MUSIC: underscore
 
 ### 4. Watch it (75 s) · `watch`
-NARRATION: The dance is governed by the lead drummer who 'calls' the dancers to perform specific movements.
-NARRATION: These movements are organized into slow and fast sections.
-NARRATION: Every specific movement sequence is preceded and followed by a 'call to turn,' which serves as a structural transition.
-NARRATION: Watch for Call to turn.
+NARRATION: The lead drummer directs the room, calling dancers into specific movements.
+NARRATION: The dance moves between slow and fast sections.
+NARRATION: A structural transition called the 'call to turn' opens and closes every movement sequence.
+NARRATION: Watch closely for the call to turn.
 ON SCREEN: Hero video full screen, 30–45 s (7NUjDKOiyas)
 ON SCREEN: Captions name each signature move as it appears
 ON SCREEN: Formation: Group ensemble; movements are preceded and followed by a 'call to turn'
 MUSIC: diegetic (the video's own sound), underscore under narration
 
 ### 5. Listen (70 s) · `music`
-NARRATION: Agbekor is characterized by multiple percussion instruments engaging in highly polyrhythmic interactions.
-NARRATION: The ensemble typically includes a lead drum that directs the dancers and other supporting drums and bells.
-NARRATION: Listen for the Lead drum, Percussion instruments.
-NARRATION: The pulse is 12/8 (implied by polyrhythmic Ewe structure).
-NARRATION: A dense texture of interlocking percussion parts where a lead drum provides cues. The sound alternates between intense drumming sections and melodic vocal interludes called hatsiatsia.
+NARRATION: Multiple percussion instruments build complex polyrhythmic patterns.
+NARRATION: A lead drum directs the dancers, supported by additional drums and bells.
+NARRATION: Listen for the lead drum and the layered percussion.
+NARRATION: The underlying pulse rests in a 12/8 Ewe rhythmic structure.
+NARRATION: Dense percussion drives the rhythm with lead drum cues, alternating intense drumming with vocal interludes known as hatsiatsia.
 ON SCREEN: Instrument names on screen as each is mentioned
 ON SCREEN: Verified recording — MISSING
 ON SCREEN: Waveform or rhythm-pattern graphic: Highly polyrhythmic interactions between multiple percussion instruments
@@ -61,16 +61,16 @@ MUSIC: underscore
 NEEDS: costume_and_setting, images
 
 ### 7. The people (60 s) · `people`
-NARRATION: The sources identify the people of Dzogadze, a farming community near Akatsi in the Southern Volta Region of Ghana, as primary practitioners of the current style.
-NARRATION: Agbekor is a subclass of Ewe music and African dance, descending from the ancient Atamga tradition.
+NARRATION: The farming community of Dzogadze, near Akatsi in Ghana's Southern Volta Region, preserves this style today.
+NARRATION: Agbekor belongs to the family of Ewe music and African dance, descending from ancient Atamga.
 ON SCREEN: Names on screen as they are spoken
 ON SCREEN: Variant names as a small list
 MUSIC: underscore
 NEEDS: notable_figures
 
 ### 8. Family tree (40 s) · `family`
-NARRATION: Agbekor is parent of Ewe drumming: Agbekor is a specific style within the broader Ewe drumming tradition.
-NARRATION: Agbekor is parent of African dance: Agbekor is a subclass of the African dance family.
+NARRATION: Agbekor anchors the broader Ewe drumming tradition.
+NARRATION: It forms a foundational branch within the wider world of African dance.
 ON SCREEN: Graph: the connections with their relation labels
 MUSIC: underscore
 
@@ -81,16 +81,16 @@ MUSIC: lesson_slow
 NEEDS: teaching steps
 
 ### 10. Until next time (25 s) · `close`
-NARRATION: In the village of Dzogadze, dancers must decode the complex language of the lead drum to honor an ancient warrior's oath.
-NARRATION: Sources: 2 references are listed with the profile.
+NARRATION: In Dzogadze, dancers follow the voice of the lead drum to honor an ancient warrior's pledge.
+NARRATION: Two reference sources document this profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
 ## Chapter 1 · First steps — the first steps of Agbekor · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: the first steps of Agbekor.
-NARRATION: Level: beginner. Difficulty of the dance overall: advanced.
+NARRATION: Chapter 1. We begin with the first steps of Agbekor.
+NARRATION: This entry lesson is for beginners, though the overall dance reaches an advanced level.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -122,21 +122,21 @@ COUNTS: the teacher uses verbal cues and rhythmic vocalizations rath · repetiti
 NEEDS: teaching steps
 
 ### 6. Put it together (120 s) · `combine`
-NARRATION: Step A, then Step B, without stopping. Slow first.
-NARRATION: Now half tempo. Now full tempo.
-NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
+NARRATION: Connect Step A to Step B without stopping. Keep it slow at first.
+NARRATION: Move to half tempo, then push to full speed.
+NARRATION: Follow the instructor in the mirror, matching your right side to theirs.
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-NARRATION: Moving out of sync with the lead drummer's specific calls
+NARRATION: Watch out for losing sync with the lead drummer's calls.
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: the teacher uses verbal cues and rhythmic vocalizations rath.
-NARRATION: Full tempo, the whole sequence, twice.
+NARRATION: Listen for the vocal count-in from your instructor.
+NARRATION: Take the full sequence twice at speed.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
@@ -152,8 +152,8 @@ MUSIC: theme (10 s)
 ## Chapter 2 · Building the dance — the building the dance of Agbekor · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Agbekor.
-NARRATION: Level: intermediate. Difficulty of the dance overall: advanced.
+NARRATION: Chapter 2. We build the full dance of Agbekor.
+NARRATION: This lesson sits at an intermediate level, working toward an advanced form.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -179,7 +179,7 @@ COUNTS: the teacher uses verbal cues and rhythmic vocalizations rath · repetiti
 NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Call to turn: A specific movement sequence that precedes and follows every drum-called dance variation
+NARRATION: Learn the call to turn, the specific movement sequence that brackets every drum-called variation.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -194,13 +194,13 @@ ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-NARRATION: Moving out of sync with the lead drummer's specific calls
+NARRATION: Avoid drifting away from the lead drummer's calls.
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: the teacher uses verbal cues and rhythmic vocalizations rath.
-NARRATION: Full tempo, the whole sequence, twice. Formation: Group ensemble; movements are preceded and followed by a 'call to turn'
+NARRATION: Hear the teacher's vocal count.
+NARRATION: Dance the full ensemble sequence twice at speed, framing the movements with the call to turn.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
@@ -215,8 +215,8 @@ MUSIC: theme (10 s)
 ## Chapter 3 · Dancing it fully — the dancing it fully of Agbekor · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Agbekor.
-NARRATION: Level: advanced. Difficulty of the dance overall: advanced.
+NARRATION: Chapter 3. We dance Agbekor in full.
+NARRATION: This advanced lesson brings the complete dance together.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -242,7 +242,7 @@ COUNTS: the teacher uses verbal cues and rhythmic vocalizations rath · repetiti
 NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Call to turn: A specific movement sequence that precedes and follows every drum-called dance variation
+NARRATION: Execute the call to turn that starts and ends each variation.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -257,7 +257,7 @@ ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-NARRATION: Moving out of sync with the lead drummer's specific calls
+NARRATION: Do not fall out of sync with the lead drum.
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 

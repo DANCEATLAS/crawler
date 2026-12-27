@@ -191,10 +191,10 @@
    "found_at": [],
    "studies": {
     "index": "Europe PMC and arXiv (preprints)",
-    "last_read": "2026-12-19",
+    "last_read": "2026-12-27",
     "current": true,
-    "read": 5,
-    "kept": 4
+    "read": 10,
+    "kept": 9
    }
   },
   "what_dancing_does": {
@@ -211,9 +211,164 @@
     "read": 5,
     "kept": 3
    }
+  },
+  "eyes_for_movement": {
+   "asks": "AI models that watch a video and say what a moving body does, step by step: which models can tell which foot moves and in which direction, what tests measure it (fine-grained motion understanding in video), what the newest models score on them, and which of those models are free to use.",
+   "last_answered": null,
+   "current": false,
+   "by": null,
+   "reading": null,
+   "found_at": [],
+   "studies": {
+    "index": null,
+    "last_read": null,
+    "current": false,
+    "read": 0,
+    "kept": 0
+   }
+  },
+  "joints_from_one_camera": {
+   "asks": "Reading a dancer's whole body as numbers from one ordinary video (pose estimation, markerless motion capture): the joints, the hands and fingers, the face and the eyes; which open models do it, how exact they are on fast footwork, on long skirts, on two dancers together and on a group, and under what licence each may be used.",
+   "last_answered": null,
+   "current": false,
+   "by": null,
+   "reading": null,
+   "found_at": [],
+   "studies": {
+    "index": null,
+    "last_read": null,
+    "current": false,
+    "read": 0,
+    "kept": 0
+   }
+  },
+  "doors_of_the_video_platforms": {
+   "asks": "What YouTube, TikTok and Instagram allow a program to do with public videos: their terms on downloading and on automated access, their official ways for a program or an AI model to watch or study a video, and what changed.",
+   "last_answered": null,
+   "current": false,
+   "by": null,
+   "reading": null,
+   "found_at": [],
+   "studies": {
+    "index": null,
+    "last_read": null,
+    "current": false,
+    "read": 0,
+    "kept": 0
+   }
+  },
+  "music_that_follows_the_dancer": {
+   "asks": "Music that follows a dancer's pace: changing the speed of a recording without changing its pitch and how it sounds when slowed a lot; finding the beats, the bars and the one of a recording by machine; and AI makers of music that make a piece at a named tempo and give its beats: which are open, and what their licences allow.",
+   "last_answered": null,
+   "current": false,
+   "by": null,
+   "reading": null,
+   "found_at": [],
+   "studies": {
+    "index": null,
+    "last_read": null,
+    "current": false,
+    "read": 0,
+    "kept": 0
+   }
+  },
+  "movement_and_music_together": {
+   "asks": "AI models and data that tie a dance's movement to its music beat by beat (music to dance, dance to music, recordings with both): which dances they cover, how the tie is measured, and whether a move and its music can be played slower or faster together.",
+   "last_answered": null,
+   "current": false,
+   "by": null,
+   "reading": null,
+   "found_at": [],
+   "studies": {
+    "index": null,
+    "last_read": null,
+    "current": false,
+    "read": 0,
+    "kept": 0
+   }
   }
  },
  "read_outside": [
+  {
+   "on": "2026-12-27",
+   "subject": "machines_that_befriend",
+   "title": "Early Signals of Problematic AI Use: The Longitudinal Roles of Motivation and Emotional Engagement",
+   "published": "2026-11-07",
+   "journal": "arXiv (a preprint: not reviewed)",
+   "address": "https://arxiv.org/abs/2611.10406",
+   "says": "In a survey of 114 adults, high baseline motivations for engaging with conversational AI predicted later problematic AI use, especially when turning to AI for managing feelings and overcoming difficulties.",
+   "touches": "R5",
+   "how": "supports",
+   "why": "Warns of the risk of unhealthy attachment when AI is used for emotional management.",
+   "by": {
+    "read": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   }
+  },
+  {
+   "on": "2026-12-27",
+   "subject": "machines_that_befriend",
+   "title": "Engagement, Feasibility, and Perceived Alliance With a Large Language Model-Enabled Mental Health Voice and Chatbot: Exploratory Longitudinal Observational Study",
+   "published": "2026-11-09",
+   "journal": "JMIR formative research",
+   "address": "https://europepmc.org/article/MED/43002740",
+   "says": "An exploratory longitudinal study of self-referred adults (n = 527) interacting with a multimodal conversational agent tracked engagement, working alliance, and mental health measures over 4 and 8 weeks.",
+   "touches": "L12.4",
+   "how": "supports",
+   "why": "Provides longitudinal data on users engaging with a conversational agent for mental health support.",
+   "by": {
+    "read": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   }
+  },
+  {
+   "on": "2026-12-27",
+   "subject": "machines_that_befriend",
+   "title": "Psychosocial Correlates of AI Chatbot Use for Emotional Support Among Young Adults: Cross-Sectional Study",
+   "published": "2026-11-11",
+   "journal": "JMIR mental health",
+   "address": "https://europepmc.org/article/MED/43013336",
+   "says": "Among young adults in Japan (n = 820), 46.5% reported emotional self-disclosure and 41% reported mental health support via AI chatbots, with greater mental health symptoms associated with increased use.",
+   "touches": "C10",
+   "how": "supports",
+   "why": "Demonstrates that individuals with mental health symptoms frequently turn to AI for emotional disclosure.",
+   "by": {
+    "read": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   }
+  },
+  {
+   "on": "2026-12-27",
+   "subject": "machines_that_befriend",
+   "title": "AI Companions for Young Adult Caregivers: Practical Advice, Emotional Depth, and the Limits of Metric Evaluation",
+   "published": "2026-11-17",
+   "journal": "arXiv (a preprint: not reviewed)",
+   "address": "https://arxiv.org/abs/2611.23147",
+   "says": "Fine-tuning an AI companion for young adult caregivers increased practical advice but reduced perceived emotional support compared to the base model, revealing a discrepancy between metric evaluation and user perception.",
+   "touches": "T4",
+   "how": "against",
+   "why": "Highlights the difficulty of balancing practical help and emotional depth in AI companions.",
+   "by": {
+    "read": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   }
+  },
+  {
+   "on": "2026-12-27",
+   "subject": "machines_that_befriend",
+   "title": "Functional outcomes for naturalistic engagement with a purpose-built conversational AI for mental health",
+   "published": "2026-12-12",
+   "journal": "Internet interventions",
+   "address": "https://europepmc.org/article/MED/43219571",
+   "says": "Real-world users of a mental health conversational AI (n = 2071) showed small within-person improvements across functioning indicators and working alliance over four weeks, with active days associated with outcomes.",
+   "touches": "L12.4",
+   "how": "supports",
+   "why": "Shows conversational AI use correlates with small improvements in psychological functioning.",
+   "by": {
+    "read": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   }
+  },
   {
    "on": "2026-12-26",
    "subject": "natural_behaviour_with_a_person",
@@ -871,15 +1026,20 @@
    }
   }
  ],
- "studies_read": 70,
- "readings_kept": 41,
+ "studies_read": 75,
+ "readings_kept": 46,
  "subjects_no_open_index_answers": [
   "glasses",
   "assistants",
   "children_and_the_law",
   "rights_in_a_dance",
   "funders",
-  "the_market"
+  "the_market",
+  "eyes_for_movement",
+  "joints_from_one_camera",
+  "doors_of_the_video_platforms",
+  "music_that_follows_the_dancer",
+  "movement_and_music_together"
  ],
  "forecasts_it_scored": {},
  "models": {
@@ -901,5 +1061,5 @@
  },
  "answered": 0,
  "current": 0,
- "updated": "2026-12-26"
+ "updated": "2026-12-27"
 }

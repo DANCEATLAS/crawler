@@ -1,0 +1,67 @@
+{
+ "youtube_id": "KZOHfMIHth0",
+ "slug": "bird-dance",
+ "dance": "Bird Dance",
+ "kind": "performance",
+ "analysed_at": "2026-12-27T17:19:41Z",
+ "url": "https://www.youtube.com/watch?v=KZOHfMIHth0",
+ "identity_card": false,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 300,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "observation": {
+  "setting": "outdoor public gathering on grass in daylight with trees, tents, and spectators in the background",
+  "dancers": "large group of mixed men and women of various ages",
+  "formation_and_space": "concentric circular formations moving in a ring",
+  "posture": "upright torso with slight forward lean during certain steps, knees slightly bent",
+  "footwork": "stepping rhythmically on the beat with small hops or shuffles traveling along the circle",
+  "arms_and_hands": "arms held close or extended, some holding rattles or shaking hands in time with the music",
+  "hips_and_torso": "minimal isolated hip movement, torso bobs gently with the knee action",
+  "partnering": "none, dancers move independently in a group formation",
+  "levels_jumps_turns": "mostly upright level with slight lowering of posture, no complex jumps or floor work, circular travel",
+  "costume_and_props": "traditional colourful patterned skirts and shirts, some dancers holding rattles",
+  "cannot_infer": "exact foot placement and weight transfer details due to camera angle and distance",
+  "music_heard": {
+   "instruments": [
+    "rattles",
+    "percussion"
+   ],
+   "vocals": "chorus",
+   "tempo_feel": "moderate",
+   "meter_feel": "duple"
+  },
+  "signature_moments": [
+   {
+    "start_s": 116,
+    "end_s": 130,
+    "what": "dancers lower their posture into a deeper knee bend while stepping around the circle"
+   }
+  ]
+ },
+ "verification": "model_candidate",
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-27T17:21:49Z",
+  "readings": [
+   {
+    "verdict": "another",
+    "shows": "a generic intertribal or social circle dance at a public gathering",
+    "why": "The Cocopa Bird Dance is a specific, gender-restricted, linear dance performed at night, whereas this video shows a mixed-gender circular social dance.",
+    "model": "gemini-3.1-flash-lite"
+   },
+   {
+    "verdict": "this_dance",
+    "shows": "Native American Yuman Bird Dance in a circle formation",
+    "why": "The video features traditional Yuman bird dancing with rattles, vocals, and traditional attire in a Native American gathering.",
+    "model": "gemini-3.5-flash-lite"
+   }
+  ],
+  "verdict": "unsure"
+ }
+}

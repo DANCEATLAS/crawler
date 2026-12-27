@@ -58,8 +58,15 @@
  "attempts": 2,
  "identity": {
   "version": 2,
-  "asked_at": "2026-12-26T17:13:11Z",
-  "readings": [],
-  "verdict": "failed"
+  "asked_at": "2026-12-27T17:21:27Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "A group performing the Australian Nutbush line dance outdoors.",
+    "why": "The video features the characteristic side taps, knee raises, and rhythmic stepping associated with the Australian Nutbush line dance.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
  }
 }

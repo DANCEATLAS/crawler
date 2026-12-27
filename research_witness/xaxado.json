@@ -1,0 +1,137 @@
+{
+ "slug": "xaxado",
+ "version": 4,
+ "fingerprint": "08acb4daaf7033b6",
+ "asked_at": "2026-12-27T17:38:23Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Xaxado",
+   "kind": "encyclopedia",
+   "chars": 1252
+  },
+  {
+   "url": "https://pt.wikipedia.org/wiki/Xaxado",
+   "kind": "encyclopedia",
+   "chars": 978
+  },
+  {
+   "url": "https://doi.org/10.32748/revec.v9i22.19461",
+   "kind": "study",
+   "chars": 1238,
+   "index": "doaj",
+   "title": "INCLUSÃO DAS PESSOAS COM DEFICIÊNCIAS NAS MANIFESTAÇÕES CULTURAIS DE DANÇA NO SEMIÁRIDO BRASILEIRO"
+  },
+  {
+   "url": "https://doi.org/10.5016/1980-6574.2011v17n2p274",
+   "kind": "study",
+   "chars": 1429,
+   "index": "doaj",
+   "title": "O xaxado como dança dionisíaca a partir da filosofia Nietzscheana The xaxado how to dance dionysian from philosophy Nietzschean"
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of another dance",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "Xaxado is a popular Brazilian dance originating in the Sertão of Pernambuco.",
+   "stands_on": "https://en.wikipedia.org/wiki/Xaxado",
+   "said_too": [
+    {
+     "source": "https://pt.wikipedia.org/wiki/Xaxado",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Xaxado é uma dança popular brasileira originada no sertão do estado de Pernambuco, região Nordeste."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "The choreography consists of lateral right foot steps followed by a dragging left foot, accompanied by rifles striking the ground.",
+   "stands_on": "https://en.wikipedia.org/wiki/Xaxado",
+   "said_too": [
+    {
+     "source": "https://pt.wikipedia.org/wiki/Xaxado",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "A coreografia caracteriza-se por movimentos laterais com o pé direito, seguidos pelo arraste do pé esquerdo, criando um ritmo marcado e deslizante, muitas vezes acompanhado pelo som de fuzis sendo batidos no chão"
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "Xaxado was originally performed by cangaceiro bands, especially Lampião's, to celebrate victories, and was later popularized by Luiz Gonzaga.",
+   "stands_on": "https://en.wikipedia.org/wiki/Xaxado",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The name comes from the onomatopoeia xa-xa-xa produced by leather sandals sliding on sand.",
+   "stands_on": "https://en.wikipedia.org/wiki/Xaxado",
+   "said_too": [
+    {
+     "source": "https://pt.wikipedia.org/wiki/Xaxado",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "A palavra xaxado é uma onomatopeia do barulho xa-xa-xa, que os dançarinos fazem ao arrastar as percatas (alpercatas) no chão durante a dança."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "Originally practiced exclusively by men because women were forbidden, xaxado is performed in a circle or Indian file and is a form of forró.",
+   "stands_on": "https://pt.wikipedia.org/wiki/Xaxado",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Xaxado emerged in the second decade of the twentieth century and is recognized as Brazilian Cultural Heritage.",
+   "stands_on": "https://pt.wikipedia.org/wiki/Xaxado",
+   "said_too": [],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 6,
+  "names_nothing": 0,
+  "from_its_own_source": 1,
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 6,
+  "same": 3,
+  "otherwise": 0,
+  "part": 2,
+  "no": 0,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [
+  {
+   "statement": 2,
+   "source": "https://pt.wikipedia.org/wiki/Xaxado",
+   "quote": "O xaxado foi popularizado e muito praticado no passado pelo cangaço da região Nordeste, em celebração às suas vitórias.",
+   "why": "part"
+  },
+  {
+   "statement": 4,
+   "source": "https://en.wikipedia.org/wiki/Xaxado",
+   "quote": "The dance is performed in a circle or in a file.",
+   "why": "part"
+  }
+ ],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 2,
+  "hal": 0,
+  "eric": 0
+ }
+}

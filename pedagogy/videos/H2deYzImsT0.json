@@ -179,14 +179,127 @@
  "attempts": 1,
  "steps_study": {
   "version": 3,
-  "asked_at": "2026-12-26T16:55:31Z",
+  "asked_at": "2026-12-27T17:12:49Z",
   "window": {
    "start_s": 175,
    "end_s": 655,
    "resolution": "low"
   },
   "human_verified": false,
-  "readings": [],
-  "status": "failed"
+  "readings": [
+   {
+    "teaches_steps": true,
+    "counts_aloud": false,
+    "counting": "",
+    "steps": [
+     {
+      "t": "3:24",
+      "name": "Kamo",
+      "counts": "",
+      "feet": "Feet apart in a wide stance, knees bent.",
+      "body": "Hands on hips, standing with back straight."
+     },
+     {
+      "t": "3:28",
+      "name": "Ringa Pakia",
+      "counts": "",
+      "feet": "Feet apart in a wide stance, knees bent.",
+      "body": "Slap hands on your legs."
+     },
+     {
+      "t": "3:39",
+      "name": "Ka mate Ka mate",
+      "counts": "",
+      "feet": "Feet apart in a wide stance, knees bent.",
+      "body": "Tap chest with hands, then raise arms up."
+     },
+     {
+      "t": "4:04",
+      "name": "Tenei te tangata",
+      "counts": "",
+      "feet": "Feet apart in a wide stance, knees bent.",
+      "body": "Punch arms out, alternating right and left."
+     },
+     {
+      "t": "4:54",
+      "name": "Nana i tiki mai",
+      "counts": "",
+      "feet": "Feet apart in a wide stance, knees bent.",
+      "body": "Punch arms out and swing arm upwards for 'Whaka whiti te ra'."
+     },
+     {
+      "t": "5:32",
+      "name": "A upane ka upane",
+      "counts": "",
+      "feet": "Feet apart in a wide stance, knees bent.",
+      "body": "Left arm up, right hand hitting elbow, alternating sides."
+     }
+    ],
+    "pattern": "The steps follow the sequence of the Haka chant, alternating between leg slaps, chest beating, punching gestures, and arm movements in a wide stance.",
+    "cannot_tell": "",
+    "model": "gemini-3.5-flash-lite"
+   },
+   {
+    "teaches_steps": true,
+    "counts_aloud": false,
+    "counting": "",
+    "steps": [
+     {
+      "t": "3:28",
+      "name": "Ringa Pakia",
+      "counts": "",
+      "feet": "Feet are wide apart, knees bent in a deep squat, weight is evenly distributed.",
+      "body": "Hands hit the thighs with palms open."
+     },
+     {
+      "t": "3:39",
+      "name": "Ka mate Ka mate",
+      "counts": "",
+      "feet": "Feet remain in a wide, deep squat.",
+      "body": "Hands are brought to the chest, then extended out to the sides."
+     },
+     {
+      "t": "4:04",
+      "name": "Tenei te tangata",
+      "counts": "",
+      "feet": "Feet remain in a wide, deep squat.",
+      "body": "Right arm punches forward, left arm is bent at the elbow with the hand near the chest."
+     },
+     {
+      "t": "4:07",
+      "name": "Puhuru huru",
+      "counts": "",
+      "feet": "Feet remain in a wide, deep squat.",
+      "body": "Right arm is pulled back, left arm is extended forward with the palm open."
+     },
+     {
+      "t": "4:54",
+      "name": "Nana i tiki mai",
+      "counts": "",
+      "feet": "Feet remain in a wide, deep squat.",
+      "body": "Right arm punches forward, left arm is bent at the elbow with the hand near the chest."
+     },
+     {
+      "t": "4:56",
+      "name": "Whaka whiti te ra",
+      "counts": "",
+      "feet": "Feet remain in a wide, deep squat.",
+      "body": "Left arm is extended up and out, right arm is bent at the elbow with the hand near the chest."
+     },
+     {
+      "t": "5:41",
+      "name": "A upane ka upane",
+      "counts": "",
+      "feet": "Feet remain in a wide, deep squat.",
+      "body": "Arms are bent at the elbows, hands are brought to the opposite shoulder, alternating sides."
+     }
+    ],
+    "pattern": "The dance consists of a series of rhythmic movements performed in a wide, deep squat, with the arms and hands moving in specific patterns to accompany the chant.",
+    "cannot_tell": "The video does not provide specific counts for the steps, and the speed of the movements varies with the rhythm of the chant.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "status": "no_counts",
+  "likeness": 0.0
  }
 }

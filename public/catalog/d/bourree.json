@@ -68,7 +68,7 @@
  },
  "readiness": {
   "standard": "AR-2",
-  "have": 8,
+  "have": 11,
   "of": 15,
   "missing": [
    {
@@ -80,18 +80,6 @@
     "label": "the steps with their counts"
    },
    {
-    "key": "posture",
-    "label": "posture"
-   },
-   {
-    "key": "arms",
-    "label": "arms and hands"
-   },
-   {
-    "key": "signature_moves",
-    "label": "two or more signature moves"
-   },
-   {
     "key": "mistakes",
     "label": "what to avoid: common mistakes or safety"
    },
@@ -99,8 +87,64 @@
     "key": "study_video",
     "label": "a lesson the machine studied, with timestamps"
    }
-  ]
+  ],
+  "via": {
+   "posture": "performance",
+   "arms": "performance",
+   "signature_moves": "performance"
+  }
  },
- "fingerprint": "9d0d79cf59ae32c5",
- "updated": "2026-12-22"
+ "performances": [
+  {
+   "youtube_id": "p1ShQIiQsLI",
+   "url": "https://www.youtube.com/watch?v=p1ShQIiQsLI",
+   "analysed_on": "2026-12-27",
+   "observation": {
+    "setting": "outdoors under a white tent pavilion on a paved dance floor, with seated audience members watching on the periphery",
+    "dancers": "group of mixed adult men and women, approximately 10-12 dancers",
+    "formation_and_space": "initially holding hands in a large circle formation, rotating and occasionally breaking into pairs or smaller clusters while maintaining overall circle awareness",
+    "posture": "upright torso, slight knee bend during stepping and hopping motions, weight shifting dynamically on feet",
+    "footwork": "quick stepping pattern including hops, steps, and small leaps on the beat, moving in a circular direction around the floor",
+    "arms_and_hands": "hands held in a ring with neighbors, arms extended at about waist/chest height; arms swing or raise during turns and figures",
+    "hips_and_torso": "minimal isolated hip movement, torso remains upright and follows the travelling direction of the step",
+    "partnering": "hand-in-hand circle formation with brief partner interactions and twirls",
+    "levels_jumps_turns": "frequent small hops and leaps on the spot and in travel, ending in kneeling or bowing poses",
+    "costume_and_props": "medieval-style historical costumes: women in long gowns with veils and headdresses, men in tunics, doublets, tights, and one in jester-style hat",
+    "cannot_infer": "exact foot placement and precise weight shifts are obscured by wide camera framing and resolution limitations",
+    "music_heard": {
+     "instruments": [
+      "accordion",
+      "percussion"
+     ],
+     "vocals": "none",
+     "tempo_feel": "moderate",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 22,
+      "end_s": 30,
+      "what": "dancers hold hands in a circle and travel sideways with quick hopping steps to the left"
+     },
+     {
+      "start_s": 48,
+      "end_s": 58,
+      "what": "circle rotates with vigorous stepping while individual pairs spin under raised arms"
+     },
+     {
+      "start_s": 205,
+      "end_s": 214,
+      "what": "dancers drop to one knee in a synchronized ending pose while others circle around"
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
+ "fingerprint": "aaa8775a18978616",
+ "updated": "2026-12-27"
 }

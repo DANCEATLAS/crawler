@@ -1,6 +1,6 @@
 # Agbadza — episode pack
 
-*Status: draft · built 2026-12-26 · judge 9.65 · 6/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-26 · judge 9.65 · 6/7 claims verified · narration polished by the model and verified*
 
 **Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; licensed images (3 needed)
 
@@ -11,16 +11,16 @@
 ## Episode 1 · Meet Agbadza · 9 min
 
 ### 1. Cold open (35 s) · `hook`
-NARRATION: The War Dance That Became a Party
-NARRATION: This is Agbadza. 1920s to present.
+NARRATION: This is the story of a war dance turned celebration.
+NARRATION: Welcome to Agbadza, a tradition spanning from the 1920s to today.
 ON SCREEN: Hero video, first 10 seconds (E-SesoZXnfY)
 ON SCREEN: Title card: Agbadza · Ghana · 1920s to present
 MUSIC: theme (30 s)
 
 ### 2. Where and when (70 s) · `where`
-NARRATION: Agbadza evolved from Atrikpui, an ancient war dance used by the Ewe to encourage warriors and celebrate their return.
-NARRATION: The transition to the recreational Agbadza occurred around the 1920s during a period of peace.
-NARRATION: While Atrikpui focused on a warrior ethos and battle, Agbadza shifted these themes toward social celebration and Ewe identity.
+NARRATION: Agbadza evolved from Atrikpui, an ancient Ewe war dance used to encourage warriors and mark their return.
+NARRATION: The transition to the recreational Agbadza began around the 1920s during a time of peace.
+NARRATION: While Atrikpui focused on battle, Agbadza shifted toward social celebration and Ewe identity.
 ON SCREEN: Map: Ghana · Africa
 ON SCREEN: Image 1 with attribution
 MUSIC: underscore
@@ -44,11 +44,11 @@ ON SCREEN: Formation: Open participation; dancers typically face the drum ensemb
 MUSIC: diegetic (the video's own sound), underscore under narration
 
 ### 5. Listen (70 s) · `music`
-NARRATION: The ensemble is led by the Sogo drum, which signals dancers and other drummers.
-NARRATION: The Gankogui (double bell) or Atoke (banana-shaped bell) provides the recurring timeline.
-NARRATION: Listen for the Gankogui (double bell), Atoke (banana bell), Sogo (lead drum), Kidi (response drum).
-NARRATION: The pulse is Compound (often 12/8 feel).
-NARRATION: A dense, high-energy polyrhythmic texture anchored by a metallic bell timeline. The lead Sogo drum provides 'drum language' cues that direct the ensemble, while call-and-response vocals and rhythmic handclaps create a layered, conversational sound.
+NARRATION: The Sogo drum leads the ensemble, signaling both dancers and drummers.
+NARRATION: The Gankogui double bell and Atoke banana-shaped bell provide the recurring timeline.
+NARRATION: Listen for the Gankogui, Atoke, Sogo lead drum, and Kidi response drum.
+NARRATION: The pulse follows a compound 12/8 feel.
+NARRATION: A dense, high-energy polyrhythmic texture anchors the performance. The Sogo drum provides language cues, while call-and-response vocals and handclaps create a layered, conversational sound.
 ON SCREEN: Instrument names on screen as each is mentioned
 ON SCREEN: Listen later: Rhythm Agbadja — Adze
 ON SCREEN: Waveform or rhythm-pattern graphic: Recurring bell timeline with interlocking drum support
@@ -56,26 +56,26 @@ MUSIC: the music brief's underscore at its own tempo; drop narration under the h
 NEEDS: tempo
 
 ### 6. The costume and the setting (60 s) · `costume`
-NARRATION: Dancers typically wear traditional African attire, such as the pagne (wrapper).
-NARRATION: The dance is performed in various settings including festivals like Hogbetsotso, funerals, weddings, and community parties.
-NARRATION: It is a public, inclusive dance where everyone is welcome to participate.
+NARRATION: Dancers wear traditional attire, such as the pagne wrapper.
+NARRATION: Performances happen at festivals like Hogbetsotso, funerals, weddings, and community parties.
+NARRATION: It is an inclusive, public dance open to everyone.
 ON SCREEN: Image gallery: 2 licensed images with attribution
 ON SCREEN: Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'
 MUSIC: underscore
 NEEDS: images
 
 ### 7. The people (60 s) · `people`
-NARRATION: In Benin, the dance and its rhythms were popularized by artists Gnonnas Pedro and Gbessi Zolawadji.
-NARRATION: Within the Ewe community, the master drummer (Sogo player) is the central figure who directs the performance flow.
-NARRATION: While the core structure remains Ewe, it is found in the Volta Region of Ghana, the Maritime Region of Togo, and the Mono and Couffo departments of Benin.
+NARRATION: Artists Gnonnas Pedro and Gbessi Zolawadji popularized the dance and its rhythms in Benin.
+NARRATION: Within the Ewe community, the master Sogo drummer directs the performance flow.
+NARRATION: While the structure is Ewe, the dance exists in the Volta Region of Ghana, the Maritime Region of Togo, and the Mono and Couffo departments of Benin.
 NARRATION: Agbadza is the direct descendant of Atrikpui.
 ON SCREEN: Names on screen as they are spoken
 ON SCREEN: Variant names as a small list
 MUSIC: underscore
 
 ### 8. Family tree (40 s) · `family`
-NARRATION: Agbadza is parent of Atrikpui: The ancient war dance from which Agbadza evolved.
-NARRATION: Agbadza is influence of Highlife: Agbadza rhythms have been integrated into modern West African popular music.
+NARRATION: Agbadza evolved from the ancient war dance Atrikpui.
+NARRATION: Agbadza rhythms have influenced modern West African Highlife music.
 ON SCREEN: Graph: the connections with their relation labels
 MUSIC: underscore
 
@@ -97,39 +97,39 @@ MUSIC: theme (20 s)
 ## Chapter 1 · First steps — the first steps of Agbadza · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: the first steps of Agbadza.
-NARRATION: Level: beginner. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 1 covers the first steps of Agbadza.
+NARRATION: This is a beginner-level lesson; the dance is intermediate overall.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
 ### 2. Body and posture (60 s) · `body`
-NARRATION: Dooplé (knees flexed), arms partially folded on the chest
-NARRATION: Bird-like motions involving the shoulders and omoplates (shoulder blades)
-NARRATION: Strong movements of the shoulders; torso remains engaged in the dooplé stance
+NARRATION: Maintain the dooplé stance with flexed knees and arms folded on the chest.
+NARRATION: Perform bird-like motions with your shoulders and shoulder blades.
+NARRATION: Keep the torso engaged in the dooplé stance while moving the shoulders.
 ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: count the Compound (often 12/8 feel) bar out loud, then in pairs of bars. The meter is Compound (often 12/8 feel).
-NARRATION: Rhythm pattern: Recurring bell timeline with interlocking drum support.
-NARRATION: Clap it first, then step it in place.
+NARRATION: Count the compound 12/8 bar out loud, then in pairs.
+NARRATION: Follow the recurring bell timeline and interlocking drum support.
+NARRATION: Clap the rhythm first, then step in place.
 ON SCREEN: Counts on screen, flashing on the beat
 ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Assume the dooplé posture with knees flexed and torso slightly forward.
-NARRATION: Step 2: Position arms partially folded across the chest, mimicking wings.
-NARRATION: Footwork from the sources: Feet strike the ground alternately in synchronization with the shoulder movements
+NARRATION: Step 1: Assume the dooplé posture with knees flexed and torso forward.
+NARRATION: Step 2: Fold your arms partially across your chest like wings.
+NARRATION: Strike your feet on the ground alternately, in sync with shoulder movements.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: count the Compound (often 12/8 feel) bar out loud, then in pairs of bars · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Step 3: Initiate rhythmic contractions of the shoulders and shoulder blades.
-NARRATION: Step 4: Strike the feet alternately against the ground in time with the Gankogui bell.
+NARRATION: Step 3: Contract your shoulders and shoulder blades rhythmically.
+NARRATION: Step 4: Strike your feet against the ground in time with the Gankogui bell.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: count the Compound (often 12/8 feel) bar out loud, then in pairs of bars · repetitions: 3
@@ -143,13 +143,13 @@ ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-NARRATION: Avoid standing with straight legs; the dooplé (flexed knees) is essential for the rhythm.
+NARRATION: Do not stand with straight legs; the flexed-knee dooplé is essential for the rhythm.
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: count the Compound (often 12/8 feel) bar out loud, then in pairs of bars.
-NARRATION: Full tempo, the whole sequence, twice.
+NARRATION: Count the compound 12/8 bar out loud, then in pairs.
+NARRATION: Perform the full sequence at tempo, twice.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
@@ -165,22 +165,22 @@ MUSIC: theme (10 s)
 ## Chapter 2 · Building the dance — the building the dance of Agbadza · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Agbadza.
-NARRATION: Level: intermediate. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 2 focuses on building the Agbadza dance.
+NARRATION: This is an intermediate-level lesson.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
 ### 2. Body and posture (60 s) · `body`
-NARRATION: Dooplé (knees flexed), arms partially folded on the chest
-NARRATION: Bird-like motions involving the shoulders and omoplates (shoulder blades)
-NARRATION: Strong movements of the shoulders; torso remains engaged in the dooplé stance
+NARRATION: Maintain the dooplé stance with flexed knees and arms folded on the chest.
+NARRATION: Perform bird-like motions with your shoulders and shoulder blades.
+NARRATION: Keep the torso engaged in the dooplé stance while moving the shoulders.
 ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: count the Compound (often 12/8 feel) bar out loud, then in pairs of bars. The meter is Compound (often 12/8 feel).
-NARRATION: Rhythm pattern: Recurring bell timeline with interlocking drum support.
-NARRATION: Clap it first, then step it in place.
+NARRATION: Count the compound 12/8 bar out loud, then in pairs.
+NARRATION: Follow the recurring bell timeline and interlocking drum support.
+NARRATION: Clap the rhythm first, then step in place.
 ON SCREEN: Counts on screen, flashing on the beat
 ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
@@ -194,7 +194,7 @@ MUSIC: lesson_slow
 COUNTS: count the Compound (often 12/8 feel) bar out loud, then in pairs of bars · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Chicken Motion: Bird-like flapping motions created by the rhythmic contraction of the shoulder blades.
+NARRATION: Chicken Motion: Create bird-like flapping motions by rhythmically contracting your shoulder blades.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -209,13 +209,13 @@ ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-NARRATION: Avoid standing with straight legs; the dooplé (flexed knees) is essential for the rhythm.
+NARRATION: Do not stand with straight legs; the flexed-knee dooplé is essential for the rhythm.
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: count the Compound (often 12/8 feel) bar out loud, then in pairs of bars.
-NARRATION: Full tempo, the whole sequence, twice. Formation: Open participation; dancers typically face the drum ensemble or move in a communal space
+NARRATION: Count the compound 12/8 bar out loud, then in pairs.
+NARRATION: Perform the full sequence at tempo, twice. Dancers typically face the drum ensemble or move in a communal space.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
@@ -231,29 +231,29 @@ MUSIC: theme (10 s)
 ## Chapter 3 · Dancing it fully — the dancing it fully of Agbadza · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Agbadza.
-NARRATION: Level: advanced. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 3 covers dancing Agbadza fully.
+NARRATION: This is an advanced-level lesson.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
 ### 2. Body and posture (60 s) · `body`
-NARRATION: Dooplé (knees flexed), arms partially folded on the chest
-NARRATION: Bird-like motions involving the shoulders and omoplates (shoulder blades)
-NARRATION: Strong movements of the shoulders; torso remains engaged in the dooplé stance
+NARRATION: Maintain the dooplé stance with flexed knees and arms folded on the chest.
+NARRATION: Perform bird-like motions with your shoulders and shoulder blades.
+NARRATION: Keep the torso engaged in the dooplé stance while moving the shoulders.
 ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: count the Compound (often 12/8 feel) bar out loud, then in pairs of bars. The meter is Compound (often 12/8 feel).
-NARRATION: Rhythm pattern: Recurring bell timeline with interlocking drum support.
-NARRATION: Clap it first, then step it in place.
+NARRATION: Count the compound 12/8 bar out loud, then in pairs.
+NARRATION: Follow the recurring bell timeline and interlocking drum support.
+NARRATION: Clap the rhythm first, then step in place.
 ON SCREEN: Counts on screen, flashing on the beat
 ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Strike the feet alternately against the ground in time with the Gankogui bell.
+NARRATION: Step 1: Strike your feet alternately against the ground in time with the Gankogui bell.
 NARRATION: Step 2: Increase intensity and speed as the Sogo drum signals the transition to Vutsortsor.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
@@ -261,7 +261,7 @@ MUSIC: lesson_slow
 COUNTS: count the Compound (often 12/8 feel) bar out loud, then in pairs of bars · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Chicken Motion: Bird-like flapping motions created by the rhythmic contraction of the shoulder blades.
+NARRATION: Chicken Motion: Create bird-like flapping motions by rhythmically contracting your shoulder blades.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -276,13 +276,13 @@ ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-NARRATION: Avoid standing with straight legs; the dooplé (flexed knees) is essential for the rhythm.
+NARRATION: Do not stand with straight legs; the flexed-knee dooplé is essential for the rhythm.
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: count the Compound (often 12/8 feel) bar out loud, then in pairs of bars.
-NARRATION: Full tempo, the whole sequence, twice. Formation: Open participation; dancers typically face the drum ensemble or move in a communal space
+NARRATION: Count the compound 12/8 bar out loud, then in pairs.
+NARRATION: Perform the full sequence at tempo, twice. Dancers typically face the drum ensemble or move in a communal space.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full

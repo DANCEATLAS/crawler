@@ -2,7 +2,7 @@
  "slug": "peruvian-waltz",
  "version": 4,
  "fingerprint": "26a628ee99d632f1",
- "asked_at": "2026-12-26T17:43:46Z",
+ "asked_at": "2026-12-27T17:38:00Z",
  "human_verified": false,
  "read_against": [
   {
@@ -29,18 +29,79 @@
  "not_fetched": [],
  "control": {
   "how": "a statement of another dance",
-  "came_out": "not asked about"
+  "came_out": "not stated by any source"
  },
- "readers": [],
- "statements": [],
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "The Peruvian waltz is an adaptation of the European waltz brought to the Americas during colonial times.",
+   "stands_on": "https://en.wikipedia.org/wiki/Peruvian_waltz",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The music is characterized by triple meter and strophic lyrics.",
+   "stands_on": "https://en.wikipedia.org/wiki/Peruvian_waltz",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The cajón was added to the instrumentation in the mid-20th century.",
+   "stands_on": "https://en.wikipedia.org/wiki/Peruvian_waltz",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The genre originated in the 19th century in Lima.",
+   "stands_on": "https://fr.wikipedia.org/wiki/Valse_péruvienne",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The Malambo district is the birthplace of the Peruvian waltz.",
+   "stands_on": "https://fr.wikipedia.org/wiki/Valse_péruvienne",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The Peruvian waltz remains a widely popular symbol of Peruvian culture today.",
+   "stands_on": "https://en.wikipedia.org/wiki/Peruvian_waltz",
+   "said_too": [],
+   "said_otherwise": []
+  }
+ ],
  "tally": {
-  "offered": 0,
+  "offered": 3,
   "names_nothing": 0,
-  "from_its_own_source": 0,
-  "not_in_the_source": 0
+  "from_its_own_source": 1,
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 3,
+  "same": 0,
+  "otherwise": 0,
+  "part": 2,
+  "no": 0,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
  },
- "refused": [],
- "verdict": "failed",
+ "refused": [
+  {
+   "statement": 3,
+   "source": "https://es.wikipedia.org/wiki/Vals_peruano",
+   "quote": "El vals peruano o vals criollo es un género musical originado en el Perú dentro del género de la música criolla y afroperuana, que se desarrolló en Lima y en gran parte de la costa peruana entre los siglos XIX y XX.",
+   "why": "part"
+  },
+  {
+   "statement": 3,
+   "source": "https://pt.wikipedia.org/wiki/Valsa_peruana",
+   "quote": "A valsa peruana ou valsa crioula é um gênero musical originado no Peru dentro do gênero da música crioula e afroperuana que desenvolveu-se em Lima e grão parte da costa peruana nos séculos XIX e XX.",
+   "why": "part"
+  }
+ ],
+ "verdict": "read",
  "scholarship_asked": true,
  "scholarship": {
   "openalex": "not asked: it answers only with a key, and none is set",

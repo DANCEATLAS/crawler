@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "horon",
  "name": "Horon",
- "state": "building",
+ "state": "active_ready",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "TR"
@@ -293,20 +293,12 @@
  },
  "readiness": {
   "standard": "AR-2",
-  "have": 13,
+  "have": 15,
   "of": 15,
-  "missing": [
-   {
-    "key": "footwork_counts",
-    "label": "the steps with their counts"
-   },
-   {
-    "key": "lesson_plan",
-    "label": "ordered basic steps or a lesson ladder"
-   }
-  ],
   "via": {
+   "footwork_counts": "lesson",
    "rhythm": "lesson",
+   "lesson_plan": "lesson",
    "mistakes": "lesson",
    "study_video": "lesson"
   }
@@ -474,6 +466,124 @@
     "to_s": 480,
     "checked_by_a_person": false
    }
+  },
+  {
+   "youtube_id": "37SBbKuXKyA",
+   "url": "https://www.youtube.com/watch?v=37SBbKuXKyA",
+   "title": "HORON NASIL OYNANIR - İzle Öğren",
+   "channel": "Folklor Kültür ve Sanat",
+   "analysed_on": "2026-12-27",
+   "level": "beginner",
+   "language": "Turkish",
+   "counting_scheme": "1-2-3-4-5-6-7-8-9-10",
+   "parts": [
+    {
+     "t": "0:00",
+     "seconds": 0,
+     "segment": "intro",
+     "note": "The teacher introduces himself and the purpose of the video."
+    },
+    {
+     "t": "0:05",
+     "seconds": 5,
+     "segment": "breakdown",
+     "note": "The teacher breaks down the basic footwork step-by-step."
+    },
+    {
+     "t": "1:47",
+     "seconds": 107,
+     "segment": "breakdown",
+     "note": "The teacher demonstrates how to incorporate arm movements."
+    },
+    {
+     "t": "3:07",
+     "seconds": 187,
+     "segment": "slow_practice",
+     "note": "The teacher practices the steps at a slower tempo with counts."
+    },
+    {
+     "t": "4:34",
+     "seconds": 274,
+     "segment": "full_demo",
+     "note": "The teacher demonstrates the full sequence of the dance."
+    }
+   ],
+   "steps": [
+    {
+     "name": "Step 4",
+     "counts": "1-2-3-4-5-6",
+     "description": "Right foot steps, left foot lifts, left foot steps forward, right foot steps next to left, right foot steps back, left foot steps back; Arms at sides",
+     "t": "1:10",
+     "seconds": 70
+    },
+    {
+     "name": "Basic footwork",
+     "counts": "1-2-3-4-5-6-7-8-9-10",
+     "description": "A sequence of stepping forward and backward with rhythmic foot movements."
+    }
+   ],
+   "cues": [
+    "Sağ bastım, sol çektim",
+    "1-2-3-4-5-6-7-8-9-10"
+   ],
+   "images": [
+    "Çorak söküyor gibi"
+   ],
+   "teacher_style": "The teacher provides clear, step-by-step instructions, breaking down the movements into manageable counts. He maintains a friendly and encouraging tone, emphasizing that the dance is flexible and can be adapted to individual comfort.",
+   "distinctive_method": "The teacher emphasizes the flexibility of the dance, encouraging students to adapt the movements to their own comfort and style.",
+   "what_works": [
+    "The teacher breaks down the steps into small, manageable parts.",
+    "The teacher uses clear, repetitive counting."
+   ],
+   "what_hinders": [
+    "The video lacks a variety of camera angles, making it difficult to see the footwork clearly."
+   ],
+   "evidence": [
+    {
+     "start_s": 0,
+     "end_s": 10,
+     "topic": "teaching",
+     "observation": "The teacher stands in front of the camera and explains the basic footwork.",
+     "viewpoint": "front",
+     "cannot_infer": "unknown",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 147,
+     "end_s": 157,
+     "topic": "teaching",
+     "observation": "The teacher explains how to position the arms while dancing.",
+     "viewpoint": "front",
+     "cannot_infer": "unknown",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 434,
+     "end_s": 444,
+     "topic": "movement",
+     "observation": "The teacher demonstrates the full sequence of the dance.",
+     "viewpoint": "front",
+     "cannot_infer": "unknown",
+     "verification": "model_candidate"
+    }
+   ],
+   "steps_read": {
+    "readings": 2,
+    "by": [
+     "gemini-3.5-flash-lite",
+     "gemini-3.1-flash-lite"
+    ],
+    "counts_alike": 0.33,
+    "from_s": 0,
+    "to_s": 480,
+    "asked_on": "2026-12-27",
+    "checked_by_a_person": false
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
   }
  ],
  "performances": [
@@ -541,6 +651,6 @@
   "polished": false,
   "file": "episodes/horon.json"
  },
- "fingerprint": "a074b3a03cef04fb",
+ "fingerprint": "21f15eeb2c649691",
  "updated": "2026-12-27"
 }

@@ -60,7 +60,7 @@
  },
  "readiness": {
   "standard": "AR-2",
-  "have": 1,
+  "have": 6,
   "of": 15,
   "missing": [
    {
@@ -80,28 +80,8 @@
     "label": "the steps with their counts"
    },
    {
-    "key": "posture",
-    "label": "posture"
-   },
-   {
-    "key": "arms",
-    "label": "arms and hands"
-   },
-   {
-    "key": "formation",
-    "label": "formation and use of space"
-   },
-   {
     "key": "signature_moves",
     "label": "two or more signature moves"
-   },
-   {
-    "key": "rhythm",
-    "label": "tempo, meter or the teacher's count"
-   },
-   {
-    "key": "sound",
-    "label": "the instruments and what the music sounds like"
    },
    {
     "key": "lesson_plan",
@@ -119,8 +99,57 @@
     "key": "picture",
     "label": "a licensed picture or licensed footage"
    }
-  ]
+  ],
+  "via": {
+   "posture": "performance",
+   "arms": "performance",
+   "formation": "performance",
+   "rhythm": "performance",
+   "sound": "performance"
+  }
  },
- "fingerprint": "e2ceec7f6959a5f2",
- "updated": "2026-12-22"
+ "performances": [
+  {
+   "youtube_id": "bGrZ-umD-jg",
+   "url": "https://www.youtube.com/watch?v=bGrZ-umD-jg",
+   "analysed_on": "2026-12-27",
+   "observation": {
+    "setting": "stage of a theater with wooden floor and curtains, in front of a seated audience",
+    "dancers": "group of mixed men and women in traditional costumes",
+    "formation_and_space": "open circle line holding shoulders, traveling in a circle across the stage",
+    "posture": "upright torso, slight knee bend, weight distributed on feet",
+    "footwork": "stepping sideways with small steps, hops and lifts on alternate beats; exact foot placement occluded by long skirts and camera distance",
+    "arms_and_hands": "arms extended horizontally holding adjacent dancers' shoulders",
+    "hips_and_torso": "minimal torso movement, natural sway with steps",
+    "partnering": "none, group shoulder hold",
+    "levels_jumps_turns": "low level, small hops and knee lifts, moving in a circle",
+    "costume_and_props": "traditional folk costumes: men in dark breeches, white shirts, vests, and boots; women in long skirts, aprons, headscarves, and traditional shoes",
+    "cannot_infer": "exact foot placement and precise weight shifts are obscured by long skirts and resolution limits",
+    "music_heard": {
+     "instruments": [
+      "lute",
+      "lyra",
+      "drum"
+     ],
+     "vocals": "chorus",
+     "tempo_feel": "moderate",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 3,
+      "end_s": 12,
+      "what": "dancers standing in a line holding shoulders, stepping gently to the music"
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
+ "fingerprint": "749ee1789225054c",
+ "updated": "2026-12-27"
 }

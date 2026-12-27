@@ -1,0 +1,72 @@
+{
+ "youtube_id": "zDB7pdl3o5M",
+ "slug": "lanytanc",
+ "dance": "Lánytánc",
+ "kind": "performance",
+ "analysed_at": "2026-12-27T17:21:00Z",
+ "url": "https://www.youtube.com/watch?v=zDB7pdl3o5M",
+ "identity_card": false,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 300,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "observation": {
+  "setting": "A stage with a dark background, likely a theater or performance hall.",
+  "dancers": "8 women, performing as a group.",
+  "formation_and_space": "The dancers move in lines, circles, and pairs, traveling across the stage.",
+  "posture": "Upright torso, knees slightly bent, weight is shifted rhythmically.",
+  "footwork": "The dancers perform rhythmic stepping patterns, including heel-toe steps, stamps, and small hops, which are synchronized with the music's beat.",
+  "arms_and_hands": "Arms are often held at the waist, raised above the head, or linked with other dancers. Hands are generally held in a relaxed, expressive manner.",
+  "hips_and_torso": "The torso remains relatively upright, with some swaying and turning movements.",
+  "partnering": "The dancers hold hands in circles and pairs, coordinating their movements.",
+  "levels_jumps_turns": "The dance includes small hops, turns, and occasional bending at the waist.",
+  "costume_and_props": "The dancers wear traditional Hungarian folk costumes, including colorful skirts, white blouses, and aprons. They also balance bottles on their heads as props.",
+  "cannot_infer": "The low resolution of the video makes it difficult to see the precise footwork and weight transfer.",
+  "music_heard": {
+   "instruments": [
+    "accordion",
+    "violin",
+    "double bass"
+   ],
+   "vocals": "chorus",
+   "tempo_feel": "moderate",
+   "meter_feel": "duple"
+  },
+  "signature_moments": [
+   {
+    "start_s": 22,
+    "end_s": 30,
+    "what": "The dancers move in a line, performing a rhythmic stepping pattern while balancing bottles on their heads."
+   },
+   {
+    "start_s": 126,
+    "end_s": 135,
+    "what": "The dancers form a circle, holding hands and moving in a synchronized, rhythmic step."
+   },
+   {
+    "start_s": 244,
+    "end_s": 252,
+    "what": "The dancers form pairs, raising their joined hands to create an arch while others pass through."
+   }
+  ]
+ },
+ "verification": "model_candidate",
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-27T17:22:59Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "Hungarian women's folk dance with bottle balancing",
+    "why": "The video shows a Hungarian women's folk dance featuring circle formations and traditional costumes, consistent with the regional style of lánytánc.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
+}

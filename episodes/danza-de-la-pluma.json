@@ -1,0 +1,368 @@
+{
+ "slug": "danza-de-la-pluma",
+ "name": "Danza de la Pluma",
+ "pack_version": "e2",
+ "built_at": "2026-12-27T17:35:45Z",
+ "researched_at": "2026-12-27T16:25:54Z",
+ "qc_score": 7.65,
+ "status": "withheld-chapters",
+ "release_status": "not_validated",
+ "sacred": true,
+ "chapters_note": "withheld: sacred or restricted dance — Episode 1 only",
+ "formula": {
+  "episode_1": [
+   "hook",
+   "where",
+   "occasion",
+   "watch",
+   "music",
+   "costume",
+   "people",
+   "family",
+   "first_step",
+   "close"
+  ],
+  "chapter": [
+   "welcome",
+   "body",
+   "count",
+   "step_a",
+   "step_b",
+   "combine",
+   "mistakes",
+   "music_run",
+   "close"
+  ]
+ },
+ "voice": {
+  "narrator": {
+   "role": "narrator",
+   "name": "The Atlas narrator",
+   "voice": "warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly",
+   "rule": "The narrator only says what the profile says. Every sentence can be traced to a section, a claim or the music/movement DNA.",
+   "identity": "one narrator for the whole atlas: the same face and animation everywhere; a native-speaker voice of the same character per language (studio-grade); the viewer chooses the language",
+   "wardrobe": "in each episode the narrator wears the traditional apparel associated with the dance, reconstructed with meticulous care from the profile's costume notes and the licensed images — genuine and respectful, never a caricature; sacred, ceremonial or restricted attire is never worn (the narrator stays in neutral dress with a respectful nod in colour and fabric); the pack's visual_brief.wardrobe says which",
+   "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
+  },
+  "instructor": null,
+  "pronunciation": [
+   "Danza de la Pluma",
+   "Danza de las Plumas",
+   "Danza de la Conquista",
+   "baile de la pluma"
+  ]
+ },
+ "episode_1": {
+  "title": "Meet Danza de la Pluma",
+  "scenes": [
+   {
+    "code": "hook",
+    "title": "Cold open",
+    "duration_s": 35,
+    "narration": [
+     "The Living Circle of the Conquest Dance",
+     "This is Danza de la Pluma. Pre-Columbian to present."
+    ],
+    "on_screen": [
+     "Hero video, first 10 seconds (-2_SMWlKvvs)",
+     "Title card: Danza de la Pluma · Mexico · Pre-Columbian to present"
+    ],
+    "music": "theme (30 s)"
+   },
+   {
+    "code": "where",
+    "title": "Where and when",
+    "duration_s": 70,
+    "narration": [
+     "The conquest dance tradition, including traditions referenced under Danza de Conquista and La Danza Conchera, represents a complex social and spiritual organization rooted in the pre-Columbian heritage of central Mexico.",
+     "These dance practices draw historical lineage from the Otomi and Chichimeca nations of Querétaro, as well as Nahuatl-speaking Tlaxcaltecan and Mexi'ca communities."
+    ],
+    "on_screen": [
+     "Map: Mexico · Central America",
+     "Image 1 with attribution"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "occasion",
+    "title": "When it is danced",
+    "duration_s": 60,
+    "narration": [
+     "These dances function as living spiritual and community practices that serve to build identity and preserve indigenous heritage.",
+     "For Chicano and Latino communities, participating in the dance circle creates a community space that honors indigenous ancestry, social justice, and cultural continuity.",
+     "Today it is a living tradition."
+    ],
+    "on_screen": [
+     "Footage: File:Danza de la conquista en Actopan Veracruz.webm (https://upload.wikimedia.org/wikipedia/commons/9/9a/Danza_de_la_conquista_en_Actopan_Veracruz.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original)"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "watch",
+    "title": "Watch it",
+    "duration_s": 75,
+    "narration": [],
+    "on_screen": [
+     "Hero video full screen, 30–45 s (-2_SMWlKvvs)",
+     "Signature moves — MISSING",
+     "Formation: Circular formation composed of families and community participants"
+    ],
+    "music": "diegetic (the video's own sound), underscore under narration",
+    "needs": [
+     "how_it_is_danced",
+     "signature_moves"
+    ]
+   },
+   {
+    "code": "music",
+    "title": "Listen",
+    "duration_s": 70,
+    "narration": [],
+    "on_screen": [
+     "Instrument names on screen as each is mentioned",
+     "Verified recording — MISSING",
+     "Waveform or rhythm-pattern graphic: "
+    ],
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "music_and_instruments",
+     "tempo",
+     "meter"
+    ]
+   },
+   {
+    "code": "costume",
+    "title": "The costume and the setting",
+    "duration_s": 60,
+    "narration": [],
+    "on_screen": [
+     "Image gallery: 4 licensed images with attribution",
+     "Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'"
+    ],
+    "music": "underscore",
+    "needs": [
+     "costume_and_setting"
+    ]
+   },
+   {
+    "code": "people",
+    "title": "The people",
+    "duration_s": 60,
+    "narration": [
+     "Key figures in maintaining this traditional dance lineage include Capitán Mario E. Aguilar Cuauhtlehcoc Quetzalcoatl and his teacher General Florencio Yescas.",
+     "Other recognized elders within the tradition include Generala Juanita Hernandez, Capitana Rosita Maya Hernandez, Manuel and Mario Andres Pineda, Los Hermanos Placencia of Guadalajara, Miguel Avalos, Felipe Aranda, Eladio Aguillon, and Moises Gonzales Barrios.",
+     "Variants of conquest dances exist across central Mexico and throughout the Southwestern United States, including dance circles established in San Diego, California, and performance groups that participate in gatherings such as the Gallup Inter-Tribal Indian Ceremonial.",
+     "The tradition traces its cultural and spiritual lineage back to pre-Columbian indigenous nations of central Mexico, maintaining continuity through recognized captains and elders who transmit oral and choreographic knowledge to subsequent generations."
+    ],
+    "on_screen": [
+     "Names on screen as they are spoken",
+     "Variant names as a small list"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "family",
+    "title": "Family tree",
+    "duration_s": 40,
+    "narration": [
+     "Danza de la Pluma is parent of La Danza Conchera: Shares historical lineage and organizational structure of traditional conquest dance circles."
+    ],
+    "on_screen": [
+     "Graph: the connections with their relation labels"
+    ],
+    "music": "underscore",
+    "needs": [
+     "connections"
+    ]
+   },
+   {
+    "code": "first_step",
+    "title": "A respectful note",
+    "duration_s": 30,
+    "narration": [
+     "Rooted in complex social and spiritual traditions derived from pre-Columbian indigenous heritage; sacred traditions and specific spiritual protocols should be respected by non-practitioners."
+    ],
+    "on_screen": [
+     "Calm wide shot, no demonstration"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "close",
+    "title": "Until next time",
+    "duration_s": 25,
+    "narration": [
+     "Explore how centuries-old conquest dance traditions preserve indigenous identity, memory, and spiritual devotion across borders.",
+     "Sources: 2 references are listed with the profile."
+    ],
+    "on_screen": [
+     "Credits: sources, image and footage licences, music provenance"
+    ],
+    "music": "theme (20 s)"
+   }
+  ],
+  "runtime_s": 525
+ },
+ "chapters": [],
+ "music_brief": {
+  "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
+  "rights_status": "not_assessed",
+  "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
+  "tempo_bpm": null,
+  "meter": null,
+  "rhythm_pattern": null,
+  "instruments": [],
+  "vocal_style": null,
+  "musical_form": null,
+  "mood": [
+   "spiritual",
+   "reverent",
+   "ceremonial"
+  ],
+  "sound_description": null,
+  "listen_before_composing": [],
+  "prompt": "Original instrumental composition in the musical world of Danza de la Pluma (Mexico). Mood: spiritual, reverent, ceremonial. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "tracks": [
+   {
+    "id": "theme",
+    "use": "cold open and closing",
+    "length_s": 30
+   },
+   {
+    "id": "underscore",
+    "use": "narration bed, low dynamics",
+    "length_s": 180
+   },
+   {
+    "id": "lesson_slow",
+    "use": "chapters: step practice",
+    "length_s": 240,
+    "tempo_bpm": null
+   },
+   {
+    "id": "lesson_full",
+    "use": "chapters: dance it to the music",
+    "length_s": 240,
+    "tempo_bpm": null
+   }
+  ],
+  "rules": [
+   "Original composition only — no sampling, no melody of any existing recording, no lyrics from any song.",
+   "Traditional public-domain tunes may be used only when the profile names them and a public-domain source is on file; otherwise compose new material in the idiom.",
+   "Keep the proportions true: the meter, the tempo range and the instrument roles the sources describe.",
+   "Label every generated track with the tool, the date and this brief, so provenance is always clear."
+  ]
+ },
+ "visual_brief": {
+  "hero_video": {
+   "youtube_id": "-2_SMWlKvvs",
+   "checked_by_vision_model": true,
+   "title": null
+  },
+  "wardrobe": {
+   "policy": "neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred",
+   "dress_the_narrator": false,
+   "restricted_attire": true,
+   "from_sources": null,
+   "reference_images": [
+    "https://commons.wikimedia.org/wiki/File%3AGuelaPluma.jpg",
+    "https://commons.wikimedia.org/wiki/File%3ADanzante_de_la_danza_de_la_pluma_de_Teotitl%C3%A1n_del_Valle%2C_Oaxaca.jpg",
+    "https://commons.wikimedia.org/wiki/File%3ABaile_t%C3%ADpico_Oaxaque%C3%B1o.jpg"
+   ],
+   "care": [
+    "every element traceable to the costume notes or a licensed image; nothing added for effect",
+    "no caricature, no exaggeration, no mixing of regions or eras",
+    "a culture bearer reviews the wardrobe before production; the review is recorded in the pack",
+    "credits name the tradition and the sources of the reconstruction"
+   ]
+  },
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/ff/GuelaPluma.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/GuelaPluma.jpg/1280px-GuelaPluma.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "A01321718 / Wikimedia Commons / CC BY-SA 3.0",
+    "license": "CC BY-SA 3.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AGuelaPluma.jpg",
+    "description": "Danza de la pluma"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/09/Danzante_de_la_danza_de_la_pluma_de_Teotitl%C3%A1n_del_Valle%2C_Oaxaca.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Danzante_de_la_danza_de_la_pluma_de_Teotitl%C3%A1n_del_Valle%2C_Oaxaca.jpg/1280px-Danzante_de_la_danza_de_la_pluma_de_Teotitl%C3%A1n_del_Valle%2C_Oaxaca.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Rico7292 / Wikimedia Commons / CC BY-SA 4.0",
+    "license": "CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ADanzante_de_la_danza_de_la_pluma_de_Teotitl%C3%A1n_del_Valle%2C_Oaxaca.jpg",
+    "description": "La danza de la pluma es una danza tradicional del estado de Oaxaca, esta danza se práctica en diferentes partes del estado. En la comunidad de Teotitlán del Valle se baila en las festividades patronales, la foto se tomo en la festividad de la Virgen de Guadalupe en 2017."
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/fd/Baile_t%C3%ADpico_Oaxaque%C3%B1o.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Baile_t%C3%ADpico_Oaxaque%C3%B1o.jpg/1280px-Baile_t%C3%ADpico_Oaxaque%C3%B1o.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Iordi Requena / Wikimedia Commons / CC BY-SA 4.0",
+    "license": "CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ABaile_t%C3%ADpico_Oaxaque%C3%B1o.jpg",
+    "description": "Durante las celebraciones de la Virgen de la Soledad, se realiza un baile típico de Oaxaca en el que se representa la conquista y la mezcla de las artes en esa región."
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/93/Danza_de_la_pluma.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Danza_de_la_pluma.jpg/1280px-Danza_de_la_pluma.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Garykarolli / Wikimedia Commons / CC BY-SA 4.0",
+    "license": "CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ADanza_de_la_pluma.jpg",
+    "description": "La danza de la pluma es una danza muy representativa de los valles centrales de Oaxaca. Es una Danza que representa la conquista española y que ahora se sigue bailando en la diferentes celebraciones."
+   }
+  ],
+  "footage": [
+   {
+    "title": "File:Danza de la conquista en Actopan Veracruz.webm",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Danza_de_la_conquista_en_Actopan_Veracruz.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "year": null,
+    "license": "CC BY-SA 4.0",
+    "attribution": "Koffermejia / Wikimedia Commons / CC BY-SA 4.0"
+   },
+   {
+    "title": "File:Viendo la danza de la conquista en Actopan.webm",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Viendo_la_danza_de_la_conquista_en_Actopan.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "year": null,
+    "license": "CC BY-SA 4.0",
+    "attribution": "Koffermejia / Wikimedia Commons / CC BY-SA 4.0"
+   }
+  ],
+  "motifs": [
+   "Community members dancing in a circular formation",
+   "Sacred hill of Tepeyacac",
+   "Intergenerational transmission between elders and youth"
+  ],
+  "costume_notes": null,
+  "setting_notes": "These dances function as living spiritual and community practices that serve to build identity and preserve indigenous heritage. For Chicano and Latino communities, participating in the dance circle creates a community space that honors indigenous ancestry, social justice, and cultural continuity.",
+  "map": {
+   "country": "Mexico",
+   "region": "Central America",
+   "coords": null
+  },
+  "generation_rules": [
+   "Generated imagery reconstructs costume and setting ONLY from the costume notes above and the licensed images; it is labelled 'reconstruction' on screen.",
+   "No likeness of a real, named person. No sacred objects or ceremonies beyond what the sources describe.",
+   "Licensed images and footage are shown with their attribution and licence text."
+  ]
+ },
+ "teaching_formula": null,
+ "gaps": [
+  "tempo (bpm)",
+  "meter",
+  "instruments",
+  "a verified recording to listen to",
+  "the how-it-is-danced section",
+  "signature moves",
+  "the music & instruments section",
+  "the costume & setting section",
+  "two or more connections"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Danza_Mexi%27cayotl",
+  "https://www.wikidata.org/wiki/Q5221450"
+ ],
+ "claims_verified": 6,
+ "claims": 6,
+ "polished": false,
+ "input_fingerprint": "fc7da3df1a36db9331d9b4f629dbbabaf843f2b7254e6b4c07483996977d6cab",
+ "hero_checked": "pass"
+}

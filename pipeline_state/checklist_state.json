@@ -169,12 +169,12 @@
    "day": "2026-12-26"
   },
   {
-   "lines": 1389,
+   "lines": 1391,
    "by_hand": 631,
-   "by_the_machine": 17,
+   "by_the_machine": 19,
    "questions": 858,
-   "questions_by_the_machine": 102,
-   "ties": 1218,
+   "questions_by_the_machine": 110,
+   "ties": 1222,
    "hold": 12,
    "do_not_fit": 38,
    "the_owner_said": 190,
@@ -1233,7 +1233,7 @@
   "X.chair.glasses_engineer": "partial",
   "X.chair.motion_engineer": "partial",
   "X.chair.voice_agent_engineer": "partial",
-  "X.chair.childrens_safety_regulator": "nothing",
+  "X.chair.childrens_safety_regulator": "partial",
   "X.chair.rights_lawyer": "nothing",
   "X.chair.privacy_officer": "nothing",
   "X.chair.grant_officer": "nothing",
@@ -1480,7 +1480,7 @@
   "N.open.52": "gap",
   "N.stage.pairs": "partial",
   "N.stage.inner": "nightly",
-  "N.stage.feet": "unknown",
+  "N.stage.feet": "nightly",
   "N.open.53": "gap",
   "X1.9.2": "partial",
   "N.hole.J39": "gap",
@@ -1570,37 +1570,11 @@
   "A16.m1": "unknown",
   "X8.m1": "unknown",
   "M11.m1": "unknown",
-  "M.go.5.m1": "unknown"
+  "M.go.5.m1": "unknown",
+  "B5.m1": "unknown",
+  "C7.m1": "unknown"
  },
  "moved": [
-  {
-   "day": "2026-12-13",
-   "id": "R10.m1",
-   "how": "changed",
-   "from": "unknown",
-   "to": "nothing"
-  },
-  {
-   "day": "2026-12-13",
-   "id": "N1.2",
-   "how": "better",
-   "from": "paper",
-   "to": "partial"
-  },
-  {
-   "day": "2026-12-13",
-   "id": "F8.1",
-   "how": "better",
-   "from": "paper",
-   "to": "partial"
-  },
-  {
-   "day": "2026-12-13",
-   "id": "F8.1.1",
-   "how": "better",
-   "from": "paper",
-   "to": "partial"
-  },
   {
    "day": "2026-12-13",
    "id": "R14",
@@ -5762,6 +5736,34 @@
    "how": "new",
    "to": "gap",
    "by": "what the machine counts"
+  },
+  {
+   "day": "2026-12-27",
+   "id": "X.chair.childrens_safety_regulator",
+   "how": "better",
+   "from": "nothing",
+   "to": "partial"
+  },
+  {
+   "day": "2026-12-27",
+   "id": "N.stage.feet",
+   "how": "better",
+   "from": "unknown",
+   "to": "nightly"
+  },
+  {
+   "day": "2026-12-27",
+   "id": "B5.m1",
+   "how": "new",
+   "to": "unknown",
+   "by": "the machine's proposal"
+  },
+  {
+   "day": "2026-12-27",
+   "id": "C7.m1",
+   "how": "new",
+   "to": "unknown",
+   "by": "the machine's proposal"
   }
  ]
 }

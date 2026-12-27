@@ -622,6 +622,29 @@
     "confirmed": "gemini-3.1-flash-lite"
    },
    "added": "2026-12-26"
+  },
+  {
+   "id": "B5.m1",
+   "parent": "B5",
+   "text": "The exact millisecond offset where visual movement matches the audio beat for each supported device.",
+   "why": "Without knowing device-specific latency, the figure will appear out of sync with the music.",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.6-flash"
+   },
+   "added": "2026-12-27"
+  },
+  {
+   "id": "C7.m1",
+   "parent": "C7",
+   "text": "The system identifies and respects seasonal or ritual constraints for each dance to prevent untimely performance of sacred acts.",
+   "why": "named by the red team: The mentor teaches harvest or funerary dances out of season, breaking cultural taboos against untimely performance of sacred acts.",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "added": "2026-12-27",
+   "from": "R49"
   }
  ],
  "ties": [
@@ -1118,6 +1141,58 @@
     "confirmed": "gemini-3.1-flash-lite"
    },
    "added": "2026-12-26"
+  },
+  {
+   "between": [
+    "M.go.6",
+    "X1"
+   ],
+   "kind": "needs",
+   "why": "Ensures nothing is put before a person without proper witnesses and checks.",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "added": "2026-12-27"
+  },
+  {
+   "between": [
+    "M.go.6",
+    "L1.12"
+   ],
+   "kind": "needs",
+   "why": "Defines when the gate is open and who decides, matching the tolerance check.",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "added": "2026-12-27"
+  },
+  {
+   "between": [
+    "M.go.7",
+    "X11"
+   ],
+   "kind": "needs",
+   "why": "The state of the piece relies on a single, consistent meaning for words of state across all files.",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "added": "2026-12-27"
+  },
+  {
+   "between": [
+    "M.go.7",
+    "A13"
+   ],
+   "kind": "needs",
+   "why": "Offering a piece requires the structured view of one dance, one page.",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "added": "2026-12-27"
   }
  ],
  "questions": [
@@ -2038,6 +2113,78 @@
     "confirmed": "gemini-3.1-flash-lite"
    },
    "added": "2026-12-26"
+  },
+  {
+   "line": "B5",
+   "asks": "How is timing maintained when device performance drops during complex movement sequences?",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.6-flash"
+   },
+   "added": "2026-12-27"
+  },
+  {
+   "line": "B5",
+   "asks": "What tolerance in milliseconds is acceptable before a learner notices the figure is off the beat?",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.6-flash"
+   },
+   "added": "2026-12-27"
+  },
+  {
+   "line": "M.go.6",
+   "asks": "How many sample pieces must pass the gate before a learner hears anything?",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "added": "2026-12-27"
+  },
+  {
+   "line": "M.go.6",
+   "asks": "What specific deviation makes a test piece fail the tolerance check?",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "added": "2026-12-27"
+  },
+  {
+   "line": "M.go.7",
+   "asks": "How is an empty state represented in the system before any data is added?",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "added": "2026-12-27"
+  },
+  {
+   "line": "M.go.7",
+   "asks": "Which role decides when a piece's label is officially blank?",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "added": "2026-12-27"
+  },
+  {
+   "line": "X6",
+   "asks": "How can we prove two reading models share no common pre-training ancestry?",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "added": "2026-12-27"
+  },
+  {
+   "line": "X6",
+   "asks": "What happens when both reader families output identical errors on a novel dance movement?",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "added": "2026-12-27"
   }
  ],
  "refused": [
@@ -4982,6 +5129,120 @@
     "gemini-3.5-flash-lite",
     "gemini-3.1-flash-lite"
    ]
+  },
+  {
+   "day": "2026-12-27",
+   "visited": [
+    {
+     "line": "B5",
+     "how": "gone over",
+     "needed": [
+      "Exact timing definition for beats and steps",
+      "Audio-visual sync measurement tool",
+      "Latency compensation across platforms",
+      "Frame-rate independent movement timing",
+      "Beat-matching reference data",
+      "Real-time timing drift detection"
+     ],
+     "returned": {
+      "children": 1,
+      "ties": 1,
+      "questions": 2
+     },
+     "offered": 3
+    },
+    {
+     "line": "M.go.6",
+     "how": "gone over",
+     "needed": [
+      "Sample audio files for testing",
+      "A defined rule for acceptance",
+      "A reader for tolerance thresholds",
+      "Storage for baseline recordings",
+      "A process to check files before learners",
+      "A log of tested pieces"
+     ],
+     "returned": {
+      "children": 0,
+      "ties": 3,
+      "questions": 2
+     },
+     "offered": 4
+    },
+    {
+     "line": "M.go.7",
+     "how": "gone over",
+     "needed": [
+      "A standard format for the piece's description and state",
+      "A way to verify that a piece has no active state",
+      "Rules for what information is required before a piece is offered",
+      "A check ensuring every offered piece has its label present",
+      "A record of all pieces and their current states",
+      "A definition of what constitutes an empty state"
+     ],
+     "returned": {
+      "children": 0,
+      "ties": 2,
+      "questions": 2
+     },
+     "offered": 4
+    },
+    {
+     "line": "X6",
+     "how": "gone over",
+     "needed": [
+      "Two independent reader families",
+      "Cross-model validation protocol",
+      "Shared state isolation",
+      "Discrepancy resolution rule",
+      "Zero common architecture dependency",
+      "Audit log of reader errors"
+     ],
+     "returned": {
+      "children": 0,
+      "ties": 2,
+      "questions": 2
+     },
+     "offered": 2
+    }
+   ],
+   "documents": [
+    {
+     "document": "STANDARD.md",
+     "part": 1,
+     "of": 1,
+     "how": "the checker failed the control",
+     "depends_on": [
+      "Every dance page climbs a quality ladder defined by structural preparation and research standards.",
+      "Film-grade status requires strict criteria across story, teaching, music, movement, media, and context.",
+      "The weekly editor pass reviews and approves new pages for truth, respect, and teachability.",
+      "The script layer ensures packs and music briefs remain separate from structural completeness.",
+      "Automated reports and metrics measure progress across all profile levels and checklist items."
+     ],
+     "returned": 2,
+     "offered": 2
+    }
+   ],
+   "candidates": [
+    {
+     "candidate": "R48",
+     "how": "known"
+    },
+    {
+     "candidate": "R49",
+     "how": "new"
+    }
+   ],
+   "proposed": 15,
+   "confirmed": 14,
+   "refused": 0,
+   "control_failed": 1,
+   "new_lines": 2,
+   "models": [
+    "gemini-3.5-flash-lite",
+    "gemini-3.6-flash",
+    "gemini-3.1-flash-lite"
+   ]
   }
  ],
  "visited": {
@@ -5047,7 +5308,11 @@
   "M.go.2": "2026-12-26",
   "M.go.3": "2026-12-26",
   "M.go.4": "2026-12-26",
-  "M.go.5": "2026-12-26"
+  "M.go.5": "2026-12-26",
+  "B5": "2026-12-27",
+  "M.go.6": "2026-12-27",
+  "M.go.7": "2026-12-27",
+  "X6": "2026-12-27"
  },
  "documents": {
   "ACTIVE_PROFILE_STANDARD.md": {
@@ -5359,23 +5624,40 @@
    "on": "2026-12-26",
    "why": "",
    "as": "C7"
+  },
+  "R48": {
+   "verdict": "known",
+   "by": "gemini-3.1-flash-lite",
+   "on": "2026-12-27",
+   "why": "The index already accounts for role-based dance mechanics under V6.",
+   "as": "V6"
+  },
+  "R49": {
+   "verdict": "new",
+   "by": "gemini-3.1-flash-lite",
+   "on": "2026-12-27",
+   "why": "",
+   "as": "C7.m1"
   }
  },
  "score": {
   "gemini-3.5-flash-lite": {
-   "proposed": 279,
+   "proposed": 294,
    "refused": 93,
-   "confirmed": 184,
+   "confirmed": 197,
    "thrown_out_by_a_session": 14,
    "checked": 13,
    "failed_the_control": 1
   },
   "gemini-3.1-flash-lite": {
-   "checked": 277,
-   "failed_the_control": 1,
+   "checked": 287,
+   "failed_the_control": 2,
    "proposed": 32,
    "refused": 6,
    "confirmed": 7
+  },
+  "gemini-3.6-flash": {
+   "checked": 3
   }
  },
  "contract": "da_checklist_machine_v1",

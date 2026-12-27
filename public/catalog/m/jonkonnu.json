@@ -6,8 +6,8 @@
  "what_this_is": "the music card of this dance; music_cards.json says what a card is, what would fill each missing point, and what is never done",
  "points": {
   "held": 0,
-  "one_witness": 7,
-  "missing": 22
+  "one_witness": 12,
+  "missing": 17
  },
  "a_first_piece_could_be_asked_for": false,
  "the_music": {
@@ -39,7 +39,19 @@
  },
  "time": {
   "tempo": {
-   "state": "missing"
+   "state": "one witness",
+   "value": "its music runs at about 122 beats a minute (or half, or double)",
+   "witnesses": [
+    "a measure of Junkanoo Holiday (Fallin’–Flyin’), Kenny Loggins"
+   ],
+   "beats_a_minute": [
+    112,
+    132
+   ],
+   "measured": [
+    122.1
+   ],
+   "say_otherwise": 0
   },
   "meter": {
    "state": "missing"
@@ -91,6 +103,12 @@
      "counts": "1-2-3-4 / 5-6-7-8",
      "teacher": "Ann Higgins",
      "lesson": "Yxn9h7S8FXY"
+    },
+    {
+     "step": "Swing and Stop",
+     "counts": "1-2-3-4-5-6-7-8",
+     "teacher": "Ann Higgins",
+     "lesson": "iSRLOZhrH2U"
     }
    ],
    "witnesses": [
@@ -98,7 +116,14 @@
    ]
   },
   "beat_grids": {
-   "state": "missing"
+   "state": "one witness",
+   "value": 1,
+   "witnesses": [
+    "a measure of the sound of 1 recordings by 1 performers (AcousticBrainz)"
+   ],
+   "recordings": [
+    "bada0032-51fb-4b11-8522-762899270e97"
+   ]
   }
  },
  "sound": {
@@ -118,7 +143,17 @@
    "state": "missing"
   },
   "key_and_mode": {
-   "state": "missing"
+   "state": "one witness",
+   "value": {
+    "major": 0,
+    "minor": 1,
+    "keys": {
+     "A minor": 1
+    }
+   },
+   "witnesses": [
+    "a measure of the sound of 1 recordings (AcousticBrainz)"
+   ]
   },
   "harmony": {
    "state": "missing"
@@ -132,7 +167,15 @@
    "state": "missing"
   },
   "length": {
-   "state": "missing"
+   "state": "one witness",
+   "value": {
+    "shortest": 279,
+    "middle": 279,
+    "longest": 279
+   },
+   "witnesses": [
+    "the length of 1 real recordings"
+   ]
   }
  },
  "canon": {
@@ -146,7 +189,19 @@
    "state": "missing"
   },
   "recordings": {
-   "state": "missing"
+   "state": "one witness",
+   "value": [
+    {
+     "title": "Junkanoo Holiday (Fallin’–Flyin’)",
+     "performer": "Kenny Loggins",
+     "musicbrainz": "bada0032-51fb-4b11-8522-762899270e97",
+     "named_by": "the dance's research",
+     "the_name_stands_in_a_checked_source": false
+    }
+   ],
+   "witnesses": [
+    "MusicBrainz, where each was found"
+   ]
   },
   "free_recordings": {
    "state": "missing",
@@ -163,6 +218,14 @@
     },
     {
      "call": "5-6-7-8",
+     "teachers": 1
+    },
+    {
+     "call": "stop",
+     "teachers": 1
+    },
+    {
+     "call": "swing",
      "teachers": 1
     },
     {
@@ -196,5 +259,5 @@
   "the_tradition_is_named": "Jamaica/Bahamas, Caribbean",
   "inscribed_by_unesco": null
  },
- "updated": "2026-12-26"
+ "updated": "2026-12-27"
 }

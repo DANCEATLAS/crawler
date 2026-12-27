@@ -1,0 +1,78 @@
+{
+ "youtube_id": "qFG5zGlEfEI",
+ "slug": "aragonaise",
+ "dance": "Aragonaise",
+ "kind": "performance",
+ "analysed_at": "2026-12-27T17:20:23Z",
+ "url": "https://www.youtube.com/watch?v=qFG5zGlEfEI",
+ "identity_card": false,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 300,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "not_the_dance",
+ "observation": {
+  "setting": "stage with dark background and purple overhead lights",
+  "dancers": "3 women, group",
+  "formation_and_space": "horizontal line across the stage, maintaining spacing while performing coordinated movements and turns",
+  "posture": "upright torso, erect carriage, weight shifting on bent knees",
+  "footwork": "quick stamping and stepping with character shoes with heels, cannot see precise individual weight transfers due to long skirts",
+  "arms_and_hands": "arms held curved overhead or out to sides, hands moving in graceful curving or snapping motions, sometimes clapping",
+  "hips_and_torso": "minimal hip movement, occasional torso turns and shifts",
+  "partnering": "none",
+  "levels_jumps_turns": "turns on spot and traveling, low stance variations",
+  "costume_and_props": "matching black sleeveless dresses with long flared skirts, black character shoes, red flowers in hair",
+  "cannot_infer": "exact footwork details obscured by long skirts and low resolution frames",
+  "music_heard": {
+   "instruments": [
+    "orchestral strings",
+    "percussion"
+   ],
+   "vocals": "none",
+   "tempo_feel": "moderate",
+   "meter_feel": "duple"
+  },
+  "signature_moments": [
+   {
+    "start_s": 6,
+    "end_s": 12,
+    "what": "dancers face each other clapping hands above heads in rhythmic synchronization"
+   },
+   {
+    "start_s": 13,
+    "end_s": 21,
+    "what": "dancers in a line performing traveling turns with arms raised overhead and skirts flaring"
+   },
+   {
+    "start_s": 116,
+    "end_s": 124,
+    "what": "dancers sinking into a lower stance with arms curved overhead in a graceful pose"
+   }
+  ]
+ },
+ "verification": "model_candidate",
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-27T17:22:46Z",
+  "readings": [
+   {
+    "verdict": "another",
+    "shows": "a modern flamenco-inspired stage choreography to Bizet's Carmen music",
+    "why": "The video features a modern stage choreography set to Bizet's orchestral music, rather than a traditional folk dance from the Aragon region.",
+    "model": "gemini-3.1-flash-lite"
+   },
+   {
+    "verdict": "another",
+    "shows": "Carmen suite choreography by Maria Rääk",
+    "why": "The video shows a modern stage choreography to Bizet's Carmen suite rather than traditional Aragonese folk dance.",
+    "model": "gemini-3.5-flash-lite"
+   }
+  ],
+  "verdict": "another"
+ },
+ "status_before_identity": "ok"
+}

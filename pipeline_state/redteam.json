@@ -1214,9 +1214,114 @@
      "on": "2026-12-26"
     }
    ]
+  },
+  {
+   "id": "R82",
+   "what": "Age-gated consent validation for minors using conversational AI companionship features",
+   "why": "Fails child safety online regulations by allowing unverified minors to establish ongoing companion-like rapport with an AI mentor without parental authorization.",
+   "fill": "COPPA and GDPR-K compliance rule frameworks requiring verified parental opt-in before session initiation.",
+   "count": "0 verified child accounts operating without parent-linked tokens",
+   "named_by": [
+    {
+     "chair": "childrens_safety_regulator",
+     "part": "person",
+     "model": "gemini-3.5-flash-lite",
+     "on": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "id": "R83",
+   "what": "Mandatory disclosure protocol identifying the mentor as an artificial intelligence",
+   "why": "Children and vulnerable users may form unhealthy emotional attachments or confide personal vulnerabilities to an AI entity believing it is a human mentor.",
+   "fill": "A mandatory rule requiring the agent to restate its artificial nature at the start of every fifth conversational turn.",
+   "count": "0 sessions lacking synthetic identity disclosures",
+   "named_by": [
+    {
+     "chair": "childrens_safety_regulator",
+     "part": "person",
+     "model": "gemini-3.5-flash-lite",
+     "on": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "id": "R84",
+   "what": "Real-time content moderation filter for minor-mentor conversational inputs",
+   "why": "Children may share personally identifiable information, school names, or unprompted disclosures of distress that an AI mentor fails to escalate or properly handle.",
+   "fill": "A real-time keyword and semantic filter checking child input streams against mandatory reporting triggers.",
+   "count": "0 unmonitored child conversational turns stored or processed",
+   "named_by": [
+    {
+     "chair": "childrens_safety_regulator",
+     "part": "person",
+     "model": "gemini-3.5-flash-lite",
+     "on": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "id": "R85",
+   "what": "Standardized age-appropriate consent and safety protocols for biometric data collection in dance-learning environments for minors.",
+   "why": "The mentor will collect skeletal and movement data from children; without explicit safety protocols, it risks violating privacy laws and endangering minor's digital identities.",
+   "fill": "Adopt the COPPA/GDPR-K compliance frameworks for behavioral biometric data, requiring parental authentication and data-minimization for skeletal tracking.",
+   "count": "0 protocols currently defined.",
+   "named_by": [
+    {
+     "chair": "childrens_safety_regulator",
+     "part": "person",
+     "model": "gemini-3.1-flash-lite",
+     "on": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "id": "R86",
+   "what": "Emergency cessation protocols for physical movement activities in children.",
+   "why": "If the AI encourages a movement that leads to a fall or physical strain, it lacks a 'kill switch' for its instructions.",
+   "fill": "Implement a machine-vision 'safety-check' rule that pauses instruction if unnatural balance loss or rapid heart rate variance is detected via wearables.",
+   "count": "0 emergency stop triggers implemented.",
+   "named_by": [
+    {
+     "chair": "childrens_safety_regulator",
+     "part": "person",
+     "model": "gemini-3.1-flash-lite",
+     "on": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "id": "R87",
+   "what": "Content moderation database for culturally sensitive or restricted dance movements.",
+   "why": "The mentor might teach sacred or restricted indigenous dances to children or inappropriate audiences, causing cultural harm or backlash.",
+   "fill": "An ethnological metadata tag system created in consultation with cultural guardians to block or restrict instruction of sensitive movements.",
+   "count": "0 dances tagged for sensitivity/restriction.",
+   "named_by": [
+    {
+     "chair": "childrens_safety_regulator",
+     "part": "person",
+     "model": "gemini-3.1-flash-lite",
+     "on": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "id": "R88",
+   "what": "Physical fatigue and 'overuse' risk assessment threshold.",
+   "why": "Without monitoring the duration and intensity, the mentor may encourage repetitive motion injuries in users unfamiliar with their physical limits.",
+   "fill": "A medical-grade lookup table correlating dance intensity ratings with recommended session durations for different age groups.",
+   "count": "0 safety thresholds for physical exertion.",
+   "named_by": [
+    {
+     "chair": "childrens_safety_regulator",
+     "part": "person",
+     "model": "gemini-3.1-flash-lite",
+     "on": "2026-12-27"
+    }
+   ]
   }
  ],
- "last_id": 81,
+ "last_id": 88,
  "chairs_named_as_missing": [
   {
    "by": "parent_of_a_small_child",
@@ -1361,6 +1466,12 @@
    "model": "gemini-3.1-flash-lite",
    "on": "2026-12-26",
    "who": "A UX engineer specializing in haptic/audio cross-modal sensory conflict and human-machine latency perception."
+  },
+  {
+   "by": "childrens_safety_regulator",
+   "model": "gemini-3.1-flash-lite",
+   "on": "2026-12-27",
+   "who": "A pediatric biomechanics and digital child protection expert."
   }
  ],
  "said_to_be_wrong": [
@@ -1389,7 +1500,7 @@
    "says": "I6. The glasses cannot see the dancer. (Glasses with outward-facing depth sensors already see the user's lower body and feet through wide-angle stereo IR lenses.)"
   }
  ],
- "turn": 15,
+ "turn": 16,
  "sat": {
   "parent_of_a_small_child": 1,
   "kindergarten_teacher": 1,
@@ -1405,6 +1516,7 @@
   "teacher_of_thirty_years": 1,
   "glasses_engineer": 1,
   "motion_engineer": 1,
-  "voice_agent_engineer": 1
+  "voice_agent_engineer": 1,
+  "childrens_safety_regulator": 1
  }
 }

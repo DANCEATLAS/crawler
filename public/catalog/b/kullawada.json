@@ -40,6 +40,11 @@
     "name": "Tercer paso",
     "counts": "derecha - izquierda",
     "from_lesson": "N6lXoe_MZkk"
+   },
+   {
+    "name": "Planta y media planta",
+    "counts": "8 counts",
+    "from_lesson": "x7A04D1Zbc8"
    }
   ],
   "avoid": "Avoid leaning forward; the rectangular hat must remain level. Do not drop the kapu."
@@ -53,7 +58,8 @@
    "Izquierda"
   ],
   "pictures_teachers_use": [
-   "Como que tengamos en nuestra mano una rueca"
+   "Como que tengamos en nuestra mano una rueca",
+   "Consejo de conejo"
   ],
   "care": [
    "rehidratarte para poder seguir disfrutando"
@@ -62,12 +68,29 @@
  },
  "show": [
   {
+   "what": "demo",
+   "youtube_id": "x7A04D1Zbc8",
+   "start": 338,
+   "end": 378,
+   "note": "Full demonstration with music and full body",
+   "from": "the lesson study"
+  },
+  {
    "what": "breakdown",
    "youtube_id": "N6lXoe_MZkk",
    "start": 81,
    "end": 121,
    "note": "Instructor introduces and teaches the first step.",
    "from": "the lesson study"
+  },
+  {
+   "what": "count",
+   "youtube_id": "x7A04D1Zbc8",
+   "start": 117,
+   "end": 157,
+   "note": "Demonstrating 8-count walking rhythm",
+   "from": "the lesson study",
+   "part_ends": 172
   },
   {
    "what": "practice",
@@ -91,6 +114,14 @@
     "counting": "1-2-3 / derecho-izquierdo",
     "works": "Clear breakdown of three fundamental steps",
     "hinders": "Lack of counts in music practice segment makes exact timing unclear"
+   },
+   {
+    "youtube_id": "x7A04D1Zbc8",
+    "title": "aprende los pasos básicos de la kullawada para bailar en minutos",
+    "level": "beginner",
+    "counting": "1-2-3-4-5-6-7-8",
+    "works": "Starting with footwork close-up shots makes it easy to follow the steps",
+    "hinders": "The initial setup and cleaning takes a bit of time before teaching begins"
    }
   ]
  },
@@ -249,7 +280,7 @@
     ]
    },
    "count": {
-    "grade": "one",
+    "grade": "read",
     "kinds": [
      "lesson"
     ],
@@ -295,11 +326,11 @@
    "held": 0,
    "general": 0,
    "otherwise": 0,
-   "read": 0,
+   "read": 1,
    "not_compared": 9,
-   "one": 4
+   "one": 3
   }
  },
  "more": "d/kullawada.json",
- "updated": "2026-12-26"
+ "updated": "2026-12-27"
 }

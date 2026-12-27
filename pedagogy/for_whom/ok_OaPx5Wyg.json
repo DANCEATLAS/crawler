@@ -50,6 +50,27 @@
     "said to anyone"
    ],
    "on": "2026-12-26"
+  },
+  {
+   "start": 600,
+   "end": 1251,
+   "status": "read",
+   "without_the_learner_named": 0,
+   "reader": "gemini-3.5-flash-lite",
+   "proposed": 6,
+   "outside_the_stretch": 0,
+   "limits": "The stretch does not show any modifications for seated or injured participants.",
+   "made_for": "для начинающих",
+   "checker": "gemini-3.1-flash-lite",
+   "controls": [
+    "invented",
+    "said elsewhere",
+    "said to anyone"
+   ],
+   "not_said": 0,
+   "said_otherwise": 0,
+   "said_to_anyone": 1,
+   "on": "2026-12-27"
   }
  ],
  "moves": [
@@ -74,12 +95,67 @@
    "reader": "gemini-3.5-flash-lite",
    "checker": "gemini-3.1-flash-lite",
    "stretch": 0
+  },
+  {
+   "t": "11:16",
+   "who": "",
+   "kind": "because_of_who",
+   "says": "The teacher introduces a strengthening segment for the knees and legs, incorporating squats.",
+   "cue": "колена вверх",
+   "case": "These learners are doing fitness dance training.",
+   "reader": "gemini-3.5-flash-lite",
+   "checker": "gemini-3.1-flash-lite",
+   "stretch": 600
+  },
+  {
+   "t": "12:39",
+   "who": "",
+   "kind": "pace_and_rest",
+   "says": "The teacher offers a short rest period before the next segment.",
+   "cue": "отдохнуть",
+   "case": "These learners need a short rest during intense dance exercise.",
+   "reader": "gemini-3.5-flash-lite",
+   "checker": "gemini-3.1-flash-lite",
+   "stretch": 600
+  },
+  {
+   "t": "13:05",
+   "who": "",
+   "kind": "safety",
+   "says": "The teacher reminds everyone to drink water for hydration.",
+   "cue": "глоток воды",
+   "case": "These learners are exercising and need hydration.",
+   "reader": "gemini-3.5-flash-lite",
+   "checker": "gemini-3.1-flash-lite",
+   "stretch": 600
+  },
+  {
+   "t": "16:32",
+   "who": "",
+   "kind": "about_them",
+   "says": "The teacher explains that they are finishing salsa and notes that the other dancers are dancing salsa for the first time.",
+   "cue": "девочки тоже будут танцевать сальсу впервые",
+   "case": "These learners are dancing salsa for the very first time.",
+   "reader": "gemini-3.5-flash-lite",
+   "checker": "gemini-3.1-flash-lite",
+   "stretch": 600
+  },
+  {
+   "t": "20:16",
+   "who": "",
+   "kind": "about_them",
+   "says": "The teacher praises the dancers and asks one learner to share her impressions as someone unprepared.",
+   "cue": "для неподготовленного человека",
+   "case": "These learners include an unprepared person experiencing the routine for the first time.",
+   "reader": "gemini-3.5-flash-lite",
+   "checker": "gemini-3.1-flash-lite",
+   "stretch": 600
   }
  ],
  "tries": {
   "600": 1
  },
- "read_to": 600,
+ "read_to": 1251,
  "speakers": [],
  "people_of_the_craft": [],
  "made_for": "Зумба для начинающих"

@@ -80,7 +80,7 @@
  },
  "readiness": {
   "standard": "AR-2",
-  "have": 1,
+  "have": 7,
   "of": 15,
   "missing": [
    {
@@ -100,30 +100,6 @@
     "label": "the steps with their counts"
    },
    {
-    "key": "posture",
-    "label": "posture"
-   },
-   {
-    "key": "arms",
-    "label": "arms and hands"
-   },
-   {
-    "key": "formation",
-    "label": "formation and use of space"
-   },
-   {
-    "key": "signature_moves",
-    "label": "two or more signature moves"
-   },
-   {
-    "key": "rhythm",
-    "label": "tempo, meter or the teacher's count"
-   },
-   {
-    "key": "sound",
-    "label": "the instruments and what the music sounds like"
-   },
-   {
     "key": "lesson_plan",
     "label": "ordered basic steps or a lesson ladder"
    },
@@ -139,8 +115,68 @@
     "key": "picture",
     "label": "a licensed picture or licensed footage"
    }
-  ]
+  ],
+  "via": {
+   "posture": "performance",
+   "arms": "performance",
+   "formation": "performance",
+   "signature_moves": "performance",
+   "rhythm": "performance",
+   "sound": "performance"
+  }
  },
- "fingerprint": "7717b1040acb5c0b",
- "updated": "2026-12-22"
+ "performances": [
+  {
+   "youtube_id": "zDB7pdl3o5M",
+   "url": "https://www.youtube.com/watch?v=zDB7pdl3o5M",
+   "analysed_on": "2026-12-27",
+   "observation": {
+    "setting": "A stage with a dark background, likely a theater or performance hall.",
+    "dancers": "8 women, performing as a group.",
+    "formation_and_space": "The dancers move in lines, circles, and pairs, traveling across the stage.",
+    "posture": "Upright torso, knees slightly bent, weight is shifted rhythmically.",
+    "footwork": "The dancers perform rhythmic stepping patterns, including heel-toe steps, stamps, and small hops, which are synchronized with the music's beat.",
+    "arms_and_hands": "Arms are often held at the waist, raised above the head, or linked with other dancers. Hands are generally held in a relaxed, expressive manner.",
+    "hips_and_torso": "The torso remains relatively upright, with some swaying and turning movements.",
+    "partnering": "The dancers hold hands in circles and pairs, coordinating their movements.",
+    "levels_jumps_turns": "The dance includes small hops, turns, and occasional bending at the waist.",
+    "costume_and_props": "The dancers wear traditional Hungarian folk costumes, including colorful skirts, white blouses, and aprons. They also balance bottles on their heads as props.",
+    "cannot_infer": "The low resolution of the video makes it difficult to see the precise footwork and weight transfer.",
+    "music_heard": {
+     "instruments": [
+      "accordion",
+      "violin",
+      "double bass"
+     ],
+     "vocals": "chorus",
+     "tempo_feel": "moderate",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 22,
+      "end_s": 30,
+      "what": "The dancers move in a line, performing a rhythmic stepping pattern while balancing bottles on their heads."
+     },
+     {
+      "start_s": 126,
+      "end_s": 135,
+      "what": "The dancers form a circle, holding hands and moving in a synchronized, rhythmic step."
+     },
+     {
+      "start_s": 244,
+      "end_s": 252,
+      "what": "The dancers form pairs, raising their joined hands to create an arch while others pass through."
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
+ "fingerprint": "89e7d791324dab4b",
+ "updated": "2026-12-27"
 }

@@ -36,6 +36,23 @@
   "wikipedia_url": "https://en.wikipedia.org/wiki/Azerbaijani_dances",
   "wikidata_qid": "Q724234",
   "unesco": false,
+  "hero_video_youtube_id": "CTIu-wHNtf0",
+  "video_stack": [
+   {
+    "youtube_id": "CTIu-wHNtf0",
+    "role": "hero",
+    "title": "#azerbaycan #buölkədəyoutube #аварскаяпесня #lezginka2022 Avari - (Душа в огне ) - 2022",
+    "channel": "Avari",
+    "hd": true
+   },
+   {
+    "youtube_id": "Wv-ni0XoTUQ",
+    "role": "rendition",
+    "title": "Avari Avari, Ira's First Bharatanatyam Dance performance at Kalidas Auditorium #Kalamandir  Academy",
+    "channel": "Irathelittlegirl",
+    "hd": true
+   }
+  ],
   "tier": "content_ready",
   "publish_gate": "publish",
   "_is_sacred": false,
@@ -117,6 +134,12 @@
   ],
   "movie_ready": false,
   "tradition_status": "living",
+  "hero_source": "crawler:crowd_wisdom_small",
+  "hero_qc": {
+   "verdict": "pass",
+   "checked_at": "2026-12-27T16:57:40Z",
+   "soft_fail": []
+  },
   "related_slugs": [
    "lezginka"
   ]
@@ -316,7 +339,7 @@
  },
  "readiness": {
   "standard": "AR-2",
-  "have": 5,
+  "have": 6,
   "of": 15,
   "missing": [
    {
@@ -352,10 +375,6 @@
     "label": "what to avoid: common mistakes or safety"
    },
    {
-    "key": "hero_video",
-    "label": "a hero video that passed the vision check"
-   },
-   {
     "key": "study_video",
     "label": "a lesson the machine studied, with timestamps"
    }
@@ -365,11 +384,11 @@
   "status": "draft",
   "chapters": 3,
   "scenes": 37,
-  "gaps": 11,
+  "gaps": 10,
   "runtime_min": 50,
   "polished": false,
   "file": "episodes/avari.json"
  },
- "fingerprint": "7843212276699b56",
- "updated": "2026-12-26"
+ "fingerprint": "01c9b7e16a634433",
+ "updated": "2026-12-27"
 }

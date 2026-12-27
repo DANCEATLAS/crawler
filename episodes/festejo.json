@@ -2,7 +2,7 @@
  "slug": "festejo",
  "name": "Festejo",
  "pack_version": "e2",
- "built_at": "2026-12-27T03:48:50Z",
+ "built_at": "2026-12-27T17:35:45Z",
  "researched_at": "2026-12-23T17:38:05Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -320,7 +320,8 @@
      "title": "Common mistakes and what to avoid",
      "duration_s": 60,
      "narration": [
-      "Teachers of this dance warn against: jumping instead of stepping down"
+      "Teachers of this dance warn against: jumping instead of stepping down",
+      "Teachers of this dance warn against: moving the torso or legs instead of isolating the hips during hip circles"
      ],
      "on_screen": [
       "Side-by-side: source-supported correction"
@@ -462,7 +463,8 @@
      "title": "Common mistakes and what to avoid",
      "duration_s": 60,
      "narration": [
-      "Teachers of this dance warn against: jumping instead of stepping down"
+      "Teachers of this dance warn against: jumping instead of stepping down",
+      "Teachers of this dance warn against: moving the torso or legs instead of isolating the hips during hip circles"
      ],
      "on_screen": [
       "Side-by-side: source-supported correction"
@@ -605,7 +607,8 @@
      "title": "Common mistakes and what to avoid",
      "duration_s": 60,
      "narration": [
-      "Teachers of this dance warn against: jumping instead of stepping down"
+      "Teachers of this dance warn against: jumping instead of stepping down",
+      "Teachers of this dance warn against: moving the torso or legs instead of isolating the hips during hip circles"
      ],
      "on_screen": [
       "Side-by-side: source-supported correction"
@@ -775,8 +778,8 @@
  },
  "teaching_formula": {
   "basis": "this dance",
-  "source": "3 tutorial(s) of this dance studied",
-  "videos_studied": 3,
+  "source": "4 tutorial(s) of this dance studied",
+  "videos_studied": 4,
   "counting": "1-2-3 / 1-2-3-4-5-6-7-8",
   "counting_basis": "studied dance-specific tutorial",
   "demonstration": [
@@ -790,15 +793,17 @@
    "abre bien los brazos",
    "golpea pelvis y torso",
    "no vayan a saltar",
+   "un dos tres cuatro",
+   "encera pule",
+   "dobla las rodillas",
+   "derecha izquierda",
    "adelante",
    "atrs",
-   "kimba",
-   "calentamos",
-   "arriba",
-   "estira"
+   "kimba"
   ],
   "common_mistakes": [
-   "jumping instead of stepping down"
+   "jumping instead of stepping down",
+   "moving the torso or legs instead of isolating the hips during hip circles"
   ],
   "segment_order": [
    "intro",
@@ -830,14 +835,34 @@
     "description": "Quarter turn step."
    },
    {
+    "name": "Paso básico de Festejo",
+    "counts": "1-2-3-4",
+    "description": "Walking rhythmic step with a double tap on count one."
+   },
+   {
+    "name": "Caderas simples",
+    "counts": "1-2-3-4",
+    "description": "Single hip sways with bent knees."
+   },
+   {
+    "name": "Caderas dobles",
+    "counts": "1-2-3-4",
+    "description": "Double hip sways on each side."
+   },
+   {
+    "name": "Círculo",
+    "counts": "1-2-3-4",
+    "description": "Hip circles isolating movement in the hips."
+   },
+   {
+    "name": "Círculo dando vuelta",
+    "counts": "1-2-3-4-5-6-7-8",
+    "description": "Hip circles while turning around."
+   },
+   {
     "name": "Paso básico de festejo",
     "counts": "3-2-1",
     "description": "Basic festejo step with forward and backward movement and kimba hip action"
-   },
-   {
-    "name": "Festejo Basic Step",
-    "counts": "1-8",
-    "description": "Foot lifts and rhythmic stepping with arms moving to the percussion beat"
    }
   ]
  },
@@ -856,6 +881,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "f84d8194a0e2a73c7af89f38638d0c6bd529085837eb8f3f39be275118c62208",
+ "input_fingerprint": "df584082371df99e6150a503f64ec269c87baa22f37990d20c1d4617093a34be",
  "hero_checked": "pass"
 }

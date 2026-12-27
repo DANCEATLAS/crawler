@@ -1,6 +1,6 @@
 # Agbadza — episode pack
 
-*Status: draft · built 2026-12-26 · judge 10.0 · 8/8 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-26 · judge 10.0 · 8/8 claims verified · narration polished by the model and verified*
 
 **Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; licensed images (3 needed)
 
@@ -11,8 +11,8 @@
 ## Episode 1 · Meet Agbadza · 9 min
 
 ### 1. Cold open (35 s) · `hook`
-NARRATION: The Dance of the Warrior's Peace
-NARRATION: This is Agbadza. 1920s (recreational form).
+NARRATION: This is the dance of the warrior's peace.
+NARRATION: This is Agbadza, as it appeared in its 1920s recreational form.
 ON SCREEN: Hero video, first 10 seconds (z-0_WiARq7c)
 ON SCREEN: Title card: Agbadza · Ghana · 1920s (recreational form)
 MUSIC: theme (30 s)
@@ -37,7 +37,7 @@ MUSIC: underscore
 NARRATION: The dance is performed in a 'dooplé' position with knees flexed.
 NARRATION: Dancers use their arms, partially folded over the chest, to execute movements starting from the shoulders and shoulder blades, mimicking a bird's wings.
 NARRATION: While the upper body performs these contractions, the feet strike the ground alternately.
-NARRATION: Watch for Chicken Motion.
+NARRATION: Watch for the Chicken Motion.
 ON SCREEN: Hero video full screen, 30–45 s (z-0_WiARq7c)
 ON SCREEN: Captions name each signature move as it appears
 ON SCREEN: Formation: Open participation; dancers often face the drum ensemble.
@@ -45,10 +45,10 @@ MUSIC: diegetic (the video's own sound), underscore under narration
 
 ### 5. Listen (70 s) · `music`
 NARRATION: The ensemble is led by the Sogo drum, which uses 'drumming language' to direct the dancers and other instruments.
-NARRATION: The Gankogui (double bell) or Atoke (iron banana-shaped bell) provides the essential timeline.
-NARRATION: Listen for the Gankogui (double bell), Atoke (banana bell), Sogo (lead drum), Kidi (response drum).
-NARRATION: The pulse is 12/8 (compound quadruple).
-NARRATION: A dense polyrhythmic texture anchored by a metallic bell timeline. The lead drum (Sogo) provides 'speech' cues that change the rhythmic density, while the Axatse rattle adds a high-frequency percussive layer.
+NARRATION: The Gankogui double bell or Atoke iron banana-shaped bell provides the essential timeline.
+NARRATION: Listen for the Gankogui, Atoke, Sogo, and Kidi drums.
+NARRATION: The pulse is 12/8, a compound quadruple meter.
+NARRATION: A dense polyrhythmic texture is anchored by a metallic bell timeline. The lead Sogo drum provides speech cues that change the rhythmic density, while the Axatse rattle adds a high-frequency percussive layer.
 ON SCREEN: Instrument names on screen as each is mentioned
 ON SCREEN: Listen later: Rhythm Agbadja — Immortal Adze
 ON SCREEN: Waveform or rhythm-pattern graphic: Recurring bell timeline played on Gankogui or Atoke.
@@ -56,7 +56,7 @@ MUSIC: the music brief's underscore at its own tempo; drop narration under the h
 NEEDS: tempo
 
 ### 6. The costume and the setting (60 s) · `costume`
-NARRATION: Dancers typically wear traditional African clothing, specifically the pagne (wrapper).
+NARRATION: Dancers typically wear traditional African clothing, specifically the pagne wrapper.
 NARRATION: The dance is performed in open communal spaces during festivals like Hogbetsotso, as well as at funerals, weddings, and parties.
 NARRATION: It serves as a visual and auditory marker of Ewe identity in Ghana, Togo, and Benin.
 ON SCREEN: Image gallery: 2 licensed images with attribution
@@ -74,13 +74,13 @@ ON SCREEN: Variant names as a small list
 MUSIC: underscore
 
 ### 8. Family tree (40 s) · `family`
-NARRATION: Agbadza is parent of Atrikpui: The original war dance from which Agbadza evolved.
-NARRATION: Agbadza is sibling of Atsiagbekor: Another Ewe dance with martial origins.
+NARRATION: Agbadza is the parent of Atrikpui, the original war dance from which it evolved.
+NARRATION: Agbadza is a sibling of Atsiagbekor, another Ewe dance with martial origins.
 ON SCREEN: Graph: the connections with their relation labels
 MUSIC: underscore
 
 ### 9. Try one step (60 s) · `first_step`
-NARRATION: Before we go, one step. Assume the dooplé position with knees flexed and torso slightly forward.
+NARRATION: Before we go, try one step. Assume the dooplé position with knees flexed and torso slightly forward.
 NARRATION: Position arms partially folded near the chest to prepare for wing-like movements.
 NARRATION: Count it: de-ka-e-ve / ka-e-ve.
 NARRATION: Chapter 1 takes it slowly from here.
@@ -97,22 +97,22 @@ MUSIC: theme (20 s)
 ## Chapter 1 · First steps — the first steps of Agbadza · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: the first steps of Agbadza.
-NARRATION: Level: beginner. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 1: First steps. Today, we learn the first steps of Agbadza.
+NARRATION: This is a beginner-level lesson. The overall difficulty of the dance is intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
 ### 2. Body and posture (60 s) · `body`
-NARRATION: Dooplé (knees flexed), arms partially repliés (folded) on the chest.
-NARRATION: Bird-like motions; movements starting from the shoulders and omoplates (shoulder blades).
-NARRATION: Torso remains grounded while the upper back and shoulders drive the rhythm.
+NARRATION: Maintain the dooplé position with knees flexed and arms partially folded on the chest.
+NARRATION: Execute bird-like motions starting from the shoulders and shoulder blades.
+NARRATION: Keep the torso grounded while the upper back and shoulders drive the rhythm.
 ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: de-ka-e-ve / ka-e-ve. The meter is 12/8 (compound quadruple).
-NARRATION: Rhythm pattern: Recurring bell timeline played on Gankogui or Atoke..
-NARRATION: Clap it first, then step it in place.
+NARRATION: Count: de-ka-e-ve / ka-e-ve. The meter is 12/8, a compound quadruple time.
+NARRATION: Follow the recurring bell timeline played on the Gankogui or Atoke.
+NARRATION: Clap the rhythm first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
 ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
@@ -121,7 +121,7 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Assume the dooplé position with knees flexed and torso slightly forward.
 NARRATION: Step 2: Position arms partially folded near the chest to prepare for wing-like movements.
-NARRATION: Footwork from the sources: Feet strike the ground alternately (battent tour à tour la terre).
+NARRATION: Footwork: Feet strike the ground alternately.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -143,7 +143,7 @@ ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-NARRATION: Avoid standing with straight legs; the dooplé (flexed knee) position is essential for the correct rhythmic bounce.
+NARRATION: Avoid standing with straight legs. The dooplé flexed-knee position is essential for the correct rhythmic bounce.
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
@@ -171,16 +171,16 @@ ON SCREEN: Instructor front view, name of the chapter, the three things you will
 MUSIC: theme (10 s) then silence
 
 ### 2. Body and posture (60 s) · `body`
-NARRATION: Dooplé (knees flexed), arms partially repliés (folded) on the chest.
-NARRATION: Bird-like motions; movements starting from the shoulders and omoplates (shoulder blades).
-NARRATION: Torso remains grounded while the upper back and shoulders drive the rhythm.
+NARRATION: Maintain the dooplé position with knees flexed and arms partially folded on the chest.
+NARRATION: Execute bird-like motions starting from the shoulders and shoulder blades.
+NARRATION: Keep the torso grounded while the upper back and shoulders drive the rhythm.
 ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: de-ka-e-ve / ka-e-ve. The meter is 12/8 (compound quadruple).
-NARRATION: Rhythm pattern: Recurring bell timeline played on Gankogui or Atoke..
-NARRATION: Clap it first, then step it in place.
+NARRATION: Count: de-ka-e-ve / ka-e-ve. The meter is 12/8, a compound quadruple time.
+NARRATION: Follow the recurring bell timeline played on the Gankogui or Atoke.
+NARRATION: Clap the rhythm first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
 ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
@@ -194,7 +194,7 @@ MUSIC: lesson_slow
 COUNTS: de-ka-e-ve / ka-e-ve · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Chicken Motion: Rhythmic contraction of the shoulder blades mimicking bird wings.
+NARRATION: Chicken Motion: Perform a rhythmic contraction of the shoulder blades to mimic bird wings.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -209,7 +209,7 @@ ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-NARRATION: Avoid standing with straight legs; the dooplé (flexed knee) position is essential for the correct rhythmic bounce.
+NARRATION: Avoid standing with straight legs. The dooplé flexed-knee position is essential for the correct rhythmic bounce.
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
@@ -237,16 +237,16 @@ ON SCREEN: Instructor front view, name of the chapter, the three things you will
 MUSIC: theme (10 s) then silence
 
 ### 2. Body and posture (60 s) · `body`
-NARRATION: Dooplé (knees flexed), arms partially repliés (folded) on the chest.
-NARRATION: Bird-like motions; movements starting from the shoulders and omoplates (shoulder blades).
-NARRATION: Torso remains grounded while the upper back and shoulders drive the rhythm.
+NARRATION: Maintain the dooplé position with knees flexed and arms partially folded on the chest.
+NARRATION: Execute bird-like motions starting from the shoulders and shoulder blades.
+NARRATION: Keep the torso grounded while the upper back and shoulders drive the rhythm.
 ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: de-ka-e-ve / ka-e-ve. The meter is 12/8 (compound quadruple).
-NARRATION: Rhythm pattern: Recurring bell timeline played on Gankogui or Atoke..
-NARRATION: Clap it first, then step it in place.
+NARRATION: Count: de-ka-e-ve / ka-e-ve. The meter is 12/8, a compound quadruple time.
+NARRATION: Follow the recurring bell timeline played on the Gankogui or Atoke.
+NARRATION: Clap the rhythm first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
 ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
@@ -261,7 +261,7 @@ MUSIC: lesson_slow
 COUNTS: de-ka-e-ve / ka-e-ve · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Chicken Motion: Rhythmic contraction of the shoulder blades mimicking bird wings.
+NARRATION: Chicken Motion: Perform a rhythmic contraction of the shoulder blades to mimic bird wings.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -276,7 +276,7 @@ ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-NARRATION: Avoid standing with straight legs; the dooplé (flexed knee) position is essential for the correct rhythmic bounce.
+NARRATION: Avoid standing with straight legs. The dooplé flexed-knee position is essential for the correct rhythmic bounce.
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 

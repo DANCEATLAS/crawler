@@ -1,0 +1,61 @@
+{
+ "youtube_id": "K0uGtpxuYic",
+ "slug": "guapacha",
+ "dance": "Guapacha",
+ "kind": "performance",
+ "analysed_at": "2026-12-27T17:19:50Z",
+ "url": "https://www.youtube.com/watch?v=K0uGtpxuYic",
+ "identity_card": false,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 300,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "observation": {
+  "setting": "dance studio with wooden floor, white walls, and a logo on the back wall",
+  "dancers": "one male and one female dancer, couple",
+  "formation_and_space": "couple dancing together, turning and moving across the floor space",
+  "posture": "upright torso, slight knee bend, weight shifting between feet",
+  "footwork": "weight shifts on beat with stepping and quick foot actions described in counting",
+  "arms_and_hands": "held together in dance hold, sometimes separated and moving outwards",
+  "hips_and_torso": "hip movement following steps and turns",
+  "partnering": "closed and open dance hold, lead and follow turns",
+  "levels_jumps_turns": "turns on the spot and traveling",
+  "costume_and_props": "man in black shirt and trousers with vest; woman in black dance top and black skirt with side slit, high-heeled dance shoes",
+  "cannot_infer": "exact foot pressure and subtle weight transfers",
+  "music_heard": {
+   "instruments": [
+    "percussion",
+    "piano"
+   ],
+   "vocals": "none",
+   "tempo_feel": "moderate",
+   "meter_feel": "duple"
+  },
+  "signature_moments": [
+   {
+    "start_s": 21,
+    "end_s": 42,
+    "what": "couple dancing side by side and turning with counts of one two three four and"
+   }
+  ]
+ },
+ "verification": "model_candidate",
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-27T17:22:15Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "a couple performing the Turkish Towel figure with guapacha timing",
+    "why": "The video demonstrates a specific cha-cha-cha figure using the syncopated guapacha timing, which matches the library's description of guapacha as a rhythmic device.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
+}

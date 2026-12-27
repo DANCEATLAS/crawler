@@ -2,7 +2,7 @@
  "slug": "tamborito-panama",
  "version": 4,
  "fingerprint": "b58e805e911bbf40",
- "asked_at": "2026-12-26T17:39:21Z",
+ "asked_at": "2026-12-27T17:37:34Z",
  "human_verified": false,
  "read_against": [
   {
@@ -36,18 +36,91 @@
  "not_fetched": [],
  "control": {
   "how": "a statement of this dance with its year changed",
-  "came_out": "not asked about"
+  "came_out": "not stated by any source"
  },
- "readers": [],
- "statements": [],
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "The tamborito is a traditional folk music and dance of Panama dating back to the 17th century.",
+   "stands_on": "https://en.wikipedia.org/wiki/Tamborito",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Panama's most famous tamborito was written in 1918 by Juan Pastor Paredes and put to music by Carmen Lagnon.",
+   "stands_on": "https://en.wikipedia.org/wiki/Tamborito",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The performance features a solo female singer called the cantalante who leads the vocal coplas.",
+   "stands_on": "https://en.wikipedia.org/wiki/Tamborito",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Three native cowhide-headed drums are used: the caja, repujador, and repicador.",
+   "stands_on": "https://en.wikipedia.org/wiki/Tamborito",
+   "said_too": [],
+   "said_otherwise": [
+    {
+     "source": "https://archive.org/details/ERIC_ED342705",
+     "kind": "book",
+     "the_same_encyclopedia": false,
+     "quote": "The African musical quality of the tuna is clearly reflected in the performing forces and style (caja [snare drum), repicador and piyador (cone-shaped, single-headed drums], tambora [double-headed], female soloist [cantadora alante], and chorus in call-and-response pattern, and in its multilayered, polyrhythmic activit"
+    }
+   ]
+  },
+  {
+   "text": "The female dancer responds to drum knocks with three curtseys known as quiebres.",
+   "stands_on": "https://en.wikipedia.org/wiki/Tamborito",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The male dancer opens the dance by kneeling three times in gestures called golpes magistrales.",
+   "stands_on": "https://en.wikipedia.org/wiki/Tamborito",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Women wear an embroidered gown called la pollera and men wear el montuno costume.",
+   "stands_on": "https://en.wikipedia.org/wiki/Tamborito",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The tamborito is conventionally considered the national dance and music genre of Panama.",
+   "stands_on": "https://es.wikipedia.org/wiki/Tamborito",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Tuna is the term used when tamborito is performed in street parades or comparsas.",
+   "stands_on": "https://archive.org/details/ERIC_ED342705",
+   "said_too": [],
+   "said_otherwise": []
+  }
+ ],
  "tally": {
-  "offered": 0,
+  "offered": 1,
   "names_nothing": 0,
   "from_its_own_source": 0,
-  "not_in_the_source": 0
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 2,
+  "same": 0,
+  "otherwise": 1,
+  "part": 0,
+  "no": 0,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
  },
  "refused": [],
- "verdict": "failed",
+ "verdict": "read",
  "scholarship_asked": true,
  "scholarship": {
   "openalex": "not asked: it answers only with a key, and none is set",

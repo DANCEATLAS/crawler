@@ -8,25 +8,25 @@
         "madhalam",
         "idakka"
       ],
-      "meter": "Traditional Indian classical talas",
+      "meter": "metrical verses structured around Carnatic ragas and rhythmic drum patterns",
       "mood_keywords": [
-        "heroic",
         "dramatic",
+        "epic",
+        "reverent",
         "intense",
-        "percussive",
-        "epic"
+        "rhythmic"
       ],
-      "musical_form": "Alternation of sloka (metrical third-person narrative verse) and pada (first-person lyrical dialogue)",
+      "musical_form": "Operatic narration alternating metrical Sloka (third-person verse) and Pada (character dialogue)",
       "reference_recordings": [],
-      "rhythm_pattern": "Chempata rhythm and other metered tala cycles corresponding to dramatic action",
-      "sound_description": "A roaring, textured wall of percussion led by the crisp, piercing strikes of the vertical chenda and the deep resonance of the horizontal madhalam, interwoven with the oscillating tones of the idakka. Above the continuous rhythmic cycles, trained vocalists project sustained, emotive verses in the sopanam style, varying dynamic tension to match heroic battles, sorrowful pleas, and demonic rages.",
+      "rhythm_pattern": "chempata rhythm and stylized percussion patterns matching choreographic sequences",
+      "sound_description": "Resonant dual drumming featuring the deep, resonant strikes of the horizontal madhalam paired with the sharp, driving metallic crack of the vertical chenda, over which high-pitched vocalists chant devotional verses.",
       "tempo_bpm": "not described in sources",
-      "vocal_style": "Operatic Sanskritised Malayalam and Manipravalam singing in Carnatic ragas and sopanam sangitam style"
+      "vocal_style": "Sopanam sangitam and Carnatic vocal styles in Sanskritized Malayalam (Manipravalam)"
     },
     "teaching": {}
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "b19974b4d7bbda6b1a4907994d01844fc8e5fd5cc54929c36028db2f713a257c",
+  "fingerprint": "43fa9abdd755076842738c4627c2f8cc12175f90b965fb579a261394e201e6a3",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -34,7 +34,9 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Investigate: What are the precise footwork counts and rhythmic syllabic patterns (vaithari/solkattu) for the Kalasham units danced in Chempata rhythm? Evidence needed: Textual analysis of Kathakali choreographic manuals and Kalamandalam instructional curricula."
+      "movement: footwork",
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: What are the precise footwork counts and rhythmic syllabic patterns (vaithari/solkattu) for the Kalasham units danced in Chempata rhythm? Evidence needed: Textual analysis of Kalamandalam instructional manuals or video-based choreographic breakdowns of Kathakali Kalasham sequences."
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -50,8 +52,7 @@
     ],
     "video": [
       "Timestamped movement and teaching evidence with observation limits",
-      "Compare independent teachers/variants; preserve unique methods",
-      "Investigate: How are the subtle eye-flicker techniques (drishti bhedas) and unilateral facial muscle contractions documented for high-definition camera tracking? Evidence needed: Close-up archival footage of Kalamandalam masters executing the navarasas."
+      "Compare independent teachers/variants; preserve unique methods"
     ]
   },
   "id": "atlas:kathakali",
@@ -65,21 +66,12 @@
   "open_questions": [
     {
       "domain": "research",
-      "id": "4c23bf5cf32ce814",
-      "next_evidence": "Textual analysis of Kathakali choreographic manuals and Kalamandalam instructional curricula.",
+      "id": "bc7d6129fa6c635c",
+      "next_evidence": "Textual analysis of Kalamandalam instructional manuals or video-based choreographic breakdowns of Kathakali Kalasham sequences.",
       "question": "What are the precise footwork counts and rhythmic syllabic patterns (vaithari/solkattu) for the Kalasham units danced in Chempata rhythm?",
       "source": "https://en.wikipedia.org/wiki/Kathakali",
       "status": "candidate_unreviewed",
-      "why_needed": "Essential for providing an interactive stepping and tempo breakdown in digital teaching modules."
-    },
-    {
-      "domain": "video",
-      "id": "60c8ac2790f9c8f8",
-      "next_evidence": "Close-up archival footage of Kalamandalam masters executing the navarasas.",
-      "question": "How are the subtle eye-flicker techniques (drishti bhedas) and unilateral facial muscle contractions documented for high-definition camera tracking?",
-      "source": "https://es.wikipedia.org/wiki/Kathakali",
-      "status": "candidate_unreviewed",
-      "why_needed": "Computer vision motion tracking requires clear optical standards to differentiate subtle expressive variation from technical errors in facial acting."
+      "why_needed": "Required to build interactive step-by-step learning modules and footwork timing validation for Kathakali choreographic units."
     }
   ],
   "research_file": "research_results/kathakali.json",
@@ -98,7 +90,8 @@
     "https://es.wikipedia.org/wiki/Kathakali",
     "https://fr.wikipedia.org/wiki/Kathakali",
     "https://de.wikipedia.org/wiki/Kathakali",
-    "https://it.wikipedia.org/wiki/Kathakali"
+    "https://it.wikipedia.org/wiki/Kathakali",
+    "https://archive.org/details/kathakalidance00cent"
   ],
   "state": "teaching_withheld",
   "video_evidence": []

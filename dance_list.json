@@ -686,8 +686,8 @@
   "country": "Uganda",
   "publish": true,
   "has_hero": true,
-  "is_sacred": true,
-  "ruled": "held"
+  "is_sacred": false,
+  "ruled": "open"
  },
  {
   "slug": "ambasse-bey",
@@ -1332,7 +1332,7 @@
   "wikipedia": "https://en.wikipedia.org/wiki/Azerbaijani_dances",
   "country": "Azerbaijan",
   "publish": true,
-  "has_hero": false,
+  "has_hero": true,
   "is_sacred": false,
   "ruled": null
  },
@@ -1940,8 +1940,8 @@
   "country": "Italy",
   "publish": true,
   "has_hero": true,
-  "is_sacred": true,
-  "ruled": "held"
+  "is_sacred": false,
+  "ruled": "open"
  },
  {
   "slug": "ballos",
@@ -2969,8 +2969,8 @@
   "country": "USA",
   "publish": true,
   "has_hero": true,
-  "is_sacred": true,
-  "ruled": "held"
+  "is_sacred": false,
+  "ruled": "open"
  },
  {
   "slug": "bitti-harey",
@@ -4630,7 +4630,7 @@
   "wikipedia": "https://en.wikipedia.org/wiki/Cari%C3%B1osa",
   "country": "Philippines",
   "publish": true,
-  "has_hero": false,
+  "has_hero": true,
   "is_sacred": false,
   "ruled": null
  },
@@ -6870,14 +6870,17 @@
   "slug": "danza-de-la-pluma",
   "name": "Danza de la Pluma",
   "aliases": [
-   "Danza de la Pluma"
+   "Danza de la Pluma",
+   "Danza de las Plumas",
+   "Danza de la Conquista",
+   "baile de la pluma"
   ],
-  "wikipedia": "",
+  "wikipedia": "https://en.wikipedia.org/wiki/Danza_Mexi%27cayotl",
   "country": "Mexico",
   "publish": true,
   "has_hero": true,
-  "is_sacred": false,
-  "ruled": "open"
+  "is_sacred": true,
+  "ruled": "held"
  },
  {
   "slug": "danza-de-las-tijeras",
@@ -7013,8 +7016,8 @@
   "country": "Spain",
   "publish": true,
   "has_hero": true,
-  "is_sacred": false,
-  "ruled": "open"
+  "is_sacred": true,
+  "ruled": "held"
  },
  {
   "slug": "dappankuthu",
@@ -10345,6 +10348,7 @@
    "Serbian hasapiko",
    "Grigoro hasapiko",
    "Makellarikos horos",
+   "Makellarios horos",
    "Kasap havasi"
   ],
   "wikipedia": "https://en.wikipedia.org/wiki/Hasapiko",
@@ -10352,7 +10356,7 @@
   "publish": true,
   "has_hero": true,
   "is_sacred": false,
-  "ruled": "open"
+  "ruled": null
  },
  {
   "slug": "hayachine-kagura",
@@ -17117,7 +17121,7 @@
   "publish": true,
   "has_hero": true,
   "is_sacred": false,
-  "ruled": "held"
+  "ruled": null
  },
  {
   "slug": "modern-dance-in-the-united-states",
@@ -25113,7 +25117,7 @@
   "wikipedia": "https://en.wikipedia.org/wiki/Tovlama",
   "country": "Iran",
   "publish": true,
-  "has_hero": false,
+  "has_hero": true,
   "is_sacred": false,
   "ruled": null
  },

@@ -95,8 +95,8 @@ _Counted every night by `places` from the map kept by hand (`pipeline_state/plac
 
 1. The places: 86 places where knowledge about dances lives are on the map, in 15 kinds. The night reads 19. 24 are free to read and are not read; 8 wait for a step of the owner's; 19 are closed; 16 were never asked.
 2. The taking: of the 19 places read, what the place says is taken from 11; 3 are read only for whether they state what a profile already states; 5 are only looked at or measured.
-3. The one body: of 1604 published dances, 675 are known in one way only, by words. Two kinds of source speak of the same subject of a dance 4276 times, and nothing compares them 3788 times. Of 10767 statements in words, 99 are held by a second kind of source.
-4. To the agent: 252 dances have a small ready file for an agent; 252 of those files say, subject by subject, what stands behind what they state, and in 110 a second kind of source holds something; 0 agents were ever given the door.
+3. The one body: of 1605 published dances, 673 are known in one way only, by words. Two kinds of source speak of the same subject of a dance 4286 times, and nothing compares them 3725 times. Of 10772 statements in words, 99 are held by a second kind of source.
+4. To the agent: 254 dances have a small ready file for an agent; 254 of those files say, subject by subject, what stands behind what they state, and in 116 a second kind of source holds something; 0 agents were ever given the door.
 
 **The walls, and whose each is to move**
 - The assistant works only when the owner writes, and once a month. The night's machine repeats what it was built to do; it does not make itself better. _The owner's: regular work for the assistant, once the next wall has moved_
@@ -111,7 +111,9 @@ _Counted every night by `places` from the map kept by hand (`pipeline_state/plac
 
 ## What moved in the last seven days
 
-better: 64, worse: 9, new: 140, gone: 0
+better: 66, worse: 9, new: 142, gone: 0
+- better: **N.stage.feet** from unknown to nightly (2026-12-27)
+- better: **X.chair.childrens_safety_regulator** from nothing to partial (2026-12-27)
 - better: **A11.18.6** from paper to partial (2026-12-27)
 - better: **A11.18.5** from paper to partial (2026-12-27)
 - better: **A11.18.2** from nothing to partial (2026-12-27)
@@ -120,20 +122,18 @@ better: 64, worse: 9, new: 140, gone: 0
 - better: **A11.24** from paper to nightly (2026-12-27)
 - better: **C7.6** from paper to partial (2026-12-27)
 - better: **C7.5** from paper to nightly (2026-12-27)
-- better: **M6.3** from partial to nightly (2026-12-27)
-- better: **X.chair.voice_agent_engineer** from nothing to partial (2026-12-26)
-- and 63 more: `CHECKLIST.md` has each
+- and 65 more: `CHECKLIST.md` has each
 
 ## What waits for a session
 
-- Lines the machine proposed and a second model confirmed, to be adopted or thrown out by a session: 17.
+- Lines the machine proposed and a second model confirmed, to be adopted or thrown out by a session: 19.
   - **P5.m1** Joint stress metrics for specific physical conditions like prosthetic hips are mapped to ensure safe movement instruction.
   - **T12.m1** A defined set of benchmark dialogue prompts that test the agent's ability to handle frustration and confusion.
   - **T12.m2** A grading script that checks if the agent's replies violate any safety or medical advice rules.
   - **E5.m1** Recognizing a bored learner who has not yet walked away
   - **X1.6.1.m1** Each fact carries its precise geographic place, date of record, cultural group, and specific dance variant version.
-  - and 12 more: `CHECKLIST.md` has each
-- Candidates of the red team waiting for a judgement: 48.
+  - and 14 more: `CHECKLIST.md` has each
+- Candidates of the red team waiting for a judgement: 55.
 - Lines never gone over by a session: 814.
 - What only the owner can decide, and is not decided:
   - **Q3** How many dances must stand ready at the launch: all that may be taught, or a first set that is whole? (never put to him)
@@ -663,13 +663,13 @@ Each is bound to a thing the machine makes or keeps (a stage of the night, a sub
 - `hole`: 128 lines: 0 work, 0 in part, 128 do not
 - `board`: 110 lines: 41 work, 35 in part, 34 do not
 - `ledger`: 92 lines: 0 work, 0 in part, 92 do not
-- `stage`: 49 lines: 32 work, 12 in part, 5 do not
+- `stage`: 49 lines: 33 work, 12 in part, 4 do not
 - `need`: 44 lines: 0 work, 15 in part, 29 do not
 - `practice`: 43 lines: 0 work, 43 in part, 0 do not
 - `drill`: 40 lines: 4 work, 18 in part, 18 do not
 - `card`: 29 lines: 0 work, 14 in part, 15 do not
-- `chair`: 27 lines: 0 work, 15 in part, 12 do not
+- `chair`: 27 lines: 0 work, 16 in part, 11 do not
 - `watch`: 19 lines: 0 work, 8 in part, 11 do not
 - `workflow`: 13 lines: 0 work, 0 in part, 13 do not
 
-_This page is 76841 characters long. The limit a session chose for it is 80000: past that, it is no longer read in full by rule, and the page or the limit has to change._
+_This page is 76855 characters long. The limit a session chose for it is 80000: past that, it is no longer read in full by rule, and the page or the limit has to change._

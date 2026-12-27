@@ -1,10 +1,11 @@
 {
  "youtube_id": "ay8fUVpLyEk",
- "slug": "hasaposerviko",
- "dance": "Hasaposerviko",
+ "slug": "hasapiko",
+ "dance": "Hasapiko",
  "kind": "performance",
- "analysed_at": "2026-11-27T21:02:52Z",
+ "analysed_at": "2026-12-27T17:19:04Z",
  "url": "https://www.youtube.com/watch?v=ay8fUVpLyEk",
+ "identity_card": false,
  "observation_window": {
   "start_s": 0,
   "end_s": 300,
@@ -14,22 +15,20 @@
  },
  "status": "ok",
  "observation": {
-  "setting": "A tavern or bar interior with brick decor, tables, chairs, and a bar counter in the background, where patrons sit and watch",
-  "dancers": "Three dancers: one woman flanked by two men, dressed in casual 1960s style clothing",
-  "formation_and_space": "A line formation holding hands at shoulder height, dancing facing forward on a cleared floor space",
-  "posture": "Upright torso, relaxed knees, weight shifting actively between feet on each step",
-  "footwork": "Stepping side to side, crossing feet behind or in front, lifting and bending knees on beats with rhythmic stamping",
-  "arms_and_hands": "Arms extended horizontally to the sides, hands holding the shoulders or arms of adjacent dancers in a line hold",
-  "hips_and_torso": "Upper body remains relatively upright and stable while legs execute steps and kicks",
-  "partnering": "Side-by-side line hold with dancers connected by the shoulders/arms, no independent partner coupling",
-  "levels_jumps_turns": "Dancers execute deep knee bends (squats) in unison, rhythmic lifting of legs, and occasional low turns or pivots",
-  "costume_and_props": "Woman wears a cream-colored knit dress with ruffled hem and white heeled shoes; men wear dark pants and shirts with caps",
-  "cannot_infer": "Exact foot-to-floor weight transfer details are obscured by low video resolution and camera cuts.",
+  "setting": "A bar or tavern with a brick wall, tables, and chairs; patrons are sitting and watching.",
+  "dancers": "Three dancers: one woman and two men.",
+  "formation_and_space": "A line of three dancers, with the woman in the center, holding each other's shoulders.",
+  "posture": "Upright torso, knees slightly bent, weight shifts between feet.",
+  "footwork": "The dancers perform a series of steps, including side-to-side movements, kicks, and hops, all in sync with the music's rhythm.",
+  "arms_and_hands": "The dancers hold each other's shoulders with arms extended to the sides.",
+  "hips_and_torso": "The torso remains relatively still, with some slight swaying.",
+  "partnering": "The dancers are in a line, holding each other's shoulders, moving as a unit.",
+  "levels_jumps_turns": "The dancers perform squats and hops, maintaining a consistent level.",
+  "costume_and_props": "The woman wears a light-colored dress with a ruffled skirt, and the men wear dark shirts and pants with caps.",
+  "cannot_infer": "The exact weight transfer and footwork details are difficult to discern due to the video's resolution.",
   "music_heard": {
    "instruments": [
-    "bouzouki",
-    "guitar",
-    "bass"
+    "bouzouki"
    ],
    "vocals": "none",
    "tempo_feel": "moderate",
@@ -37,32 +36,27 @@
   },
   "signature_moments": [
    {
-    "start_s": 21,
+    "start_s": 20,
     "end_s": 30,
-    "what": "The trio forms a straight line holding shoulders, stepping sideways with knee lifts in unison."
+    "what": "The dancers move in a line, performing a series of synchronized steps and kicks."
    },
    {
-    "start_s": 39,
-    "end_s": 43,
-    "what": "All three dancers drop simultaneously into a deep knee bend while maintaining their line hold."
-   },
-   {
-    "start_s": 198,
-    "end_s": 204,
-    "what": "The dancers descend into a synchronized low squat, then rise back up into upright stepping."
+    "start_s": 200,
+    "end_s": 205,
+    "what": "The dancers perform a synchronized squat while holding each other's shoulders."
    }
   ]
  },
  "verification": "model_candidate",
- "attempts": 2,
+ "attempts": 3,
  "identity": {
   "version": 2,
-  "asked_at": "2026-12-06T20:25:23Z",
+  "asked_at": "2026-12-27T17:21:28Z",
   "readings": [
    {
     "verdict": "this_dance",
-    "shows": "A line dance featuring slow and fast hasapiko styles",
-    "why": "The video demonstrates the transition from slow to fast hasapiko, which includes the hasaposerviko style described as the fast 2/4 version of the dance.",
+    "shows": "A traditional Greek Hasapiko dance performed in a tavern setting.",
+    "why": "The formation, shoulder-hold, synchronized footwork, and bouzouki music are characteristic of the Hasapiko dance.",
     "model": "gemini-3.1-flash-lite"
    }
   ],

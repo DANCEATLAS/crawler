@@ -6,9 +6,9 @@
  "teacher": "Jessica Valant",
  "teacher_key": "jessica-valant",
  "teacher_score": 38.5,
- "analysed_at": "2026-11-26T20:44:44Z",
+ "analysed_at": "2026-12-27T17:01:01Z",
  "url": "https://www.youtube.com/watch?v=uth_9K3EmDI",
- "comments_read": 60,
+ "comments_read": 0,
  "schema": 3,
  "window": {
   "start_s": 0,
@@ -17,8 +17,8 @@
   "human_verified": false
  },
  "method": {
-  "teacher_system": "The teacher introduces a balance routine using a chair for support. She demonstrates strengthening, mobility, and weight-shifting exercises, gradually encouraging learners to reduce support and practice mindfully.",
-  "signature": "Integrating daily physical therapy principles with explicit encouragement to progress toward unsupported balance.",
+  "teacher_system": "The teacher guides learners through a sequence of standing balance, weight shifts, leg lifts, and stretches using a chair for support.",
+  "signature": "Emphasizing physical therapy principles and long-term balance building rather than quick fixes.",
   "screen": {
    "views": [
     "front",
@@ -29,74 +29,68 @@
   },
   "practices": [
    {
-    "tag": "chunking",
-    "t": "0:47",
-    "what": "Raises up onto toes and lowers back down holding onto a chair for balance support."
+    "tag": "layering",
+    "t": "0:46",
+    "what": "Raises up onto toes while holding onto a chair."
    },
    {
-    "tag": "chunking",
+    "tag": "layering",
     "t": "1:46",
-    "what": "Performs small knee bends in place to build hip, knee, and ankle mobility."
+    "what": "Performs mini squats with chair support for lower body mobility."
    },
    {
-    "tag": "chunking",
+    "tag": "layering",
     "t": "2:52",
-    "what": "Stands facing sideways, holding a chair, and lifts the outside knee up and down."
+    "what": "Lifts alternate knees to practice single leg balance and weight shifting."
    },
    {
-    "tag": "chunking",
-    "t": "3:55",
-    "what": "Marches slowly side to side, practicing weight shifting and posture control."
+    "tag": "layering",
+    "t": "5:25",
+    "what": "Lifts legs out to the side for lateral stability."
    },
    {
-    "tag": "chunking",
-    "t": "5:23",
-    "what": "Lifts the outside leg out to the side to work on hip mobility and standing leg strength."
+    "tag": "layering",
+    "t": "6:19",
+    "what": "Performs hip circles with knee lifts for hip mobility."
    },
    {
-    "tag": "chunking",
-    "t": "6:10",
-    "what": "Lifts the knee, opens it out to the side, and brings it down forward."
-   },
-   {
-    "tag": "chunking",
-    "t": "8:38",
-    "what": "Steps into a lunge stance to stretch the back calf while holding the chair."
+    "tag": "layering",
+    "t": "8:39",
+    "what": "Performs a calf stretch in a lunge position using a chair."
    }
   ],
   "adaptations": [
    {
-    "t": "1:15",
-    "difficulty": "holding onto the chair",
-    "adjustment": "try doing this without holding on to anything at all",
-    "kind": "harder"
+    "t": "0:33",
+    "difficulty": "Standing without support",
+    "adjustment": "Use a chair, kitchen counter, bathroom counter, or wall for support",
+    "kind": "easier"
    },
    {
-    "t": "1:21",
-    "difficulty": "keeping eyes open during balance work",
-    "adjustment": "close your eyes and see how it feels",
-    "kind": "harder"
+    "t": "1:45",
+    "difficulty": "Deep squats",
+    "adjustment": "Keep the squat really small without sitting back deep",
+    "kind": "easier"
    },
    {
     "t": "3:34",
-    "difficulty": "doing exercises barefoot",
-    "adjustment": "wear those tennis shoes if you like having some foot support",
-    "kind": "other"
+    "difficulty": "Barefoot balance",
+    "adjustment": "Wear tennis shoes for foot support or comfort",
+    "kind": "different_body"
    },
    {
     "t": "8:51",
-    "difficulty": "holding onto a chair for stretches",
-    "adjustment": "you don't have to hold on if you don't have anything available",
-    "kind": "other"
+    "difficulty": "Needing chair support for stretching",
+    "adjustment": "Do not have to hold on if nothing is available",
+    "kind": "easier"
    }
   ],
   "entry_points": [
-   "feet_first",
-   "rhythm_first"
+   "feet_first"
   ],
   "pace": {
    "talk_vs_move": "balanced",
-   "seconds_before_first_movement": 46,
+   "seconds_before_first_movement": 41,
    "pieces_taught": 5
   },
   "mentor": {
@@ -109,7 +103,7 @@
    "beliefs": [
     {
      "t": "0:12",
-     "belief": "Balance is essential for everyone's health and longevity, and short daily routines can significantly improve it.",
+     "belief": "Balance exercises are crucial for daily function and longevity as we age.",
      "about": "who_can_dance"
     },
     {
@@ -164,40 +158,16 @@
    "what_stays": "This teacher leaves the learner feeling capable of improving their balance through steady, daily practice without fear of mistakes."
   },
   "learner_voice": {
-   "struggles": [
-    {
-     "theme": "Poor balance due to age, medical conditions, or injuries",
-     "tag": "other",
-     "count": 18
-    }
-   ],
-   "clicked": [
-    {
-     "theme": "Straightforward instruction without fluff and easy to follow",
-     "tag": "other",
-     "count": 6
-    }
-   ],
-   "requests": [
-    {
-     "theme": "Access to full length workouts and programs",
-     "tag": "other",
-     "count": 1
-    }
-   ],
-   "meant": [
-    {
-     "theme": "Helped improve balance and daily mobility",
-     "tag": "other",
-     "count": 15
-    }
-   ]
+   "struggles": [],
+   "clicked": [],
+   "requests": [],
+   "meant": []
   },
-  "limits": "The video shows only upper and lower body movements in a home setting using a single chair and mat."
+  "limits": "No learner comments were provided to analyze learner voice or specific community struggles."
  },
  "kind": "lesson",
  "status": "ok",
- "attempts": 2,
+ "attempts": 3,
  "mentor_look": {
   "at": "2026-11-26T20:47:45Z",
   "attempts": 1,

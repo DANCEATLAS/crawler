@@ -26227,29 +26227,42 @@
   "history": []
  },
  "carinosa-philippines": {
-  "checked_at": "2026-12-26T17:12:26Z",
-  "hero": "AoizcZ2Sqh4",
-  "verdict": "fail",
-  "hard_fail": [
-   "another_dance"
-  ],
+  "checked_at": "2026-12-27T16:56:53Z",
+  "hero": "QKEyBmk6D_g",
+  "verdict": "pass",
+  "hard_fail": [],
   "soft_fail": [],
   "checks": {
-   "another_dance": "a group folk dance performance without partners or props; A line dance or fitness routine to folk music"
+   "exists": true,
+   "embeddable": true,
+   "duration_ok": true,
+   "hd": true,
+   "not_music_video": true,
+   "not_movie": true,
+   "not_live": true,
+   "named": true,
+   "dance_visible": true,
+   "not_talking_head": true,
+   "not_poster": true,
+   "not_vertical": true,
+   "camera_ok": true,
+   "safe": true,
+   "looks_like_dance": true,
+   "vision_quality": 8
   },
   "vision": {
    "dance_visible": true,
-   "people_count": 5,
+   "people_count": 2,
    "talking_head": false,
    "text_poster_or_graphic": false,
    "music_video_or_concert_crowd": false,
    "vertical_phone_video": false,
-   "camera_quality": "steady_amateur",
+   "camera_quality": "professional",
    "traditional_or_authentic_context": true,
    "unsafe_or_explicit": false,
    "looks_like_named_dance": "yes",
-   "quality": 6,
-   "reason": "Five women performing a folk dance in a garden setting, wearing casual clothes instead of traditional costumes."
+   "quality": 8,
+   "reason": "Dancers performing the traditional Cariñosa dance with a handkerchief in authentic colonial-era attire."
   },
   "history": [
    {
@@ -26260,9 +26273,7 @@
      "not_poster"
     ]
    }
-  ],
-  "remove_from_db": true,
-  "namesake": true
+  ]
  },
  "ceili-dance": {
   "checked_at": "2026-11-07T17:37:48Z",
@@ -28888,30 +28899,15 @@
   "history": []
  },
  "gambhira-bangladesh": {
-  "checked_at": "2026-11-08T17:21:03Z",
+  "checked_at": "2026-12-27T17:21:42Z",
   "hero": "0qm5DHnt8xU",
-  "verdict": "pass",
-  "hard_fail": [],
-  "soft_fail": [
-   "named"
+  "verdict": "fail",
+  "hard_fail": [
+   "another_dance"
   ],
+  "soft_fail": [],
   "checks": {
-   "exists": true,
-   "embeddable": true,
-   "duration_ok": true,
-   "hd": true,
-   "not_music_video": true,
-   "not_movie": true,
-   "not_live": true,
-   "named": false,
-   "dance_visible": true,
-   "not_talking_head": true,
-   "not_poster": true,
-   "not_vertical": true,
-   "camera_ok": true,
-   "safe": true,
-   "looks_like_dance": true,
-   "vision_quality": 10
+   "another_dance": "Gomira mask dance of North Bengal; Gomira mask dance of West Bengal"
   },
   "vision": {
    "dance_visible": true,
@@ -28927,7 +28923,9 @@
    "quality": 10,
    "reason": "High-quality professional photograph showing performers in traditional Gomira masks and costumes in an outdoor setting."
   },
-  "history": []
+  "history": [],
+  "remove_from_db": true,
+  "namesake": true
  },
  "ganggangsullae-korea": {
   "checked_at": "2026-11-08T17:21:05Z",
@@ -29112,30 +29110,15 @@
   "history": []
  },
  "ghoomar-india": {
-  "checked_at": "2026-11-08T17:21:24Z",
+  "checked_at": "2026-12-27T17:22:00Z",
   "hero": "9L7sQHXsvkU",
-  "verdict": "pass",
-  "hard_fail": [],
-  "soft_fail": [
-   "named"
+  "verdict": "fail",
+  "hard_fail": [
+   "another_dance"
   ],
+  "soft_fail": [],
   "checks": {
-   "exists": true,
-   "embeddable": true,
-   "duration_ok": true,
-   "hd": true,
-   "not_music_video": true,
-   "not_movie": true,
-   "not_live": true,
-   "named": false,
-   "dance_visible": true,
-   "not_talking_head": true,
-   "not_poster": true,
-   "not_vertical": true,
-   "camera_ok": true,
-   "safe": true,
-   "looks_like_dance": true,
-   "vision_quality": 10
+   "another_dance": "Bollywood film-style choreography based on the movie Padmaavat; Bollywood film choreography inspired by Ghoomar"
   },
   "vision": {
    "dance_visible": true,
@@ -29151,7 +29134,9 @@
    "quality": 10,
    "reason": "High-quality professional thumbnail showing a dancer performing Ghoomar in traditional attire."
   },
-  "history": []
+  "history": [],
+  "remove_from_db": true,
+  "namesake": true
  },
  "gigue": {
   "checked_at": "2026-11-08T17:21:26Z",
@@ -37319,13 +37304,15 @@
   "history": []
  },
  "sanam-uyghur": {
-  "checked_at": "2026-12-26T16:29:38Z",
-  "hero": "6hRUoaXM4Vc",
+  "checked_at": "2026-12-27T16:56:58Z",
+  "hero": "lwgefAYXOtM",
   "verdict": "fail",
   "hard_fail": [
    "looks_like_dance"
   ],
-  "soft_fail": [],
+  "soft_fail": [
+   "not_vertical"
+  ],
   "checks": {
    "exists": true,
    "embeddable": true,
@@ -37338,11 +37325,11 @@
    "dance_visible": true,
    "not_talking_head": true,
    "not_poster": true,
-   "not_vertical": true,
+   "not_vertical": false,
    "camera_ok": true,
    "safe": true,
    "looks_like_dance": false,
-   "vision_quality": 8
+   "vision_quality": 7
   },
   "vision": {
    "dance_visible": true,
@@ -37350,13 +37337,13 @@
    "talking_head": false,
    "text_poster_or_graphic": false,
    "music_video_or_concert_crowd": false,
-   "vertical_phone_video": false,
-   "camera_quality": "professional",
+   "vertical_phone_video": true,
+   "camera_quality": "steady_amateur",
    "traditional_or_authentic_context": false,
    "unsafe_or_explicit": false,
    "looks_like_named_dance": "no",
-   "quality": 8,
-   "reason": "Television dance show performance, not the traditional Uyghur Sanam dance."
+   "quality": 7,
+   "reason": "This is a modern Bollywood-style dance choreography, not the traditional Uyghur Sanam dance."
   },
   "history": [],
   "remove_from_db": false
@@ -48514,31 +48501,15 @@
   "history": []
  },
  "aragonaise": {
-  "checked_at": "2026-12-19T17:09:09Z",
+  "checked_at": "2026-12-27T17:22:50Z",
   "hero": "qFG5zGlEfEI",
-  "verdict": "pass",
+  "verdict": "fail",
   "hard_fail": [
-   "dance_visible",
-   "looks_like_dance"
+   "another_dance"
   ],
   "soft_fail": [],
   "checks": {
-   "exists": true,
-   "embeddable": true,
-   "duration_ok": true,
-   "hd": true,
-   "not_music_video": true,
-   "not_movie": true,
-   "not_live": true,
-   "named": true,
-   "dance_visible": true,
-   "not_talking_head": true,
-   "not_poster": true,
-   "not_vertical": true,
-   "camera_ok": true,
-   "safe": true,
-   "looks_like_dance": true,
-   "vision_quality": 8
+   "another_dance": "a modern flamenco-inspired stage choreography to Bizet's Carmen music; Carmen suite choreography by Maria Rääk"
   },
   "vision": {
    "dance_visible": true,
@@ -48565,7 +48536,8 @@
     ]
    }
   ],
-  "replaced_from": "3K8Wi6Vm05s"
+  "remove_from_db": true,
+  "namesake": true
  },
  "azerbaijani-folk-dance": {
   "checked_at": "2026-11-15T18:01:03Z",
@@ -65397,33 +65369,44 @@
   "history": []
  },
  "tovlama": {
-  "checked_at": "2026-12-26T17:12:31Z",
-  "hero": "iebWaQMkO84",
-  "verdict": "fail",
-  "hard_fail": [
-   "another_dance"
-  ],
+  "checked_at": "2026-12-27T16:57:15Z",
+  "hero": "2X3ybhU6JrY",
+  "verdict": "pass",
+  "hard_fail": [],
   "soft_fail": [],
   "checks": {
-   "another_dance": "informal social dancing at an evening event; A casual social dance party to a pop song"
+   "exists": true,
+   "embeddable": true,
+   "duration_ok": true,
+   "hd": true,
+   "not_music_video": true,
+   "not_movie": true,
+   "not_live": true,
+   "named": true,
+   "dance_visible": true,
+   "not_talking_head": true,
+   "not_poster": true,
+   "not_vertical": true,
+   "camera_ok": true,
+   "safe": true,
+   "looks_like_dance": true,
+   "vision_quality": 8
   },
   "vision": {
    "dance_visible": true,
-   "people_count": 5,
+   "people_count": 15,
    "talking_head": false,
    "text_poster_or_graphic": false,
-   "music_video_or_concert_crowd": false,
-   "vertical_phone_video": true,
-   "camera_quality": "shaky_or_blurry",
-   "traditional_or_authentic_context": false,
+   "music_video_or_concert_crowd": true,
+   "vertical_phone_video": false,
+   "camera_quality": "steady_amateur",
+   "traditional_or_authentic_context": true,
    "unsafe_or_explicit": false,
-   "looks_like_named_dance": "unsure",
-   "quality": 3,
-   "reason": "Blurry vertical video of people dancing at an event, unclear if it is the Tovlama dance."
+   "looks_like_named_dance": "yes",
+   "quality": 8,
+   "reason": "The video shows a group performing a traditional Azerbaijani folk dance in a public festival setting."
   },
-  "history": [],
-  "remove_from_db": true,
-  "namesake": true
+  "history": []
  },
  "baile-chino": {
   "checked_at": "2026-11-30T23:55:17Z",
@@ -73500,13 +73483,15 @@
   "history": []
  },
  "saang": {
-  "checked_at": "2026-12-26T16:29:56Z",
-  "hero": "JDVPbMpiQHs",
+  "checked_at": "2026-12-27T16:57:20Z",
+  "hero": "41O95akQ8CU",
   "verdict": "fail",
   "hard_fail": [
    "looks_like_dance"
   ],
-  "soft_fail": [],
+  "soft_fail": [
+   "not_vertical"
+  ],
   "checks": {
    "exists": true,
    "embeddable": true,
@@ -73519,7 +73504,7 @@
    "dance_visible": true,
    "not_talking_head": true,
    "not_poster": true,
-   "not_vertical": true,
+   "not_vertical": false,
    "camera_ok": true,
    "safe": true,
    "looks_like_dance": false,
@@ -73527,17 +73512,17 @@
   },
   "vision": {
    "dance_visible": true,
-   "people_count": 1,
+   "people_count": 2,
    "talking_head": false,
    "text_poster_or_graphic": false,
    "music_video_or_concert_crowd": false,
-   "vertical_phone_video": false,
-   "camera_quality": "professional",
+   "vertical_phone_video": true,
+   "camera_quality": "steady_amateur",
    "traditional_or_authentic_context": false,
    "unsafe_or_explicit": false,
    "looks_like_named_dance": "no",
    "quality": 7,
-   "reason": "Title mentions Nagada Sang Dhol song and Navratri, depicting Garba/Dandiya dance rather than Saang folk theatre."
+   "reason": "The video shows a modern Garba dance trend, not the traditional Saang folk dance-theatre."
   },
   "history": [],
   "remove_from_db": false
@@ -78052,6 +78037,46 @@
    "looks_like_named_dance": "yes",
    "quality": 7,
    "reason": "The image shows men performing the traditional Pontic Greek Serra dance in a cultural setting."
+  },
+  "history": []
+ },
+ "avari": {
+  "checked_at": "2026-12-27T16:57:40Z",
+  "hero": "CTIu-wHNtf0",
+  "verdict": "pass",
+  "hard_fail": [],
+  "soft_fail": [],
+  "checks": {
+   "exists": true,
+   "embeddable": true,
+   "duration_ok": true,
+   "hd": true,
+   "not_music_video": true,
+   "not_movie": true,
+   "not_live": true,
+   "named": true,
+   "dance_visible": true,
+   "not_talking_head": true,
+   "not_poster": true,
+   "not_vertical": true,
+   "camera_ok": true,
+   "safe": true,
+   "looks_like_dance": true,
+   "vision_quality": 8
+  },
+  "vision": {
+   "dance_visible": true,
+   "people_count": 2,
+   "talking_head": false,
+   "text_poster_or_graphic": false,
+   "music_video_or_concert_crowd": false,
+   "vertical_phone_video": false,
+   "camera_quality": "steady_amateur",
+   "traditional_or_authentic_context": true,
+   "unsafe_or_explicit": false,
+   "looks_like_named_dance": "yes",
+   "quality": 8,
+   "reason": "The thumbnail shows two dancers in traditional Caucasian attire performing a dance consistent with the described style."
   },
   "history": []
  }

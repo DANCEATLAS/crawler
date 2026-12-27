@@ -1,0 +1,72 @@
+{
+ "youtube_id": "2X3ybhU6JrY",
+ "slug": "tovlama",
+ "dance": "Tovlama",
+ "kind": "performance",
+ "analysed_at": "2026-12-27T17:19:29Z",
+ "url": "https://www.youtube.com/watch?v=2X3ybhU6JrY",
+ "identity_card": false,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 300,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "observation": {
+  "setting": "Outdoor public stage at a folklore festival (Tehran Folklore Festival, Sep 2017) with a large audience seated around the performance area.",
+  "dancers": "A group of male dancers, approximately 12 to 14 dancers.",
+  "formation_and_space": "Circular formation holding hands, moving in a circle counter-clockwise and clockwise, occasionally reforming or spacing out.",
+  "posture": "Upright torso, slight knee bend during steps, weight shifting dynamically across feet.",
+  "footwork": "Lively stepping pattern involving stepping, stamping, kicking out one leg, hopping, and traveling sideways in a circle on the beat.",
+  "arms_and_hands": "Dancers hold hands in a circle at shoulder or waist height; arms raise overhead at certain musical cues.",
+  "hips_and_torso": "Torso remains relatively upright with natural turning and shifting as the circle moves.",
+  "partnering": "Group dance with hand-in-hand hold forming a circle; no individual couple partnering.",
+  "levels_jumps_turns": "Frequent small hops, leg extensions/kicks, and a final group kneeling pose on the floor.",
+  "costume_and_props": "Matching traditional black tunic/chokha style outfits with white trim, dark trousers, tall boots, and black hats (papakha). No hand props.",
+  "cannot_infer": "Exact weight transfer mechanics and micro-footwork cannot be determined due to low-resolution camera framing and distance.",
+  "music_heard": {
+   "instruments": [
+    "accordion",
+    "drum",
+    "wind instrument"
+   ],
+   "vocals": "chorus",
+   "tempo_feel": "moderate",
+   "meter_feel": "duple"
+  },
+  "signature_moments": [
+   {
+    "start_s": 50,
+    "end_s": 56,
+    "what": "Dancers raise arms overhead while continuing to step and kick legs outward in a circle."
+   },
+   {
+    "start_s": 110,
+    "end_s": 118,
+    "what": "Dancers extend and kick one leg sharply outward while traveling in a circle."
+   },
+   {
+    "start_s": 240,
+    "end_s": 243,
+    "what": "Dancers drop simultaneously into a synchronized one-knee kneeling position on the stage."
+   }
+  ]
+ },
+ "verification": "model_candidate",
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-27T17:21:44Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "A traditional Azerbaijani yallı circle dance performed by a male group.",
+    "why": "The video features a group circle dance with characteristic footwork, kicks, and hand-holding, consistent with the description of the Tovlama folk dance.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
+}

@@ -264,11 +264,15 @@
     ]
    },
    "occasion": {
-    "grade": "not_compared",
+    "grade": "general",
     "kinds": [
      "words",
      "film"
     ],
+    "in_their_words": {
+     "first": "public spaces",
+     "second": "outdoor paved public square"
+    },
     "grades": [
      "care.where_it_belongs"
     ]
@@ -280,25 +284,29 @@
     ]
    },
    "formation": {
-    "grade": "not_compared",
+    "grade": "read",
     "kinds": [
      "words",
      "film"
     ]
    },
    "partnering": {
-    "grade": "not_compared",
+    "grade": "read",
     "kinds": [
      "words",
      "film"
     ]
    },
    "posture": {
-    "grade": "not_compared",
+    "grade": "general",
     "kinds": [
      "words",
      "film"
-    ]
+    ],
+    "in_their_words": {
+     "first": "upper body",
+     "second": "torso"
+    }
    },
    "arms": {
     "grade": "one",
@@ -307,12 +315,16 @@
     ]
    },
    "steps": {
-    "grade": "not_compared",
+    "grade": "held",
     "kinds": [
      "words",
      "lesson",
      "film"
     ],
+    "in_their_words": {
+     "first": "Kick right foot out",
+     "second": "kicking, flicking, or pumping the other leg"
+    },
     "grades": [
      "core.basic_steps"
     ]
@@ -338,11 +350,15 @@
     ]
    },
    "instruments": {
-    "grade": "not_compared",
+    "grade": "held",
     "kinds": [
      "words",
      "film"
-    ]
+    ],
+    "in_their_words": {
+     "first": "synthesizers",
+     "second": "electronic synthesizer"
+    }
    },
    "songs": {
     "grade": "not_compared",
@@ -364,14 +380,14 @@
    }
   },
   "counts": {
-   "held": 1,
-   "general": 0,
+   "held": 3,
+   "general": 2,
    "otherwise": 0,
-   "read": 1,
-   "not_compared": 8,
+   "read": 3,
+   "not_compared": 2,
    "one": 3
   }
  },
  "more": "d/jumpstyle.json",
- "updated": "2026-12-26"
+ "updated": "2026-12-27"
 }

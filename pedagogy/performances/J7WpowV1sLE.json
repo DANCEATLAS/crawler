@@ -1,0 +1,82 @@
+{
+ "youtube_id": "J7WpowV1sLE",
+ "slug": "shexani",
+ "dance": "Shexani",
+ "kind": "performance",
+ "analysed_at": "2026-12-27T17:20:17Z",
+ "url": "https://www.youtube.com/watch?v=J7WpowV1sLE",
+ "identity_card": false,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 300,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "observation": {
+  "setting": "indoor banquet hall or event venue decorated for a wedding celebration with guests seated at tables around the perimeter and a large open dance floor",
+  "dancers": "a large group of mixed adults and children, including a bride in a white gown and groom in a dark suit, dancing together",
+  "formation_and_space": "a large open circle or curved line formation of dancers holding hands, moving around the center of the room",
+  "posture": "upright posture with torso held straight and knees soft, shifting weight from side to side",
+  "footwork": "stepping side-to-side, crossing over and tapping in rhythm with the music; precise details occluded by long gowns and floor-length dresses",
+  "arms_and_hands": "dancers hold hands in a line with elbows bent, while some individual dancers hold handkerchiefs and wave them in circles or up and down",
+  "hips_and_torso": "minimal hip movement with subtle shifts corresponding to the stepping rhythm",
+  "partnering": "hand-in-hand hold within the circle line; no close partner couple dancing inside the line except for the bride and groom standing near the center",
+  "levels_jumps_turns": "upright level maintained with occasional slight dips on steps and no major jumps or floor work; occasional gentle turns while holding hands",
+  "costume_and_props": "formal wedding attire for the bride and groom; guests wear western formal wear (suits, dresses) and traditional garments including embellished dresses with belts and head coverings; some dancers hold small red or white handkerchiefs",
+  "cannot_infer": "exact footwork details are obscured by long garments and floor-length dresses on many participants",
+  "music_heard": {
+   "instruments": [
+    "synthesizer",
+    "electronic keyboard",
+    "percussion machine"
+   ],
+   "vocals": "solo",
+   "tempo_feel": "moderate",
+   "meter_feel": "duple"
+  },
+  "signature_moments": [
+   {
+    "start_s": 4,
+    "end_s": 15,
+    "what": "line of dancers holding hands stepping side-to-side while individuals wave handkerchiefs"
+   },
+   {
+    "start_s": 28,
+    "end_s": 35,
+    "what": "bride and groom dancing together in the center while holding handkerchiefs with arms raised"
+   },
+   {
+    "start_s": 40,
+    "end_s": 48,
+    "what": "dancers in a circle moving together with coordinated steps and arm movements"
+   },
+   {
+    "start_s": 147,
+    "end_s": 160,
+    "what": "group moving rhythmically with side steps in a continuous curved line holding hands"
+   },
+   {
+    "start_s": 251,
+    "end_s": 262,
+    "what": "dancers shifting weight side to side in unison along the line formation"
+   }
+  ]
+ },
+ "verification": "model_candidate",
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-27T17:22:27Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "Assyrian/Kurdish wedding line dance",
+    "why": "The video depicts a line dance with hand-holding and rhythmic side-stepping, consistent with the traditional Shexani dance performed at weddings.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
+}

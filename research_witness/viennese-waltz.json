@@ -1,0 +1,141 @@
+{
+ "slug": "viennese-waltz",
+ "version": 4,
+ "fingerprint": "f2183102a78d1270",
+ "asked_at": "2026-12-27T17:38:09Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Viennese_waltz",
+   "kind": "encyclopedia",
+   "chars": 6183
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Wiener_Walzer",
+   "kind": "encyclopedia",
+   "chars": 7386
+  },
+  {
+   "url": "https://es.wikipedia.org/wiki/Vals_vienés",
+   "kind": "encyclopedia",
+   "chars": 8000
+  },
+  {
+   "url": "https://fr.wikipedia.org/wiki/Valse_viennoise",
+   "kind": "encyclopedia",
+   "chars": 7999
+  },
+  {
+   "url": "http://www.usv.ro/fefs/pagini/revista_1/archive/volume_XII_issue_1/2.%20IMPROVING%20ARTICULAR%20MOBILITY%20AND%20THE%20BALANCE%20IN%20CHILDREN%20OF%2011-12%20YEARS%20THROUGH%20SPECIFIC%20DANCE%20ELEMENTS-%20Aida%20Petrea%20doc.pdf",
+   "kind": "study",
+   "chars": 934,
+   "index": "doaj",
+   "title": "IMPROVING ARTICULAR MOBILITY AND THE BALANCE IN CHILDREN OF 11-12 YEARS THROUGH SPECIFIC DANCE ELEMENTS"
+  },
+  {
+   "url": "https://doi.org/10.46819/TN.4.1.69-82",
+   "kind": "study",
+   "chars": 1139,
+   "index": "doaj",
+   "title": "The Viennese Waltz: Reception and Social Historical Context in Vienna and Budapest"
+  },
+  {
+   "url": "https://doi.org/10.7717/peerj.20556",
+   "kind": "study",
+   "chars": 2803,
+   "index": "doaj",
+   "title": "Application of the Ballroom Aerobic Test protocol for assessing performance in standard-style dancesport athletes"
+  },
+  {
+   "url": "https://doi.org/10.1080/13873954.2020.1727930",
+   "kind": "study",
+   "chars": 1107,
+   "index": "doaj",
+   "title": "Modelling a Viennese ballroom: agent-based simulation to investigate complex behaviour"
+  },
+  {
+   "url": "https://doi.org/10.5114/hm.2024.136055",
+   "kind": "study",
+   "chars": 1614,
+   "index": "doaj",
+   "title": "Kinematic criteria determining swing movement of world class dancesport athletes"
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of this dance with its year changed",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "The Viennese waltz emerged in the second half of the 18th century from the German dance and the Ländler in Austria.",
+   "stands_on": "https://en.wikipedia.org/wiki/Viennese_waltz",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The Viennese waltz is danced at about 180 beats (58-60 measures) per minute.",
+   "stands_on": "https://en.wikipedia.org/wiki/Viennese_waltz",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "In November 2017, the Viennese waltz was added to the list of Intangible Cultural Heritage in Austria.",
+   "stands_on": "https://de.wikipedia.org/wiki/Wiener_Walzer",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The dance gained ground through the Congress of Vienna at the beginning of the 19th century.",
+   "stands_on": "https://en.wikipedia.org/wiki/Viennese_waltz",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "A true Viennese waltz consists only of turns and change steps.",
+   "stands_on": "https://es.wikipedia.org/wiki/Vals_vienés",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The Viennese waltz is one of the five standard dances forming the central structure of international style dance competitions.",
+   "stands_on": "https://fr.wikipedia.org/wiki/Valse_viennoise",
+   "said_too": [],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 4,
+  "names_nothing": 0,
+  "from_its_own_source": 3,
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 2,
+  "same": 0,
+  "otherwise": 0,
+  "part": 1,
+  "no": 0,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [
+  {
+   "statement": 5,
+   "source": "https://doi.org/10.7717/peerj.20556",
+   "quote": "The BAT protocol consisted of five stages, each corresponding to one of five standard dancesport disciplines (English Waltz, Slow Foxtrot, Tango, Viennese Waltz, and Quickstep).",
+   "why": "part"
+  }
+ ],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 5,
+  "hal": 0,
+  "eric": 0
+ }
+}

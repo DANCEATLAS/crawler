@@ -1,6 +1,6 @@
 # Toyi-toyi — episode pack
 
-*Status: draft · built 2026-12-26 · judge 10.0 · 8/8 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-27 · judge 10.0 · 8/8 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; instruments; licensed images (3 needed); licensed reference footage; notable figures; two or more connections; teaching steps written out; what to avoid / common mistakes
 
@@ -74,7 +74,7 @@ NEEDS: connections
 ### 9. Try one step (60 s) · `first_step`
 NARRATION: Before we go, one step. Stomping of feet in a rhythmic, high-kneed marching motion
 NARRATION: Vocal call-and-response chanting of slogans or political songs
-NARRATION: Count it: .
+NARRATION: Count it: the teacher does not use a formal counting scheme, instead r.
 NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
@@ -100,7 +100,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: .
+NARRATION: Count: the teacher does not use a formal counting scheme, instead r.
 NARRATION: Rhythm pattern: Heavy rhythmic foot stomping combined with call-and-response vocal chants.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -115,10 +115,12 @@ NARRATION: Footwork from the sources: Heavy foot stomping with high-knee lifts
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
+COUNTS: the teacher does not use a formal counting scheme, instead r · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
+COUNTS: the teacher does not use a formal counting scheme, instead r · repetitions: 3
 NEEDS: teaching steps
 
 ### 6. Put it together (120 s) · `combine`
@@ -135,7 +137,7 @@ MUSIC: silence
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: .
+NARRATION: Count-in: the teacher does not use a formal counting scheme, instead r.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -163,7 +165,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: .
+NARRATION: Count: the teacher does not use a formal counting scheme, instead r.
 NARRATION: Rhythm pattern: Heavy rhythmic foot stomping combined with call-and-response vocal chants.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -177,12 +179,14 @@ NARRATION: Step 2: Vocal call-and-response chanting of slogans or political song
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
+COUNTS: the teacher does not use a formal counting scheme, instead r · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: High-knee foot stomp: Lifting knees high and bringing feet down heavily in a marching cadence.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
+COUNTS: the teacher does not use a formal counting scheme, instead r · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -198,7 +202,7 @@ MUSIC: silence
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: .
+NARRATION: Count-in: the teacher does not use a formal counting scheme, instead r.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Dense crowd or line marching formation moving through streets
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -225,7 +229,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: .
+NARRATION: Count: the teacher does not use a formal counting scheme, instead r.
 NARRATION: Rhythm pattern: Heavy rhythmic foot stomping combined with call-and-response vocal chants.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -239,12 +243,14 @@ NARRATION: Step 2: Vocal call-and-response chanting of slogans or political song
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
+COUNTS: the teacher does not use a formal counting scheme, instead r · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: High-knee foot stomp: Lifting knees high and bringing feet down heavily in a marching cadence.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
+COUNTS: the teacher does not use a formal counting scheme, instead r · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -260,7 +266,7 @@ MUSIC: silence
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: .
+NARRATION: Count-in: the teacher does not use a formal counting scheme, instead r.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Dense crowd or line marching formation moving through streets
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -299,7 +305,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Basis: family. no lesson of this dance has been studied; what the studied teachers of its family (folk-circle) do stands in pedagogy/teaching_patterns.json (by_family) and is not copied here
-Counting: 
+Basis: this dance. 1 tutorial(s) of this dance studied · videos studied: 1
+Counting: the teacher does not use a formal counting scheme, instead r
+Demonstration: views used by most teachers: front, side; tempo progression: slow → full
+Cues: keep the knees bouncy; lift your knees higher; short stabbing motion
 
 Sources (2): https://en.wikipedia.org/wiki/Toyi-toyi; https://www.wikidata.org/wiki/Q4355464

@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "bird-dance",
  "name": "Bird Dance",
- "state": "story_ready_teaching_withheld",
+ "state": "building",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "US"
@@ -105,14 +105,8 @@
     "description": "Alvin Ailey American Dance Theatre performs legendary Alvin Ailey's Revelations in Miami's Adrienne Arsht Center for the Performing Arts."
    }
   ],
-  "is_sacred": true,
-  "needs_eyes_on": true,
-  "sacred_note": "While the songs are in an 'old language' and some are inherited through dreams, the source does not explicitly label the dance as a restricted sacred rite.",
   "movie_ready": true,
   "tradition_status": "living",
-  "teaching_held": {
-   "why": "unread"
-  },
   "hero_source": "crawler:crowd_wisdom_weak",
   "hero_qc": {
    "verdict": "pass",
@@ -136,6 +130,12 @@
    "notable_figures": "Numa’wasoa’t is recorded as a lead singer who learned the Cocopa Bird Dance songs as a helper. Leonard Cleveland is noted as an educated Mohave who recorded Bird Dance songs for researchers.",
    "regional_variants": "The Cocopa variant involves songs learned through apprenticeship and inherited lineages, while the Mohave Bird Dance songs are considered common property known to the whole tribe. Mohave songs are generally more lively and have a larger musical compass.",
    "lineage": "The dance belongs to the Yuman cultural complex. It shares musical and structural similarities with other Yuman and Yaqui traditions of the Southwest United States and Northern Mexico."
+  },
+  "teaching": {
+   "basic_steps": [],
+   "rhythm": "Rhythmic pulse provided by gourd rattles, sometimes in 5-8 time or featuring syncopation.",
+   "formation": "A row of dancers facing seated singers.",
+   "level_notes": ""
   },
   "claims": [
    {
@@ -247,6 +247,24 @@
    "reference_recordings": [],
    "sound_description": "The sound is dominated by the sharp, rhythmic pulse of multiple gourd rattles accompanying a lead male vocalist and his helpers. The songs often start quietly in the early night, building in intensity and volume toward dawn, featuring melodies that may consist of ascending and descending minor thirds."
   },
+  "movement_profile": {
+   "posture": "not described in sources",
+   "footwork": "Moving backward and forward over a distance of about 15 feet.",
+   "arms_and_hands": "not described in sources",
+   "hips_and_torso": "not described in sources",
+   "formation_and_space": "Dancers stand in a row facing the singers.",
+   "partnering": "None; dancers move as a collective row.",
+   "tempo_feel": "Rhythmic and steady, following the rattle.",
+   "signature_moves": [
+    {
+     "name": "Back-and-forth row",
+     "description": "The dancers move as a single line, advancing and retreating over a 15-foot path."
+    }
+   ],
+   "levels_and_jumps": "not described in sources",
+   "difficulty": "intermediate",
+   "what_to_avoid": "not described in sources"
+  },
   "episode_brief": {
    "title_hook": "The All-Night Migration",
    "logline": "Follow the Cocopa singers and dancers through a marathon nocturnal ritual where ancient songs guide a rhythmic journey that only ends with the sunrise.",
@@ -275,19 +293,86 @@
  },
  "readiness": {
   "standard": "AR-2",
-  "have": 6,
-  "of": 6
+  "have": 10,
+  "of": 15,
+  "missing": [
+   {
+    "key": "footwork_counts",
+    "label": "the steps with their counts"
+   },
+   {
+    "key": "signature_moves",
+    "label": "two or more signature moves"
+   },
+   {
+    "key": "lesson_plan",
+    "label": "ordered basic steps or a lesson ladder"
+   },
+   {
+    "key": "mistakes",
+    "label": "what to avoid: common mistakes or safety"
+   },
+   {
+    "key": "study_video",
+    "label": "a lesson the machine studied, with timestamps"
+   }
+  ],
+  "via": {
+   "posture": "performance",
+   "arms": "performance"
+  },
+  "ritual_context": true
  },
- "teaching_withheld": "Marked as possibly sacred or restricted and not yet read: the story is told, the dance is not taught until it has been read.",
+ "performances": [
+  {
+   "youtube_id": "KZOHfMIHth0",
+   "url": "https://www.youtube.com/watch?v=KZOHfMIHth0",
+   "analysed_on": "2026-12-27",
+   "observation": {
+    "setting": "outdoor public gathering on grass in daylight with trees, tents, and spectators in the background",
+    "dancers": "large group of mixed men and women of various ages",
+    "formation_and_space": "concentric circular formations moving in a ring",
+    "posture": "upright torso with slight forward lean during certain steps, knees slightly bent",
+    "footwork": "stepping rhythmically on the beat with small hops or shuffles traveling along the circle",
+    "arms_and_hands": "arms held close or extended, some holding rattles or shaking hands in time with the music",
+    "hips_and_torso": "minimal isolated hip movement, torso bobs gently with the knee action",
+    "partnering": "none, dancers move independently in a group formation",
+    "levels_jumps_turns": "mostly upright level with slight lowering of posture, no complex jumps or floor work, circular travel",
+    "costume_and_props": "traditional colourful patterned skirts and shirts, some dancers holding rattles",
+    "cannot_infer": "exact foot placement and weight transfer details due to camera angle and distance",
+    "music_heard": {
+     "instruments": [
+      "rattles",
+      "percussion"
+     ],
+     "vocals": "chorus",
+     "tempo_feel": "moderate",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 116,
+      "end_s": 130,
+      "what": "dancers lower their posture into a deeper knee bend while stepping around the circle"
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
-  "status": "withheld-chapters",
-  "chapters": 0,
-  "scenes": 10,
-  "gaps": 4,
-  "runtime_min": 9,
+  "status": "draft",
+  "chapters": 3,
+  "scenes": 37,
+  "gaps": 7,
+  "runtime_min": 50,
   "polished": false,
   "file": "episodes/bird-dance.json"
  },
- "fingerprint": "75858458ea25e3f9",
- "updated": "2026-12-26"
+ "fingerprint": "15d787af905becde",
+ "updated": "2026-12-27"
 }

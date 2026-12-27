@@ -1,10 +1,11 @@
 {
  "youtube_id": "HZzTBjOqWlA",
- "slug": "acharuli",
- "dance": "Acharuli",
+ "slug": "gandagana",
+ "dance": "Gandagana",
  "kind": "performance",
- "analysed_at": "2026-11-24T22:45:49Z",
+ "analysed_at": "2026-12-27T17:20:41Z",
  "url": "https://www.youtube.com/watch?v=HZzTBjOqWlA",
+ "identity_card": false,
  "observation_window": {
   "start_s": 0,
   "end_s": 300,
@@ -14,69 +15,55 @@
  },
  "status": "ok",
  "observation": {
-  "setting": "A large, indoor event space with a staircase, likely a banquet hall or restaurant, during a social gathering.",
-  "dancers": "A group of about 12 young women.",
-  "formation_and_space": "The dancers descend a staircase in a line, then move into a circle formation on the dance floor, and occasionally break into smaller groups or pairs.",
-  "posture": "Upright, elegant, and graceful, with a slight forward lean in some movements.",
-  "footwork": "Small, precise steps, often involving gliding or shuffling motions, that appear to follow the rhythm of the music. The exact footwork is difficult to see due to the camera angle and the dancers' long dresses.",
-  "arms_and_hands": "The arms are held gracefully, often extended to the sides or raised above the head, with fluid, expressive hand movements.",
-  "hips_and_torso": "The torso remains relatively still, with subtle, controlled movements that emphasize the grace of the dance.",
-  "partnering": "None; the dancers perform as a group, with some interaction and coordination between them.",
-  "levels_jumps_turns": "The dancers maintain a consistent level, with some gentle turns and graceful, flowing movements.",
-  "costume_and_props": "The dancers wear elegant, formal dresses in various colors, including red, black, white, and pink. Some wear hats or gloves.",
-  "cannot_infer": "The exact footwork is difficult to see due to the camera angle and the dancers' long dresses. The video is a low-resolution sample, which makes it difficult to see fine details.",
+  "setting": "spacious interior hall with stairs, columns, and dining tables at the side, decorated with Christmas tree and lights",
+  "dancers": "a group of young women, around 10-15 dancers",
+  "formation_and_space": "descending stairs in single file, then forming a loose circle or line traveling around the hall floor",
+  "posture": "upright torso, erect posture, head held high with soft forward or side gaze",
+  "footwork": "smooth gliding or stepping on heels/balls of feet in high heels, travelling in circle pattern",
+  "arms_and_hands": "arms held out to sides or gracefully curved, hands with soft graceful wrist movements and finger articulation",
+  "hips_and_torso": "minimal torso movement, gentle fluid rotation of the upper body",
+  "partnering": "none",
+  "levels_jumps_turns": "standing level throughout, pivoting turns and circular rotations while moving",
+  "costume_and_props": "stylish cocktail and party dresses in black, red, white, pink; high heels; some wear hats or gloves",
+  "cannot_infer": "exact foot placement details obscured by long dresses and low camera angles on feet",
   "music_heard": {
    "instruments": [
-    "Accordion",
-    "Percussion"
+    "accordion",
+    "percussion",
+    "synthesizer"
    ],
-   "vocals": "Chorus",
+   "vocals": "chorus",
    "tempo_feel": "moderate",
    "meter_feel": "duple"
   },
   "signature_moments": [
    {
-    "start_s": 0,
-    "end_s": 5,
-    "what": "The dancers descend the staircase in a line, with their arms extended and moving in a graceful, flowing motion."
+    "start_s": 4,
+    "end_s": 14,
+    "what": "dancers descend stairs while extending arms to the sides and gracefully moving hands with soft wrist accents"
    },
    {
-    "start_s": 15,
-    "end_s": 20,
-    "what": "The dancers form a circle on the dance floor, moving in a coordinated, rhythmic pattern."
+    "start_s": 25,
+    "end_s": 33,
+    "what": "dancers travel in a circle on the hall floor holding arms out with gentle finger flutters"
    },
    {
-    "start_s": 30,
-    "end_s": 35,
-    "what": "The dancers raise their arms above their heads, with fluid, expressive hand movements."
-   },
-   {
-    "start_s": 45,
-    "end_s": 50,
-    "what": "The dancers perform a series of gentle turns, with their arms extended and moving in a graceful, flowing motion."
-   },
-   {
-    "start_s": 60,
-    "end_s": 65,
-    "what": "The dancers move in a coordinated, rhythmic pattern, with their arms extended and moving in a graceful, flowing motion."
-   },
-   {
-    "start_s": 75,
-    "end_s": 80,
-    "what": "The dancers perform a final, graceful pose, with their arms raised above their heads."
+    "start_s": 124,
+    "end_s": 130,
+    "what": "dancers raise both arms overhead while continuing circular travel steps"
    }
   ]
  },
  "verification": "model_candidate",
- "attempts": 1,
+ "attempts": 2,
  "identity": {
   "version": 2,
-  "asked_at": "2026-12-05T20:20:02Z",
+  "asked_at": "2026-12-27T17:22:51Z",
   "readings": [
    {
     "verdict": "this_dance",
-    "shows": "A group of women performing a stylized version of Acharuli.",
-    "why": "The video features the music, movements, and title associated with the traditional Georgian Acharuli dance, despite the informal setting and lack of male partners.",
+    "shows": "A group of women performing a staged version of Acharuli Gandagana.",
+    "why": "The movements, music, and title align with the staged folk dance tradition of Acharuli Gandagana, despite the modern setting and lack of male partners.",
     "model": "gemini-3.1-flash-lite"
    }
   ],

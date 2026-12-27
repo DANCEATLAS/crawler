@@ -1,10 +1,10 @@
 {
  "slug": "danza-de-la-pluma",
- "qc_at": "2026-12-23T03:52:04Z",
+ "qc_at": "2026-12-27T16:56:43Z",
  "version": "v3.3",
  "judge_version": "j3",
  "publish_gate": "publish",
- "qc_score": 8.7,
+ "qc_score": 7.65,
  "gates": [
   {
    "gate": "has_name",
@@ -14,32 +14,32 @@
   {
    "gate": "tagline_len",
    "ok": true,
-   "detail": "58"
+   "detail": "82"
   },
   {
    "gate": "insight_len",
    "ok": true,
-   "detail": "212"
+   "detail": "190"
   },
   {
    "gate": "insight_concrete",
    "ok": true,
-   "detail": "Performed in the Central Valleys of Oaxaca, this dance-drama features dancers in"
+   "detail": "On December 12, 1980 at the hill of Tepeyacac in Mexico City, Capitán Mario E. A"
   },
   {
    "gate": "profile_len",
    "ok": true,
-   "detail": "506"
+   "detail": "564"
   },
   {
    "gate": "profile_long_len",
    "ok": true,
-   "detail": "2567"
+   "detail": "3115"
   },
   {
    "gate": "sections_filled",
    "ok": true,
-   "detail": "origins_and_history,music_and_instruments,costume_and_setting,occasions_and_meaning,regional_variants,lineage"
+   "detail": "origins_and_history,how_it_is_danced,music_and_instruments,costume_and_setting,occasions_and_meaning,notable_figures,regional_variants,lineage"
   },
   {
    "gate": "citations",
@@ -49,7 +49,7 @@
   {
    "gate": "sources",
    "ok": true,
-   "detail": "3"
+   "detail": "2"
   },
   {
    "gate": "country",
@@ -74,7 +74,7 @@
   {
    "gate": "no_repetition",
    "ok": true,
-   "detail": "1 paras"
+   "detail": "8 paras"
   },
   {
    "gate": "not_duplicate",
@@ -84,36 +84,37 @@
   {
    "gate": "sacred_handled",
    "ok": true,
-   "detail": "sacred=False cues=['religious'] read=open"
+   "detail": "sacred=True cues=['ritual', 'sacred', 'ceremon', 'worship', 'spirit'] read=None"
   }
  ],
  "judge": {
-  "accuracy": 10,
+  "accuracy": 8,
   "respect": 10,
-  "specificity": 9,
-  "teaching_value": 3,
+  "specificity": 7,
+  "teaching_value": 4,
   "is_a_dance": true,
   "factual_doubt": [],
   "harm_or_disrespect": [],
-  "duplicate_suspicion": null,
+  "duplicate_suspicion": "La Danza Conchera",
   "insight_ok": true,
   "album_doubt": [],
   "adaptations_safe": true,
-  "overall": 9,
-  "verdict": "publish",
-  "notes": "Accurate and respectful profile with strong historical grounding. Teaching value is low due to absent source data on steps, but all claims strictly match evidence."
+  "overall": 8,
+  "verdict": "review",
+  "notes": "Profile confuses Danza de la Pluma (a specific regional conquest dance from Oaxaca characterized by large feather headdresses) with Danza Conchera / Danza Azteca due to source overlap. Factual claims are sourced, but conflate two distinct Mexican dance forms."
  },
- "judge_reused": true,
+ "judge_reused": false,
  "duplicate_of": null,
- "is_sacred": false,
- "restriction": "open",
+ "is_sacred": true,
+ "restriction": null,
  "reasons": [
-  "judge_score=8.7"
+  "judge_score=7.65",
+  "sacred"
  ],
  "citation": {
   "claims": 6,
   "supported": 6,
   "rate": 1.0
  },
- "researched_at": "2026-12-16T05:34:53Z"
+ "researched_at": "2026-12-27T16:25:54Z"
 }

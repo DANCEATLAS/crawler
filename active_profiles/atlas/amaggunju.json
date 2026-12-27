@@ -1,7 +1,29 @@
 {
   "candidate_material": {
-    "interaction_profile": {},
-    "movement_profile": {},
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": [
+        {
+          "description": "Exclusive court presentation developed in the royal palace for the Kabaka.",
+          "source": "https://en.wikipedia.org/wiki/Music_of_Uganda"
+        }
+      ]
+    },
+    "movement_profile": {
+      "arms_and_hands": "not described in sources",
+      "difficulty": "intermediate",
+      "footwork": "not described in sources",
+      "formation_and_space": "palace court",
+      "hips_and_torso": "not described in sources",
+      "levels_and_jumps": "not described in sources",
+      "partnering": "not described in sources",
+      "posture": "not described in sources",
+      "signature_moves": [],
+      "tempo_feel": "very lively and animated",
+      "what_to_avoid": "not described in sources"
+    },
     "music_profile": {
       "instruments": [
         "royal drums",
@@ -27,10 +49,15 @@
       "tempo_bpm": "not described in sources",
       "vocal_style": "call and response"
     },
-    "teaching": {}
+    "teaching": {
+      "basic_steps": [],
+      "formation": "not described in sources",
+      "level_notes": "Technical movement details and instructional progressions are not described in sources.",
+      "rhythm": "not described in sources"
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "4c2954465a8d9b27ccc34f2e66a5d7d00b86d7177957102c57af59812e5b0910",
+  "fingerprint": "a91906bd853d09d7f31be495846336b5fee1743f7de0bd57defc8132a7eccdfa",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -105,6 +132,6 @@
     "https://es.wikipedia.org/wiki/Música_de_Uganda",
     "https://it.wikipedia.org/wiki/Musica_dell'Uganda"
   ],
-  "state": "teaching_withheld",
+  "state": "researching",
   "video_evidence": []
 }

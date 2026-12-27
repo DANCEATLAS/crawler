@@ -29,6 +29,16 @@
   "wikipedia_url": "https://en.wikipedia.org/wiki/Tovlama",
   "wikidata_qid": "Q116232999",
   "unesco": false,
+  "hero_video_youtube_id": "2X3ybhU6JrY",
+  "video_stack": [
+   {
+    "youtube_id": "2X3ybhU6JrY",
+    "role": "hero",
+    "title": "Tovlama Azerbaijani Dance - Aylan Dance Group | Tehran 2017 Folklore Festival",
+    "channel": "گروه رقص آذربایجانی آیلان",
+    "hd": true
+   }
+  ],
   "tier": "content_ready",
   "publish_gate": "publish",
   "_is_sacred": false,
@@ -42,9 +52,10 @@
   "profile_long": "Tovlama is a traditional folk dance that serves as a cultural bridge between Azerbaijani and Assyrian communities in the West Azerbaijan province of northwestern Iran. Specifically attributed to the Karapapakh people of the Sulduz and Urmia regions, the dance is classified as a yallı, a genre of circle dance fundamental to Azerbaijani folklore. The name itself is derived from the Azerbaijani verb 'tovlamaq,' which translates to 'to move' or 'to wiggle,' a linguistic nod to the kinetic nature of the performance. The dance is performed in a circle, with participants holding hands in a 'W' position, a configuration that links the group physically and rhythmically as they move in unison. The choreography of Tovlama is highly structured, with distinct variations that require specific footwork and timing. In the regular Assyrian version, the dance begins with the participants facing the center of the circle, slightly turned to the right, with their weight distributed on the left foot. The sequence involves crossing the right foot over the left, followed by a series of leaps and hops. Dancers perform a leap to the right followed by a hop on the right foot, then a leap to the left followed by a hop on the left foot. A key feature of this version is the swaying of the left leg back and forth during the leaps. This pattern repeats, with the dancers performing three sets of leaps and hops to the right, followed by a final sequence of hops on the left foot while crossing the right foot over the left. The Two Legged version of the Assyrian Tovlama offers a different rhythmic and physical challenge. Dancers again start in the 'W' hand position, facing the center with weight on the left. The movement begins with a side step using the right leg, crossing with the left, and jumping on both feet while maintaining weight on the right. After a brief pause, the dancers hop to the right while swaying the left leg in a front-back-front motion. The sequence continues with a leap on the left foot while bringing the right foot back, a hop on the left while kicking the right foot forward, and a final hop on the left while crossing the right foot over the left. The music for these dances is as precise as the movement. The regular Assyrian Tovlama is performed in a 2/4 meter at a tempo ranging from 120 to 150 beats per second, with a period of 7. In contrast, the Two Legged version utilizes a 6/8 meter at a tempo of 120 to 130 beats per second, with a period of 5. These specific musical structures dictate the pace and energy of the dance, ensuring that the group moves as a single, coordinated entity. The dance remains a living tradition, preserved through the communal practice of the Karapapakhs and the Assyrian communities who maintain these distinct choreographic patterns.",
   "movie_ready": false,
   "tradition_status": "living",
+  "hero_source": "crawler:crowd_wisdom_small",
   "hero_qc": {
-   "verdict": "fail",
-   "checked_at": "2026-12-26T17:12:31Z",
+   "verdict": "pass",
+   "checked_at": "2026-12-27T16:57:15Z",
    "soft_fail": []
   },
   "related_slugs": [
@@ -183,7 +194,7 @@
  },
  "readiness": {
   "standard": "AR-2",
-  "have": 6,
+  "have": 10,
   "of": 15,
   "missing": [
    {
@@ -195,24 +206,8 @@
     "label": "the steps with their counts"
    },
    {
-    "key": "arms",
-    "label": "arms and hands"
-   },
-   {
-    "key": "formation",
-    "label": "formation and use of space"
-   },
-   {
-    "key": "sound",
-    "label": "the instruments and what the music sounds like"
-   },
-   {
     "key": "mistakes",
     "label": "what to avoid: common mistakes or safety"
-   },
-   {
-    "key": "hero_video",
-    "label": "a hero video that passed the vision check"
    },
    {
     "key": "study_video",
@@ -222,17 +217,74 @@
     "key": "picture",
     "label": "a licensed picture or licensed footage"
    }
-  ]
+  ],
+  "via": {
+   "arms": "performance",
+   "formation": "performance",
+   "sound": "performance"
+  }
  },
+ "performances": [
+  {
+   "youtube_id": "2X3ybhU6JrY",
+   "url": "https://www.youtube.com/watch?v=2X3ybhU6JrY",
+   "analysed_on": "2026-12-27",
+   "observation": {
+    "setting": "Outdoor public stage at a folklore festival (Tehran Folklore Festival, Sep 2017) with a large audience seated around the performance area.",
+    "dancers": "A group of male dancers, approximately 12 to 14 dancers.",
+    "formation_and_space": "Circular formation holding hands, moving in a circle counter-clockwise and clockwise, occasionally reforming or spacing out.",
+    "posture": "Upright torso, slight knee bend during steps, weight shifting dynamically across feet.",
+    "footwork": "Lively stepping pattern involving stepping, stamping, kicking out one leg, hopping, and traveling sideways in a circle on the beat.",
+    "arms_and_hands": "Dancers hold hands in a circle at shoulder or waist height; arms raise overhead at certain musical cues.",
+    "hips_and_torso": "Torso remains relatively upright with natural turning and shifting as the circle moves.",
+    "partnering": "Group dance with hand-in-hand hold forming a circle; no individual couple partnering.",
+    "levels_jumps_turns": "Frequent small hops, leg extensions/kicks, and a final group kneeling pose on the floor.",
+    "costume_and_props": "Matching traditional black tunic/chokha style outfits with white trim, dark trousers, tall boots, and black hats (papakha). No hand props.",
+    "cannot_infer": "Exact weight transfer mechanics and micro-footwork cannot be determined due to low-resolution camera framing and distance.",
+    "music_heard": {
+     "instruments": [
+      "accordion",
+      "drum",
+      "wind instrument"
+     ],
+     "vocals": "chorus",
+     "tempo_feel": "moderate",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 50,
+      "end_s": 56,
+      "what": "Dancers raise arms overhead while continuing to step and kick legs outward in a circle."
+     },
+     {
+      "start_s": 110,
+      "end_s": 118,
+      "what": "Dancers extend and kick one leg sharply outward while traveling in a circle."
+     },
+     {
+      "start_s": 240,
+      "end_s": 243,
+      "what": "Dancers drop simultaneously into a synchronized one-knee kneeling position on the stage."
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
   "scenes": 37,
-  "gaps": 11,
+  "gaps": 10,
   "runtime_min": 50,
   "polished": false,
   "file": "episodes/tovlama.json"
  },
- "fingerprint": "b3218c2eeb821012",
+ "fingerprint": "5a14ebbcc263eadf",
  "updated": "2026-12-27"
 }

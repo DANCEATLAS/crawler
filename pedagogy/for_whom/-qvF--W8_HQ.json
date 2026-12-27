@@ -53,6 +53,27 @@
    "said_otherwise": 0,
    "said_to_anyone": 0,
    "on": "2026-12-26"
+  },
+  {
+   "start": 1200,
+   "end": 1415,
+   "status": "read",
+   "without_the_learner_named": 0,
+   "reader": "gemini-3.5-flash-lite",
+   "proposed": 3,
+   "outside_the_stretch": 0,
+   "limits": "This stretch does not show any dancing steps or physical warm-ups.",
+   "made_for": "beginners",
+   "checker": "gemini-3.1-flash-lite",
+   "controls": [
+    "invented",
+    "said to anyone",
+    "said elsewhere"
+   ],
+   "not_said": 0,
+   "said_otherwise": 0,
+   "said_to_anyone": 0,
+   "on": "2026-12-27"
   }
  ],
  "moves": [
@@ -66,10 +87,43 @@
    "reader": "gemini-3.5-flash-lite",
    "checker": "gemini-3.1-flash-lite",
    "stretch": 600
+  },
+  {
+   "t": "20:05",
+   "who": "",
+   "kind": "about_them",
+   "says": "The teacher reassures learners that their reflection can be as brief or as long as they want, validating whatever amount of thoughts came up.",
+   "cue": "as short or as long as you like",
+   "case": "These learners have finished a dancing practice and may not have many thoughts or words.",
+   "reader": "gemini-3.5-flash-lite",
+   "checker": "gemini-3.1-flash-lite",
+   "stretch": 1200
+  },
+  {
+   "t": "20:15",
+   "who": "",
+   "kind": "because_of_who",
+   "says": "The teacher invites learners to write down their feelings and emotions, accommodating those who prefer short journaling.",
+   "cue": "just take a few moments even if it's just a few words",
+   "case": "These learners are engaged in a journaling practice.",
+   "reader": "gemini-3.5-flash-lite",
+   "checker": "gemini-3.1-flash-lite",
+   "stretch": 1200
+  },
+  {
+   "t": "22:52",
+   "who": "",
+   "kind": "because_of_who",
+   "says": "The teacher invites learners to share how they found the practice and what emotions came up by leaving a comment or tagging on Instagram.",
+   "cue": "feel free to leave a comment",
+   "case": "These learners have completed the practice online.",
+   "reader": "gemini-3.5-flash-lite",
+   "checker": "gemini-3.1-flash-lite",
+   "stretch": 1200
   }
  ],
  "tries": {},
- "read_to": 1200,
+ "read_to": 1415,
  "speakers": [],
  "people_of_the_craft": [],
  "made_for": "Ecstatic Dance Meditation for Beginners"

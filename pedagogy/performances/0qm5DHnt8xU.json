@@ -1,10 +1,11 @@
 {
  "youtube_id": "0qm5DHnt8xU",
- "slug": "gombhira",
- "dance": "Gombhira",
+ "slug": "gambhira-bangladesh",
+ "dance": "Gambhira",
  "kind": "performance",
- "analysed_at": "2026-11-27T20:57:44Z",
+ "analysed_at": "2026-12-27T17:19:17Z",
  "url": "https://www.youtube.com/watch?v=0qm5DHnt8xU",
+ "identity_card": false,
  "observation_window": {
   "start_s": 0,
   "end_s": 300,
@@ -12,23 +13,23 @@
   "sampling": "provider default; not continuous motion capture",
   "human_verified": false
  },
- "status": "ok",
+ "status": "not_the_dance",
  "observation": {
-  "setting": "Rural outdoor area in West Bengal, in a harvested field and village dirt path, with musicians standing nearby.",
-  "dancers": "A group of dancers wearing large masks and colorful costumes, plus villagers and children dancing in separate scenes.",
-  "formation_and_space": "Dancers move in a loose line or small group formation on open dirt and grass, travelling slightly back and forth or in place.",
-  "posture": "Torso upright, knees slightly bent with bouncy weight shifts.",
-  "footwork": "Bouncing, stepping side to side and small hops in time with the drum beat; exact weight placement obscured by bulky costumes.",
-  "arms_and_hands": "Arms held up and out, gesturing, some holding sticks or swords in one hand and flowing ribbons tied to wrists.",
-  "hips_and_torso": "Torso mostly upright with whole-body bouncing and swaying.",
-  "partnering": "None; solo movement within a group setting.",
-  "levels_jumps_turns": "Small hops, lifting knees, occasional turning in place.",
-  "costume_and_props": "Large painted wooden masks covering the face/head, beaded necklaces, layered colorful skirts or patterned trousers, arm ribbons, and handheld sticks or swords.",
-  "cannot_infer": "Exact foot placement and weight transfer are obscured by heavy costumes and camera angles.",
+  "setting": "rural village, outdoors in a field and in front of a house, daytime",
+  "dancers": "group of men wearing masks and costumes",
+  "formation_and_space": "the dancers move in a loose group, often in a line or side-by-side, traveling across the space",
+  "posture": "torso is upright, knees are bent, weight is shifted from side to side",
+  "footwork": "rhythmic stepping, often involving small jumps or hops on the beat; the exact footwork is difficult to see due to the camera angles and movement",
+  "arms_and_hands": "arms are held out to the sides or raised, often holding props like swords or sticks; hands are active, sometimes gesturing",
+  "hips_and_torso": "the torso is generally held upright, but there is some movement in the hips and shoulders as the dancers move",
+  "partnering": "none, the dancers perform individually within the group",
+  "levels_jumps_turns": "the dancers perform small jumps and hops, and there is some level change as they bend their knees",
+  "costume_and_props": "elaborate masks representing various characters, colorful costumes with ribbons and tassels, some dancers carry swords or sticks",
+  "cannot_infer": "the exact footwork and weight transfer are difficult to see due to the camera angles, the speed of the movement, and the low resolution of the video",
   "music_heard": {
    "instruments": [
-    "dhak",
-    "shehnai"
+    "drum",
+    "flute"
    ],
    "vocals": "none",
    "tempo_feel": "moderate",
@@ -37,35 +38,36 @@
   "signature_moments": [
    {
     "start_s": 4,
-    "end_s": 14,
-    "what": "Dancers bounce on the spot in a line with knees bent, holding props while the dhak and shehnai play."
+    "end_s": 10,
+    "what": "dancers in masks and costumes move rhythmically with bent knees, holding swords and sticks, while musicians play in the background"
    },
    {
     "start_s": 27,
-    "end_s": 45,
-    "what": "Dancers hop rhythmically from side to side with arms raised and wrists waving."
+    "end_s": 35,
+    "what": "dancers in masks and costumes perform a series of rhythmic steps and jumps, moving across the field"
    }
   ]
  },
  "verification": "model_candidate",
- "attempts": 1,
+ "attempts": 2,
  "identity": {
   "version": 2,
-  "asked_at": "2026-12-06T20:22:34Z",
+  "asked_at": "2026-12-27T17:21:36Z",
   "readings": [
    {
     "verdict": "another",
-    "shows": "Gomira (Mukha Nach) mask dance",
-    "why": "Gomira is a distinct mask dance tradition of North Bengal, separate from the satirical musical theatre and dialogue-based performance of Gombhira.",
+    "shows": "Gomira mask dance of North Bengal",
+    "why": "Gomira is a distinct ritual mask dance involving deities, whereas Gambhira is a satirical dialogue performance between two actors representing grandfather and grandson.",
     "model": "gemini-3.1-flash-lite"
    },
    {
-    "verdict": "this_dance",
+    "verdict": "another",
     "shows": "Gomira mask dance of West Bengal",
-    "why": "The video shows masked dancers performing in West Bengal with traditional dhak and shehnai music, which is a regional variant/closely related folk tradition.",
+    "why": "The video shows Gomira mask dance with swords and sticks in a village field, which is a distinct ritual folk dance, not the satirical grandfather-grandson dialogue dance of Gambhira.",
     "model": "gemini-3.5-flash-lite"
    }
   ],
-  "verdict": "unsure"
- }
+  "verdict": "another"
+ },
+ "status_before_identity": "ok"
 }

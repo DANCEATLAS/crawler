@@ -1,8 +1,8 @@
 # Avari — episode pack
 
-*Status: draft · built 2026-12-26 · judge 8.7 · 5/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-27 · judge 8.7 · 5/6 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); instruments; a verified recording to listen to; a hero video; licensed reference footage; posture, arms and hands; notable figures; lineage; two or more connections; teaching steps written out; what to avoid / common mistakes
+**Gaps** (handed to the research queue): tempo (bpm); instruments; a verified recording to listen to; licensed reference footage; posture, arms and hands; notable figures; lineage; two or more connections; teaching steps written out; what to avoid / common mistakes
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)
@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: The Caucasian Acceleration
 NARRATION: This is Avari. traditional.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video, first 10 seconds (CTIu-wHNtf0)
 ON SCREEN: Title card: Avari · Azerbaijan · traditional
 MUSIC: theme (30 s)
 
@@ -36,7 +36,7 @@ NARRATION: The defining characteristic of Avari is its three-part compositional 
 NARRATION: Dancers begin the first section with deliberate, measured movements while setting the rhythmic baseline.
 NARRATION: As the second part commences, the tempo accelerates gradually, requiring performers to heighten their footwork precision and spatial energy.
 NARRATION: Watch for Three-part acceleration.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video full screen, 30–45 s (CTIu-wHNtf0)
 ON SCREEN: Captions name each signature move as it appears
 MUSIC: diegetic (the video's own sound), underscore under narration
 
@@ -283,7 +283,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources — from the sources: Performers wear traditional Azerbaijani national costumes that reflect regional Caucasian heritage. These traditional garments are well preserved through national dance practices, highlighting the quick movement and energetic tempo shifts of the dancers during public celebrations and stage performances.
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: MISSING
+Hero video: {'youtube_id': 'CTIu-wHNtf0', 'checked_by_vision_model': True, 'title': '#azerbaycan #buölkədəyoutube #аварскаяпесня #lezginka2022 Avari - (Душа в огне ) - 2022'}
 Images: 6 licensed — Gulustan / Wikimedia Commons / CC BY-SA 3.0 (CC BY-SA 3.0); Vugarİbadov / Wikimedia Commons / CC BY-SA 3.0 (CC BY-SA 3.0); Vugarİbadov / Wikimedia Commons / CC BY-SA 3.0 (CC BY-SA 3.0); Vugarİbadov / Wikimedia Commons / CC BY-SA 3.0 (CC BY-SA 3.0); Post of Azerbaijan/Azermarka / Wikimedia Commons / Public domain (Public domain)
 Footage: MISSING
 Motifs: Traditional Azerbaijani clothing details, Rhythmic acceleration of dancers' steps, Caucasus mountain backdrop

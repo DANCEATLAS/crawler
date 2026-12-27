@@ -276,7 +276,7 @@
     ]
    },
    "occasion": {
-    "grade": "not_compared",
+    "grade": "read",
     "kinds": [
      "words",
      "film"
@@ -286,18 +286,26 @@
     ]
    },
    "dress": {
-    "grade": "not_compared",
+    "grade": "held",
     "kinds": [
      "words",
      "film"
-    ]
+    ],
+    "in_their_words": {
+     "first": "black embroidered lehenga",
+     "second": "black lehenga skirt"
+    }
    },
    "formation": {
-    "grade": "not_compared",
+    "grade": "general",
     "kinds": [
      "words",
      "film"
-    ]
+    ],
+    "in_their_words": {
+     "first": "Solo",
+     "second": "solo dancer"
+    }
    },
    "partnering": {
     "grade": "not_compared",
@@ -307,11 +315,15 @@
     ]
    },
    "posture": {
-    "grade": "not_compared",
+    "grade": "general",
     "kinds": [
      "words",
      "film"
-    ]
+    ],
+    "in_their_words": {
+     "first": "Erect",
+     "second": "upright torso"
+    }
    },
    "arms": {
     "grade": "not_compared",
@@ -321,12 +333,16 @@
     ]
    },
    "steps": {
-    "grade": "not_compared",
+    "grade": "held",
     "kinds": [
      "words",
      "lesson",
      "film"
     ],
+    "in_their_words": {
+     "first": "pivots on the balls of the feet",
+     "second": "balls of the feet"
+    },
     "grades": [
      "core.basic_steps"
     ]
@@ -363,7 +379,7 @@
     ]
    },
    "mistakes": {
-    "grade": "not_compared",
+    "grade": "read",
     "kinds": [
      "words",
      "lesson"
@@ -375,14 +391,14 @@
    }
   },
   "counts": {
-   "held": 0,
-   "general": 0,
+   "held": 2,
+   "general": 2,
    "otherwise": 0,
-   "read": 0,
-   "not_compared": 9,
+   "read": 2,
+   "not_compared": 3,
    "one": 4
   }
  },
  "more": "d/kalbelia-india.json",
- "updated": "2026-12-26"
+ "updated": "2026-12-27"
 }

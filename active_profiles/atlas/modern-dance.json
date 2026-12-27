@@ -1,7 +1,49 @@
 {
   "candidate_material": {
-    "interaction_profile": {},
-    "movement_profile": {},
+    "interaction_profile": {
+      "feedback_rules": [
+        {
+          "description": "Distinguish between expressive spinal articulation and structural slouching",
+          "source": "https://en.wikipedia.org/wiki/Modern_dance"
+        }
+      ],
+      "learning_units": [
+        {
+          "description": "Torso contraction and release",
+          "source": "https://en.wikipedia.org/wiki/Modern_dance"
+        }
+      ],
+      "prerequisites": [
+        {
+          "description": "Basic barefoot stability and core awareness",
+          "source": "https://en.wikipedia.org/wiki/Modern_dance"
+        }
+      ],
+      "social_formats": [
+        {
+          "description": "Solo pieces and small group co-creation",
+          "source": "https://ich.unesco.org/en/RL/01858"
+        }
+      ]
+    },
+    "movement_profile": {
+      "arms_and_hands": "not described in sources",
+      "difficulty": "intermediate",
+      "footwork": "bare feet, skipping, running, jumping, leaping, and abrupt movements",
+      "formation_and_space": "solo pieces as well as on co-creation in small groups",
+      "hips_and_torso": "flexible torso and spine, articulated pelvis, contraction and release",
+      "levels_and_jumps": "large leaps, floor work, ground-level contact",
+      "partnering": "not described in sources",
+      "posture": "grounded to the floor with an emphasis on the center or torso",
+      "signature_moves": [
+        {
+          "description": "Hinged on the coordination between breathing and movement centered in the torso",
+          "name": "contraction and release"
+        }
+      ],
+      "tempo_feel": "not described in sources",
+      "what_to_avoid": "not described in sources"
+    },
     "music_profile": {
       "instruments": [],
       "meter": "not described in sources",
@@ -16,10 +58,15 @@
       "tempo_bpm": "",
       "vocal_style": "not described in sources"
     },
-    "teaching": {}
+    "teaching": {
+      "basic_steps": [],
+      "formation": "solo pieces as well as on co-creation in small groups",
+      "level_notes": "not described in sources",
+      "rhythm": "not described in sources"
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "dfe3d7971d075588bd81532478391bf1e01feeb5b85aaf7af527858c3b51f1b9",
+  "fingerprint": "40f9ca53f27ee2ac93ccfddf9211100437a01a8f86df5f6da862a63790975280",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -88,6 +135,6 @@
     "https://archive.org/details/smash-hits-1981-04-02",
     "https://archive.org/details/TheBeginningsOfArt"
   ],
-  "state": "teaching_withheld",
+  "state": "researching",
   "video_evidence": []
 }

@@ -1,0 +1,139 @@
+{
+ "slug": "bon-odori-japan",
+ "version": 4,
+ "fingerprint": "0dbcf03dc5c93aa4",
+ "asked_at": "2026-12-27T17:41:23Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Obon",
+   "kind": "encyclopedia",
+   "chars": 16000
+  },
+  {
+   "url": "https://es.wikipedia.org/wiki/Bon_Odori",
+   "kind": "encyclopedia",
+   "chars": 2649
+  },
+  {
+   "url": "https://pt.wikipedia.org/wiki/Bon_Odori",
+   "kind": "encyclopedia",
+   "chars": 3078
+  },
+  {
+   "url": "https://doi.org/10.36311/1982-8004.2020.v13n1.p77-98",
+   "kind": "study",
+   "chars": 1267,
+   "index": "doaj",
+   "title": "Nos passos do Bon-Odori"
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of another dance",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "Obon is a fusion of ancient Japanese belief in ancestral spirits and a Buddhist custom to honor ancestors.",
+   "stands_on": "https://en.wikipedia.org/wiki/Obon",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Bon Odori is a style of dancing performed during Obon with a history of nearly 600 years.",
+   "stands_on": "https://en.wikipedia.org/wiki/Obon",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The typical Bon dance involves people lining up in a circle around a high wooden scaffold called a yagura.",
+   "stands_on": "https://en.wikipedia.org/wiki/Obon",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Participants traditionally wear yukata, a kind of light cotton kimono, during the summer festival.",
+   "stands_on": "https://en.wikipedia.org/wiki/Obon",
+   "said_too": [
+    {
+     "source": "https://es.wikipedia.org/wiki/Bon_Odori",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "El baile folclórico de Bon Odori se realiza en las calles durante todo el festival, y también en templos, parques y jardines, al son de los tambores Taiko, con bailarines vistiendo un yukata (kimono de verano)."
+    },
+    {
+     "source": "https://pt.wikipedia.org/wiki/Bon_Odori",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "A dança folclórica Bon Odori é realizada nas ruas durante todo o festival, e também em templos, parques e jardins, ao som dos tambores Taiko, com a apresentação de dançarinos vestindo yukata (quimono de verão)."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "El Bon Odori se celebra en Japón cada verano y es organizado localmente por cada ciudad.",
+   "stands_on": "https://es.wikipedia.org/wiki/Bon_Odori",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "As músicas tradicionais de Bon Odori incluem Souma Bon Uta, Soran Bushi e Tankō Bushi.",
+   "stands_on": "https://pt.wikipedia.org/wiki/Bon_Odori",
+   "said_too": [],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 7,
+  "names_nothing": 0,
+  "from_its_own_source": 1,
+  "not_in_the_source": 1,
+  "reached_the_second_reader": 6,
+  "same": 2,
+  "otherwise": 0,
+  "part": 2,
+  "no": 0,
+  "the_two_differed": 1,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [
+  {
+   "statement": 5,
+   "source": "https://en.wikipedia.org/wiki/Obon",
+   "quote": "Hokkaidō is known for the folk-song \"Sōran Bushi\". ... For example, the movements of the dance of the Tankō Bushi (the \"coal mining song\") of old Miike Mine in Kyushu show the movements of miners",
+   "why": "not in the source word for word"
+  },
+  {
+   "statement": 0,
+   "source": "https://es.wikipedia.org/wiki/Bon_Odori",
+   "quote": "El Bon es una tradición budista, originaria de China.",
+   "why": "the two readers differed"
+  },
+  {
+   "statement": 2,
+   "source": "https://es.wikipedia.org/wiki/Bon_Odori",
+   "quote": "Durante el Bon Odori la gente se reúne en lugares abiertos alrededor de una torre, llamada Yagura (櫓) con tambores taiko (tambor japonés) y baila al compás de la música tradicional.",
+   "why": "part"
+  },
+  {
+   "statement": 4,
+   "source": "https://pt.wikipedia.org/wiki/Bon_Odori",
+   "quote": "Cada localidade escolhe uma data específica para fazer os seus festejos durante esse período.",
+   "why": "part"
+  }
+ ],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 1,
+  "hal": 0,
+  "eric": 0
+ }
+}

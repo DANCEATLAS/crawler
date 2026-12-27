@@ -60,7 +60,7 @@
  },
  "readiness": {
   "standard": "AR-2",
-  "have": 2,
+  "have": 9,
   "of": 15,
   "missing": [
    {
@@ -68,36 +68,8 @@
     "label": "passed every quality gate and the independent judge"
    },
    {
-    "key": "story",
-    "label": "origins, meaning and occasions, dress and setting — written from sources"
-   },
-   {
     "key": "footwork_counts",
     "label": "the steps with their counts"
-   },
-   {
-    "key": "posture",
-    "label": "posture"
-   },
-   {
-    "key": "arms",
-    "label": "arms and hands"
-   },
-   {
-    "key": "formation",
-    "label": "formation and use of space"
-   },
-   {
-    "key": "signature_moves",
-    "label": "two or more signature moves"
-   },
-   {
-    "key": "rhythm",
-    "label": "tempo, meter or the teacher's count"
-   },
-   {
-    "key": "sound",
-    "label": "the instruments and what the music sounds like"
    },
    {
     "key": "lesson_plan",
@@ -115,8 +87,68 @@
     "key": "picture",
     "label": "a licensed picture or licensed footage"
    }
-  ]
+  ],
+  "via": {
+   "posture": "performance",
+   "arms": "performance",
+   "formation": "performance",
+   "signature_moves": "performance",
+   "rhythm": "performance",
+   "sound": "performance"
+  }
  },
- "fingerprint": "0745e83fbe8525bb",
- "updated": "2026-12-22"
+ "performances": [
+  {
+   "youtube_id": "HZzTBjOqWlA",
+   "url": "https://www.youtube.com/watch?v=HZzTBjOqWlA",
+   "analysed_on": "2026-12-27",
+   "observation": {
+    "setting": "spacious interior hall with stairs, columns, and dining tables at the side, decorated with Christmas tree and lights",
+    "dancers": "a group of young women, around 10-15 dancers",
+    "formation_and_space": "descending stairs in single file, then forming a loose circle or line traveling around the hall floor",
+    "posture": "upright torso, erect posture, head held high with soft forward or side gaze",
+    "footwork": "smooth gliding or stepping on heels/balls of feet in high heels, travelling in circle pattern",
+    "arms_and_hands": "arms held out to sides or gracefully curved, hands with soft graceful wrist movements and finger articulation",
+    "hips_and_torso": "minimal torso movement, gentle fluid rotation of the upper body",
+    "partnering": "none",
+    "levels_jumps_turns": "standing level throughout, pivoting turns and circular rotations while moving",
+    "costume_and_props": "stylish cocktail and party dresses in black, red, white, pink; high heels; some wear hats or gloves",
+    "cannot_infer": "exact foot placement details obscured by long dresses and low camera angles on feet",
+    "music_heard": {
+     "instruments": [
+      "accordion",
+      "percussion",
+      "synthesizer"
+     ],
+     "vocals": "chorus",
+     "tempo_feel": "moderate",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 4,
+      "end_s": 14,
+      "what": "dancers descend stairs while extending arms to the sides and gracefully moving hands with soft wrist accents"
+     },
+     {
+      "start_s": 25,
+      "end_s": 33,
+      "what": "dancers travel in a circle on the hall floor holding arms out with gentle finger flutters"
+     },
+     {
+      "start_s": 124,
+      "end_s": 130,
+      "what": "dancers raise both arms overhead while continuing circular travel steps"
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
+ "fingerprint": "283ed52da06f5508",
+ "updated": "2026-12-27"
 }

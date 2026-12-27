@@ -2,7 +2,7 @@
  "slug": "haka",
  "name": "Haka",
  "pack_version": "e2",
- "built_at": "2026-12-27T03:48:50Z",
+ "built_at": "2026-12-27T17:35:45Z",
  "researched_at": "2026-12-13T01:54:57Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -320,7 +320,9 @@
      "duration_s": 60,
      "narration": [
       "Avoid 'parodying' gestures or performing the whetero (tongue protrusion) if female; avoid lack of facial intensity as the face is central to the message.",
-      "Teachers of this dance warn against: bending over instead of standing straight"
+      "Teachers of this dance warn against: bending over instead of standing straight",
+      "Teachers of this dance warn against: raising hands above shoulders",
+      "Teachers of this dance warn against: stretching arms too far out and pulling back"
      ],
      "on_screen": [
       "Side-by-side: source-supported correction"
@@ -463,7 +465,9 @@
      "duration_s": 60,
      "narration": [
       "Avoid 'parodying' gestures or performing the whetero (tongue protrusion) if female; avoid lack of facial intensity as the face is central to the message.",
-      "Teachers of this dance warn against: bending over instead of standing straight"
+      "Teachers of this dance warn against: bending over instead of standing straight",
+      "Teachers of this dance warn against: raising hands above shoulders",
+      "Teachers of this dance warn against: stretching arms too far out and pulling back"
      ],
      "on_screen": [
       "Side-by-side: source-supported correction"
@@ -606,7 +610,9 @@
      "duration_s": 60,
      "narration": [
       "Avoid 'parodying' gestures or performing the whetero (tongue protrusion) if female; avoid lack of facial intensity as the face is central to the message.",
-      "Teachers of this dance warn against: bending over instead of standing straight"
+      "Teachers of this dance warn against: bending over instead of standing straight",
+      "Teachers of this dance warn against: raising hands above shoulders",
+      "Teachers of this dance warn against: stretching arms too far out and pulling back"
      ],
      "on_screen": [
       "Side-by-side: source-supported correction"
@@ -843,13 +849,13 @@
  },
  "teaching_formula": {
   "basis": "this dance",
-  "source": "1 tutorial(s) of this dance studied",
-  "videos_studied": 1,
+  "source": "2 tutorial(s) of this dance studied",
+  "videos_studied": 2,
   "counting": "the teacher counts by lines of the chant rather than numeric",
   "counting_basis": "studied dance-specific tutorial",
   "demonstration": [
    "views used by most teachers: front",
-   "tempo progression: full",
+   "tempo progression: slow → full",
    "repetitions per step: about 3"
   ],
   "cues": [
@@ -857,16 +863,22 @@
    "ka mate ka mate",
    "tenei te tangata",
    "whaka whiti te ra",
-   "a upane ka upane"
+   "a upane ka upane",
+   "legs low and wide",
+   "back straight eyes forward",
+   "keep your hands around the middle of your body"
   ],
   "common_mistakes": [
-   "bending over instead of standing straight"
+   "bending over instead of standing straight",
+   "raising hands above shoulders",
+   "stretching arms too far out and pulling back"
   ],
   "segment_order": [
    "intro",
    "context",
-   "full_demo",
    "breakdown",
+   "full_demo",
+   "slow_practice",
    "follow_along"
   ],
   "steps_as_taught": [
@@ -894,6 +906,31 @@
     "name": "A upane ka upane",
     "counts": "",
     "description": "Changing sides with arms."
+   },
+   {
+    "name": "Stance for Tāne",
+    "counts": "chant rhythm",
+    "description": "Legs wide apart, low bend, back straight, eyes forward."
+   },
+   {
+    "name": "Ka mate, ka mate / ka ora, ka ora",
+    "counts": "chant rhythm",
+    "description": "Rhythmic hand motions around chest and lower body."
+   },
+   {
+    "name": "Tēnei te tangata pūhuruhuru",
+    "counts": "chant rhythm",
+    "description": "Alternate fist on hip and fist out in front, ending with wiri."
+   },
+   {
+    "name": "Nāna i tiki mai whakawhiti te rā",
+    "counts": "chant rhythm",
+    "description": "Arm raises crossing elbows and looking to the sun."
+   },
+   {
+    "name": "Upane ka upane / whiti te rā",
+    "counts": "chant rhythm",
+    "description": "Hands crossing chest and extending diagonally, ending in a pūkana."
    }
   ]
  },
@@ -912,6 +949,6 @@
  "claims_verified": 7,
  "claims": 7,
  "polished": false,
- "input_fingerprint": "f121adbe76f3a19866da50367eca085d2c3f61840ba579877a058614cb120664",
+ "input_fingerprint": "4ffb0971e96bdb1faf0e2738f8b15821a42cfd239c8ee6b09e3554bbecb1715c",
  "hero_checked": "pass"
 }

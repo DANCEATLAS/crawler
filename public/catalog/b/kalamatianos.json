@@ -256,7 +256,7 @@
     ]
    },
    "occasion": {
-    "grade": "not_compared",
+    "grade": "read",
     "kinds": [
      "words",
      "film"
@@ -266,7 +266,7 @@
     ]
    },
    "dress": {
-    "grade": "not_compared",
+    "grade": "read",
     "kinds": [
      "words",
      "film"
@@ -279,33 +279,45 @@
     ]
    },
    "partnering": {
-    "grade": "not_compared",
+    "grade": "read",
     "kinds": [
      "words",
      "film"
     ]
    },
    "posture": {
-    "grade": "not_compared",
+    "grade": "general",
     "kinds": [
      "words",
      "film"
-    ]
+    ],
+    "in_their_words": {
+     "first": "Upright",
+     "second": "upright"
+    }
    },
    "arms": {
-    "grade": "not_compared",
+    "grade": "held",
     "kinds": [
      "words",
      "film"
-    ]
+    ],
+    "in_their_words": {
+     "first": "hold hands in a chain",
+     "second": "simulating holding hands with others"
+    }
    },
    "steps": {
-    "grade": "not_compared",
+    "grade": "general",
     "kinds": [
      "words",
      "lesson",
      "film"
     ],
+    "in_their_words": {
+     "first": "12 steps total",
+     "second": "12-step pattern"
+    },
     "grades": [
      "core.basic_steps"
     ]
@@ -345,14 +357,14 @@
    }
   },
   "counts": {
-   "held": 1,
-   "general": 0,
+   "held": 2,
+   "general": 2,
    "otherwise": 0,
-   "read": 0,
-   "not_compared": 7,
+   "read": 3,
+   "not_compared": 1,
    "one": 4
   }
  },
  "more": "d/kalamatianos.json",
- "updated": "2026-12-26"
+ "updated": "2026-12-27"
 }

@@ -1,0 +1,164 @@
+{
+ "slug": "kathakali",
+ "version": 4,
+ "fingerprint": "0adba14d3d012150",
+ "asked_at": "2026-12-27T17:37:51Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Kathakali",
+   "kind": "encyclopedia",
+   "chars": 16000
+  },
+  {
+   "url": "https://es.wikipedia.org/wiki/Kathakali",
+   "kind": "encyclopedia",
+   "chars": 899
+  },
+  {
+   "url": "https://fr.wikipedia.org/wiki/Kathakali",
+   "kind": "encyclopedia",
+   "chars": 8000
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Kathakali",
+   "kind": "encyclopedia",
+   "chars": 4894
+  },
+  {
+   "url": "https://it.wikipedia.org/wiki/Kathakali",
+   "kind": "encyclopedia",
+   "chars": 1429
+  },
+  {
+   "url": "https://archive.org/details/kathakalidance00cent",
+   "kind": "book",
+   "chars": 3594
+  },
+  {
+   "url": "http://seer.ufrgs.br/index.php/presenca/article/view/69537/39656",
+   "kind": "study",
+   "chars": 676,
+   "index": "doaj",
+   "title": "The Dramaturgy of the Body in the Indian Theatre as a Visible Poetry"
+  },
+  {
+   "url": "http://seer.ufrgs.br/index.php/presenca/article/view/63654/39655",
+   "kind": "study",
+   "chars": 621,
+   "index": "doaj",
+   "title": "A Dramaturgia do Corpo no Teatro Indiano como Visivel Poesia"
+  },
+  {
+   "url": "https://seer.ufrgs.br/index.php/presenca/article/view/69537",
+   "kind": "study",
+   "chars": 842,
+   "index": "doaj",
+   "title": "The Dramaturgy of the Body in the Indian Theater as a Visible Poetry"
+  },
+  {
+   "url": "https://doi.org/10.30819/aemr.14-6",
+   "kind": "study",
+   "chars": 2349,
+   "index": "doaj",
+   "title": "Kathakali Music: A Search on the Evolutionary Trajectory"
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of another dance",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "Kathakali emerged as a distinct genre of performance art in Kerala during the 16th and 17th centuries.",
+   "stands_on": "https://en.wikipedia.org/wiki/Kathakali",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Master Kathakali performers possess such precise facial muscle control that some can laugh using only one side of their face.",
+   "stands_on": "https://es.wikipedia.org/wiki/Kathakali",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The actor-dancers communicate through hand mudras while expressing mood through facial and eye movements.",
+   "stands_on": "https://en.wikipedia.org/wiki/Kathakali",
+   "said_too": [
+    {
+     "source": "https://fr.wikipedia.org/wiki/Kathakali",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Les expressions du visage, les regards et les positions de mains ou mudras constituent une grande partie du jeu des acteurs."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "Kathakali physical training employs energy and concentration methods drawn from Kalaripayattu martial arts.",
+   "stands_on": "https://fr.wikipedia.org/wiki/Kathakali",
+   "said_too": [
+    {
+     "source": "https://it.wikipedia.org/wiki/Kathakali",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Un attore di Kathakali, per prepararsi alla rappresentazione, adopera tecniche di concentrazione, abilità e attitudine fisica, tramite un addestramento basato sulla Kalaripayattu, antica arte marziale del Kerala."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "Kathakali remains a living art form widely practiced and celebrated in Kerala.",
+   "stands_on": "https://de.wikipedia.org/wiki/Kathakali",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Kathakali performances are accompanied by chenda, madhalam, and idakka drums.",
+   "stands_on": "https://de.wikipedia.org/wiki/Kathakali",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Sixteenth-century temple frescoes depict the square and rectangular body positions characteristic of Kathakali posture.",
+   "stands_on": "https://archive.org/details/kathakalidance00cent",
+   "said_too": [],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 7,
+  "names_nothing": 0,
+  "from_its_own_source": 4,
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 4,
+  "same": 2,
+  "otherwise": 0,
+  "part": 1,
+  "no": 0,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [
+  {
+   "statement": 0,
+   "source": "https://de.wikipedia.org/wiki/Kathakali",
+   "quote": "Obwohl Kathakali Einflüsse des klassischen Sanskrit-Theaters, von religiösen Ritualtheatern wie Teyyam, Mutiyettu und Ayyappan tiyatta sowie von Kutiyattam aufweist, bildete es sich erst im 17. Jahrhundert als eigenständige Theaterform hera",
+   "why": "part"
+  }
+ ],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 5,
+  "hal": 0,
+  "eric": 0
+ }
+}

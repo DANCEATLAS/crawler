@@ -1,0 +1,144 @@
+{
+ "slug": "garrotin",
+ "version": 4,
+ "fingerprint": "48071eb6c3566b48",
+ "asked_at": "2026-12-27T17:44:58Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Garrot%C3%ADn",
+   "kind": "encyclopedia",
+   "chars": 1594
+  },
+  {
+   "url": "https://es.wikipedia.org/wiki/Garrotín",
+   "kind": "encyclopedia",
+   "chars": 903
+  },
+  {
+   "url": "https://fr.wikipedia.org/wiki/Garrotín",
+   "kind": "encyclopedia",
+   "chars": 914
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Garrotín",
+   "kind": "encyclopedia",
+   "chars": 2264
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of another dance",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "The Garrotín developed near the end of the nineteenth century in Asturias, in northern Spain.",
+   "stands_on": "https://en.wikipedia.org/wiki/Garrotín",
+   "said_too": [],
+   "said_otherwise": [
+    {
+     "source": "https://es.wikipedia.org/wiki/Garrotín",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "El garrotín es un palo flamenco procedente del folclore asturiano, pero se cree que fue desarrollado por los gitanos de Lleida y, más tarde, Barcelona."
+    },
+    {
+     "source": "https://fr.wikipedia.org/wiki/Garrotín",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Le garrotín est un palo, style de chant flamenco, son origine est située en Catalogne, dans les provinces de Tarragone et surtout de Lérida et plus tard Barcelone."
+    }
+   ]
+  },
+  {
+   "text": "The dance is characterized by a major mode and a simple 2/4 meter.",
+   "stands_on": "https://en.wikipedia.org/wiki/Garrotín",
+   "said_too": [
+    {
+     "source": "https://de.wikipedia.org/wiki/Garrotín",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Er erklingt in Dur und folgt dem 2/4-Rhythmus des Tango."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "The Garrotín was popularized by the dancer Carmen Amaya.",
+   "stands_on": "https://en.wikipedia.org/wiki/Garrotín",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The dance was developed by the Roma of Lleida and later Barcelona.",
+   "stands_on": "https://es.wikipedia.org/wiki/Garrotín",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The Garrotín is considered an ancestor of the rumba.",
+   "stands_on": "https://fr.wikipedia.org/wiki/Garrotín",
+   "said_too": [],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 8,
+  "names_nothing": 0,
+  "from_its_own_source": 0,
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 9,
+  "same": 1,
+  "otherwise": 2,
+  "part": 3,
+  "no": 2,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [
+  {
+   "statement": 1,
+   "source": "https://es.wikipedia.org/wiki/Garrotín",
+   "quote": "Con su vivaz ritmo de tango, y en modo mayor, el garrotín disfrutó de gran popularidad hasta que desapareció en la década de los treinta.",
+   "why": "part"
+  },
+  {
+   "statement": 2,
+   "source": "https://es.wikipedia.org/wiki/Garrotín",
+   "quote": "Apropiadamente, fue una gitana catalana, Carmen Amaya, quien lo mantendría vivo y haría posible su recuperación en los setenta.",
+   "why": "part"
+  },
+  {
+   "statement": 2,
+   "source": "https://fr.wikipedia.org/wiki/Garrotín",
+   "quote": "Puis il est oublié jusqu'à ce qu'il soit ensuite repris par la célèbre artiste Carmen Amaya.",
+   "why": "part"
+  },
+  {
+   "statement": 3,
+   "source": "https://en.wikipedia.org/wiki/Garrot%C3%ADn",
+   "quote": "Garrotín is a style of improvised song, featuring (palo) flamenco singing, dancing, and guitar playing, which developed near the end of the nineteenth century in Asturias, in northern Spain.",
+   "why": "no"
+  },
+  {
+   "statement": 4,
+   "source": "https://es.wikipedia.org/wiki/Garrotín",
+   "quote": "Es muy probable que haya llegado al flamenco por mediación de los gitanos catalanes, puesto que proviene del compás del tango.",
+   "why": "no"
+  }
+ ],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 0,
+  "hal": 0,
+  "eric": 0
+ }
+}

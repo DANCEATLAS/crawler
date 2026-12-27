@@ -2,7 +2,7 @@
  "slug": "toyi-toyi-south-africa",
  "name": "Toyi-toyi",
  "pack_version": "e2",
- "built_at": "2026-12-26T07:57:21Z",
+ "built_at": "2026-12-27T17:35:45Z",
  "researched_at": "2026-12-20T16:27:35Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -189,7 +189,7 @@
     "narration": [
      "Before we go, one step. Stomping of feet in a rhythmic, high-kneed marching motion",
      "Vocal call-and-response chanting of slogans or political songs",
-     "Count it: .",
+     "Count it: the teacher does not use a formal counting scheme, instead r.",
      "Chapter 1 takes it slowly from here."
     ],
     "on_screen": [
@@ -251,7 +251,7 @@
      "title": "Count and rhythm",
      "duration_s": 60,
      "narration": [
-      "Count: .",
+      "Count: the teacher does not use a formal counting scheme, instead r.",
       "Rhythm pattern: Heavy rhythmic foot stomping combined with call-and-response vocal chants.",
       "Clap it first, then step it in place."
      ],
@@ -279,7 +279,7 @@
       "Counts on screen"
      ],
      "music": "lesson_slow",
-     "counts": "",
+     "counts": "the teacher does not use a formal counting scheme, instead r",
      "repetitions": 3
     },
     {
@@ -291,7 +291,7 @@
       "Instructor front and back view; slow, then half tempo"
      ],
      "music": "lesson_slow",
-     "counts": "",
+     "counts": "the teacher does not use a formal counting scheme, instead r",
      "repetitions": 3,
      "needs": [
       "teaching steps"
@@ -332,7 +332,7 @@
      "title": "Dance it to the music",
      "duration_s": 120,
      "narration": [
-      "Count-in: .",
+      "Count-in: the teacher does not use a formal counting scheme, instead r.",
       "Full tempo, the whole sequence, twice."
      ],
      "on_screen": [
@@ -394,7 +394,7 @@
      "title": "Count and rhythm",
      "duration_s": 60,
      "narration": [
-      "Count: .",
+      "Count: the teacher does not use a formal counting scheme, instead r.",
       "Rhythm pattern: Heavy rhythmic foot stomping combined with call-and-response vocal chants.",
       "Clap it first, then step it in place."
      ],
@@ -421,7 +421,7 @@
       "Counts on screen"
      ],
      "music": "lesson_slow",
-     "counts": "",
+     "counts": "the teacher does not use a formal counting scheme, instead r",
      "repetitions": 3
     },
     {
@@ -436,7 +436,7 @@
       "Name of the signature move on screen"
      ],
      "music": "lesson_slow",
-     "counts": "",
+     "counts": "the teacher does not use a formal counting scheme, instead r",
      "repetitions": 3
     },
     {
@@ -474,7 +474,7 @@
      "title": "Dance it to the music",
      "duration_s": 120,
      "narration": [
-      "Count-in: .",
+      "Count-in: the teacher does not use a formal counting scheme, instead r.",
       "Full tempo, the whole sequence, twice. Formation: Dense crowd or line marching formation moving through streets"
      ],
      "on_screen": [
@@ -535,7 +535,7 @@
      "title": "Count and rhythm",
      "duration_s": 60,
      "narration": [
-      "Count: .",
+      "Count: the teacher does not use a formal counting scheme, instead r.",
       "Rhythm pattern: Heavy rhythmic foot stomping combined with call-and-response vocal chants.",
       "Clap it first, then step it in place."
      ],
@@ -562,7 +562,7 @@
       "Counts on screen"
      ],
      "music": "lesson_slow",
-     "counts": "",
+     "counts": "the teacher does not use a formal counting scheme, instead r",
      "repetitions": 3
     },
     {
@@ -577,7 +577,7 @@
       "Name of the signature move on screen"
      ],
      "music": "lesson_slow",
-     "counts": "",
+     "counts": "the teacher does not use a formal counting scheme, instead r",
      "repetitions": 3
     },
     {
@@ -615,7 +615,7 @@
      "title": "Dance it to the music",
      "duration_s": 120,
      "narration": [
-      "Count-in: .",
+      "Count-in: the teacher does not use a formal counting scheme, instead r.",
       "Full tempo, the whole sequence, twice. Formation: Dense crowd or line marching formation moving through streets"
      ],
      "on_screen": [
@@ -746,12 +746,42 @@
   ]
  },
  "teaching_formula": {
-  "basis": "family",
-  "source": "no lesson of this dance has been studied; what the studied teachers of its family (folk-circle) do stands in pedagogy/teaching_patterns.json (by_family) and is not copied here",
-  "counting": "",
-  "counting_basis": "missing",
+  "basis": "this dance",
+  "source": "1 tutorial(s) of this dance studied",
+  "videos_studied": 1,
+  "counting": "the teacher does not use a formal counting scheme, instead r",
+  "counting_basis": "studied dance-specific tutorial",
+  "demonstration": [
+   "views used by most teachers: front, side",
+   "tempo progression: slow → full"
+  ],
+  "cues": [
+   "keep the knees bouncy",
+   "lift your knees higher",
+   "short stabbing motion"
+  ],
   "common_mistakes": [],
-  "steps_as_taught": []
+  "segment_order": [
+   "warmup",
+   "breakdown"
+  ],
+  "steps_as_taught": [
+   {
+    "name": "Root Position",
+    "counts": "none",
+    "description": "Start with an upright posture, feet firmly planted, and bouncy knees."
+   },
+   {
+    "name": "The Jog",
+    "counts": "none",
+    "description": "Jog on the spot, slowly lifting knees higher."
+   },
+   {
+    "name": "Arm Positions",
+    "counts": "none",
+    "description": "Left arm extends to defend the body, right arm moves in a short, stabbing motion above the head."
+   }
+  ]
  },
  "gaps": [
   "tempo (bpm)",
@@ -771,6 +801,6 @@
  "claims_verified": 8,
  "claims": 8,
  "polished": false,
- "input_fingerprint": "e7c034f28cadf98745661ccf904f3224ca2d8cda52819995a8327e9d92d6bc64",
+ "input_fingerprint": "260ed191c4244d60360820667c4dcc3833d6b56001384f9e0d92983b28e5bbb5",
  "hero_checked": "pass"
 }

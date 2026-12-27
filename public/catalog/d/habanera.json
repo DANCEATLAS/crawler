@@ -291,31 +291,147 @@
  },
  "readiness": {
   "standard": "AR-2",
-  "have": 10,
+  "have": 13,
   "of": 15,
   "missing": [
-   {
-    "key": "footwork_counts",
-    "label": "the steps with their counts"
-   },
    {
     "key": "arms",
     "label": "arms and hands"
    },
    {
-    "key": "signature_moves",
-    "label": "two or more signature moves"
-   },
-   {
     "key": "hero_video",
     "label": "a hero video that passed the vision check"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson the machine studied, with timestamps"
    }
-  ]
+  ],
+  "via": {
+   "footwork_counts": "lesson",
+   "signature_moves": "lesson",
+   "study_video": "lesson"
+  }
  },
+ "lessons": [
+  {
+   "youtube_id": "z10Iw9wNIGQ",
+   "url": "https://www.youtube.com/watch?v=z10Iw9wNIGQ",
+   "title": "Learning HABANERA BOTOLEÑA",
+   "channel": "EJP TV",
+   "analysed_on": "2026-12-27",
+   "level": "beginner",
+   "language": "Tagalog / English",
+   "counting_scheme": "1-2-3 / 1-2-3-4",
+   "parts": [
+    {
+     "t": "0:00",
+     "seconds": 0,
+     "segment": "intro",
+     "note": "Introduction to Habanera Botoleña"
+    },
+    {
+     "t": "0:35",
+     "seconds": 35,
+     "segment": "context",
+     "note": "Explanation of time signature and figures"
+    },
+    {
+     "t": "1:36",
+     "seconds": 96,
+     "segment": "breakdown",
+     "note": "Entrance step demonstration"
+    },
+    {
+     "t": "2:44",
+     "seconds": 164,
+     "segment": "breakdown",
+     "note": "Figure 1: Pancake Turn"
+    },
+    {
+     "t": "4:12",
+     "seconds": 252,
+     "segment": "breakdown",
+     "note": "Figure 2: Sway balance with a raise"
+    },
+    {
+     "t": "5:05",
+     "seconds": 305,
+     "segment": "breakdown",
+     "note": "Figure 3: Three steps and point"
+    },
+    {
+     "t": "6:38",
+     "seconds": 398,
+     "segment": "breakdown",
+     "note": "Figure 4: Letter Y"
+    }
+   ],
+   "steps": [
+    {
+     "name": "Entrance",
+     "counts": "1-2-3",
+     "description": "Step forward with outside foot, brush forward with inside foot, tap in front, and swing free hand upward."
+    },
+    {
+     "name": "Pancake Turn",
+     "counts": "1-2-3-4",
+     "description": "Girl turns clockwise under arch of arms with waltz steps while boy executes waltz steps in place or sideways."
+    },
+    {
+     "name": "Sway Balance with a Raise",
+     "counts": "1-2-3",
+     "description": "Sway balance steps with a raise, arms moving to shoulder level and bending forward in front of chest."
+    },
+    {
+     "name": "Three Steps and Point",
+     "counts": "1-2-3",
+     "description": "Take three steps obliquely forward, turn immediately, and point the foot in front."
+    },
+    {
+     "name": "Letter Y",
+     "counts": "1-2-3",
+     "description": "Partners raise and step obliquely forward, brush, hop, and waltz step into back-to-back positions."
+    }
+   ],
+   "cues": [
+    "Step forward with outside foot",
+    "Brush forward with inside foot",
+    "Tap in front with inside foot",
+    "Swing the free hand upward"
+   ],
+   "teacher_style": "The teacher presents the dance by explaining historical background, time signatures, and the sequence of figures in an introductory segment. He then demonstrates each figure in detail with on-screen text instructions.",
+   "distinctive_method": "Structuring the traditional Philippine dance instruction into numbered figures accompanied by precise on-screen text cues for counts and footwork.",
+   "what_works": [
+    "Clear on-screen text describing counts and footwork instructions",
+    "Step-by-step breakdown of each figure"
+   ],
+   "what_hinders": [
+    "Instruction relies mostly on text overlays rather than verbal walk-throughs during the dance demonstration"
+   ],
+   "evidence": [
+    {
+     "start_s": 0,
+     "end_s": 8,
+     "topic": "teaching",
+     "observation": "The teacher introduces the topic of the video speaking directly to the camera indoors.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 136,
+     "end_s": 145,
+     "topic": "movement",
+     "observation": "Dancers demonstrate the entrance step outdoors with labeled text instructions on screen.",
+     "viewpoint": "front",
+     "cannot_infer": "weight transfer",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
@@ -325,6 +441,6 @@
   "polished": false,
   "file": "episodes/habanera.json"
  },
- "fingerprint": "e233d0eee0a09ce9",
- "updated": "2026-12-26"
+ "fingerprint": "d5936332b37026fe",
+ "updated": "2026-12-27"
 }
