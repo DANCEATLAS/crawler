@@ -320,9 +320,10 @@ def withheld_holds(root, held):
     """What the files of the repository still carry of the teaching of withheld dances: the door counts it every night and
     fails the run on any of it. {place: number of dances or files}."""
     P = lambda *a: os.path.join(root, *a)
-    out = {"records_with_steps": 0, "lesson_studies": 0, "found_lessons": 0, "counts_set_side_by_side": 0}
+    out = {"records_with_steps": 0, "lesson_studies": 0, "found_lessons": 0, "counts_set_side_by_side": 0, "inner_films": 0}
     if not held:
         return out
+    out["inner_films"] = sum(1 for s in held if os.path.exists(P("public", "catalog", "inner", s + ".json")))     # 27 December 2026: the inner film is teaching
     for slug in held:
         rec = _load(P("research_results", slug + ".json"))
         teach = ((rec or {}).get("profile") or {}).get("teaching") if isinstance(rec, dict) else None

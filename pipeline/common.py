@@ -423,7 +423,7 @@ class LLM:
         return j["choices"][0]["message"]["content"]
 
     def _gemini(self, model, system, user, temperature=0.2, max_tokens=4000, image_b64=None, timeout=300, strong=False, video_url=None, video_seconds=480, video_start=0,
-                video_fps=None, video_detail=False):
+                video_fps=None, video_detail=False, video_itself=False):
         parts = [{"text": user}]
         if image_b64:
             # the picture's kind is told from its first bytes: a PNG or WebP sent under the name of a JPEG is not always read
@@ -437,9 +437,14 @@ class LLM:
             meta = {"start_offset": f"{int(video_start)}s", "end_offset": f"{int(video_start) + int(video_seconds)}s"}
             if video_fps:
                 meta["fps"] = float(video_fps)
-            parts.append({"file_data": {"file_uri": video_url}, "video_metadata": meta})
+            if video_itself:
+                # 27 December 2026: the service's other way of watching, in which the model moves along the film itself and chooses its frames
+                # and their detail. It is asked for on the film's own part, beside the address; a window and a frame rate cannot be asked with it.
+                parts.append({"file_data": {"file_uri": video_url}, "media_processing": "AGENTIC"})
+            else:
+                parts.append({"file_data": {"file_uri": video_url}, "video_metadata": meta})
         gen = {"temperature": temperature, "maxOutputTokens": max_tokens, "responseMimeType": "application/json"}
-        if video_url and not video_detail:
+        if video_url and not video_detail and not video_itself:
             gen["mediaResolution"] = "MEDIA_RESOLUTION_LOW"
         # Bound the "thinking" phase: unbounded thinking is what made 12-item judge calls exceed the socket timeout.
         # Models that reject the field (or a zero budget) are remembered and called without it.

@@ -59,6 +59,14 @@ SUBJECTS = OrderedDict((
                                         "what was released, by whom, and what the people who use it say it is like."),
     ("machines_that_befriend", "AI companions and chatbots that act as a friend or a partner for adults: what is measured about loneliness, dependence and wellbeing among the people who use them, and what their makers changed."),
     ("what_dancing_does", "What trials and reviews measure about what dancing does to a person: strength and balance, the brain, mood, sleep, loneliness, and how a person sees themselves."),
+    # the owner, 27 December 2026, 11:49: the developments in reading movement from film are to be checked on a standing basis, so that the day the
+    # films of the video platforms can be read simply everything is ready to take what they give (the ledger, open item 60)
+    ("eyes_for_movement", "AI models that watch a video and say what a moving body does, step by step: which models can tell which foot moves and in which direction, "
+                          "what tests measure it (fine-grained motion understanding in video), what the newest models score on them, and which of those models are free to use."),
+    ("joints_from_one_camera", "Reading a dancer's joints as numbers from one ordinary video (pose estimation, markerless motion capture): which open models do it, how exact they are "
+                               "on fast footwork, on long skirts and on two dancers together, and under what licence each may be used."),
+    ("doors_of_the_video_platforms", "What YouTube, TikTok and Instagram allow a program to do with public videos: their terms on downloading and on automated access, their official "
+                                     "ways for a program or an AI model to watch or study a video, and what changed."),
 ))
 STUDIES = OrderedDict((                                 # the subjects studies can answer, each with what is asked of the open index of papers (its ABSTRACT field)
     ("makers_of_motion", '(ABSTRACT:"dance generation" OR ABSTRACT:"motion generation" OR ABSTRACT:"motion synthesis" OR ABSTRACT:"music-to-dance" OR ABSTRACT:"text-to-motion") AND (ABSTRACT:dance OR ABSTRACT:"human motion")'),

@@ -719,6 +719,7 @@ def run(root=".", today=None):
                         "translations_of_a_pack_that_changed": len(old_words),
                         "withheld_and_its_record_lists_steps": still["records_with_steps"], "withheld_and_a_lesson_of_it_is_studied": still["lesson_studies"],
                         "withheld_and_lessons_found_are_kept": still["found_lessons"], "withheld_and_its_count_is_set_side_by_side": still["counts_set_side_by_side"],
+                        "withheld_and_an_inner_film_of_it_is_kept": still["inner_films"],
                         **{"state_" + k: v for k, v in states.items()}}}
     if seen["one_dance_two_rulings"] or seen["ritual_and_sacred_not_withheld"]:
         # everything is written; the run is marked failed so that it is seen (run "build" before "door": the build writes the ruling on each entry)
