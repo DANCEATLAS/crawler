@@ -103,12 +103,20 @@
    "the_frames": null
   }
  ],
+ "the_music": null,
+ "the_clock": {
+  "the_map_is_written_in": "counts, not seconds: it can be played slower or faster without being rewritten",
+  "a_count_is_tied_to_a_beat_of_the_music": false
+ },
  "the_joints": [],
  "not_known_yet": [
   "its steps by name and count: no lesson of it was read the same by two readers",
   "what each foot does on each count: the two readers of lesson dII1mMDJZ1U wrote the same rows and a body cannot do them (the feet come 8.0 steps apart); those rows are not to be taught",
   "a whole pattern from its first count to its last that a body can do",
-  "how fast the music is: not joined to this file yet",
+  "how fast the music is",
+  "how a count of the dance sits on the beats of its music: which beat is the one",
+  "music that may be played and slowed in a lesson of this dance: none is joined to this file",
+  "what the hands, the head, the face and the eyes do count by count",
   "the joints of the body as numbers: none measured that two readers agree on"
  ],
  "an_agent_can_say": {
@@ -117,6 +125,9 @@
   "which_foot_begins_a_step": false,
   "a_count_by_count_row": false,
   "a_whole_pattern_as_frames": false,
+  "how_fast_the_music_runs": false,
+  "which_music_to_play_and_slow": false,
+  "the_hands_the_face_and_the_eyes_count_by_count": false,
   "joints_measured_from_a_film": false
  }
 }

@@ -20,12 +20,30 @@
  },
  "the_steps": [],
  "the_rows": [],
+ "the_music": {
+  "says": "its music runs at 92",
+  "beats_a_minute": [
+   92,
+   92
+  ],
+  "witnesses_who_agree": 1,
+  "a_measure_says_otherwise": false,
+  "held": false,
+  "music_that_may_be_played_and_slowed_in_a_lesson": []
+ },
+ "the_clock": {
+  "the_map_is_written_in": "counts, not seconds: it can be played slower or faster without being rewritten",
+  "a_count_is_tied_to_a_beat_of_the_music": false
+ },
  "the_joints": [],
  "not_known_yet": [
   "whether a second teacher counts it the same: one teacher's count is all there is",
   "its steps by name and count: no lesson of it was read the same by two readers",
   "what each foot does on each count: no part of a lesson was read count by count by two readers",
-  "how fast the music is: not joined to this file yet",
+  "whether a second witness gives the same speed of the music: one witness is all there is",
+  "how a count of the dance sits on the beats of its music: which beat is the one",
+  "music that may be played and slowed in a lesson of this dance: none is joined to this file",
+  "what the hands, the head, the face and the eyes do count by count",
   "the joints of the body as numbers: none measured that two readers agree on"
  ],
  "an_agent_can_say": {
@@ -34,6 +52,9 @@
   "which_foot_begins_a_step": false,
   "a_count_by_count_row": false,
   "a_whole_pattern_as_frames": false,
+  "how_fast_the_music_runs": true,
+  "which_music_to_play_and_slow": false,
+  "the_hands_the_face_and_the_eyes_count_by_count": false,
   "joints_measured_from_a_film": false
  }
 }

@@ -169,15 +169,15 @@
    "day": "2026-12-26"
   },
   {
-   "lines": 1377,
-   "by_hand": 622,
+   "lines": 1389,
+   "by_hand": 631,
    "by_the_machine": 17,
-   "questions": 852,
+   "questions": 858,
    "questions_by_the_machine": 102,
-   "ties": 1192,
+   "ties": 1218,
    "hold": 12,
    "do_not_fit": 38,
-   "the_owner_said": 187,
+   "the_owner_said": 190,
    "day": "2026-12-27"
   }
  ],
@@ -453,6 +453,8 @@
   "F.watch.eyes_for_movement": "nothing",
   "F.watch.joints_from_one_camera": "nothing",
   "F.watch.doors_of_the_video_platforms": "nothing",
+  "F.watch.music_that_follows_the_dancer": "nothing",
+  "F.watch.movement_and_music_together": "nothing",
   "A5": "partial",
   "A5.1": "nightly",
   "A13": "partial",
@@ -1526,6 +1528,15 @@
   "A11.24": "nightly",
   "A11.25": "nightly",
   "A11.26": "nothing",
+  "A11.27": "partial",
+  "A11.27.1": "partial",
+  "A11.27.2": "nothing",
+  "A11.27.3": "nothing",
+  "A11.27.4": "nothing",
+  "A11.27.5": "nothing",
+  "A11.27.6": "nothing",
+  "A11.27.7": "nothing",
+  "A11.27.8": "nothing",
   "O14.26": "nightly",
   "N.hole.J61": "gap",
   "N.hole.J62": "gap",
@@ -1542,6 +1553,7 @@
   "A11.18.7": "partial",
   "N.open.59": "gap",
   "N.open.60": "gap",
+  "N.open.61": "gap",
   "P5.m1": "unknown",
   "T12.m1": "unknown",
   "T12.m2": "unknown",
@@ -1561,88 +1573,6 @@
   "M.go.5.m1": "unknown"
  },
  "moved": [
-  {
-   "day": "2026-12-13",
-   "id": "B3.m4",
-   "how": "gone",
-   "from": "unknown"
-  },
-  {
-   "day": "2026-12-13",
-   "id": "K9.m1",
-   "how": "gone",
-   "from": "unknown"
-  },
-  {
-   "day": "2026-12-13",
-   "id": "L1.12",
-   "how": "better",
-   "from": "nothing",
-   "to": "paper"
-  },
-  {
-   "day": "2026-12-13",
-   "id": "L1.12.1",
-   "how": "new",
-   "to": "nothing",
-   "by": "a session"
-  },
-  {
-   "day": "2026-12-13",
-   "id": "L1.12.2",
-   "how": "new",
-   "to": "nothing",
-   "by": "a session"
-  },
-  {
-   "day": "2026-12-13",
-   "id": "L1.12.3",
-   "how": "new",
-   "to": "nothing",
-   "by": "a session"
-  },
-  {
-   "day": "2026-12-13",
-   "id": "L1.12.4",
-   "how": "new",
-   "to": "nothing",
-   "by": "a session"
-  },
-  {
-   "day": "2026-12-13",
-   "id": "L1.12.5",
-   "how": "new",
-   "to": "nothing",
-   "by": "a session"
-  },
-  {
-   "day": "2026-12-13",
-   "id": "L1.12.6",
-   "how": "new",
-   "to": "nothing",
-   "by": "a session"
-  },
-  {
-   "day": "2026-12-13",
-   "id": "L1.12.7",
-   "how": "new",
-   "to": "nothing",
-   "by": "a session"
-  },
-  {
-   "day": "2026-12-13",
-   "id": "L1.12.8",
-   "how": "new",
-   "to": "nothing",
-   "by": "a session"
-  },
-  {
-   "day": "2026-12-13",
-   "id": "V5.m1",
-   "how": "changed",
-   "from": "unknown",
-   "to": "nothing"
-  },
   {
    "day": "2026-12-13",
    "id": "R10.m1",
@@ -5745,6 +5675,90 @@
   {
    "day": "2026-12-27",
    "id": "N.open.60",
+   "how": "new",
+   "to": "gap",
+   "by": "what the machine counts"
+  },
+  {
+   "day": "2026-12-27",
+   "id": "F.watch.music_that_follows_the_dancer",
+   "how": "new",
+   "to": "nothing",
+   "by": "what the machine counts"
+  },
+  {
+   "day": "2026-12-27",
+   "id": "F.watch.movement_and_music_together",
+   "how": "new",
+   "to": "nothing",
+   "by": "what the machine counts"
+  },
+  {
+   "day": "2026-12-27",
+   "id": "A11.27",
+   "how": "new",
+   "to": "partial",
+   "by": "a session"
+  },
+  {
+   "day": "2026-12-27",
+   "id": "A11.27.1",
+   "how": "new",
+   "to": "partial",
+   "by": "a session"
+  },
+  {
+   "day": "2026-12-27",
+   "id": "A11.27.2",
+   "how": "new",
+   "to": "nothing",
+   "by": "a session"
+  },
+  {
+   "day": "2026-12-27",
+   "id": "A11.27.3",
+   "how": "new",
+   "to": "nothing",
+   "by": "a session"
+  },
+  {
+   "day": "2026-12-27",
+   "id": "A11.27.4",
+   "how": "new",
+   "to": "nothing",
+   "by": "a session"
+  },
+  {
+   "day": "2026-12-27",
+   "id": "A11.27.5",
+   "how": "new",
+   "to": "nothing",
+   "by": "a session"
+  },
+  {
+   "day": "2026-12-27",
+   "id": "A11.27.6",
+   "how": "new",
+   "to": "nothing",
+   "by": "a session"
+  },
+  {
+   "day": "2026-12-27",
+   "id": "A11.27.7",
+   "how": "new",
+   "to": "nothing",
+   "by": "a session"
+  },
+  {
+   "day": "2026-12-27",
+   "id": "A11.27.8",
+   "how": "new",
+   "to": "nothing",
+   "by": "a session"
+  },
+  {
+   "day": "2026-12-27",
+   "id": "N.open.61",
    "how": "new",
    "to": "gap",
    "by": "what the machine counts"
