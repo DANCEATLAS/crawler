@@ -1,26 +1,5 @@
 [
  {
-  "stage": "footage",
-  "started": "2026-12-20T17:24:28Z",
-  "finished": "2026-12-20T17:26:43Z",
-  "counters": {
-   "lists_read": 32,
-   "clips_kept": 49,
-   "clips_left_out": 78,
-   "lists_with_nothing_kept": 11,
-   "lists_waiting": 0,
-   "llm_calls": 33,
-   "llm_failures": 0,
-   "llm_requests": 32,
-   "llm_unanswered": 0
-  },
-  "notes": [
-   "footage lists: 1173 read before, 32 to read, 32 this run"
-  ],
-  "errors": [],
-  "version": "v3.3"
- },
- {
   "stage": "pictures",
   "started": "2026-12-20T17:26:43Z",
   "finished": "2026-12-20T17:33:52Z",
@@ -11856,6 +11835,20 @@
   "notes": [
    "weakest links: C1 (7 parts of the launch rest on it); B1 (6 parts of the launch rest on it); C3 (6 parts of the launch rest on it)",
    "weakest domains: B The mentor's body (18 of 19 lines do not work); E The mentor's eyes and ears (15 of 16 lines do not work); K Community (19 of 22 lines do not work)"
+  ],
+  "errors": [],
+  "version": "v3.3"
+ },
+ {
+  "stage": "joints",
+  "started": "2026-12-27T03:57:53Z",
+  "finished": "2026-12-27T03:58:37Z",
+  "counters": {
+   "films_chosen": 12,
+   "films_that_failed": 12
+  },
+  "notes": [
+   "joints trial: 12 films chosen, 0 read, steps counted in 0"
   ],
   "errors": [],
   "version": "v3.3"
