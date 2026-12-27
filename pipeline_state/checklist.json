@@ -18089,14 +18089,17 @@
    "id": "A11.18.2",
    "parent": "A11.18",
    "text": "Joints read from films under an open licence: which foot, how fast, how far, the rise and fall, as numbers",
-   "state": "paper",
-   "shown_by": "pipeline/joints.py: a trial by hand (`python -m pipeline.run joints`): an open reader of the body's points on the night's machine reads twelve films under an open licence from the open media archive, of dances that are taught and that two or three teachers count aloud, ten frames a second for forty seconds, and says by rule: is a body found, are both feet seen, how many steps a minute, which foot, how far, the rise and fall; the joints of one film are kept whole as numbers. pipeline/test_joints.py (eleven tests: the arithmetic of a step on a walk made of numbers; which films may be read; nothing is fetched in a test). Written 27 December; the reader itself could not be run in a session (its model file is out of a session's reach), so its first run is on the night's machine.",
+   "state": "partial",
+   "shown_by": "pipeline/joints.py, by hand (`python -m pipeline.run joints`), pull requests 132 to 134. Run on the night's machine three times on 27 December (atlas_daily 162 to 164): the third read 23 of 24 films under an open licence in four and a half minutes and counted steps in 20; pipeline_state/joints_trial.json holds every film's figures and one film's joints whole. Set beside the screen by a session the same hour (three moments of the kept film, the marks drawn over the picture): upper body right where the dancer faces the camera; the feet are under a long dress and are marked all the same; the largest journey of a foot counted is the dress; from behind the body was marked upside down. The reading runs and costs nothing; no figure of it is a dance's yet.",
    "not_understood": [
-    "27 December: a reader of the free kind does not see which foot moves, at one frame a second or at eight (pipeline/deepwatch.py: the same foot on 56 of 106 counts). A reader of joints names left and right by the body itself. It needs the film, so it reads only films we may hold.",
-    "The twelve films are what the library holds, read by name: one dancer alone in two or three, groups, a parade, an interview in the others. A reader of one body among many is expected to fail there; the trial says how often."
+    "27 December: the reader's own word that a point is seen was wrong for the one film looked at. Not known: how often it is right where the legs are in view; no film with legs in view has been set beside the screen.",
+    "Not known: whether a counted journey of a foot is a step (a change of weight) in any film; the count has not been set beside a teacher's count.",
+    "18 of 24 films show more than one body: films of one dancer with the legs in view have to be found among all the open films, by reading them."
    ],
    "with": [
     "A11.18.1",
+    "A11.18.4",
+    "A11.22",
     "B3"
    ],
    "added": "2026-12-27",
@@ -18115,6 +18118,22 @@
     "A11.18.2",
     "F5.5",
     "P2.1"
+   ],
+   "added": "2026-12-27",
+   "examined": "2026-12-27"
+  },
+  {
+   "id": "A11.18.4",
+   "parent": "A11.18",
+   "text": "A joint counts as seen where two readers of different make put it in the same place, and no body is read that no body makes",
+   "state": "nothing",
+   "shown_by": "Decided 27 December (LEDGER.md, open item 59) after one reader marked feet under a dress and a body upside down. Not built: there is one reader.",
+   "not_understood": [
+    "Which second reader runs on the night's machine for no money under a licence that allows it: not searched yet."
+   ],
+   "with": [
+    "A11.18.2",
+    "A11.22"
    ],
    "added": "2026-12-27",
    "examined": "2026-12-27"
