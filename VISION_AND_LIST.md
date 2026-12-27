@@ -73,7 +73,7 @@ The product, as the owner defined it on 13 December: the best teacher, with the 
 | part | state | lines it rests on | work | in part | do not |
 |---|---|---|---|---|---|
 | **L0.1** The best teacher | partial | 271 | 12 | 211 | 48 |
-| **L0.2** The widest knowledge | partial | 316 | 26 | 90 | 200 |
+| **L0.2** The widest knowledge | partial | 317 | 26 | 91 | 200 |
 | **L0.3** Its behaviour fitted to each person | nothing | 113 | 4 | 27 | 82 |
 | **L0.4** People want to keep using it | nothing | 63 | 2 | 8 | 53 |
 
@@ -111,7 +111,8 @@ _Counted every night by `places` from the map kept by hand (`pipeline_state/plac
 
 ## What moved in the last seven days
 
-better: 61, worse: 9, new: 118, gone: 0
+better: 62, worse: 9, new: 119, gone: 0
+- better: **A11.18.2** from nothing to partial (2026-12-27)
 - better: **O14.26** from paper to nightly (2026-12-27)
 - better: **A11.25** from paper to nightly (2026-12-27)
 - better: **A11.24** from paper to nightly (2026-12-27)
@@ -121,8 +122,7 @@ better: 61, worse: 9, new: 118, gone: 0
 - better: **X.chair.voice_agent_engineer** from nothing to partial (2026-12-26)
 - worse: **P.need.a_workout** from partial to nothing (2026-12-26)
 - better: **N1.10** from partial to nightly (2026-12-26)
-- better: **C7.4** from partial to nightly (2026-12-26)
-- and 60 more: `CHECKLIST.md` has each
+- and 61 more: `CHECKLIST.md` has each
 
 ## What waits for a session
 
@@ -142,7 +142,7 @@ better: 61, worse: 9, new: 118, gone: 0
   - **Q6** When the learner is a child of five, who wears the device: is the learner then the adult who leads the children? (never put to him)
   - **Q8** May the repository be connected to the assistant's own platform, so that the assistant can change the machine when his browser is closed, and later be given regular work without him? (put to him on 2026-12-19, no answer)
 
-## Every line kept by hand (618), by domain
+## Every line kept by hand (619), by domain
 
 `[x]` works (made every night, shown, or a rule kept), `[~]` works in part, `[ ]` does not work, is on paper only, or is not known. A line longer than 140 characters is cut here at a word and ends in …; `CHECKLIST.md` has it whole. Lines that work, stand side by side under one line and have nothing beneath them are given together, by what they are called. Lines of which nothing exists or nothing is known, standing the same way, are given together too, each by its first words: read the domain in `CHECKLIST.md`, in full, before working in it.
 
@@ -582,7 +582,7 @@ better: 61, worse: 9, new: 118, gone: 0
     - [ ] **F8.1.5** A reading marked 'about something the list lacks' becomes a line of the list
 - [~] **F9** The technology watch: six capabilities last checked on 11 November; devices and the platforms an agent runs on were read again on 13 …
 
-### A. The library (88 lines: 3 work, 38 in part, 47 do not)
+### A. The library (89 lines: 3 work, 39 in part, 47 do not)
   - [~] **A.line.1** On the starting line a dance has: passed every quality gate and the independent judge
   - [~] **A.line.2** On the starting line a dance has: origins, meaning and occasions, dress and setting — written from sources
   - [~] **A.line.3** On the starting line a dance has: known to be living, revived or historical
@@ -606,7 +606,10 @@ better: 61, worse: 9, new: 118, gone: 0
   - [~] **A11.7** Research beyond medicine: ethnochoreology, dance history, theses
   - [ ] **A11.8** Music as data: meter, tempo …; **A11.9** A movement signature: the same 25 …; **A11.10** Masters and landmark recordings …; **A11.11** Bridges between dances: "you …; **A11.12** The image bank: the images and …; **A11.13** What learners struggle with: per …; **A11.14** Pictures and objects: dress …; **A11.15** Where it lives now: festivals …; **A11.16** The body: strain and injuries by …; **A11.17** Time: first mentions, the name's … (10 lines of which nothing exists or is known; `CHECKLIST.md` has each)
   - [ ] **A11.18** Motion data: the movement as numbers, for a mentor that sees
-    - [ ] **A11.18.1** The movement file: the dance …; **A11.18.2** Joints read from films under an …; **A11.18.3** The first demonstration: a plain … (3 lines of which nothing exists or is known; `CHECKLIST.md` has each)
+    - [ ] **A11.18.1** The movement file: the dance count by count, each statement with who says it and how many kinds of witness agree
+    - [~] **A11.18.2** Joints read from films under an open licence: which foot, how fast, how far, the rise and fall, as numbers
+    - [ ] **A11.18.3** The first demonstration: a plain figure plays a dance's numbers, made from many witnesses and copied from no one film
+    - [ ] **A11.18.4** A joint counts as seen where two readers of different make put it in the same place, and no body is read that no body makes
   - [ ] **A11.19** The conditions that shaped the movement: why the dance is danced as it is: the room and the crowd, the floor, the shoes and the dress, who …
   - [~] **A11.20** The dossier is counted: for every published dance, which kinds of source say something about each subject, and whether anything compares …
   - [ ] **A11.21** Ten dances to the bottom from sources other than the encyclopedia, in their own languages, each statement with its root
@@ -663,4 +666,4 @@ Each is bound to a thing the machine makes or keeps (a stage of the night, a sub
 - `watch`: 14 lines: 0 work, 8 in part, 6 do not
 - `workflow`: 13 lines: 0 work, 0 in part, 13 do not
 
-_This page is 75370 characters long. The limit a session chose for it is 80000: past that, it is no longer read in full by rule, and the page or the limit has to change._
+_This page is 75706 characters long. The limit a session chose for it is 80000: past that, it is no longer read in full by rule, and the page or the limit has to change._

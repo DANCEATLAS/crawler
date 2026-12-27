@@ -1,31 +1,5 @@
 [
  {
-  "stage": "music",
-  "started": "2026-12-20T17:40:18Z",
-  "finished": "2026-12-20T17:41:06Z",
-  "counters": {
-   "dances_that_name_recordings": 777,
-   "recordings_named": 1690,
-   "asked": 3,
-   "not_found": 1,
-   "catalogue_did_not_answer": 7,
-   "found": 2,
-   "waiting_for_another_night": 61,
-   "requests": 15,
-   "found_so_far": 817,
-   "dances_with_a_recording_to_hear_so_far": 373,
-   "withheld_dances_not_offered": 12
-  },
-  "notes": [
-   "The catalogue did not answer for a recording of courante (HTTP 503 https://musicbrainz.org/ws/2/artist :: {\"error\": \"The MusicBrainz web server is currently busy. Please try agai). Nothing was marked; it is asked again another night.",
-   "The catalogue did not answer for a recording of bulerias (HTTP 503 https://musicbrainz.org/ws/2/recording :: {\"error\": \"The MusicBrainz web server is currently busy. Please try a). Nothing was marked; it is asked again another night.",
-   "The catalogue did not answer for a recording of cachucha-spain (HTTP 503 https://musicbrainz.org/ws/2/artist :: {\"error\": \"The MusicBrainz web server is currently busy. Please try agai). Nothing was marked; it is asked again another night.",
-   "The catalogue did not answer three times in a row; the stage stopped asking for this night."
-  ],
-  "errors": [],
-  "version": "v3.3"
- },
- {
   "stage": "free_music",
   "started": "2026-12-20T17:41:06Z",
   "finished": "2026-12-20T17:41:20Z",
@@ -11824,6 +11798,58 @@
   },
   "notes": [
    "joints trial: 24 films chosen, 23 read, steps counted in 20"
+  ],
+  "errors": [],
+  "version": "v3.3"
+ },
+ {
+  "stage": "checklist",
+  "started": "2026-12-27T04:30:12Z",
+  "finished": "2026-12-27T04:30:12Z",
+  "counters": {
+   "page_read_in_full_characters": 75878,
+   "lines": 1368,
+   "written_by_hand": 619,
+   "proposed_by_the_machine": 17,
+   "moved_in_7_days_better": 62,
+   "moved_in_7_days_worse": 9,
+   "moved_in_7_days_new": 119,
+   "moved_in_7_days_gone": 0,
+   "do_not_work": 774,
+   "work_in_part": 473,
+   "work": 121,
+   "questions_nobody_has_answered": 844,
+   "ties_declared": 1185,
+   "ties_that_hold": 12,
+   "ties_that_do_not_fit": 38,
+   "ties_open": 1135,
+   "never_gone_over_by_a_session": 805,
+   "still_one_line": 400,
+   "not_reached_from_the_launch": 0,
+   "documents_never_read_for_the_list": 19,
+   "not_on_the_list": 0,
+   "bound_to_something_that_is_gone": 0,
+   "forecasts_due": 0,
+   "faults_of_the_source": 0,
+   "shield_weakest_links": 202,
+   "shield_said_and_every_line_at_nothing": 55,
+   "shield_oldest_said_at_nothing_days": 46,
+   "shield_messages_of_the_chat": 88,
+   "shield_messages_carried_by_no_entry": 0,
+   "shield_messages_compared_long_ago": 0,
+   "shield_asked_of_the_owner_and_open": 5,
+   "shield_decisions_of_his_never_put_to_him": 4,
+   "shield_weak_domains_the_night_feeds_nothing_in": 2,
+   "shield_states_on_the_word_of_a_session": 98,
+   "shield_launch_lines_with_no_measure_of_good_enough": 16,
+   "shield_dances_that_answer_the_whole_scene": 0,
+   "shield_long_lead_items_not_begun": 6,
+   "shield_ties_that_can_be_judged_today": 183,
+   "grew_by": 7
+  },
+  "notes": [
+   "weakest links: C1 (7 parts of the launch rest on it); B1 (6 parts of the launch rest on it); C3 (6 parts of the launch rest on it)",
+   "weakest domains: B The mentor's body (18 of 19 lines do not work); E The mentor's eyes and ears (15 of 16 lines do not work); K Community (19 of 22 lines do not work)"
   ],
   "errors": [],
   "version": "v3.3"

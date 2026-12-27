@@ -62,13 +62,13 @@
     "id": "L0.2",
     "says": "The widest knowledge",
     "state": "partial",
-    "rests_on": 316,
+    "rests_on": 317,
     "work": 26,
-    "partly": 90,
+    "partly": 91,
     "do_not": 200,
-    "by_hand": 163,
+    "by_hand": 164,
     "by_hand_that_do_not_work": 103,
-    "questions": 267,
+    "questions": 270,
     "weakest": [
      "V3",
      "X1.13.9",
@@ -447,36 +447,36 @@
   ]
  },
  "picture": {
-  "lines": 1367,
-  "written_by_hand": 618,
+  "lines": 1368,
+  "written_by_hand": 619,
   "counted_by_the_machine": 732,
   "proposed_by_the_machine_and_confirmed_by_a_second_model": 17,
   "by_state": {
    "nightly": 94,
    "proven": 0,
    "kept": 27,
-   "partial": 472,
+   "partial": 473,
    "unknown": 113,
    "nothing": 362,
    "paper": 100,
    "gap": 199
   },
   "work": 121,
-  "partly": 472,
+  "partly": 473,
   "do_not_work": 774,
-  "questions_nobody_has_answered": 841,
+  "questions_nobody_has_answered": 844,
   "questions_asked_by_the_machine": 102,
   "never_gone_over_by_a_session": 805,
   "gone_over_more_than_30_days_ago": 0,
-  "still_one_line": 399,
+  "still_one_line": 400,
   "say_nothing_of_what_is_not_understood": 93,
   "ties": {
-   "declared": 1182,
+   "declared": 1185,
    "hold_with_what_made_them_hold": 12,
    "do_not_fit": 38,
-   "open": 1132,
-   "a_line_ahead_of_the_line_it_needs": 382,
-   "both_ends_work_at_least_in_part_and_nobody_wrote_what_holds_them": 182,
+   "open": 1135,
+   "a_line_ahead_of_the_line_it_needs": 387,
+   "both_ends_work_at_least_in_part_and_nobody_wrote_what_holds_them": 183,
    "lines_by_hand_tied_to_nothing": 87,
    "do_not_fit_proposed_by_the_machine": 1
   },
@@ -516,9 +516,9 @@
    "lines_a_reading_bears_on": 24
   },
   "moved_in_the_last_7_days": {
-   "better": 61,
+   "better": 62,
    "worse": 9,
-   "new": 118,
+   "new": 119,
    "gone": 0
   },
   "shield": {
@@ -537,9 +537,9 @@
    "least_ready_part_of_the_world": "Africa",
    "its_share_ready": 0.082,
    "long_lead_items_not_begun": 6,
-   "ties_that_can_be_judged_today": 182
+   "ties_that_can_be_judged_today": 183
   },
-  "grew_by": 6,
+  "grew_by": 7,
   "since": "2026-12-26",
   "last_grew_on": "2026-12-27",
   "days_since_it_grew": 0
@@ -1579,7 +1579,7 @@
      "lines": 53,
      "do_not_work": 39,
      "fed_by_the_night": 9,
-     "rose_in_30_days": 12,
+     "rose_in_30_days": 11,
      "share_that_does_not_work": 0.74
     },
     {
@@ -1648,11 +1648,11 @@
     {
      "id": "A",
      "name": "The library",
-     "lines": 113,
+     "lines": 114,
      "do_not_work": 55,
      "fed_by_the_night": 17,
-     "rose_in_30_days": 8,
-     "share_that_does_not_work": 0.49
+     "rose_in_30_days": 9,
+     "share_that_does_not_work": 0.48
     },
     {
      "id": "O",
@@ -1901,7 +1901,7 @@
    ]
   },
   "ties_to_judge_first": {
-   "can_be_judged_today": 182,
+   "can_be_judged_today": 183,
    "first": [
     {
      "between": [
@@ -2228,13 +2228,13 @@
    "name": "The library",
    "he": "הספרייה",
    "why": "Every dance of the world: listed, researched, published, ready.",
-   "lines": 113,
-   "by_hand": 90,
+   "lines": 114,
+   "by_hand": 91,
    "work": 17,
-   "partly": 41,
+   "partly": 42,
    "do_not": 55,
-   "questions": 126,
-   "share_that_does_not_work": 0.49,
+   "questions": 129,
+   "share_that_does_not_work": 0.48,
    "not_reached_from_the_launch": 0
   },
   {
@@ -7190,6 +7190,14 @@
    ],
    [
     "A11.18.2",
+    "A11.18.4"
+   ],
+   [
+    "A11.18.2",
+    "A11.22"
+   ],
+   [
+    "A11.18.2",
     "B3"
    ],
    [
@@ -7203,6 +7211,10 @@
    [
     "A11.18.3",
     "P2.1"
+   ],
+   [
+    "A11.18.4",
+    "A11.22"
    ]
   ],
   "a_line_ahead_of_the_line_it_needs": [
@@ -9497,6 +9509,36 @@
     "state": "nightly",
     "waits_for": "A11.18.1",
     "whose_state_is": "nothing"
+   },
+   {
+    "line": "A11.18.2",
+    "state": "partial",
+    "waits_for": "A11.18.1",
+    "whose_state_is": "nothing"
+   },
+   {
+    "line": "A11.18.2",
+    "state": "partial",
+    "waits_for": "A11.18.4",
+    "whose_state_is": "nothing"
+   },
+   {
+    "line": "A11.18.2",
+    "state": "partial",
+    "waits_for": "B3",
+    "whose_state_is": "unknown"
+   },
+   {
+    "line": "A11.18.2",
+    "state": "partial",
+    "waits_for": "A11.18.3",
+    "whose_state_is": "nothing"
+   },
+   {
+    "line": "A11.22",
+    "state": "partial",
+    "waits_for": "A11.18.4",
+    "whose_state_is": "nothing"
    }
   ],
   "both_ends_work_at_least_in_part_and_nobody_wrote_what_holds_them": [
@@ -10227,10 +10269,28 @@
    [
     "O14.26",
     "O14.24"
+   ],
+   [
+    "A11.18.2",
+    "A11.22"
    ]
   ]
  },
  "what_moved": [
+  {
+   "day": "2026-12-27",
+   "id": "A11.18.4",
+   "how": "new",
+   "to": "nothing",
+   "by": "a session"
+  },
+  {
+   "day": "2026-12-27",
+   "id": "A11.18.2",
+   "how": "better",
+   "from": "nothing",
+   "to": "partial"
+  },
   {
    "day": "2026-12-27",
    "id": "N.open.59",
@@ -11616,20 +11676,6 @@
    "how": "better",
    "from": "nothing",
    "to": "partial"
-  },
-  {
-   "day": "2026-12-19",
-   "id": "T.topic.moving_in_a_heavy_body",
-   "how": "better",
-   "from": "nothing",
-   "to": "partial"
-  },
-  {
-   "day": "2026-12-19",
-   "id": "T.topic.a_first_step_for_a_person_who_does_not_move",
-   "how": "better",
-   "from": "nothing",
-   "to": "partial"
   }
  ],
  "forecasts": [
@@ -12147,7 +12193,8 @@
    "N1.11",
    "A11.18.1",
    "A11.18.2",
-   "A11.18.3"
+   "A11.18.3",
+   "A11.18.4"
   ],
   "say_nothing_of_what_is_not_understood": [
    "L1.1.4",
@@ -24337,7 +24384,7 @@
    "domain": "N",
    "text": "The night's stage: checklist",
    "state": "nightly",
-   "figure": "last ran 2026-12-26; no error",
+   "figure": "last ran 2026-12-27; no error",
    "added": "2026-12-13",
    "bound": {
     "kind": "stage",
@@ -33741,12 +33788,16 @@
    "parent": "A11.18",
    "domain": "A",
    "text": "Joints read from films under an open licence: which foot, how fast, how far, the rise and fall, as numbers",
-   "state": "nothing",
+   "state": "partial",
    "not_understood": [
-    "27 December: a reader of the free kind does not see which foot moves, at one frame a second or at eight (pipeline/deepwatch.py: the same foot on 56 of 106 counts). A reader of joints names left and right by the body itself. It needs the film, so it reads only films we may hold."
+    "27 December: the reader's own word that a point is seen was wrong for the one film looked at. Not known: how often it is right where the legs are in view; no film with legs in view has been set beside the screen.",
+    "Not known: whether a counted journey of a foot is a step (a change of weight) in any film; the count has not been set beside a teacher's count.",
+    "18 of 24 films show more than one body: films of one dancer with the legs in view have to be found among all the open films, by reading them."
    ],
    "with": [
     "A11.18.1",
+    "A11.18.4",
+    "A11.22",
     "B3"
    ],
    "added": "2026-12-27",
@@ -33765,6 +33816,22 @@
     "A11.18.2",
     "F5.5",
     "P2.1"
+   ],
+   "added": "2026-12-27",
+   "examined": "2026-12-27"
+  },
+  {
+   "id": "A11.18.4",
+   "parent": "A11.18",
+   "domain": "A",
+   "text": "A joint counts as seen where two readers of different make put it in the same place, and no body is read that no body makes",
+   "state": "nothing",
+   "not_understood": [
+    "Which second reader runs on the night's machine for no money under a licence that allows it: not searched yet."
+   ],
+   "with": [
+    "A11.18.2",
+    "A11.22"
    ],
    "added": "2026-12-27",
    "examined": "2026-12-27"

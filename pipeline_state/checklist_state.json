@@ -169,12 +169,12 @@
    "day": "2026-12-26"
   },
   {
-   "lines": 1367,
-   "by_hand": 618,
+   "lines": 1368,
+   "by_hand": 619,
    "by_the_machine": 17,
-   "questions": 841,
+   "questions": 844,
    "questions_by_the_machine": 102,
-   "ties": 1182,
+   "ties": 1185,
    "hold": 12,
    "do_not_fit": 38,
    "the_owner_said": 184,
@@ -1529,8 +1529,9 @@
   "N1.11": "paper",
   "N.hole.J65": "gap",
   "A11.18.1": "nothing",
-  "A11.18.2": "nothing",
+  "A11.18.2": "partial",
   "A11.18.3": "nothing",
+  "A11.18.4": "nothing",
   "N.open.59": "gap",
   "P5.m1": "unknown",
   "T12.m1": "unknown",
@@ -1551,20 +1552,6 @@
   "M.go.5.m1": "unknown"
  },
  "moved": [
-  {
-   "day": "2026-12-13",
-   "id": "F.watch.makers_of_motion",
-   "how": "better",
-   "from": "nothing",
-   "to": "partial"
-  },
-  {
-   "day": "2026-12-13",
-   "id": "F.watch.teaching_with_devices",
-   "how": "new",
-   "to": "nothing",
-   "by": "what the machine counts"
-  },
   {
    "day": "2026-12-13",
    "id": "F.watch.children_and_devices",
@@ -5736,6 +5723,20 @@
    "how": "new",
    "to": "gap",
    "by": "what the machine counts"
+  },
+  {
+   "day": "2026-12-27",
+   "id": "A11.18.2",
+   "how": "better",
+   "from": "nothing",
+   "to": "partial"
+  },
+  {
+   "day": "2026-12-27",
+   "id": "A11.18.4",
+   "how": "new",
+   "to": "nothing",
+   "by": "a session"
   }
  ]
 }
