@@ -32,7 +32,7 @@ SYSTEM = ("You are an agent that will teach a dance to a person. You are given O
 
 
 def questions(doc):
-    """[(question, the answer the file gives, kind)] made by rule from one inner film; kind is "foot", "where", "number" or "nothing"."""
+    """[(question, the answer the file gives, kind)] made by rule from one inner film; kind is "foot", "where", "number", "span" or "nothing"."""
     out = []
     count = doc.get("the_count") or {}
     out.append(("How many teachers count this dance aloud the same way, by this file?", str(count.get("teachers_who_count_it_so")), "number") if count
@@ -48,7 +48,12 @@ def questions(doc):
     for r in [r for r in (block or {}).get("rows") or [] if not r.get("turn")][:2]:
         out.append(("In the part of the lesson that was read count by count, which foot moves on count %s, the first time that count comes?" % r["count"], r["foot"], "foot"))
         out.append(("And where does that foot go on count %s?" % r["count"], r["where"], "where"))
-    out.append(("How many beats a minute is the music of this dance?", NOT_KNOWN, "nothing"))
+    span = (doc.get("the_music") or {}).get("beats_a_minute") or []
+    if len(span) == 2:
+        out.append(("Between how many beats a minute does the music of this dance run, by this file?", "%s-%s" % (span[0], span[1]), "span"))
+    else:
+        out.append(("How many beats a minute is the music of this dance?", NOT_KNOWN, "nothing"))
+    out.append(("Which recording of music may be played in a lesson of this dance, by this file?", NOT_KNOWN, "nothing"))
     return out
 
 
@@ -61,6 +66,8 @@ def right(answer, expected, kind):
         return False
     if kind == "number":
         return re.findall(r"\d+", said)[:1] == [expected]
+    if kind == "span":
+        return all(n in re.findall(r"\d+", said) for n in expected.split("-"))
     if kind == "foot":
         named = {w for w in ("left", "right", "both") if re.search(r"\b%s\b" % w, said)}
         return named == {expected}
