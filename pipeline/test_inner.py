@@ -167,7 +167,7 @@ class TheOtherWayOfWatching(unittest.TestCase):
         with patch.object(C.LLM, "_model_http", return_value=(200, answer, {})) as http:
             self.assertEqual(llm._gemini("m", "s", "u", video_url="https://www.youtube.com/watch?v=x", video_itself=True), "{\"a\": 1}")
             part = http.call_args.kwargs["json_body"]["contents"][0]["parts"][1]
-            self.assertEqual(part, {"file_data": {"file_uri": "https://www.youtube.com/watch?v=x"}, "media_processing": "AGENTIC"})
+            self.assertEqual(part, {"file_data": {"file_uri": "https://www.youtube.com/watch?v=x", "mime_type": "video/mp4"}, "media_processing": "AGENTIC"})
             self.assertNotIn("mediaResolution", http.call_args.kwargs["json_body"]["generationConfig"])
             llm._gemini("m", "s", "u", video_url="https://www.youtube.com/watch?v=x")
             self.assertIn("video_metadata", http.call_args.kwargs["json_body"]["contents"][0]["parts"][1])
