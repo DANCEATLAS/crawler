@@ -431,3 +431,94 @@ def run_itself(root=".", llm=None, pace=None, windows=None):
              % (len(test["windows"]), ", ".join(readers) or "none", "; ".join("%s (%s)" % (m, v[:80]) for m, v in test["refused"].items()) or "none",
                 b["same_foot"], b["compared"], b["same_where"], b["where_compared"]))
     return rep.finish()
+
+
+FEET_EVERY = 28         # days between two readings of the windows by the night itself
+ENOUGH = 10             # windows read by two: fewer, and the readings that stand are not replaced
+
+
+def gate(test):
+    """Is the gate passed by one reading of the windows at the service's one frame a second: the same foot on nine counts of ten,
+    on fifty counts at least, and every whole pattern the two readers wrote the same (three at least) one a body can do."""
+    b = test.get("between_two_readers") or {}
+    whole, able = test.get("whole_patterns_both_wrote_the_same") or 0, test.get("of_them_a_body_can_do") or 0
+    return bool((b.get("compared") or 0) >= 50 and (b.get("same_foot") or 0) * 10 >= (b.get("compared") or 0) * 9 and whole >= 3 and able == whole)
+
+
+def run_feet(root=".", llm=None, pace=None, force=False):
+    """The night's own turn at the feet test (the owner, 27 December 2026, 12:16: will it happen from the impulse of the machine).
+    When four weeks have passed since the windows were last read, the night reads them again at one frame a second with the two
+    readers it has that night, writes the line into the test's file and says whether the gate is passed. On every other night it
+    does nothing and costs nothing. The new readings replace the old ones in the trial's file, so the inner films are built from them."""
+    from datetime import date
+    rep, day = Report("feet"), today()
+    doc = feet_test(root)
+    last = max((str(t.get("on") or "") for t in doc["tests"] if t.get("way") == "far"), default="")
+    try:
+        since = (date.fromisoformat(day) - date.fromisoformat(last)).days if last else None
+    except ValueError:
+        since = None
+    rep.inc("days_since_the_windows_were_read", since or 0)
+    if not force and since is not None and since < FEET_EVERY:
+        rep.note("the feet test was read on %s; the night reads it again %d days after" % (last, FEET_EVERY))
+        if not os.path.exists(os.path.join(root, FEET_TEST)):
+            jsave(os.path.join(root, FEET_TEST), doc)
+        return rep.finish()
+    if llm is None:
+        from .common import LLM
+        llm = LLM()
+    pace = PACE if pace is None else pace
+    writers = {m for m in llm.gemini_models(False) if "lite" not in m}
+    readers = list(llm.askable(video=True, avoid=writers))[:2]
+    trial = jload(os.path.join(root, FILE), {}) or {}
+    windows = [w for w in (trial.get("windows") or []) if isinstance(w, dict) and w.get("youtube_id")]
+    if len(readers) < 2 or not windows:
+        rep.note("the feet test is due and was not read: %d readers that watch film can be asked now, %d windows" % (len(readers), len(windows)))
+        return rep.finish()
+    new, last_asked = [], 0.0
+    for w in windows:
+        far = {}
+        for model in readers:
+            wait = pace - (time.time() - last_asked)
+            if wait > 0:
+                time.sleep(wait)
+            reading, answered = watch(llm, w["youtube_id"], w["start_s"], w["end_s"], False, model)
+            last_asked = time.time()
+            rep.inc("questions")
+            if reading is not None and answered == model:
+                far[model] = reading
+        new.append(far)
+    read_by_two = [far for far in new if len(far) == 2]
+    rep.inc("windows_read_by_two", len(read_by_two))
+    if len(read_by_two) < ENOUGH:
+        rep.note("the feet test was due; %d windows were read by two, fewer than %d: the readings that stand were not replaced" % (len(read_by_two), ENOUGH))
+        return rep.finish()
+    earlier = list(trial.get("earlier") or [])
+    if trial.get("summary") and trial.get("on"):
+        earlier.append({"trial": trial.get("trial") or TRIAL, "on": trial["on"], "summary": trial["summary"]})
+    for w, far in zip(windows, new):
+        if len(far) == 2:
+            w.setdefault("readings", {})["far"] = far
+            w.setdefault("compare", {})["far"] = agree(*list(far.values()))
+    trial.update(on=day, readers=readers, earlier=earlier, windows=windows, summary=summary(windows))
+    jsave(os.path.join(root, FILE), trial)
+    whole, able = patterns(read_by_two, "far")
+    test = {"on": day, "way": "far", "read_by": "the night itself", "readers": readers, "windows_read_by_two": len(read_by_two),
+            "between_two_readers": added([agree(*list(far.values())) for far in read_by_two]),
+            "whole_patterns_both_wrote_the_same": whole, "of_them_a_body_can_do": able}
+    test["the_gate_is_passed"] = gate(test)
+    doc["the_gate"] = THE_GATE
+    doc["tests"].append(test)
+    jsave(os.path.join(root, FEET_TEST), doc)
+    b = test["between_two_readers"]
+    rep.inc("counts_compared", b["compared"])
+    rep.inc("counts_with_the_same_foot", b["same_foot"])
+    rep.inc("whole_patterns_both_wrote_the_same", whole)
+    rep.inc("whole_patterns_a_body_can_do", able)
+    rep.inc("the_gate_is_passed", 1 if test["the_gate_is_passed"] else 0)
+    rep.note("the feet test, read by the night: the same foot on %d of %d counts; whole patterns both wrote the same %d, of them a body can do %d; the gate is %s"
+             % (b["same_foot"], b["compared"], whole, able, "PASSED: the question of rows may now be asked of every studied lesson (LEDGER.md, open item 60)" if test["the_gate_is_passed"] else "not passed"))
+    if hasattr(llm, "record"):
+        llm.record(rep)
+    return rep.finish()
+
