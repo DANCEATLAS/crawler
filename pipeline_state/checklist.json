@@ -18089,10 +18089,11 @@
    "id": "A11.18.2",
    "parent": "A11.18",
    "text": "Joints read from films under an open licence: which foot, how fast, how far, the rise and fall, as numbers",
-   "state": "nothing",
-   "shown_by": "Not built. 526 films under an open licence stand at the door. A trial by hand is written first (pipeline/joints.py).",
+   "state": "paper",
+   "shown_by": "pipeline/joints.py: a trial by hand (`python -m pipeline.run joints`): an open reader of the body's points on the night's machine reads twelve films under an open licence from the open media archive, of dances that are taught and that two or three teachers count aloud, ten frames a second for forty seconds, and says by rule: is a body found, are both feet seen, how many steps a minute, which foot, how far, the rise and fall; the joints of one film are kept whole as numbers. pipeline/test_joints.py (eleven tests: the arithmetic of a step on a walk made of numbers; which films may be read; nothing is fetched in a test). Written 27 December; the reader itself could not be run in a session (its model file is out of a session's reach), so its first run is on the night's machine.",
    "not_understood": [
-    "27 December: a reader of the free kind does not see which foot moves, at one frame a second or at eight (pipeline/deepwatch.py: the same foot on 56 of 106 counts). A reader of joints names left and right by the body itself. It needs the film, so it reads only films we may hold."
+    "27 December: a reader of the free kind does not see which foot moves, at one frame a second or at eight (pipeline/deepwatch.py: the same foot on 56 of 106 counts). A reader of joints names left and right by the body itself. It needs the film, so it reads only films we may hold.",
+    "The twelve films are what the library holds, read by name: one dancer alone in two or three, groups, a parade, an interview in the others. A reader of one body among many is expected to fail there; the trial says how often."
    ],
    "with": [
     "A11.18.1",
