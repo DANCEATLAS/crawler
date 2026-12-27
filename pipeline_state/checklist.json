@@ -2763,6 +2763,17 @@
     "F5.5"
    ],
    "says": "We need to reach the point where, the moment it becomes very simple to be on the video platforms and take from them what we need (the movements of the feet, crossed with other films; hands, legs, body), it is turned into code the BDF can reach: an inner film with points of movement in the body that the BDF knows exactly how to translate into the dance, a film in the background that we produce and that gives the dance and the knowledge of it. To know how the developments stand, what can be done today to be most ready, for free, and so that it is clear beyond any doubt that the BDF can work with this information and derive the teaching of a dance from it at once."
+  },
+  {
+   "id": "W187",
+   "on": "2026-12-27",
+   "lines": [
+    "A11.18.7",
+    "A11.18.5",
+    "X15.9",
+    "N12"
+   ],
+   "says": "Is what you are building something I need; does it work for free; does it give what we need when it must reflect reality absolutely: the best guide to a dance in the world, better than any film online, because it reads the film, updates itself on nuances and other ways to understand the dance, can dance it and so teach it best. Have we reached that place, does this technology exist, or do you act from inertia and waste my tokens. I look for both free and absolute knowledge: does it exist, is it built, will it happen from the impulse of the machine that reads the ledger and understands that this is our most important need."
   }
  ],
  "items": [
@@ -17524,6 +17535,15 @@
    "added": "2026-12-27"
   },
   {
+   "id": "N.stage.feet",
+   "parent": "N1",
+   "bound": {
+    "kind": "stage",
+    "ref": "feet"
+   },
+   "added": "2026-12-27"
+  },
+  {
    "id": "N.open.53",
    "parent": "N12",
    "bound": {
@@ -18200,11 +18220,12 @@
    "id": "A11.18.5",
    "parent": "A11.18",
    "text": "The inner film: one file a dance for a mentor to enter: the count, the steps, the rows and the drawn frames, each line with its witnesses",
-   "state": "paper",
-   "shown_by": "pipeline/inner.py, a stage of the night after the counts are crossed (pull request 136); public/catalog/inner/{slug}.json and inner.json. Built on a copy of the published state on 27 December: 479 dances; a count two teachers hold for 134; steps two readers wrote the same for 101; rows count by count for 17; one whole pattern drawn; joints for none. Not yet run by a night.",
+   "state": "partial",
+   "shown_by": "pipeline/inner.py, a stage of the night after the counts are crossed (pull request 136); public/catalog/inner/{slug}.json and inner.json. Built by the night's machine on 27 December (atlas_daily 166): 479 dances; a count for 476, held by two teachers for 134; steps two readers wrote the same for 101 dances (the first foot the same for 97 steps, different for 18); rows count by count for 17 dances; of four whole patterns both readers wrote the same a body can do one, stepping in place; joints for none. The stage's own line shows each night's counts.",
    "not_understood": [
-    "27 December: of four whole patterns two readers wrote the same, a body can do one. Two readers of one make write the same wrong rows; the drawing shows it and the rows are then not taught.",
-    "Not known: how many true rows the films of lessons hold. The question of rows was asked of 30 windows only; the question does not ask where a foot lands beside the other foot, so a drawing from it is a guess of the path."
+    "27 December, the owner: has the place been reached where the machine understands every move of a dance. No: the files hold a count and named steps, almost no rows and no joints. Told him in those words.",
+    "Two readers of one make write the same wrong rows; the drawing shows it and the rows are then marked as not to be taught. How many rows of the 60 are true is not known: none was set beside the screen.",
+    "The question of rows does not ask where a foot lands beside the other foot, so a drawing from it is a guess of the path. To be added when the question is asked of every lesson (open item 60)."
    ],
    "with": [
     "A11.18.1",
@@ -18218,10 +18239,11 @@
    "id": "A11.18.6",
    "parent": "A11.18",
    "text": "The examination: an agent given one inner film and nothing else answers from it, and says not known where the file ends",
-   "state": "paper",
-   "shown_by": "pipeline/examine.py, by hand (`python -m pipeline.run examine`); questions made by rule from the file, answers marked by rule; an answer the file does not give is counted apart (pull request 136). Not yet run.",
+   "state": "partial",
+   "shown_by": "pipeline/examine.py, by hand (pull request 136). First run on 27 December (atlas_daily 166; pipeline_state/inner_exam.json): twelve dances, 44 of 44 questions answered as the file says, nothing said that the file does not say; one free reader was the agent.",
    "not_understood": [
-    "A pass shows the file is enough to answer from and to stop at. It does not show the file is true."
+    "A pass shows the file is enough to answer from and to stop at. It does not show the file is true.",
+    "The agent's first lessons were written from one reader's words where the file has no more: the file marks them so, and the examination does not yet mark a lesson for it."
    ],
    "with": [
     "A11.18.5",
@@ -18235,9 +18257,10 @@
    "parent": "A11.18",
    "text": "The feet test: the same windows read again every month and at every new reader; its numbers say when the door of the platforms opens",
    "state": "partial",
-   "shown_by": "pipeline_state/feet_test.json (begun from the trial of 22 December: at one frame a second two readers name the same foot on 68 of 97 counts and the same direction on 52; of the whole patterns both wrote the same a body can do 1 of 2). The gate is written in the file and in LEDGER.md, open item 60. The service's other way of watching is asked by hand with `itself` (pull request 136).",
+   "shown_by": "pipeline_state/feet_test.json: at one frame a second two readers name the same foot on 68 of 97 counts and the same direction on 52 (22 December); of the whole patterns both wrote the same a body can do 1 of 2. The gate is in the file and in LEDGER.md, open item 60. From pull request 138 the night reads the test again by itself once in four weeks (`feet`; first due 19 January 2027) and says whether the gate is passed. The service's other way of watching was asked by hand on 27 December (`itself`): refused at first for the request's form; asked again it was taken, answered 4 of 12 questions in 43 minutes, from one reader only, so no window was read by two and the gate is not measured that way (atlas_daily 167).",
    "not_understood": [
-    "The gate (nine counts of ten, and patterns a body can do) is a decision of 27 December, not a measured need: no reading has been set beside the screen."
+    "The gate (nine counts of ten on fifty counts; three whole patterns, each one a body can do) is a decision of 27 December, not a measured need: no reading has been set beside the screen.",
+    "The night's own reading has not run yet: its first is due on 19 January 2027."
    ],
    "with": [
     "A11.18.5",
@@ -18253,6 +18276,15 @@
    "bound": {
     "kind": "ledger",
     "ref": "open 59"
+   },
+   "added": "2026-12-27"
+  },
+  {
+   "id": "N.open.60",
+   "parent": "N12",
+   "bound": {
+    "kind": "ledger",
+    "ref": "open 60"
    },
    "added": "2026-12-27"
   }
@@ -19211,6 +19243,16 @@
    ],
    "compared_on": "2026-12-27",
    "gist": "11:49, in Hebrew. The morning's answer reads as a report, not as tools: what can be checked today, is a monthly check of this field in the ledger; be ready for the day the platforms' films can be read simply; an inner film with points of the body the BDF translates into the dance; free; beyond doubt usable by the BDF"
+  },
+  {
+   "n": 172,
+   "on": "2026-12-27",
+   "kind": "says",
+   "carried_by": [
+    "W187"
+   ],
+   "compared_on": "2026-12-27",
+   "gist": "12:16, in Hebrew, while the tools were being built. Is this needed, is it free, does it give knowledge that reflects reality absolutely (the best guide to a dance, better than any film); is that place reached; or is it inertia that spends his tokens; will it happen from the machine's own impulse"
   }
  ],
  "asked_of_the_owner": [
