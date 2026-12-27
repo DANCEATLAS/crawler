@@ -343,6 +343,49 @@ class TheDoorPassesNoComposition(unittest.TestCase):
             self.assertEqual(prof["teaching"]["basic_steps"], ["Step forward on one"])             # what the sources describe stays
 
 
+class AFileGoesWithWhatItWasMadeFrom(unittest.TestCase):
+    def test_a_translation_stands_only_for_the_master_it_was_made_from(self):
+        from . import translate
+        with tempfile.TemporaryDirectory() as root:
+            def put(rel, obj):
+                path = os.path.join(root, rel)
+                os.makedirs(os.path.dirname(path), exist_ok=True)
+                with open(path, "w", encoding="utf-8") as f:
+                    json.dump(obj, f)
+            put("episodes/salsa.json", {"slug": "salsa", "built_at": "2026-12-26T07:57:20Z"})
+            put("episodes/i18n/es/salsa.json", {"slug": "salsa", "master_built_at": "2026-12-26T07:57:20Z", "scenes": []})
+            put("episodes/i18n/fr/salsa.json", {"slug": "salsa", "master_built_at": "2026-12-25T18:06:03Z", "scenes": [{"narration": ["Drill: walk"]}]})
+            put("episodes/i18n/es/gone.json", {"slug": "gone", "master_built_at": "2026-12-02T05:13:39Z"})
+            self.assertEqual([os.path.relpath(f, root).replace(os.sep, "/") for f in translate.stale(root)], ["episodes/i18n/es/gone.json", "episodes/i18n/fr/salsa.json"])
+            self.assertEqual((translate.drop_stale(root), translate.drop_stale(root)), (2, 0))
+            self.assertTrue(os.path.exists(os.path.join(root, "episodes/i18n/es/salsa.json")))
+
+    def test_the_door_counts_one_and_fails(self):
+        with tempfile.TemporaryDirectory() as root:
+            library(root, STYLES)
+            closed.set_aside_for_withheld(root, {"holy"})
+            os.makedirs(os.path.join(root, "episodes", "i18n", "fr"))
+            with open(os.path.join(root, "episodes", "i18n", "fr", "salsa.json"), "w", encoding="utf-8") as f:
+                json.dump({"slug": "salsa", "master_built_at": "2026-12-01T00:00:00Z"}, f)
+            out = door.run(root, DAY)
+            self.assertEqual(out["counters"]["translations_of_a_pack_that_changed"], 1)
+            self.assertIn("translations stand for a pack that changed", out["error"])
+
+    def test_an_active_profile_goes_with_its_entry(self):
+        from . import activation
+        with tempfile.TemporaryDirectory() as root:
+            library(root, STYLES)
+            os.makedirs(os.path.join(root, "active_profiles", "atlas"), exist_ok=True)
+            stale = os.path.join(root, "active_profiles", "atlas", "left-the-list.json")
+            with open(stale, "w", encoding="utf-8") as f:
+                json.dump({"slug": "left-the-list", "candidate_material": {"adaptations": {"seniors": {"seated_version": "From a chair."}}}}, f)
+            out = activation.run(root, DAY)
+            self.assertEqual(out["counters"]["files_of_entries_that_left_removed"], 1)
+            self.assertFalse(os.path.exists(stale))
+            self.assertTrue(os.path.exists(os.path.join(root, "active_profiles", "atlas", "salsa.json")))
+            self.assertEqual(activation.run(root, DAY)["counters"]["files_of_entries_that_left_removed"], 0)
+
+
 class WhatTheRepositoryHoldsOfAWithheldDance(unittest.TestCase):
     def test_its_lesson_studies_are_set_aside_and_listed_and_its_found_lessons_emptied(self):
         with tempfile.TemporaryDirectory() as root:
@@ -404,6 +447,15 @@ class APageAboutSomethingElse(unittest.TestCase):
             self.assertIsNone(research.wrong_page(self.rec(name, title, kinds, says, aliases, cats)), name)
         self.assertIsNone(research.wrong_page({"slug": "x", "name": "X"}))
         self.assertIsNone(research.wrong_page(None))
+
+    def test_one_shared_word_does_not_excuse_an_article_and_an_accent_does_not_accuse_one(self):
+        rhythm = self.rec("American Rhythm", "Rhythm Is a Dancer", ["single", "song"], "1992 single by Snap!", aliases=("Rhythm", "American Style Latin"), cats=["1992 singles"])
+        self.assertIn("singles", research.wrong_page(rhythm)["is"])                               # the case the rule was written for
+        self.assertIn("singles", research.wrong_page(self.rec("Pony", "Pony Time", cats=["1961 singles", "Chubby Checker songs"]))["is"])
+        self.assertIsNone(research.wrong_page(self.rec("Soran Bushi", "Sōran Bushi", [], "Japanese folk song and dance", cats=["Japanese folk songs", "Japanese dances"])))
+        self.assertIsNone(research.wrong_page(self.rec("Hutsulka", "Kolomyika", cats=["Ukrainian folk dances", "Ukrainian folk songs"])))      # a dance's article: a reading's to judge
+        self.assertIsNone(research.wrong_page(self.rec("Bollywood", "Hindi dance music", cats=["Indian dance films", "Music of India"])))
+        self.assertIsNone(research.wrong_page(self.rec("Raut Nacha", "Raut (caste)", ["family name"], "family name", cats=["Social groups of Chhattisgarh"])))
 
     def test_a_page_is_looked_at_when_it_is_fetched(self):
         long = "Kalela is a dance of the Copperbelt. " * 30

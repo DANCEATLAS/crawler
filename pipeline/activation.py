@@ -188,6 +188,15 @@ def run(root=".", today=None):
             summaries[pid] = {k: dossier[k] for k in ("name", "state", "fingerprint", "runtime_active")}
             summaries[pid]["path"] = path
             queue[pid] = {"kind": kind, "slug": slug, "region": entry.get("region"), "gaps": dossier["gaps"]}
+    # The file of an active profile goes with its entry (26 December 2026, J65): 13 files of entries that had left the
+    # catalogue stood in the repository, three with the versions for seniors and children a writer composed, one of the
+    # reed ceremony Umhlanga.
+    removed = 0
+    for kind in ("atlas", "viral"):
+        for f in sorted((root / "active_profiles" / kind).glob("*.json")):
+            if kind + ":" + f.stem not in summaries:
+                f.unlink()
+                removed += 1
     counts = dict(Counter(v["state"] for v in summaries.values()))
     index = {"contract": SCHEMA, "evaluated_on": today.isoformat(), "count": len(summaries), "states": counts,
              "runtime_active": 0, "profiles": summaries}
@@ -206,4 +215,5 @@ def run(root=".", today=None):
               "Only research gaps enter the existing capped enrichment queue. Rights, human review and platform work need their own evidence; model retries cannot clear them.",
               "Atlas and Viral IDs are separate. Retired Atlas identities are absent from the current index; archived dossier files are not current entries."]
     (root / "ACTIVE_PROFILE_REPORT.md").write_text("\n".join(lines) + "\n", encoding="utf-8")
-    return {"counters": {"profiles": len(summaries), "dossiers_changed": written, "ready": counts.get("ready_for_activation", 0), "active": 0}}
+    return {"counters": {"profiles": len(summaries), "dossiers_changed": written, "ready": counts.get("ready_for_activation", 0), "active": 0,
+                         "files_of_entries_that_left_removed": removed}}

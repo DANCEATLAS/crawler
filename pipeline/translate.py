@@ -70,6 +70,28 @@ def translate_pack(pack, lang, llm):
     return {"slug": pack["slug"], "name": pack["name"], "lang": lang, "language": LANG_NAMES.get(lang, lang), "master_built_at": pack.get("built_at"), "master_polished": bool(pack.get("polished")),
             "translated_at": now_iso(), "machine_translated": True, "reviewed_by_native_speaker": False, "scenes_translated": ok_n, "scenes_master_kept": fail, "scenes": out}
 
+def stale(root="."):
+    """Translations of a pack that is gone, or that changed since they were made: [path]. A translation holds the master's
+    text scene by scene and keeps nothing of the master to compare by, so it stands for one master only (26 December 2026,
+    J65: 93 translations of 28 packs stood in the open repository after every pack had been rebuilt; eleven still carried
+    drills that their master had lost that day, and any of them could state a tempo that was taken out as unfounded)."""
+    out = []
+    for f in sorted(glob.glob(os.path.join(root, EPISODE_DIR, "i18n", "*", "*.json"))):
+        tr = jload(f, None) or {}
+        master = jload(os.path.join(root, EPISODE_DIR, os.path.basename(f)), None)
+        if not master or master.get("built_at") != tr.get("master_built_at"):
+            out.append(f)
+    return out
+
+
+def drop_stale(root="."):
+    """Remove them; the stage makes them again, a few a night, complete packs first. Returns how many."""
+    gone = stale(root)
+    for f in gone:
+        os.remove(f)
+    return len(gone)
+
+
 def episode1_ready(pack):
     """Episode 1 without gaps (sacred packs included: their Episode 1 is the whole series)."""
     return not any(s.get("needs") for s in (pack.get("episode_1") or {}).get("scenes") or [])
@@ -96,6 +118,8 @@ def run(budget=6, only=None):
     rep = Report("translate")
     langs = _langs()
     llm = LLM()
+    if not only:
+        rep.inc("translations_of_a_changed_pack_removed", drop_stale())
     targets = pick(budget, langs, only=only) if llm.enabled else []
     rep.note(f"languages: {','.join(langs)} · translations to make: {len(targets)} (budget {budget})")
     for rank, _, slug, lang, pack in targets:

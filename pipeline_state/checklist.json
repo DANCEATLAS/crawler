@@ -2719,6 +2719,29 @@
     "O5.4"
    ],
    "says": "So everything else is working, or did you just sample what isn't? I was clear, wasn't I? You fixed all else? You know how to fix all these?"
+  },
+  {
+   "id": "W183",
+   "on": "2026-12-27",
+   "lines": [
+    "A11.18",
+    "B3",
+    "F5.5",
+    "A11.22",
+    "N12",
+    "X1"
+   ],
+   "says": "Does the technology exist today that lets you follow a film on YouTube, look and understand what you see, build from several sources one system of movement, and produce a demonstration of the dance, a film, yourself; and write it as a file the BDF can enter and work with? That is the bottleneck and the highest priority; it is the basis of our intelligence."
+  },
+  {
+   "id": "W184",
+   "on": "2026-12-27",
+   "lines": [
+    "N12",
+    "X1",
+    "A11.18"
+   ],
+   "says": "This idea must stand in the ledger of every platform so that any AI understands: there is our advantage, once the whole picture of every dance is built, and there is our disadvantage, we cannot move until every source is joined into information the BDF can reach and work with in very high confidence that it represents the dance rightly."
   }
  ],
  "items": [
@@ -6270,7 +6293,10 @@
     "came_true": null
    },
    "added": "2026-12-13",
-   "examined": "2026-12-13"
+   "examined": "2026-12-27",
+   "not_understood": [
+    "27 December, searched again: makers of motion from music and words go on appearing (STREAM, ECCV 2026; DanceMosaic), each taught on a few genres; none found that takes a named dance outside its set. The gate stays closed."
+   ]
   },
   {
    "id": "F5.6",
@@ -10208,10 +10234,11 @@
     "21 December (J49, open item 56): numbers can be taken only from a film that may be copied. 434 films the library lists on the open media archive carry an open licence; an open reader of the body's joints can run on the free machine; nothing measures a film yet. One film first, by hand.",
     "22 December, later: the trial of close watching answered no for words (V3). Motion as numbers is now the only way to know from a picture which foot moves: a reader of joints, on the 434 films under an open licence, on the free machine. Not tried. What such a reader runs on without a graphics card, and how good it is at feet, is not known here.",
     "26 December, by search: a reader of joints that runs on an ordinary processor exists and is free (MediaPipe's pose model); what dance archives defeat in such readers is blur, and feet against a floor of the same tone. No film has been measured here. The wall is not the reader: only films free to reuse may be fetched, a session's shell reaches no archive, and the night would need a library beyond the standard one (open item 58).",
-    "26 December, tried by a session's own eye: one film free to reuse (a jazz pas de bourrée, twelve seconds) was opened in the owner's browser and stepped through at four frames a second; ten frames were enough to read which foot moves and where (right behind, left to the side, right out to the right), the step its title names. The film holds the step; the night's reader, a small model at one frame a second, does not see it (J49). One film, one dancer, a plain wall, nothing to check against but the name. Still no number: no reader of joints has measured a film."
+    "26 December, tried by a session's own eye: one film free to reuse (a jazz pas de bourrée, twelve seconds) was opened in the owner's browser and stepped through at four frames a second; ten frames were enough to read which foot moves and where (right behind, left to the side, right out to the right), the step its title names. The film holds the step; the night's reader, a small model at one frame a second, does not see it (J49). One film, one dancer, a plain wall, nothing to check against but the name. Still no number: no reader of joints has measured a film.",
+    "27 December: the owner names this the bottleneck and the highest priority. Three lines under it say what is to exist (A11.18.1 to A11.18.3)."
    ],
    "added": "2026-12-13",
-   "examined": "2026-12-26"
+   "examined": "2026-12-27"
   },
   {
    "id": "A11.21",
@@ -13165,12 +13192,13 @@
    "id": "M6.3",
    "parent": "M6",
    "text": "A tempo stands in a text the writer was given, beside a word of tempo, or the profile states none",
-   "state": "partial",
-   "shown_by": "pipeline/research.py (tempo_stands, keep_tempo_to_the_sources at the writing; tempo_pass: 60 stored profiles a night, no model asked); pipeline/test_withheld_packs.py, three tests. Read 26 December by a session: the articles of the Madison, the Pony and the Ländler give no tempo; their profiles stated 30-44, 115-130 and 60 to 180. Run on the night's machine by hand the same day (atlas_daily 157, green, no stage with an error) and read on the published files: 60 stored profiles had their texts fetched again in 13 minutes, no model asked: 40 stated a tempo their texts do not give and it was taken out; 20 stand. Read by name. Two of the 20 were read against the English article by a session: one stands there (Assyrian folk dance, 70 to 140), one does not (An dro, 90) and stands, if anywhere, in another of its texts. From pull request 128 the verdict keeps the address of the text and the words around the figure, and the twenty that stood without them are read once more. The second hand-run (atlas_daily 158): a hundred verdicts so far, 64 taken out and 36 standing, each standing one with the address of its text and the words around the figure; all 36 read by name.",
+   "state": "nightly",
+   "shown_by": "pipeline/research.py (tempo_stands, keep_tempo_to_the_sources at the writing; tempo_pass: 60 stored profiles a night, no model asked); pipeline/test_withheld_packs.py, three tests. Read 26 December by a session: the articles of the Madison, the Pony and the Ländler give no tempo; their profiles stated 30-44, 115-130 and 60 to 180. Run on the night's machine by hand the same day (atlas_daily 157, green, no stage with an error) and read on the published files: 60 stored profiles had their texts fetched again in 13 minutes, no model asked: 40 stated a tempo their texts do not give and it was taken out; 20 stand. Read by name. Two of the 20 were read against the English article by a session: one stands there (Assyrian folk dance, 70 to 140), one does not (An dro, 90) and stands, if anywhere, in another of its texts. From pull request 128 the verdict keeps the address of the text and the words around the figure, and the twenty that stood without them are read once more. The second hand-run (atlas_daily 158): a hundred verdicts so far, 64 taken out and 36 standing, each standing one with the address of its text and the words around the figure; all 36 read by name. 26 December, afternoon: a run asked for no research now reads every stored tempo in one pass (pull request 130). Run on the night's machine by hand the same day (atlas_daily 159, 06:39 to 07:57 UTC, green, 13 stage records and no error) and read on what it published (eaeae93): the 339 profiles not read yet were read in 77 minutes, no model asked: 245 taken out, 93 stand, the texts of 1 not reached. In all: 438 verdicts, 309 taken out, 129 stand, each with its place (73 in the English encyclopedia, 55 in the German, French, Spanish, Portuguese and Italian, 1 in a scanned score); 2 profiles still state a figure without a verdict. Four of the seven complete packs stated a tempo no text gives and are drafts again (Fandango jarocho, Flamenco, Haka, Morris dance); three stay complete (Merengue, Polka, Zouk).",
    "not_understood": [
     "26 December (J59): 439 profiles state a tempo in figures and none has been held to its texts yet; the first night is not read. A figure that stands in a source may still be wrong for the dance as it is danced: of 83 dances with a measured free recording, the measure says otherwise for 23, and a measure of one recording can be at half or double time.",
     "26 December, after the run: 379 profiles with a tempo in figures are not read yet (60 a night). A pack that was complete on an invented tempo is a draft again (Candombe of Uruguay). The rule lets a figure stand when a word of tempo is near it, which chance can bring about; the place kept with the verdict is what lets a reader see it.",
-    "26 December, after atlas_daily 158: the place shows what a count hides. The 124 of American Rhythm stands in the article of a song that was gathered for it by its name, not in a text about the dance. The text of Cumbia says 80 to 110 and the profile says 80. The rule holds a figure to a text; it does not hold the text to the dance, nor the profile to the whole of what the text says. Most standing figures stand in the article of another language (German, French, Spanish), not in the English one. 339 profiles are not read yet."
+    "26 December, after atlas_daily 158: the place shows what a count hides. The 124 of American Rhythm stands in the article of a song that was gathered for it by its name, not in a text about the dance. The text of Cumbia says 80 to 110 and the profile says 80. The rule holds a figure to a text; it does not hold the text to the dance, nor the profile to the whole of what the text says. Most standing figures stand in the article of another language (German, French, Spanish), not in the English one. 339 profiles are not read yet.",
+    "26 December, after the full pass: seven in ten of the tempos the profiles stated stood in no text the writer was given. A tempo that stands in a text is not thereby the dance's: the place of American Rhythm's was the article of a song (line A11.25), and Tutting's is the article of Popping."
    ],
    "with": [
     "M6",
@@ -17879,11 +17907,10 @@
    "id": "C7.5",
    "parent": "C7",
    "text": "No file of the repository carries teaching of a withheld dance: its record, the studies of its lessons, the lessons found, the counts",
-   "state": "paper",
-   "shown_by": "pipeline/build_catalog.py (the record of a held dance keeps no step list and no notes for levels; closed.set_aside_for_withheld); pipeline/closed.py (set_aside_for_withheld, withheld_holds); pipeline/activation.py (nothing to teach from for a withheld dance); pipeline/door.py (four counts, each fails the run); pipeline/test_withheld_packs.py. Rehearsed 26 December on a copy of the published files: 50 records held to the rule (36 listed steps), 149 studies of lessons of 75 dances set aside and listed in pipeline_state/set_aside.json, the lessons found for 81 dances emptied, 5 counts taken out; the door's four counts zero; a second run changed nothing.",
+   "state": "nightly",
+   "shown_by": "pipeline/build_catalog.py (the record of a held dance keeps no step list and no notes for levels; closed.set_aside_for_withheld); pipeline/closed.py (set_aside_for_withheld, withheld_holds); pipeline/activation.py (nothing to teach from for a withheld dance); pipeline/door.py (four counts, each fails the run); pipeline/test_withheld_packs.py. Rehearsed 26 December on a copy of the published files: 50 records held to the rule (36 listed steps), 149 studies of lessons of 75 dances set aside and listed in pipeline_state/set_aside.json, the lessons found for 81 dances emptied, 5 counts taken out; the door's four counts zero; a second run changed nothing. Run on the night's machine by hand the same day (atlas_daily 159, 06:39 to 07:57 UTC, green, 13 stage records and no error) and read on what it published (eaeae93): 50 records held to the rule, 149 studies set aside, the lessons found for 81 dances emptied, 5 counts taken out; counted again on every published file: no record of a withheld dance lists a step, no study of a lesson of one stands, no active profile of the 481 offers anything to teach from; the door, run on a copy of the published files, counts zero in the four places.",
    "not_understood": [
-    "26 December (J61): found when every file was counted, not by reading. The studies leave the working tree; the history of the repository keeps them. When a hold is lifted nothing puts them back: the lesson search finds lessons again and the study reads them again, on the free models. 110 studies of performance films of withheld dances stay: what was seen in a film is the dance described, as its story is, and the open file of a withheld dance shows none of them.",
-    "Not run on the night's machine yet."
+    "26 December (J61): found when every file was counted, not by reading. The studies leave the working tree; the history of the repository keeps them. When a hold is lifted nothing puts them back: the lesson search finds lessons again and the study reads them again, on the free models. 110 studies of performance films of withheld dances stay: what was seen in a film is the dance described, as its story is, and the open file of a withheld dance shows none of them."
    ],
    "with": [
     "C7.4",
@@ -17897,11 +17924,11 @@
    "id": "C7.6",
    "parent": "C7",
    "text": "The lesson search follows the catalogue's one ruling: no lesson of a held dance, lessons of a dance two readers read as open",
-   "state": "paper",
-   "shown_by": "pipeline/build_catalog.py (regen_dance_list: each row carries ruled held or open; pipeline_state/read_as_open.json); crawler.py (lessons_looked_for); pipeline/test_crawler_lessons.py. Rehearsed 26 December: of the 45 dances on the list typed into the crawl in November, 8 that the catalogue teaches are looked for from now (Apsara, Bon Odori, Capoeira, Dhamal, Haka, Kuchipudi, Legong, Saman); 41 dances the catalogue holds back for their family, their twin or because nobody read them are no longer looked for.",
+   "state": "partial",
+   "shown_by": "pipeline/build_catalog.py (regen_dance_list: each row carries ruled held or open; pipeline_state/read_as_open.json); crawler.py (lessons_looked_for); pipeline/test_crawler_lessons.py. Rehearsed 26 December: of the 45 dances on the list typed into the crawl in November, 8 that the catalogue teaches are looked for from now (Apsara, Bon Odori, Capoeira, Dhamal, Haka, Kuchipudi, Legong, Saman); 41 dances the catalogue holds back for their family, their twin or because nobody read them are no longer looked for. Run on the night's machine by hand the same day (atlas_daily 159, 06:39 to 07:57 UTC, green, 13 stage records and no error) and read on what it published (eaeae93): the crawl's list carries a ruling in each row (481 held, 439 open, 966 not read); the eight are open.",
    "not_understood": [
     "26 December (J64): the 8 are open by the reading of two small models of the profile; whether that reading is right is line C7.1 and matter 6 of open item 58. Two dances on the typed list were never researched (Mendiani, Mapiko): the typed list still holds them.",
-    "The crawl runs at about 15:40 UTC, before the night: the first search with the new rows is on 27 December."
+    "The crawl's first search with these rows is on 27 December at about 15:40 UTC; not read."
    ],
    "with": [
     "C7.1",
@@ -17914,11 +17941,11 @@
    "id": "A11.24",
    "parent": "A11",
    "text": "No file offers what a writer composed from nothing: a ladder of lessons, an instructor, versions for seniors or children",
-   "state": "paper",
-   "shown_by": "pipeline/research.py (the contract no longer asks; no_compositions; the class checklist and movie_ready no longer count a ladder); pipeline/build_catalog.py (every record, every deep profile); pipeline/door.py (the count profiles_that_came_with_a_writers_composition fails the run); pipeline/episodes.py, readiness.py, bundle.py, activation.py, weekly_report.py (none reads them); pipeline/test_withheld_packs.py, test_writer_keeps_to_sources.py. Rehearsed 26 December: 2,163 records and 1,161 deep profiles lost them; the starting line kept the same 246 entries and the same 7 packs are complete; the pack of Salsa lost 9 lines of drills nobody taught.",
+   "state": "nightly",
+   "shown_by": "pipeline/research.py (the contract no longer asks; no_compositions; the class checklist and movie_ready no longer count a ladder); pipeline/build_catalog.py (every record, every deep profile); pipeline/door.py (the count profiles_that_came_with_a_writers_composition fails the run); pipeline/episodes.py, readiness.py, bundle.py, activation.py, weekly_report.py (none reads them); pipeline/test_withheld_packs.py, test_writer_keeps_to_sources.py. Rehearsed 26 December: 2,163 records and 1,161 deep profiles lost them; the starting line kept the same 246 entries and the same 7 packs are complete; the pack of Salsa lost 9 lines of drills nobody taught. Run on the night's machine by hand the same day (atlas_daily 159, 06:39 to 07:57 UTC, green, 13 stage records and no error) and read on what it published (eaeae93): 2,163 records and 1,161 deep profiles lost them; counted again on every published file (17,023): none in a record, an open file, a pack or a ready file. The count found them in two places no stage had looked at: 11 translations of packs and 3 active profiles of entries that had left the catalogue (J65, line N1.11).",
    "not_understood": [
     "26 December (J62): on 22 December these were taken out only where the sources do not describe the footwork or the dance is sacred, and the contract went on asking for them. A way to dance seated, or a version for children, now has to come from a lesson a teacher made or a published source: none is held (the lesson search never asked for one).",
-    "Not run on the night's machine yet. Whether the writer still writes a ladder into another field is not read: a profile written after this day has not been seen."
+    "Whether the writer still writes a ladder into another field is not read: no profile was written after this day yet."
    ],
    "with": [
     "A11.22",
@@ -17932,11 +17959,12 @@
    "id": "A11.25",
    "parent": "A11",
    "text": "A profile written from the article of a person or a work is not published, and is written again with that page refused",
-   "state": "paper",
-   "shown_by": "pipeline/research.py (other_subject, wrong_page, about_the_dance: a page is looked at when it is fetched; refused pages are not taken again; ten are written again a night); pipeline/build_catalog.py (the gate is closed, pipeline_state/wrong_pages.json and refused_pages.json); pipeline/test_withheld_packs.py. Rehearsed 26 December: 57 records named, each read by name (29 articles of persons; 7 of songs and singles, 5 of albums, 4 of bands, 3 of films, 2 of awards, 2 of television programmes, 2 of given names, a school, a football club, a video game); 4 entries leave the list (Akogo, Amaggunju, Pryvit, Zat pwe) and 11 lose their deep profile and keep their card; none stood on the starting line.",
+   "state": "nightly",
+   "shown_by": "pipeline/research.py (other_subject, wrong_page, about_the_dance: a page is looked at when it is fetched; refused pages are not taken again; ten are written again a night); pipeline/build_catalog.py (the gate is closed, pipeline_state/wrong_pages.json and refused_pages.json); pipeline/test_withheld_packs.py. Rehearsed 26 December: 57 records named, each read by name (29 articles of persons; 7 of songs and singles, 5 of albums, 4 of bands, 3 of films, 2 of awards, 2 of television programmes, 2 of given names, a school, a football club, a video game); 4 entries leave the list (Akogo, Amaggunju, Pryvit, Zat pwe) and 11 lose their deep profile and keep their card; none stood on the starting line. Run on the night's machine by hand the same day (atlas_daily 159, 06:39 to 07:57 UTC, green, 13 stage records and no error) and read on what it published (eaeae93): 57 named, their gate closed; the 4 entries left the list and the 11 lost their deep profile, as rehearsed; none was on the starting line. The rule was then tightened on the case it was written for (pull request 131): a shared word no longer excuses an article (American Rhythm, whose other name is Rhythm, was written from \"Rhythm Is a Dancer\"); only a title that is the dance's name does, accents folded; a work is named only by a category that begins with its year. Rehearsed on the published files: 66 named, each of the 10 new ones read by name (Pony from the single \"Pony Time\" among them); Hutsulka, written from the article of the Kolomyika, is no longer named and waits for a reading.",
    "not_understood": [
     "26 December (J63): the test that let them in takes any article that says the dance's name in its opening. The rule reads the article's own categories and what its own item says it is; it cannot tell an article about another dance, or a wider one, from the right one (line A11.26).",
-    "Not run on the night's machine yet. The old database still holds what an earlier night wrote there from such a page; the site does not read it."
+    "The research writes ten of them again a night from the night of 26 December; what it finds instead is not read.",
+    "The old database still holds what an earlier night wrote there from such a page; the site does not read it."
    ],
    "with": [
     "A11.22",
@@ -17950,7 +17978,7 @@
    "parent": "A11",
    "text": "An article whose title shares no word with the dance's name is read by two readers: about it, wider, or about something else",
    "state": "nothing",
-   "shown_by": "pipeline/build_catalog.py writes the list every night (pipeline_state/pages_to_read.json): 248 records on 26 December. No reader reads them.",
+   "shown_by": "pipeline/build_catalog.py writes the list every night (pipeline_state/pages_to_read.json): 248 records on 26 December; 213 once accents are folded (Ländler is Landler). No reader reads them.",
    "not_understood": [
     "26 December: read by name, most are wider articles that cover the dance (Dances of Tripura, Georgian dance, Dance in Thailand); some are articles of another dance (Latvian folk dance written from Bulgarian folk dance, Lithuanian from Dutch, the Monkey from the Twist) and three stand on the starting line from a wider article (Wititi from the Carnival of Oruro, Ciranda from Group dance, Currulao from Music of Latin America). A count cannot tell them apart. The road: the two readers of pipeline/screen.py, asked a third question, forty a night on the free models."
    ],
@@ -17965,8 +17993,8 @@
    "id": "O14.26",
    "parent": "O14",
    "text": "The description of a film or a picture keeps no telephone number that a word leads to or a country's code begins",
-   "state": "paper",
-   "shown_by": "pipeline/closed.py (PHONE_LED, no_contact_in_a_description, sweep, found); pipeline/door.py (the same count as an address for mail fails the run); pipeline/test_withheld_packs.py. Rehearsed 26 December: 7 descriptions in 7 records cleaned (a studio's number in the film of Voguing among them), each read; the door's count zero.",
+   "state": "nightly",
+   "shown_by": "pipeline/closed.py (PHONE_LED, no_contact_in_a_description, sweep, found); pipeline/door.py (the same count as an address for mail fails the run); pipeline/test_withheld_packs.py. Rehearsed 26 December: 7 descriptions in 7 records cleaned (a studio's number in the film of Voguing among them), each read; the door's count zero. Run on the night's machine by hand the same day (atlas_daily 159, 06:39 to 07:57 UTC, green, 13 stage records and no error) and read on what it published (eaeae93): 7 descriptions cleaned; counted again on every published record and open file: none holds an address for mail or such a number.",
    "not_understood": [
     "26 December: found when every file was counted. Other numbers stay (a reel's number, a pair of coordinates). The first sweep missed the record of Voguing: in a file read as text a line's end is two letters, and no word begins after them; found in rehearsal and mended."
    ],
@@ -18012,6 +18040,92 @@
     "ref": "J64"
    },
    "added": "2026-12-26"
+  },
+  {
+   "id": "N1.11",
+   "parent": "N1",
+   "text": "A file goes with what it was made from: a translation with its master, an active profile with its entry",
+   "state": "paper",
+   "shown_by": "pipeline/translate.py (stale, drop_stale); pipeline/episodes.py (a full run drops them); pipeline/activation.py (files of entries that left are removed); pipeline/door.py (the count translations_of_a_pack_that_changed fails the run); pipeline/test_withheld_packs.py (three tests). Rehearsed 26 December on a copy of what run 159 published: 93 translations removed, 14 files of active profiles removed, the door's fifteen counts zero.",
+   "not_understood": [
+    "26 December (J65): found by counting every published file again after the run, in two folders no stage had looked at. Every pack was rebuilt that day, so every one of the 93 translations stood for a pack that no longer exists in that form; the stage makes them again six a night, complete packs first. Not run on the night's machine yet.",
+    "The music cards of the four dances that left the list stand until the night's own stage removes them (it does: pipeline/teaching_music.py)."
+   ],
+   "with": [
+    "N1.10",
+    "A11.24",
+    "C7.5"
+   ],
+   "added": "2026-12-26",
+   "examined": "2026-12-26"
+  },
+  {
+   "id": "N.hole.J65",
+   "parent": "X1",
+   "bound": {
+    "kind": "hole",
+    "ref": "J65"
+   },
+   "added": "2026-12-26"
+  },
+  {
+   "id": "A11.18.1",
+   "parent": "A11.18",
+   "text": "The movement file: the dance count by count, each statement with who says it and how many kinds of witness agree",
+   "state": "nothing",
+   "shown_by": "Defined in LEDGER.md (The advantage and the wall; open item 59). Not built. Held toward it on 27 December: a teacher's count for 507 dances (140 by two teachers); steps two readers of one film agree on for 106 dances (1 dance by two teachers' films); a tempo that stands in a text for 129.",
+   "not_understood": [
+    "27 December (owner): he calls it the basis of our intelligence, the advantage once it exists and the wall until it does. The small ready file (246) carries a lesson in words from one studied film; it is not this file."
+   ],
+   "with": [
+    "A11.22",
+    "A5.1",
+    "F5.5"
+   ],
+   "added": "2026-12-27",
+   "examined": "2026-12-27"
+  },
+  {
+   "id": "A11.18.2",
+   "parent": "A11.18",
+   "text": "Joints read from films under an open licence: which foot, how fast, how far, the rise and fall, as numbers",
+   "state": "nothing",
+   "shown_by": "Not built. 526 films under an open licence stand at the door. A trial by hand is written first (pipeline/joints.py).",
+   "not_understood": [
+    "27 December: a reader of the free kind does not see which foot moves, at one frame a second or at eight (pipeline/deepwatch.py: the same foot on 56 of 106 counts). A reader of joints names left and right by the body itself. It needs the film, so it reads only films we may hold."
+   ],
+   "with": [
+    "A11.18.1",
+    "B3"
+   ],
+   "added": "2026-12-27",
+   "examined": "2026-12-27"
+  },
+  {
+   "id": "A11.18.3",
+   "parent": "A11.18",
+   "text": "The first demonstration: a plain figure plays a dance's numbers, made from many witnesses and copied from no one film",
+   "state": "nothing",
+   "shown_by": "Not built; it waits for A11.18.2.",
+   "not_understood": [
+    "27 December, searched: makers of film copy one film's motion onto a figure and know no dance; makers of motion know the few genres of their sets (the list, F5.5). Joints are a figure's motion already."
+   ],
+   "with": [
+    "A11.18.2",
+    "F5.5",
+    "P2.1"
+   ],
+   "added": "2026-12-27",
+   "examined": "2026-12-27"
+  },
+  {
+   "id": "N.open.59",
+   "parent": "N12",
+   "bound": {
+    "kind": "ledger",
+    "ref": "open 59"
+   },
+   "added": "2026-12-27"
   }
  ],
  "how_it_grows_by_itself": [
@@ -18937,6 +19051,26 @@
    ],
    "compared_on": "2026-12-26",
    "gist": "12:49. 'SO EVERYTHING ELSE IS WORKING OR DID YOU JUST SAMPLE WHAT ISNT? I WAS CLEAR, WASN'T I? YOU FIXED ALL ELSE? YOU KNOW HOW TO FIX ALL THESE?': the morning's answer was a sample given as a pass. Answered at once: sampled, not all fixed, not all known how. Then every file of the repository was counted against every rule a count can check; four more holes found and mended the same day (J61 to J64); what a count cannot check is named as such in open item 58"
+  },
+  {
+   "n": 169,
+   "on": "2026-12-27",
+   "kind": "says",
+   "carried_by": [
+    "W183"
+   ],
+   "compared_on": "2026-12-27",
+   "gist": "10:31, in Hebrew. Whether the technology exists today to follow a film on YouTube (and Reels, TikTok, Instagram), understand what is seen, join several sources into one system of movement in very high confidence, and produce from it a demonstration, a film, and a file the BDF can enter. He believes films are read as pictures are. He calls it the bottleneck, the highest priority and the basis of our intelligence, and says he does not see where it will be solved from"
+  },
+  {
+   "n": 170,
+   "on": "2026-12-27",
+   "kind": "says",
+   "carried_by": [
+    "W184"
+   ],
+   "compared_on": "2026-12-27",
+   "gist": "10:32, in Hebrew. The idea must stand in the ledger of every platform, understood by any AI: the joined picture of every dance is the advantage, and its absence is the wall nothing moves past"
   }
  ],
  "asked_of_the_owner": [

@@ -480,4 +480,12 @@ GitHub holds this full vision, operational brief and implementation ledger. Lova
 
 Every substantive change records scope, tests/evidence, deployment state, costs and limitations. Historical handoffs stay available but cannot override current direction. Future AIs must be able to identify: what the owner wants; what exists; what was verified; what is blocked; the next useful work; and spending authority.
 
+### V19 — Every source joined into one source of how the dance is done (owner, 27 December 2026)
+
+The owner asked whether the technology exists today to follow a film (on the video service, and the short-film services), to look and understand what is seen, to build from several sources one system of movement, and to produce from that understanding a demonstration of the dance, a film, and a file an agent can work from. In his words (from Hebrew): "I want to understand that you join all these things into one source of execution, and that you can understand the movement at the level of art, at the level of teaching it, at the level of its aesthetics, and at the level of producing it as a film yourself; how you write it as code, how you prepare it for the platforms of the agent that will know how to work with it, the BDF." "This is the bottleneck, and it is not clear to me where you will solve it from." "This is the highest priority." "The ability to explain to any AI what you see and how the dance is done, and to join all the sources to the highest confidence there can be for every profile of a dance: this is the basis of our intelligence."
+
+And a minute later: "This idea has to enter the ledger of every platform we work in, in the most understandable way, so that any AI can go in and understand exactly: there is our advantage, once we build the whole picture of every dance; and there is also our disadvantage, that we cannot move until there is the ability to make this joining of all the sources into information the BDF can reach and work with in very high confidence that it represents the dance in the best and truest way."
+
+What follows from it is in `LEDGER.md`: the section "The advantage and the wall" and open item 59.
+
 This direction supersedes descriptions that reduce the product to batch movies, omit Viral, promise a one-day conversion to validated classes, or prescribe one fixed personality for every person. Earlier compatible rules remain: cultural restrictions, precious Lovable credits, no two-way sync without approval, and owner control of money and launch.
