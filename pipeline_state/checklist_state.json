@@ -169,15 +169,15 @@
    "day": "2026-12-26"
   },
   {
-   "lines": 1368,
-   "by_hand": 619,
+   "lines": 1375,
+   "by_hand": 622,
    "by_the_machine": 17,
-   "questions": 844,
+   "questions": 849,
    "questions_by_the_machine": 102,
-   "ties": 1185,
+   "ties": 1192,
    "hold": 12,
    "do_not_fit": 38,
-   "the_owner_said": 184,
+   "the_owner_said": 186,
    "day": "2026-12-27"
   }
  ],
@@ -450,6 +450,9 @@
   "F.watch.natural_behaviour_with_a_person": "partial",
   "F.watch.machines_that_befriend": "partial",
   "F.watch.what_dancing_does": "partial",
+  "F.watch.eyes_for_movement": "nothing",
+  "F.watch.joints_from_one_camera": "nothing",
+  "F.watch.doors_of_the_video_platforms": "nothing",
   "A5": "partial",
   "A5.1": "nightly",
   "A13": "partial",
@@ -1474,6 +1477,7 @@
   "A20.1": "nothing",
   "N.open.52": "gap",
   "N.stage.pairs": "partial",
+  "N.stage.inner": "nightly",
   "N.open.53": "gap",
   "X1.9.2": "partial",
   "N.hole.J39": "gap",
@@ -1532,6 +1536,9 @@
   "A11.18.2": "partial",
   "A11.18.3": "nothing",
   "A11.18.4": "nothing",
+  "A11.18.5": "paper",
+  "A11.18.6": "paper",
+  "A11.18.7": "partial",
   "N.open.59": "gap",
   "P5.m1": "unknown",
   "T12.m1": "unknown",
@@ -1552,55 +1559,6 @@
   "M.go.5.m1": "unknown"
  },
  "moved": [
-  {
-   "day": "2026-12-13",
-   "id": "F.watch.children_and_devices",
-   "how": "new",
-   "to": "nothing",
-   "by": "what the machine counts"
-  },
-  {
-   "day": "2026-12-13",
-   "id": "F5.11",
-   "how": "new",
-   "to": "paper",
-   "by": "a session"
-  },
-  {
-   "day": "2026-12-13",
-   "id": "L9.m1",
-   "how": "changed",
-   "from": "unknown",
-   "to": "nothing"
-  },
-  {
-   "day": "2026-12-13",
-   "id": "L9.m2",
-   "how": "changed",
-   "from": "unknown",
-   "to": "nothing"
-  },
-  {
-   "day": "2026-12-13",
-   "id": "L9.m5",
-   "how": "changed",
-   "from": "unknown",
-   "to": "nothing"
-  },
-  {
-   "day": "2026-12-13",
-   "id": "L9.1",
-   "how": "new",
-   "to": "nothing",
-   "by": "a session"
-  },
-  {
-   "day": "2026-12-13",
-   "id": "R10.m1",
-   "how": "new",
-   "to": "unknown",
-   "by": "the machine's proposal"
-  },
   {
    "day": "2026-12-13",
    "id": "V11.m1",
@@ -5736,6 +5694,55 @@
    "id": "A11.18.4",
    "how": "new",
    "to": "nothing",
+   "by": "a session"
+  },
+  {
+   "day": "2026-12-27",
+   "id": "F.watch.eyes_for_movement",
+   "how": "new",
+   "to": "nothing",
+   "by": "what the machine counts"
+  },
+  {
+   "day": "2026-12-27",
+   "id": "F.watch.joints_from_one_camera",
+   "how": "new",
+   "to": "nothing",
+   "by": "what the machine counts"
+  },
+  {
+   "day": "2026-12-27",
+   "id": "F.watch.doors_of_the_video_platforms",
+   "how": "new",
+   "to": "nothing",
+   "by": "what the machine counts"
+  },
+  {
+   "day": "2026-12-27",
+   "id": "N.stage.inner",
+   "how": "new",
+   "to": "nightly",
+   "by": "what the machine counts"
+  },
+  {
+   "day": "2026-12-27",
+   "id": "A11.18.5",
+   "how": "new",
+   "to": "paper",
+   "by": "a session"
+  },
+  {
+   "day": "2026-12-27",
+   "id": "A11.18.6",
+   "how": "new",
+   "to": "paper",
+   "by": "a session"
+  },
+  {
+   "day": "2026-12-27",
+   "id": "A11.18.7",
+   "how": "new",
+   "to": "partial",
    "by": "a session"
   }
  ]

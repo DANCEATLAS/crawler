@@ -73,7 +73,7 @@ The product, as the owner defined it on 13 December: the best teacher, with the 
 | part | state | lines it rests on | work | in part | do not |
 |---|---|---|---|---|---|
 | **L0.1** The best teacher | partial | 271 | 12 | 211 | 48 |
-| **L0.2** The widest knowledge | partial | 317 | 26 | 91 | 200 |
+| **L0.2** The widest knowledge | partial | 320 | 26 | 92 | 202 |
 | **L0.3** Its behaviour fitted to each person | nothing | 113 | 4 | 27 | 82 |
 | **L0.4** People want to keep using it | nothing | 63 | 2 | 8 | 53 |
 
@@ -111,7 +111,7 @@ _Counted every night by `places` from the map kept by hand (`pipeline_state/plac
 
 ## What moved in the last seven days
 
-better: 62, worse: 9, new: 119, gone: 0
+better: 62, worse: 9, new: 126, gone: 0
 - better: **A11.18.2** from nothing to partial (2026-12-27)
 - better: **O14.26** from paper to nightly (2026-12-27)
 - better: **A11.25** from paper to nightly (2026-12-27)
@@ -134,7 +134,7 @@ better: 62, worse: 9, new: 119, gone: 0
   - **X1.6.1.m1** Each fact carries its precise geographic place, date of record, cultural group, and specific dance variant version.
   - and 12 more: `CHECKLIST.md` has each
 - Candidates of the red team waiting for a judgement: 48.
-- Lines never gone over by a session: 805.
+- Lines never gone over by a session: 809.
 - What only the owner can decide, and is not decided:
   - **Q3** How many dances must stand ready at the launch: all that may be taught, or a first set that is whole? (never put to him)
   - **Q4** In which countries first? (never put to him)
@@ -142,7 +142,7 @@ better: 62, worse: 9, new: 119, gone: 0
   - **Q6** When the learner is a child of five, who wears the device: is the learner then the adult who leads the children? (never put to him)
   - **Q8** May the repository be connected to the assistant's own platform, so that the assistant can change the machine when his browser is closed, and later be given regular work without him? (put to him on 2026-12-19, no answer)
 
-## Every line kept by hand (619), by domain
+## Every line kept by hand (622), by domain
 
 `[x]` works (made every night, shown, or a rule kept), `[~]` works in part, `[ ]` does not work, is on paper only, or is not known. A line longer than 140 characters is cut here at a word and ends in …; `CHECKLIST.md` has it whole. Lines that work, stand side by side under one line and have nothing beneath them are given together, by what they are called. Lines of which nothing exists or nothing is known, standing the same way, are given together too, each by its first words: read the domain in `CHECKLIST.md`, in full, before working in it.
 
@@ -582,7 +582,7 @@ better: 62, worse: 9, new: 119, gone: 0
     - [ ] **F8.1.5** A reading marked 'about something the list lacks' becomes a line of the list
 - [~] **F9** The technology watch: six capabilities last checked on 11 November; devices and the platforms an agent runs on were read again on 13 …
 
-### A. The library (89 lines: 3 work, 39 in part, 47 do not)
+### A. The library (92 lines: 3 work, 40 in part, 49 do not)
   - [~] **A.line.1** On the starting line a dance has: passed every quality gate and the independent judge
   - [~] **A.line.2** On the starting line a dance has: origins, meaning and occasions, dress and setting — written from sources
   - [~] **A.line.3** On the starting line a dance has: known to be living, revived or historical
@@ -610,6 +610,9 @@ better: 62, worse: 9, new: 119, gone: 0
     - [~] **A11.18.2** Joints read from films under an open licence: which foot, how fast, how far, the rise and fall, as numbers
     - [ ] **A11.18.3** The first demonstration: a plain figure plays a dance's numbers, made from many witnesses and copied from no one film
     - [ ] **A11.18.4** A joint counts as seen where two readers of different make put it in the same place, and no body is read that no body makes
+    - [ ] **A11.18.5** The inner film: one file a dance for a mentor to enter: the count, the steps, the rows and the drawn frames, each line with its witnesses
+    - [ ] **A11.18.6** The examination: an agent given one inner film and nothing else answers from it, and says not known where the file ends
+    - [~] **A11.18.7** The feet test: the same windows read again every month and at every new reader; its numbers say when the door of the platforms opens
   - [ ] **A11.19** The conditions that shaped the movement: why the dance is danced as it is: the room and the crowd, the floor, the shoes and the dress, who …
   - [~] **A11.20** The dossier is counted: for every published dance, which kinds of source say something about each subject, and whether anything compares …
   - [ ] **A11.21** Ten dances to the bottom from sources other than the encyclopedia, in their own languages, each statement with its root
@@ -650,20 +653,20 @@ better: 62, worse: 9, new: 119, gone: 0
 - [ ] **A8** Teaching for the dances nobody filmed a lesson of: from written descriptions
 - [~] **A9** The films each dance rests on: still there, how old, the moments to show
 
-## The lines the machine counts (732), by kind
+## The lines the machine counts (736), by kind
 
 Each is bound to a thing the machine makes or keeps (a stage of the night, a subject of study, a hole, an open item of the ledger) and takes its state from it. `CHECKLIST.md` writes each one out.
 - `topic`: 147 lines: 0 work, 144 in part, 3 do not
 - `hole`: 128 lines: 0 work, 0 in part, 128 do not
 - `board`: 110 lines: 41 work, 35 in part, 34 do not
 - `ledger`: 90 lines: 0 work, 0 in part, 90 do not
-- `stage`: 47 lines: 31 work, 12 in part, 4 do not
+- `stage`: 48 lines: 32 work, 12 in part, 4 do not
 - `need`: 44 lines: 0 work, 15 in part, 29 do not
 - `practice`: 43 lines: 0 work, 43 in part, 0 do not
 - `drill`: 40 lines: 4 work, 18 in part, 18 do not
 - `card`: 29 lines: 0 work, 14 in part, 15 do not
 - `chair`: 27 lines: 0 work, 15 in part, 12 do not
-- `watch`: 14 lines: 0 work, 8 in part, 6 do not
+- `watch`: 17 lines: 0 work, 8 in part, 9 do not
 - `workflow`: 13 lines: 0 work, 0 in part, 13 do not
 
-_This page is 75706 characters long. The limit a session chose for it is 80000: past that, it is no longer read in full by rule, and the page or the limit has to change._
+_This page is 76166 characters long. The limit a session chose for it is 80000: past that, it is no longer read in full by rule, and the page or the limit has to change._

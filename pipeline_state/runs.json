@@ -1,88 +1,5 @@
 [
  {
-  "stage": "free_music",
-  "started": "2026-12-20T17:41:06Z",
-  "finished": "2026-12-20T17:41:20Z",
-  "counters": {
-   "asked": 40,
-   "with_a_candidate_tonight": 4,
-   "dances_that_may_be_taught": 1044,
-   "asked_so_far": 908,
-   "waiting_for_another_night": 136,
-   "dances_with_a_candidate_so_far": 194,
-   "candidates_so_far": 706,
-   "candidates_read_so_far": 0,
-   "offered_to_learners": 0
-  },
-  "notes": [],
-  "errors": [],
-  "version": "v3.3"
- },
- {
-  "stage": "tempo",
-  "started": "2026-12-20T17:41:20Z",
-  "finished": "2026-12-20T17:43:00Z",
-  "counters": {
-   "not_measured_by_anyone": 3,
-   "taken": 1,
-   "fits_the_dance_as_measured": 47,
-   "fits_the_dance_at_half": 8,
-   "fits_the_dance_at_double": 6,
-   "fits_the_dance_outside": 31,
-   "measured_for_a_dance_with_no_tempo_in_its_research": 79,
-   "recordings_found_by_the_music_stage": 689,
-   "asked_so_far": 689,
-   "with_a_tempo_so_far": 157,
-   "waiting_for_another_night": 0
-  },
-  "notes": [],
-  "errors": [],
-  "version": "v3.3"
- },
- {
-  "stage": "episodes",
-  "started": "2026-12-20T17:43:00Z",
-  "finished": "2026-12-20T17:43:30Z",
-  "counters": {
-   "unchanged": 504,
-   "status_withheld-chapters": 350,
-   "built": 938,
-   "polished": 4,
-   "status_draft": 1081,
-   "status_complete": 11,
-   "llm_calls": 6,
-   "llm_failures": 1,
-   "llm_requests": 4,
-   "llm_unanswered": 0
-  },
-  "notes": [
-   "model trouble: overloaded 1",
-   "episode packs: 1442 (11 complete, 9 polished); gaps for 1430 packs"
-  ],
-  "errors": [],
-  "version": "v3.3"
- },
- {
-  "stage": "translate",
-  "started": "2026-12-20T17:43:30Z",
-  "finished": "2026-12-20T17:44:34Z",
-  "counters": {
-   "translated": 6,
-   "scenes_translated": 206,
-   "scenes_master_kept": 16,
-   "llm_calls": 7,
-   "llm_failures": 0,
-   "llm_requests": 6,
-   "llm_unanswered": 0
-  },
-  "notes": [
-   "languages: es,fr,de,pt,it,ja,zh,ko,ar,hi,ru,id · translations to make: 6 (budget 6)",
-   "translations on file for the current masters: 13 across 12 languages"
-  ],
-  "errors": [],
-  "version": "v3.3"
- },
- {
   "stage": "near",
   "started": "2026-12-20T17:44:38Z",
   "finished": "2026-12-20T17:44:39Z",
@@ -11846,6 +11763,119 @@
    "shield_long_lead_items_not_begun": 6,
    "shield_ties_that_can_be_judged_today": 183,
    "grew_by": 7
+  },
+  "notes": [
+   "weakest links: C1 (7 parts of the launch rest on it); B1 (6 parts of the launch rest on it); C3 (6 parts of the launch rest on it)",
+   "weakest domains: B The mentor's body (18 of 19 lines do not work); E The mentor's eyes and ears (15 of 16 lines do not work); K Community (19 of 22 lines do not work)"
+  ],
+  "errors": [],
+  "version": "v3.3"
+ },
+ {
+  "stage": "inner",
+  "started": "2026-12-27T05:08:49Z",
+  "finished": "2026-12-27T05:08:50Z",
+  "counters": {
+   "files_written": 479,
+   "dances_with_an_inner_film": 479,
+   "with_a_count": 476,
+   "with_a_count_two_teachers_hold": 134,
+   "with_steps_two_readers_wrote_the_same": 101,
+   "steps": 244,
+   "steps_whose_first_foot_two_readers_name_the_same": 97,
+   "steps_on_which_the_readers_name_different_feet": 18,
+   "with_rows_count_by_count": 17,
+   "rows": 60,
+   "with_a_whole_pattern_drawn_as_frames": 1,
+   "patterns_two_readers_wrote_the_same_that_a_body_cannot_do": 3
+  },
+  "notes": [
+   "inner films: 479 dances; a count two teachers hold for 134; steps two readers wrote the same for 101; rows count by count for 17; a whole pattern drawn for 1; joints for 0"
+  ],
+  "errors": [],
+  "version": "v3.3"
+ },
+ {
+  "stage": "examine",
+  "started": "2026-12-27T05:08:50Z",
+  "finished": "2026-12-27T05:09:42Z",
+  "counters": {
+   "dances_asked": 12,
+   "questions": 44,
+   "questions_answered_as_the_file_says": 44,
+   "dances_that_passed": 12,
+   "answers_the_file_does_not_give": 0,
+   "llm_calls": 13,
+   "llm_failures": 0,
+   "llm_requests": 12,
+   "llm_unanswered": 0
+  },
+  "notes": [
+   "examination: 12 dances, 12 passed; 44 of 44 questions answered as the file says; 0 answers the file does not give",
+   "answered by: gemini-3.5-flash-lite 12"
+  ],
+  "errors": [],
+  "version": "v3.3"
+ },
+ {
+  "stage": "itself",
+  "started": "2026-12-27T05:09:42Z",
+  "finished": "2026-12-27T05:10:39Z",
+  "counters": {
+   "questions": 3,
+   "readers_that_refused_the_way": 2,
+   "windows": 6
+  },
+  "notes": [
+   "the feet test, the model moving along the film itself: 6 windows, readers gemini-3.5-flash-lite, gemini-3.8-flash; refused: gemini-3.8-flash (400: { \"error\": { \"code\": 400, \"message\": \"mime_type must be set when media_proc); gemini-3.5-flash-lite (400: { \"error\": { \"code\": 400, \"message\": \"mime_type must be set when media_proc); between two readers the same foot on 0 of 0 counts, the same direction on 0 of 0"
+  ],
+  "errors": [],
+  "version": "v3.3"
+ },
+ {
+  "stage": "checklist",
+  "started": "2026-12-27T05:10:39Z",
+  "finished": "2026-12-27T05:10:39Z",
+  "counters": {
+   "page_read_in_full_characters": 76338,
+   "lines": 1375,
+   "written_by_hand": 622,
+   "proposed_by_the_machine": 17,
+   "moved_in_7_days_better": 62,
+   "moved_in_7_days_worse": 9,
+   "moved_in_7_days_new": 126,
+   "moved_in_7_days_gone": 0,
+   "do_not_work": 779,
+   "work_in_part": 474,
+   "work": 122,
+   "questions_nobody_has_answered": 849,
+   "ties_declared": 1192,
+   "ties_that_hold": 12,
+   "ties_that_do_not_fit": 38,
+   "ties_open": 1142,
+   "never_gone_over_by_a_session": 809,
+   "still_one_line": 403,
+   "not_reached_from_the_launch": 0,
+   "documents_never_read_for_the_list": 19,
+   "not_on_the_list": 0,
+   "bound_to_something_that_is_gone": 0,
+   "forecasts_due": 0,
+   "faults_of_the_source": 0,
+   "shield_weakest_links": 202,
+   "shield_said_and_every_line_at_nothing": 56,
+   "shield_oldest_said_at_nothing_days": 46,
+   "shield_messages_of_the_chat": 89,
+   "shield_messages_carried_by_no_entry": 0,
+   "shield_messages_compared_long_ago": 0,
+   "shield_asked_of_the_owner_and_open": 5,
+   "shield_decisions_of_his_never_put_to_him": 4,
+   "shield_weak_domains_the_night_feeds_nothing_in": 2,
+   "shield_states_on_the_word_of_a_session": 98,
+   "shield_launch_lines_with_no_measure_of_good_enough": 16,
+   "shield_dances_that_answer_the_whole_scene": 0,
+   "shield_long_lead_items_not_begun": 6,
+   "shield_ties_that_can_be_judged_today": 183,
+   "grew_by": 14
   },
   "notes": [
    "weakest links: C1 (7 parts of the launch rest on it); B1 (6 parts of the launch rest on it); C3 (6 parts of the launch rest on it)",
