@@ -468,41 +468,49 @@ def no_compositions(c):
 
 
 NOT_A_DANCE = re.compile(r"\b(song|single|album|extended play|EP|remix|band|musical group|music group|girl group|boy band|duo|film|movie|television|tv series|"
-                         r"video game|award|prize|school|university|college|football|sports? club|given name|surname|family name|"
+                         r"video game|award|prize|school|university|college|football|sports? club|given name|"
                          r"singer|musician|rapper|composer|actor|actress|dancer|choreographer|anthropologist|kickboxer|skater|politician|writer|model)\b", re.I)
-PERSON_OR_WORK = {"human", "song", "single", "album", "extended play", "remix album", "musical group", "band", "film", "video game", "award", "given name", "family name",
+PERSON_OR_WORK = {"human", "song", "single", "album", "extended play", "remix album", "musical group", "band", "film", "video game", "award", "given name",
                   "school", "high school", "association football club", "television series", "musical duo", "studio album", "live album", "compilation album"}
 PERSON_CATEGORY = re.compile(r"^(?:\d{3,4}s? (?:BC )?births|\d{3,4}s? (?:BC )?deaths|living people|possibly living people|year of (?:birth|death) (?:missing|unknown|uncertain).*)$", re.I)
-WORK_CATEGORY = re.compile(r"\b(songs|singles|albums|EPs|films|video games|television (?:series|shows|programmes|programs)|awards|award categories|football clubs|"
-                           r"high schools|musical groups|music groups|musical duos|given names|surnames)\b", re.I)
+# a work is named by a category that begins with its year ("2008 songs", "1950s songs", "1952 Italian-language films"): "Ukrainian
+# folk songs" and "Indian dance films" also stand on articles about a dance and about its music
+WORK_CATEGORY = re.compile(r"^\d{4}s? (?:.* )?(songs|singles|albums|EPs|films|video games)$|\b(television (?:series|shows|programmes|programs)|awards|award categories|"
+                           r"football clubs|high schools|musical groups|music groups|musical duos|given names|surnames)\b", re.I)
 NAME_WORDS_LEFT_OUT = {"dance", "dances", "the", "of", "in", "and", "de", "la", "el", "folk", "style", "a", "du", "des", "le"}
 
 
 def _name_words(text):
     text = urllib.parse.unquote(str(text or "")).replace("_", " ").lower()
+    text = "".join(ch for ch in unicodedata.normalize("NFKD", text) if not unicodedata.combining(ch))       # Sōran is Soran
     text = re.sub(r"\([^)]*\)", " ", text)
     return {w for w in re.sub(r"[^\w ]+", " ", text).split() if w not in NAME_WORDS_LEFT_OUT}
 
 
+def title_is_the_name(title, names):
+    """The article's title and one of the dance's names are the same words: "Macarena (song)" for Macarena, "Sōran Bushi"
+    for Soran Bushi. A shared word is not enough: the profile of American Rhythm, the ballroom category, was written whole
+    from "Rhythm Is a Dancer", a single of 1992, and one of its other names is Rhythm (26 December 2026)."""
+    tw = _name_words(title)
+    return bool(tw) and any(_name_words(n) == tw for n in names or [])
+
+
 def other_subject(title, names, categories=(), kinds=(), said=""):
     """What an article is about, when it is not about the dance: a person, a song, an album, a band, a film, an award, a
-    school, a club. None when its title shares a word with one of the dance's names, or when nothing says so.
+    school, a club. None when its title is one of the dance's names (title_is_the_name), or when nothing says so.
 
     categories: the article's own categories ("1918 births", "2008 songs"). kinds and said: what the article's own item
     says it is, when the caller has them. An article about a wider subject (Dance in Thailand) or about another dance is
     not named here: a rule cannot tell those from the right article, a reading can."""
-    ours = set()
-    for n in names or []:
-        ours |= _name_words(n)
-    if not title or (_name_words(title) & ours):
+    if not title or title_is_the_name(title, names):
         return None
     for c in categories or []:
         c = str(c)
         if PERSON_CATEGORY.match(c.strip()):
             return "a person (category: %s)" % c
-        m = WORK_CATEGORY.search(c)
+        m = WORK_CATEGORY.search(c.strip())
         if m:
-            return "%s (category: %s)" % (m.group(1).lower(), c)
+            return "%s (category: %s)" % ((m.group(1) or m.group(2)).lower(), c)
     hit = sorted({str(k).lower() for k in (kinds or [])} & PERSON_OR_WORK)
     said = str(said or "")
     if hit:
@@ -560,10 +568,7 @@ def about_the_dance(cand, name, names, refused=()):
         return False
     if cand.get("url") in refused or cand.get("title") in refused or (cand.get("qid") and cand.get("qid") in refused):
         return False
-    ours = set()
-    for n in names or []:
-        ours |= _name_words(n)
-    if _name_words(cand.get("title")) & ours:
+    if title_is_the_name(cand.get("title"), names):
         return True
     if other_subject(cand.get("title"), names, cand.get("categories") or []):
         return False

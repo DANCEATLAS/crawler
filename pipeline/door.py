@@ -651,6 +651,9 @@ def run(root=".", today=None):
     # and the study's own file: a dance the catalogue holds back has no pattern of its own there (the build takes it out)
     patterns_kept = sorted(s for s in ((_load(P("pedagogy", "teaching_patterns.json"), {}) or {}).get("by_slug") or {})
                            if (styles.get(s) or {}).get(restriction.HELD))
+    # a translation of a pack that changed since, or that is gone (26 December 2026, J65)
+    from . import translate
+    old_words = translate.stale(root)
     # and every other place a census of the whole repository found it (26 December 2026, J61): the working record, the
     # studies of lessons, the lessons found, the counts set side by side
     still = closed.withheld_holds(root, {s for s, v in styles.items() if isinstance(v, dict) and v.get(restriction.HELD)})
@@ -713,6 +716,7 @@ def run(root=".", today=None):
                         "descriptions_with_an_address": kept["described"], "withheld_with_a_teaching_formula": len(formula_kept),
                         "withheld_with_a_pattern_of_its_own": len(patterns_kept),
                         "profiles_that_came_with_a_writers_composition": kept["composed"],
+                        "translations_of_a_pack_that_changed": len(old_words),
                         "withheld_and_its_record_lists_steps": still["records_with_steps"], "withheld_and_a_lesson_of_it_is_studied": still["lesson_studies"],
                         "withheld_and_lessons_found_are_kept": still["found_lessons"], "withheld_and_its_count_is_set_side_by_side": still["counts_set_side_by_side"],
                         **{"state_" + k: v for k, v in states.items()}}}
@@ -730,6 +734,9 @@ def run(root=".", today=None):
     if formula_kept:
         out["error"] = (out.get("error", "") + " " if out.get("error") else "") + (
             "the episode pack of a withheld dance carries a teaching formula (run \"build\" and \"episodes\" before \"door\"): " + json.dumps(formula_kept[:8]))
+    if old_words:
+        out["error"] = (out.get("error", "") + " " if out.get("error") else "") + (
+            "%d translations stand for a pack that changed or is gone (run \"episodes\" before \"door\")" % len(old_words))
     if kept["composed"]:
         out["error"] = (out.get("error", "") + " " if out.get("error") else "") + (
             "%d deep profiles came to the door with a ladder of lessons, an instructor or versions a writer composed (run \"build\" before \"door\")" % kept["composed"])

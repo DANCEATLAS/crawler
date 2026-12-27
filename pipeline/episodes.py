@@ -525,6 +525,8 @@ def run(polish_budget=0, only=None):
                     if os.path.exists(g):
                         os.remove(g)
                 rep.inc("removed_no_longer_published")
+        from . import translate                      # and a translation goes with the master it was made from (J65)
+        rep.inc("translations_of_a_changed_pack_removed", translate.drop_stale())
     # A targeted build must retain the other published packs and their gaps.
     if only:
         previous_gaps = load_state("episode_gaps.json", {}) or {}
