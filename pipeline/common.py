@@ -440,7 +440,8 @@ class LLM:
             if video_itself:
                 # 27 December 2026: the service's other way of watching, in which the model moves along the film itself and chooses its frames
                 # and their detail. It is asked for on the film's own part, beside the address; a window and a frame rate cannot be asked with it.
-                parts.append({"file_data": {"file_uri": video_url}, "media_processing": "AGENTIC"})
+                # The first time it was asked (27 December) the service refused the request and said why: "mime_type must be set when media_processing is specified".
+                parts.append({"file_data": {"file_uri": video_url, "mime_type": "video/mp4"}, "media_processing": "AGENTIC"})
             else:
                 parts.append({"file_data": {"file_uri": video_url}, "video_metadata": meta})
         gen = {"temperature": temperature, "maxOutputTokens": max_tokens, "responseMimeType": "application/json"}
