@@ -69,6 +69,46 @@ class TheArithmeticOfAStep(unittest.TestCase):
         self.assertEqual(J.track(walk(seen=0.2))[0], {"t": 0.0})
 
 
+class OneBodyIsFollowed(unittest.TestCase):
+    @staticmethod
+    def marks(x, tall=0.6):
+        """A reader's 33 marks for a body standing at x (a part of the picture's width), `tall` of the picture's height from shoulders to ankles."""
+        m = [type("M", (), {"x": x, "y": 0.5})() for _ in range(33)]
+        for name in ("l_shoulder", "r_shoulder"):
+            m[J.POINTS[name]].y = 0.2
+        for name in ("l_ankle", "r_ankle"):
+            m[J.POINTS[name]].y = 0.2 + tall
+        return m
+
+    def test_the_largest_body_is_read_first_and_then_the_one_nearest_to_it(self):
+        small, large = self.marks(0.2, 0.3), self.marks(0.7, 0.6)
+        marks, last, leapt = J.follow([small, large], 1.0, None)
+        self.assertIs(marks, large)
+        self.assertFalse(leapt)
+        # the reader now names the small one first; the body followed is still the large one, a step to the side
+        marks, last, leapt = J.follow([self.marks(0.2, 0.3), self.marks(0.72, 0.6)], 1.0, last)
+        self.assertAlmostEqual(marks[J.POINTS["l_hip"]].x, 0.72)
+        self.assertFalse(leapt)
+
+    def test_a_body_found_half_its_height_away_is_a_cut_and_not_a_journey(self):
+        marks, last, leapt = J.follow([self.marks(0.7)], 1.0, None)
+        marks, last, leapt = J.follow([self.marks(0.2)], 1.0, last)
+        self.assertTrue(leapt)
+
+    def test_a_cut_between_two_samples_is_not_counted_as_a_step_of_both_feet(self):
+        still = [body(i / 10.0) for i in range(30)]
+        moved = [body(3 + i / 10.0, l=(0.80, 0.90), r=(1.00, 0.90)) for i in range(30)]
+        self.assertEqual(J.measure(still + moved)["steps"], 2)          # read as it came: two feet leap together
+        moved[0]["cut"] = True
+        got = J.measure(still + moved)
+        self.assertEqual((got["steps"], got["cuts_or_another_body"]), (0, 1))
+
+    def test_one_sample_that_jumps_and_comes_back_is_the_readers_tremor(self):
+        still = [body(i / 10.0) for i in range(40)]
+        still[20] = body(2.0, l=(0.70, 0.90))
+        self.assertEqual(J.measure(still)["steps"], 0)
+
+
 class WhichFilmsMayBeRead(unittest.TestCase):
     def test_only_open_films_of_the_open_archive_of_dances_that_are_taught(self):
         film = lambda name, licence="CC BY-SA 4.0", source="commons", ending=".webm": {
