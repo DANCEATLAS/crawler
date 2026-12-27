@@ -1360,3 +1360,13 @@ The owner's messages 171 (11:49) and 172 (12:16) are in the list (W185 to W187) 
 **Pull request 138.** `deepwatch.run_feet()` and the stage `feet`, early in the night: once in four weeks the night reads the windows again at one frame a second with the two readers it has, replaces the readings in the trial's file, writes the line into `pipeline_state/feet_test.json` and says whether the gate is passed (`gate()`); on every other night it asks nothing. A night that reads fewer than ten windows by two leaves the readings that stand. 719 tests in UTC and Asia/Tokyo.
 
 **Not done, on purpose.** The question of rows for every studied lesson: built when the gate is passed (LEDGER.md, open item 60). A second reader of joints and the rest of open item 59.
+
+## 27 December 2026, afternoon: the motion map married to the music (pull request 139)
+
+The owner's message 173 (13:49) is in the list (W188 to W190; A11.27 with eight children), in LEDGER.md (the section "The heart of it"; open item 61) and in PRODUCT_VISION.md (V21). Read on the list first: its parts stood there as single lines, none working, and nothing tied them; that is written in open item 61.
+
+**Pull request 139.** `pipeline/inner.py`: `the_music` (the speed crossref holds, with its witnesses; the music that may be played and slowed, empty) and `the_clock` (the map is in counts; a count is tied to no beat yet) in every inner film; four counters of the marriage; what is not known now also names the beat that is the one, the music to play, and the hands, head, face and eyes. On a copy of the published files: a speed of the music for 98 of 479 dances, held by two witnesses for 13; music to play for none; a count tied to a beat for none. `pipeline/examine.py`: the agent is asked the music's span where the file has one, and which recording may be played, to which the only right answer is "not known". `pipeline/watch.py`: the subject of joints now asks for the whole body (hands, fingers, face, eyes, two dancers, a group); two subjects added: music that follows the dancer; movement and music together. The monthly check of the web was given the same heads. 720 tests in UTC and Asia/Tokyo.
+
+**Read on the web that day, by a session** (each a candidate for the watch to read again): readers of the whole body from one film, open ones among them, with the hands and the face named as the hard part; open makers of music that take a tempo, with licences that differ on commercial use; the browsers' own correction of pitch when the speed of playback changes.
+
+**Not built.** The hearing of the 743 free recordings for their speed and their beats: the next build in this field (open item 61).
