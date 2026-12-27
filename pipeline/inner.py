@@ -17,6 +17,11 @@ money, and says of every line who says it and how many witnesses agree:
   the frames   the film in the background, feet only: where a plain figure's two feet stand after each count. DRAWN by rule from
                the rows of a pattern two readers wrote the same from its first count to its last: a drawing of what the
                witnesses say, not a measurement, and it says so
+  the music    how fast it runs (crossref: held when two witnesses give the same span), and the music that may be played and
+               slowed in a lesson: none is joined yet. The owner, 27 December, 13:49: to move is one thing and to move in the
+               rhythm of the music is another; the map and the music have to be slowed and sped together, to the person's pace
+  the clock    the map is written in COUNTS, not in seconds, so it can be played at any speed without being rewritten. What ties
+               a count to a beat of the music (which beat is the one) is not known for any dance yet, and the file says so
   the joints   numbers measured from a film under an open licence. None enters until two readers of joints agree on them and a
                session has set the film beside the screen (LEDGER.md, open item 59): the list is empty, and it is there
 
@@ -124,10 +129,17 @@ def cannot(drawn):
     return None if far <= MOST_APART else "the feet come %.1f steps apart" % far
 
 
-def film_of(slug, name, counted, lessons, windows, day):
+def film_of(slug, name, counted, lessons, windows, day, tempo=None):
     """One dance's inner film from what is held about it; None when nothing is."""
     doc = {"contract": CONTRACT, "slug": slug, "name": name, "updated": day, "what_this_is": WHAT,
-           "the_count": None, "the_steps": [], "the_rows": [], "the_joints": [], "not_known_yet": []}
+           "the_count": None, "the_steps": [], "the_rows": [], "the_music": None,
+           "the_clock": {"the_map_is_written_in": "counts, not seconds: it can be played slower or faster without being rewritten",
+                         "a_count_is_tied_to_a_beat_of_the_music": False},
+           "the_joints": [], "not_known_yet": []}
+    if isinstance(tempo, dict) and isinstance(tempo.get("beats_a_minute"), list) and len(tempo["beats_a_minute"]) == 2:
+        doc["the_music"] = {"says": tempo.get("says"), "beats_a_minute": tempo["beats_a_minute"], "witnesses_who_agree": tempo.get("held_by") or 0,
+                            "a_measure_says_otherwise": bool(tempo.get("against")), "held": bool(tempo.get("held")),
+                            "music_that_may_be_played_and_slowed_in_a_lesson": []}
     if isinstance(counted, dict) and counted.get("count"):
         doc["the_count"] = {"says": counted.get("says"), "count": counted.get("count"), "teachers_who_count_it_so": counted.get("held_by") or 0,
                             "teachers_who_count_otherwise": counted.get("against") or 0, "held": bool(counted.get("held")),
@@ -152,7 +164,8 @@ def film_of(slug, name, counted, lessons, windows, day):
     steps = [s for block in doc["the_steps"] for s in block["steps"]]
     can = {"how_it_is_counted": bool(doc["the_count"]), "its_steps_by_name_and_count": bool(steps),
            "which_foot_begins_a_step": any(s.get("begins_with") for s in steps), "a_count_by_count_row": any(not b["a_body_cannot_do_it"] for b in doc["the_rows"]),
-           "a_whole_pattern_as_frames": any(b["the_frames"] for b in doc["the_rows"]), "joints_measured_from_a_film": False}
+           "a_whole_pattern_as_frames": any(b["the_frames"] for b in doc["the_rows"]), "how_fast_the_music_runs": bool(doc["the_music"]),
+           "which_music_to_play_and_slow": False, "the_hands_the_face_and_the_eyes_count_by_count": False, "joints_measured_from_a_film": False}
     doc["an_agent_can_say"] = can
     missing = doc["not_known_yet"]
     if not doc["the_count"]:
@@ -175,7 +188,13 @@ def film_of(slug, name, counted, lessons, windows, day):
                                % (b["lesson"], b["a_body_cannot_do_it"]))
         if not can["a_whole_pattern_as_frames"]:
             missing.append("a whole pattern from its first count to its last that a body can do")
-    missing.append("how fast the music is: not joined to this file yet")
+    if not doc["the_music"]:
+        missing.append("how fast the music is")
+    elif not doc["the_music"]["held"]:
+        missing.append("whether a second witness gives the same speed of the music: " + ("a measure says otherwise" if doc["the_music"]["a_measure_says_otherwise"] else "one witness is all there is"))
+    missing.append("how a count of the dance sits on the beats of its music: which beat is the one")
+    missing.append("music that may be played and slowed in a lesson of this dance: none is joined to this file")
+    missing.append("what the hands, the head, the face and the eyes do count by count")
     missing.append("the joints of the body as numbers: none measured that two readers agree on")
     return doc
 
@@ -203,7 +222,8 @@ def run(root="."):
     os.makedirs(P(FOLDER), exist_ok=True)
     index, made = {}, set()
     for slug in sorted(taught):
-        doc = film_of(slug, taught[slug].get("name") or slug, (counted.get(slug) or {}).get("counted"), lessons.get(slug) or [], windows.get(slug) or [], day)
+        doc = film_of(slug, taught[slug].get("name") or slug, (counted.get(slug) or {}).get("counted"), lessons.get(slug) or [], windows.get(slug) or [], day,
+                      tempo=(counted.get(slug) or {}).get("tempo"))
         if not doc:
             continue
         before = jload(P(FOLDER, slug + ".json"), None)
@@ -215,7 +235,8 @@ def run(root="."):
         index[slug] = {"name": doc["name"], "count_held_by_two_teachers": bool(doc["the_count"] and doc["the_count"]["held"]), "steps": len(steps),
                        "steps_with_the_first_foot": sum(1 for s in steps if s.get("begins_with")), "rows": sum(len(b["rows"]) for b in doc["the_rows"]),
                        "whole_patterns_as_frames": sum(1 for b in doc["the_rows"] if b["the_frames"]),
-                       "patterns_a_body_cannot_do": sum(1 for b in doc["the_rows"] if b["a_body_cannot_do_it"]), "not_known_yet": len(doc["not_known_yet"])}
+                       "patterns_a_body_cannot_do": sum(1 for b in doc["the_rows"] if b["a_body_cannot_do_it"]),
+                       "speed_of_the_music": bool(doc["the_music"]), "not_known_yet": len(doc["not_known_yet"])}
         rep.inc("dances_with_an_inner_film")
         rep.inc("with_a_count", 1 if doc["the_count"] else 0)
         rep.inc("with_a_count_two_teachers_hold", 1 if index[slug]["count_held_by_two_teachers"] else 0)
@@ -227,6 +248,10 @@ def run(root="."):
         rep.inc("rows", index[slug]["rows"])
         rep.inc("with_a_whole_pattern_drawn_as_frames", 1 if index[slug]["whole_patterns_as_frames"] else 0)
         rep.inc("patterns_two_readers_wrote_the_same_that_a_body_cannot_do", index[slug]["patterns_a_body_cannot_do"])
+        rep.inc("with_the_speed_of_the_music", 1 if doc["the_music"] else 0)
+        rep.inc("with_a_speed_of_the_music_two_witnesses_hold", 1 if doc["the_music"] and doc["the_music"]["held"] else 0)
+        rep.inc("with_music_that_may_be_played_and_slowed", 0)
+        rep.inc("with_a_count_tied_to_a_beat_of_the_music", 0)
     for path in glob.glob(P(FOLDER, "*.json")):         # a dance that left the list, or whose teaching is now withheld, keeps no file
         if os.path.basename(path)[:-5] not in made:
             os.remove(path)

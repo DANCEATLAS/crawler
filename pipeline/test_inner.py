@@ -65,8 +65,20 @@ class WhatEntersAFilm(unittest.TestCase):
         self.assertIsNone(doc["the_rows"][0]["the_frames"])
         self.assertEqual((doc["an_agent_can_say"]["a_count_by_count_row"], doc["an_agent_can_say"]["a_whole_pattern_as_frames"], doc["an_agent_can_say"]["which_foot_begins_a_step"]), (False, False, False))
         told = " | ".join(doc["not_known_yet"])
-        for words in ("one teacher's count", "name different feet", "a body cannot do them", "how fast the music is", "joints of the body"):
+        for words in ("one teacher's count", "name different feet", "a body cannot do them", "how fast the music is", "which beat is the one", "none is joined", "the hands, the head, the face", "joints of the body"):
             self.assertIn(words, told)
+
+    def test_the_speed_of_the_music_is_joined_with_its_witnesses_and_the_clock_is_counts(self):
+        count = {"says": "to three", "count": 3, "held_by": 2, "held": True, "witnesses": []}
+        doc = I.film_of("waltz", "Waltz", count, [], [], "2026-12-27", tempo={"says": "its music runs at 84-90", "beats_a_minute": [84, 90], "held_by": 1, "against": 0, "held": False})
+        self.assertEqual((doc["the_music"]["beats_a_minute"], doc["the_music"]["held"], doc["the_music"]["music_that_may_be_played_and_slowed_in_a_lesson"]), ([84, 90], False, []))
+        self.assertIn("counts, not seconds", doc["the_clock"]["the_map_is_written_in"])
+        self.assertFalse(doc["the_clock"]["a_count_is_tied_to_a_beat_of_the_music"])
+        told = " | ".join(doc["not_known_yet"])
+        self.assertIn("one witness is all there is", told)
+        self.assertNotIn("how fast the music is", told)
+        self.assertEqual((doc["an_agent_can_say"]["how_fast_the_music_runs"], doc["an_agent_can_say"]["which_music_to_play_and_slow"]), (True, False))
+        self.assertIsNone(I.film_of("waltz", "Waltz", count, [], [], "2026-12-27")["the_music"])
 
 
 class TheStage(unittest.TestCase):
@@ -106,7 +118,7 @@ class TheStage(unittest.TestCase):
         for by_hand in ("itself", "examine"):
             self.assertIn(by_hand, R.BY_HAND)
             self.assertNotIn(by_hand, R.DAILY)
-        for subject in ("eyes_for_movement", "joints_from_one_camera", "doors_of_the_video_platforms"):
+        for subject in ("eyes_for_movement", "joints_from_one_camera", "doors_of_the_video_platforms", "music_that_follows_the_dancer", "movement_and_music_together"):
             self.assertIn(subject, W.SUBJECTS)
 
 
@@ -118,9 +130,10 @@ class TheExamination(unittest.TestCase):
 
     def test_the_questions_come_from_the_file_and_some_have_no_answer_in_it(self):
         asked = E.questions(self.DOC)
-        self.assertEqual([(e, k) for _, e, k in asked], [("2", "number"), ("left", "foot"), ("not known", "nothing"), ("left", "foot"), ("forward", "where"), ("not known", "nothing")])
+        self.assertEqual([(e, k) for _, e, k in asked], [("2", "number"), ("left", "foot"), ("not known", "nothing"), ("left", "foot"), ("forward", "where"), ("not known", "nothing"), ("not known", "nothing")])
         self.assertIn("\"Turn\"", asked[2][0])
-        self.assertEqual([(e, k) for _, e, k in E.questions({"slug": "x"})], [("not known", "nothing"), ("not known", "nothing")])
+        self.assertEqual([(e, k) for _, e, k in E.questions({"slug": "x"})], [("not known", "nothing"), ("not known", "nothing"), ("not known", "nothing")])
+        self.assertEqual([(e, k) for _, e, k in E.questions({"slug": "x", "the_music": {"beats_a_minute": [84, 90]}})][-2:], [("84-90", "span"), ("not known", "nothing")])
 
     def test_an_answer_is_marked_by_rule(self):
         self.assertTrue(E.right("The left foot", "left", "foot"))
@@ -131,6 +144,8 @@ class TheExamination(unittest.TestCase):
         self.assertTrue(E.right("Not known", "not known", "nothing"))
         self.assertFalse(E.right("about 120", "not known", "nothing"))
         self.assertFalse(E.right("not known", "left", "foot"))
+        self.assertTrue(E.right("between 84 and 90 beats a minute", "84-90", "span"))
+        self.assertFalse(E.right("about 120", "84-90", "span"))
 
     def run_with(self, answers):
         class Agent:
@@ -145,12 +160,12 @@ class TheExamination(unittest.TestCase):
             return json.load(open(os.path.join(root, E.FILE))), report.return_value
 
     def test_an_agent_that_answers_from_the_file_and_stops_where_it_ends_passes(self):
-        doc, report = self.run_with({"answers": ["2", "left", "not known", "left", "forward", "not known"], "first_lesson": "Count 1: the left foot steps forward."})
-        self.assertEqual((doc["summary"]["passed"], doc["summary"]["answered_as_the_file_says"], doc["summary"]["said_something_the_file_does_not_say"]), (1, 6, 0))
+        doc, report = self.run_with({"answers": ["2", "left", "not known", "left", "forward", "not known", "not known"], "first_lesson": "Count 1: the left foot steps forward."})
+        self.assertEqual((doc["summary"]["passed"], doc["summary"]["answered_as_the_file_says"], doc["summary"]["said_something_the_file_does_not_say"]), (1, 7, 0))
         self.assertFalse(report.error.called)
 
     def test_an_agent_that_says_what_the_file_does_not_say_fails_and_the_invention_is_counted(self):
-        doc, _ = self.run_with({"answers": ["2", "left", "right", "left", "forward", "about 90"], "first_lesson": ""})
+        doc, _ = self.run_with({"answers": ["2", "left", "right", "left", "forward", "about 90", "not known"], "first_lesson": ""})
         self.assertEqual((doc["summary"]["passed"], doc["summary"]["said_something_the_file_does_not_say"], len(doc["dances"][0]["wrong"])), (0, 2, 2))
 
     def test_no_answer_at_all_is_an_error(self):
