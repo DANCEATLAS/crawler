@@ -37,7 +37,6 @@
   "wikipedia_url": "https://en.wikipedia.org/wiki/Cari%C3%B1osa",
   "wikidata_qid": "Q5039735",
   "unesco": false,
-  "hero_video_youtube_id": "AoizcZ2Sqh4",
   "tier": "content_ready",
   "publish_gate": "publish",
   "_is_sacred": false,
@@ -64,13 +63,10 @@
   ],
   "movie_ready": false,
   "tradition_status": "living",
-  "hero_source": "crawler:qc_replaced",
   "hero_qc": {
-   "verdict": "pass",
-   "checked_at": "2026-11-07T17:37:44Z",
-   "soft_fail": [
-    "named"
-   ]
+   "verdict": "fail",
+   "checked_at": "2026-12-26T17:12:26Z",
+   "soft_fail": []
   },
   "tutorials": [
    {
@@ -235,7 +231,7 @@
  },
  "readiness": {
   "standard": "AR-2",
-  "have": 10,
+  "have": 9,
   "of": 15,
   "missing": [
    {
@@ -255,6 +251,10 @@
     "label": "what to avoid: common mistakes or safety"
    },
    {
+    "key": "hero_video",
+    "label": "a hero video that passed the vision check"
+   },
+   {
     "key": "study_video",
     "label": "a lesson the machine studied, with timestamps"
    }
@@ -264,11 +264,11 @@
   "status": "draft",
   "chapters": 3,
   "scenes": 37,
-  "gaps": 7,
+  "gaps": 8,
   "runtime_min": 50,
   "polished": false,
   "file": "episodes/carinosa-philippines.json"
  },
- "fingerprint": "c93449a571ab966b",
- "updated": "2026-12-26"
+ "fingerprint": "61a9d5a859f93a52",
+ "updated": "2026-12-27"
 }

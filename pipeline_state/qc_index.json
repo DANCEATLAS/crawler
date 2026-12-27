@@ -4189,7 +4189,9 @@
   "reasons": [
    "judge_score=8.8",
    "not_a_dance"
-  ]
+  ],
+  "gate_before": "reject",
+  "held_for": "written from a page about something else"
  },
  "ngajat": {
   "qc_at": "2026-12-02T08:12:19Z",
@@ -4269,7 +4271,9 @@
    "judge_score=7.95",
    "doubts=2",
    "not_a_dance"
-  ]
+  ],
+  "gate_before": "reject",
+  "held_for": "written from a page about something else"
  },
  "nago": {
   "qc_at": "2026-12-12T03:31:07Z",
@@ -10136,13 +10140,15 @@
  },
  "pony": {
   "qc_at": "2026-11-20T19:47:49Z",
-  "publish_gate": "publish",
+  "publish_gate": "reject",
   "qc_score": 10.0,
   "researched_at": "2026-11-20T18:42:09Z",
   "version": "v3.3",
   "reasons": [
    "judge_score=10.0"
-  ]
+  ],
+  "gate_before": "publish",
+  "held_for": "written from a page about something else"
  },
  "ntames": {
   "qc_at": "2026-11-20T19:47:53Z",
@@ -12241,7 +12247,9 @@
    "judge_score=8.65",
    "not_a_dance",
    "sacred"
-  ]
+  ],
+  "gate_before": "reject",
+  "held_for": "written from a page about something else"
  },
  "maltese-folk-dance": {
   "qc_at": "2026-11-24T01:44:49Z",
@@ -12560,7 +12568,9 @@
    "judge_score=8.4",
    "not_a_dance",
    "sacred"
-  ]
+  ],
+  "gate_before": "reject",
+  "held_for": "written from a page about something else"
  },
  "international-folk-dance": {
   "qc_at": "2026-11-24T22:09:51Z",
@@ -13397,7 +13407,9 @@
   "reasons": [
    "judge_score=8.7",
    "not_a_dance"
-  ]
+  ],
+  "gate_before": "reject",
+  "held_for": "written from a page about something else"
  },
  "stanky-legg": {
   "qc_at": "2026-11-25T20:52:41Z",
@@ -17191,7 +17203,9 @@
    "not_duplicate",
    "judge_score=9.4",
    "not_a_dance"
-  ]
+  ],
+  "gate_before": "reject",
+  "held_for": "written from a page about something else"
  },
  "club-wild": {
   "qc_at": "2026-12-02T08:15:43Z",
@@ -18853,7 +18867,7 @@
  },
  "american-rhythm": {
   "qc_at": "2026-12-04T19:33:33Z",
-  "publish_gate": "review",
+  "publish_gate": "reject",
   "qc_score": 5.95,
   "researched_at": "2026-12-04T18:56:22Z",
   "version": "v3.3",
@@ -18862,7 +18876,9 @@
    "doubts=2"
   ],
   "restriction": "open",
-  "restriction_read": "2026-12-04T19:28:37Z"
+  "restriction_read": "2026-12-04T19:28:37Z",
+  "gate_before": "review",
+  "held_for": "written from a page about something else"
  },
  "dab": {
   "qc_at": "2026-12-04T19:33:34Z",
@@ -20530,7 +20546,9 @@
   "reasons": [
    "judge_score=8.95",
    "not_a_dance"
-  ]
+  ],
+  "gate_before": "reject",
+  "held_for": "written from a page about something else"
  },
  "galicia-spain": {
   "qc_at": "2026-12-08T00:29:57Z",
@@ -22032,14 +22050,16 @@
  },
  "pony-dance": {
   "qc_at": "2026-12-10T01:18:27Z",
-  "publish_gate": "review",
+  "publish_gate": "reject",
   "qc_score": 10.0,
   "researched_at": "2026-12-10T00:55:03Z",
   "version": "v3.3",
   "reasons": [
    "not_duplicate",
    "judge_score=10.0"
-  ]
+  ],
+  "gate_before": "review",
+  "held_for": "written from a page about something else"
  },
  "pop-lock-and-drop-it": {
   "qc_at": "2026-12-10T01:18:32Z",
@@ -27916,15 +27936,13 @@
  },
  "hutsulka": {
   "qc_at": "2026-12-19T16:58:08Z",
-  "publish_gate": "reject",
+  "publish_gate": "publish",
   "qc_score": 10.0,
   "researched_at": "2026-12-19T15:18:16Z",
   "version": "v3.3",
   "reasons": [
    "judge_score=10.0"
-  ],
-  "gate_before": "publish",
-  "held_for": "written from a page about something else"
+  ]
  },
  "xaxado": {
   "qc_at": "2026-12-19T16:58:12Z",

@@ -1,6 +1,6 @@
 # Horon — episode pack
 
-*Status: draft · built 2026-12-26 · judge 9.85 · 9/9 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-27 · judge 9.85 · 9/9 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed images (3 needed); the how-it-is-danced section; notable figures; teaching steps written out
 

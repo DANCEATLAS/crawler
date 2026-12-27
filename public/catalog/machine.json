@@ -1,14 +1,14 @@
 {
  "contract": "da_machine_v1",
- "generated_at": "2026-12-26T17:38:20Z",
+ "generated_at": "2026-12-27T03:48:53Z",
  "last_night": {
   "date": "2026-12-26",
   "started": "2026-12-26T15:45:01Z",
-  "finished": "2026-12-26T17:38:17Z",
-  "minutes": 113,
-  "questions": 349,
-  "unanswered": 5,
-  "stages": 20,
+  "finished": "2026-12-26T17:57:24Z",
+  "minutes": 132,
+  "questions": 472,
+  "unanswered": 9,
+  "stages": 44,
   "errors": [],
   "trouble": [
    "crawl: tut stop: five searches in a row broke or gave nothing; the rest wait for tomorrow",
@@ -18,17 +18,12 @@
    "for_whom: model trouble: waited_seconds 189, overloaded 3, model_gone 1",
    "pedagogy: model trouble: waited_seconds 166, overloaded 15, timeout_or_network 4, model_gone 1",
    "pictures: model trouble: overloaded 1",
-   "translate: model trouble: overloaded 1"
+   "translate: model trouble: overloaded 1",
+   "witness: model trouble: waited_seconds 90, timeout_or_network 3, overloaded 2, unusable_answer 1, model_gone 1",
+   "pairs: model trouble: waited_seconds 43, overloaded 2, model_gone 1"
   ]
  },
  "nights": [
-  {
-   "date": "2026-12-20",
-   "minutes": 159,
-   "questions": 531,
-   "unanswered": 4,
-   "errors": 0
-  },
   {
    "date": "2026-12-21",
    "minutes": 217,
@@ -66,20 +61,20 @@
   },
   {
    "date": "2026-12-26",
-   "minutes": 113,
-   "questions": 349,
-   "unanswered": 5,
+   "minutes": 132,
+   "questions": 472,
+   "unanswered": 9,
    "errors": 0
   }
  ],
  "counts": {
-  "listed": 1889,
-  "researched": 1816,
+  "listed": 1888,
+  "researched": 1815,
   "published": 1604,
   "active_ready": 252,
   "one_short": 205,
   "two_short": 177,
-  "three_to_five_short": 389,
+  "three_to_five_short": 388,
   "story_ready_teaching_withheld": 259,
   "lessons_studied": 1131,
   "performances_observed": 1133
@@ -426,26 +421,35 @@
    "active_ready": 252,
    "lessons_studied": 1131,
    "performances_observed": 1133
+  },
+  {
+   "date": "2026-12-27",
+   "listed": 1888,
+   "researched": 1815,
+   "published": 1604,
+   "active_ready": 252,
+   "lessons_studied": 1131,
+   "performances_observed": 1133
   }
  ],
  "pace": {
   "days": 14,
   "per_night": {
-   "listed": 20.1,
-   "published": 37.4,
-   "active_ready": 6.4
+   "listed": 19.8,
+   "published": 35.8,
+   "active_ready": 5.9
   }
  },
  "blockers": [
   {
    "key": "footwork_counts",
    "label": "the steps with their counts",
-   "profiles": 694
+   "profiles": 695
   },
   {
    "key": "study_video",
    "label": "a lesson the machine studied, with timestamps",
-   "profiles": 593
+   "profiles": 594
   },
   {
    "key": "mistakes",
@@ -455,22 +459,22 @@
   {
    "key": "lesson_plan",
    "label": "ordered basic steps or a lesson ladder",
-   "profiles": 319
+   "profiles": 320
   },
   {
    "key": "picture",
    "label": "a licensed picture or licensed footage",
-   "profiles": 291
+   "profiles": 290
   },
   {
    "key": "hero_video",
    "label": "a hero video that passed the vision check",
-   "profiles": 225
+   "profiles": 226
   },
   {
    "key": "signature_moves",
    "label": "two or more signature moves",
-   "profiles": 155
+   "profiles": 154
   },
   {
    "key": "posture",

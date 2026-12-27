@@ -1,6 +1,6 @@
 # Active-ready — the starting line
 
-_Measured 2026-12-26 by `pipeline/readiness.py` (standard AR-2); no model calls. The goal: many thousands._
+_Measured 2026-12-27 by `pipeline/readiness.py` (standard AR-2); no model calls. The goal: many thousands._
 
 ## 252 profiles are active-ready
 
@@ -12,31 +12,31 @@ Since 30 November 2026 a studied video is read against what the dance is (`pipel
 
 | Step | Profiles |
 |---|---:|
-| In the atlas | 1,889 |
-| Researched from sources (in the atlas) | 1,816 |
+| In the atlas | 1,888 |
+| Researched from sources (in the atlas) | 1,815 |
 | Published (passed every gate) | 1,604 |
 | **Active-ready** | **252** |
 | One item short | 205 |
 | Two items short | 177 |
-| Three to five short | 389 |
+| Three to five short | 388 |
 | Story-ready, teaching withheld (sacred or restricted) | 259 |
 
 Video studied so far: 1,131 lessons, 1,133 performances.
 
-Pace over the last two weeks: +44 active-ready a week.
-Pace over the last two weeks: +262 published a week.
+Pace over the last two weeks: +41 active-ready a week.
+Pace over the last two weeks: +250 published a week.
 
 ## What holds profiles back most
 
 | Missing item | Profiles |
 |---|---:|
-| the steps with their counts | 694 |
-| a lesson the machine studied, with timestamps | 593 |
+| the steps with their counts | 695 |
+| a lesson the machine studied, with timestamps | 594 |
 | what to avoid: common mistakes or safety | 389 |
-| ordered basic steps or a lesson ladder | 319 |
-| a licensed picture or licensed footage | 291 |
-| a hero video that passed the vision check | 225 |
-| two or more signature moves | 155 |
+| ordered basic steps or a lesson ladder | 320 |
+| a licensed picture or licensed footage | 290 |
+| a hero video that passed the vision check | 226 |
+| two or more signature moves | 154 |
 | posture | 110 |
 | origins, meaning and occasions, dress and setting — written from sources | 105 |
 | arms and hands | 104 |

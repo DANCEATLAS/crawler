@@ -1,6 +1,6 @@
 # Jonkonnu — episode pack
 
-*Status: draft · built 2026-12-26 · judge 8.95 · 8/8 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-27 · judge 8.95 · 8/8 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; the how-it-is-danced section; two or more connections; teaching steps written out; what to avoid / common mistakes
 

@@ -1,6 +1,6 @@
 # Acharuli — episode pack
 
-*Status: draft · built 2026-12-26 · judge 9.55 · 7/7 claims verified · narration polished by the model and verified*
+*Status: draft · built 2026-12-27 · judge 9.55 · 7/7 claims verified · narration polished by the model and verified*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed reference footage; posture, arms and hands; the how-it-is-danced section; signature moves; the music & instruments section; teaching steps written out
 
@@ -11,7 +11,7 @@
 ## Episode 1 · Meet Acharuli · 9 min
 
 ### 1. Cold open (35 s) · `hook`
-NARRATION: Flirtation in Red: The Joy of Adjara.
+NARRATION: Flirtation in Red: The Joy of Adjara
 NARRATION: This is Acharuli. Traditional to present.
 ON SCREEN: Hero video, first 10 seconds (HZzTBjOqWlA)
 ON SCREEN: Title card: Acharuli · Georgia · Traditional to present
@@ -19,14 +19,14 @@ MUSIC: theme (30 s)
 
 ### 2. Where and when (70 s) · `where`
 NARRATION: Acharuli originates from the Adjara region in southwestern Georgia.
-NARRATION: Georgian folk dance has roots reaching back into pre-Christian rituals and ancient regional identities. Regional dances take their names from their home territories, including Adjaruli from Adjara.
+NARRATION: While Georgian folk dance has roots reaching back into pre-Christian rituals and ancient regional identities, regional dances take their names from their home territories, including Adjaruli from Adjara.
 ON SCREEN: Map: Georgia · Europe
 ON SCREEN: Image 1 with attribution
 MUSIC: underscore
 
 ### 3. When it is danced (60 s) · `occasion`
 NARRATION: Acharuli portrays lighthearted flirtation and romantic banter between young men and women.
-NARRATION: Its core meaning lies in conveying joy, informal courtship, and warmth. It serves as a bright communal contrast to solemn war dances or aristocratic rituals.
+NARRATION: Its core meaning lies in conveying joy, informal courtship, and warmth, serving as a bright communal contrast to solemn war dances or aristocratic rituals.
 NARRATION: Today it is a living tradition.
 ON SCREEN: Footage — MISSING (use images)
 MUSIC: underscore
@@ -47,14 +47,14 @@ NEEDS: music_and_instruments, tempo, meter
 
 ### 6. The costume and the setting (60 s) · `costume`
 NARRATION: Dancers wear colorful regional costumes with red being the predominant color.
-NARRATION: Women wear long dresses accentuating the waist and headwear that frames their movement. Male regional attire adapts the Caucasian chokha, trousers, and boots suited for dynamic movement.
+NARRATION: Women traditionally wear long dresses accentuating the waist and headwear that frames their movement, while male regional attire adapts the Caucasian chokha, trousers, and boots suited for dynamic movement.
 NARRATION: Acharuli is performed both in regional folk settings and on theatrical concert stages worldwide.
 ON SCREEN: Image gallery: 8 licensed images with attribution
 ON SCREEN: Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'
 MUSIC: underscore
 
 ### 7. The people (60 s) · `people`
-NARRATION: The wider preservation and worldwide presentation of Georgian folk dances, including the Adjaran repertoire, is established by choreographers Iliko Sukhishvili and Nino Ramishvili through the Sukhishvili Georgian National Ballet founded in 1945.
+NARRATION: The wider preservation and worldwide presentation of Georgian folk dances, including the Adjaran repertoire, was established by choreographers Iliko Sukhishvili and Nino Ramishvili through the Sukhishvili Georgian National Ballet founded in 1945.
 NARRATION: Acharuli represents the specific regional dance tradition of Adjara.
 NARRATION: Acharuli descends from the traditional folk dances of Adjara in southwest Georgia, transmitted through community festivals and subsequently codified for stage by national folk ensembles during the 20th century.
 ON SCREEN: Names on screen as they are spoken
@@ -62,8 +62,8 @@ ON SCREEN: Variant names as a small list
 MUSIC: underscore
 
 ### 8. Family tree (40 s) · `family`
-NARRATION: Acharuli is a variant of Kartuli. It contrasts with Kartuli's strict distance and upper-body immobility by featuring relaxed, informal flirtation.
-NARRATION: Acharuli shares the same region as Khorumi. It shares roots in the Adjara and southwestern Georgian region, though Khorumi is a martial war dance.
+NARRATION: Acharuli is a variant of Kartuli: contrasts with Kartuli's strict distance and upper-body immobility by featuring relaxed, informal flirtation.
+NARRATION: Acharuli shares the same region as Khorumi: shares roots in the Adjara and southwestern Georgian region, though Khorumi is a martial war dance.
 ON SCREEN: Graph: the connections with their relation labels
 MUSIC: underscore
 
@@ -198,8 +198,8 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: build the dance of Acharuli.
-NARRATION: The wider preservation and worldwide presentation of Georgian folk dances, including the Adjaran repertoire, is established by choreographers Iliko Sukhishvili and Nino Ramishvili through the Sukhishvili Georgian National Ballet founded in 1945.
+NARRATION: You can now: the building the dance of Acharuli.
+NARRATION: The wider preservation and worldwide presentation of Georgian folk dances, including the Adjaran repertoire, was established by choreographers Iliko Sukhishvili and Nino Ramishvili through the Sukhishvili Georgian National Ballet founded in 1945.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
@@ -208,7 +208,7 @@ MUSIC: theme (10 s)
 ## Chapter 3 · Dancing it fully — the dancing it fully of Acharuli · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: dancing Acharuli fully.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Acharuli.
 NARRATION: Level: advanced. Difficulty of the dance overall: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
@@ -261,7 +261,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: dance Acharuli fully.
+NARRATION: You can now: the dancing it fully of Acharuli.
 NARRATION: Acharuli descends from the traditional folk dances of Adjara in southwest Georgia, transmitted through community festivals and subsequently codified for stage by national folk ensembles during the 20th century.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts
