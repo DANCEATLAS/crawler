@@ -1,4 +1,4 @@
-# Next work — 2026-12-21
+# Next work — 2026-12-28
 
 Read LEDGER.md first: it is short and current. Open the long documents only for the section a task needs. Continue independently within existing limits.
 
@@ -10,11 +10,11 @@ Read LEDGER.md first: it is short and current. Open the long documents only for 
 
 ## Specific research gaps
 
-- a verified recording to listen to: 1221 pages — a recording title the composer can verify in MusicBrainz (an album or single named in a source).
-- tempo (bpm): 1147 pages — a source that states the tempo — a teacher's page or a music reference, added via pipeline_state/sources_extra.json.
-- licensed reference footage: 940 pages — a Commons video or an Internet Archive film naming the dance in its title.
-- licensed images (3 needed): 924 pages — a Wikimedia Commons category or file link in an editor note.
-- meter: 811 pages — a source that states the time signature.
+- tempo (bpm): 1520 pages — a source that states the tempo — a teacher's page or a music reference, added via pipeline_state/sources_extra.json.
+- a verified recording to listen to: 1411 pages — a recording title the composer can verify in MusicBrainz (an album or single named in a source).
+- licensed images (3 needed): 1067 pages — a Wikimedia Commons category or file link in an editor note.
+- licensed reference footage: 1062 pages — a Commons video or an Internet Archive film naming the dance in its title.
+- meter: 905 pages — a source that states the time signature.
 
 ## Owner-only action
 

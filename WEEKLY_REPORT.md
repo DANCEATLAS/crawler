@@ -1,20 +1,20 @@
-# Dance Atlas — weekly report · Mon 21 Dec 2026
+# Dance Atlas — weekly report · Mon 28 Dec 2026
 
 **השבוע בקצרה**
 
-- 221 ריקודים מוכנים להפעלה (+51 השבוע)
-- 1,434 פרופילים מלאים פורסמו (+331 השבוע)
-- 1,841 ריקודים באטלס (+230 השבוע)
+- 254 ריקודים מוכנים להפעלה (+33 השבוע)
+- 1,605 פרופילים מלאים פורסמו (+171 השבוע)
+- 1,888 ריקודים באטלס (+47 השבוע)
 - ממך: לא צריך כלום השבוע.
 - הפירוט המלא, באנגלית, ממשיך למטה.
 
 ## Your week at a glance
 
-- Active-ready profiles (the starting line): 221 — 51 more this week.
-- Published deep profiles: 1,434 — 331 more this week.
-- Dances with tutorial references: 599 — 150 more this week.
-- Draft script packs: 1,434 — 331 more this week.
-- Teaching research for the Best Dance Friend: 409 lessons of 378 teachers studied for method — 119 more this week; 124 research topics and 75 papers read; 39 teaching practices backed by two or more kinds of evidence (BDF_TEACHING_SYSTEM.md).
+- Active-ready profiles (the starting line): 254 — 33 more this week.
+- Published deep profiles: 1,605 — 171 more this week.
+- Dances with tutorial references: 680 — 81 more this week.
+- Draft script packs: 1,605 — 171 more this week.
+- Teaching research for the Best Dance Friend: 488 lessons of 439 teachers studied for method — 79 more this week; 142 research topics and 94 papers read; 39 teaching practices backed by two or more kinds of evidence (BDF_TEACHING_SYSTEM.md).
 
 **Active-ready means the machine has gathered and source-checked what a teaching service needs. Draft scripts and automated checks are preparation, not validated classes.**
 
@@ -42,7 +42,7 @@ BDF will be an agent that holds a full conversation with a person in virtual rea
 
 **Every language · Searching in every language runs; speaking does not exist**
 
-13 current translation drafts; 0 complete, native-reviewed translations recorded. Lessons are looked for in the languages of a dance's own country, and its name is kept in other languages. No native speaker has reviewed a translation. The dance's own words with how they are said, and a BDF that speaks the learner's language, are on paper.
+12 current translation drafts; 0 complete, native-reviewed translations recorded. Lessons are looked for in the languages of a dance's own country, and its name is kept in other languages. No native speaker has reviewed a translation. The dance's own words with how they are said, and a BDF that speaks the learner's language, are on paper.
 
 **Every age & ability · Adaptations every night; nothing validated for an age group**
 
@@ -50,11 +50,11 @@ Adaptations for children and for older people are written with every profile. Ca
 
 **The Atlas: every living dance · Grows every night**
 
-1,841 entries; 1,434 published deep profiles. Every claim carries a quotation checked against its source. The best-known dances that were never researched are taken first since 30 November.
+1,888 entries; 1,605 published deep profiles. Every claim carries a quotation checked against its source. The best-known dances that were never researched are taken first since 30 November.
 
 **Active profiles: the starting line · Counted every night; no person has reviewed one**
 
-221 active-ready profiles (machine-complete and source-checked; 443 more within two items). 2,024 Active Profile dossiers; 0 ready for activation (audit 2026-12-20). 1,434 supporting script packs; 11 without recorded content gaps. Readiness is dated; no interactive runtime is deployed. Active-ready is the starting line: the machine has gathered and checked what a teaching service needs. Lessons and performances are studied daily to get there. Human review, music and the experience itself come after it.
+254 active-ready profiles (machine-complete and source-checked; 385 more within two items). 2,071 Active Profile dossiers; 0 ready for activation (audit 2026-12-27). 1,605 supporting script packs; 3 without recorded content gaps. Readiness is dated; no interactive runtime is deployed. Active-ready is the starting line: the machine has gathered and checked what a teaching service needs. Lessons and performances are studied daily to get there. Human review, music and the experience itself come after it.
 
 **The package & the proof · Three of five built by hand; the first two statements are cross-referenced by rule**
 
@@ -112,10 +112,10 @@ Capability review: 2026-12-13. Counts are measured from saved project files, not
 
 ## Cost & reliability
 
-- Content growth: 7 daily reports recorded this week. 67 AI requests remained unanswered. 1 other errors need checking. Some requests also needed retries or an alternative model; details are linked below.
-- Budget: The writing engine runs on Google's free tier only (no billing is attached to that key, so it cannot charge). Paid model use is off. It wrote or deepened 483 profiles this week. Actual spending and remaining balance are not measured by this report.
-- Platform support: the Atlas and database counts differ (checked 2026-12-20). Check which records still need syncing; the Atlas uses its own catalogue.
-- Platform check (2026-11-21): Database: 38 MB of the free 500 since the change log was cleaned on 21 November. The library itself is 79 MB of files in GitHub. Payment, trials and sign-in are being removed from the website on the owner's order.
+- Content growth: 7 daily reports recorded this week. 68 AI requests remained unanswered. Some requests also needed retries or an alternative model; details are linked below.
+- Budget: The writing engine runs on Google's free tier only (no billing is attached to that key, so it cannot charge). Paid model use is off. It wrote or deepened 243 profiles this week. Actual spending and remaining balance are not measured by this report.
+- Platform support: the Atlas and database counts differ (checked 2026-12-27). Check which records still need syncing; the Atlas uses its own catalogue.
+- Platform check (2026-11-21): Database: 38 MB of the free 500 since the change log was cleaned on 21 November. The library itself is 79 MB of files in GitHub. Payment, trials and sign-in are being removed from the website on the owner's order. Needs recheck.
 
 ## Next work
 
