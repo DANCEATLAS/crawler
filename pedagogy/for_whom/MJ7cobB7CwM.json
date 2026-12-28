@@ -37,6 +37,27 @@
    "end": 1255,
    "status": "no reader",
    "on": "2026-12-27"
+  },
+  {
+   "start": 600,
+   "end": 1255,
+   "status": "read",
+   "without_the_learner_named": 0,
+   "reader": "gemini-3.5-flash-lite",
+   "proposed": 1,
+   "outside_the_stretch": 0,
+   "limits": "This stretch does not show pauses for resting or drinking water outside of brief spoken prompts.",
+   "made_for": "terceira idade",
+   "checker": "gemini-3.1-flash-lite",
+   "controls": [
+    "said to anyone",
+    "invented",
+    "said elsewhere"
+   ],
+   "not_said": 0,
+   "said_otherwise": 0,
+   "said_to_anyone": 0,
+   "on": "2026-12-28"
   }
  ],
  "moves": [
@@ -61,12 +82,23 @@
    "reader": "gemini-3.5-flash-lite",
    "checker": "gemini-3.1-flash-lite",
    "stretch": 0
+  },
+  {
+   "t": "12:45",
+   "who": "",
+   "kind": "because_of_who",
+   "says": "The teacher tells the learners they can stop squatting if their legs cannot take it.",
+   "cue": "quando as minhas pernas não puderem aguentar",
+   "case": "These learners have legs that might not endure deep squats.",
+   "reader": "gemini-3.5-flash-lite",
+   "checker": "gemini-3.1-flash-lite",
+   "stretch": 600
   }
  ],
  "tries": {
   "600": 0
  },
- "read_to": 600,
+ "read_to": 1255,
  "speakers": [],
  "people_of_the_craft": [],
  "made_for": "terceira idade e iniciantes"

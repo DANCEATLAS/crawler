@@ -1,6 +1,6 @@
 {
  "slug": "ganggangsullae",
- "qc_at": "2026-12-20T16:55:24Z",
+ "qc_at": "2026-12-28T20:19:34Z",
  "version": "v3.3",
  "judge_version": "j3",
  "publish_gate": "publish",
@@ -14,27 +14,27 @@
   {
    "gate": "tagline_len",
    "ok": true,
-   "detail": "61"
+   "detail": "68"
   },
   {
    "gate": "insight_len",
    "ok": true,
-   "detail": "164"
+   "detail": "167"
   },
   {
    "gate": "insight_concrete",
    "ok": true,
-   "detail": "In 1592, Admiral Yi Sun-sin had women circle Mount Okmae in military dress to de"
+   "detail": "Under Joseon's strict rules barring women from singing aloud or venturing out at"
   },
   {
    "gate": "profile_len",
    "ok": true,
-   "detail": "657"
+   "detail": "739"
   },
   {
    "gate": "profile_long_len",
    "ok": true,
-   "detail": "3709"
+   "detail": "3138"
   },
   {
    "gate": "sections_filled",
@@ -44,7 +44,7 @@
   {
    "gate": "citations",
    "ok": true,
-   "detail": "10/10 rate=1.0"
+   "detail": "8/8 rate=1.0"
   },
   {
    "gate": "sources",
@@ -64,7 +64,7 @@
   {
    "gate": "banned_phrasing",
    "ok": true,
-   "detail": "foundational"
+   "detail": "deeply rooted"
   },
   {
    "gate": "ai_tells",
@@ -84,7 +84,7 @@
   {
    "gate": "sacred_handled",
    "ok": true,
-   "detail": "sacred=False cues=['ritual', 'ceremon'] read=open"
+   "detail": "sacred=False cues=['ritual', 'ceremon', 'spirit'] read=open"
   }
  ],
  "judge": {
@@ -101,7 +101,7 @@
   "adaptations_safe": true,
   "overall": 10,
   "verdict": "publish",
-  "notes": "Exceptional cultural profile with fully verified evidence claims, rich pedagogical instructions, and precise historical detail."
+  "notes": "An exemplary profile. It is historically grounded, culturally sensitive, and provides clear, actionable instructions for the dance movements. The distinction between the historical context and the physical execution is well-maintained."
  },
  "judge_reused": false,
  "duplicate_of": null,
@@ -111,9 +111,9 @@
   "judge_score=10.0"
  ],
  "citation": {
-  "claims": 10,
-  "supported": 10,
+  "claims": 8,
+  "supported": 8,
   "rate": 1.0
  },
- "researched_at": "2026-12-20T15:25:32Z"
+ "researched_at": "2026-12-28T20:16:21Z"
 }

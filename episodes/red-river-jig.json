@@ -2,7 +2,7 @@
  "slug": "red-river-jig",
  "name": "Red River Jig",
  "pack_version": "e2",
- "built_at": "2026-12-27T17:35:45Z",
+ "built_at": "2026-12-28T20:54:09Z",
  "researched_at": "2026-12-20T16:46:29Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -270,7 +270,7 @@
       "Footwork from the sources: Single shuffle by the right foot, followed by one shuffle with the left; every third shuffle or tap, raise the foot backward sufficiently to miss one beat of the music"
      ],
      "on_screen": [
-      "Instructor front view, then back view (student's perspective); three repetitions",
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
       "Counts on screen"
      ],
      "music": "lesson_slow",
@@ -411,7 +411,7 @@
       "Step 2: Execute a single shuffle with the right foot"
      ],
      "on_screen": [
-      "Instructor front view, then back view (student's perspective); three repetitions",
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
       "Counts on screen"
      ],
      "music": "lesson_slow",
@@ -554,7 +554,7 @@
       "Step 2: On every third shuffle or tap, raise the foot backward sufficiently to miss one beat of the music"
      ],
      "on_screen": [
-      "Instructor front view, then back view (student's perspective); three repetitions",
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
       "Counts on screen"
      ],
      "music": "lesson_slow",
@@ -731,17 +731,22 @@
  },
  "teaching_formula": {
   "basis": "this dance",
-  "source": "1 tutorial(s) of this dance studied",
-  "videos_studied": 1,
+  "source": "2 tutorial(s) of this dance studied",
+  "videos_studied": 2,
   "counting": "1-2-3 / 1-2-3-kick",
   "counting_basis": "studied dance-specific tutorial",
   "demonstration": [
-   "views used by most teachers: front",
-   "tempo progression: slow → full"
+   "views used by most teachers: front, side",
+   "tempo progression: slow → full",
+   "repetitions per step: about 4"
   ],
   "cues": [
    "one two three",
-   "one two three kick"
+   "one two three kick",
+   "four times",
+   "hop",
+   "backstep",
+   "the stomp"
   ],
   "common_mistakes": [],
   "segment_order": [
@@ -749,6 +754,7 @@
    "context",
    "breakdown",
    "slow_practice",
+   "follow_along",
    "music_practice"
   ],
   "steps_as_taught": [
@@ -766,6 +772,26 @@
     "name": "Side-to-side step",
     "counts": "1-2-3-4",
     "description": "A step sequence moving side to side while keeping one foot in the middle."
+   },
+   {
+    "name": "Heel Toe Tap",
+    "counts": "1-2-3-4",
+    "description": "Heel toe tap four times while hopping slightly."
+   },
+   {
+    "name": "Double Step",
+    "counts": "1-2",
+    "description": "Double step execution."
+   },
+   {
+    "name": "Back Step",
+    "counts": "1-2-3",
+    "description": "Putting foot back and stomping twice."
+   },
+   {
+    "name": "The Stomp",
+    "counts": "1-2-3-4",
+    "description": "Finishing and breaking down with a stomp."
    }
   ]
  },
@@ -786,6 +812,6 @@
  "claims_verified": 7,
  "claims": 7,
  "polished": false,
- "input_fingerprint": "df0f9eff6a0c2a11eeeb1997053d8f2a0d82eb2629e2bb308e8208fb2c944479",
+ "input_fingerprint": "c4e01311e11e7c9e1e262fdd057704eb7d51bbcc3efac647d600c37b47cde4fe",
  "hero_checked": "pass"
 }

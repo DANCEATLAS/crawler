@@ -2,7 +2,7 @@
  "slug": "hasapiko",
  "name": "Hasapiko",
  "pack_version": "e2",
- "built_at": "2026-12-27T17:35:45Z",
+ "built_at": "2026-12-28T20:54:09Z",
  "researched_at": "2026-12-26T16:27:02Z",
  "qc_score": 9.7,
  "status": "draft",
@@ -256,7 +256,7 @@
      "title": "Count and rhythm",
      "duration_s": 60,
      "narration": [
-      "Count: 1-2-3. The meter is 4/4 or 2/4.",
+      "Count: 1-2-3-4-5-6-7-8-9. The meter is 4/4 or 2/4.",
       "Rhythm pattern: 8-measure phrases, occasionally 6-measure phrases.",
       "Clap it first, then step it in place."
      ],
@@ -281,7 +281,7 @@
       "Counts on screen"
      ],
      "music": "lesson_slow",
-     "counts": "1-2-3",
+     "counts": "1-2-3-4-5-6-7-8-9",
      "repetitions": 3,
      "needs": [
       "teaching steps"
@@ -296,7 +296,7 @@
       "Instructor front and back view; slow, then half tempo"
      ],
      "music": "lesson_slow",
-     "counts": "1-2-3",
+     "counts": "1-2-3-4-5-6-7-8-9",
      "repetitions": 3,
      "needs": [
       "teaching steps"
@@ -338,7 +338,7 @@
      "title": "Dance it to the music",
      "duration_s": 120,
      "narration": [
-      "Count-in: 1-2-3.",
+      "Count-in: 1-2-3-4-5-6-7-8-9.",
       "Full tempo, the whole sequence, twice."
      ],
      "on_screen": [
@@ -401,7 +401,7 @@
      "title": "Count and rhythm",
      "duration_s": 60,
      "narration": [
-      "Count: 1-2-3. The meter is 4/4 or 2/4.",
+      "Count: 1-2-3-4-5-6-7-8-9. The meter is 4/4 or 2/4.",
       "Rhythm pattern: 8-measure phrases, occasionally 6-measure phrases.",
       "Clap it first, then step it in place."
      ],
@@ -424,7 +424,7 @@
       "Counts on screen"
      ],
      "music": "lesson_slow",
-     "counts": "1-2-3",
+     "counts": "1-2-3-4-5-6-7-8-9",
      "repetitions": 3,
      "needs": [
       "teaching steps"
@@ -442,7 +442,7 @@
       "Name of the signature move on screen"
      ],
      "music": "lesson_slow",
-     "counts": "1-2-3",
+     "counts": "1-2-3-4-5-6-7-8-9",
      "repetitions": 3
     },
     {
@@ -481,7 +481,7 @@
      "title": "Dance it to the music",
      "duration_s": 120,
      "narration": [
-      "Count-in: 1-2-3.",
+      "Count-in: 1-2-3-4-5-6-7-8-9.",
       "Full tempo, the whole sequence, twice. Formation: Short line or open circle; can be performed stationary or moving along a circular path"
      ],
      "on_screen": [
@@ -544,7 +544,7 @@
      "title": "Count and rhythm",
      "duration_s": 60,
      "narration": [
-      "Count: 1-2-3. The meter is 4/4 or 2/4.",
+      "Count: 1-2-3-4-5-6-7-8-9. The meter is 4/4 or 2/4.",
       "Rhythm pattern: 8-measure phrases, occasionally 6-measure phrases.",
       "Clap it first, then step it in place."
      ],
@@ -567,7 +567,7 @@
       "Counts on screen"
      ],
      "music": "lesson_slow",
-     "counts": "1-2-3",
+     "counts": "1-2-3-4-5-6-7-8-9",
      "repetitions": 3,
      "needs": [
       "teaching steps"
@@ -585,7 +585,7 @@
       "Name of the signature move on screen"
      ],
      "music": "lesson_slow",
-     "counts": "1-2-3",
+     "counts": "1-2-3-4-5-6-7-8-9",
      "repetitions": 3
     },
     {
@@ -624,7 +624,7 @@
      "title": "Dance it to the music",
      "duration_s": 120,
      "narration": [
-      "Count-in: 1-2-3.",
+      "Count-in: 1-2-3-4-5-6-7-8-9.",
       "Full tempo, the whole sequence, twice. Formation: Short line or open circle; can be performed stationary or moving along a circular path"
      ],
      "on_screen": [
@@ -747,9 +747,9 @@
  },
  "teaching_formula": {
   "basis": "this dance",
-  "source": "2 tutorial(s) of this dance studied",
-  "videos_studied": 2,
-  "counting": "1-2-3",
+  "source": "3 tutorial(s) of this dance studied",
+  "videos_studied": 3,
+  "counting": "1-2-3-4-5-6-7-8-9",
   "counting_basis": "studied dance-specific tutorial",
   "demonstration": [
    "views used by most teachers: front, back",
@@ -759,6 +759,13 @@
   "cues": [
    "step tap kick kick back kick back together",
    "step together step together step together",
+   "step",
+   "extend",
+   "sweep",
+   "kick",
+   "rock",
+   "up",
+   "down",
    "and one two three four",
    "start from the top",
    "let's wrap it up"
@@ -772,7 +779,8 @@
    "context",
    "breakdown",
    "full_demo",
-   "recap"
+   "recap",
+   "slow_practice"
   ],
   "steps_as_taught": [
    {
@@ -784,6 +792,11 @@
     "name": "Double kick",
     "counts": "1-2",
     "description": "A forward step followed by a tap and two kicks."
+   },
+   {
+    "name": "Basic Hasapiko steps",
+    "counts": "1 to 9",
+    "description": "Progressive line dance steps starting with left foot forward, extending, sweeping, and rocking."
    },
    {
     "name": "Step forward",
@@ -827,6 +840,6 @@
  "claims_verified": 7,
  "claims": 7,
  "polished": false,
- "input_fingerprint": "a24eae8b7ef3e06db82c91200d0b6db7771b8de257c695329c0d9e813f6195ff",
+ "input_fingerprint": "0dfda74caf2d09e609edcfd1ba98dea6f42ce3ec80a7c746ecc0205ac3a6ae17",
  "hero_checked": "pass"
 }

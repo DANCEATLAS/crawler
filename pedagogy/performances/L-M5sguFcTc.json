@@ -1,10 +1,11 @@
 {
  "youtube_id": "L-M5sguFcTc",
- "slug": "kaladja",
- "dance": "Kaladja",
+ "slug": "toumblak",
+ "dance": "Toumblak",
  "kind": "performance",
- "analysed_at": "2026-11-28T19:11:43Z",
+ "analysed_at": "2026-12-28T20:42:18Z",
  "url": "https://www.youtube.com/watch?v=L-M5sguFcTc",
+ "identity_card": false,
  "observation_window": {
   "start_s": 0,
   "end_s": 300,
@@ -14,58 +15,53 @@
  },
  "status": "ok",
  "observation": {
-  "setting": "outdoor paved plaza at the Memorial ACTe museum, public event",
-  "dancers": "large group of mixed gender and age, including adults and children; mostly women",
-  "formation_and_space": "large, loose, shifting circle formation; dancers move freely within the space",
-  "posture": "upright torso, knees slightly bent, weight shifts between feet",
-  "footwork": "rhythmic stepping, shuffling, and tapping; precise footwork is obscured by distance and camera movement",
-  "arms_and_hands": "arms move fluidly, often raised or used to manipulate skirts; hands are generally open",
-  "hips_and_torso": "subtle hip movement and torso swaying, following the rhythm",
+  "setting": "outdoor paved plaza at the Mémorial ACTe, Guadeloupe",
+  "dancers": "large group of mixed gender and age, including children",
+  "formation_and_space": "loose, informal group formation, dancers move freely in the space",
+  "posture": "torso upright, knees bent, weight shifted frequently",
+  "footwork": "rhythmic stepping, shuffling, and tapping, often on the beat; exact footwork is obscured by distance and camera movement",
+  "arms_and_hands": "arms move fluidly, often raised or swaying; some dancers hold or manipulate long pieces of fabric",
+  "hips_and_torso": "fluid torso movement, some hip swaying and isolations",
   "partnering": "none; dancers move independently",
-  "levels_jumps_turns": "mostly upright, occasional small jumps and turns",
-  "costume_and_props": "casual clothing, many women wear long, colorful skirts; some wear headwraps",
-  "cannot_infer": "exact weight transfer, intricate footwork, and specific hand gestures are difficult to discern due to the wide camera angle and distance from the dancers",
+  "levels_jumps_turns": "mostly upright, some small jumps and quick turns",
+  "costume_and_props": "casual clothing, some women wear long, colorful skirts; some dancers hold long pieces of fabric",
+  "cannot_infer": "exact footwork and weight transfer are difficult to see due to the distance and camera movement",
   "music_heard": {
    "instruments": [
     "drums"
    ],
    "vocals": "none",
-   "tempo_feel": "moderate",
+   "tempo_feel": "fast",
    "meter_feel": "duple"
   },
   "signature_moments": [
    {
-    "start_s": 18,
-    "end_s": 25,
-    "what": "dancers in the circle sway and manipulate their long skirts in rhythmic patterns"
+    "start_s": 10,
+    "end_s": 20,
+    "what": "a dancer in the center performs a series of quick, rhythmic steps while others move around them"
    },
    {
-    "start_s": 32,
-    "end_s": 38,
-    "what": "a male dancer in the center performs a rhythmic step with arms raised, followed by the group"
+    "start_s": 30,
+    "end_s": 40,
+    "what": "a dancer performs a quick, sharp turn while others continue to move in the space"
    },
    {
-    "start_s": 102,
-    "end_s": 108,
-    "what": "dancers perform a series of rhythmic steps while holding and moving their skirts"
-   },
-   {
-    "start_s": 144,
-    "end_s": 150,
-    "what": "a male dancer leads with rhythmic footwork and arm gestures while the group follows"
+    "start_s": 110,
+    "end_s": 120,
+    "what": "a dancer performs a series of small, rhythmic jumps while others move around them"
    }
   ]
  },
  "verification": "model_candidate",
- "attempts": 1,
+ "attempts": 2,
  "identity": {
   "version": 2,
-  "asked_at": "2026-12-06T20:27:31Z",
+  "asked_at": "2026-12-28T20:42:36Z",
   "readings": [
    {
     "verdict": "this_dance",
-    "shows": "A group performing gwoka dance in a lawonn formation.",
-    "why": "The description of a circle formation, ka drums, and rhythmic skirt movements is consistent with the traditional practice of gwoka dance in Guadeloupe.",
+    "shows": "A Gwoka performance featuring drumming and dancers in a lawonn circle.",
+    "why": "The video shows a Gwoka performance with a lead drummer and dancers in a circle, which is the fundamental context for the Toumblak rhythm.",
     "model": "gemini-3.1-flash-lite"
    }
   ],

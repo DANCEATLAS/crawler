@@ -1,0 +1,152 @@
+{
+ "slug": "reggaeton",
+ "version": 4,
+ "fingerprint": "2e63bfd8336f0fef",
+ "asked_at": "2026-12-28T21:04:47Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Reggaeton",
+   "kind": "encyclopedia",
+   "chars": 16000
+  },
+  {
+   "url": "https://es.wikipedia.org/wiki/Reguetón",
+   "kind": "encyclopedia",
+   "chars": 8000
+  },
+  {
+   "url": "https://fr.wikipedia.org/wiki/Reggaeton",
+   "kind": "encyclopedia",
+   "chars": 8000
+  },
+  {
+   "url": "https://pt.wikipedia.org/wiki/Reggaeton",
+   "kind": "encyclopedia",
+   "chars": 8000
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Reggaeton",
+   "kind": "encyclopedia",
+   "chars": 8000
+  },
+  {
+   "url": "https://doi.org/10.29112/ruae.v8i1.1830",
+   "kind": "study",
+   "chars": 1082,
+   "index": "doaj",
+   "title": "Un tour por tus caderas"
+  },
+  {
+   "url": "https://lilloa.hal.science/hal-05094623v1",
+   "kind": "study",
+   "chars": 3000,
+   "index": "hal",
+   "title": "Des danses pour se mettre en mouvement (social)"
+  },
+  {
+   "url": "https://doi.org/10.3390/app112311540",
+   "kind": "study",
+   "chars": 1530,
+   "index": "doaj",
+   "title": "The Pattern of Affective Responses to Dance-Based Group Exercise Differs According to Physical Fitness, as Measured by a Smartwatch"
+  },
+  {
+   "url": "https://hal.science/hal-04250719v1",
+   "kind": "study",
+   "chars": 2835,
+   "index": "hal",
+   "title": "« Soy feminista y me gusta el perreo » : les conflits de (re)signification dans les politiques sexuelles du reggaeton / “Soy feminista y me gusta el perreo”: conflicts of (re)signification in the sexu"
+  },
+  {
+   "url": "https://doi.org/10.12795/Comunicacion.2024.v22.i01.08",
+   "kind": "study",
+   "chars": 1425,
+   "index": "doaj",
+   "title": "La revolución del perreo: Bad Bunny y la subversión de los roles de género en el videoclip “Yo perreo sola” (YHLQMDLG, 2020)"
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of this dance with its year changed",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "The term reggaeton was coined in Puerto Rico in the early 1990s.",
+   "stands_on": "https://en.wikipedia.org/wiki/Reggaeton",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The genre faced government-sponsored repression and police raids in 1995.",
+   "stands_on": "https://en.wikipedia.org/wiki/Reggaeton",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The dembow rhythm is based on a 3+3+2 percussion pattern.",
+   "stands_on": "https://en.wikipedia.org/wiki/Reggaeton",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The dance style 'perreo' imitates canine sexual positions.",
+   "stands_on": "https://pt.wikipedia.org/wiki/Reggaeton",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Reggaeton first appeared on the MTV VMA stage in 2005.",
+   "stands_on": "https://en.wikipedia.org/wiki/Reggaeton",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Daddy Yankee was the first Latin artist to reach #1 on Spotify worldwide.",
+   "stands_on": "https://en.wikipedia.org/wiki/Reggaeton",
+   "said_too": [],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 5,
+  "names_nothing": 0,
+  "from_its_own_source": 3,
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 3,
+  "same": 0,
+  "otherwise": 0,
+  "part": 1,
+  "no": 1,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [
+  {
+   "statement": 0,
+   "source": "https://es.wikipedia.org/wiki/Reguetón",
+   "quote": "El origen del vocablo se remonta a finales de 1992 en San Juan (Puerto Rico), cuando fue acuñado e introducido por Daddy Yankee (Ramón Ayala) junto al productor DJ Playero (Pedro Gerardo Torruellas) en el tema «So' Persígueme»",
+   "why": "part"
+  },
+  {
+   "statement": 1,
+   "source": "https://pt.wikipedia.org/wiki/Reggaeton",
+   "quote": "Em Porto Rico, o governo ameaçou proibir manifestações de reggaeton por causa do incentivo à violência e à prostituição.",
+   "why": "no"
+  }
+ ],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 8,
+  "hal": 2,
+  "eric": 0
+ }
+}

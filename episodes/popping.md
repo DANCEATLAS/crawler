@@ -1,8 +1,8 @@
 # Popping — episode pack
 
-*Status: draft · built 2026-12-26 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-28 · judge 10.0 · 8/8 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): the hero video's vision check; licensed images (3 needed); licensed reference footage; teaching steps written out
+**Gaps** (handed to the research queue): the hero video's vision check; licensed images (3 needed); licensed reference footage
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)
@@ -11,72 +11,75 @@
 ## Episode 1 · Meet Popping · 9 min
 
 ### 1. Cold open (35 s) · `hook`
-NARRATION: The Jolt of the Coast: Inside California's Popping Origin
+NARRATION: Freezing Time on the Backbeat
 NARRATION: This is Popping. 1970s.
 ON SCREEN: Hero video, first 10 seconds (5CvwgC-WQlo)
 ON SCREEN: Title card: Popping · United States · 1970s
 MUSIC: theme (30 s)
 
 ### 2. Where and when (70 s) · `where`
-NARRATION: Popping originated in California during the late 1960s and 1970s, evolving from the boogaloo cultural movement in Oakland and later developing in Fresno.
-NARRATION: Regional variants included robottin' in Richmond, strutting in San Francisco and San Jose, and strikin' in Sacramento.
-NARRATION: Pioneering groups such as the Black Messengers, Granny & the Robotroids, and later the Electric Boogaloos popularized the dance through local showcases and national television appearances in the mid-to-late 1970s.
+NARRATION: Popping evolved from the boogaloo movement in Oakland, California, in the late 1960s and 1970s.
+NARRATION: Oakland groups such as the Black Messengers, One Plus One, and Granny & the Robotrons pioneered early posing and mechanical movements.
+NARRATION: By the late 1970s, high school encounters at the West Coast Relays track meets helped transmit these practices to Fresno, California, where Boogaloo Sam (Sam Solomon) developed the Electric Boogaloo Style (EB Style).
 ON SCREEN: Map: United States · North America
 ON SCREEN: Image 1 with attribution
 MUSIC: underscore
 
 ### 3. When it is danced (60 s) · `occasion`
-NARRATION: Popping is performed in social gatherings, talent shows, showcases, and competitive street battles where dancers improvise and interact with crowds and peers.
-NARRATION: It serves as a medium for personal expression, visual storytelling, and community identity within street dance culture.
+NARRATION: Traditionally danced in social street circles, talent contests, and competitive battles, popping functions as a display of technical precision, musicality, and visual illusion.
+NARRATION: Dancers use pantomime-derived isolation and mechanical effects to project images of robotic control, physical weightlessness, or stop-motion film characters.
 NARRATION: Today it is a living tradition.
 ON SCREEN: Footage — MISSING (use images)
 MUSIC: underscore
 
 ### 4. Watch it (75 s) · `watch`
-NARRATION: Popping is performed primarily standing up, utilizing muscle contractions (hits or pops), precise joint isolations, and geometric angles.
-NARRATION: Dancers coordinate their muscle hits with the steady backbeat of funk music, incorporating footwork like the Fresno and walkout, as well as distinct sub-styles like the robot, waving, and tutting.
-NARRATION: Watch for Fresno, Neck-o-flex.
+NARRATION: Popping is danced upright through three fundamental principles: hits, isolations, and angles.
+NARRATION: Dancers rapidly contract and relax specific muscles to create sudden stops or jerks that accent musical pulses.
+NARRATION: Movement is organized around freestyle footwork paths and body isolations, such as the Fresno—shifting weight side to side while swinging heels like car windshield wipers—or the Walkout, which transitions the dancer through space with a continuous groove.
+NARRATION: Watch for Fresno, Twisto-flex, Neck-o-flex.
 ON SCREEN: Hero video full screen, 30–45 s (5CvwgC-WQlo)
 ON SCREEN: Captions name each signature move as it appears
-ON SCREEN: Formation: battles, freestyle circles, or individual stage performances
+ON SCREEN: Formation: Individual freestyle inside a circular battle cypher, stage line-up, or side-to-side lateral pathways
 MUSIC: diegetic (the video's own sound), underscore under narration
 
 ### 5. Listen (70 s) · `music`
-NARRATION: Popping is traditionally danced to funk, disco, electro, and modern hip hop or electronic dance music.
-NARRATION: Musicians and producers utilize drum machines, synthesizers, and heavy snare drums to establish a steady beat between 90 and 120 beats per minute with a 4/4 time signature, emphasizing the backbeat.
-NARRATION: Listen for the snare drum, drum machine, synthesizers.
+NARRATION: The dance is performed to funk, disco, electro-funk, and hip-hop characterized by a steady 4/4 time signature and tempos between 90 and 120 beats per minute.
+NARRATION: The rhythm demands a strong emphasis on the backbeat, typically provided by acoustic snare drums, synthesizers, or electronic drum machines.
+NARRATION: Listen for the snare drum, drum machine, synthesizers, electric bass.
 NARRATION: The pulse is 4/4 at about 105 beats a minute.
-NARRATION: Heavy and regular beats from funk and disco tracks, featuring prominent drum machines, synthesizers, and a strong snare backbeat.
+NARRATION: Steady, punchy drum machine or acoustic snare hits driving a persistent backbeat at 90 to 120 beats per minute, layered with heavy synth basslines, rhythmic guitar chops, and talkbox or vocoder effects.
 ON SCREEN: Instrument names on screen as each is mentioned
-ON SCREEN: Listen later: Boo-Ga-Loo — Tom and Jerry-O; The Smurf — Tyrone Brunson; The Boo-ga-loo Years — Tom & Jerry‐O (1996)
-ON SCREEN: Waveform or rhythm-pattern graphic: straight and steady beat with a strong emphasis on the back beat normally by a snare drum or drum machine
+ON SCREEN: Listen later: More Bounce to the Ounce — Zapp; Planet Rock — Afrika Bambaataa; Egypt, Egypt — Egyptian Lover
+ON SCREEN: Waveform or rhythm-pattern graphic: Straight, steady 4/4 groove with heavily accented backbeats on beats 2 and 4
 MUSIC: the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original
 
 ### 6. The costume and the setting (60 s) · `costume`
-NARRATION: Poppers traditionally wear comfortable street clothing that allows for a full range of motion and showcases muscle isolations, ranging from casual athletic wear to customized stage outfits.
-NARRATION: The dance is set in various environments, including street corners, talent shows, television studios, and competitive battle circles.
+NARRATION: Popping takes place in street settings, talent shows, battle arenas, and television dance stages.
+NARRATION: Early dancers drew aesthetic cues from military drill team parades, incorporating sharp dress and uniform styling.
+NARRATION: Contemporary practice centers on street battles and jam circles where dancers perform directly in front of and interact with a surrounding crowd.
 ON SCREEN: Image gallery: 2 licensed images with attribution
 ON SCREEN: Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'
 MUSIC: underscore
 NEEDS: images
 
 ### 7. The people (60 s) · `people`
-NARRATION: Key figures in popping history include Boogaloo Sam (Sam Solomon), Boogaloo Shrimp (Michael Chambers), Popin' Pete, Nonstop, Mr. Wiggles, Suga Pop, Salah, Skeeter Rabbit, Slim Boogie, Mr. Animation, Poppin John, and Salah Benlemqawanssa.
-NARRATION: Regional variants include robottin' in Richmond, California; strutting in San Francisco and San Jose; strikin' in the Oak Park community of Sacramento; and pop-locking in Los Angeles.
-NARRATION: Popping developed directly from the Oakland boogaloo tradition and influenced subsequent street dance traditions, including hip-hop dance styles and turfing.
+NARRATION: Key innovators and performers include Boogaloo Sam (Sam Solomon), founder of the Electric Boogaloos; Boogaloo Shrimp (Michael Chambers); Popin' Pete; Suga Pop; Mr. Wiggles; Skeeter Rabbit; Salah Benlemqawanssa; Jerry Rentie; Donald 'Duck' Mathews; and street mime Robert Shields, whose robotic isolation work in San Francisco influenced early Bay Area dancers.
+NARRATION: Regional styles across Northern California developed distinct approaches: Richmond developed robottin'; San Francisco and San Jose fostered strutting and Fillmore styles based on military parade drills; Sacramento's Oak Park community cultivated strikin'; and Fresno consolidated the Electric Boogaloo style featuring foundational rolls and flexes.
+NARRATION: Popping descends from African American vernacular and social dances, the Oakland boogaloo tradition, and mid-20th-century street pantomime.
 ON SCREEN: Names on screen as they are spoken
 ON SCREEN: Variant names as a small list
 MUSIC: underscore
 
 ### 8. Family tree (40 s) · `family`
-NARRATION: Popping is sibling of locking: shares funk style origins in California.
-NARRATION: Popping is child of turfing: influenced by popping and related styles.
-NARRATION: Popping is influence of hip-hop: popping developed before hip hop and helped influence its styles.
+NARRATION: Popping is sibling of Locking: Both developed as California funk styles in the late 1960s and 1970s, though locking relies on distinct points and locks rather than continuous muscle contractions.
+NARRATION: Popping is parent of Boogaloo: Popping developed directly out of the earlier Oakland boogaloo cultural movement.
+NARRATION: Popping is child of Turfing: Oakland street style influenced by popping, waving, and boogaloo movement traditions.
 ON SCREEN: Graph: the connections with their relation labels
 MUSIC: underscore
 
 ### 9. Try one step (60 s) · `first_step`
-NARRATION: Before we go, one step. Neck-o-flex
+NARRATION: Before we go, one step. Fresno: shift body weight from side to side while swiveling the heels outward and inward in a windshield-wiper action, popping on each lateral stop
+NARRATION: Walkout: step forward or diagonally across the space to initiate movement while maintaining muscular rhythm and body groove
 NARRATION: Count it: boom / ca-ca-ca.
 NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
@@ -84,7 +87,7 @@ ON SCREEN: Count on screen
 MUSIC: lesson_slow
 
 ### 10. Until next time (25 s) · `close`
-NARRATION: Explore the muscle contractions, robotic isolations, and funk rhythms that defined the street dance revolution.
+NARRATION: From the street corners of Oakland to 1970s television stages, street dancers mastered the illusion of stop-motion film through pure muscular control.
 NARRATION: Sources: 7 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
@@ -98,33 +101,35 @@ ON SCREEN: Instructor front view, name of the chapter, the three things you will
 MUSIC: theme (10 s) then silence
 
 ### 2. Body and posture (60 s) · `body`
-NARRATION: performed predominantly in a standing position with controlled body alignment
-NARRATION: arms isolate and contract; hands create geometric angles in tutting or fluid waves
-NARRATION: boogaloo rolling of hips, chest, and shoulders; rib cage separated from the hips
+NARRATION: Upright standing posture with relaxed joints ready for rapid, sharp contraction and isolation
+NARRATION: Right-angle geometric placements (tutting), arm pops, waving through joints, and dime-stops
+NARRATION: Circular rolls (wormin' and boogaloo rolls), chest pops, and torso twists isolated from the pelvis
 ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
 NARRATION: Count: boom / ca-ca-ca. The meter is 4/4.
-NARRATION: Rhythm pattern: straight and steady beat with a strong emphasis on the back beat normally by a snare drum or drum machine.
+NARRATION: Rhythm pattern: Straight, steady 4/4 groove with heavily accented backbeats on beats 2 and 4.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
 ON SCREEN: Metronome at 73 bpm
 MUSIC: lesson_slow (clicks only until the step lands)
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Neck-o-flex
-NARRATION: Footwork from the sources: includes steps like the Fresno, transferring body weight left to right by shifting heels like car windshield wipers
+NARRATION: Step 1: Fresno: shift body weight from side to side while swiveling the heels outward and inward in a windshield-wiper action, popping on each lateral stop
+NARRATION: Step 2: Walkout: step forward or diagonally across the space to initiate movement while maintaining muscular rhythm and body groove
+NARRATION: Footwork from the sources: Glides, heel shifts in windshield-wiper fashion (Fresno), and stepping directional transitions (Walkout)
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: boom / ca-ca-ca · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
+NARRATION: Step 3: Twisto-flex: rotate the head, torso, and feet in staggered sequential intervals across separate spatial planes
+NARRATION: Step 4: Neck-o-flex: turn the head and the remainder of the body in contrasting 180-degree isolations
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: boom / ca-ca-ca · repetitions: 3
-NEEDS: teaching steps
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -150,7 +155,7 @@ MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
 NARRATION: You can now: the first steps of Popping.
-NARRATION: Popping is performed in social gatherings, talent shows, showcases, and competitive street battles where dancers improvise and interact with crowds and peers.
+NARRATION: Traditionally danced in social street circles, talent contests, and competitive battles, popping functions as a display of technical precision, musicality, and visual illusion.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
@@ -165,30 +170,30 @@ ON SCREEN: Instructor front view, name of the chapter, the three things you will
 MUSIC: theme (10 s) then silence
 
 ### 2. Body and posture (60 s) · `body`
-NARRATION: performed predominantly in a standing position with controlled body alignment
-NARRATION: arms isolate and contract; hands create geometric angles in tutting or fluid waves
-NARRATION: boogaloo rolling of hips, chest, and shoulders; rib cage separated from the hips
+NARRATION: Upright standing posture with relaxed joints ready for rapid, sharp contraction and isolation
+NARRATION: Right-angle geometric placements (tutting), arm pops, waving through joints, and dime-stops
+NARRATION: Circular rolls (wormin' and boogaloo rolls), chest pops, and torso twists isolated from the pelvis
 ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
 NARRATION: Count: boom / ca-ca-ca. The meter is 4/4.
-NARRATION: Rhythm pattern: straight and steady beat with a strong emphasis on the back beat normally by a snare drum or drum machine.
+NARRATION: Rhythm pattern: Straight, steady 4/4 groove with heavily accented backbeats on beats 2 and 4.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
 ON SCREEN: Metronome at 73 bpm
 MUSIC: lesson_slow (clicks only until the step lands)
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Neck-o-flex
+NARRATION: Step 1: Dime-stop: bring moving limbs or the entire body to an abrupt, complete halt without muscular reverberation
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: boom / ca-ca-ca · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Fresno: transferring body weight left to right by shifting heels in an offset motion
-NARRATION: Neck-o-flex: turning the head and body separately in 180-degree increments
+NARRATION: Fresno: Side-to-side weight transfer with windshield-wiper heel pivots and synchronised pops
+NARRATION: Twisto-flex: Staggered sequential rotation of the head, body, and feet along different angles
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -211,14 +216,14 @@ MUSIC: silence
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: boom / ca-ca-ca.
-NARRATION: Full tempo, the whole sequence, twice. Formation: battles, freestyle circles, or individual stage performances
+NARRATION: Full tempo, the whole sequence, twice. Formation: Individual freestyle inside a circular battle cypher, stage line-up, or side-to-side lateral pathways
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full at 105 bpm
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
 NARRATION: You can now: the building the dance of Popping.
-NARRATION: Key figures in popping history include Boogaloo Sam (Sam Solomon), Boogaloo Shrimp (Michael Chambers), Popin' Pete, Nonstop, Mr. Wiggles, Suga Pop, Salah, Skeeter Rabbit, Slim Boogie, Mr. Animation, Poppin John, and Salah Benlemqawanssa.
+NARRATION: Key innovators and performers include Boogaloo Sam (Sam Solomon), founder of the Electric Boogaloos; Boogaloo Shrimp (Michael Chambers); Popin' Pete; Suga Pop; Mr. Wiggles; Skeeter Rabbit; Salah Benlemqawanssa; Jerry Rentie; Donald 'Duck' Mathews; and street mime Robert Shields, whose robotic isolation work in San Francisco influenced early Bay Area dancers.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
@@ -233,30 +238,32 @@ ON SCREEN: Instructor front view, name of the chapter, the three things you will
 MUSIC: theme (10 s) then silence
 
 ### 2. Body and posture (60 s) · `body`
-NARRATION: performed predominantly in a standing position with controlled body alignment
-NARRATION: arms isolate and contract; hands create geometric angles in tutting or fluid waves
-NARRATION: boogaloo rolling of hips, chest, and shoulders; rib cage separated from the hips
+NARRATION: Upright standing posture with relaxed joints ready for rapid, sharp contraction and isolation
+NARRATION: Right-angle geometric placements (tutting), arm pops, waving through joints, and dime-stops
+NARRATION: Circular rolls (wormin' and boogaloo rolls), chest pops, and torso twists isolated from the pelvis
 ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
 NARRATION: Count: boom / ca-ca-ca. The meter is 4/4.
-NARRATION: Rhythm pattern: straight and steady beat with a strong emphasis on the back beat normally by a snare drum or drum machine.
+NARRATION: Rhythm pattern: Straight, steady 4/4 groove with heavily accented backbeats on beats 2 and 4.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
 ON SCREEN: Metronome at 73 bpm
 MUSIC: lesson_slow (clicks only until the step lands)
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Neck-o-flex
+NARRATION: Step 1: Neck-o-flex: turn the head and the remainder of the body in contrasting 180-degree isolations
+NARRATION: Step 2: Dime-stop: bring moving limbs or the entire body to an abrupt, complete halt without muscular reverberation
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: boom / ca-ca-ca · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Fresno: transferring body weight left to right by shifting heels in an offset motion
-NARRATION: Neck-o-flex: turning the head and body separately in 180-degree increments
+NARRATION: Neck-o-flex: Opposing 180-degree directional isolations separating the neck and head from the torso
+NARRATION: Walkout: A rhythmic stepping pattern used to travel across space while maintaining funk groove
+NARRATION: Dime-stop: A sudden, complete stop of all movement that gives the visual illusion of freezing time
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -279,14 +286,14 @@ MUSIC: silence
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: boom / ca-ca-ca.
-NARRATION: Full tempo, the whole sequence, twice. Formation: battles, freestyle circles, or individual stage performances
+NARRATION: Full tempo, the whole sequence, twice. Formation: Individual freestyle inside a circular battle cypher, stage line-up, or side-to-side lateral pathways
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full at 105 bpm
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
 NARRATION: You can now: the dancing it fully of Popping.
-NARRATION: Popping developed directly from the Oakland boogaloo tradition and influenced subsequent street dance traditions, including hip-hop dance styles and turfing.
+NARRATION: Popping descends from African American vernacular and social dances, the Oakland boogaloo tradition, and mid-20th-century street pantomime.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
@@ -294,24 +301,24 @@ MUSIC: theme (10 s)
 
 ## Music brief (original, copyright-free)
 
-Original instrumental composition in the musical world of Popping (United States). Meter 4/4. Tempo about 105 bpm. Rhythm pattern: straight and steady beat with a strong emphasis on the back beat normally by a snare drum or drum machine. Instruments: snare drum, drum machine, synthesizers. Form: funk, disco, electro, hip hop, and electronic dance music. Mood: steady, heavy beat, robotic, funk. It should sound like this: Heavy and regular beats from funk and disco tracks, featuring prominent drum machines, synthesizers, and a strong snare backbeat. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
+Original instrumental composition in the musical world of Popping (United States). Meter 4/4. Tempo about 105 bpm. Rhythm pattern: Straight, steady 4/4 groove with heavily accented backbeats on beats 2 and 4. Instruments: snare drum, drum machine, synthesizers, electric bass, horns. Vocal style: Funk call-and-response vocals, vocoder robotic effects, or instrumental delivery. Form: Cyclical funk grooves, electro vamps, and loop-based verse-chorus arrangements. Mood: mechanical, driving, percussive, funky, hypnotic. It should sound like this: Steady, punchy drum machine or acoustic snare hits driving a persistent backbeat at 90 to 120 beats per minute, layered with heavy synth basslines, rhythmic guitar chops, and talkbox or vocoder effects. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
 
 Tracks: theme (cold open and closing, 30 s); underscore (narration bed, low dynamics, 180 s); lesson_slow (chapters: step practice, 240 s, 73 bpm); lesson_full (chapters: dance it to the music, 240 s, 105 bpm)
 
-Listen before composing (never copy): Boo-Ga-Loo — Tom and Jerry-O; The Smurf — Tyrone Brunson; The Boo-ga-loo Years — Tom & Jerry‐O (1996)
+Listen before composing (never copy): More Bounce to the Ounce — Zapp; Planet Rock — Afrika Bambaataa; Egypt, Egypt — Egyptian Lover; More Bounce to the Ounce — Zapp (1980); Egypt, Egypt — The Egyptian Lover (1984); Planet Rock '96 — Afrika Bambaataa (1996)
 
 Rules: Original composition only — no sampling, no melody of any existing recording, no lyrics from any song. Traditional public-domain tunes may be used only when the profile names them and a public-domain source is on file; otherwise compose new material in the idiom. Keep the proportions true: the meter, the tempo range and the instrument roles the sources describe. Label every generated track with the tool, the date and this brief, so provenance is always clear.
 
 ## Visual brief
 
-Narrator's wardrobe: the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources — from the sources: Poppers traditionally wear comfortable street clothing that allows for a full range of motion and showcases muscle isolations, ranging from casual athletic wear to customized stage outfits. The dance is set in various environments, including street corners, talent shows, television studios, and competitive battle circles.
+Narrator's wardrobe: the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources — from the sources: Popping takes place in street settings, talent shows, battle arenas, and television dance stages. Early dancers drew aesthetic cues from military drill team parades, incorporating sharp dress and uniform styling. Contemporary practice centers on street battles and jam circles where dancers perform directly in front of and interact with a surrounding crowd.
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
 Hero video: {'youtube_id': '5CvwgC-WQlo', 'checked_by_vision_model': False, 'title': 'Dytto | FRONTROW | World of Dance Bay Area 2015 #WODBAY2015'}
 Images: 2 licensed — Stefan Bootin / Wikimedia Commons / CC BY-SA 2.5 (CC BY-SA 2.5); William H. Johnson / Wikimedia Commons / Public domain (Public domain)
 Footage: MISSING
-Motifs: Dancers snapping into sharp robotic poses under streetlights, Heels shifting in the Fresno step, Geometric hand formations of tutting
-Costume notes: Poppers traditionally wear comfortable street clothing that allows for a full range of motion and showcases muscle isolations, ranging from casual athletic wear to customized stage outfits. The dance is set in various environments, including street corners, talent shows, television studios, and competitive battle circles.
+Motifs: Staggered mechanical twisto-flex turns, Geometric tutting angles framing the face, Gliding feet sweeping across pavement, Windshield-wiper heel pivots during the Fresno
+Costume notes: Popping takes place in street settings, talent shows, battle arenas, and television dance stages. Early dancers drew aesthetic cues from military drill team parades, incorporating sharp dress and uniform styling. Contemporary practice centers on street battles and jam circles where dancers perform directly in front of and interact with a surrounding crowd.
 
 Rules: Generated imagery reconstructs costume and setting ONLY from the costume notes above and the licensed images; it is labelled 'reconstruction' on screen. No likeness of a real, named person. No sacred objects or ceremonies beyond what the sources describe. Licensed images and footage are shown with their attribution and licence text.
 

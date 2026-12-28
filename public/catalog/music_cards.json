@@ -2,7 +2,7 @@
  "contract": "da_music_cards_v1",
  "what_this_is": "The index of the music cards (m/<slug>.json). A card holds what a maker of teaching music must know about one style, point by point, each with its witnesses. held: two witnesses that do not depend on each other. one witness: kept, and waiting for a second. missing: nobody holds it; what_fills_it says what would. Here: for each point, how many dances hold it. Made by rule from the library; nobody listened. The cards are the food of a future tool that makes original teaching music; the tool is not chosen and nothing is made yet.",
  "cards": 1172,
- "on_the_starting_line": 254,
+ "on_the_starting_line": 255,
  "a_first_piece_could_be_asked_for": [
   "bachata-dance",
   "bhangra",
@@ -14,8 +14,8 @@
  "points": {
   "danced_to": {
    "part": "the_music",
-   "held": 99,
-   "one_witness": 169,
+   "held": 101,
+   "one_witness": 167,
    "missing": 904,
    "what_fills_it": "which music the dance is danced to, held by two witnesses: the catalogues know none under the dance's own name"
   },
@@ -50,15 +50,15 @@
   "meter": {
    "part": "time",
    "held": 0,
-   "one_witness": 614,
-   "missing": 558,
+   "one_witness": 613,
+   "missing": 559,
    "what_fills_it": "the meter"
   },
   "counted": {
    "part": "time",
-   "held": 135,
-   "one_witness": 346,
-   "missing": 691,
+   "held": 138,
+   "one_witness": 345,
+   "missing": 689,
    "what_fills_it": "how teachers count the dance aloud, by two teachers"
   },
   "rhythm_cell": {
@@ -77,9 +77,9 @@
   },
   "where_the_steps_land": {
    "part": "time",
-   "held": 207,
+   "held": 210,
    "one_witness": 304,
-   "missing": 661,
+   "missing": 658,
    "what_fills_it": "the counts the steps land on, from a lesson"
   },
   "beat_grids": {
@@ -99,8 +99,8 @@
   "voice": {
    "part": "sound",
    "held": 0,
-   "one_witness": 740,
-   "missing": 432,
+   "one_witness": 741,
+   "missing": 431,
    "what_fills_it": "how it is sung, and in which language"
   },
   "key_and_mode": {
@@ -140,23 +140,23 @@
   },
   "songs": {
    "part": "canon",
-   "held": 81,
+   "held": 83,
    "one_witness": 0,
-   "missing": 1091,
+   "missing": 1089,
    "what_fills_it": "the style's own songs, each held by two witnesses"
   },
   "performers": {
    "part": "canon",
-   "held": 59,
+   "held": 62,
    "one_witness": 0,
-   "missing": 1113,
+   "missing": 1110,
    "what_fills_it": "the style's performers, by a tag that two works show to mean this music"
   },
   "albums": {
    "part": "canon",
-   "held": 58,
+   "held": 60,
    "one_witness": 0,
-   "missing": 1114,
+   "missing": 1112,
    "what_fills_it": "the style's albums"
   },
   "recordings": {
@@ -175,9 +175,9 @@
   },
   "calls": {
    "part": "teaching",
-   "held": 15,
-   "one_witness": 472,
-   "missing": 685,
+   "held": 16,
+   "one_witness": 475,
+   "missing": 681,
    "what_fills_it": "the short words teachers call on the beat"
   },
   "own_called_instruction": {
@@ -190,15 +190,15 @@
   "what_goes_wrong_with_the_music": {
    "part": "teaching",
    "held": 2,
-   "one_witness": 43,
-   "missing": 1127,
+   "one_witness": 44,
+   "missing": 1126,
    "what_fills_it": "what learners get wrong about the timing, from lessons"
   },
   "by_measure": {
    "part": "judgement",
    "held": 25,
-   "one_witness": 127,
-   "missing": 1020,
+   "one_witness": 130,
+   "missing": 1017,
    "what_fills_it": "something a made piece can be measured against"
   },
   "by_those_who_know": {
@@ -220,15 +220,15 @@
   {
    "practice": "counts_and_rhythm",
    "do": "Count out loud or speak the rhythm.",
-   "lessons": 130,
-   "teachers": 132,
+   "lessons": 133,
+   "teachers": 133,
    "learners_said_it_fell_into_place": 23
   },
   {
    "practice": "music_early",
    "do": "Bring in the music early, not only at the end.",
-   "lessons": 93,
-   "teachers": 92,
+   "lessons": 95,
+   "teachers": 93,
    "learners_said_it_fell_into_place": 13
   },
   {
@@ -252,5 +252,5 @@
   "the music of a sacred or restricted dance",
   "a made piece passed off as a people's own recording: it is labelled as made, and as teaching music, and it names the tradition it learned from"
  ],
- "updated": "2026-12-27"
+ "updated": "2026-12-28"
 }

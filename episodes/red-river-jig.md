@@ -1,6 +1,6 @@
 # Red River Jig — episode pack
 
-*Status: draft · built 2026-12-27 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-28 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed images (3 needed); licensed reference footage; the costume & setting section; what to avoid / common mistakes
 
@@ -110,7 +110,7 @@ NEEDS: tempo, meter
 NARRATION: Step 1: Stand perfectly erect on toes facing a partner six feet apart
 NARRATION: Step 2: Execute a single shuffle with the right foot
 NARRATION: Footwork from the sources: Single shuffle by the right foot, followed by one shuffle with the left; every third shuffle or tap, raise the foot backward sufficiently to miss one beat of the music
-ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3 / 1-2-3-kick · repetitions: 3
@@ -174,7 +174,7 @@ NEEDS: tempo, meter
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Stand perfectly erect on toes facing a partner six feet apart
 NARRATION: Step 2: Execute a single shuffle with the right foot
-ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3 / 1-2-3-kick · repetitions: 3
@@ -240,7 +240,7 @@ NEEDS: tempo, meter
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Follow with a single shuffle with the left foot
 NARRATION: Step 2: On every third shuffle or tap, raise the foot backward sufficiently to miss one beat of the music
-ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3 / 1-2-3-kick · repetitions: 3
@@ -303,9 +303,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Basis: this dance. 1 tutorial(s) of this dance studied · videos studied: 1
+Basis: this dance. 2 tutorial(s) of this dance studied · videos studied: 2
 Counting: 1-2-3 / 1-2-3-kick
-Demonstration: views used by most teachers: front; tempo progression: slow → full
-Cues: one two three; one two three kick
+Demonstration: views used by most teachers: front, side; tempo progression: slow → full; repetitions per step: about 4
+Cues: one two three; one two three kick; four times; hop; backstep; the stomp
 
 Sources (3): https://en.wikipedia.org/wiki/Red_River_Jig; https://www.wikidata.org/wiki/Q7304850; https://archive.org/details/P010353

@@ -6,8 +6,8 @@
  "what_this_is": "the music card of this dance; music_cards.json says what a card is, what would fill each missing point, and what is never done",
  "points": {
   "held": 0,
-  "one_witness": 13,
-  "missing": 16
+  "one_witness": 14,
+  "missing": 15
  },
  "a_first_piece_could_be_asked_for": false,
  "the_music": {
@@ -34,7 +34,7 @@
   },
   "described": {
    "state": "one witness",
-   "value": "Heavy and regular beats from funk and disco tracks, featuring prominent drum machines, synthesizers, and a strong snare backbeat.",
+   "value": "Steady, punchy drum machine or acoustic snare hits driving a persistent backbeat at 90 to 120 beats per minute, layered with heavy synth basslines, rhythmic guitar chops, and talkbox or vocoder effects.",
    "witnesses": [
     "the dance's research"
    ]
@@ -43,7 +43,7 @@
  "time": {
   "tempo": {
    "state": "one witness",
-   "value": "its music runs at 90-120",
+   "value": "its music runs at 90–120",
    "witnesses": [
     "the dance's research"
    ],
@@ -66,7 +66,7 @@
   },
   "rhythm_cell": {
    "state": "one witness",
-   "value": "straight and steady beat with a strong emphasis on the back beat normally by a snare drum or drum machine",
+   "value": "Straight, steady 4/4 groove with heavily accented backbeats on beats 2 and 4",
    "witnesses": [
     "the dance's research"
    ]
@@ -110,7 +110,9 @@
    "value": [
     "snare drum",
     "drum machine",
-    "synthesizers"
+    "synthesizers",
+    "electric bass",
+    "horns"
    ],
    "witnesses": [
     "the dance's research"
@@ -118,7 +120,11 @@
    "would_make_it_held": "the instruments credited on the style's recordings in MusicBrainz"
   },
   "voice": {
-   "state": "missing"
+   "state": "one witness",
+   "value": "Funk call-and-response vocals, vocoder robotic effects, or instrumental delivery",
+   "witnesses": [
+    "the dance's research"
+   ]
   },
   "key_and_mode": {
    "state": "missing"
@@ -133,7 +139,7 @@
  "form": {
   "form": {
    "state": "one witness",
-   "value": "funk, disco, electro, hip hop, and electronic dance music",
+   "value": "Cyclical funk grooves, electro vamps, and loop-based verse-chorus arrangements",
    "witnesses": [
     "the dance's research"
    ]
@@ -239,5 +245,5 @@
   "the_tradition_is_named": "United States, North America",
   "inscribed_by_unesco": null
  },
- "updated": "2026-12-16"
+ "updated": "2026-12-28"
 }

@@ -1,0 +1,150 @@
+{
+ "slug": "hiplet",
+ "version": 4,
+ "fingerprint": "ba0a858e311093d1",
+ "asked_at": "2026-12-28T20:58:08Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Hiplet_(dance_style)",
+   "kind": "encyclopedia",
+   "chars": 3508
+  },
+  {
+   "url": "https://es.wikipedia.org/wiki/Hiplet",
+   "kind": "encyclopedia",
+   "chars": 4355
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of this dance with its year changed",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "Hiplet is a newly recognized dance style that fuses ballet with hip hop.",
+   "stands_on": "https://en.wikipedia.org/wiki/Hiplet_(dance_style)",
+   "said_too": [
+    {
+     "source": "https://es.wikipedia.org/wiki/Hiplet",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Hiplet (pronunciada  /hɪp.ˈleɪ/) es un nuevo género de baile reconocido que fusiona el ballet con el hip hop."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "The term was first coined in 2009.",
+   "stands_on": "https://en.wikipedia.org/wiki/Hiplet_(dance_style)",
+   "said_too": [
+    {
+     "source": "https://es.wikipedia.org/wiki/Hiplet",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Este término fue por primera vez acuñado en 2009"
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "In May 2016, dancers from the Chicago Multi-Cultural Dance Center performing hiplet gained widespread popularity after a video gained thousands of views on Instagram.",
+   "stands_on": "https://en.wikipedia.org/wiki/Hiplet_(dance_style)",
+   "said_too": [
+    {
+     "source": "https://es.wikipedia.org/wiki/Hiplet",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "en mayo del 2016, los bailarines del Chicago Multi-Cultural Dance Center provocaron que el Hiplet obtuviera una gran popularidad después de un vídeo de los bailarines que logró miles de vistas en Instagram."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "The creation of this genre is attributed to Homer Hans Bryant of the CMDC.",
+   "stands_on": "https://en.wikipedia.org/wiki/Hiplet_(dance_style)",
+   "said_too": [
+    {
+     "source": "https://es.wikipedia.org/wiki/Hiplet",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "La creación de este género está atribuida a Homero Hans Bryant del CMDC."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "The CMDC is currently the only studio in the world that trains dancers in hiplet.",
+   "stands_on": "https://en.wikipedia.org/wiki/Hiplet_(dance_style)",
+   "said_too": [
+    {
+     "source": "https://es.wikipedia.org/wiki/Hiplet",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "El CMDC es actualmente el único estudio en el mundo enfocado a la formación del Hiplet."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "Hiplet dancers are typically between the ages of 12 and 16.",
+   "stands_on": "https://es.wikipedia.org/wiki/Hiplet",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Many dancers dye their tights and pointe shoes to match their skin color.",
+   "stands_on": "https://en.wikipedia.org/wiki/Hiplet_(dance_style)",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Hiplet's origins can be traced to Homer Hans Bryant's 1992 Rap Ballet.",
+   "stands_on": "https://en.wikipedia.org/wiki/Hiplet_(dance_style)",
+   "said_too": [],
+   "said_otherwise": [
+    {
+     "source": "https://es.wikipedia.org/wiki/Hiplet",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Los orígenes del hiplet se hallan en la obra de Homero Hans Bryant de 1994 titulada Rap Ballet"
+    }
+   ]
+  }
+ ],
+ "tally": {
+  "offered": 7,
+  "names_nothing": 0,
+  "from_its_own_source": 0,
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 8,
+  "same": 5,
+  "otherwise": 1,
+  "part": 1,
+  "no": 0,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [
+  {
+   "statement": 6,
+   "source": "https://es.wikipedia.org/wiki/Hiplet",
+   "quote": "Es habitual también que muchas bailarinas tiñan sus mallas y sus puntas para camuflarlas con su piel (las bailarinas negras).",
+   "why": "part"
+  }
+ ],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 0,
+  "hal": 0,
+  "eric": 0
+ }
+}

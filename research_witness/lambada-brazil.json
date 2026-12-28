@@ -1,0 +1,155 @@
+{
+ "slug": "lambada-brazil",
+ "version": 4,
+ "fingerprint": "2a00a880498c32e1",
+ "asked_at": "2026-12-28T21:01:22Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Lambada_(dance)",
+   "kind": "encyclopedia",
+   "chars": 13603
+  },
+  {
+   "url": "https://pt.wikipedia.org/wiki/Lambada",
+   "kind": "encyclopedia",
+   "chars": 8000
+  },
+  {
+   "url": "https://es.wikipedia.org/wiki/Lambada",
+   "kind": "encyclopedia",
+   "chars": 5840
+  },
+  {
+   "url": "https://fr.wikipedia.org/wiki/Lambada",
+   "kind": "encyclopedia",
+   "chars": 3207
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Lambada_(Tanz)",
+   "kind": "encyclopedia",
+   "chars": 5602
+  },
+  {
+   "url": "https://hal.science/hal-03689566v1",
+   "kind": "study",
+   "chars": 2832,
+   "index": "hal",
+   "title": "Origines et ramifications diasporiques de la culture zouk aux Amériques / The Diasporic Ramifications of Zouk in the Americas"
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of this dance with its year changed",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "The term lambada refers to the wave-like motion of a whip.",
+   "stands_on": "https://en.wikipedia.org/wiki/Lambada_(dance)",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The dance reached its recognizable form in Porto Seguro, Bahia.",
+   "stands_on": "https://en.wikipedia.org/wiki/Lambada_(dance)",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Kaoma's hit was an unauthorized translation of a Bolivian song.",
+   "stands_on": "https://en.wikipedia.org/wiki/Lambada_(dance)",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The dance is performed with arched legs and side-to-side steps.",
+   "stands_on": "https://en.wikipedia.org/wiki/Lambada_(dance)",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The first Brazilian recording of a song labeled 'Lambada' was in 1976.",
+   "stands_on": "https://en.wikipedia.org/wiki/Lambada_(dance)",
+   "said_too": [
+    {
+     "source": "https://pt.wikipedia.org/wiki/Lambada",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "O gênero musical lambada surgiu no cenário fonográfico brasileiro, inicialmente, por meio do músico e compositor de carimbó Pinduca, com a gravação da faixa instrumental homônima \"Lambada (Sambão)\", presente no LP \"No embalo do Carimbó e Sirimbó Volume 5\" de 1976"
+    },
+    {
+     "source": "https://es.wikipedia.org/wiki/Lambada",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Lanzó, en 1976, una canción llamada Lambada (Sambão), pista número 6 del LP No embalo de carimbó y sirimbó vol. 5. Fue la primera grabación de una canción bajo el título de Lambada en la historia de la música popular brasileña."
+    }
+   ],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 8,
+  "names_nothing": 0,
+  "from_its_own_source": 0,
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 9,
+  "same": 2,
+  "otherwise": 0,
+  "part": 5,
+  "no": 1,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [
+  {
+   "statement": 0,
+   "source": "https://es.wikipedia.org/wiki/Lambada",
+   "quote": "El término lambada proviene de una palabra portuguesa usada en Brasil que describe el movimiento de un látigo.",
+   "why": "part"
+  },
+  {
+   "statement": 0,
+   "source": "https://fr.wikipedia.org/wiki/Lambada",
+   "quote": "Le mot lambada signifierait littéralement « coup de fouet » (en portugais-brésilien) ou « claque ».",
+   "why": "part"
+  },
+  {
+   "statement": 1,
+   "source": "https://pt.wikipedia.org/wiki/Lambada",
+   "quote": "A lambada chega, então, a Porto Seguro e, ali, se desenvolve.",
+   "why": "part"
+  },
+  {
+   "statement": 2,
+   "source": "https://es.wikipedia.org/wiki/Lambada",
+   "quote": "Kaoma plagió la autoría de la composición a Los Kjarkas, dotándola no obstante de un estilo diferente.",
+   "why": "part"
+  },
+  {
+   "statement": 2,
+   "source": "https://fr.wikipedia.org/wiki/Lambada",
+   "quote": "Elle a été popularisée dans le monde par un tube français de l'été 1989, qui était un plagiat.",
+   "why": "part"
+  },
+  {
+   "statement": 3,
+   "source": "https://fr.wikipedia.org/wiki/Lambada",
+   "quote": "Lors de cette danse, les partenaires, corps contre corps, ondulent des hanches et des épaules et l'un des deux place de temps en temps un de ses genoux entre les jambes de l'autre.",
+   "why": "no"
+  }
+ ],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 0,
+  "hal": 1,
+  "eric": 0
+ }
+}

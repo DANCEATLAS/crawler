@@ -6,9 +6,9 @@
  "teacher": "DanceWithAbby",
  "teacher_key": "dancewithabby",
  "teacher_score": 35.7,
- "analysed_at": "2026-11-26T20:45:31Z",
+ "analysed_at": "2026-12-28T20:23:52Z",
  "url": "https://www.youtube.com/watch?v=Z5ZKDmc6sNE",
- "comments_read": 60,
+ "comments_read": 0,
  "schema": 3,
  "window": {
   "start_s": 0,
@@ -17,56 +17,60 @@
   "human_verified": false
  },
  "method": {
-  "teacher_system": "Abhilasha introduces the three aspects of waacking, breaks down the single arm roll step-by-step with imagery, and practises it across slow, medium, and fast tempos for both arms.",
-  "signature": "",
+  "teacher_system": "Abhilasha welcomes the learner, breaks down the single arm roll drill into precise visual and movement checkpoints, and practises it across slow, medium, and fast tempos on both right and left arms.",
+  "signature": "Using vivid imagery like imagining dust or a bug on the shoulder to shoot the arm away and using the shoulder blade as a springboard.",
   "screen": {
    "views": [
-    "front",
-    "side"
+    "front"
    ],
    "on_screen": [
-    "step_names",
     "captions"
    ],
    "editing": []
   },
   "practices": [
    {
+    "tag": "imagery",
+    "t": "1:56",
+    "what": "Imagine dust or a bug on your shoulder and shoot your arm away."
+   },
+   {
+    "tag": "imagery",
+    "t": "2:19",
+    "what": "Use the back of the shoulder as a springboard to create a rebound movement."
+   },
+   {
+    "tag": "imagery",
+    "t": "4:38",
+    "what": "Imagine a straight line in front of you and trace it with your hand during the roll."
+   },
+   {
     "tag": "chunking",
-    "t": "3:36",
-    "what": "Breaks down the arm roll into four individual picture positions to clarify the pathway."
-   },
-   {
-    "tag": "tempo_ramp",
-    "t": "6:40",
-    "what": "Increases the drilling speed from slow to medium and fast tempos for the right arm."
-   },
-   {
-    "tag": "repetition",
-    "t": "8:34",
-    "what": "Repeats continuous rounds of the drill at challenge speed without stopping."
+    "t": "5:50",
+    "what": "Break down the arm roll into eight distinct picture-by-picture counts."
    }
   ],
   "adaptations": [
    {
-    "t": "6:23",
-    "difficulty": "One arm feels stronger or less coordinated than the other.",
-    "adjustment": "Train your weaker side more so that both arms look equally graceful.",
+    "t": "6:24",
+    "difficulty": "One arm being stronger or more coordinated than the other",
+    "adjustment": "Train your weaker side more so both arms look equally graceful.",
     "kind": "other"
    },
    {
-    "t": "8:09",
-    "difficulty": "Going fast makes it hard to fully extend arms before hitting the shoulder.",
-    "adjustment": "Take a shortcut over your head when going fast, but fully extend when going slow.",
-    "kind": "slower"
+    "t": "8:10",
+    "difficulty": "Not having enough time to fully extend arms when going fast",
+    "adjustment": "Take a shortcut by going straight over your head instead of fully extending back first.",
+    "kind": "other"
    }
   ],
   "entry_points": [
+   "watch_first",
    "feet_first"
   ],
   "pace": {
    "talk_vs_move": "balanced",
-   "seconds_before_first_movement": 104,
+   "seconds_before_first_movement": 144,
    "pieces_taught": 1
   },
   "mentor": {
@@ -87,55 +91,16 @@
    ]
   },
   "learner_voice": {
-   "struggles": [
-    {
-     "theme": "Fast tempo is too tough and hard to follow on day one",
-     "tag": "other",
-     "count": 3
-    },
-    {
-     "theme": "Fast tempo makes waacking lose its cool posing look",
-     "tag": "other",
-     "count": 1
-    },
-    {
-     "theme": "Trouble finding the mentioned app in description",
-     "tag": "other",
-     "count": 4
-    }
-   ],
-   "clicked": [
-    {
-     "theme": "Well explained and easy to learn step by step",
-     "tag": "other",
-     "count": 6
-    }
-   ],
-   "requests": [
-    {
-     "theme": "Ask for more waacking tutorials and part 3",
-     "tag": "other",
-     "count": 6
-    },
-    {
-     "theme": "Request specific song tutorials and 360 hand rolls",
-     "tag": "other",
-     "count": 5
-    }
-   ],
-   "meant": [
-    {
-     "theme": "Express deep gratitude and love for the positive teaching vibes",
-     "tag": "other",
-     "count": 25
-    }
-   ]
+   "struggles": [],
+   "clicked": [],
+   "requests": [],
+   "meant": []
   },
-  "limits": "The video only covers the single arm roll aspect of waacking and does not show partner work or footwork."
+  "limits": "Only the first ten minutes of the tutorial video were available, covering the single arm roll drill."
  },
  "kind": "lesson",
  "status": "ok",
- "attempts": 1,
+ "attempts": 2,
  "mentor_look": {
   "at": "2026-11-26T20:48:10Z",
   "attempts": 1,

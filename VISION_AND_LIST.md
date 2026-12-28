@@ -1,6 +1,6 @@
 # Dance Atlas: what it is for, and the whole list
 
-_The machine wrote this page on 2026-12-27 from `pipeline/purpose.py` and `pipeline_state/checklist.json`. It is made to be read in full at the start of every session (`LEDGER.md`, rule 19): first what the product is for, then every line of the list kept by hand, with its state. Having read it, the session says, unasked, what brings the product closer to the vision. Nothing here is written by hand. The longer copies: `LEDGER.md`, "What this is for"; `CHECKLIST.md`, every line with what is not understood about it._
+_The machine wrote this page on 2026-12-28 from `pipeline/purpose.py` and `pipeline_state/checklist.json`. It is made to be read in full at the start of every session (`LEDGER.md`, rule 19): first what the product is for, then every line of the list kept by hand, with its state. Having read it, the session says, unasked, what brings the product closer to the vision. Nothing here is written by hand. The longer copies: `LEDGER.md`, "What this is for"; `CHECKLIST.md`, every line with what is not understood about it._
 
 ## What it is for
 
@@ -73,7 +73,7 @@ The product, as the owner defined it on 13 December: the best teacher, with the 
 | part | state | lines it rests on | work | in part | do not |
 |---|---|---|---|---|---|
 | **L0.1** The best teacher | partial | 271 | 12 | 211 | 48 |
-| **L0.2** The widest knowledge | partial | 329 | 26 | 96 | 207 |
+| **L0.2** The widest knowledge | partial | 331 | 26 | 96 | 209 |
 | **L0.3** Its behaviour fitted to each person | nothing | 113 | 4 | 27 | 82 |
 | **L0.4** People want to keep using it | nothing | 63 | 2 | 8 | 53 |
 
@@ -95,8 +95,8 @@ _Counted every night by `places` from the map kept by hand (`pipeline_state/plac
 
 1. The places: 86 places where knowledge about dances lives are on the map, in 15 kinds. The night reads 19. 24 are free to read and are not read; 8 wait for a step of the owner's; 19 are closed; 16 were never asked.
 2. The taking: of the 19 places read, what the place says is taken from 11; 3 are read only for whether they state what a profile already states; 5 are only looked at or measured.
-3. The one body: of 1605 published dances, 673 are known in one way only, by words. Two kinds of source speak of the same subject of a dance 4286 times, and nothing compares them 3725 times. Of 10772 statements in words, 99 are held by a second kind of source.
-4. To the agent: 254 dances have a small ready file for an agent; 254 of those files say, subject by subject, what stands behind what they state, and in 116 a second kind of source holds something; 0 agents were ever given the door.
+3. The one body: of 1605 published dances, 671 are known in one way only, by words. Two kinds of source speak of the same subject of a dance 4294 times, and nothing compares them 3680 times. Of 10771 statements in words, 99 are held by a second kind of source.
+4. To the agent: 255 dances have a small ready file for an agent; 255 of those files say, subject by subject, what stands behind what they state, and in 119 a second kind of source holds something; 0 agents were ever given the door.
 
 **The walls, and whose each is to move**
 - The assistant works only when the owner writes, and once a month. The night's machine repeats what it was built to do; it does not make itself better. _The owner's: regular work for the assistant, once the next wall has moved_
@@ -111,7 +111,8 @@ _Counted every night by `places` from the map kept by hand (`pipeline_state/plac
 
 ## What moved in the last seven days
 
-better: 66, worse: 9, new: 142, gone: 0
+better: 58, worse: 9, new: 119, gone: 0
+- better: **X.chair.rights_lawyer** from nothing to partial (2026-12-28)
 - better: **N.stage.feet** from unknown to nightly (2026-12-27)
 - better: **X.chair.childrens_safety_regulator** from nothing to partial (2026-12-27)
 - better: **A11.18.6** from paper to partial (2026-12-27)
@@ -121,19 +122,18 @@ better: 66, worse: 9, new: 142, gone: 0
 - better: **A11.25** from paper to nightly (2026-12-27)
 - better: **A11.24** from paper to nightly (2026-12-27)
 - better: **C7.6** from paper to partial (2026-12-27)
-- better: **C7.5** from paper to nightly (2026-12-27)
-- and 65 more: `CHECKLIST.md` has each
+- and 57 more: `CHECKLIST.md` has each
 
 ## What waits for a session
 
-- Lines the machine proposed and a second model confirmed, to be adopted or thrown out by a session: 19.
+- Lines the machine proposed and a second model confirmed, to be adopted or thrown out by a session: 21.
   - **P5.m1** Joint stress metrics for specific physical conditions like prosthetic hips are mapped to ensure safe movement instruction.
   - **T12.m1** A defined set of benchmark dialogue prompts that test the agent's ability to handle frustration and confusion.
   - **T12.m2** A grading script that checks if the agent's replies violate any safety or medical advice rules.
   - **E5.m1** Recognizing a bored learner who has not yet walked away
   - **X1.6.1.m1** Each fact carries its precise geographic place, date of record, cultural group, and specific dance variant version.
-  - and 14 more: `CHECKLIST.md` has each
-- Candidates of the red team waiting for a judgement: 55.
+  - and 16 more: `CHECKLIST.md` has each
+- Candidates of the red team waiting for a judgement: 59.
 - Lines never gone over by a session: 814.
 - What only the owner can decide, and is not decided:
   - **Q3** How many dances must stand ready at the launch: all that may be taught, or a first set that is whole? (never put to him)
@@ -668,8 +668,8 @@ Each is bound to a thing the machine makes or keeps (a stage of the night, a sub
 - `practice`: 43 lines: 0 work, 43 in part, 0 do not
 - `drill`: 40 lines: 4 work, 18 in part, 18 do not
 - `card`: 29 lines: 0 work, 14 in part, 15 do not
-- `chair`: 27 lines: 0 work, 16 in part, 11 do not
+- `chair`: 27 lines: 0 work, 17 in part, 10 do not
 - `watch`: 19 lines: 0 work, 8 in part, 11 do not
 - `workflow`: 13 lines: 0 work, 0 in part, 13 do not
 
-_This page is 76855 characters long. The limit a session chose for it is 80000: past that, it is no longer read in full by rule, and the page or the limit has to change._
+_This page is 76874 characters long. The limit a session chose for it is 80000: past that, it is no longer read in full by rule, and the page or the limit has to change._

@@ -6,8 +6,8 @@
  "what_this_is": "the music card of this dance; music_cards.json says what a card is, what would fill each missing point, and what is never done",
  "points": {
   "held": 0,
-  "one_witness": 7,
-  "missing": 22
+  "one_witness": 9,
+  "missing": 20
  },
  "a_first_piece_could_be_asked_for": false,
  "the_music": {
@@ -58,7 +58,18 @@
    "state": "missing"
   },
   "where_the_steps_land": {
-   "state": "missing"
+   "state": "one witness",
+   "value": [
+    {
+     "step": "Kpanlogo basic step",
+     "counts": "a-p",
+     "teacher": "AllAroundThisWorld",
+     "lesson": "vQ7HYh9yZjc"
+    }
+   ],
+   "witnesses": [
+    "the teacher AllAroundThisWorld, in a filmed lesson"
+   ]
   },
   "beat_grids": {
    "state": "missing"
@@ -126,7 +137,36 @@
  },
  "teaching": {
   "calls": {
-   "state": "missing"
+   "state": "one witness",
+   "value": [
+    {
+     "call": "hands apart",
+     "teachers": 1
+    },
+    {
+     "call": "hands on chest",
+     "teachers": 1
+    },
+    {
+     "call": "hands outstretched",
+     "teachers": 1
+    },
+    {
+     "call": "hands sideways",
+     "teachers": 1
+    },
+    {
+     "call": "hands up",
+     "teachers": 1
+    },
+    {
+     "call": "one hand forward",
+     "teachers": 1
+    }
+   ],
+   "witnesses": [
+    "teachers, in filmed lessons"
+   ]
   },
   "own_called_instruction": {
    "state": "missing"
@@ -150,5 +190,5 @@
   "the_tradition_is_named": "Ghana, Africa",
   "inscribed_by_unesco": null
  },
- "updated": "2026-12-18"
+ "updated": "2026-12-28"
 }

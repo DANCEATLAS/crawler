@@ -1,35 +1,49 @@
 {
  "contract": "da_redteam_v1",
  "what_this_is": "The red team's nightly hunt for what nobody has named. Each night one chair (someone who would see what we do not) is seated before one part of the vision, shown what the library holds there and the gaps already known, and asked by two different free models what is missing. What a chair names is a candidate: it is not believed until a working session confirms it with a figure and enters it in the register (VULNERABILITIES.md). Nothing here reaches a learner.",
- "nights": 16,
+ "nights": 17,
  "tonight": {
   "sat": true,
-  "chair": "childrens_safety_regulator",
-  "who": "a regulator of children's safety online and of machines that befriend children",
-  "part": "person",
+  "chair": "rights_lawyer",
+  "who": "a lawyer of music, film and choreography rights in several countries",
+  "part": "body_and_eyes",
   "models": [
    "gemini-3.5-flash-lite",
    "gemini-3.1-flash-lite"
   ],
-  "named": 7,
-  "new": 7,
-  "named_again": 0,
+  "named": 5,
+  "new": 4,
+  "named_again": 1,
   "said_again_what_is_known": 0
  },
  "next": {
-  "chair": "rights_lawyer",
-  "part": "body_and_eyes"
+  "chair": "privacy_officer",
+  "part": "ground"
  },
  "candidates": {
-  "named_so_far": 88,
-  "waiting_for_a_judgement": 55,
+  "named_so_far": 92,
+  "waiting_for_a_judgement": 59,
   "confirmed": 13,
   "already_known": 17,
   "dismissed": 3,
   "named_by_two_chairs": 0,
-  "named_by_two_models": 0
+  "named_by_two_models": 1
  },
  "waiting": [
+  {
+   "id": "R89",
+   "what": "Moral rights waivers for teaching modified regional folk choreography in foreign jurisdictions.",
+   "why": "Fails the launch by exposing the platform to immediate injunctions under droit moral statutes protecting integrity of traditional works.",
+   "fill": "A treaty compliance database tracking Berne Convention Article 6bis adoption levels across target markets.",
+   "count": "142 countries analyzed",
+   "chairs": [
+    "rights_lawyer"
+   ],
+   "models": [
+    "gemini-3.1-flash-lite",
+    "gemini-3.5-flash-lite"
+   ]
+  },
   {
    "id": "R34",
    "what": "Micro-timing swing and rubato data for traditional steps",
@@ -536,19 +550,6 @@
    "models": [
     "gemini-3.1-flash-lite"
    ]
-  },
-  {
-   "id": "R73",
-   "what": "The mapping of musical dynamics (crescendo/decrescendo) to corresponding dance intensity or movement volume.",
-   "why": "A dancer who moves with constant force regardless of music dynamics fails the aesthetic and emotional intent of the dance.",
-   "fill": "Volume and intensity modulation rules per dance style.",
-   "count": "1175 dance styles.",
-   "chairs": [
-    "motion_engineer"
-   ],
-   "models": [
-    "gemini-3.1-flash-lite"
-   ]
   }
  ],
  "the_team_measures_itself": {
@@ -696,33 +697,36 @@
     "waiting": 7,
     "sat": 1,
     "to_replace": false
+   },
+   "rights_lawyer": {
+    "named": 4,
+    "confirmed": 0,
+    "already_known": 0,
+    "dismissed": 0,
+    "waiting": 4,
+    "sat": 1,
+    "to_replace": false
    }
   },
   "models": {
    "gemini-3.5-flash-lite": {
-    "named": 35,
+    "named": 36,
     "confirmed": 4,
     "already_known": 6,
     "dismissed": 2,
-    "waiting": 23
+    "waiting": 24
    },
    "gemini-3.1-flash-lite": {
-    "named": 53,
+    "named": 57,
     "confirmed": 9,
     "already_known": 11,
     "dismissed": 1,
-    "waiting": 32
+    "waiting": 36
    }
   },
   "chairs_to_replace": []
  },
  "chairs_named_as_missing": [
-  {
-   "by": "musician_of_the_style",
-   "model": "gemini-3.5-flash-lite",
-   "on": "2026-12-20",
-   "who": "An instrument maker who understands how humidity and wood change the living tone of an ensemble."
-  },
   {
    "by": "musician_of_the_style",
    "model": "gemini-3.1-flash-lite",
@@ -788,6 +792,12 @@
    "model": "gemini-3.1-flash-lite",
    "on": "2026-12-27",
    "who": "A pediatric biomechanics and digital child protection expert."
+  },
+  {
+   "by": "rights_lawyer",
+   "model": "gemini-3.1-flash-lite",
+   "on": "2026-12-28",
+   "who": "International Intellectual Property Attorney specializing in Choreo-choreographic copyright."
   }
  ],
  "said_to_be_wrong": [
@@ -816,5 +826,5 @@
    "says": "I6. The glasses cannot see the dancer. (Glasses with outward-facing depth sensors already see the user's lower body and feet through wide-angle stereo IR lenses.)"
   }
  ],
- "updated": "2026-12-27"
+ "updated": "2026-12-28"
 }

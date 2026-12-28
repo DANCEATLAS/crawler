@@ -1,0 +1,114 @@
+{
+ "slug": "kazbeguri",
+ "version": 4,
+ "fingerprint": "408db66fc44de884",
+ "asked_at": "2026-12-28T20:59:48Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Georgian_dance",
+   "kind": "encyclopedia",
+   "chars": 10229
+  },
+  {
+   "url": "https://fr.wikipedia.org/wiki/Danse_traditionnelle_géorgienne",
+   "kind": "encyclopedia",
+   "chars": 8000
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of this dance with its year changed",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "Kazbeguri originated in the Kazbegi Municipality located in the Caucasus Mountains of Georgia.",
+   "stands_on": "https://en.wikipedia.org/wiki/Georgian_dance",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The dance was created to portray the rough and cold climate of the mountains through strictness, vigor, and stomping.",
+   "stands_on": "https://en.wikipedia.org/wiki/Georgian_dance",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Kazbeguri is primarily performed by male dancers.",
+   "stands_on": "https://en.wikipedia.org/wiki/Georgian_dance",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The costumes worn in Kazbeguri consist of long black shirts, black trousers, black boots, and black headgear.",
+   "stands_on": "https://en.wikipedia.org/wiki/Georgian_dance",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Instruments accompanying Kazbeguri include bagpipes, panduri, a changi, and drums.",
+   "stands_on": "https://en.wikipedia.org/wiki/Georgian_dance",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "In the French tradition documentation, Kazbeguri is recorded as a dance of the Kazbegi mountain region performed by men with vigorous and rigorous gestures in a cold atmosphere.",
+   "stands_on": "https://fr.wikipedia.org/wiki/Danse_traditionnelle_géorgienne",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The Georgian National Ballet was founded in 1945 by Iliko Sukhishvili and Nino Ramishvili, popularizing Georgian dance internationally.",
+   "stands_on": "https://fr.wikipedia.org/wiki/Danse_traditionnelle_géorgienne",
+   "said_too": [],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 4,
+  "names_nothing": 0,
+  "from_its_own_source": 0,
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 5,
+  "same": 0,
+  "otherwise": 0,
+  "part": 2,
+  "no": 0,
+  "the_two_differed": 1,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [
+  {
+   "statement": 0,
+   "source": "https://fr.wikipedia.org/wiki/Danse_traditionnelle_géorgienne",
+   "quote": "Les danses portent souvent un nom dérivé des régions où elles sont nées, comme Adjarouli (Adjarie), Kazbegouri  (Kazbegui)",
+   "why": "part"
+  },
+  {
+   "statement": 5,
+   "source": "https://en.wikipedia.org/wiki/Georgian_dance",
+   "quote": "Kazbeguri (ყაზბეგური) originated in the Kazbegi Municipality in Caucasus Mountains of Georgia. The dance was created to portray the cold and rough climate of the mountains, shown through the vigor and the strictness of the movements and foo",
+   "why": "the two readers differed"
+  },
+  {
+   "statement": 6,
+   "source": "https://en.wikipedia.org/wiki/Georgian_dance",
+   "quote": "The dance was popularized by the founders of the Georgian National Ballet, Iliko Sukhishvili, and his wife, Nino Ramishvili.",
+   "why": "part"
+  }
+ ],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 0,
+  "hal": 0,
+  "eric": 0
+ }
+}

@@ -1,86 +1,84 @@
 # Ganggangsullae — episode pack
 
-*Status: draft · built 2026-12-26 · judge 10.0 · 10/10 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-28 · judge 10.0 · 8/8 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; the hero video's vision check; licensed images (3 needed); licensed reference footage
+**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; the hero video's vision check; licensed images (3 needed); licensed reference footage
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)
-**Say it:** Ganggangsullae, Ganggang suwollae, Gwanggwangsullae, Circle dance of Jeolla, Kanggangsullae
+**Say it:** Ganggangsullae, Ganggangsuwollae, Gwanggwangsullae, Kanggangsullae, Circle dance of Jeolla
 
 ## Episode 1 · Meet Ganggangsullae · 9 min
 
 ### 1. Cold open (35 s) · `hook`
-NARRATION: The Harvest Moon Deception: Dance of the Shadow Army
-NARRATION: This is Ganggangsullae. Ancient origins; formalized 16th century.
+NARRATION: Dancing Under the Harvest Moon
+NARRATION: This is Ganggangsullae. Ancient origins, codified in 16th century.
 ON SCREEN: Hero video, first 10 seconds (6D73WBzzEG4)
-ON SCREEN: Title card: Ganggangsullae · South Korea · Ancient origins; formalized 16th century
+ON SCREEN: Title card: Ganggangsullae · South Korea · Ancient origins, codified in 16th century
 MUSIC: theme (30 s)
 
 ### 2. Where and when (70 s) · `where`
-NARRATION: Origins of Ganggangsullae trace back to ancient agrarian fertility rites in the southwestern Korean peninsula.
-NARRATION: Early references in the Chinese historical text Sanguozhi describe Mahan harvest festivals where villagers linked hands, stamped the ground, and swayed their torsos in unison.
+NARRATION: Ganggangsullae traces its lineage to ancient fertility and harvest ceremonies celebrated beneath the brightest full moon in southwestern Korea.
+NARRATION: Accounts in the Chinese Chronicles of the Three Kingdoms (Sanguozhi) describe Mahan villagers dancing in circles after the harvest, stamping their feet and swaying.
 ON SCREEN: Map: South Korea · East Asia
 ON SCREEN: Image 1 with attribution
 MUSIC: underscore
 
 ### 3. When it is danced (60 s) · `occasion`
-NARRATION: The core occasion for Ganggangsullae is Chuseok, the eighth lunar month Korean thanksgiving harvest, though it is also danced on New Year's Day, Daeboreum, and Dano.
-NARRATION: The central circle represents the full moon, invoking lunar energy to pray for bountiful harvests and village fertility.
-NARRATION: Beyond agricultural rites, the gathering historically fostered female solidarity, equality, and mutual emotional release, giving rural women an unobstructed channel to voice marital grievances, economic strain, and familial longing.
+NARRATION: Ganggangsullae is primarily danced during Chuseok (the harvest festival in the eighth lunar month) and Daeboreum, celebrating fertility, community survival, and agricultural abundance.
+NARRATION: Beyond agricultural ritual, the event functioned as a release from strict patriarchal confinement during the Joseon period, enabling women to openly sing about their difficulties, marital troubles, domestic burdens, and personal longings.
 NARRATION: Today it is a living tradition.
 ON SCREEN: Footage — MISSING (use images)
 MUSIC: underscore
 
 ### 4. Watch it (75 s) · `watch`
-NARRATION: The dance begins with participants linking hands to form a circle (wonmu).
-NARRATION: Dancers hold hands with the back of the right hand facing upward and the palm of the left hand facing upward.
-NARRATION: The progression starts with slow, measured walking where the heel strikes the ground first.
-NARRATION: Watch for Wonmu, Giwa-bapgi, Gatekeeper Play.
+NARRATION: The performance starts with dancers linking hands to form a circular wonmu under the leadership of a primary singer.
+NARRATION: Dancers connect with the back of the right hand placed on top and the left palm facing upward, moving in a steady circle.
+NARRATION: Steps begin at a slow pace where each dancer touches the heel to the ground first before rolling onto the foot.
+NARRATION: Watch for Wonmu, Gatekeeper Play, Stomping Roof Tile.
 ON SCREEN: Hero video full screen, 30–45 s (6D73WBzzEG4)
 ON SCREEN: Captions name each signature move as it appears
-ON SCREEN: Formation: Circle (wonmu) rotating in counterclockwise or clockwise directions, folding into spirals, nested rings, and parallel lines
+ON SCREEN: Formation: Full circle (wonmu) transforming into spirals, concentric circles, variable rings, straight lines, and re-forming into a circle
 MUSIC: diegetic (the video's own sound), underscore under narration
 
 ### 5. Listen (70 s) · `music`
-NARRATION: Ganggangsullae music is rooted in the rhythmic cycles of jangdan, modeled upon the natural rise and fall of human respiration.
-NARRATION: Performances progress continuously across three principal tempo stages: the slow jinyangjo, the moderate jungmori (or jungjungmori), and the rapid jajinmori.
-NARRATION: Listen for the Janggu (hourglass drum), Buk (barrel drum), A cappella female vocals.
-NARRATION: The pulse is Compound triple or cyclic jangdan metric structures.
-NARRATION: Unaccompanied or drum-anchored female voices trading solo verses with a surging unison refrain of 'ganggangsullae'. The percussion relies on the rhythmic breathing of the janggu drum, steadily quickening from a low, measured step into an ecstatic, running cadence.
+NARRATION: Traditionally performed unaccompanied by instruments and driven solely by women's voices, modern festival presentations frequently feature percussion instruments including the hourglass janggu and the barrel drum buk.
+NARRATION: The vocal performance follows a responsorial minyo format: the lead singer improvises verses (maegineun-sori) and the assembly sings the fixed refrain 'ganggangsullae' (banneun-sori).
+NARRATION: Listen for the Janggu, Buk.
+NARRATION: Resonant vocal call-and-response carrying unamplified female voices over night air, punctuated by the rhythmic strike of the hourglass janggu and barrel drum buk as tempo accelerates from a steady walking pulse to an urgent driving sprint.
 ON SCREEN: Instrument names on screen as each is mentioned
 ON SCREEN: Verified recording — MISSING
-ON SCREEN: Waveform or rhythm-pattern graphic: Jangdan rhythmic cycles shifting across jinyangjo, jungmori, and jajinmori
+ON SCREEN: Waveform or rhythm-pattern graphic: Cyclic jangdan rhythmic progressions shifting from jinyangjo (slow) through jungmori/jungjungmori (moderate) to jajinmori (fast)
 MUSIC: the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original
-NEEDS: tempo
+NEEDS: tempo, meter
 
 ### 6. The costume and the setting (60 s) · `costume`
-NARRATION: Ganggangsullae is traditionally staged outdoors under the open sky beneath the brightest full moon of the year, particularly during the Chuseok autumn harvest festival and Daeboreum.
-NARRATION: Dancers wear traditional Korean hanbok clothing.
-NARRATION: The setting historically focused on open coastal hilltops, village gathering grounds, and mountainous ridges overlooking the sea in South Jeolla Province.
+NARRATION: The dance is performed outdoors at night, traditionally staged on fields, hillsides, or village squares under the autumn full moon of Chuseok and the lunar festival Daeboreum.
+NARRATION: Performers wear traditional Korean dress (hanbok), consisting of full skirts and jackets that flow with circular and linear group movements.
+NARRATION: The moonlit night setting was historically vital, granting village women privacy and freedom of movement outside the view of everyday domestic authority.
 ON SCREEN: Image gallery: 2 licensed images with attribution
 ON SCREEN: Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'
 MUSIC: underscore
 NEEDS: images
 
 ### 7. The people (60 s) · `people`
-NARRATION: Admiral Yi Sun-sin is prominently associated with the tradition through the 16th-century defense strategy employing circling women on coastal promontories to repel foreign invaders.
-NARRATION: Modern preservation leaders noted in festival organization and transmission include Lee Keun Young and Cho Moonkyu.
-NARRATION: Ganggangsullae is indigenous to the southwestern coastal territory of South Jeolla Province, flourishing across Haenam, Boseong, Goheung, Muan, Gangjin, and the islands of Jindo and Wando.
-NARRATION: Rooted in Mahan seasonal rituals and documented across two millennia of Korean folklore, Ganggangsullae was designated National Intangible Cultural Heritage No. 8 in 1966.
+NARRATION: Admiral Yi Sun-sin is traditionally associated with the dance during the 1592 Imjin War, when he deployed women circling Mount Okmae in men's uniforms to project military strength.
+NARRATION: Contemporary cultural directors noted in historical records include festival leaders Lee Keun Young and Cho Moonkyu, who have presented and documented the pacifying and communal traditions of the full moon festivals.
+NARRATION: The dance is deeply rooted in the coastal districts and islands of South Jeolla Province, especially Jindo Island, Wando, Haenam, Boseong, Goheung, Muan, and Gangjin.
+NARRATION: Ganggangsullae belongs to the hereditary lineage of Korean agricultural minyo and folk ritual arts originating in ancient Mahan harvest rites.
 ON SCREEN: Names on screen as they are spoken
 ON SCREEN: Variant names as a small list
 MUSIC: underscore
 
 ### 8. Family tree (40 s) · `family`
-NARRATION: Ganggangsullae is shares music of Chuseok: Ganggangsullae serves as the definitive communal ritual and musical performance of the Korean Chuseok harvest holiday.
-NARRATION: Ganggangsullae is parent of Minyo: The musical foundation of Ganggangsullae belongs to the traditional Korean minyo folk song tradition.
+NARRATION: Ganggangsullae is parent of Minyo: Ganggangsullae singing uses the traditional tosok minyo call-and-response vocal structure.
+NARRATION: Ganggangsullae is shares music of Chuseok: The dance is the central musical and cultural performance associated with the Korean Chuseok harvest holiday.
 ON SCREEN: Graph: the connections with their relation labels
 MUSIC: underscore
 
 ### 9. Try one step (60 s) · `first_step`
-NARRATION: Before we go, one step. Wonmu handhold: Place back of right hand upward and left palm upward to clasp neighbors' hands in a continuous circle
-NARRATION: Heel-lead walking: Step forward along the perimeter of the circle touching the heel to the ground first at jinyangjo tempo
+NARRATION: Before we go, one step. Link hands in a circle placing the back of the right hand above and the palm of the left hand above
+NARRATION: Step slowly in circle walking heel-first onto the ground
 NARRATION: Count it: 1-2-3-4 / 5-6-7-8.
 NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
@@ -88,7 +86,7 @@ ON SCREEN: Count on screen
 MUSIC: lesson_slow
 
 ### 10. Until next time (25 s) · `close`
-NARRATION: Under the full harvest moon of Chuseok, Korean women break Joseon-era social bonds to form an accelerating circle of song, subterfuge, and survival.
+NARRATION: On the full moon of Chuseok, Korean village women broke the silence of Confucian confinement to claim the night in a spiraling circle of song and strength.
 NARRATION: Sources: 6 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
@@ -102,33 +100,33 @@ ON SCREEN: Instructor front view, name of the chapter, the three things you will
 MUSIC: theme (10 s) then silence
 
 ### 2. Body and posture (60 s) · `body`
-NARRATION: Upright communal posture during walking and running; hinged bent back with lowered head when forming bases for tile walking
-NARRATION: Handclasp with back of right hand facing upward and palm of left hand facing upward
-NARRATION: Rhythmic swaying forward and backward aligned with the breath-driven jangdan pulse
+NARRATION: Upright while walking and running in circle; bent forward at the waist with heads tucked down during bridge-building figures
+NARRATION: Right hand placed over neighbor's hand with back facing upward; left hand underneath with palm facing upward; elevated two-hand arches during gate figures
+NARRATION: Rhythmic swaying of the upper body backward and forward as recorded in ancient Mahan lineage; stable horizontal spine when supporting partners in Stomping Roof Tile
 ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3-4 / 5-6-7-8. The meter is Compound triple or cyclic jangdan metric structures.
-NARRATION: Rhythm pattern: Jangdan rhythmic cycles shifting across jinyangjo, jungmori, and jajinmori.
+NARRATION: Count: 1-2-3-4 / 5-6-7-8.
+NARRATION: Rhythm pattern: Cyclic jangdan rhythmic progressions shifting from jinyangjo (slow) through jungmori/jungjungmori (moderate) to jajinmori (fast).
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
 ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
-NEEDS: tempo
+NEEDS: tempo, meter
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Wonmu handhold: Place back of right hand upward and left palm upward to clasp neighbors' hands in a continuous circle
-NARRATION: Step 2: Heel-lead walking: Step forward along the perimeter of the circle touching the heel to the ground first at jinyangjo tempo
-NARRATION: Footwork from the sources: Heel contacts the floor first during walking steps; knees lift high while legs remain gathered close together during running steps
+NARRATION: Step 1: Link hands in a circle placing the back of the right hand above and the palm of the left hand above
+NARRATION: Step 2: Step slowly in circle walking heel-first onto the ground
+NARRATION: Footwork from the sources: Walking steps land heel-first; running steps require raising knees high while keeping legs drawn closely together
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4 / 5-6-7-8 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Step 3: Accelerated running: Transition into a running stride, raising knees high while keeping legs close together as tempo shifts to jajinmori
-NARRATION: Step 4: Gatekeeper formation: First two dancers form an overhead arch while following dancers pass under in a single file
+NARRATION: Step 3: Accelerate into a running step, raising knees high without opening the legs widely
+NARRATION: Step 4: Pass through arched arms in Gatekeeper Play as consecutive pairs form new gates
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4 / 5-6-7-8 · repetitions: 3
@@ -142,7 +140,7 @@ ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-NARRATION: Do not widen legs excessively during the running phase; do not invert handhold positions; avoid unstable weight transfer during roof-tile walking
+NARRATION: Avoid taking wide strides during the running phase; do not step flat-footed during the slow walking opening
 NARRATION: Teachers of this dance warn against: getting the beat for clapping and jumping confused
 NARRATION: Teachers of this dance warn against: hips or chest sticking out
 NARRATION: Teachers of this dance warn against: spreading out chest or shoulders too much
@@ -158,7 +156,7 @@ MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
 NARRATION: You can now: the first steps of Ganggangsullae.
-NARRATION: The core occasion for Ganggangsullae is Chuseok, the eighth lunar month Korean thanksgiving harvest, though it is also danced on New Year's Day, Daeboreum, and Dano.
+NARRATION: Ganggangsullae is primarily danced during Chuseok (the harvest festival in the eighth lunar month) and Daeboreum, celebrating fertility, community survival, and agricultural abundance.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
@@ -173,31 +171,31 @@ ON SCREEN: Instructor front view, name of the chapter, the three things you will
 MUSIC: theme (10 s) then silence
 
 ### 2. Body and posture (60 s) · `body`
-NARRATION: Upright communal posture during walking and running; hinged bent back with lowered head when forming bases for tile walking
-NARRATION: Handclasp with back of right hand facing upward and palm of left hand facing upward
-NARRATION: Rhythmic swaying forward and backward aligned with the breath-driven jangdan pulse
+NARRATION: Upright while walking and running in circle; bent forward at the waist with heads tucked down during bridge-building figures
+NARRATION: Right hand placed over neighbor's hand with back facing upward; left hand underneath with palm facing upward; elevated two-hand arches during gate figures
+NARRATION: Rhythmic swaying of the upper body backward and forward as recorded in ancient Mahan lineage; stable horizontal spine when supporting partners in Stomping Roof Tile
 ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3-4 / 5-6-7-8. The meter is Compound triple or cyclic jangdan metric structures.
-NARRATION: Rhythm pattern: Jangdan rhythmic cycles shifting across jinyangjo, jungmori, and jajinmori.
+NARRATION: Count: 1-2-3-4 / 5-6-7-8.
+NARRATION: Rhythm pattern: Cyclic jangdan rhythmic progressions shifting from jinyangjo (slow) through jungmori/jungjungmori (moderate) to jajinmori (fast).
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
 ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
-NEEDS: tempo
+NEEDS: tempo, meter
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Tile walking: Base dancers bend forward with lowered heads in a line while one dancer walks along their lower backs flanked by two hand-holders
+NARRATION: Step 1: Bend at the waist with heads lowered to form a firm bridge for Stomping Roof Tile as two partners hold the walker's hands
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4 / 5-6-7-8 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Wonmu: Counterclockwise rotating circular walking and running
-NARRATION: Giwa-bapgi: Stomping Roof Tile where dancers stoop in a line while one person walks across their lower backs
+NARRATION: Wonmu: Counterclockwise or clockwise main circular dance holding hands and circling beneath the moon
+NARRATION: Gatekeeper Play: Dancers pass under an arch made by the lead pair, with each following pair raising arms to extend the tunnel
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -212,7 +210,7 @@ ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-NARRATION: Do not widen legs excessively during the running phase; do not invert handhold positions; avoid unstable weight transfer during roof-tile walking
+NARRATION: Avoid taking wide strides during the running phase; do not step flat-footed during the slow walking opening
 NARRATION: Teachers of this dance warn against: getting the beat for clapping and jumping confused
 NARRATION: Teachers of this dance warn against: hips or chest sticking out
 NARRATION: Teachers of this dance warn against: spreading out chest or shoulders too much
@@ -221,14 +219,14 @@ MUSIC: silence
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4 / 5-6-7-8.
-NARRATION: Full tempo, the whole sequence, twice. Formation: Circle (wonmu) rotating in counterclockwise or clockwise directions, folding into spirals, nested rings, and parallel lines
+NARRATION: Full tempo, the whole sequence, twice. Formation: Full circle (wonmu) transforming into spirals, concentric circles, variable rings, straight lines, and re-forming into a circle
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
 NARRATION: You can now: the building the dance of Ganggangsullae.
-NARRATION: Admiral Yi Sun-sin is prominently associated with the tradition through the 16th-century defense strategy employing circling women on coastal promontories to repel foreign invaders.
+NARRATION: Admiral Yi Sun-sin is traditionally associated with the dance during the 1592 Imjin War, when he deployed women circling Mount Okmae in men's uniforms to project military strength.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
@@ -243,31 +241,31 @@ ON SCREEN: Instructor front view, name of the chapter, the three things you will
 MUSIC: theme (10 s) then silence
 
 ### 2. Body and posture (60 s) · `body`
-NARRATION: Upright communal posture during walking and running; hinged bent back with lowered head when forming bases for tile walking
-NARRATION: Handclasp with back of right hand facing upward and palm of left hand facing upward
-NARRATION: Rhythmic swaying forward and backward aligned with the breath-driven jangdan pulse
+NARRATION: Upright while walking and running in circle; bent forward at the waist with heads tucked down during bridge-building figures
+NARRATION: Right hand placed over neighbor's hand with back facing upward; left hand underneath with palm facing upward; elevated two-hand arches during gate figures
+NARRATION: Rhythmic swaying of the upper body backward and forward as recorded in ancient Mahan lineage; stable horizontal spine when supporting partners in Stomping Roof Tile
 ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3-4 / 5-6-7-8. The meter is Compound triple or cyclic jangdan metric structures.
-NARRATION: Rhythm pattern: Jangdan rhythmic cycles shifting across jinyangjo, jungmori, and jajinmori.
+NARRATION: Count: 1-2-3-4 / 5-6-7-8.
+NARRATION: Rhythm pattern: Cyclic jangdan rhythmic progressions shifting from jinyangjo (slow) through jungmori/jungjungmori (moderate) to jajinmori (fast).
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
 ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
-NEEDS: tempo
+NEEDS: tempo, meter
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Gatekeeper formation: First two dancers form an overhead arch while following dancers pass under in a single file
-NARRATION: Step 2: Tile walking: Base dancers bend forward with lowered heads in a line while one dancer walks along their lower backs flanked by two hand-holders
+NARRATION: Step 1: Pass through arched arms in Gatekeeper Play as consecutive pairs form new gates
+NARRATION: Step 2: Bend at the waist with heads lowered to form a firm bridge for Stomping Roof Tile as two partners hold the walker's hands
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4 / 5-6-7-8 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Gatekeeper Play: Paired dancers form hand arches for the remaining line to pass beneath sequentially
+NARRATION: Stomping Roof Tile: Dancers stoop forward in line to form a roof while one designated woman walks along their backs supported by two companions
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -282,7 +280,7 @@ ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-NARRATION: Do not widen legs excessively during the running phase; do not invert handhold positions; avoid unstable weight transfer during roof-tile walking
+NARRATION: Avoid taking wide strides during the running phase; do not step flat-footed during the slow walking opening
 NARRATION: Teachers of this dance warn against: getting the beat for clapping and jumping confused
 NARRATION: Teachers of this dance warn against: hips or chest sticking out
 NARRATION: Teachers of this dance warn against: spreading out chest or shoulders too much
@@ -291,14 +289,14 @@ MUSIC: silence
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4 / 5-6-7-8.
-NARRATION: Full tempo, the whole sequence, twice. Formation: Circle (wonmu) rotating in counterclockwise or clockwise directions, folding into spirals, nested rings, and parallel lines
+NARRATION: Full tempo, the whole sequence, twice. Formation: Full circle (wonmu) transforming into spirals, concentric circles, variable rings, straight lines, and re-forming into a circle
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
 NARRATION: You can now: the dancing it fully of Ganggangsullae.
-NARRATION: Rooted in Mahan seasonal rituals and documented across two millennia of Korean folklore, Ganggangsullae was designated National Intangible Cultural Heritage No. 8 in 1966.
+NARRATION: Ganggangsullae belongs to the hereditary lineage of Korean agricultural minyo and folk ritual arts originating in ancient Mahan harvest rites.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
@@ -306,7 +304,7 @@ MUSIC: theme (10 s)
 
 ## Music brief (original, copyright-free)
 
-Original instrumental composition in the musical world of Ganggangsullae (South Korea). Meter Compound triple or cyclic jangdan metric structures. Rhythm pattern: Jangdan rhythmic cycles shifting across jinyangjo, jungmori, and jajinmori. Instruments: Janggu (hourglass drum), Buk (barrel drum), A cappella female vocals. Vocal style: Responsorial folk singing (maegineun-sori lead call and banneun-sori group response). Form: Call-and-response minyo stanzas followed by the continuous choral refrain 'ganggangsullae'. Mood: communal, exhilarating, festive, lyrical, spirited. It should sound like this: Unaccompanied or drum-anchored female voices trading solo verses with a surging unison refrain of 'ganggangsullae'. The percussion relies on the rhythmic breathing of the janggu drum, steadily quickening from a low, measured step into an ecstatic, running cadence. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
+Original instrumental composition in the musical world of Ganggangsullae (South Korea). Rhythm pattern: Cyclic jangdan rhythmic progressions shifting from jinyangjo (slow) through jungmori/jungjungmori (moderate) to jajinmori (fast). Instruments: Janggu, Buk. Vocal style: Responsorial minyo singing with a lead caller (maegineun-sori) and full ensemble response (banneun-sori). Form: Call-and-response folk song starting with slow reflective couplets and accelerating toward a rapid communal refrain. Mood: communal, accelerating, spirited, lyrical, cathartic. It should sound like this: Resonant vocal call-and-response carrying unamplified female voices over night air, punctuated by the rhythmic strike of the hourglass janggu and barrel drum buk as tempo accelerates from a steady walking pulse to an urgent driving sprint. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
 
 Tracks: theme (cold open and closing, 30 s); underscore (narration bed, low dynamics, 180 s); lesson_slow (chapters: step practice, 240 s); lesson_full (chapters: dance it to the music, 240 s)
 
@@ -314,14 +312,14 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 
 ## Visual brief
 
-Narrator's wardrobe: the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources — from the sources: Ganggangsullae is traditionally staged outdoors under the open sky beneath the brightest full moon of the year, particularly during the Chuseok autumn harvest festival and Daeboreum. Dancers wear traditional Korean hanbok clothing. The setting historically focused on open coastal hilltops, village gathering grounds, and mountainous ridges overlooking the sea in South Jeolla Province.
+Narrator's wardrobe: neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
 Hero video: {'youtube_id': '6D73WBzzEG4', 'checked_by_vision_model': False, 'title': 'Ganggangsullae'}
 Images: 2 licensed — originally by photoren / Wikimedia Commons / CC BY 2.0 (CC BY 2.0); Gisling / Wikimedia Commons / CC BY-SA 4.0 (CC BY-SA 4.0)
 Footage: MISSING
-Motifs: Luminous full harvest moon rising over coastal mountain ridges, Swirling spectrum of traditional silk hanbok skirts, Intricate hand clasps linking palms and knuckles in unbroken chain, Overhead patterns showing the transition from circle to spiral to linear column
-Costume notes: Ganggangsullae is traditionally staged outdoors under the open sky beneath the brightest full moon of the year, particularly during the Chuseok autumn harvest festival and Daeboreum. Dancers wear traditional Korean hanbok clothing. The setting historically focused on open coastal hilltops, village gathering grounds, and mountainous ridges overlooking the sea in South Jeolla Province.
+Motifs: The glowing autumn full moon illuminating dark coastal mountains, Flowing hanbok skirts swirling in collective circular motion, Interlocked hands showing right-over-left clasping, A continuous human bridge formed by lowered backs during the roof tile game
+Costume notes: The dance is performed outdoors at night, traditionally staged on fields, hillsides, or village squares under the autumn full moon of Chuseok and the lunar festival Daeboreum. Performers wear traditional Korean dress (hanbok), consisting of full skirts and jackets that flow with circular and linear group movements. The moonlit night setting was historically vital, granting village women privacy and freedom of movement outside the view of everyday domestic authority.
 
 Rules: Generated imagery reconstructs costume and setting ONLY from the costume notes above and the licensed images; it is labelled 'reconstruction' on screen. No likeness of a real, named person. No sacred objects or ceremonies beyond what the sources describe. Licensed images and footage are shown with their attribution and licence text.
 

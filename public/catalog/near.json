@@ -1910,6 +1910,18 @@
      ]
     },
     {
+     "slug": "toyi-toyi-south-africa",
+     "name": "Toyi-toyi",
+     "score": 1.6,
+     "ready": false,
+     "why": [
+      "same region",
+      "same family of dances",
+      "same meter",
+      "both danced in a group"
+     ]
+    },
+    {
      "slug": "egedege-dance",
      "name": "Egedege Dance",
      "score": 1.6,
@@ -1952,18 +1964,6 @@
      "ready": false,
      "why": [
       "same country",
-      "same meter",
-      "both danced in a group"
-     ]
-    },
-    {
-     "slug": "toyi-toyi-south-africa",
-     "name": "Toyi-toyi",
-     "score": 1.6,
-     "ready": false,
-     "why": [
-      "same region",
-      "same family of dances",
       "same meter",
       "both danced in a group"
      ]
@@ -4674,7 +4674,16 @@
    "named": []
   },
   "apsara-dance": {
-   "entry": null,
+   "entry": {
+    "score": 50,
+    "because": [
+     "a lesson was found",
+     "a lesson is made for beginners",
+     "its steps are on record with counts",
+     "its page holds everything on the starting line"
+    ],
+    "measure": "a first rule of thumb; not tested with learners"
+   },
    "near": [
     {
      "slug": "carinosa",
@@ -7487,6 +7496,18 @@
      ]
     },
     {
+     "slug": "irish-set-dance",
+     "name": "Irish set dance",
+     "score": 1.6,
+     "ready": false,
+     "why": [
+      "same region",
+      "same family of dances",
+      "same meter",
+      "both danced in a pair"
+     ]
+    },
+    {
      "slug": "liscio",
      "name": "Liscio",
      "score": 1.6,
@@ -7513,18 +7534,6 @@
     {
      "slug": "balos",
      "name": "Balos",
-     "score": 1.6,
-     "ready": false,
-     "why": [
-      "same region",
-      "same family of dances",
-      "same meter",
-      "both danced in a pair"
-     ]
-    },
-    {
-     "slug": "irish-set-dance",
-     "name": "Irish set dance",
      "score": 1.6,
      "ready": false,
      "why": [
@@ -15264,6 +15273,17 @@
      ]
     },
     {
+     "slug": "popping",
+     "name": "Popping",
+     "score": 4.3,
+     "ready": false,
+     "why": [
+      "it grew out of Boogaloo",
+      "same country",
+      "same meter"
+     ]
+    },
+    {
      "slug": "tutting-dance",
      "name": "Tutting (dance)",
      "score": 4.3,
@@ -15325,17 +15345,6 @@
       "listed as related on Boogaloo's page",
       "same country",
       "same meter"
-     ]
-    },
-    {
-     "slug": "lindy-hop",
-     "name": "Lindy Hop",
-     "score": 3.3,
-     "ready": false,
-     "why": [
-      "listed as related on Boogaloo's page",
-      "same country",
-      "both danced in a pair"
      ]
     }
    ],
@@ -16690,7 +16699,7 @@
      "slug": "capoeira",
      "name": "Capoeira",
      "score": 3.3,
-     "ready": false,
+     "ready": true,
      "why": [
       "one influenced the other",
       "same meter"
@@ -16757,7 +16766,7 @@
      "name": "Capoeira",
      "relation": "influence",
      "slug": "capoeira",
-     "state": "building"
+     "state": "active_ready"
     },
     {
      "name": "Locking",
@@ -16834,7 +16843,7 @@
      "slug": "capoeira",
      "name": "Capoeira",
      "score": 3.3,
-     "ready": false,
+     "ready": true,
      "why": [
       "one influenced the other",
       "same meter"
@@ -16891,7 +16900,7 @@
      "name": "Capoeira",
      "relation": "influence",
      "slug": "capoeira",
-     "state": "building"
+     "state": "active_ready"
     }
    ]
   },
@@ -18054,7 +18063,7 @@
      "slug": "ciranda",
      "name": "Ciranda",
      "score": 1.81,
-     "ready": true,
+     "ready": false,
      "why": [
       "same country",
       "same family of dances",
@@ -20801,7 +20810,7 @@
      "slug": "capoeira",
      "name": "Capoeira",
      "score": 3.0,
-     "ready": false,
+     "ready": true,
      "why": [
       "siblings: they grew from one root"
      ]
@@ -20848,7 +20857,7 @@
      "name": "Capoeira",
      "relation": "sibling",
      "slug": "capoeira",
-     "state": "building"
+     "state": "active_ready"
     }
    ]
   },
@@ -20859,7 +20868,7 @@
      "slug": "capoeira",
      "name": "Capoeira",
      "score": 3.0,
-     "ready": false,
+     "ready": true,
      "why": [
       "siblings: they grew from one root"
      ]
@@ -20912,7 +20921,7 @@
      "name": "Capoeira",
      "relation": "sibling",
      "slug": "capoeira",
-     "state": "building"
+     "state": "active_ready"
     }
    ]
   },
@@ -21361,8 +21370,8 @@
      ]
     },
     {
-     "slug": "marinera-nortena",
-     "name": "Marinera Norteña",
+     "slug": "kullawada",
+     "name": "Kullawada",
      "score": 2.0,
      "ready": true,
      "why": [
@@ -21387,10 +21396,12 @@
   },
   "capoeira": {
    "entry": {
-    "score": 15,
+    "score": 40,
     "because": [
      "its profile says of its difficulty: advanced",
-     "a lesson was found"
+     "a lesson was found",
+     "its steps are on record with counts",
+     "its page holds everything on the starting line"
     ],
     "measure": "a first rule of thumb; not tested with learners"
    },
@@ -22582,8 +22593,8 @@
      ]
     },
     {
-     "slug": "popping",
-     "name": "Popping",
+     "slug": "get-silly",
+     "name": "Get Silly",
      "score": 2.47,
      "ready": false,
      "why": [
@@ -22594,9 +22605,9 @@
      ]
     },
     {
-     "slug": "get-silly",
-     "name": "Get Silly",
-     "score": 2.47,
+     "slug": "gangsta-walking",
+     "name": "Gangsta Walking",
+     "score": 2.3,
      "ready": false,
      "why": [
       "same country",
@@ -27251,12 +27262,11 @@
   },
   "ciranda": {
    "entry": {
-    "score": 65,
+    "score": 55,
     "because": [
      "its profile says of its difficulty: beginner",
      "a lesson was found",
-     "its steps are on record with counts",
-     "its page holds everything on the starting line"
+     "its steps are on record with counts"
     ],
     "measure": "a first rule of thumb; not tested with learners"
    },
@@ -27709,6 +27719,16 @@
      ]
     },
     {
+     "slug": "welsh-stepdance",
+     "name": "Welsh stepdance (Clocsio)",
+     "score": 3.5,
+     "ready": true,
+     "why": [
+      "one is a variant of the other",
+      "same region"
+     ]
+    },
+    {
      "slug": "morris-dance",
      "name": "Morris dance",
      "score": 3.5,
@@ -27717,16 +27737,6 @@
       "listed as related on clog dance's page",
       "same country",
       "same family of dances"
-     ]
-    },
-    {
-     "slug": "welsh-stepdance",
-     "name": "Welsh stepdance (Clocsio)",
-     "score": 3.5,
-     "ready": false,
-     "why": [
-      "one is a variant of the other",
-      "same region"
      ]
     },
     {
@@ -27795,7 +27805,7 @@
      "name": "Welsh stepdance",
      "relation": "variant",
      "slug": "welsh-stepdance",
-     "state": "building"
+     "state": "active_ready"
     },
     {
      "name": "clogging",
@@ -27941,7 +27951,7 @@
      "slug": "ciranda",
      "name": "Ciranda",
      "score": 4.4,
-     "ready": true,
+     "ready": false,
      "why": [
       "one is a variant of the other",
       "same country",
@@ -27963,7 +27973,7 @@
      "slug": "capoeira",
      "name": "Capoeira",
      "score": 4.0,
-     "ready": false,
+     "ready": true,
      "why": [
       "one influenced the other",
       "same country"
@@ -28035,7 +28045,7 @@
      "name": "Capoeira",
      "relation": "influence",
      "slug": "capoeira",
-     "state": "building"
+     "state": "active_ready"
     }
    ]
   },
@@ -32966,7 +32976,7 @@
      "slug": "capoeira",
      "name": "Capoeira",
      "score": 3.0,
-     "ready": false,
+     "ready": true,
      "why": [
       "siblings: they grew from one root"
      ]
@@ -32977,7 +32987,7 @@
      "name": "Capoeira",
      "relation": "sibling",
      "slug": "capoeira",
-     "state": "building"
+     "state": "active_ready"
     },
     {
      "name": "Calinda",
@@ -35041,8 +35051,8 @@
      ]
     },
     {
-     "slug": "saman",
-     "name": "Saman",
+     "slug": "legong",
+     "name": "Legong",
      "score": 2.0,
      "ready": false,
      "why": [
@@ -35050,8 +35060,8 @@
      ]
     },
     {
-     "slug": "legong",
-     "name": "Legong",
+     "slug": "saman",
+     "name": "Saman",
      "score": 2.0,
      "ready": false,
      "why": [
@@ -36626,6 +36636,18 @@
      ]
     },
     {
+     "slug": "toyi-toyi-south-africa",
+     "name": "Toyi-toyi",
+     "score": 1.6,
+     "ready": false,
+     "why": [
+      "same region",
+      "same family of dances",
+      "same meter",
+      "both danced in a group"
+     ]
+    },
+    {
      "slug": "ahidus-morocco",
      "name": "Ahidus",
      "score": 1.6,
@@ -36652,18 +36674,6 @@
     {
      "slug": "ngoma-tanzania",
      "name": "Ngoma",
-     "score": 1.6,
-     "ready": false,
-     "why": [
-      "same region",
-      "same family of dances",
-      "same meter",
-      "both danced in a group"
-     ]
-    },
-    {
-     "slug": "toyi-toyi-south-africa",
-     "name": "Toyi-toyi",
      "score": 1.6,
      "ready": false,
      "why": [
@@ -38030,7 +38040,7 @@
      "slug": "capoeira",
      "name": "Capoeira",
      "score": 4.0,
-     "ready": false,
+     "ready": true,
      "why": [
       "it grew out of Engolo"
      ]
@@ -38051,7 +38061,7 @@
      "name": "Capoeira",
      "relation": "child",
      "slug": "capoeira",
-     "state": "building"
+     "state": "active_ready"
     },
     {
      "name": "Danmyé",
@@ -40151,7 +40161,7 @@
     {
      "slug": "popping",
      "name": "Popping",
-     "score": 4.3,
+     "score": 4.13,
      "ready": false,
      "why": [
       "listed as related on Finger Tutting's page",
@@ -40608,7 +40618,7 @@
     {
      "slug": "popping",
      "name": "Popping",
-     "score": 4.0,
+     "score": 3.83,
      "ready": false,
      "why": [
       "listed as related on Flexing (dance)'s page",
@@ -41016,7 +41026,7 @@
      "slug": "capoeira",
      "name": "Capoeira",
      "score": 2.0,
-     "ready": false,
+     "ready": true,
      "why": [
       "listed as related on Footwork's page"
      ]
@@ -41686,6 +41696,16 @@
    },
    "near": [
     {
+     "slug": "capoeira",
+     "name": "Capoeira",
+     "score": 4.0,
+     "ready": true,
+     "why": [
+      "Frevo grew out of it",
+      "same country"
+     ]
+    },
+    {
      "slug": "maculele-brazil",
      "name": "Maculelê",
      "score": 4.0,
@@ -41702,16 +41722,6 @@
      "ready": false,
      "why": [
       "one influenced the other",
-      "same country"
-     ]
-    },
-    {
-     "slug": "capoeira",
-     "name": "Capoeira",
-     "score": 4.0,
-     "ready": false,
-     "why": [
-      "Frevo grew out of it",
       "same country"
      ]
     },
@@ -41775,7 +41785,7 @@
      "name": "Capoeira",
      "relation": "parent",
      "slug": "capoeira",
-     "state": "building"
+     "state": "active_ready"
     },
     {
      "name": "Polka",
@@ -43576,11 +43586,12 @@
     {
      "slug": "khorovod",
      "name": "Khorovod",
-     "score": 2.8,
+     "score": 3.1,
      "ready": false,
      "why": [
       "listed as related on its page",
       "same family of dances",
+      "same meter",
       "both danced in a group"
      ]
     },
@@ -43597,11 +43608,12 @@
     {
      "slug": "goseong-ogwangdae",
      "name": "Goseong ogwangdae",
-     "score": 2.0,
+     "score": 2.47,
      "ready": false,
      "why": [
       "same country",
       "same family of dances",
+      "same meter",
       "shared instruments: buk, janggu"
      ]
     },
@@ -43615,18 +43627,40 @@
       "same family of dances",
       "both danced in a group"
      ]
+    },
+    {
+     "slug": "talchum",
+     "name": "Talchum",
+     "score": 1.6,
+     "ready": false,
+     "why": [
+      "same country",
+      "same meter",
+      "both danced in a group"
+     ]
+    },
+    {
+     "slug": "mugo",
+     "name": "Mugo",
+     "score": 1.6,
+     "ready": false,
+     "why": [
+      "same country",
+      "same meter",
+      "both danced in a group"
+     ]
     }
    ],
    "named": [
     {
-     "name": "Chuseok",
-     "relation": "shares_music",
+     "name": "Minyo",
+     "relation": "parent",
      "slug": null,
      "state": null
     },
     {
-     "name": "Minyo",
-     "relation": "parent",
+     "name": "Chuseok",
+     "relation": "shares_music",
      "slug": null,
      "state": null
     }
@@ -45605,18 +45639,6 @@
      ]
     },
     {
-     "slug": "popping",
-     "name": "Popping",
-     "score": 2.3,
-     "ready": false,
-     "why": [
-      "same country",
-      "same family of dances",
-      "same meter",
-      "shared instruments: drum machine, synthesizer"
-     ]
-    },
-    {
      "slug": "lean-wit-it-rock-wit-it",
      "name": "Lean wit It, Rock wit It",
      "score": 2.3,
@@ -45631,6 +45653,18 @@
     {
      "slug": "gangsta-walking",
      "name": "Gangsta Walking",
+     "score": 2.2,
+     "ready": false,
+     "why": [
+      "same country",
+      "same family of dances",
+      "same meter",
+      "shared instruments: drum machine, synthesizer"
+     ]
+    },
+    {
+     "slug": "history-of-hip-hop-dance",
+     "name": "History of hip-hop dance",
      "score": 2.2,
      "ready": false,
      "why": [
@@ -46431,7 +46465,7 @@
     {
      "slug": "popping",
      "name": "Popping",
-     "score": 5.3,
+     "score": 5.13,
      "ready": false,
      "why": [
       "one influenced the other",
@@ -47288,20 +47322,21 @@
      ]
     },
     {
-     "slug": "ganggangsullae-korea",
+     "slug": "ganggangsullae",
      "name": "Ganggangsullae",
-     "score": 2.17,
+     "score": 2.47,
      "ready": false,
      "why": [
       "same country",
       "same family of dances",
+      "same meter",
       "shared instruments: buk, janggu"
      ]
     },
     {
-     "slug": "ganggangsullae",
+     "slug": "ganggangsullae-korea",
      "name": "Ganggangsullae",
-     "score": 2.0,
+     "score": 2.17,
      "ready": false,
      "why": [
       "same country",
@@ -48453,8 +48488,8 @@
      ]
     },
     {
-     "slug": "isicathamiya-south-africa",
-     "name": "Isicathamiya",
+     "slug": "toyi-toyi-south-africa",
+     "name": "Toyi-toyi",
      "score": 1.6,
      "ready": false,
      "why": [
@@ -48464,8 +48499,8 @@
      ]
     },
     {
-     "slug": "toyi-toyi-south-africa",
-     "name": "Toyi-toyi",
+     "slug": "isicathamiya-south-africa",
+     "name": "Isicathamiya",
      "score": 1.6,
      "ready": false,
      "why": [
@@ -48536,8 +48571,8 @@
      ]
     },
     {
-     "slug": "isicathamiya-south-africa",
-     "name": "Isicathamiya",
+     "slug": "toyi-toyi-south-africa",
+     "name": "Toyi-toyi",
      "score": 1.6,
      "ready": false,
      "why": [
@@ -48547,8 +48582,8 @@
      ]
     },
     {
-     "slug": "toyi-toyi-south-africa",
-     "name": "Toyi-toyi",
+     "slug": "isicathamiya-south-africa",
+     "name": "Isicathamiya",
      "score": 1.6,
      "ready": false,
      "why": [
@@ -48934,10 +48969,11 @@
   },
   "habanera": {
    "entry": {
-    "score": 45,
+    "score": 60,
     "because": [
      "its profile says of its difficulty: beginner",
      "its music can be as slow as 60 beats a minute",
+     "a lesson was found",
      "its steps are on record with counts"
     ],
     "measure": "a first rule of thumb; not tested with learners"
@@ -50946,11 +50982,10 @@
     {
      "slug": "popping",
      "name": "Popping",
-     "score": 5.5,
+     "score": 4.5,
      "ready": false,
      "why": [
       "one is a variant of the other",
-      "one influenced the other",
       "same country",
       "same family of dances"
      ]
@@ -51342,7 +51377,7 @@
     {
      "slug": "popping",
      "name": "Popping",
-     "score": 4.2,
+     "score": 4.09,
      "ready": false,
      "why": [
       "listed as related on History of hip-hop dance's page",
@@ -54283,8 +54318,8 @@
      ]
     },
     {
-     "slug": "liscio",
-     "name": "Liscio",
+     "slug": "irish-set-dance",
+     "name": "Irish set dance",
      "score": 1.6,
      "ready": false,
      "why": [
@@ -54295,8 +54330,8 @@
      ]
     },
     {
-     "slug": "bailarico",
-     "name": "Bailarico",
+     "slug": "liscio",
+     "name": "Liscio",
      "score": 1.6,
      "ready": false,
      "why": [
@@ -55012,8 +55047,8 @@
      ]
     },
     {
-     "slug": "xibelani-south-africa",
-     "name": "Xibelani",
+     "slug": "toyi-toyi-south-africa",
+     "name": "Toyi-toyi",
      "score": 1.8,
      "ready": false,
      "why": [
@@ -55023,8 +55058,8 @@
      ]
     },
     {
-     "slug": "toyi-toyi-south-africa",
-     "name": "Toyi-toyi",
+     "slug": "xibelani-south-africa",
+     "name": "Xibelani",
      "score": 1.8,
      "ready": false,
      "why": [
@@ -55516,17 +55551,6 @@
      ]
     },
     {
-     "slug": "irish-step-dance",
-     "name": "Irish Stepdance",
-     "score": 4.5,
-     "ready": false,
-     "why": [
-      "siblings: they grew from one root",
-      "same country",
-      "same family of dances"
-     ]
-    },
-    {
      "slug": "irish-set-dance",
      "name": "Irish set dance",
      "score": 4.5,
@@ -55538,10 +55562,21 @@
      ]
     },
     {
+     "slug": "irish-step-dance",
+     "name": "Irish Stepdance",
+     "score": 4.5,
+     "ready": false,
+     "why": [
+      "siblings: they grew from one root",
+      "same country",
+      "same family of dances"
+     ]
+    },
+    {
      "slug": "welsh-stepdance",
      "name": "Welsh stepdance (Clocsio)",
      "score": 3.5,
-     "ready": false,
+     "ready": true,
      "why": [
       "one is a variant of the other",
       "same region"
@@ -55604,9 +55639,10 @@
   },
   "irish-set-dance": {
    "entry": {
-    "score": 40,
+    "score": 55,
     "because": [
      "its profile says of its difficulty: beginner",
+     "a lesson was found",
      "its steps are on record with counts"
     ],
     "measure": "a first rule of thumb; not tested with learners"
@@ -55789,16 +55825,6 @@
      ]
     },
     {
-     "slug": "gigue-quebecoise",
-     "name": "Gigue québécoise",
-     "score": 3.5,
-     "ready": false,
-     "why": [
-      "one influenced the other",
-      "same family of dances"
-     ]
-    },
-    {
      "slug": "irish-set-dance",
      "name": "Irish set dance",
      "score": 3.5,
@@ -55806,6 +55832,16 @@
      "why": [
       "listed as related on its page",
       "same country",
+      "same family of dances"
+     ]
+    },
+    {
+     "slug": "gigue-quebecoise",
+     "name": "Gigue québécoise",
+     "score": 3.5,
+     "ready": false,
+     "why": [
+      "one influenced the other",
       "same family of dances"
      ]
     },
@@ -57688,8 +57724,8 @@
      ]
     },
     {
-     "slug": "baksa-kembang",
-     "name": "Baksa Kembang",
+     "slug": "legong",
+     "name": "Legong",
      "score": 1.5,
      "ready": false,
      "why": [
@@ -57698,8 +57734,8 @@
      ]
     },
     {
-     "slug": "legong",
-     "name": "Legong",
+     "slug": "baksa-kembang",
+     "name": "Baksa Kembang",
      "score": 1.5,
      "ready": false,
      "why": [
@@ -60312,7 +60348,7 @@
      "slug": "capoeira",
      "name": "Capoeira",
      "score": 3.0,
-     "ready": false,
+     "ready": true,
      "why": [
       "siblings: they grew from one root"
      ]
@@ -60364,7 +60400,7 @@
      "name": "Capoeira",
      "relation": "sibling",
      "slug": "capoeira",
-     "state": "building"
+     "state": "active_ready"
     },
     {
      "name": "Rumba columbia",
@@ -62176,6 +62212,16 @@
      ]
     },
     {
+     "slug": "horon",
+     "name": "Horon",
+     "score": 1.5,
+     "ready": true,
+     "why": [
+      "same country",
+      "same family of dances"
+     ]
+    },
+    {
      "slug": "zeybek",
      "name": "Zeybek",
      "score": 1.5,
@@ -62188,16 +62234,6 @@
     {
      "slug": "halay",
      "name": "Halay",
-     "score": 1.5,
-     "ready": true,
-     "why": [
-      "same country",
-      "same family of dances"
-     ]
-    },
-    {
-     "slug": "horon",
-     "name": "Horon",
      "score": 1.5,
      "ready": true,
      "why": [
@@ -62392,7 +62428,7 @@
      "slug": "capoeira",
      "name": "Capoeira",
      "score": 3.0,
-     "ready": false,
+     "ready": true,
      "why": [
       "one influenced the other"
      ]
@@ -62409,7 +62445,7 @@
      "name": "Capoeira",
      "relation": "influence",
      "slug": "capoeira",
-     "state": "building"
+     "state": "active_ready"
     }
    ]
   },
@@ -63510,6 +63546,16 @@
    },
    "near": [
     {
+     "slug": "horon",
+     "name": "Horon",
+     "score": 1.5,
+     "ready": true,
+     "why": [
+      "same country",
+      "same family of dances"
+     ]
+    },
+    {
      "slug": "zeybek",
      "name": "Zeybek",
      "score": 1.5,
@@ -63522,16 +63568,6 @@
     {
      "slug": "halay",
      "name": "Halay",
-     "score": 1.5,
-     "ready": true,
-     "why": [
-      "same country",
-      "same family of dances"
-     ]
-    },
-    {
-     "slug": "horon",
-     "name": "Horon",
      "score": 1.5,
      "ready": true,
      "why": [
@@ -68524,10 +68560,11 @@
   },
   "kpanlogo-ghana": {
    "entry": {
-    "score": 27,
+    "score": 42,
     "because": [
      "its profile says of its difficulty: intermediate",
-     "a lesson was found"
+     "a lesson was found",
+     "its steps are on record with counts"
     ],
     "measure": "a first rule of thumb; not tested with learners"
    },
@@ -68905,7 +68942,7 @@
     {
      "slug": "popping",
      "name": "Popping",
-     "score": 4.3,
+     "score": 4.13,
      "ready": false,
      "why": [
       "listed as related on Krumping's page",
@@ -72262,18 +72299,6 @@
      ]
     },
     {
-     "slug": "popping",
-     "name": "Popping",
-     "score": 1.8,
-     "ready": false,
-     "why": [
-      "same region",
-      "same family of dances",
-      "same meter",
-      "shared instruments: drum machine, synthesizer"
-     ]
-    },
-    {
      "slug": "the-frug",
      "name": "The Frug",
      "score": 1.8,
@@ -72282,6 +72307,18 @@
       "same country",
       "same family of dances",
       "same meter"
+     ]
+    },
+    {
+     "slug": "gangsta-walking",
+     "name": "Gangsta Walking",
+     "score": 1.7,
+     "ready": false,
+     "why": [
+      "same region",
+      "same family of dances",
+      "same meter",
+      "shared instruments: drum machine, synthesizer"
      ]
     }
    ],
@@ -76084,7 +76121,7 @@
      "slug": "capoeira",
      "name": "Capoeira",
      "score": 4.59,
-     "ready": false,
+     "ready": true,
      "why": [
       "siblings: they grew from one root",
       "same country",
@@ -76148,7 +76185,7 @@
      "name": "Capoeira",
      "relation": "sibling",
      "slug": "capoeira",
-     "state": "building"
+     "state": "active_ready"
     },
     {
      "name": "Frevo",
@@ -76185,7 +76222,7 @@
      "slug": "capoeira",
      "name": "Capoeira",
      "score": 4.63,
-     "ready": false,
+     "ready": true,
      "why": [
       "one is a variant of the other",
       "same country",
@@ -76209,7 +76246,7 @@
      "name": "Capoeira",
      "relation": "variant",
      "slug": "capoeira",
-     "state": "building"
+     "state": "active_ready"
     },
     {
      "name": "Frevo",
@@ -76235,7 +76272,7 @@
      "slug": "capoeira",
      "name": "Capoeira",
      "score": 4.63,
-     "ready": false,
+     "ready": true,
      "why": [
       "siblings: they grew from one root",
       "same country",
@@ -76278,7 +76315,7 @@
      "name": "Capoeira",
      "relation": "sibling",
      "slug": "capoeira",
-     "state": "building"
+     "state": "active_ready"
     }
    ]
   },
@@ -76743,8 +76780,8 @@
      ]
     },
     {
-     "slug": "saman",
-     "name": "Saman",
+     "slug": "legong",
+     "name": "Legong",
      "score": 2.0,
      "ready": false,
      "why": [
@@ -76752,8 +76789,8 @@
      ]
     },
     {
-     "slug": "legong",
-     "name": "Legong",
+     "slug": "saman",
+     "name": "Saman",
      "score": 2.0,
      "ready": false,
      "why": [
@@ -82116,8 +82153,8 @@
      ]
     },
     {
-     "slug": "ahidus-morocco",
-     "name": "Ahidus",
+     "slug": "toyi-toyi-south-africa",
+     "name": "Toyi-toyi",
      "score": 1.6,
      "ready": false,
      "why": [
@@ -83930,11 +83967,12 @@
   },
   "mopacho": {
    "entry": {
-    "score": 52,
+    "score": 62,
     "because": [
      "its profile says of its difficulty: intermediate",
      "no partner is needed",
      "a lesson was found",
+     "a lesson is made for beginners",
      "its steps are on record with counts"
     ],
     "measure": "a first rule of thumb; not tested with learners"
@@ -85095,6 +85133,17 @@
       "same country",
       "same family of dances",
       "same meter"
+     ]
+    },
+    {
+     "slug": "ganggangsullae",
+     "name": "Ganggangsullae",
+     "score": 1.6,
+     "ready": false,
+     "why": [
+      "same country",
+      "same meter",
+      "both danced in a group"
      ]
     },
     {
@@ -87226,6 +87275,18 @@
      ]
     },
     {
+     "slug": "toyi-toyi-south-africa",
+     "name": "Toyi-toyi",
+     "score": 1.6,
+     "ready": false,
+     "why": [
+      "same region",
+      "same family of dances",
+      "same meter",
+      "both danced in a group"
+     ]
+    },
+    {
      "slug": "ahidus-morocco",
      "name": "Ahidus",
      "score": 1.6,
@@ -87240,18 +87301,6 @@
     {
      "slug": "egedege-dance",
      "name": "Egedege Dance",
-     "score": 1.6,
-     "ready": false,
-     "why": [
-      "same region",
-      "same family of dances",
-      "same meter",
-      "both danced in a group"
-     ]
-    },
-    {
-     "slug": "toyi-toyi-south-africa",
-     "name": "Toyi-toyi",
      "score": 1.6,
      "ready": false,
      "why": [
@@ -94216,6 +94265,18 @@
      ]
     },
     {
+     "slug": "irish-set-dance",
+     "name": "Irish set dance",
+     "score": 1.6,
+     "ready": false,
+     "why": [
+      "same region",
+      "same family of dances",
+      "same meter",
+      "both danced in a pair"
+     ]
+    },
+    {
      "slug": "liscio",
      "name": "Liscio",
      "score": 1.6,
@@ -94242,18 +94303,6 @@
     {
      "slug": "ball-dels-cossiers",
      "name": "Ball dels Cossiers",
-     "score": 1.6,
-     "ready": false,
-     "why": [
-      "same region",
-      "same family of dances",
-      "same meter",
-      "both danced in a pair"
-     ]
-    },
-    {
-     "slug": "balos",
-     "name": "Balos",
      "score": 1.6,
      "ready": false,
      "why": [
@@ -94599,9 +94648,11 @@
   },
   "plena-pr": {
    "entry": {
-    "score": 25,
+    "score": 55,
     "because": [
-     "its profile says of its difficulty: beginner"
+     "its profile says of its difficulty: beginner",
+     "a lesson was found",
+     "its steps are on record with counts"
     ],
     "measure": "a first rule of thumb; not tested with learners"
    },
@@ -96730,7 +96781,7 @@
     {
      "slug": "tutting-dance",
      "name": "Tutting (dance)",
-     "score": 5.85,
+     "score": 5.9,
      "ready": false,
      "why": [
       "it grew out of Popping",
@@ -96738,7 +96789,7 @@
       "same family of dances",
       "same meter",
       "tempos that overlap",
-      "shared instruments: drum machine, snare drum, synthesizer"
+      "shared instruments: drum machine, electric bas, snare drum, synthesizer"
      ]
     },
     {
@@ -96754,21 +96805,9 @@
      ]
     },
     {
-     "slug": "hip-hop",
-     "name": "Hip Hop Dance",
-     "score": 5.5,
-     "ready": false,
-     "why": [
-      "one is a variant of the other",
-      "one influenced the other",
-      "same country",
-      "same family of dances"
-     ]
-    },
-    {
      "slug": "gloving",
      "name": "Gloving",
-     "score": 5.3,
+     "score": 5.13,
      "ready": true,
      "why": [
       "one influenced the other",
@@ -96781,7 +96820,7 @@
     {
      "slug": "robot",
      "name": "robot",
-     "score": 5.0,
+     "score": 4.83,
      "ready": true,
      "why": [
       "siblings: they grew from one root",
@@ -96823,26 +96862,37 @@
       "same country",
       "same family of dances"
      ]
+    },
+    {
+     "slug": "hip-hop",
+     "name": "Hip Hop Dance",
+     "score": 4.5,
+     "ready": false,
+     "why": [
+      "one is a variant of the other",
+      "same country",
+      "same family of dances"
+     ]
     }
    ],
    "named": [
     {
-     "name": "locking",
+     "name": "Locking",
      "relation": "sibling",
      "slug": "locking",
      "state": "building"
     },
     {
-     "name": "turfing",
+     "name": "Boogaloo",
+     "relation": "parent",
+     "slug": "boogaloo",
+     "state": "building"
+    },
+    {
+     "name": "Turfing",
      "relation": "child",
      "slug": "turfing",
      "state": "active_ready"
-    },
-    {
-     "name": "hip-hop",
-     "relation": "influence",
-     "slug": "hip-hop",
-     "state": "building"
     }
    ]
   },
@@ -97796,6 +97846,15 @@
      ]
     },
     {
+     "slug": "capoeira",
+     "name": "Capoeira",
+     "score": 2.0,
+     "ready": true,
+     "why": [
+      "listed as related on Punta's page"
+     ]
+    },
+    {
      "slug": "dougie",
      "name": "Dougie",
      "score": 2.0,
@@ -97825,15 +97884,6 @@
     {
      "slug": "jerkin",
      "name": "Jerkin'",
-     "score": 2.0,
-     "ready": false,
-     "why": [
-      "listed as related on Punta's page"
-     ]
-    },
-    {
-     "slug": "capoeira",
-     "name": "Capoeira",
      "score": 2.0,
      "ready": false,
      "why": [
@@ -97985,8 +98035,8 @@
      ]
     },
     {
-     "slug": "maculele",
-     "name": "Maculelê",
+     "slug": "capoeira",
+     "name": "Capoeira",
      "score": 4.0,
      "ready": true,
      "why": [
@@ -97995,10 +98045,10 @@
      ]
     },
     {
-     "slug": "capoeira",
-     "name": "Capoeira",
+     "slug": "maculele",
+     "name": "Maculelê",
      "score": 4.0,
-     "ready": false,
+     "ready": true,
      "why": [
       "they share music",
       "same country"
@@ -98020,7 +98070,7 @@
      "name": "capoeira",
      "relation": "shares_music",
      "slug": "capoeira",
-     "state": "building"
+     "state": "active_ready"
     },
     {
      "name": "maculelê",
@@ -99683,9 +99733,10 @@
   },
   "red-river-jig": {
    "entry": {
-    "score": 27,
+    "score": 42,
     "because": [
      "its profile says of its difficulty: intermediate",
+     "a lesson was found",
      "its steps are on record with counts"
     ],
     "measure": "a first rule of thumb; not tested with learners"
@@ -100828,8 +100879,8 @@
      ]
     },
     {
-     "slug": "xibelani-south-africa",
-     "name": "Xibelani",
+     "slug": "toyi-toyi-south-africa",
+     "name": "Toyi-toyi",
      "score": 1.8,
      "ready": false,
      "why": [
@@ -100839,8 +100890,8 @@
      ]
     },
     {
-     "slug": "toyi-toyi-south-africa",
-     "name": "Toyi-toyi",
+     "slug": "xibelani-south-africa",
+     "name": "Xibelani",
      "score": 1.8,
      "ready": false,
      "why": [
@@ -101371,7 +101422,7 @@
     {
      "slug": "popping",
      "name": "Popping",
-     "score": 5.0,
+     "score": 4.83,
      "ready": false,
      "why": [
       "siblings: they grew from one root",
@@ -101511,7 +101562,7 @@
      "slug": "capoeira",
      "name": "Capoeira",
      "score": 3.33,
-     "ready": false,
+     "ready": true,
      "why": [
       "listed as related on its page",
       "same country",
@@ -103569,7 +103620,7 @@
      "slug": "capoeira",
      "name": "Capoeira",
      "score": 5.57,
-     "ready": false,
+     "ready": true,
      "why": [
       "siblings: they grew from one root",
       "same country",
@@ -103664,7 +103715,7 @@
      "name": "Capoeira",
      "relation": "sibling",
      "slug": "capoeira",
-     "state": "building"
+     "state": "active_ready"
     },
     {
      "name": "Lundu",
@@ -106469,7 +106520,7 @@
      "slug": "welsh-stepdance",
      "name": "Welsh stepdance (Clocsio)",
      "score": 2.8,
-     "ready": false,
+     "ready": true,
      "why": [
       "listed as related on Sean-nós dance's page",
       "same region",
@@ -111146,6 +111197,17 @@
      ]
     },
     {
+     "slug": "ganggangsullae",
+     "name": "Ganggangsullae",
+     "score": 1.8,
+     "ready": false,
+     "why": [
+      "same country",
+      "same family of dances",
+      "same meter"
+     ]
+    },
+    {
      "slug": "goseong-ogwangdae",
      "name": "Goseong ogwangdae",
      "score": 1.8,
@@ -111159,16 +111221,6 @@
     {
      "slug": "buchaechum",
      "name": "Buchaechum (Fan dance)",
-     "score": 1.5,
-     "ready": false,
-     "why": [
-      "same country",
-      "same family of dances"
-     ]
-    },
-    {
-     "slug": "ganggangsullae",
-     "name": "Ganggangsullae",
      "score": 1.5,
      "ready": false,
      "why": [
@@ -112748,6 +112800,15 @@
    },
    "near": [
     {
+     "slug": "capoeira",
+     "name": "Capoeira",
+     "score": 3.0,
+     "ready": true,
+     "why": [
+      "one influenced the other"
+     ]
+    },
+    {
      "slug": "maculele",
      "name": "Maculelê",
      "score": 3.0,
@@ -112764,15 +112825,6 @@
      "why": [
       "listed as related on stick dance (African-American)'s page",
       "same country"
-     ]
-    },
-    {
-     "slug": "capoeira",
-     "name": "Capoeira",
-     "score": 3.0,
-     "ready": false,
-     "why": [
-      "one influenced the other"
      ]
     },
     {
@@ -112842,7 +112894,7 @@
      "name": "Capoeira",
      "relation": "influence",
      "slug": "capoeira",
-     "state": "building"
+     "state": "active_ready"
     }
    ]
   },
@@ -113458,6 +113510,16 @@
      ]
     },
     {
+     "slug": "horon",
+     "name": "Horon",
+     "score": 1.5,
+     "ready": true,
+     "why": [
+      "same country",
+      "same family of dances"
+     ]
+    },
+    {
      "slug": "zeybek",
      "name": "Zeybek",
      "score": 1.5,
@@ -113470,16 +113532,6 @@
     {
      "slug": "halay",
      "name": "Halay",
-     "score": 1.5,
-     "ready": true,
-     "why": [
-      "same country",
-      "same family of dances"
-     ]
-    },
-    {
-     "slug": "horon",
-     "name": "Horon",
      "score": 1.5,
      "ready": true,
      "why": [
@@ -113597,8 +113649,8 @@
      ]
     },
     {
-     "slug": "zeybek",
-     "name": "Zeybek",
+     "slug": "horon",
+     "name": "Horon",
      "score": 1.79,
      "ready": true,
      "why": [
@@ -113608,8 +113660,8 @@
      ]
     },
     {
-     "slug": "horon",
-     "name": "Horon",
+     "slug": "zeybek",
+     "name": "Zeybek",
      "score": 1.79,
      "ready": true,
      "why": [
@@ -113973,10 +114025,10 @@
      ]
     },
     {
-     "slug": "ciranda",
-     "name": "Ciranda",
+     "slug": "frevo",
+     "name": "Frevo",
      "score": 1.5,
-     "ready": true,
+     "ready": false,
      "why": [
       "same country",
       "same family of dances"
@@ -115065,6 +115117,17 @@
      "why": [
       "it grew out of Talchum",
       "same meter"
+     ]
+    },
+    {
+     "slug": "ganggangsullae",
+     "name": "Ganggangsullae",
+     "score": 1.6,
+     "ready": false,
+     "why": [
+      "same country",
+      "same meter",
+      "both danced in a group"
      ]
     },
     {
@@ -120677,18 +120740,19 @@
      ]
     },
     {
-     "slug": "buchaechum",
-     "name": "Buchaechum (Fan dance)",
-     "score": 1.5,
+     "slug": "ganggangsullae",
+     "name": "Ganggangsullae",
+     "score": 1.8,
      "ready": false,
      "why": [
       "same country",
-      "same family of dances"
+      "same family of dances",
+      "same meter"
      ]
     },
     {
-     "slug": "ganggangsullae",
-     "name": "Ganggangsullae",
+     "slug": "buchaechum",
+     "name": "Buchaechum (Fan dance)",
      "score": 1.5,
      "ready": false,
      "why": [
@@ -121353,10 +121417,11 @@
   },
   "toyi-toyi-south-africa": {
    "entry": {
-    "score": 35,
+    "score": 50,
     "because": [
      "its profile says of its difficulty: beginner",
-     "no partner is needed"
+     "no partner is needed",
+     "a lesson was found"
     ],
     "measure": "a first rule of thumb; not tested with learners"
    },
@@ -124084,6 +124149,18 @@
      ]
     },
     {
+     "slug": "toyi-toyi-south-africa",
+     "name": "Toyi-toyi",
+     "score": 1.6,
+     "ready": false,
+     "why": [
+      "same region",
+      "same family of dances",
+      "same meter",
+      "both danced in a group"
+     ]
+    },
+    {
      "slug": "ahidus-morocco",
      "name": "Ahidus",
      "score": 1.6,
@@ -124122,18 +124199,6 @@
     {
      "slug": "ngoma-tanzania",
      "name": "Ngoma",
-     "score": 1.6,
-     "ready": false,
-     "why": [
-      "same region",
-      "same family of dances",
-      "same meter",
-      "both danced in a group"
-     ]
-    },
-    {
-     "slug": "toyi-toyi-south-africa",
-     "name": "Toyi-toyi",
      "score": 1.6,
      "ready": false,
      "why": [
@@ -124470,7 +124535,7 @@
     {
      "slug": "popping",
      "name": "Popping",
-     "score": 5.85,
+     "score": 5.9,
      "ready": false,
      "why": [
       "Tutting (dance) grew out of it",
@@ -124478,7 +124543,7 @@
       "same family of dances",
       "same meter",
       "tempos that overlap",
-      "shared instruments: drum machine, snare drum, synthesizer"
+      "shared instruments: drum machine, electric bas, snare drum, synthesizer"
      ]
     },
     {
@@ -125596,7 +125661,7 @@
      "name": "Capoeira",
      "relation": "influence",
      "slug": "capoeira",
-     "state": "building"
+     "state": "active_ready"
     }
    ]
   },
@@ -127884,7 +127949,7 @@
     {
      "slug": "popping",
      "name": "Popping",
-     "score": 4.47,
+     "score": 4.2,
      "ready": false,
      "why": [
       "listed as related on Vogueing's page",
@@ -128383,6 +128448,18 @@
      ]
     },
     {
+     "slug": "popping",
+     "name": "Popping",
+     "score": 2.18,
+     "ready": false,
+     "why": [
+      "same country",
+      "same family of dances",
+      "same meter",
+      "shared instruments: electric bas, horn, synthesizer"
+     ]
+    },
+    {
      "slug": "breaking-usa",
      "name": "Breaking (B-boying)",
      "score": 2.1,
@@ -128409,18 +128486,6 @@
     {
      "slug": "breaking",
      "name": "Breaking",
-     "score": 2.1,
-     "ready": false,
-     "why": [
-      "same country",
-      "same family of dances",
-      "same meter",
-      "both danced alone"
-     ]
-    },
-    {
-     "slug": "breaking-bboying",
-     "name": "Breaking (B-boying)",
      "score": 2.1,
      "ready": false,
      "why": [
@@ -129363,11 +129428,13 @@
   },
   "welsh-stepdance": {
    "entry": {
-    "score": 30,
+    "score": 50,
     "because": [
      "its profile says of its difficulty: advanced",
      "a lesson was found",
-     "its steps are on record with counts"
+     "three lessons or more were found",
+     "its steps are on record with counts",
+     "its page holds everything on the starting line"
     ],
     "measure": "a first rule of thumb; not tested with learners"
    },
@@ -130559,18 +130626,18 @@
      ]
     },
     {
-     "slug": "ciranda",
-     "name": "Ciranda",
+     "slug": "frevo",
+     "name": "Frevo",
      "score": 1.5,
-     "ready": true,
+     "ready": false,
      "why": [
       "same country",
       "same family of dances"
      ]
     },
     {
-     "slug": "frevo",
-     "name": "Frevo",
+     "slug": "bossa-nova",
+     "name": "Bossa Nova",
      "score": 1.5,
      "ready": false,
      "why": [
@@ -130628,8 +130695,8 @@
      ]
     },
     {
-     "slug": "indlamu-south-africa",
-     "name": "Indlamu",
+     "slug": "toyi-toyi-south-africa",
+     "name": "Toyi-toyi",
      "score": 1.8,
      "ready": false,
      "why": [
@@ -130639,8 +130706,8 @@
      ]
     },
     {
-     "slug": "toyi-toyi-south-africa",
-     "name": "Toyi-toyi",
+     "slug": "indlamu-south-africa",
+     "name": "Indlamu",
      "score": 1.8,
      "ready": false,
      "why": [
@@ -130751,8 +130818,8 @@
      ]
     },
     {
-     "slug": "indlamu-south-africa",
-     "name": "Indlamu",
+     "slug": "toyi-toyi-south-africa",
+     "name": "Toyi-toyi",
      "score": 1.8,
      "ready": false,
      "why": [
@@ -130762,8 +130829,8 @@
      ]
     },
     {
-     "slug": "toyi-toyi-south-africa",
-     "name": "Toyi-toyi",
+     "slug": "indlamu-south-africa",
+     "name": "Indlamu",
      "score": 1.8,
      "ready": false,
      "why": [
@@ -135466,7 +135533,7 @@
    [
     {
      "slug": "ciranda",
-     "state": "active_ready"
+     "state": "building"
     },
     {
      "slug": "ciranda-brazil",
@@ -135684,7 +135751,7 @@
     },
     {
      "slug": "ghoomar-india",
-     "state": "story_ready_teaching_withheld"
+     "state": "teaching_withheld"
     }
    ],
    [
@@ -136731,5 +136798,5 @@
    ]
   ]
  },
- "updated": "2026-12-27"
+ "updated": "2026-12-28"
 }

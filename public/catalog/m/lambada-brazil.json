@@ -5,9 +5,9 @@
  "on_the_starting_line": false,
  "what_this_is": "the music card of this dance; music_cards.json says what a card is, what would fill each missing point, and what is never done",
  "points": {
-  "held": 2,
+  "held": 3,
   "one_witness": 8,
-  "missing": 19
+  "missing": 18
  },
  "a_first_piece_could_be_asked_for": false,
  "the_music": {
@@ -16,7 +16,7 @@
    "value": "Lambada",
    "witnesses": [
     "works that Wikidata files under this name",
-    "a work's own title"
+    "performers whom MusicBrainz users tag with it"
    ]
   },
   "tradition": {
@@ -126,7 +126,35 @@
      "year": "1989",
      "wikidata": "Q701766",
      "witnesses": [
+      "its performer is tagged with the style in MusicBrainz",
       "its own title names the style"
+     ]
+    },
+    {
+     "title": "Danca tago-mago",
+     "by": "Kaoma",
+     "year": "1991",
+     "wikidata": "Q25406126",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Mélodie d'amour",
+     "by": "Kaoma",
+     "year": "1989",
+     "wikidata": "Q25406123",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Moço do dende",
+     "by": "Kaoma",
+     "year": "1992",
+     "wikidata": "Q25406128",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
      ]
     },
     {
@@ -135,6 +163,7 @@
      "year": "2009",
      "wikidata": "Q25406132",
      "witnesses": [
+      "its performer is tagged with the style in MusicBrainz",
       "its own title names the style"
      ]
     }
@@ -145,7 +174,28 @@
    ]
   },
   "performers": {
-   "state": "missing"
+   "state": "held",
+   "value": [
+    {
+     "name": "Kaoma",
+     "musicbrainz": "bc5e04ab-51fe-4364-ac78-54b657ea2848",
+     "made_a_work_filed_under_the_style": true
+    },
+    {
+     "name": "Beto Barbosa",
+     "musicbrainz": "db4302a9-1020-41bd-ae5c-800dd947e5d2",
+     "made_a_work_filed_under_the_style": false
+    },
+    {
+     "name": "Sidney Magal",
+     "musicbrainz": "8f100e7b-731b-4379-99a3-49451a64a090",
+     "made_a_work_filed_under_the_style": false
+    }
+   ],
+   "witnesses": [
+    "MusicBrainz users' tag",
+    "works that Wikidata files under the style"
+   ]
   },
   "albums": {
    "state": "missing"
@@ -184,5 +234,5 @@
   "the_tradition_is_named": "Brazil, South America",
   "inscribed_by_unesco": null
  },
- "updated": "2026-12-26"
+ "updated": "2026-12-28"
 }

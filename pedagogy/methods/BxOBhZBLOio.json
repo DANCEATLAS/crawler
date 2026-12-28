@@ -1,14 +1,14 @@
 {
  "youtube_id": "BxOBhZBLOio",
- "slug": "melbourne-shuffle",
- "dance": "Melbourne shuffle",
+ "slug": "footwork",
+ "dance": "Footwork",
  "title": "5 Easy Footwork Shuffle Steps",
  "teacher": "Marbiik",
  "teacher_key": "marbiik",
  "teacher_score": 35.3,
- "analysed_at": "2026-11-26T20:45:42Z",
+ "analysed_at": "2026-12-28T20:24:09Z",
  "url": "https://www.youtube.com/watch?v=BxOBhZBLOio",
- "comments_read": 60,
+ "comments_read": 0,
  "schema": 3,
  "window": {
   "start_s": 0,
@@ -17,8 +17,8 @@
   "human_verified": false
  },
  "method": {
-  "teacher_system": "The teacher introduces five foundational Melbourne shuffle footwork steps in sequence. For each step, he demonstrates it once, breaks down the foot mechanics and weight distribution slowly, and then gradually increases speed with counts.",
-  "signature": "He questions the necessity of labeling every variation, arguing that over-labeling creates confusion rather than helping beginners.",
+  "teacher_system": "Demonstrates each shuffle step at speed first with a text overlay, breaks down the foot positions and weight shifts slowly, and then speeds up progressively with counting and clapping.",
+  "signature": "Critiques the proliferation of unnecessary step names in shuffle dance instruction while teaching essential foundational footwork.",
   "screen": {
    "views": [
     "front"
@@ -33,91 +33,76 @@
    {
     "tag": "demo_first",
     "t": "0:17",
-    "what": "Demonstrates Criss Cross once at full speed before breaking it down."
+    "what": "The teacher demonstrates the criss-cross step at speed with text overlay before explaining the breakdown."
    },
    {
     "tag": "chunking",
-    "t": "0:25",
-    "what": "Breaks down Criss Cross by stepping into the intermediate position and crossing one foot over."
+    "t": "0:18",
+    "what": "Breaks down the criss-cross step starting from an open foot position aligned with the shoulders."
    },
    {
     "tag": "counts_and_rhythm",
-    "t": "1:31",
-    "what": "Counts out loud and adds claps on the beat to set the rhythm for Criss Cross."
-   },
-   {
-    "tag": "tempo_ramp",
-    "t": "1:44",
-    "what": "Speeds up the Criss Cross step progressively from slow to on-tempo."
+    "t": "1:30",
+    "what": "Counts and claps on the beat to practice the criss-cross step at speed."
    },
    {
     "tag": "demo_first",
     "t": "2:15",
-    "what": "Demonstrates the heel-toe step once at full speed."
+    "what": "Demonstrates the heel toe step at speed with an on-screen title card."
    },
    {
     "tag": "chunking",
-    "t": "2:26",
-    "what": "Breaks down heel-toe by pivoting on the heel outside and the toe inside."
+    "t": "2:18",
+    "what": "Teaches the heel-toe step starting with toes pointing inward and pivoting on heels and toes."
    },
    {
     "tag": "counts_and_rhythm",
-    "t": "4:14",
-    "what": "Adds counts and claps to the heel-toe step at an intermediate speed."
-   },
-   {
-    "tag": "tempo_ramp",
-    "t": "4:28",
-    "what": "Speeds up the heel-toe step into performance tempo."
+    "t": "4:13",
+    "what": "Practices the heel-toe step to counts and claps, gradually increasing speed."
    },
    {
     "tag": "demo_first",
     "t": "4:36",
-    "what": "Demonstrates the W-step once at speed."
+    "what": "Demonstrates the W-step at speed before breaking down the mechanics."
    },
    {
     "tag": "chunking",
-    "t": "4:43",
-    "what": "Breaks down W-step starting from a cross position, aligning feet, and opening toes."
-   },
-   {
-    "tag": "tempo_ramp",
-    "t": "7:13",
-    "what": "Speeds up the W-step after practicing it slowly at a measured pace."
+    "t": "4:42",
+    "what": "Breaks down the W-step by combining cross footwork with heel-toe pivots."
    },
    {
     "tag": "demo_first",
-    "t": "8:06",
-    "what": "Demonstrates the scissors step once before explaining the footwork."
+    "t": "8:05",
+    "what": "Demonstrates the scissors step at speed before explaining the technique."
+   },
+   {
+    "tag": "chunking",
+    "t": "9:10",
+    "what": "Breaks down the scissors step using diagonal body orientation and weight distribution in the back leg."
    }
   ],
   "adaptations": [
    {
-    "t": "1:09",
-    "difficulty": "Not knowing what to do with the arms during Criss Cross",
-    "adjustment": "Cross the contrary arm every time you cross your legs",
-    "kind": "easier"
-   },
-   {
-    "t": "5:22",
-    "difficulty": "Footwork can be performed by hopping or dragging",
-    "adjustment": "Try hopping in footwork to be faster and avoid friction",
-    "kind": "easier"
+    "t": "1:10",
+    "difficulty": "Not knowing what to do with arms during criss-cross",
+    "adjustment": "Cross the contrary arm every time you cross your legs.",
+    "kind": "other"
    },
    {
     "t": "7:30",
-    "difficulty": "Keeping arms still during W-step",
-    "adjustment": "You can optionally cross your arms and hit with arms out when opening toes",
-    "kind": "different_body"
+    "difficulty": "Maintaining arm position during W-step",
+    "adjustment": "Cross arms or extend elbows outward when opening toes, but make it optional.",
+    "kind": "other"
    }
   ],
   "entry_points": [
+   "watch_first",
    "feet_first"
   ],
   "pace": {
    "talk_vs_move": "balanced",
    "seconds_before_first_movement": 17,
-   "pieces_taught": 5
+   "pieces_taught": 4
   },
   "mentor": {
    "voice": [
@@ -126,12 +111,28 @@
     "patient",
     "direct"
    ],
-   "beliefs": [],
+   "beliefs": [
+    {
+     "t": "8:22",
+     "belief": "Teachers should break down steps clearly rather than inventing excessive names that create confusion.",
+     "about": "what_a_teacher_is_for"
+    },
+    {
+     "t": "9:02",
+     "belief": "Inventing unnecessary names for shuffle steps only creates more confusion for learners and teachers.",
+     "about": "what_a_teacher_is_for"
+    }
+   ],
    "feelings": [
+    {
+     "t": "1:08",
+     "feeling": "awkward",
+     "response": "Suggests crossing the contrary arm to resolve uncertainty about arm placement."
+    },
     {
      "t": "7:02",
      "feeling": "frustrated",
-     "response": "Don't worry, you'll see that when you start speeding it up, a lot of problems might disappear."
+     "response": "Assures learners that many problems will disappear once they start speeding up the movement."
     }
    ],
    "moments": [
@@ -163,40 +164,16 @@
    "what_stays": "The teacher leaves the learner feeling equipped with clear, breakdown-oriented techniques to practice footwork shuffle steps at their own pace."
   },
   "learner_voice": {
-   "struggles": [
-    {
-     "theme": "Hard to keep up with fast footwork or maintain balance",
-     "tag": "other",
-     "count": 18
-    }
-   ],
-   "clicked": [
-    {
-     "theme": "Clear and precise instructions make the steps make sense",
-     "tag": "other",
-     "count": 22
-    }
-   ],
-   "requests": [
-    {
-     "theme": "Ask for tutorials on additional dances like the Charleston",
-     "tag": "other",
-     "count": 2
-    }
-   ],
-   "meant": [
-    {
-     "theme": "Learners of various ages feel confident, joyful, and able to exercise",
-     "tag": "other",
-     "count": 15
-    }
-   ]
+   "struggles": [],
+   "clicked": [],
+   "requests": [],
+   "meant": []
   },
-  "limits": "The video only covers the first four of the five promised steps within the supplied 600-second duration."
+  "limits": "Comments section was empty, so learner feedback and engagement data could not be included."
  },
  "kind": "lesson",
  "status": "ok",
- "attempts": 1,
+ "attempts": 2,
  "mentor_look": {
   "at": "2026-11-26T20:48:16Z",
   "attempts": 1,

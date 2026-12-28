@@ -358,31 +358,165 @@
  },
  "readiness": {
   "standard": "AR-2",
-  "have": 11,
+  "have": 14,
   "of": 15,
   "missing": [
    {
     "key": "footwork_counts",
     "label": "the steps with their counts"
-   },
-   {
-    "key": "lesson_plan",
-    "label": "ordered basic steps or a lesson ladder"
-   },
-   {
-    "key": "mistakes",
-    "label": "what to avoid: common mistakes or safety"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson the machine studied, with timestamps"
    }
   ],
   "via": {
    "posture": "performance",
-   "rhythm": "performance"
+   "rhythm": "lesson",
+   "lesson_plan": "lesson",
+   "mistakes": "lesson",
+   "study_video": "lesson"
   }
  },
+ "lessons": [
+  {
+   "youtube_id": "varWu3d0HIM",
+   "url": "https://www.youtube.com/watch?v=varWu3d0HIM",
+   "title": "Square Dance Lessons by The Traveling Hoedowners - Instant Hoedown Samples",
+   "channel": "macraft",
+   "analysed_on": "2026-12-28",
+   "level": "beginner",
+   "language": "English",
+   "counting_scheme": "the teacher uses rhythmic, rhyming calls that align with the",
+   "parts": [
+    {
+     "t": "0:06",
+     "seconds": 6,
+     "segment": "breakdown",
+     "note": "The teacher explains and demonstrates the 'courtesy turn' move."
+    },
+    {
+     "t": "0:24",
+     "seconds": 24,
+     "segment": "breakdown",
+     "note": "The teacher explains how to form a square set."
+    },
+    {
+     "t": "0:38",
+     "seconds": 38,
+     "segment": "breakdown",
+     "note": "The teacher explains and demonstrates 'circling left' and 'elemental left'."
+    },
+    {
+     "t": "0:54",
+     "seconds": 54,
+     "segment": "breakdown",
+     "note": "The teacher explains the 'do-sa-do' move."
+    },
+    {
+     "t": "1:02",
+     "seconds": 62,
+     "segment": "breakdown",
+     "note": "The teacher explains the 'forward and back' move."
+    },
+    {
+     "t": "1:38",
+     "seconds": 98,
+     "segment": "breakdown",
+     "note": "The teacher explains the 'right hand star' move."
+    },
+    {
+     "t": "2:24",
+     "seconds": 144,
+     "segment": "breakdown",
+     "note": "The teacher explains the 'four girls chain' move."
+    }
+   ],
+   "steps": [
+    {
+     "name": "Courtesy turn",
+     "description": "A turn where the boy takes the girl's hand and they rotate together."
+    },
+    {
+     "name": "Circle left",
+     "description": "Dancers join hands and move in a circle to the left."
+    },
+    {
+     "name": "Do-sa-do",
+     "description": "Dancers pass each other back-to-back."
+    },
+    {
+     "name": "Forward and back",
+     "description": "Dancers walk forward toward the opposite couple and then back to their original position."
+    },
+    {
+     "name": "Right hand star",
+     "description": "Dancers place their right hands in the center and rotate clockwise."
+    },
+    {
+     "name": "Four girls chain",
+     "description": "The girls move across the square to the opposite boy, who performs a courtesy turn."
+    }
+   ],
+   "cues": [
+    "Circle to the left",
+    "Do a right and left thru",
+    "Do a left allemande",
+    "Do a right hand star",
+    "Forward and back"
+   ],
+   "images": [
+    "patty cake slap"
+   ],
+   "safety": [
+    "The teacher advises dancers to keep their fingers together when forming a star."
+   ],
+   "teacher_style": "The teacher uses a clear, rhythmic calling style typical of square dance, providing instructions while the dancers perform. He focuses on guiding the group through specific figures with concise, repetitive commands.",
+   "distinctive_method": "The teacher uses a 'calling' style, where the instructions are delivered as rhythmic, rhyming prompts that guide the dancers through the sequence in real-time.",
+   "what_works": [
+    "The use of a live demonstration group allows viewers to see the interaction between dancers.",
+    "The teacher's rhythmic calling makes the timing of the moves intuitive."
+   ],
+   "what_hinders": [
+    "The lack of explicit counts or slow-motion breakdowns may make it difficult for absolute beginners to grasp the timing of complex moves."
+   ],
+   "evidence": [
+    {
+     "start_s": 0,
+     "end_s": 10,
+     "topic": "movement",
+     "observation": "Four couples are arranged in a square, holding hands and moving in a circle.",
+     "viewpoint": "overhead",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 24,
+     "end_s": 35,
+     "topic": "teaching",
+     "observation": "The teacher stands in front of the group, giving verbal instructions while the dancers form a square.",
+     "viewpoint": "front",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 145,
+     "end_s": 150,
+     "topic": "movement",
+     "observation": "Dancers place their right hands in the center, touching fingers to form a star.",
+     "viewpoint": "front",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 251,
+     "end_s": 255,
+     "topic": "movement",
+     "observation": "The dancers gather in the center of the square, clapping their hands together.",
+     "viewpoint": "overhead",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "performances": [
   {
    "youtube_id": "JHqS1bOOLVc",
@@ -454,6 +588,6 @@
   "polished": false,
   "file": "episodes/square-dance.json"
  },
- "fingerprint": "2e42eb2b438e7af1",
- "updated": "2026-12-26"
+ "fingerprint": "30ac6fdb8d3c0ad0",
+ "updated": "2026-12-28"
 }

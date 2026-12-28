@@ -1,6 +1,6 @@
 # Agwara — episode pack
 
-*Status: draft · built 2026-12-26 · judge 9.85 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-26 · judge 9.85 · 7/7 claims verified · narration polished by the model and verified*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed reference footage; two or more connections; what to avoid / common mistakes
 
@@ -11,42 +11,42 @@
 ## Episode 1 · Meet Agwara · 9 min
 
 ### 1. Cold open (35 s) · `hook`
-NARRATION: From Mud Walls to Royal Courts
-NARRATION: This is Agwara. Pre-colonial to present.
+NARRATION: From mud walls to royal courts.
+NARRATION: This is Agwara, from pre-colonial times to the present.
 ON SCREEN: Hero video, first 10 seconds (5zkeepMiErg)
 ON SCREEN: Title card: Agwara · Uganda · Pre-colonial to present
 MUSIC: theme (30 s)
 
 ### 2. Where and when (70 s) · `where`
-NARRATION: The dance emerged from the daily life of the Alur people, specifically the process of mixing and smearing mud on their houses.
-NARRATION: Over time, these functional movements were stylized into a formal dance.
-NARRATION: It transitioned from a labor-based activity into a royal performance conducted for the Rwot (King).
+NARRATION: The dance emerges from the daily life of the Alur people, specifically the process of mixing and smearing mud on their houses.
+NARRATION: These functional movements evolve into a formal dance.
+NARRATION: It transitions from a labor-based activity into a royal performance for the Rwot, or King.
 ON SCREEN: Map: Uganda · Africa
 ON SCREEN: Image 1 with attribution
 MUSIC: underscore
 
 ### 3. When it is danced (60 s) · `occasion`
 NARRATION: Agwara is performed for royal celebrations, clan competitions, and rituals to appease gods for rain or harvests.
-NARRATION: It is also used for thanksgiving (Selewa) and to mark lunar phases or seasonal festivals.
-NARRATION: Today it is a living tradition.
+NARRATION: It marks thanksgiving, known as Selewa, as well as lunar phases and seasonal festivals.
+NARRATION: Today, it remains a living tradition.
 ON SCREEN: Footage — MISSING (use images)
 MUSIC: underscore
 
 ### 4. Watch it (75 s) · `watch`
-NARRATION: Dancers perform in linear and circular formations.
-NARRATION: The technique focuses on twisting the waist and legs.
-NARRATION: Ankle bells are worn to highlight the footwork, which must synchronize with the drum beats and the long agwara horns.
-NARRATION: Watch for Mud-smearing twist.
+NARRATION: Dancers move in linear and circular formations.
+NARRATION: The technique centers on twisting the waist and legs.
+NARRATION: Ankle bells highlight footwork, which must synchronize with drum beats and long agwara horns.
+NARRATION: Watch for the mud-smearing twist.
 ON SCREEN: Hero video full screen, 30–45 s (5zkeepMiErg)
 ON SCREEN: Captions name each signature move as it appears
 ON SCREEN: Formation: Linear and circular formations
 MUSIC: diegetic (the video's own sound), underscore under narration
 
 ### 5. Listen (70 s) · `music`
-NARRATION: The primary instruments are the agwara horns, which are long trumpets, and drums.
-NARRATION: The horns provide the melodic signature of the dance, while the drums and the dancers' ankle bells provide the rhythmic structure.
-NARRATION: Listen for the Agwara horns (long trumpets), Drums, Ankle bells.
-NARRATION: The sound is dominated by the unique, long-form calls of the agwara trumpets, supported by a steady percussive base of drums and the constant metallic jingling of dancers' ankle bells.
+NARRATION: The primary instruments are long agwara horns and drums.
+NARRATION: The horns provide the melodic signature, while drums and ankle bells create the rhythmic structure.
+NARRATION: Listen for the agwara horns, drums, and ankle bells.
+NARRATION: The sound features the unique, long-form calls of the trumpets, supported by steady drums and the metallic jingle of ankle bells.
 ON SCREEN: Instrument names on screen as each is mentioned
 ON SCREEN: Verified recording — MISSING
 ON SCREEN: Waveform or rhythm-pattern graphic: 
@@ -55,29 +55,29 @@ NEEDS: tempo, meter
 
 ### 6. The costume and the setting (60 s) · `costume`
 NARRATION: Dancers wear ankle bells to emphasize their footwork.
-NARRATION: Performances take place in communal spaces, often in the presence of royalty or during significant agricultural festivals.
+NARRATION: Performances occur in communal spaces, often before royalty or during agricultural festivals.
 ON SCREEN: Image gallery: 3 licensed images with attribution
 ON SCREEN: Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'
 MUSIC: underscore
 
 ### 7. The people (60 s) · `people`
-NARRATION: The Rwot (King of the Alur) is the central figure for whom the royal versions of the dance are performed.
-NARRATION: Two main types exist: Kwaya (or Mbaka), which is a two-day competitive or royal dance, and Selewa, which is a shorter thanksgiving dance.
+NARRATION: The Rwot, or King of the Alur, is the central figure for royal performances.
+NARRATION: There are two main types: Kwaya, or Mbaka, a two-day competitive or royal dance, and Selewa, a shorter thanksgiving dance.
 NARRATION: The dance is indigenous to the Alur people of Northern Uganda and the West Nile sub-region.
 ON SCREEN: Names on screen as they are spoken
 ON SCREEN: Variant names as a small list
 MUSIC: underscore
 
 ### 8. Family tree (40 s) · `family`
-NARRATION: Agwara is parent of Alur people: The ethnic group that created and maintains the dance.
+NARRATION: Agwara belongs to the Alur people, the ethnic group that created and maintains the dance.
 ON SCREEN: Graph: the connections with their relation labels
 MUSIC: underscore
 NEEDS: connections
 
 ### 9. Try one step (60 s) · `first_step`
-NARRATION: Before we go, one step. Stand in a linear or circular formation
-NARRATION: Begin rhythmic twisting of the waist
-NARRATION: Count it: .
+NARRATION: Try one step. Stand in a linear or circular formation.
+NARRATION: Begin a rhythmic twisting of the waist.
+NARRATION: Count it.
 NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
@@ -85,7 +85,7 @@ MUSIC: lesson_slow
 
 ### 10. Until next time (25 s) · `close`
 NARRATION: Discover how the Alur people transformed the labor of building homes into a thunderous royal dance of horns and bells.
-NARRATION: Sources: 2 references are listed with the profile.
+NARRATION: Two references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
@@ -98,7 +98,7 @@ ON SCREEN: Instructor front view, name of the chapter, the three things you will
 MUSIC: theme (10 s) then silence
 
 ### 2. Body and posture (60 s) · `body`
-NARRATION: Twisting of the waist
+NARRATION: Twist the waist.
 ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
@@ -111,16 +111,16 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo, meter
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Stand in a linear or circular formation
-NARRATION: Step 2: Begin rhythmic twisting of the waist
-NARRATION: Footwork from the sources: Twisting of the legs emphasized by ankle bells
+NARRATION: Step 1: Stand in a linear or circular formation.
+NARRATION: Step 2: Begin rhythmic twisting of the waist.
+NARRATION: Footwork: Twisting of the legs emphasized by ankle bells.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 
 ### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Step 3: Incorporate leg twisting while maintaining balance
-NARRATION: Step 4: Stomp or step to activate ankle bells in time with the drums
+NARRATION: Step 3: Incorporate leg twisting while maintaining balance.
+NARRATION: Step 4: Stomp or step to activate ankle bells in time with the drums.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 
@@ -155,13 +155,13 @@ MUSIC: theme (10 s)
 ## Chapter 2 · Building the dance — the building the dance of Agwara · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Agwara.
-NARRATION: Level: intermediate. Difficulty of the dance overall: intermediate.
+NARRATION: Chapter 2: Building the dance. Today we build the Agwara dance.
+NARRATION: Level: intermediate. Overall difficulty: intermediate.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
 ### 2. Body and posture (60 s) · `body`
-NARRATION: Twisting of the waist
+NARRATION: Twist the waist.
 ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
@@ -174,15 +174,15 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo, meter
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Stand in a linear or circular formation
-NARRATION: Step 2: Begin rhythmic twisting of the waist
+NARRATION: Step 1: Stand in a linear or circular formation.
+NARRATION: Step 2: Begin rhythmic twisting of the waist.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 
 ### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Step 3: Incorporate leg twisting while maintaining balance
-NARRATION: Step 4: Stomp or step to activate ankle bells in time with the drums
+NARRATION: Step 3: Incorporate leg twisting while maintaining balance.
+NARRATION: Step 4: Stomp or step to activate ankle bells in time with the drums.
 NARRATION: Mud-smearing twist: A movement derived from the historical action of smearing mud on house walls.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
@@ -225,7 +225,7 @@ ON SCREEN: Instructor front view, name of the chapter, the three things you will
 MUSIC: theme (10 s) then silence
 
 ### 2. Body and posture (60 s) · `body`
-NARRATION: Twisting of the waist
+NARRATION: Twist the waist.
 ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
@@ -238,8 +238,8 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo, meter
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Incorporate leg twisting while maintaining balance
-NARRATION: Step 2: Stomp or step to activate ankle bells in time with the drums
+NARRATION: Step 1: Incorporate leg twisting while maintaining balance.
+NARRATION: Step 2: Stomp or step to activate ankle bells in time with the drums.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow

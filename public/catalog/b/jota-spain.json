@@ -207,49 +207,68 @@
     ]
    },
    "occasion": {
-    "grade": "one",
+    "grade": "read",
     "kinds": [
-     "words"
+     "words",
+     "film"
     ],
     "grades": [
      "care.where_it_belongs"
     ]
    },
    "dress": {
-    "grade": "one",
+    "grade": "read",
     "kinds": [
-     "words"
+     "words",
+     "film"
     ]
    },
    "formation": {
-    "grade": "one",
+    "grade": "general",
     "kinds": [
-     "words"
-    ]
+     "words",
+     "film"
+    ],
+    "in_their_words": {
+     "first": "circular rounds",
+     "second": "circular pattern"
+    }
    },
    "partnering": {
-    "grade": "one",
+    "grade": "read",
     "kinds": [
-     "words"
+     "words",
+     "film"
     ]
    },
    "posture": {
-    "grade": "one",
+    "grade": "general",
     "kinds": [
-     "words"
-    ]
+     "words",
+     "film"
+    ],
+    "in_their_words": {
+     "first": "Erect torso",
+     "second": "upright, proud posture"
+    }
    },
    "arms": {
-    "grade": "one",
+    "grade": "held",
     "kinds": [
-     "words"
-    ]
+     "words",
+     "film"
+    ],
+    "in_their_words": {
+     "first": "manipulating castanets",
+     "second": "They also use castanets"
+    }
    },
    "steps": {
     "grade": "held",
     "kinds": [
      "words",
-     "lesson"
+     "lesson",
+     "film"
     ],
     "in_their_words": {
      "first": "waltz-like travelling steps",
@@ -268,11 +287,25 @@
      "core.counted_steps_from_lessons"
     ]
    },
-   "instruments": {
+   "tempo": {
     "grade": "one",
     "kinds": [
-     "words"
+     "film"
+    ],
+    "grades": [
+     "core.tempo"
     ]
+   },
+   "instruments": {
+    "grade": "held",
+    "kinds": [
+     "words",
+     "film"
+    ],
+    "in_their_words": {
+     "first": "Guitar, Bandurria",
+     "second": "guitar, bandurria"
+    }
    },
    "songs": {
     "grade": "not_compared",
@@ -293,14 +326,14 @@
    }
   },
   "counts": {
-   "held": 1,
-   "general": 0,
+   "held": 3,
+   "general": 2,
    "otherwise": 0,
-   "read": 0,
+   "read": 3,
    "not_compared": 1,
-   "one": 10
+   "one": 4
   }
  },
  "more": "d/jota-spain.json",
- "updated": "2026-12-27"
+ "updated": "2026-12-28"
 }

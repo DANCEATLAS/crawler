@@ -1,0 +1,166 @@
+{
+ "slug": "punta",
+ "version": 4,
+ "fingerprint": "c13c0221a5cfa50d",
+ "asked_at": "2026-12-28T21:04:42Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Punta",
+   "kind": "encyclopedia",
+   "chars": 15879
+  },
+  {
+   "url": "https://es.wikipedia.org/wiki/Punta_(música)",
+   "kind": "encyclopedia",
+   "chars": 3521
+  },
+  {
+   "url": "https://fr.wikipedia.org/wiki/Punta_(musique)",
+   "kind": "encyclopedia",
+   "chars": 5880
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Punta",
+   "kind": "encyclopedia",
+   "chars": 1508
+  },
+  {
+   "url": "https://doi.org/10.23754/telethusa.161800.2023",
+   "kind": "study",
+   "chars": 2509,
+   "index": "doaj",
+   "title": "Is it safe to dance flamenco during pregnancy? Biomechanical considerations"
+  },
+  {
+   "url": "https://theses.hal.science/tel-03591989v1",
+   "kind": "study",
+   "chars": 3000,
+   "index": "hal",
+   "title": "Bégaiement, tremblement et danse dans le réel : répétition à travers le processus artistique / Stuttering, trembling and dancing in the real : repetition through the artistic process"
+  },
+  {
+   "url": "http://34.73.239.253/index.php/aula/article/view/325",
+   "kind": "study",
+   "chars": 887,
+   "index": "doaj",
+   "title": "El vacío del corazón"
+  },
+  {
+   "url": "https://shs.hal.science/halshs-00258202v1",
+   "kind": "study",
+   "chars": 1093,
+   "index": "hal",
+   "title": "Il tempo incerto. Antropologia della menopausa"
+  },
+  {
+   "url": "https://doi.org/10.6092/issn.2036-1599/8852",
+   "kind": "study",
+   "chars": 795,
+   "index": "doaj",
+   "title": "“A continuous awakening movement”. Note sul choreocinema di Maya Deren"
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of this dance with its year changed",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "Punta is an Afro-indigenous dance and music tradition of the Garifuna people.",
+   "stands_on": "https://en.wikipedia.org/wiki/Punta",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The word punta derives from the West African Mandé word bunda.",
+   "stands_on": "https://en.wikipedia.org/wiki/Punta",
+   "said_too": [
+    {
+     "source": "https://es.wikipedia.org/wiki/Punta_(música)",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "La palabra «punta» es una latinización de un antiguo ritmo de África occidental llamado bunda (‘nalgas’) en el idioma mandé."
+    },
+    {
+     "source": "https://fr.wikipedia.org/wiki/Punta_(musique)",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Le mot punta est une latinisation d'un ancien rythme d'Afrique de l'Ouest appelé bunda, ou « fesses » dans la langue mandé."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "The dance features rapid movements of the buttocks, hips, and feet with a motionless upper torso.",
+   "stands_on": "https://en.wikipedia.org/wiki/Punta",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Pen Cayetano introduced punta rock in 1978 in Dangriga, Belize.",
+   "stands_on": "https://en.wikipedia.org/wiki/Punta",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "UNESCO proclaimed Garifuna culture as intangible heritage of humanity in 2001.",
+   "stands_on": "https://en.wikipedia.org/wiki/Punta",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "La punta es un género tradicional de música y danza afro-indígena en Honduras.",
+   "stands_on": "https://es.wikipedia.org/wiki/Punta_(música)",
+   "said_too": [],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 7,
+  "names_nothing": 0,
+  "from_its_own_source": 1,
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 7,
+  "same": 2,
+  "otherwise": 0,
+  "part": 3,
+  "no": 0,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [
+  {
+   "statement": 2,
+   "source": "https://fr.wikipedia.org/wiki/Punta_(musique)",
+   "quote": "La danse Punta est une danse d'accouplement mimétique du coq et de la poule, avec des mouvements rapides des fesses, des hanches et des pieds, tandis que la partie supérieure du torse reste immobile.",
+   "why": "part"
+  },
+  {
+   "statement": 3,
+   "source": "https://es.wikipedia.org/wiki/Punta_(música)",
+   "quote": "Es un subgénero de punta creado por el músico garífuna beliceño Pen Cayetano en 1978 que se desarrolló entre el pueblo garífuna de Honduras.",
+   "why": "part"
+  },
+  {
+   "statement": 3,
+   "source": "https://de.wikipedia.org/wiki/Punta",
+   "quote": "Punta Rock wurde 1978 erstmals einer internationalen Öffentlichkeit bekannt, als Pen Cayetano mit der Turtle Shell Band traditionelle Garifuna-Instrumente wie Garawon (Trommel), Rasseln und Schildkrötenpanzer mit modernen elektronischen Ins",
+   "why": "part"
+  }
+ ],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 8,
+  "hal": 2,
+  "eric": 0
+ }
+}

@@ -1,0 +1,158 @@
+{
+ "slug": "laendler",
+ "version": 4,
+ "fingerprint": "d4889e023789ed93",
+ "asked_at": "2026-12-28T21:01:16Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/L%C3%A4ndler",
+   "kind": "encyclopedia",
+   "chars": 2690
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Ländler",
+   "kind": "encyclopedia",
+   "chars": 7792
+  },
+  {
+   "url": "https://es.wikipedia.org/wiki/Landler",
+   "kind": "encyclopedia",
+   "chars": 1431
+  },
+  {
+   "url": "https://fr.wikipedia.org/wiki/Ländler",
+   "kind": "encyclopedia",
+   "chars": 661
+  },
+  {
+   "url": "https://doi.org/10.21608/jfma.2021.70307.1238",
+   "kind": "study",
+   "chars": 1065,
+   "index": "doaj",
+   "title": "Authenticity and modernity Concepts of past and present that shape music history"
+  },
+  {
+   "url": "https://doi.org/10.31866/2410-1176.38.2018.141757",
+   "kind": "study",
+   "chars": 2473,
+   "index": "doaj",
+   "title": "INFLUENCE OF WESTERN EUROPEAN CHOREOGRAPHIC CULTURE ON THE FORMATION OF BALLROOM DANCES IN UKRAINE (THE 19TH – EARLY 20TH CENTURY)"
+  },
+  {
+   "url": "https://doi.org/10.31751/659",
+   "kind": "study",
+   "chars": 803,
+   "index": "doaj",
+   "title": "Form und Soziolekt in Schuberts Tänzen"
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of another dance",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "The Ländler is a European folk dance in three-four time.",
+   "stands_on": "https://en.wikipedia.org/wiki/Ländler",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Composers from various nations wrote Ländler music, including Austria, Switzerland, Bohemia, Moravia, Slovenia, and northern Italy.",
+   "stands_on": "https://en.wikipedia.org/wiki/Ländler",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The Ländler is a partner dance that strongly features hopping and stamping.",
+   "stands_on": "https://en.wikipedia.org/wiki/Ländler",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "In 19th-century dance halls, the Ländler was made quicker and more elegant while men shed their hobnail boots.",
+   "stands_on": "https://en.wikipedia.org/wiki/Ländler",
+   "said_too": [
+    {
+     "source": "https://es.wikipedia.org/wiki/Landler",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Cuando en los salones de baile llegó a ser popular en Europa en el siglo XIX, se hizo más veloz y elegante, y los hombres se despojaron de los clavos de las botas con los que solían bailarlo."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "Gustav Mahler replaced the menuet with a Ländler in several of his symphonies.",
+   "stands_on": "https://en.wikipedia.org/wiki/Ländler",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The tempo of the Ländler moves from 60 in Upper Austria to 180 beats per minute in Tyrol.",
+   "stands_on": "https://de.wikipedia.org/wiki/Ländler",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Dancers frequently improvise steps accompanied by Gstanzl singing, yodeling, clapping, or stamping while executing complex arm figures.",
+   "stands_on": "https://de.wikipedia.org/wiki/Ländler",
+   "said_too": [],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 6,
+  "names_nothing": 0,
+  "from_its_own_source": 1,
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 6,
+  "same": 1,
+  "otherwise": 0,
+  "part": 3,
+  "no": 0,
+  "the_two_differed": 1,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [
+  {
+   "statement": 0,
+   "source": "https://es.wikipedia.org/wiki/Landler",
+   "quote": "El Ländler es una danza folclórica en compás de 3/4 que fue muy popular en Austria, el sur de Alemania y la Suiza alemana a fines del siglo XVIII.",
+   "why": "part"
+  },
+  {
+   "statement": 0,
+   "source": "https://fr.wikipedia.org/wiki/Ländler",
+   "quote": "Il est à trois temps, et de tempo plus lent que celui de la valse.",
+   "why": "part"
+  },
+  {
+   "statement": 2,
+   "source": "https://es.wikipedia.org/wiki/Landler",
+   "quote": "Es una danza para parejas que muestra marcadamente la fiereza y el pisoteo.",
+   "why": "part"
+  },
+  {
+   "statement": 4,
+   "source": "https://es.wikipedia.org/wiki/Landler",
+   "quote": "En varias de sus sinfonías, Gustav Mahler sustituyó el scherzo por el ländler.",
+   "why": "the two readers differed"
+  }
+ ],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 3,
+  "hal": 0,
+  "eric": 0
+ }
+}

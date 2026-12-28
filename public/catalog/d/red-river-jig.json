@@ -68,6 +68,15 @@
     "not_talking_head"
    ]
   },
+  "tutorials": [
+   {
+    "youtube_id": "894xfQ7mvUc",
+    "title": "Cultural Video Series: Indigenous - How to Métis Jig",
+    "channel": "City of Surrey",
+    "level": "general",
+    "lesson_status": "candidate"
+   }
+  ],
   "related_slugs": [
    "chapelloise",
    "step-dance",
@@ -244,6 +253,107 @@
  },
  "lessons": [
   {
+   "youtube_id": "5gKRVTub3ng",
+   "url": "https://www.youtube.com/watch?v=5gKRVTub3ng",
+   "title": "How To Literally Tear Up the Floor Dancing the Red River Jig",
+   "channel": "CBC Arts",
+   "analysed_on": "2026-12-28",
+   "level": "beginner",
+   "language": "English",
+   "counting_scheme": "1-2-3-4",
+   "parts": [
+    {
+     "t": "0:00",
+     "seconds": 0,
+     "segment": "intro",
+     "note": "Introduction to the Red River Jig"
+    },
+    {
+     "t": "0:18",
+     "seconds": 18,
+     "segment": "breakdown",
+     "note": "Step One: Heel Toe Tap"
+    },
+    {
+     "t": "0:41",
+     "seconds": 41,
+     "segment": "breakdown",
+     "note": "Step Two: Double Step"
+    },
+    {
+     "t": "0:49",
+     "seconds": 49,
+     "segment": "breakdown",
+     "note": "Step Three: Back Step"
+    },
+    {
+     "t": "1:24",
+     "seconds": 84,
+     "segment": "breakdown",
+     "note": "Step Four: The Stomp"
+    },
+    {
+     "t": "1:38",
+     "seconds": 98,
+     "segment": "follow_along",
+     "note": "Step Five: Put It All Together"
+    }
+   ],
+   "steps": [
+    {
+     "name": "Heel Toe Tap",
+     "counts": "1-2-3-4",
+     "description": "Heel toe tap four times while hopping slightly."
+    },
+    {
+     "name": "Double Step",
+     "counts": "1-2",
+     "description": "Double step execution."
+    },
+    {
+     "name": "Back Step",
+     "counts": "1-2-3",
+     "description": "Putting foot back and stomping twice."
+    },
+    {
+     "name": "The Stomp",
+     "counts": "1-2-3-4",
+     "description": "Finishing and breaking down with a stomp."
+    }
+   ],
+   "cues": [
+    "Four times",
+    "Hop",
+    "Backstep",
+    "The Stomp"
+   ],
+   "teacher_style": "The instructor demonstrates steps clearly, combining verbal instruction with visual breakdown of footwork. He maintains an encouraging and personable tone throughout the tutorial.",
+   "distinctive_method": "Breaking down each step with dedicated titles and close-up footwork demonstrations before combining them.",
+   "what_works": [
+    "Clear close-ups of footwork",
+    "Step-by-step numbering"
+   ],
+   "what_hinders": [
+    "Lacks slow motion breakdown for complex steps"
+   ],
+   "evidence": [
+    {
+     "start_s": 18,
+     "end_s": 29,
+     "topic": "movement",
+     "observation": "Instructor demonstrates heel toe taps with close-up on feet",
+     "viewpoint": "front",
+     "cannot_infer": "exact weight distribution",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  },
+  {
    "youtube_id": "894xfQ7mvUc",
    "url": "https://www.youtube.com/watch?v=894xfQ7mvUc",
    "title": "Cultural Video Series: Indigenous - How to Métis Jig",
@@ -402,6 +512,6 @@
   "polished": false,
   "file": "episodes/red-river-jig.json"
  },
- "fingerprint": "8801eff5ad645906",
- "updated": "2026-12-27"
+ "fingerprint": "a6c803dd2454bf32",
+ "updated": "2026-12-28"
 }

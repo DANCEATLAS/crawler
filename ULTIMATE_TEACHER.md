@@ -1,6 +1,6 @@
 # THE ULTIMATE TEACHER — how the best online dance teachers teach
 
-*Built by the machine from 1144 tutorial lessons across 628 dances and 8 dance families (studied: 1688 videos; 541 were not lessons; 3 could not be read). Updated 2026-12-27. It grows every day. The chapter scripts in `episodes/` follow it. See `MOVIE_PHASE.md`.*
+*Built by the machine from 1157 tutorial lessons across 633 dances and 8 dance families (studied: 1708 videos; 548 were not lessons; 3 could not be read). Updated 2026-12-28. It grows every day. The chapter scripts in `episodes/` follow it. See `MOVIE_PHASE.md`.*
 
 ## The lesson skeleton the best teachers share
 
@@ -15,7 +15,7 @@
 
 ## How they count
 
-Most common: **1-2-3-4-5-6-7-8** — also: 1-2-3-4 (101); 5-6-7-8 (96); 1-2-3 (67); 1-2-3-4-5-6 (21)
+Most common: **1-2-3-4-5-6-7-8** — also: 1-2-3-4 (103); 5-6-7-8 (97); 1-2-3 (68); 1-2-3-4-5-6 (21)
 
 ## How they demonstrate
 
@@ -59,16 +59,16 @@ Most common: **1-2-3-4-5-6-7-8** — also: 1-2-3-4 (101); 5-6-7-8 (96); 1-2-3 (6
 - losing balance
 - incorrect foot placement
 - not keeping legs straight
+- turning the wrong way
 - not keeping the rhythm
 - elbows bending
 - exagerar el movimiento de cadera
-- llevar todo el peso del cuerpo
 
 ## Body and safety advice
 
 - none
-- keep your back straight
 - flexión de rodillas
+- keep your back straight
 - none mentioned
 - no te pongas duro
 - keep knees soft and avoid locking them
@@ -86,7 +86,7 @@ Most common: **1-2-3-4-5-6-7-8** — also: 1-2-3-4 (101); 5-6-7-8 (96); 1-2-3 (6
 - demonstration from multiple angles
 - clear, step-by-step instructions
 - demonstrations from multiple angles
-- repetitive practice
+- the teacher provides clear, step-by-step instructions
 
 ## What gets in the way
 
@@ -114,11 +114,11 @@ Most common: **1-2-3-4-5-6-7-8** — also: 1-2-3-4 (101); 5-6-7-8 (96); 1-2-3 (6
 
 ## By dance family
 
-**folk-circle** (511 lessons): counting 1-2-3-4-5-6-7-8; order: welcome and what you will learn → where the dance comes from → the whole step at full speed, once → breakdown, one movement at a time → slow practice → follow-along with the teacher → practice with the music, full tempo → recap and homework; cues: 1-2-3, 1-2-3-4, 1-2-3-4-5-6-7-8, 1 2 3 4, 5-6-7-8
-**street-urban** (214 lessons): counting 5-6-7-8; order: welcome and what you will learn → where the dance comes from → the whole step at full speed, once → breakdown, one movement at a time → slow practice → adding the next layer (arms, turns, partner) → practice with the music, full tempo → recap and homework; cues: one two three four, cross, let's go, 5-6-7-8, bend your knees
-**african-diaspora** (90 lessons): counting 1-2-3-4-5-6-7-8; order: welcome and what you will learn → where the dance comes from → the whole step at full speed, once → breakdown, one movement at a time → slow practice → practice with the music, full tempo → follow-along with the teacher → recap and homework; cues: 1-2-3, bend your knees, rock step, 1-2-3-4, 1 2 3 4 5 6 7 8
-**ritual-sacred** (87 lessons): counting 1-2-3-4; order: welcome and what you will learn → where the dance comes from → breakdown, one movement at a time → the whole step at full speed, once → slow practice → follow-along with the teacher → practice with the music, full tempo → recap and homework; cues: 1-2-3, one two three, uno dos, paso uno, deong-ttakki-deongtta-eolssu
-**classical-court** (75 lessons): counting 1-2-3-4; order: welcome and what you will learn → where the dance comes from → warm-up → breakdown, one movement at a time → the whole step at full speed, once → slow practice → follow-along with the teacher → practice with the music, full tempo; cues: 2, shoulders down, 1 2 3 4, one two, pull that belly button in
+**folk-circle** (517 lessons): counting 1-2-3-4-5-6-7-8; order: welcome and what you will learn → where the dance comes from → the whole step at full speed, once → breakdown, one movement at a time → slow practice → follow-along with the teacher → practice with the music, full tempo → recap and homework; cues: 1-2-3, 1-2-3-4, 1-2-3-4-5-6-7-8, 1 2 3 4, 5-6-7-8
+**street-urban** (215 lessons): counting 5-6-7-8; order: welcome and what you will learn → where the dance comes from → the whole step at full speed, once → breakdown, one movement at a time → slow practice → adding the next layer (arms, turns, partner) → practice with the music, full tempo → recap and homework; cues: one two three four, cross, let's go, 5-6-7-8, bend your knees
+**african-diaspora** (91 lessons): counting 1-2-3-4-5-6-7-8; order: welcome and what you will learn → where the dance comes from → the whole step at full speed, once → breakdown, one movement at a time → slow practice → practice with the music, full tempo → follow-along with the teacher → recap and homework; cues: 1-2-3, bend your knees, rock step, 1-2-3-4, 1 2 3 4 5 6 7 8
+**ritual-sacred** (90 lessons): counting 1-2-3-4; order: welcome and what you will learn → where the dance comes from → breakdown, one movement at a time → the whole step at full speed, once → slow practice → follow-along with the teacher → practice with the music, full tempo → recap and homework; cues: 1-2-3, one two three, uno dos, paso uno, deong-ttakki-deongtta-eolssu
+**classical-court** (76 lessons): counting 1-2-3-4; order: welcome and what you will learn → where the dance comes from → warm-up → breakdown, one movement at a time → the whole step at full speed, once → slow practice → follow-along with the teacher → practice with the music, full tempo; cues: 2, shoulders down, one two three four, 1 2 3 4, one two
 **ballroom-partner** (65 lessons): counting 1-2-3; order: welcome and what you will learn → where the dance comes from → the whole step at full speed, once → breakdown, one movement at a time → slow practice → follow-along with the teacher → recap and homework → practice with the music, full tempo; cues: 1-2-3, side close side, side together side, 1 2 3, side
 **latin-caribbean** (48 lessons): counting 1-2-3-4-5-6-7-8; order: welcome and what you will learn → where the dance comes from → breakdown, one movement at a time → slow practice → the whole step at full speed, once → follow-along with the teacher → practice with the music, full tempo → recap and homework; cues: side close side, open out, keep your body up, let it go, open lunge
 **stage-contemporary** (41 lessons): counting 5-6-7-8; order: welcome and what you will learn → where the dance comes from → warm-up → follow-along with the teacher → breakdown, one movement at a time → slow practice → the whole step at full speed, once → practice with the music, full tempo; cues: split your legs, lets start with arms, make sure that you're grounded, feel yourself and just have fun, take your time
@@ -173,6 +173,7 @@ Most common: **1-2-3-4-5-6-7-8** — also: 1-2-3-4 (101); 5-6-7-8 (96); 1-2-3 (6
 - **baton-twirling** — 2 lessons; counting —; steps as taught: Fan motion; Backhand roll; Fishtails; mistakes: cutting your baton diagonally
 - **batuque** — 1 lesson; counting dois para lá, dois para cá / um para lá, um para cá; steps as taught: Cutorno hip movement two sides (2 left, 2 right); Cutorno hip movement single side (1 left, 1 right); mistakes: tensing the upper body, holding breath and getting tired quickly
 - **batusi** — 1 lesson; counting —; steps as taught: Batusi hand movement; Arm movement; Leg movement; mistakes: incorrect hand placement for the batusi
+- **beijing-opera** — 1 lesson; counting 1-2-3-4; steps as taught: Turn (1-2-3-4); Final pose (1-2-3-4); mistakes: turning the wrong way, not looking together
 - **bele** — 2 lessons; counting 1-2-3-4-5-6-7-8; steps as taught: Basic forward step (1-2-3-4-5-6-7-8); mistakes: keeping knees straight limits hip movement
 - **belly-dance** — 3 lessons; counting 4-3-2-1 / slow counting; steps as taught: Basic Posture; Plie Stretch Warmup; Hip Side Stretch (4-3-2-1); Hip Shifts (4-3-2-1); mistakes: bending forward instead of keeping posture, arching pelvis too far under or back, slanted side-to-side movement instead of pulling
 - **bhangra** — 2 lessons; counting 5-6-7-8; steps as taught: Single Dhamal (1-8); Bhedi (1-8); Chafa (1-8); Punjab (1-8); mistakes: slams foot down with the entire foot, which can hurt the shin, leaving too much space in between feet during the dhamaal step
@@ -195,6 +196,7 @@ Most common: **1-2-3-4-5-6-7-8** — also: 1-2-3-4 (101); 5-6-7-8 (96); 1-2-3 (6
 - **borborbor** — 2 lessons; counting —; steps as taught: Borborbor waist movement; Borborbor basic step
 - **boria** — 1 lesson; counting 1-2-3-4-5-6-7-8; steps as taught: Gerak Masuk (1-2-3-4-5-6-7-8); Silang Kaki (1-2-3-4-5-6-7-8); Gerak Sailor (1-2-3-4-5-6-7-8); Tangan petik ke atas & angkat kaki sambil petik jari (1-2-3-4-5-6-7-8)
 - **bossa-nova** — 2 lessons; counting 5-6-7-8 / 1-2-3-4-5-6-7-8; steps as taught: side together side touch (1-2-3-4); side together side kick (5-6-7-8); step cross side kick (1-2-3-4); behind side cross hold (5-6-7-8); mistakes: some people want to go out to the right; line dances start on the right, but remember in this dance you want the weight in the right, go out to the left to star
+- **bourree** — 1 lesson; counting 1-2-3; steps as taught: pas de bourrée (1-2-3); mistakes: using the same foot twice, getting tangled up
 - **branle** — 2 lessons; counting 4-3-2-1 / step-tap; steps as taught: pas simple (single bransle) (1-2); pas double (double bransle) (1-2-3-4); branle simple (1-2); branle double (1-2-3-4); mistakes: dancers never move from one place in as much as they make four steps to the left which they cancel by another four steps to the right, changing partners
 - **brazilian-zouk** — 2 lessons; counting 1-2-3-4-5-6-7-8; steps as taught: Lateral (1-3-5-7); Simple Turn (1-2); Illusion (1-2-3-5); basic step back and forth (slow quick quick slow quick quick); mistakes: lifting the arm up too high during the illusion, dropping the hand instead of keeping connection, leading the follower forward instead of sideways
 - **breakaway** — 1 lesson; counting 5-6-7-and-1-2-3-4-5-6; steps as taught: breakaway (6); ring-a-kicks (6); sliding doors (6)
@@ -219,7 +221,7 @@ Most common: **1-2-3-4-5-6-7-8** — also: 1-2-3-4 (101); 5-6-7-8 (96); 1-2-3 (6
 - **cajun-music** — 2 lessons; counting —; steps as taught: Cajun Jitterbug; Cajun Two-Step (2 steps each way); Cajun Moon basic
 - **cakewalk** — 2 lessons; counting 1-2-3-4-5-6-7-8; steps as taught: Cake Walk Kicks (1-8); high-stepping kick (1-2-3-4); mistakes: legs too high initially
 - **candombe** — 2 lessons; counting 1-2-3-4-5-6-7-8; steps as taught: Movimiento base / Estribillo (1-2-3-4-5-6-7-8); El encuentro (1-2-3-4); Recorro la calle (1-2-3-4-5-6-7-8); Secuencia 1 (1-8); mistakes: me equivoqué / era al revés
-- **capoeira** — 2 lessons; counting —; steps as taught: Paralela; Ginga; Esquiva Lateral; Esquiva de Frente; mistakes: crossing legs behind while doing ginga
+- **capoeira** — 3 lessons; counting 1-2-3-4-5-6-7-8-9-10 in portuguese (um, dois, três, quatro, ; steps as taught: Escape (1-10); Front Half Moon Kick (1-10); Paralela; Ginga; mistakes: crossing legs behind while doing ginga
 - **carimbo** — 2 lessons; counting 1-2-3-4; steps as taught: Passo 1 (4 counts); Passo 2 (4 counts); Passo 3 (4 counts); Passo 4 (4 counts)
 - **carinosa** — 4 lessons; counting 1-2-3; steps as taught: Three-step and Point (1-2-3); Touch Step (1-2-3); 3-Step Forward and Back to Back (1-2-3); Hide and Seek with Fan (1-2-3)
 - **carioca-dance** — 1 lesson; counting a-1-a-2 / n-1-n-2; steps as taught: Carioca Run (a-1-a-2)
@@ -355,7 +357,7 @@ Most common: **1-2-3-4-5-6-7-8** — also: 1-2-3-4 (101); 5-6-7-8 (96); 1-2-3 (6
 - **hand-dancing** — 1 lesson; counting 5-6-7-8 / and-1-and-2; steps as taught: touch step (1-2-3); triple step (1-2-3); mistakes: using only numbers makes you appear as if you are marching
 - **hand-jive** — 2 lessons; counting 5-6-7-8; steps as taught: Heel touches (rechts-links-rechts-stop); Toe scuffs (rechts-links-rechts-stop); Dancing hands (1-2-3-4); Hip slicing (1-2-3-4); mistakes: losing breath due to fast movements, going too fast or too slow on the count of eight
 - **harlem-shake** — 2 lessons; counting 5-6-7-8; steps as taught: The Groove (1-2-3-4); Double Shake (1-2-3-4); Harlem Shake Shoulders (5-6-7-8); mistakes: confusing the order of the boom-boom-ba, being too stiff and trying to lock up instead of staying loose
-- **hasapiko** — 2 lessons; counting 1-2-3; steps as taught: Hasapiko step (1-2-3); Double kick (1-2); Step forward (1-2-3-4); Sweep (1-2-3-4); mistakes: doing the steps too large at speed, don't grab them here, grab them closer to their neck
+- **hasapiko** — 3 lessons; counting 1-2-3-4-5-6-7-8-9; steps as taught: Hasapiko step (1-2-3); Double kick (1-2); Basic Hasapiko steps (1 to 9); Step forward (1-2-3-4); mistakes: doing the steps too large at speed, don't grab them here, grab them closer to their neck
 - **hasaposerviko** — 2 lessons; counting 1-2-3-4-5-6; steps as taught: Πρώτο βασικό βήμα (1-6); Βασικό βήμα (1-2-3-4); Εισαγωγή (1-2-3-4); mistakes: πιέζουμε τον διπλανό μας προς τα κάτω
 - **highland-dance** — 1 lesson; counting 1-2-3-4-5-6-7-8; steps as taught: Pas de Basque (1-2-3-4); High Cut (1-2-3-4)
 - **highland-fling** — 2 lessons; counting 5-6-7-8; steps as taught: Shedding (8 counts); Toe-Heel (8 counts); Crossover (8 counts); Last Shedding (8 counts)
@@ -386,7 +388,7 @@ Most common: **1-2-3-4-5-6-7-8** — also: 1-2-3-4 (101); 5-6-7-8 (96); 1-2-3 (6
 - **improv-tribal-style-belly-dance** — 2 lessons; counting the teacher does not use a formal counting scheme, instead u; steps as taught: Taxeem; Body Wave; Floreo; Turn; mistakes: locking out the knees which throws off posture, having the elbow pointing down and having sloppy arms, having the arm too low down
 - **international-standard-waltz** — 2 lessons; counting 1-2-3; steps as taught: Box Step (Man) (1-2-3 / 1-2-3); Box Step (Lady) (1-2-3 / 1-2-3); Closed Change (Man) (1-2-3 / 1-2-3); Box Step (1-2-3)
 - **irish-dance** — 2 lessons; counting 1-2-3-and; steps as taught: Point (1); Switch Point (2); Cut (3 and); point hop back; mistakes: tripping yourself over when bringing the leg down
-- **irish-set-dance** — 1 lesson; counting 1-2-3-4 / treble step; steps as taught: Treble steps (1-2-3-4); Skips (1-2-3)
+- **irish-set-dance** — 2 lessons; counting 5-6-7-8 / 1-2-3; steps as taught: Out 123s (1-2-3); Rocks (1-2-3); Brush cut roll heel bit (1-2-3-4); Over 23s (1-2-3); mistakes: throwing all of your weight to try to get the rhythm
 - **irish-step-dance** — 1 lesson; counting the teacher does not use a formal counting scheme, instead u; steps as taught: Basic footwork (not specified); Jump and kick (not specified); mistakes: the student struggles to keep his arms still while dancing
 - **itik-itik** — 3 lessons; counting 1-2-3; steps as taught: Figure 1 (1-2-3); Figure 2 (1-2-3); Figure 3 (1-2-3); Figure 4 (1-2-3)
 - **jacking** — 3 lessons; counting 5-6-7-8; steps as taught: The Jack (5-6-7-8); The Reverse Jack (5-6-7-8); Heel Step; Farmer; mistakes: don't open your legs too much, do not bend your knees deeply, do not tilt your upper body forward too much
@@ -437,7 +439,7 @@ Most common: **1-2-3-4-5-6-7-8** — also: 1-2-3-4 (101); 5-6-7-8 (96); 1-2-3 (6
 - **kolo-serbia** — 1 lesson; counting 1-2-3 / 5-6-7-8; steps as taught: Basic Step (1-2-3); Touches (1-2-3); Hop Variation (1-2-3); Dive Variation (1-2-3)
 - **kompa** — 2 lessons; counting 1-2-3-4 / 5-6-7-8; steps as taught: Basic Kompa step (1-2-3-4)
 - **kopanitsa** — 1 lesson; counting 1-2-3-4-5; steps as taught: First step (1-2-3-4-5); Second step (1-2-3-4-5); Third step (1-2-3-4-5); mistakes: the teacher warns against getting confused by the 16-count rhythm
-- **kpanlogo-ghana** — 1 lesson; counting —
+- **kpanlogo-ghana** — 2 lessons; counting a-b-c-d-e-f-g-h-i-j-k-l-m-n-o-p; steps as taught: Kpanlogo basic step (a-p)
 - **krakowiakk** — 1 lesson; counting 1-2-3-4-5-6-7-8; steps as taught: Krakowiak basic step (1-8)
 - **kuchipudi** — 1 lesson; counting sam-digi-digi-tai / tata-hast-tah-tai; steps as taught: Kuchipudi Adavus (sam-digi-digi-tai)
 - **kuchipudi-india** — 3 lessons; counting 1-2-3-4-5-6-7-8; steps as taught: Namaskaram; Aramandi; First Step Footwork (1 to 8); Adavu-1 (taka tina tam); mistakes: standing and lifting instead of maintaining the half-seated posture
@@ -510,7 +512,7 @@ Most common: **1-2-3-4-5-6-7-8** — also: 1-2-3-4 (101); 5-6-7-8 (96); 1-2-3 (6
 - **mizmar** — 1 lesson; counting —
 - **money-musk** — 1 lesson; counting 1-2-3-4-5-6-7-8; steps as taught: Setting (1-2-3-4); Turning (1-2-3-4)
 - **montea** — 1 lesson; counting —; steps as taught: hip swaying; foot shuffling
-- **mopacho** — 2 lessons; counting 5-6-7-8; steps as taught: Mopacho basic step (5-6-7-8); Mopacho basic step (no counts); mistakes: doing the move straight up instead of leaning
+- **mopacho** — 3 lessons; counting 5-6-7-8; steps as taught: Mopacho basic step (5-6-7-8); Hand movement (1-2-3-4-5-6-7-8); Leg movement (1-2-3-4-5-6-7-8); Combined movement (1-2-3-4-5-6-7-8); mistakes: doing the move straight up instead of leaning
 - **morenada** — 2 lessons; counting 1-2-3-4 / 1-2-3-4-5-6; steps as taught: Paso 1 (1-2-3-4); Paso 2 (1-2-3-4-5-6); Paso 3 (1-2-3); Paso Basico
 - **morris-dance** — 2 lessons; counting right-left-right-hop / 1-2-3; steps as taught: stepping (right left right hop left right left hop); Double Step (1-2-3-hop); Single Step (1-hop, 2-hop); Feet-Together-Jump (1); mistakes: don't anticipate the backward movement, don't start coming back until you finished the second double step, lifting your knees up too high
 - **moshing** — 1 lesson; counting 5-6-7-8; steps as taught: Step 1 (1); Step 2 (2); Step 3 (3); mistakes: closing eyes while headbanging
@@ -551,6 +553,7 @@ Most common: **1-2-3-4-5-6-7-8** — also: 1-2-3-4 (101); 5-6-7-8 (96); 1-2-3 (6
 - **petrunino-horo** — 1 lesson; counting 1-2-3-4-5; steps as taught: Първи и втори такт (1-2-3-4-5); Трети и четвърти такт (1-2-3-4-5); Пети такт (1-2-3-4-5); Шести такт (1-2-3-4-5)
 - **pizzica** — 4 lessons; counting 2-3; steps as taught: Ritmo base (2-3); Saltelli (1-2); Basic step; Basic step; mistakes: confusing the arm movements and looking away during courtship, falcate grosse
 - **plena** — 2 lessons; counting 1-1-2 / 1-1-2-3; steps as taught: Paso básico de la plena (1-1-2); Marcha (1-2); Abre y cierra (1-2); Paso clásico (1-2); mistakes: stiff legs (the teacher advises keeping a slight bend in the knees)
+- **plena-pr** — 1 lesson; counting 5-6-7-8; steps as taught: frente y atrás (1-2-3-4); lado, centro, lado (1-2-3-4)
 - **poco-poco** — 3 lessons; counting 1-2-3-4-5-6-7-8; steps as taught: Side step (1-2-3-4); Front and back step (1-2-3-4); step 3 (1-2-3-4); step 5 (1-2-3-4)
 - **podaraki** — 2 lessons; counting 6 out of 8; steps as taught: Podaraki basic step (6 out of 8); parte laterale (1 e 2 e 3 pam pam); parte centrale (un cia un cia un cia cha)
 - **pogonishte** — 2 lessons; counting 1-2-3-4-5-6-7-8; steps as taught: pogonissio (part A) (1-2-3-4-5-6); part B (1-2-3-4-5-6-7-8); part C (1-2-3-4-5-6); Pogonishte basic step (left-right-left)
@@ -570,6 +573,7 @@ Most common: **1-2-3-4-5-6-7-8** — also: 1-2-3-4 (101); 5-6-7-8 (96); 1-2-3 (6
 - **punta** — 3 lessons; counting 1-2-1-2 / 7-y-1-2; steps as taught: Paso básico de Punta (lado a lado) (1-2); Paso básico con círculo de cadera (1-2); Basic Punta Step (1-2-3-4); Paso de punta; mistakes: exagerar el movimiento de cadera, llevar todo el peso del cuerpo, moverse demasiado arriba
 - **punto-music** — 1 lesson; counting 1-2-3; steps as taught: paseo; zapateo; escobillado; seguidilla
 - **qaytarma** — 2 lessons; counting 1-2-3-4-5-6-7-8; steps as taught: Hammer step (1-2); Arm positions (1-2-3-4 / 5-6-7-8); Combined arms and feet (1-2-3-4 / 5-6-7-8); Hammer step with hop (1-2); mistakes: starting batman with the knee instead of the toe, bending the supporting knee during batman, bending knees or losing body alignment during motalka
+- **qeej-dance** — 1 lesson; counting 5-6-7-8 and 1-2-3-4; steps as taught: Ready Position (5-6-7-8); Grab and Step (1-2-3-4); mistakes: stepping with the wrong foot, putting both knees down instead of one
 - **quadrille** — 2 lessons; counting 1-2-3-4-5-6-7-8; steps as taught: The Chip Step / The Balance Step; The Wheel; Figure 8; changing of places (1-8)
 - **quebradita** — 2 lessons; counting 1-2-3-4-5-6-7-8; steps as taught: pasos sueltos (1-8); Paso básico solo (mujer) (7-and-1-2-3-4-5-6-7-8); Paso básico solo (hombre) (7-and-1-2-3-4-5-6-7-8); Paso básico en pareja (7-and-1-2-3-4-5-6-7-8)
 - **queer-tango** — 2 lessons; counting the teacher does not use a specific counting scheme, but rat; steps as taught: Ocho atrás (1-2-3-4-5-6-7-8); follower cross (not specified); mistakes: stepping diagonally, changing the hips too much during the follower cross
@@ -581,7 +585,7 @@ Most common: **1-2-3-4-5-6-7-8** — also: 1-2-3-4 (101); 5-6-7-8 (96); 1-2-3 (6
 - **raqs-sharqi** — 1 lesson; counting 1-2-3-4 / 5-6-7-8; steps as taught: hip slide (1-2); figure-eight (1-2-3-4); hip accent (1-2); step-and-tap (1-2); mistakes: salsa-style hip movement, upper body movement during hip isolations
 - **raqs-sharqi-egypt** — 1 lesson; counting 1-2-3-4; steps as taught: Standing Cat and Cow (4 counts); Plié with Pelvic Rock (4 counts); mistakes: collapsing forward during plié
 - **rebolation** — 1 lesson; counting vai e volta; steps as taught: Primeiro passo (vai e volta); Segundo passo (vai e volta); Terceiro passo (vai e volta); Quarto passo (constante)
-- **red-river-jig** — 1 lesson; counting 1-2-3 / 1-2-3-kick; steps as taught: Basic step (1-2-3); Kick step (1-2-3-kick); Side-to-side step (1-2-3-4)
+- **red-river-jig** — 2 lessons; counting 1-2-3 / 1-2-3-kick; steps as taught: Basic step (1-2-3); Kick step (1-2-3-kick); Side-to-side step (1-2-3-4); Heel Toe Tap (1-2-3-4)
 - **redowa** — 2 lessons; counting 1-2-1-2-3-1; steps as taught: paso basico de pasito (1-2-1-3-1); basico de la redova (1-2-1-3-1); cruzado (1-2-1-3-1)
 - **reel-scotland** — 1 lesson; counting 1-2-3-4-5-6-7; steps as taught: Jump (1-2-3); Hop (1-2-3); Sevens (1-2-3-4-5-6-7); Lead round (1-2-3)
 - **regency-dance** — 2 lessons; counting 5-6-ready-go / 5-6-7-8; steps as taught: Ballet positions; Chassé; Jeté Assemblé; Steps Left (1-2-3-4); mistakes: slouching which does not show off your beautiful dress, ladies sticking their hand out to turn instead of the gentleman offering
@@ -611,7 +615,7 @@ Most common: **1-2-3-4-5-6-7-8** — also: 1-2-3-4 (101); 5-6-7-8 (96); 1-2-3 (6
 - **samba-de-gafieira** — 1 lesson; counting 1-2-3 / 4-5-6-7-8; steps as taught: Passo básico (1-2-3, 4-5-6-7-8); Saída lateral (1-2-3); S da Dama (1-2-3); mistakes: opening the legs too much during the 's' step
 - **samba-de-roda-brazil** — 2 lessons; counting 1-2-3-4 / um-dois-três-quatro; steps as taught: Samba weight shift (1-2-3-4); Caminhadas (1-2-3-4); miudinho; umbigada
 - **sammi** — 1 lesson; counting 1-2-3-4; steps as taught: Leg lift (1-2); Step touch (3-4); Clap (1-2-3); Arms down (4-5-6)
-- **sanjuanero** — 2 lessons; counting the teacher does not use a specific counting scheme, but des; steps as taught: Caminado; Tres cuartos; Bambuqueo; El Caminado
+- **sanjuanero** — 3 lessons; counting the teacher does not use a specific counting scheme, but des; steps as taught: Caminado; Tres cuartos; Bambuqueo; caminado
 - **sanjuanito** — 2 lessons; counting 1-2-3-4-5-6-7-8 and 1-2-3 1-2-3; steps as taught: Paso 1 (1-2-3-4-5-6-7-8); Paso 3 (1-2-3 / 1-2-3); Paso 4 (1-2-3-4-5-6-7-8); Paso 1 (1-8)
 - **sardana** — 2 lessons; counting 1-2-3; steps as taught: curts (1-2-3); llargs (1-2-3); curts (short steps) (al davant, al costat, cap enrere, creuar); llargs (long steps) (al davant, al costat, al davant, creuar); mistakes: fer el pas amb les cames massa obertes, fer el pas amb les cames massa separades, fer el pas amb les cames massa juntes
 - **sasa** — 1 lesson; counting 1-2-3-4-5-6-7-8; steps as taught: Sasa hand movements (1-2-3-4-5-6-7-8); mistakes: doing the speed too slow instead of the correct rhythm
@@ -649,6 +653,7 @@ Most common: **1-2-3-4-5-6-7-8** — also: 1-2-3-4 (101); 5-6-7-8 (96); 1-2-3 (6
 - **soran-bushi** — 1 lesson; counting 8-7-6-5-4-3-2-1; steps as taught: Kamaete (1); Wave (8-1); Grab and Pull (1-2); Net Toss (3-4)
 - **soukous** — 2 lessons; counting 1-2-3-4-5-6-7-8; steps as taught: soukous tilt (1-8); mistakes: upper body moving instead of staying still, not jiggling the butt/hips correctly
 - **sousta** — 1 lesson; counting 1-2-3-4-5-6-7-8; steps as taught: basic step of sousta (1-8)
+- **square-dance** — 1 lesson; counting the teacher uses rhythmic, rhyming calls that align with the; steps as taught: Courtesy turn (not specified); Circle left (not specified); Do-sa-do (not specified); Forward and back (not specified)
 - **stanky-legg** — 1 lesson; counting lyrics-based; steps as taught: Stanky Legg (lyrics-based)
 - **step-dance** — 1 lesson; counting 5-6-7-8; steps as taught: Base beat (5-6-7-8); Step (5-6-7-8)
 - **step-dance-ireland** — 2 lessons; counting 1-2-3-2-2-3-3-2-3-4-2-3; steps as taught: skips (1-2-3 / 2-2-3 / 3-2-3); side seven (1-2-3-4-5-6-7); Rock move (and-1-and-2-and-3); mistakes: feet, knees, and ankles not held tightly together
@@ -727,7 +732,7 @@ Most common: **1-2-3-4-5-6-7-8** — also: 1-2-3-4 (101); 5-6-7-8 (96); 1-2-3 (6
 - **waltz** — 1 lesson; counting 1-2-3-4-5-6; steps as taught: The Box (1-2-3-4-5-6); The Progressive (1-2-3-4-5-6); The Hesitation (1-2-3-4); mistakes: pulling on the frame instead of keeping it constant
 - **watch-me-whip-nae-nae** — 2 lessons; counting 1-2-3-4-5-6-7-8; steps as taught: Whip step left (1-2-3-4); Whip step right (5-6-7-8); Whip/Nae Nae; Stanky Leg
 - **watusi** — 1 lesson; counting 1-and-2-and-3-and-4-and-5-and-6-and-7-and-8; steps as taught: Watusi basic step (1-and-2-and-3-and-4-and-5-and-6-and-7-and-8); mistakes: not tucking arms into ribs, not adding enough shoulder movement
-- **welsh-stepdance** — 3 lessons; counting 1-2-3-4; steps as taught: Basic Cloc Step (1-2-3-4); heelan to (1-2-3-4); scissors (1-2-3-4); backstep (1-2-3-4)
+- **welsh-stepdance** — 4 lessons; counting 1-2-3-4; steps as taught: Basic Cloc Step (1-2-3-4); Walking (1-2-3-4); Pitter patters (1-2-3-4); Scissors (1-2-3-4-5-6-7-8); mistakes: kicking legs out too far in front instead of keeping legs under the shoulders
 - **west-coast-swing** — 3 lessons; counting 1-2-3-and-4-5-6; steps as taught: <side passes> (<1-2-3-and-4-5-6>); <sugar pushes> (<1-2-3-and-4-5-6>); <rolling pass> (<1-2-3-and-4-5-6>); Left Side Pass (6 beats); mistakes: <learning the sugar push first>, learning the sugar push as the only basic step
 - **winterguard** — 2 lessons; counting 1-2-3-4-5-6-7-8; steps as taught: Full routine choreography (1-8); Pencil turn (1-2); Land (3); Throw (4)
 - **wititi** — 2 lessons; counting 1-2-3-4; steps as taught: Pequeños trotes (1-2-3-4); Coqueteo (1-2-3-4); Paso de la vuelta (1-2-3-4); Paso básico / Paso del Chihuaco (izquierda, derecha, izquierda); mistakes: tocamos el suelo con los talones

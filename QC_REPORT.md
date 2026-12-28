@@ -1,5 +1,5 @@
 # QC review queue
-_Generated 2026-12-27T17:55:15Z_
+_Generated 2026-12-28T21:09:30Z_
 
 | slug | gate | score | reasons | duplicate of |
 |---|---|---|---|---|
@@ -32,7 +32,6 @@ _Generated 2026-12-27T17:55:15Z_
 | punjabi-dance | reject | 10.0 | judge_score=10.0, not_a_dance |  |
 | abhinavabharati | reject | 10.0 | judge_score=10.0, not_a_dance, sacred |  |
 | folk-dance-forms-of-odisha | reject | 10.0 | judge_score=10.0, not_a_dance |  |
-| gaga-rd | reject | 10.0 | judge_score=10.0, sacred |  |
 | ligo | reject | 10.0 | judge_score=10.0, not_a_dance |  |
 | john-wall-dance | reject | 10.0 | judge_score=10.0, not_a_dance |  |
 | eurythmy | reject | 9.85 | insight_concrete, judge_score=9.85, not_a_dance, sacred |  |
@@ -303,6 +302,7 @@ _Generated 2026-12-27T17:55:15Z_
 | street-dance-of-china | reject | 8.65 | judge_score=8.65, not_a_dance |  |
 | urban-street-jam | reject | 8.65 | judge_score=8.65, not_a_dance |  |
 | la-chapelle-wasteland | reject | 8.65 | judge_score=8.65, not_a_dance |  |
+| the-legion-of-extraordinary-dancers | reject | 8.65 | judge_score=8.65, not_a_dance |  |
 
 ## Audit: possible duplicates kept live, need a human (1)
 

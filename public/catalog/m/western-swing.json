@@ -5,17 +5,18 @@
  "on_the_starting_line": false,
  "what_this_is": "the music card of this dance; music_cards.json says what a card is, what would fill each missing point, and what is never done",
  "points": {
-  "held": 0,
-  "one_witness": 7,
-  "missing": 22
+  "held": 4,
+  "one_witness": 6,
+  "missing": 19
  },
  "a_first_piece_could_be_asked_for": false,
  "the_music": {
   "danced_to": {
-   "state": "one witness",
+   "state": "held",
    "value": "Western swing",
    "witnesses": [
-    "one catalogue"
+    "works that Wikidata files under this name",
+    "performers whom MusicBrainz users tag with it"
    ]
   },
   "tradition": {
@@ -117,13 +118,259 @@
  },
  "canon": {
   "songs": {
-   "state": "missing"
+   "state": "held",
+   "value": [
+    {
+     "title": "The Letter That Johnny Walker Read",
+     "by": "Asleep at the Wheel",
+     "year": "1975",
+     "wikidata": "Q7747002",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Faded Love",
+     "by": "Bob Wills",
+     "year": "1980",
+     "wikidata": "Q5429191",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "San Antonio Rose",
+     "by": "Bob Wills",
+     "year": "1938",
+     "wikidata": "Q17065175",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Stay a Little Longer",
+     "by": "Bob Wills",
+     "year": "1946",
+     "wikidata": "Q7605077",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Bubbles in My Beer",
+     "by": "Bob Wills",
+     "year": "1947",
+     "wikidata": "Q4982265",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "New Spanish Two Step",
+     "by": "Bob Wills",
+     "year": "1946",
+     "wikidata": "Q17065204",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Roly Poly",
+     "by": "Bob Wills",
+     "year": "1946",
+     "wikidata": "Q7361448",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Shame on You",
+     "by": "Spade Cooley",
+     "year": "1945",
+     "wikidata": "Q7487505",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Steel Guitar Rag",
+     "by": "Bob Wills",
+     "year": "1936",
+     "wikidata": "Q7605677",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Sugar Moon",
+     "by": "Bob Wills",
+     "year": "1947",
+     "wikidata": "Q7634878",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Take Me Back to Tulsa",
+     "by": "Bob Wills",
+     "year": "1940",
+     "wikidata": "Q7677688",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Time Changes Everything",
+     "by": "Bob Wills",
+     "year": "1940",
+     "wikidata": "Q17033992",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "White Cross on Okinawa",
+     "by": "Bob Wills",
+     "year": "1945",
+     "wikidata": "Q7994630",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    }
+   ],
+   "witnesses": [
+    "Wikidata",
+    "a second witness named with each song"
+   ]
   },
   "performers": {
-   "state": "missing"
+   "state": "held",
+   "value": [
+    {
+     "name": "Asleep at the Wheel",
+     "musicbrainz": "79ad8210-274e-4a99-8033-f4c9fe9be8a3",
+     "made_a_work_filed_under_the_style": true
+    },
+    {
+     "name": "Bob Wills and His Texas Playboys",
+     "musicbrainz": "2dae7fe4-40a4-4089-b9da-c3f1a6b4490c",
+     "made_a_work_filed_under_the_style": true
+    },
+    {
+     "name": "Bob Wills",
+     "musicbrainz": "c727f585-54e0-4e0d-b8ad-05f216f99244",
+     "made_a_work_filed_under_the_style": true
+    },
+    {
+     "name": "Spade Cooley",
+     "musicbrainz": "2c08026e-c7dc-4bca-b9f3-74bb3621b586",
+     "made_a_work_filed_under_the_style": true
+    },
+    {
+     "name": "Ariyan Mehedi",
+     "musicbrainz": "b453dde1-2010-44bc-a666-4d19827c670c",
+     "made_a_work_filed_under_the_style": false
+    },
+    {
+     "name": "Adolph Hofner",
+     "musicbrainz": "c6b33d88-4c2f-4453-a781-e0abb4de7a69",
+     "made_a_work_filed_under_the_style": false
+    },
+    {
+     "name": "Al Dexter and His Troopers",
+     "musicbrainz": "6e97c204-07f3-46c5-bd23-9635acb267f0",
+     "made_a_work_filed_under_the_style": false
+    },
+    {
+     "name": "Bill Haley and His Comets",
+     "musicbrainz": "4458d70d-c215-4f06-beea-ebd448dad6ac",
+     "made_a_work_filed_under_the_style": false
+    },
+    {
+     "name": "Billy Hughes",
+     "musicbrainz": "26597e9d-6eda-40e0-a47c-12c92dac6807",
+     "made_a_work_filed_under_the_style": false
+    },
+    {
+     "name": "Billy Jack Wills",
+     "musicbrainz": "2c80c1ea-d3c4-4e1a-a1e2-aa1c45a917a6",
+     "made_a_work_filed_under_the_style": false
+    },
+    {
+     "name": "Billy Mata",
+     "musicbrainz": "2ab6af89-aba2-4600-9a71-6d49f67d8049",
+     "made_a_work_filed_under_the_style": false
+    },
+    {
+     "name": "Billy Mata & The Texas Tradition",
+     "musicbrainz": "b5615384-b793-45c1-baf2-90212e472bbd",
+     "made_a_work_filed_under_the_style": false
+    },
+    {
+     "name": "Buddy Jones",
+     "musicbrainz": "85ab6424-c076-4b23-acab-68621e2f6527",
+     "made_a_work_filed_under_the_style": false
+    },
+    {
+     "name": "Caleb Klauder",
+     "musicbrainz": "5e9ac4ad-686c-4f40-afb9-12c3a4326b04",
+     "made_a_work_filed_under_the_style": false
+    },
+    {
+     "name": "Chuck Hancock",
+     "musicbrainz": "66d6bd3f-e153-4f18-a765-57df83b7a97f",
+     "made_a_work_filed_under_the_style": false
+    }
+   ],
+   "witnesses": [
+    "MusicBrainz users' tag",
+    "works that Wikidata files under the style"
+   ]
   },
   "albums": {
-   "state": "missing"
+   "state": "held",
+   "value": [
+    {
+     "title": "10",
+     "by": "Asleep at the Wheel",
+     "year": "1987",
+     "wikidata": "Q97356181",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Reinventing the Wheel",
+     "by": "Asleep at the Wheel",
+     "year": "2006",
+     "wikidata": "Q106982565",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Still the King: Celebrating the Music of Bob Wills and His Texas Playboys",
+     "by": "Asleep at the Wheel",
+     "year": "2015",
+     "wikidata": "Q19896194",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "The Swingin' Best of Asleep at the Wheel",
+     "by": "Asleep at the Wheel",
+     "year": "1992",
+     "wikidata": "Q107027672",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    }
+   ],
+   "witnesses": [
+    "Wikidata",
+    "a second witness named with each album"
+   ]
   },
   "recordings": {
    "state": "missing"
@@ -159,5 +406,5 @@
   "the_tradition_is_named": "United States, North America",
   "inscribed_by_unesco": null
  },
- "updated": "2026-12-18"
+ "updated": "2026-12-28"
 }

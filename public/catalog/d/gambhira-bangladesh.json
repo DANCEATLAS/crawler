@@ -31,7 +31,6 @@
   "wikipedia_url": "https://en.wikipedia.org/wiki/Gombhira",
   "wikidata_qid": "Q5581134",
   "unesco": false,
-  "hero_video_youtube_id": "0qm5DHnt8xU",
   "tier": "content_ready",
   "publish_gate": "publish",
   "_is_sacred": false,
@@ -102,13 +101,10 @@
   ],
   "movie_ready": false,
   "tradition_status": "living",
-  "hero_source": "crawler:crowd_wisdom_confident",
   "hero_qc": {
-   "verdict": "pass",
-   "checked_at": "2026-11-08T17:21:03Z",
-   "soft_fail": [
-    "named"
-   ]
+   "verdict": "fail",
+   "checked_at": "2026-12-27T17:21:42Z",
+   "soft_fail": []
   }
  },
  "profile": {
@@ -302,7 +298,7 @@
  },
  "readiness": {
   "standard": "AR-2",
-  "have": 7,
+  "have": 6,
   "of": 15,
   "missing": [
    {
@@ -334,6 +330,10 @@
     "label": "ordered basic steps or a lesson ladder"
    },
    {
+    "key": "hero_video",
+    "label": "a hero video that passed the vision check"
+   },
+   {
     "key": "study_video",
     "label": "a lesson the machine studied, with timestamps"
    }
@@ -343,11 +343,11 @@
   "status": "draft",
   "chapters": 3,
   "scenes": 37,
-  "gaps": 8,
+  "gaps": 9,
   "runtime_min": 50,
   "polished": false,
   "file": "episodes/gambhira-bangladesh.json"
  },
- "fingerprint": "aa582aa3a55560e8",
- "updated": "2026-12-26"
+ "fingerprint": "9b4067b88088db17",
+ "updated": "2026-12-28"
 }

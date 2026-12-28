@@ -1,8 +1,8 @@
 # Irish set dance — episode pack
 
-*Status: draft · built 2026-12-27 · judge 9.7 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-28 · judge 9.7 · 6/6 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); meter; instruments; a verified recording to listen to; licensed images (3 needed); licensed reference footage; posture, arms and hands; signature moves; the costume & setting section; what to avoid / common mistakes
+**Gaps** (handed to the research queue): tempo (bpm); meter; instruments; a verified recording to listen to; licensed images (3 needed); licensed reference footage; posture, arms and hands; signature moves; the costume & setting section
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** not written here: what the studied teachers do stands in public/catalog/bdf_teaching_system.json (dna, adjustments)
@@ -75,7 +75,7 @@ MUSIC: underscore
 ### 9. Try one step (60 s) · `first_step`
 NARRATION: Before we go, one step. Arrange four couples in a square formation.
 NARRATION: Identify the First Tops, Second Tops, First Sides, and Second Sides.
-NARRATION: Count it: 1-2-3-4 / treble step.
+NARRATION: Count it: 5-6-7-8 / 1-2-3.
 NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
@@ -101,7 +101,7 @@ MUSIC: silence
 NEEDS: posture
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3-4 / treble step.
+NARRATION: Count: 5-6-7-8 / 1-2-3.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
 ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
@@ -115,13 +115,13 @@ NARRATION: Footwork from the sources: Clare region sets involve footwork similar
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4 / treble step · repetitions: 3
+COUNTS: 5-6-7-8 / 1-2-3 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Execute the predefined sequence of figures for the specific set.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4 / treble step · repetitions: 3
+COUNTS: 5-6-7-8 / 1-2-3 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -132,12 +132,12 @@ ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-ON SCREEN: Correction withheld until evidence is available
+NARRATION: Teachers of this dance warn against: throwing all of your weight to try to get the rhythm
+ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
-NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3-4 / treble step.
+NARRATION: Count-in: 5-6-7-8 / 1-2-3.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -165,7 +165,7 @@ MUSIC: silence
 NEEDS: posture
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3-4 / treble step.
+NARRATION: Count: 5-6-7-8 / 1-2-3.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
 ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
@@ -178,13 +178,13 @@ NARRATION: Step 2: Identify the First Tops, Second Tops, First Sides, and Second
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4 / treble step · repetitions: 3
+COUNTS: 5-6-7-8 / 1-2-3 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Execute the predefined sequence of figures for the specific set.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4 / treble step · repetitions: 3
+COUNTS: 5-6-7-8 / 1-2-3 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -195,12 +195,12 @@ ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-ON SCREEN: Correction withheld until evidence is available
+NARRATION: Teachers of this dance warn against: throwing all of your weight to try to get the rhythm
+ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
-NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3-4 / treble step.
+NARRATION: Count-in: 5-6-7-8 / 1-2-3.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Four couples in a square; First Tops, Second Tops, First Sides, Second Sides.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -228,7 +228,7 @@ MUSIC: silence
 NEEDS: posture
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3-4 / treble step.
+NARRATION: Count: 5-6-7-8 / 1-2-3.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
 ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
@@ -241,12 +241,12 @@ NARRATION: Step 2: Execute the predefined sequence of figures for the specific s
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4 / treble step · repetitions: 3
+COUNTS: 5-6-7-8 / 1-2-3 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4 / treble step · repetitions: 3
+COUNTS: 5-6-7-8 / 1-2-3 · repetitions: 3
 NEEDS: signature moves
 
 ### 6. Put it together (120 s) · `combine`
@@ -258,12 +258,12 @@ ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-ON SCREEN: Correction withheld until evidence is available
+NARRATION: Teachers of this dance warn against: throwing all of your weight to try to get the rhythm
+ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
-NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3-4 / treble step.
+NARRATION: Count-in: 5-6-7-8 / 1-2-3.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Four couples in a square; First Tops, Second Tops, First Sides, Second Sides.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -300,9 +300,10 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Basis: this dance. 1 tutorial(s) of this dance studied · videos studied: 1
-Counting: 1-2-3-4 / treble step
-Demonstration: views used by most teachers: front; tempo progression: slow → full
-Cues: treble step; hop back; tip step tip hop heel down; hop rock
+Basis: this dance. 2 tutorial(s) of this dance studied · videos studied: 2
+Counting: 5-6-7-8 / 1-2-3
+Demonstration: views used by most teachers: front, back; tempo progression: slow → full
+Cues: tip down tip down pull back out 123; tip treble and a treble and hop back 23; over 23; tip treble in the front and in the back; jump down treble hop back; lift rock 23; treble step; hop back; tip step tip hop heel down; hop rock
+Common mistakes the studied teachers name: throwing all of your weight to try to get the rhythm
 
 Sources (2): https://en.wikipedia.org/wiki/Irish_set_dancing; https://www.wikidata.org/wiki/Q19902510

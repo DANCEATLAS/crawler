@@ -1,0 +1,181 @@
+{
+ "youtube_id": "TKLkawyjdDA",
+ "slug": "plena-pr",
+ "dance": "Plena",
+ "title": "Tutorial de baile de Plena Puertorriqueña",
+ "channel": "Borentinos",
+ "viewer_ratio": 0.5,
+ "analysed_at": "2026-12-28T20:35:30Z",
+ "url": "https://www.youtube.com/watch?v=TKLkawyjdDA",
+ "evidence_version": 2,
+ "identity_card": true,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 480,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "extraction": {
+  "teacher_style": "The teacher is energetic and encouraging, using a clear, direct instructional style. He breaks down the steps into simple, manageable components and demonstrates them alongside a partner.",
+  "language": "Spanish",
+  "level": "beginner",
+  "lesson_structure": [
+   {
+    "t": "0:00",
+    "segment": "intro",
+    "note": "The teacher introduces the dance and its cultural significance."
+   },
+   {
+    "t": "0:21",
+    "segment": "context",
+    "note": "The teacher explains that Plena has no fixed choreography and consists of free steps."
+   },
+   {
+    "t": "0:33",
+    "segment": "breakdown",
+    "note": "The teacher breaks down the first basic step, 'frente y atrás'."
+   },
+   {
+    "t": "1:00",
+    "segment": "breakdown",
+    "note": "The teacher breaks down the second basic step, 'lado, centro, lado'."
+   },
+   {
+    "t": "1:33",
+    "segment": "slow_practice",
+    "note": "The teacher practices both steps with counts."
+   },
+   {
+    "t": "1:52",
+    "segment": "layering",
+    "note": "The teacher adds variations like 'conguita' and 'pivot'."
+   },
+   {
+    "t": "2:39",
+    "segment": "music_practice",
+    "note": "The teacher and his partner dance the steps to music."
+   }
+  ],
+  "counting_scheme": "5-6-7-8",
+  "cues": [
+   "frente y atrás",
+   "lado, centro, lado"
+  ],
+  "metaphors": [],
+  "demonstration": {
+   "angles": [
+    "front"
+   ],
+   "tempo_progression": [
+    "slow",
+    "full"
+   ],
+   "repetitions_per_step": 4
+  },
+  "common_mistakes": [],
+  "safety": [
+   "flexión de rodillas"
+  ],
+  "steps_taught": [
+   {
+    "name": "frente y atrás",
+    "counts": "1-2-3-4",
+    "description": "Step right foot forward, then left foot back."
+   },
+   {
+    "name": "lado, centro, lado",
+    "counts": "1-2-3-4",
+    "description": "Step to the side, then to the center, then to the other side."
+   }
+  ],
+  "absorbability": {
+   "what_works": [
+    "The teacher breaks down the steps into simple, easy-to-follow components.",
+    "The teacher uses a clear, consistent counting scheme.",
+    "The teacher demonstrates the steps with a partner, which helps to visualize the movement."
+   ],
+   "what_hinders": [
+    "The video lacks multiple camera angles, which can make it difficult to see the footwork clearly."
+   ]
+  },
+  "quotes": [
+   {
+    "t": "0:26",
+    "text": "la plena puertorriqueña no tiene una coreografía, sino son pasos libres"
+   },
+   {
+    "t": "0:56",
+    "text": "ese sería el paso tradicional de la plena puertorriqueña"
+   },
+   {
+    "t": "1:26",
+    "text": "dos pasos básicos de la plena puertorriqueña"
+   },
+   {
+    "t": "2:37",
+    "text": "si quieres aprender a bailarla, aquí es donde tienes que estar"
+   }
+  ],
+  "evidence_segments": [
+   {
+    "start_s": 33,
+    "end_s": 56,
+    "topic": "movement",
+    "observation": "The teacher demonstrates the 'frente y atrás' step, moving his right foot forward and left foot back while keeping his arms in a rhythmic motion.",
+    "viewpoint": "front, not mirrored",
+    "cannot_infer": "none",
+    "verification": "model_candidate"
+   },
+   {
+    "start_s": 106,
+    "end_s": 125,
+    "topic": "movement",
+    "observation": "The teacher demonstrates the 'lado, centro, lado' step, moving from side to side with a slight knee bend.",
+    "viewpoint": "front, not mirrored",
+    "cannot_infer": "none",
+    "verification": "model_candidate"
+   }
+  ],
+  "distinctive_method": "The teacher emphasizes that Plena is a dance of 'pasos libres' (free steps) rather than a fixed choreography, encouraging students to focus on the basic steps and then add their own variations."
+ },
+ "attempts": 1,
+ "steps_study": {
+  "version": 3,
+  "asked_at": "2026-12-28T20:41:52Z",
+  "window": {
+   "start_s": 13,
+   "end_s": 493,
+   "resolution": "low"
+  },
+  "human_verified": false,
+  "readings": [
+   {
+    "teaches_steps": true,
+    "counts_aloud": true,
+    "counting": "5-6-7-8 / 1-2-3-4-5-6-7-8",
+    "steps": [
+     {
+      "t": "0:43",
+      "name": "Paso tradicional",
+      "counts": "1-2-3-4-5-6-7-8",
+      "feet": "Right foot steps forward, left foot steps back, alternating weight",
+      "body": "Arms move forward and back in rhythm with the feet"
+     },
+     {
+      "t": "1:06",
+      "name": "La balada",
+      "counts": "1-2-3-4-5-6-7-8",
+      "feet": "Step to the side, close, step to the side, close, with knee flexions",
+      "body": "Arms are held in front of the chest, moving in rhythm"
+     }
+    ],
+    "pattern": "The steps are basic, repetitive movements that can be combined freely.",
+    "cannot_tell": "The video is in Spanish, but the steps are clearly demonstrated.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "status": "one_reading"
+ }
+}

@@ -1,6 +1,6 @@
 # Agwara — episode pack
 
-*Status: draft · built 2026-12-26 · judge 9.85 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-26 · judge 9.85 · 7/7 claims verified · narration polished by the model and verified*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed reference footage; two or more connections
 
@@ -11,42 +11,42 @@
 ## Episode 1 · Meet Agwara · 9 min
 
 ### 1. Cold open (35 s) · `hook`
-NARRATION: The Trumpets of the Mud-Smearers
-NARRATION: This is Agwara. Pre-colonial to present.
+NARRATION: These are the trumpets of the mud-smearers.
+NARRATION: This is Agwara, from the pre-colonial era to the present day.
 ON SCREEN: Hero video, first 10 seconds (5zkeepMiErg)
 ON SCREEN: Title card: Agwara · Uganda · Pre-colonial to present
 MUSIC: theme (30 s)
 
 ### 2. Where and when (70 s) · `where`
-NARRATION: The dance originated from the Alur people's process of mixing and smearing mud on their houses.
-NARRATION: Over time, these utilitarian movements were refined into a formal dance.
-NARRATION: It became a royal tradition performed for the Rwot (King) and was historically used in rituals to appease gods for rain or successful harvests.
+NARRATION: The dance originates from the Alur people's process of mixing and smearing mud on their houses.
+NARRATION: These utilitarian movements evolved into a formal dance.
+NARRATION: It became a royal tradition for the Rwot, or King, and historically served in rituals to appease gods for rain or successful harvests.
 ON SCREEN: Map: Uganda · Africa
 ON SCREEN: Image 1 with attribution
 MUSIC: underscore
 
 ### 3. When it is danced (60 s) · `occasion`
-NARRATION: Agwara is performed for royal celebrations, clan competitions, and thanksgiving for good harvests.
-NARRATION: It also has historical roots in lunar festivals and rituals for rain or agricultural success.
-NARRATION: Today it is a living tradition.
+NARRATION: Agwara is performed for royal celebrations, clan competitions, and harvest thanksgivings.
+NARRATION: It has historical roots in lunar festivals and agricultural rituals.
+NARRATION: Today, it remains a living tradition.
 ON SCREEN: Footage — MISSING (use images)
 MUSIC: underscore
 
 ### 4. Watch it (75 s) · `watch`
-NARRATION: Dancers perform in linear and circular formations.
-NARRATION: The technique involves specific twisting of the legs and waist.
-NARRATION: Both men and women participate, often wearing ankle bells to provide a percussive accompaniment to their footwork.
-NARRATION: Watch for Mud-smearing twist.
+NARRATION: Dancers move in linear and circular formations.
+NARRATION: The technique requires specific twisting of the legs and waist.
+NARRATION: Men and women participate, wearing ankle bells to provide percussive accompaniment.
+NARRATION: Watch for the mud-smearing twist.
 ON SCREEN: Hero video full screen, 30–45 s (5zkeepMiErg)
 ON SCREEN: Captions name each signature move as it appears
 ON SCREEN: Formation: Linear and circular formations.
 MUSIC: diegetic (the video's own sound), underscore under narration
 
 ### 5. Listen (70 s) · `music`
-NARRATION: The dance is named after the 'agwara' horns, which are long trumpets.
-NARRATION: These are accompanied by drums.
-NARRATION: Listen for the Agwara horns (long trumpets), Drums, Ankle bells.
-NARRATION: The sound is dominated by the resonant, heraldic tones of long wooden trumpets (agwara) and the steady pulse of drums, punctuated by the sharp, metallic jingling of dancers' ankle bells.
+NARRATION: The dance takes its name from the agwara, which are long wooden trumpets.
+NARRATION: Drums accompany these instruments.
+NARRATION: Listen for the agwara horns, drums, and ankle bells.
+NARRATION: The sound features the resonant, heraldic tones of the trumpets and the steady pulse of drums, punctuated by the metallic jingling of ankle bells.
 ON SCREEN: Instrument names on screen as each is mentioned
 ON SCREEN: Verified recording — MISSING
 ON SCREEN: Waveform or rhythm-pattern graphic: Percussive footwork accented by ankle bells against a melodic trumpet backdrop.
@@ -54,31 +54,31 @@ MUSIC: the music brief's underscore at its own tempo; drop narration under the h
 NEEDS: tempo, meter
 
 ### 6. The costume and the setting (60 s) · `costume`
-NARRATION: Performers typically wear ankle bells to emphasize the rhythm of their feet.
-NARRATION: The setting ranges from royal courts in the presence of the Rwot to open communal spaces during festivals or harvest celebrations.
+NARRATION: Performers wear ankle bells to emphasize their footwork rhythm.
+NARRATION: The setting ranges from royal courts before the Rwot to open communal spaces during festivals.
 ON SCREEN: Image gallery: 3 licensed images with attribution
 ON SCREEN: Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'
 MUSIC: underscore
 
 ### 7. The people (60 s) · `people`
-NARRATION: The Rwot (King of the Alur) is the central figure for whom the royal versions of the dance are performed.
-NARRATION: There are three primary variants: 'Kwaya' and 'Mbaka', which are competitive and royal forms lasting two days, and 'Selewa', which is a shorter form used for general thanksgiving.
-NARRATION: The dance is a traditional heritage of the Alur people of Northern Uganda and the West Nile sub-region.
+NARRATION: The Rwot, the King of the Alur, is the central figure for royal versions of the dance.
+NARRATION: There are three primary variants: Kwaya and Mbaka, which are competitive and royal forms lasting two days, and Selewa, a shorter form for thanksgiving.
+NARRATION: This dance is the traditional heritage of the Alur people of Northern Uganda and the West Nile sub-region.
 ON SCREEN: Names on screen as they are spoken
 ON SCREEN: Variant names as a small list
 MUSIC: underscore
 
 ### 8. Family tree (40 s) · `family`
-NARRATION: Agwara is same region of Otole: Another traditional dance from Northern Uganda/West Nile.
+NARRATION: Agwara belongs to the same region as Otole, another traditional dance from Northern Uganda and the West Nile.
 ON SCREEN: Graph: the connections with their relation labels
 MUSIC: underscore
 NEEDS: connections
 
 ### 9. Try one step (60 s) · `first_step`
-NARRATION: Before we go, one step. Stand in a linear or circular formation with ankle bells attached.
+NARRATION: Before we finish, try one step. Stand in a linear or circular formation with ankle bells attached.
 NARRATION: Initiate a rhythmic twisting motion of the waist.
-NARRATION: Count it: .
-NARRATION: Chapter 1 takes it slowly from here.
+NARRATION: Count it.
+NARRATION: Chapter 1 begins here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
 MUSIC: lesson_slow
@@ -98,7 +98,7 @@ ON SCREEN: Instructor front view, name of the chapter, the three things you will
 MUSIC: theme (10 s) then silence
 
 ### 2. Body and posture (60 s) · `body`
-NARRATION: Characterized by waist twisting.
+NARRATION: The movement is characterized by waist twisting.
 ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
@@ -114,7 +114,7 @@ NEEDS: tempo, meter
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Stand in a linear or circular formation with ankle bells attached.
 NARRATION: Step 2: Initiate a rhythmic twisting motion of the waist.
-NARRATION: Footwork from the sources: Twisting of the legs, emphasized by the sound of ankle bells.
+NARRATION: Footwork: Twisting of the legs, emphasized by the sound of ankle bells.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -126,15 +126,15 @@ ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 
 ### 6. Put it together (120 s) · `combine`
-NARRATION: Step A, then Step B, without stopping. Slow first.
+NARRATION: Perform Step A and Step B without stopping. Start slow.
 NARRATION: Now half tempo. Now full tempo.
-NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
+NARRATION: The instructor mirrors you, so your right is your right.
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-NARRATION: Avoid stiff waist movements; the dance requires fluid twisting to be authentic to its origins.
+NARRATION: Avoid stiff waist movements; the dance requires fluid twisting to remain authentic.
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
@@ -146,7 +146,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: the first steps of Agwara.
+NARRATION: You can now perform the first steps of Agwara.
 NARRATION: Agwara is performed for royal celebrations, clan competitions, and thanksgiving for good harvests.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
@@ -162,7 +162,7 @@ ON SCREEN: Instructor front view, name of the chapter, the three things you will
 MUSIC: theme (10 s) then silence
 
 ### 2. Body and posture (60 s) · `body`
-NARRATION: Characterized by waist twisting.
+NARRATION: The movement is characterized by waist twisting.
 ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
@@ -188,15 +188,15 @@ ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
 
 ### 6. Put it together (120 s) · `combine`
-NARRATION: Step A, then Step B, without stopping. Slow first.
+NARRATION: Perform Step A and Step B without stopping. Start slow.
 NARRATION: Now half tempo. Now full tempo.
-NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
+NARRATION: The instructor mirrors you, so your right is your right.
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-NARRATION: Avoid stiff waist movements; the dance requires fluid twisting to be authentic to its origins.
+NARRATION: Avoid stiff waist movements; the dance requires fluid twisting to remain authentic.
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
@@ -208,8 +208,8 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: the building the dance of Agwara.
-NARRATION: The Rwot (King of the Alur) is the central figure for whom the royal versions of the dance are performed.
+NARRATION: You can now build the Agwara dance.
+NARRATION: The Rwot, the King of the Alur, is the central figure for whom the royal versions of the dance are performed.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
@@ -224,7 +224,7 @@ ON SCREEN: Instructor front view, name of the chapter, the three things you will
 MUSIC: theme (10 s) then silence
 
 ### 2. Body and posture (60 s) · `body`
-NARRATION: Characterized by waist twisting.
+NARRATION: The movement is characterized by waist twisting.
 ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
@@ -251,15 +251,15 @@ ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
 
 ### 6. Put it together (120 s) · `combine`
-NARRATION: Step A, then Step B, without stopping. Slow first.
+NARRATION: Perform Step A and Step B without stopping. Start slow.
 NARRATION: Now half tempo. Now full tempo.
-NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
+NARRATION: The instructor mirrors you, so your right is your right.
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-NARRATION: Avoid stiff waist movements; the dance requires fluid twisting to be authentic to its origins.
+NARRATION: Avoid stiff waist movements; the dance requires fluid twisting to remain authentic.
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
@@ -271,9 +271,9 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: the dancing it fully of Agwara.
+NARRATION: You can now perform Agwara fully.
 NARRATION: The dance is a traditional heritage of the Alur people of Northern Uganda and the West Nile sub-region.
-NARRATION: You know the dance. Go and dance it with people.
+NARRATION: You know the dance. Go and dance it with others.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)

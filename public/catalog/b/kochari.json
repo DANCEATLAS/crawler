@@ -257,7 +257,7 @@
     ]
    },
    "occasion": {
-    "grade": "not_compared",
+    "grade": "read",
     "kinds": [
      "words",
      "film"
@@ -267,32 +267,44 @@
     ]
    },
    "dress": {
-    "grade": "not_compared",
+    "grade": "read",
     "kinds": [
      "words",
      "film"
     ]
    },
    "formation": {
-    "grade": "not_compared",
+    "grade": "held",
     "kinds": [
      "words",
      "film"
-    ]
+    ],
+    "in_their_words": {
+     "first": "Circle dance",
+     "second": "forming a circle"
+    }
    },
    "partnering": {
-    "grade": "not_compared",
+    "grade": "general",
     "kinds": [
      "words",
      "film"
-    ]
+    ],
+    "in_their_words": {
+     "first": "hand-holding",
+     "second": "hold hands"
+    }
    },
    "posture": {
-    "grade": "not_compared",
+    "grade": "general",
     "kinds": [
      "words",
      "film"
-    ]
+    ],
+    "in_their_words": {
+     "first": "holding hands",
+     "second": "Upright and proud torso"
+    }
    },
    "arms": {
     "grade": "not_compared",
@@ -302,12 +314,16 @@
     ]
    },
    "steps": {
-    "grade": "not_compared",
+    "grade": "general",
     "kinds": [
      "words",
      "lesson",
      "film"
     ],
+    "in_their_words": {
+     "first": "Step right, left, right",
+     "second": "Stepping side to side"
+    },
     "grades": [
      "core.basic_steps"
     ]
@@ -348,14 +364,14 @@
    }
   },
   "counts": {
-   "held": 1,
-   "general": 0,
+   "held": 2,
+   "general": 3,
    "otherwise": 0,
-   "read": 0,
-   "not_compared": 7,
+   "read": 2,
+   "not_compared": 1,
    "one": 4
   }
  },
  "more": "d/kochari.json",
- "updated": "2026-12-26"
+ "updated": "2026-12-28"
 }

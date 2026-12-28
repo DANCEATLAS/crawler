@@ -206,10 +206,10 @@
    "found_at": [],
    "studies": {
     "index": "Europe PMC",
-    "last_read": "2026-12-20",
+    "last_read": "2026-12-28",
     "current": true,
-    "read": 5,
-    "kept": 3
+    "read": 10,
+    "kept": 7
    }
   },
   "eyes_for_movement": {
@@ -289,6 +289,70 @@
   }
  },
  "read_outside": [
+  {
+   "on": "2026-12-28",
+   "subject": "what_dancing_does",
+   "title": "Physical Activity Interventions for Children and Adolescents With Autism: A Second-Order Meta-Analysis",
+   "published": "2026-08-14",
+   "journal": "Journal of autism and developmental disorders",
+   "address": "https://europepmc.org/article/MED/42599629",
+   "says": "A second-order meta-analysis of physical activity in autism youth found g = 0.58 overall, but water-based exercise, dance, and expressive movement showed no significant pooled effects.",
+   "touches": "L12.4",
+   "how": "against",
+   "why": "Shows that dance interventions may not show statistically significant positive effects across all developmental domains in autism youth.",
+   "by": {
+    "read": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   }
+  },
+  {
+   "on": "2026-12-28",
+   "subject": "what_dancing_does",
+   "title": "Exercise modalities for overall and domain-specific balance performance in older adults: A systematic review and Bayesian network meta-analysis",
+   "published": "2026-08-14",
+   "journal": "Ageing research reviews",
+   "address": "https://europepmc.org/article/MED/42600321",
+   "says": "A meta-analysis of 423 trials showed dance improves overall balance in older adults with Hedges' g of 0.54, among the largest effects.",
+   "touches": "L12.4",
+   "how": "supports",
+   "why": "Supports the claim that dance improves balance in older adults.",
+   "by": {
+    "read": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   }
+  },
+  {
+   "on": "2026-12-28",
+   "subject": "what_dancing_does",
+   "title": "Effects of circle dance (CircleCare) on the physical and mental health of women caregivers of older adults with Alzheimer's disease: a randomized controlled study",
+   "published": "2026-08-29",
+   "journal": "Geriatric nursing (New York, N.Y.)",
+   "address": "https://europepmc.org/article/MED/42667878",
+   "says": "The Brazilian Circle Dance Program (CircleCare) improved functional mobility, burden, and stress, and reduced pre-frailty in women caregivers of Alzheimer's patients over 12 weeks.",
+   "touches": "L12.4",
+   "how": "supports",
+   "why": "Supports claims about dance improving stress, mobility, and frailty in specific groups.",
+   "by": {
+    "read": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   }
+  },
+  {
+   "on": "2026-12-28",
+   "subject": "what_dancing_does",
+   "title": "Effects of Physical Activity on Motor Development, Balance, and Psychosocial Well-Being in Children and Adolescents with Down Syndrome: A Systematic Review",
+   "published": "2026-09-03",
+   "journal": "Journal of clinical medicine",
+   "address": "https://europepmc.org/article/MED/42739826",
+   "says": "Structured physical activity in children and adolescents with Down syndrome improves motor skills, balance, coordination, and psychosocial outcomes across various training modes.",
+   "touches": "P4",
+   "how": "supports",
+   "why": "Supports the claim that structured activity benefits children and adolescents with Down syndrome.",
+   "by": {
+    "read": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   }
+  },
   {
    "on": "2026-12-27",
    "subject": "machines_that_befriend",
@@ -1026,8 +1090,8 @@
    }
   }
  ],
- "studies_read": 75,
- "readings_kept": 46,
+ "studies_read": 80,
+ "readings_kept": 50,
  "subjects_no_open_index_answers": [
   "glasses",
   "assistants",
@@ -1061,5 +1125,5 @@
  },
  "answered": 0,
  "current": 0,
- "updated": "2026-12-27"
+ "updated": "2026-12-28"
 }

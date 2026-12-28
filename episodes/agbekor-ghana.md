@@ -1,6 +1,6 @@
 # Agbekor — episode pack
 
-*Status: draft · built 2026-12-26 · judge 9.85 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-26 · judge 9.85 · 6/6 claims verified · narration polished by the model and verified*
 
 **Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; licensed images (3 needed); posture, arms and hands; the costume & setting section; teaching steps written out
 
@@ -11,43 +11,43 @@
 ## Episode 1 · Meet Agbekor · 9 min
 
 ### 1. Cold open (35 s) · `hook`
-NARRATION: The Drummer's Command
-NARRATION: This is Agbekor. Pre-colonial to present.
+NARRATION: The drummer commands the movement.
+NARRATION: This is Agbekor, from pre-colonial times to the present.
 ON SCREEN: Hero video, first 10 seconds (7NUjDKOiyas)
 ON SCREEN: Title card: Agbekor · Ghana · Pre-colonial to present
 MUSIC: theme (30 s)
 
 ### 2. Where and when (70 s) · `where`
-NARRATION: Originally called Atamga (Great Oath), the dance was a martial ritual for Ewe and Fon warriors.
-NARRATION: The name 'Atamga' comes from 'Ga' meaning great and 'Atam' meaning oath, referring to the vows taken before combat.
-NARRATION: It has since evolved into Agbekor, now primarily preserved by the farming community of Dzogadze in Ghana's Volta Region.
+NARRATION: Originally called Atamga, or Great Oath, this was a martial ritual for Ewe and Fon warriors.
+NARRATION: The name Atamga combines 'Ga' for great and 'Atam' for oath, marking the vows taken before combat.
+NARRATION: It evolved into Agbekor, now preserved by the farming community of Dzogadze in Ghana's Volta Region.
 ON SCREEN: Map: Ghana · Africa
 ON SCREEN: Image — MISSING
 MUSIC: underscore
 
 ### 3. When it is danced (60 s) · `occasion`
-NARRATION: In the past, it was an actual war dance used for taking oaths before battle.
-NARRATION: Today, it serves as a medium for cultural presentation and the preservation of ancestral history, symbolizing the transition from war to a state of 'clear life' or peace.
-NARRATION: Today it is a living tradition.
+NARRATION: In the past, warriors used this dance to take oaths before battle.
+NARRATION: Today, it preserves ancestral history and symbolizes the transition from war to peace, or 'clear life'.
+NARRATION: It remains a living tradition.
 ON SCREEN: Footage: MCC World of Muisc Concert Series Presents: Agbekor Drum and Dance Society (https://archive.org/details/MCC_World_of_Muisc_Concert_Series_Presents_-_Agbekor_Drum_and_Dance_Society)
 MUSIC: underscore
 
 ### 4. Watch it (75 s) · `watch`
-NARRATION: The dance is organized into slow and fast sections.
-NARRATION: Dancers respond to 'calls' from the lead drummer, who dictates specific movements.
-NARRATION: Each sequence is framed by a 'call to turn' that signals the start and end of a movement pattern.
-NARRATION: Watch for The Call to Turn.
+NARRATION: The dance consists of slow and fast sections.
+NARRATION: Dancers respond to calls from the lead drummer to dictate movements.
+NARRATION: A 'call to turn' frames each sequence, signaling the start and end of a pattern.
+NARRATION: Watch for the call to turn.
 ON SCREEN: Hero video full screen, 30–45 s (7NUjDKOiyas)
 ON SCREEN: Captions name each signature move as it appears
 ON SCREEN: Formation: Group dancers responding to a central lead drummer
 MUSIC: diegetic (the video's own sound), underscore under narration
 
 ### 5. Listen (70 s) · `music`
-NARRATION: The music is defined by highly polyrhythmic interactions between multiple percussion instruments.
-NARRATION: A lead drummer (atsimevu) directs the ensemble.
-NARRATION: Listen for the Lead drum (atsimevu), Multiple percussion instruments, Bells (implied by hatsiatsia context).
-NARRATION: The pulse is Polymetric.
-NARRATION: A dense layer of interlocking percussion rhythms where a lead drum provides signals that cut through the polyphony. The sound shifts between intense drumming and melodic vocal interludes.
+NARRATION: The music features polyrhythmic interactions between multiple percussion instruments.
+NARRATION: A lead drummer, the atsimevu, directs the ensemble.
+NARRATION: Listen for the atsimevu, the percussion, and the bells.
+NARRATION: The pulse is polymetric.
+NARRATION: Dense, interlocking rhythms define the sound, with the lead drum signaling through the polyphony and shifting between intense drumming and vocal interludes.
 ON SCREEN: Instrument names on screen as each is mentioned
 ON SCREEN: Verified recording — MISSING
 ON SCREEN: Waveform or rhythm-pattern graphic: Highly polyrhythmic interactions between multiple percussion instruments
@@ -61,16 +61,16 @@ MUSIC: underscore
 NEEDS: costume_and_setting, images
 
 ### 7. The people (60 s) · `people`
-NARRATION: The people of Dzogadze, a community near Akatsi, are identified as the primary practitioners and preservers of the tradition in the southern Volta Region.
-NARRATION: The dance is shared between the Ewe and Fon peoples of West Africa, with the Dzogadze version being a prominent documented variant in Ghana.
+NARRATION: The people of Dzogadze, near Akatsi, are the primary preservers of this tradition in the southern Volta Region.
+NARRATION: Ewe and Fon peoples share the dance, with the Dzogadze version being a prominent variant in Ghana.
 NARRATION: Agbekor is a subclass of Ewe music and African dance, descending from the ancient Atamga tradition.
 ON SCREEN: Names on screen as they are spoken
 ON SCREEN: Variant names as a small list
 MUSIC: underscore
 
 ### 8. Family tree (40 s) · `family`
-NARRATION: Agbekor is parent of Ewe music: Agbekor is a specific subclass of the broader Ewe musical tradition.
-NARRATION: Agbekor is parent of African dance: Agbekor is categorized as a type of African dance.
+NARRATION: Agbekor is a specific subclass of the broader Ewe musical tradition.
+NARRATION: Agbekor is categorized as a type of African dance.
 ON SCREEN: Graph: the connections with their relation labels
 MUSIC: underscore
 
@@ -81,8 +81,8 @@ MUSIC: lesson_slow
 NEEDS: teaching steps
 
 ### 10. Until next time (25 s) · `close`
-NARRATION: In the village of Dzogadze, a lead drummer's rhythm is the only law for dancers recreating an ancient warrior's oath.
-NARRATION: Sources: 2 references are listed with the profile.
+NARRATION: In Dzogadze, the lead drummer's rhythm guides the dancers as they recreate an ancient warrior's oath.
+NARRATION: Two references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
@@ -122,21 +122,21 @@ COUNTS: count the Polymetric bar out loud, then in pairs of bars · repetitions:
 NEEDS: teaching steps
 
 ### 6. Put it together (120 s) · `combine`
-NARRATION: Step A, then Step B, without stopping. Slow first.
-NARRATION: Now half tempo. Now full tempo.
-NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
+NARRATION: Perform Step A and Step B without stopping, starting slowly.
+NARRATION: Increase to half tempo, then full tempo.
+NARRATION: The instructor mirrors you, so your right is your right.
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-NARRATION: Moving out of sync with the lead drummer's specific rhythmic calls.
+NARRATION: Avoid moving out of sync with the lead drummer's rhythmic calls.
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: count the Polymetric bar out loud, then in pairs of bars.
-NARRATION: Full tempo, the whole sequence, twice.
+NARRATION: Count the polymetric bar out loud, then in pairs of bars.
+NARRATION: Dance the full sequence at full tempo, twice.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
@@ -179,28 +179,28 @@ COUNTS: count the Polymetric bar out loud, then in pairs of bars · repetitions:
 NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: The Call to Turn: A specific movement pattern that precedes and follows every drum-cued sequence.
+NARRATION: The call to turn is a specific movement pattern that precedes and follows every drum-cued sequence.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
 COUNTS: count the Polymetric bar out loud, then in pairs of bars · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
-NARRATION: Step A, then Step B, without stopping. Slow first.
-NARRATION: Now half tempo. Now full tempo.
-NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
+NARRATION: Perform Step A and Step B without stopping, starting slowly.
+NARRATION: Increase to half tempo, then full tempo.
+NARRATION: The instructor mirrors you, so your right is your right.
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-NARRATION: Moving out of sync with the lead drummer's specific rhythmic calls.
+NARRATION: Avoid moving out of sync with the lead drummer's rhythmic calls.
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: count the Polymetric bar out loud, then in pairs of bars.
-NARRATION: Full tempo, the whole sequence, twice. Formation: Group dancers responding to a central lead drummer
+NARRATION: Count the polymetric bar out loud, then in pairs of bars.
+NARRATION: Dance the full sequence at full tempo, twice. Group dancers respond to a central lead drummer.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
@@ -243,28 +243,28 @@ COUNTS: count the Polymetric bar out loud, then in pairs of bars · repetitions:
 NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: The Call to Turn: A specific movement pattern that precedes and follows every drum-cued sequence.
+NARRATION: The call to turn is a specific movement pattern that precedes and follows every drum-cued sequence.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
 COUNTS: count the Polymetric bar out loud, then in pairs of bars · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
-NARRATION: Step A, then Step B, without stopping. Slow first.
-NARRATION: Now half tempo. Now full tempo.
-NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
+NARRATION: Perform Step A and Step B without stopping, starting slowly.
+NARRATION: Increase to half tempo, then full tempo.
+NARRATION: The instructor mirrors you, so your right is your right.
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-NARRATION: Moving out of sync with the lead drummer's specific rhythmic calls.
+NARRATION: Avoid moving out of sync with the lead drummer's rhythmic calls.
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: count the Polymetric bar out loud, then in pairs of bars.
-NARRATION: Full tempo, the whole sequence, twice. Formation: Group dancers responding to a central lead drummer
+NARRATION: Count the polymetric bar out loud, then in pairs of bars.
+NARRATION: Dance the full sequence at full tempo, twice. Group dancers respond to a central lead drummer.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full

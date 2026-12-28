@@ -1,0 +1,129 @@
+{
+ "slug": "pravo-horo",
+ "version": 4,
+ "fingerprint": "688a0528bb53f328",
+ "asked_at": "2026-12-28T21:04:27Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Pravo",
+   "kind": "encyclopedia",
+   "chars": 3911
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Pravo_Horo",
+   "kind": "encyclopedia",
+   "chars": 3074
+  },
+  {
+   "url": "https://eric.ed.gov/?id=ED198036",
+   "kind": "study",
+   "chars": 860,
+   "index": "eric",
+   "title": "Bulgarians: Dances."
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of another dance",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "Pravo Horo is a simple folk dance from Bulgaria that is done throughout the Balkan countries.",
+   "stands_on": "https://en.wikipedia.org/wiki/Pravo",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The dance is a staple of weddings, feast days, and other celebrations.",
+   "stands_on": "https://en.wikipedia.org/wiki/Pravo",
+   "said_too": [
+    {
+     "source": "https://de.wikipedia.org/wiki/Pravo_Horo",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Pravo Horo ist der bekannteste bulgarische Volkstanz – ursprünglich aus der bulgarischen Region Thrakien ist er heute überall in Bulgarien bekannt und wird bei Anlässen aller Art getanzt, sei es bei Familienfeiern, offiziellen Gelegenheiten oder einfach dort, wo Menschen beisammen und unter ihnen Musikanten sind."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "The dance is performed in concentric curving lines with dancers facing the center.",
+   "stands_on": "https://en.wikipedia.org/wiki/Pravo",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The styling is heavy and earthy with knees slightly bent.",
+   "stands_on": "https://en.wikipedia.org/wiki/Pravo",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The name refers to the even-numbered rhythm (2/4).",
+   "stands_on": "https://de.wikipedia.org/wiki/Pravo_Horo",
+   "said_too": [],
+   "said_otherwise": [
+    {
+     "source": "https://en.wikipedia.org/wiki/Pravo",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "The time signature is 24 or 68 – counted as 2 triplets 3+3."
+    }
+   ]
+  },
+  {
+   "text": "The dance is a living tradition performed at all types of family and official occasions.",
+   "stands_on": "https://de.wikipedia.org/wiki/Pravo_Horo",
+   "said_too": [],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 5,
+  "names_nothing": 0,
+  "from_its_own_source": 0,
+  "not_in_the_source": 1,
+  "reached_the_second_reader": 5,
+  "same": 1,
+  "otherwise": 1,
+  "part": 2,
+  "no": 0,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [
+  {
+   "statement": 5,
+   "source": "https://en.wikipedia.org/wiki/Pravo",
+   "quote": "it is a staple of weddings, feast days, and other celebrations.",
+   "why": "not in the source word for word"
+  },
+  {
+   "statement": 0,
+   "source": "https://de.wikipedia.org/wiki/Pravo_Horo",
+   "quote": "Der Pravo Horo (Transkription laut Duden Prawo Choro), bulgarisch Право хоро, ist ein bulgarischer Volkstanz im 2/4-Takt.",
+   "why": "part"
+  },
+  {
+   "statement": 2,
+   "source": "https://de.wikipedia.org/wiki/Pravo_Horo",
+   "quote": "Die Grundform wird in der Regel im offenen gemischten Kreis mit der Fassung an den Händen (Ellbogen angewinkelt, sog. „W-Fassung“) getanzt",
+   "why": "part"
+  }
+ ],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 0,
+  "hal": 0,
+  "eric": 1
+ }
+}

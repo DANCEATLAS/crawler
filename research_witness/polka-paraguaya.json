@@ -1,0 +1,126 @@
+{
+ "slug": "polka-paraguaya",
+ "version": 4,
+ "fingerprint": "b425b740ea35ff18",
+ "asked_at": "2026-12-28T21:04:17Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Paraguayan_polka",
+   "kind": "encyclopedia",
+   "chars": 1418
+  },
+  {
+   "url": "https://es.wikipedia.org/wiki/Polka_paraguaya",
+   "kind": "encyclopedia",
+   "chars": 8000
+  },
+  {
+   "url": "https://fr.wikipedia.org/wiki/Polka_paraguayenne",
+   "kind": "encyclopedia",
+   "chars": 2623
+  },
+  {
+   "url": "https://pt.wikipedia.org/wiki/Polca_paraguaia",
+   "kind": "encyclopedia",
+   "chars": 1659
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of this dance with its year changed",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "Paraguayan polka is a style of music created in Paraguay in the 19th century.",
+   "stands_on": "https://en.wikipedia.org/wiki/Paraguayan_polka",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The Paraguayan polka combines ternary and binary rhythms.",
+   "stands_on": "https://en.wikipedia.org/wiki/Paraguayan_polka",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "El Semanario recorded that the people danced their polka for the first time on November 27, 1858.",
+   "stands_on": "https://es.wikipedia.org/wiki/Polka_paraguaya",
+   "said_too": [],
+   "said_otherwise": [
+    {
+     "source": "https://fr.wikipedia.org/wiki/Polka_paraguayenne",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "le journal El Paraguayo Independiente mentionne le 27 novembre 1858, dans ses pages que les Paraguayens ont dansé la polka pour la première fois."
+    }
+   ]
+  },
+  {
+   "text": "The rhythm features two beats in the melody and three in the accompaniment known as simultaneous polyrhythm.",
+   "stands_on": "https://es.wikipedia.org/wiki/Polka_paraguaya",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The most frequent musical instruments used are the guitar and the Paraguayan harp.",
+   "stands_on": "https://es.wikipedia.org/wiki/Polka_paraguaya",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "José Asunción Flores created the guarania in the 1920s using elements of the polka.",
+   "stands_on": "https://es.wikipedia.org/wiki/Polka_paraguaya",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "National Law No. 4366 established National Polka Day on September 15.",
+   "stands_on": "https://es.wikipedia.org/wiki/Polka_paraguaya",
+   "said_too": [
+    {
+     "source": "https://fr.wikipedia.org/wiki/Polka_paraguayenne",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Le 1er juillet 2011, le Congrès national promulgue la célébration de la Journée de la polka paraguayenne le 15 septembre de chaque année, par la loi no 4366."
+    }
+   ],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 5,
+  "names_nothing": 0,
+  "from_its_own_source": 2,
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 4,
+  "same": 1,
+  "otherwise": 1,
+  "part": 1,
+  "no": 0,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [
+  {
+   "statement": 3,
+   "source": "https://en.wikipedia.org/wiki/Paraguayan_polka",
+   "quote": "The Paraguayan polka is very different from the traditional polka, mainly because the Paraguayan version combines ternary and binary rhythms, whereas the European only uses binary. The juxtaposition of the mentioned rhythms gives the peculi",
+   "why": "part"
+  }
+ ],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 0,
+  "hal": 0,
+  "eric": 0
+ }
+}

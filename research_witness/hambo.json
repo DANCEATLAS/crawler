@@ -1,0 +1,134 @@
+{
+ "slug": "hambo",
+ "version": 4,
+ "fingerprint": "faa9303270e1f94c",
+ "asked_at": "2026-12-28T20:56:01Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Hambo",
+   "kind": "encyclopedia",
+   "chars": 4741
+  },
+  {
+   "url": "https://fr.wikipedia.org/wiki/Hambo",
+   "kind": "encyclopedia",
+   "chars": 725
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Hambo",
+   "kind": "encyclopedia",
+   "chars": 2478
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of another dance",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "The Hambo is a traditional couple dance in 3/4 time originating in Sweden.",
+   "stands_on": "https://en.wikipedia.org/wiki/Hambo",
+   "said_too": [
+    {
+     "source": "https://fr.wikipedia.org/wiki/Hambo",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Le hambo est une danse traditionnelle originaire de Suède qui s'exécute en couple sur une mesure à 3/4 de temps."
+    },
+    {
+     "source": "https://de.wikipedia.org/wiki/Hambo",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Der Hambo ist ein schwedischer Volkstanz im Dreivierteltakt und wird paarweise getanzt."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "The music has a strong accent on the first beat with a tempo of 100 to 120 bpm.",
+   "stands_on": "https://en.wikipedia.org/wiki/Hambo",
+   "said_too": [
+    {
+     "source": "https://de.wikipedia.org/wiki/Hambo",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Die Musik wird im Dreivierteltakt gespielt, mit einer starken Betonung des ersten Schlages in zügigem, aber nicht zu schnellem Tempo (100–120 Schläge, also 33–40 Takte pro Minute)."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "The dance follows a fixed pattern with tunes structured around eight measures.",
+   "stands_on": "https://en.wikipedia.org/wiki/Hambo",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "On the first two measures, dancers perform dalsteg steps.",
+   "stands_on": "https://en.wikipedia.org/wiki/Hambo",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Sweden hosts an annual Hambo world championship named Hälsingehambon.",
+   "stands_on": "https://en.wikipedia.org/wiki/Hambo",
+   "said_too": [
+    {
+     "source": "https://de.wikipedia.org/wiki/Hambo",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "In Schweden finden jährliche Hambo-Weltmeisterschaften statt, genannt „Hälsingehambo“."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "The accordion was a dominant instrument contributing to the heavy accent on beat one.",
+   "stands_on": "https://en.wikipedia.org/wiki/Hambo",
+   "said_too": [],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 6,
+  "names_nothing": 0,
+  "from_its_own_source": 0,
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 7,
+  "same": 4,
+  "otherwise": 0,
+  "part": 2,
+  "no": 0,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [
+  {
+   "statement": 2,
+   "source": "https://de.wikipedia.org/wiki/Hambo",
+   "quote": "Die Musik ist dabei immer ein Vielfaches von acht Takten.",
+   "why": "part"
+  },
+  {
+   "statement": 3,
+   "source": "https://de.wikipedia.org/wiki/Hambo",
+   "quote": "Die Varianten des Hambos, die heute getanzt werden, mit dem sogenannten dalsteg in den ersten beiden Takten, entstanden Mitte des 20. Jahrhunderts.",
+   "why": "part"
+  }
+ ],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 0,
+  "hal": 0,
+  "eric": 0
+ }
+}

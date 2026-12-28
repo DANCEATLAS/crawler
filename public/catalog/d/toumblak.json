@@ -251,7 +251,7 @@
  },
  "readiness": {
   "standard": "AR-2",
-  "have": 12,
+  "have": 13,
   "of": 15,
   "missing": [
    {
@@ -259,15 +259,64 @@
     "label": "the steps with their counts"
    },
    {
-    "key": "signature_moves",
-    "label": "two or more signature moves"
-   },
-   {
     "key": "study_video",
     "label": "a lesson the machine studied, with timestamps"
    }
-  ]
+  ],
+  "via": {
+   "signature_moves": "performance"
+  }
  },
+ "performances": [
+  {
+   "youtube_id": "L-M5sguFcTc",
+   "url": "https://www.youtube.com/watch?v=L-M5sguFcTc",
+   "analysed_on": "2026-12-28",
+   "observation": {
+    "setting": "outdoor paved plaza at the Mémorial ACTe, Guadeloupe",
+    "dancers": "large group of mixed gender and age, including children",
+    "formation_and_space": "loose, informal group formation, dancers move freely in the space",
+    "posture": "torso upright, knees bent, weight shifted frequently",
+    "footwork": "rhythmic stepping, shuffling, and tapping, often on the beat; exact footwork is obscured by distance and camera movement",
+    "arms_and_hands": "arms move fluidly, often raised or swaying; some dancers hold or manipulate long pieces of fabric",
+    "hips_and_torso": "fluid torso movement, some hip swaying and isolations",
+    "partnering": "none; dancers move independently",
+    "levels_jumps_turns": "mostly upright, some small jumps and quick turns",
+    "costume_and_props": "casual clothing, some women wear long, colorful skirts; some dancers hold long pieces of fabric",
+    "cannot_infer": "exact footwork and weight transfer are difficult to see due to the distance and camera movement",
+    "music_heard": {
+     "instruments": [
+      "drums"
+     ],
+     "vocals": "none",
+     "tempo_feel": "fast",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 10,
+      "end_s": 20,
+      "what": "a dancer in the center performs a series of quick, rhythmic steps while others move around them"
+     },
+     {
+      "start_s": 30,
+      "end_s": 40,
+      "what": "a dancer performs a quick, sharp turn while others continue to move in the space"
+     },
+     {
+      "start_s": 110,
+      "end_s": 120,
+      "what": "a dancer performs a series of small, rhythmic jumps while others move around them"
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
@@ -277,6 +326,6 @@
   "polished": false,
   "file": "episodes/toumblak.json"
  },
- "fingerprint": "11b6ef9f4da678f0",
- "updated": "2026-12-26"
+ "fingerprint": "ad397c0608c24f94",
+ "updated": "2026-12-28"
 }

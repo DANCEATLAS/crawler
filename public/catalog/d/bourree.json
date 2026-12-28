@@ -68,7 +68,7 @@
  },
  "readiness": {
   "standard": "AR-2",
-  "have": 11,
+  "have": 13,
   "of": 15,
   "missing": [
    {
@@ -78,22 +78,153 @@
    {
     "key": "footwork_counts",
     "label": "the steps with their counts"
-   },
-   {
-    "key": "mistakes",
-    "label": "what to avoid: common mistakes or safety"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson the machine studied, with timestamps"
    }
   ],
   "via": {
    "posture": "performance",
    "arms": "performance",
-   "signature_moves": "performance"
+   "signature_moves": "performance",
+   "mistakes": "lesson",
+   "study_video": "lesson"
   }
  },
+ "lessons": [
+  {
+   "youtube_id": "etjHS42FMtU",
+   "url": "https://www.youtube.com/watch?v=etjHS42FMtU",
+   "title": "BASIC DANCE MOVES FOR BEGINNERS - Episode 1: Pas de bourrée (Easy follow along tutorial at home)",
+   "channel": "Jessica Felix Dance",
+   "analysed_on": "2026-12-28",
+   "level": "beginner",
+   "language": "English",
+   "counting_scheme": "1-2-3",
+   "parts": [
+    {
+     "t": "0:00",
+     "seconds": 0,
+     "segment": "intro",
+     "note": "The teacher introduces the pas de bourrée and its versatility across dance styles."
+    },
+    {
+     "t": "0:22",
+     "seconds": 22,
+     "segment": "breakdown",
+     "note": "The teacher breaks down the basic pas de bourrée step, emphasizing the 'behind-side-front' pattern."
+    },
+    {
+     "t": "1:36",
+     "seconds": 96,
+     "segment": "full_demo",
+     "note": "The teacher demonstrates the step from the back to help the viewer follow along."
+    },
+    {
+     "t": "2:43",
+     "seconds": 163,
+     "segment": "breakdown",
+     "note": "The teacher explains how to turn while performing the pas de bourrée."
+    },
+    {
+     "t": "4:18",
+     "seconds": 258,
+     "segment": "other",
+     "note": "The teacher adds arm movements to the step."
+    },
+    {
+     "t": "4:34",
+     "seconds": 274,
+     "segment": "recap",
+     "note": "The teacher summarizes the three-step sequence and its variations."
+    }
+   ],
+   "steps": [
+    {
+     "name": "pas de bourrée",
+     "counts": "1-2-3",
+     "description": "A three-step sequence involving a transfer of weight from behind, to the side, and to the front."
+    }
+   ],
+   "cues": [
+    "behind-side-front",
+    "transfer your weight",
+    "rotate your hips"
+   ],
+   "images": [
+    "think like my back, my side"
+   ],
+   "common_mistakes": [
+    "using the same foot twice",
+    "getting tangled up"
+   ],
+   "teacher_style": "The teacher is encouraging and breaks down the steps into simple, manageable components. She uses clear, repetitive verbal cues and demonstrates the movements from multiple angles to ensure understanding.",
+   "distinctive_method": "The teacher emphasizes the importance of fully transferring weight on every step to avoid common mistakes like using the same foot twice or getting tangled.",
+   "what_works": [
+    "clear verbal cues",
+    "multiple angles",
+    "repetition"
+   ],
+   "evidence": [
+    {
+     "start_s": 0,
+     "end_s": 10,
+     "topic": "teaching",
+     "observation": "The teacher introduces the step and explains its importance in various dance styles.",
+     "viewpoint": "front, not mirrored",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 22,
+     "end_s": 35,
+     "topic": "movement",
+     "observation": "The teacher demonstrates the 'behind-side-front' pattern slowly.",
+     "viewpoint": "front, mirrored",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 136,
+     "end_s": 150,
+     "topic": "movement",
+     "observation": "The teacher demonstrates the step from the back to show the movement from a different perspective.",
+     "viewpoint": "back, not mirrored",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 243,
+     "end_s": 255,
+     "topic": "movement",
+     "observation": "The teacher demonstrates how to incorporate a turn into the pas de bourrée.",
+     "viewpoint": "front, mirrored",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 418,
+     "end_s": 425,
+     "topic": "movement",
+     "observation": "The teacher adds arm movements to the basic step.",
+     "viewpoint": "front, mirrored",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 434,
+     "end_s": 445,
+     "topic": "movement",
+     "observation": "The teacher demonstrates the step while traveling forward.",
+     "viewpoint": "front, mirrored",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "performances": [
   {
    "youtube_id": "p1ShQIiQsLI",
@@ -145,6 +276,6 @@
    }
   }
  ],
- "fingerprint": "aaa8775a18978616",
- "updated": "2026-12-27"
+ "fingerprint": "1e15cf9b735d56fa",
+ "updated": "2026-12-28"
 }

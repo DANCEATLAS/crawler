@@ -31,6 +31,27 @@
    "said_otherwise": 0,
    "said_to_anyone": 0,
    "on": "2026-12-27"
+  },
+  {
+   "start": 600,
+   "end": 1200,
+   "status": "read",
+   "without_the_learner_named": 0,
+   "reader": "gemini-3.5-flash-lite",
+   "proposed": 3,
+   "outside_the_stretch": 0,
+   "limits": "The video segment shows seated yoga and dance exercises for seniors without any safety warnings or equipment requirements.",
+   "made_for": "Easy Dance Yoga for Elderly Senior Citizens | Seated Exercises for Seniors",
+   "checker": "gemini-3.1-flash-lite",
+   "controls": [
+    "said to anyone",
+    "invented",
+    "said elsewhere"
+   ],
+   "not_said": 0,
+   "said_otherwise": 0,
+   "said_to_anyone": 0,
+   "on": "2026-12-28"
   }
  ],
  "moves": [
@@ -55,10 +76,43 @@
    "reader": "gemini-3.5-flash-lite",
    "checker": "gemini-3.1-flash-lite",
    "stretch": 0
+  },
+  {
+   "t": "10:33",
+   "who": "",
+   "kind": "pace_and_rest",
+   "says": "The teacher tells the learners they can take a break and continue the next day if they feel tired.",
+   "cue": "take a break",
+   "case": "These learners might feel tired during the workout.",
+   "reader": "gemini-3.5-flash-lite",
+   "checker": "gemini-3.1-flash-lite",
+   "stretch": 600
+  },
+  {
+   "t": "13:04",
+   "who": "",
+   "kind": "pace_and_rest",
+   "says": "The teacher reassures the learners that if they are tired they can continue tomorrow instead of pushing through today.",
+   "cue": "continue tomorrow",
+   "case": "These learners might feel tired during the workout.",
+   "reader": "gemini-3.5-flash-lite",
+   "checker": "gemini-3.1-flash-lite",
+   "stretch": 600
+  },
+  {
+   "t": "13:09",
+   "who": "",
+   "kind": "about_them",
+   "says": "The teacher tells the learners about an 80-year-old grandmother who is strong and can do lots of work.",
+   "cue": "she's very strong",
+   "case": "These learners are elderly senior citizens.",
+   "reader": "gemini-3.5-flash-lite",
+   "checker": "gemini-3.1-flash-lite",
+   "stretch": 600
   }
  ],
  "tries": {},
- "read_to": 600,
+ "read_to": 1200,
  "speakers": [],
  "people_of_the_craft": [],
  "made_for": "senior citizens"

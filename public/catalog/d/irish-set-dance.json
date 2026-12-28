@@ -66,6 +66,15 @@
     "camera_ok"
    ]
   },
+  "tutorials": [
+   {
+    "youtube_id": "_EAWsq6DDz0",
+    "title": "IRISH DANCE - a \"HOW TO\" on the St. Patrick's Day trad set dance - Grade Exams Level 4 - Part 1",
+    "channel": "Irish Dancing Magazine",
+    "level": "general",
+    "lesson_status": "candidate"
+   }
+  ],
   "related_slugs": [
    "quadrille",
    "irish-step-dance",
@@ -195,13 +204,9 @@
  },
  "readiness": {
   "standard": "AR-2",
-  "have": 13,
+  "have": 14,
   "of": 15,
   "missing": [
-   {
-    "key": "mistakes",
-    "label": "what to avoid: common mistakes or safety"
-   },
    {
     "key": "picture",
     "label": "a licensed picture or licensed footage"
@@ -214,6 +219,7 @@
    "signature_moves": "lesson",
    "rhythm": "lesson",
    "sound": "performance",
+   "mistakes": "lesson",
    "study_video": "lesson"
   }
  },
@@ -324,6 +330,141 @@
     "to_s": 480,
     "checked_by_a_person": false
    }
+  },
+  {
+   "youtube_id": "itKgz8WXl44",
+   "url": "https://www.youtube.com/watch?v=itKgz8WXl44",
+   "title": "Traditional Irish Set Dance Slow Tutorial:  The Blackbird",
+   "channel": "Fly with Crane",
+   "analysed_on": "2026-12-28",
+   "level": "beginner",
+   "language": "English",
+   "counting_scheme": "5-6-7-8 / 1-2-3",
+   "parts": [
+    {
+     "t": "0:00",
+     "seconds": 0,
+     "segment": "intro",
+     "note": "The teacher introduces the dance and outlines the lesson structure."
+    },
+    {
+     "t": "0:04",
+     "seconds": 4,
+     "segment": "other",
+     "note": "The teacher provides a safety reminder about maintaining balance and weight distribution."
+    },
+    {
+     "t": "0:16",
+     "seconds": 16,
+     "segment": "full_demo",
+     "note": "The teacher demonstrates the full dance at a slow tempo from the front."
+    },
+    {
+     "t": "1:36",
+     "seconds": 96,
+     "segment": "breakdown",
+     "note": "The teacher breaks down the dance into smaller, manageable segments for practice."
+    },
+    {
+     "t": "6:05",
+     "seconds": 365,
+     "segment": "breakdown",
+     "note": "The teacher provides a detailed breakdown of specific steps and techniques."
+    }
+   ],
+   "steps": [
+    {
+     "name": "Out 123s",
+     "counts": "1-2-3",
+     "description": "A series of steps involving a tip down, pull back, and a 1-2-3 sequence."
+    },
+    {
+     "name": "Rocks",
+     "counts": "1-2-3",
+     "description": "A rocking motion that requires careful weight distribution."
+    },
+    {
+     "name": "Brush cut roll heel bit",
+     "counts": "1-2-3-4",
+     "description": "A complex sequence of brush, cut, roll, and heel steps."
+    },
+    {
+     "name": "Over 23s",
+     "counts": "1-2-3",
+     "description": "A step involving crossing one foot over the other."
+    }
+   ],
+   "cues": [
+    "Tip down, tip down, pull back, out 123",
+    "Tip treble and a treble and hop back 23",
+    "Over 23",
+    "Tip treble in the front and in the back",
+    "Jump down, treble, hop back",
+    "Lift, rock, 23"
+   ],
+   "images": [
+    "hornpipe swing"
+   ],
+   "common_mistakes": [
+    "throwing all of your weight to try to get the rhythm"
+   ],
+   "safety": [
+    "It can be easier to lose your balance and accidentally put your weight on your ankle for rocks at a slower tempo.",
+    "Don't sacrifice your ankles for the rhythm when you're going slow."
+   ],
+   "teacher_style": "The teacher provides clear, step-by-step instructions with a focus on both technique and safety. She uses a supportive and encouraging tone, emphasizing the importance of rhythm and proper weight distribution.",
+   "distinctive_method": "The teacher uses an 'echo' method, where she demonstrates a step and then has the student repeat it.",
+   "what_works": [
+    "The teacher breaks down the dance into smaller, manageable segments.",
+    "The teacher provides clear, step-by-step instructions.",
+    "The teacher uses a supportive and encouraging tone."
+   ],
+   "what_hinders": [
+    "The complexity of the steps may be challenging for beginners."
+   ],
+   "evidence": [
+    {
+     "start_s": 0,
+     "end_s": 10,
+     "topic": "teaching",
+     "observation": "The teacher uses on-screen text to outline the lesson structure and provide safety reminders.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 16,
+     "end_s": 30,
+     "topic": "movement",
+     "observation": "The teacher demonstrates the dance steps at a slow tempo, focusing on precise footwork.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 136,
+     "end_s": 150,
+     "topic": "teaching",
+     "observation": "The teacher explains the importance of the hornpipe swing rhythm.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 365,
+     "end_s": 380,
+     "topic": "movement",
+     "observation": "The teacher demonstrates the 'Tip treble and a treble and hop back 23' step.",
+     "viewpoint": "back",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
   }
  ],
  "performances": [
@@ -382,11 +523,11 @@
   "status": "draft",
   "chapters": 3,
   "scenes": 37,
-  "gaps": 10,
+  "gaps": 9,
   "runtime_min": 50,
   "polished": false,
   "file": "episodes/irish-set-dance.json"
  },
- "fingerprint": "778f29193bfa50b0",
- "updated": "2026-12-27"
+ "fingerprint": "f4106818cbcf4050",
+ "updated": "2026-12-28"
 }

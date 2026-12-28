@@ -1,0 +1,177 @@
+{
+ "slug": "gumboot",
+ "version": 4,
+ "fingerprint": "9984e8ee67c67255",
+ "asked_at": "2026-12-28T20:55:51Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Gumboot_dance",
+   "kind": "encyclopedia",
+   "chars": 3606
+  },
+  {
+   "url": "https://es.wikipedia.org/wiki/Gumboot",
+   "kind": "encyclopedia",
+   "chars": 5452
+  },
+  {
+   "url": "https://fr.wikipedia.org/wiki/Gumboot_(danse)",
+   "kind": "encyclopedia",
+   "chars": 1842
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Gummistiefel-Tanz",
+   "kind": "encyclopedia",
+   "chars": 5173
+  },
+  {
+   "url": "http://www.centrodedocumentacionmusicaldeandalucia.es/ojs/index.php/mos/article/view/56",
+   "kind": "study",
+   "chars": 757,
+   "index": "doaj",
+   "title": "El baile Gumboot: ¿vendido o símbolo?"
+  },
+  {
+   "url": "https://hal.science/hal-03241491v1",
+   "kind": "study",
+   "chars": 1650,
+   "index": "hal",
+   "title": "Étrange destin à l’étranger : la reconnaissance internationale de l’Afrique du Sud. Le cas paradoxal du gumboot dancing"
+  },
+  {
+   "url": "https://eric.ed.gov/?id=EJ1020304",
+   "kind": "study",
+   "chars": 979,
+   "index": "eric",
+   "title": "The Diversity of African Musics: Zulu Kings, Xhosa Clicks, and Gumboot Dancing in South Africa"
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of this dance with its year changed",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "Gumboot dance is performed by dancers wearing Wellington boots, known in South Africa as gumboots.",
+   "stands_on": "https://en.wikipedia.org/wiki/Gumboot_dance",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The dance originated among black miners working in the gold mines of Witwatersrand near Johannesburg.",
+   "stands_on": "https://es.wikipedia.org/wiki/Gumboot",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Talking was strictly forbidden in the mines, leading workers to use boot tapping as a coded language.",
+   "stands_on": "https://de.wikipedia.org/wiki/Gummistiefel-Tanz",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Many of the dance steps and routines parody the officers and guards who controlled the mine barracks.",
+   "stands_on": "https://en.wikipedia.org/wiki/Gumboot_dance",
+   "said_too": [
+    {
+     "source": "https://es.wikipedia.org/wiki/Gumboot",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Muchos de los pasos y rutinas son parodias de los oficiales y guardias que controlaban las minas y los cuarteles de los trabajadores."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "Gumboot dancers perform in tourist centers like the Victoria & Alfred Waterfront in Cape Town.",
+   "stands_on": "https://en.wikipedia.org/wiki/Gumboot_dance",
+   "said_too": [
+    {
+     "source": "https://es.wikipedia.org/wiki/Gumboot",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Con frecuencia se encuentran grupos de danza gumboot en las calles y plazas de las zonas turísticas en Sudáfrica, tales como Victoria & Alfred Waterfront en Ciudad del Cabo."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "Paul Simon featured the song Gumboots on his 1986 album Graceland.",
+   "stands_on": "https://es.wikipedia.org/wiki/Gumboot",
+   "said_too": [],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 10,
+  "names_nothing": 0,
+  "from_its_own_source": 1,
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 10,
+  "same": 2,
+  "otherwise": 0,
+  "part": 7,
+  "no": 0,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [
+  {
+   "statement": 0,
+   "source": "https://es.wikipedia.org/wiki/Gumboot",
+   "quote": "La danza gumboot o gumboots, también conocida en zulú como isicathulo, es una danza originaria de Sudáfrica en la que los ejecutantes que llevan puestas unas botas de goma realizan rutinas de percusión corporal en las que se incluyen los so",
+   "why": "part"
+  },
+  {
+   "statement": 0,
+   "source": "https://fr.wikipedia.org/wiki/Gumboot_(danse)",
+   "quote": "Le Gumboot (de l'anglais Gumboot, « botte de caoutchouc »), parfois nommé Gumboot dancing ou gumboot dance, est un type de danse africaine percussive se pratiquant à l'aide de bottes de caoutchouc.",
+   "why": "part"
+  },
+  {
+   "statement": 1,
+   "source": "https://de.wikipedia.org/wiki/Gummistiefel-Tanz",
+   "quote": "Der Gummistiefel-Tanz entstand vermutlich Ende des 19. Jahrhunderts unter den Arbeitern in den Goldminen von Johannesburg.",
+   "why": "part"
+  },
+  {
+   "statement": 2,
+   "source": "https://es.wikipedia.org/wiki/Gumboot",
+   "quote": "Este sistema fue empleado para que los trabajadores pudiesen comunicarse entre sí en las minas, ya que estaba rigurosamente prohibido hablar.",
+   "why": "part"
+  },
+  {
+   "statement": 3,
+   "source": "https://de.wikipedia.org/wiki/Gummistiefel-Tanz",
+   "quote": "Sie parodierten dabei gern die Bewegungen der Offiziere und Wachen, ohne dass diese es bemerken konnten.",
+   "why": "part"
+  },
+  {
+   "statement": 4,
+   "source": "https://de.wikipedia.org/wiki/Gummistiefel-Tanz",
+   "quote": "Der Gummistiefel-Tanz, englisch gumboot dance, isiZulu isicathulo, ist ein afrikanischer Tanz, der häufig von Tanzgruppen Südafrikas zum Beispiel in den Touristenzentren, aber auch weltweit bei Tourneen von Tanzgruppen getanzt wird.",
+   "why": "part"
+  },
+  {
+   "statement": 5,
+   "source": "https://de.wikipedia.org/wiki/Gummistiefel-Tanz",
+   "quote": "Paul Simon nahm in sein Album Graceland den Titel Gumboots auf, der im Stil des südafrikanischen Mbaqanga (Township Jive) gehalten ist.",
+   "why": "part"
+  }
+ ],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 1,
+  "hal": 1,
+  "eric": 1
+ }
+}

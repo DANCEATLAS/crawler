@@ -3,34 +3,20 @@
     "interaction_profile": {},
     "movement_profile": {},
     "music_profile": {
-      "instruments": [
-        "futubas (bamboo trumpets)",
-        "tin trumpets",
-        "palos (drums)",
-        "güiras",
-        "maracas",
-        "whistles",
-        "whips"
-      ],
+      "instruments": [],
       "meter": "not described in sources",
-      "mood_keywords": [
-        "devotional",
-        "driving",
-        "intense",
-        "processional",
-        "polyrhythmic"
-      ],
-      "musical_form": "Cyclic processional music featuring interlocking hocketed horn lines over polyrhythmic percussion",
+      "mood_keywords": [],
+      "musical_form": "not described in sources",
       "reference_recordings": [],
-      "rhythm_pattern": "Interlocking single-note ostinatos punctuated by drum cadences",
-      "sound_description": "A dense wall of interlocking hocketed bamboo horn blasts (futubas) layered over deep palos drumming, metallic scraper scraping, shrill whistles, and percussive whip cracks.",
+      "rhythm_pattern": "not described in sources",
+      "sound_description": "not described in sources",
       "tempo_bpm": "not described in sources",
-      "vocal_style": "Call-and-response processional chanting"
+      "vocal_style": "not described in sources"
     },
     "teaching": {}
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "31e89cafef938a38c9f02731bfe5e60d321d77fb0c9857c1750d10a8d087f543",
+  "fingerprint": "d6aee082c80ddb64f3ae2d7d9078a68bcd4726eea8e9c7ad39f4f4079023c986",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -38,10 +24,10 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "movement: footwork, posture",
-      "music_structure: meter",
+      "movement: footwork, posture, formation_and_space, what_to_avoid",
+      "music_structure: meter, rhythm_pattern, sound_description",
       "interaction: learning_units, feedback_rules, social_formats, prerequisites",
-      "Investigate: What primary sources document the specific choreographic footwork, counts, and spatial maneuvers of Gaga dancers during crossroads ceremonies in Dominican bateyes? Evidence needed: Ethnomusicological field recordings and movement analyses of Holy Week Gaga in San Pedro de Macorís and La Romana."
+      "Investigate: What primary ethnomusicological and choreological documentation exists for Dominican Gaga processions during Semana Santa in batey communities? Evidence needed: Peer-reviewed ethnographic studies, fieldwork documentation, and archives of Dominican folk traditions (such as works by Fradique Lizardo or Martha Ellen Davis)."
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -71,12 +57,12 @@
   "open_questions": [
     {
       "domain": "research",
-      "id": "f0b967c566299915",
-      "next_evidence": "Ethnomusicological field recordings and movement analyses of Holy Week Gaga in San Pedro de Macorís and La Romana.",
-      "question": "What primary sources document the specific choreographic footwork, counts, and spatial maneuvers of Gaga dancers during crossroads ceremonies in Dominican bateyes?",
-      "source": "https://en.wikipedia.org/wiki/Just_Dance_(song)",
+      "id": "e59b24b586ed77b1",
+      "next_evidence": "Peer-reviewed ethnographic studies, fieldwork documentation, and archives of Dominican folk traditions (such as works by Fradique Lizardo or Martha Ellen Davis).",
+      "question": "What primary ethnomusicological and choreological documentation exists for Dominican Gaga processions during Semana Santa in batey communities?",
+      "source": "https://en.wikipedia.org/wiki/Lady_Gaga_discography",
       "status": "candidate_unreviewed",
-      "why_needed": "Footwork and posture details are required to construct authentic movement profiles and interactive learning units."
+      "why_needed": "The currently supplied input corpus contains exclusively pop discography articles for Lady Gaga, omitting all cultural, musical, and choreographic facts about the Dominican tradition."
     }
   ],
   "research_file": "research_results/gaga-rd.json",
@@ -90,12 +76,12 @@
   },
   "slug": "gaga-rd",
   "sources": [
-    "https://en.wikipedia.org/wiki/Just_Dance_(song)",
-    "https://www.wikidata.org/wiki/Q189007",
-    "https://es.wikipedia.org/wiki/Just_Dance",
-    "https://fr.wikipedia.org/wiki/Just_Dance_(chanson)",
-    "https://pt.wikipedia.org/wiki/Just_Dance",
-    "https://de.wikipedia.org/wiki/Just_Dance_(Lied)"
+    "https://en.wikipedia.org/wiki/Lady_Gaga_discography",
+    "https://www.wikidata.org/wiki/Q568635",
+    "https://es.wikipedia.org/wiki/Anexo:Discografía_de_Lady_Gaga",
+    "https://fr.wikipedia.org/wiki/Discographie_de_Lady_Gaga",
+    "https://pt.wikipedia.org/wiki/Discografia_de_Lady_Gaga",
+    "https://de.wikipedia.org/wiki/Lady_Gaga/Diskografie"
   ],
   "state": "teaching_withheld",
   "video_evidence": []

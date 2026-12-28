@@ -1,0 +1,140 @@
+{
+ "slug": "halling",
+ "version": 4,
+ "fingerprint": "11800e0ae3c344fe",
+ "asked_at": "2026-12-28T20:55:57Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Halling_(dance)",
+   "kind": "encyclopedia",
+   "chars": 2900
+  },
+  {
+   "url": "https://fr.wikipedia.org/wiki/Halling_(danse)",
+   "kind": "encyclopedia",
+   "chars": 1916
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Halling",
+   "kind": "encyclopedia",
+   "chars": 1250
+  },
+  {
+   "url": "https://revista.amtap.md/wp-content/files_mf/163031738519.Ceausov_Tratareadirijorala.pdf",
+   "kind": "study",
+   "chars": 729,
+   "index": "doaj",
+   "title": "CONDUCTOR’S TREATMENT OF MUSIC MATERIAL OF FOLCLORE ORIGIN IN SYMPHONIC DANCES BY E. GRIEG"
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of another dance",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "The Halling is a folk dance (bygdedans) traditionally performed in rural Norway and parts of Sweden by young men at weddings and parties.",
+   "stands_on": "https://en.wikipedia.org/wiki/Halling_(dance)",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The meter of halling is 2/4 or 6/8 at a quick tempo of 95 to 106 bpm.",
+   "stands_on": "https://en.wikipedia.org/wiki/Halling_(dance)",
+   "said_too": [],
+   "said_otherwise": [
+    {
+     "source": "https://de.wikipedia.org/wiki/Halling",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Halling, auch als Hallingdans oder Lausdans bezeichnet, ist ein traditioneller Volkstanz in Norwegen aber auch in Westschweden, insbesondere Värmland und Dalarna, im 6/8- oder 2/4-Takt mit ca. 100 bis 115 Schlägen pro Minute."
+    }
+   ]
+  },
+  {
+   "text": "Specific moves in halling include nakkespretten, kruking, hodestift, and kast.",
+   "stands_on": "https://en.wikipedia.org/wiki/Halling_(dance)",
+   "said_too": [
+    {
+     "source": "https://fr.wikipedia.org/wiki/Halling_(danse)",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Le musicien doit donner aux danseurs une impulsion suffisante pour effectuer les différents mouvements difficiles qui sont impliqués dans la danse comme le nakkespretten, kruking, hodestift et surtout le kast (jet) ."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "Olav Thorshaug performed hallingdans shows in the United States around 1910–1920, incorporating the headspin.",
+   "stands_on": "https://en.wikipedia.org/wiki/Halling_(dance)",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The hallingkast involves kicking a hat held on a stick about 230 to 280 cm above the floor.",
+   "stands_on": "https://en.wikipedia.org/wiki/Halling_(dance)",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Edvard Grieg composed pieces for the halling dance in his Lyric Pieces, and Geirr Tveitt's Piano Concerto No. 5 finale is marked 'Tempo di Halling'.",
+   "stands_on": "https://en.wikipedia.org/wiki/Halling_(dance)",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Halling is also documented in western Sweden, specifically Värmland and Dalarna, at tempos up to 115 bpm.",
+   "stands_on": "https://de.wikipedia.org/wiki/Halling",
+   "said_too": [],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 5,
+  "names_nothing": 0,
+  "from_its_own_source": 0,
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 6,
+  "same": 1,
+  "otherwise": 1,
+  "part": 2,
+  "no": 1,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [
+  {
+   "statement": 4,
+   "source": "https://fr.wikipedia.org/wiki/Halling_(danse)",
+   "quote": "Le kast est considéré comme l'épreuve de force, consistant à frapper un chapeau maintenu à une hauteur de 230 à 280 cm.",
+   "why": "part"
+  },
+  {
+   "statement": 4,
+   "source": "https://de.wikipedia.org/wiki/Halling",
+   "quote": "Als Höhepunkt beim Halling wird der Hallingkast aufgefasst, bei dem der Tänzer versucht einen Hut, der von einer anderen Person mit einer Stange in die Höhe gehalten wird, im Sprung mit dem Fuß herunterzuschlagen.",
+   "why": "part"
+  },
+  {
+   "statement": 5,
+   "source": "https://revista.amtap.md/wp-content/files_mf/163031738519.Ceausov_Tratareadirijorala.pdf",
+   "quote": "Different genres of folk dance, such as halling or springdans, are identified and analyzed, but in the orchestral sonorities the influence of the timbre particularities of the instruments of folkloric origin — langeleik and hardingfele — ar",
+   "why": "no"
+  }
+ ],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 1,
+  "hal": 0,
+  "eric": 0
+ }
+}

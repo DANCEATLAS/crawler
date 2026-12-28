@@ -645,6 +645,30 @@
    },
    "added": "2026-12-27",
    "from": "R49"
+  },
+  {
+   "id": "M2.m1",
+   "parent": "M2",
+   "text": "A source that states the tempo such as a teacher's page or music reference.",
+   "why": "The document states a gap for tempo in 1520 pages requiring a source that states the tempo.",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "added": "2026-12-28",
+   "from": "NEXT_STEPS.md"
+  },
+  {
+   "id": "M1.m1",
+   "parent": "M1",
+   "text": "A recording title that the composer can verify in MusicBrainz.",
+   "why": "The document lists a verified recording to listen to as a gap across 1411 pages.",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "added": "2026-12-28",
+   "from": "NEXT_STEPS.md"
   }
  ],
  "ties": [
@@ -2185,6 +2209,60 @@
     "confirmed": "gemini-3.1-flash-lite"
    },
    "added": "2026-12-27"
+  },
+  {
+   "line": "K2",
+   "asks": "How do two independent devices maintain sub-millisecond BDF state synchronization without noticeable lag?",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "added": "2026-12-28"
+  },
+  {
+   "line": "K2",
+   "asks": "What happens when both learners attempt different interactions with the same BDF simultaneously?",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "added": "2026-12-28"
+  },
+  {
+   "line": "V9",
+   "asks": "How can the unwritten pulse of a tradition be captured without losing its character?",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "added": "2026-12-28"
+  },
+  {
+   "line": "V9",
+   "asks": "What distinguishes a technically correct movement that lacks life from one that makes a person want to dance?",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "added": "2026-12-28"
+  },
+  {
+   "line": "R13",
+   "asks": "How does the system distinguish a hesitant fidget from an intentional first step?",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "added": "2026-12-28"
+  },
+  {
+   "line": "R13",
+   "asks": "What specific sound or visual cue provides the most satisfying immediate reward for a beginner?",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "added": "2026-12-28"
   }
  ],
  "refused": [
@@ -3177,6 +3255,46 @@
     "confirmed": "gemini-3.1-flash-lite"
    },
    "on": "2026-12-26"
+  },
+  {
+   "line": "K2",
+   "what": "A shared state ledger between both locations must exist to synchronize the single BDF and learners.",
+   "said": "already on the list as L1.1. Synchronization is a technical solution for the device requirement already listed.",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "on": "2026-12-28"
+  },
+  {
+   "line": "R4",
+   "what": "What does the display driver show during the exact millisecond power reaches the lenses?",
+   "said": "This asks how to carry out a technical task, not a product requirement.",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "on": "2026-12-28"
+  },
+  {
+   "line": "R4",
+   "what": "How does the system distinguish a fresh boot from a wake-from-sleep state in the first frame?",
+   "said": "This asks how to carry out a technical task, not a product requirement.",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "on": "2026-12-28"
+  },
+  {
+   "line": "R13",
+   "what": "A minimal movement definition that guarantees physical success for any human body on the first attempt.",
+   "said": "This is a solution/design choice, not an element that must exist.",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "on": "2026-12-28"
   }
  ],
  "nights": [
@@ -5243,6 +5361,122 @@
     "gemini-3.6-flash",
     "gemini-3.1-flash-lite"
    ]
+  },
+  {
+   "day": "2026-12-28",
+   "visited": [
+    {
+     "line": "K2",
+     "how": "gone over",
+     "needed": [
+      "Network sync for split bodies",
+      "Shared audio timing across devices",
+      "Remote gaze matching",
+      "Joint movement scoring between distant locations",
+      "Single virtual room state",
+      "Conflict resolution for simultaneous actions"
+     ],
+     "returned": {
+      "children": 1,
+      "ties": 3,
+      "questions": 2
+     },
+     "offered": 3
+    },
+    {
+     "line": "V9",
+     "how": "gone over",
+     "needed": [
+      "A description of the inner rhythm that makes steps feel right.",
+      "Rules for how weight shift carries the life of a movement.",
+      "Examples of phrasing that distinguish a dead copy from a live dance.",
+      "How timing and elastic recovery give a movement its distinctive mood.",
+      "Ways to test if a learner feels the dance or just mimics shapes.",
+      "A vocabulary for the unmeasured qualities that separate styles."
+     ],
+     "returned": {
+      "children": 0,
+      "ties": 2,
+      "questions": 2
+     },
+     "offered": 2
+    },
+    {
+     "line": "R4",
+     "how": "gone over",
+     "needed": [
+      "Initial blank state of the display before boot",
+      "Time taken from power-on to first rendered frame",
+      "Hardware initialization state of audio and sensors",
+      "Default environment loaded before a world begins",
+      "Absence of any saved session or memory yet",
+      "Clear field of view with zero interface overlay"
+     ],
+     "returned": {
+      "children": 0,
+      "ties": 1,
+      "questions": 2
+     },
+     "offered": 2
+    },
+    {
+     "line": "R13",
+     "how": "gone over",
+     "needed": [
+      "A first movement so simple anyone can complete it without instruction",
+      "Immediate detection that the first movement was done",
+      "A positive sound or visual signal confirming success instantly",
+      "No calibration or setup required before the first try",
+      "Graceful handling of an incorrect first movement without stopping",
+      "The mentor waiting until the person attempts the first move"
+     ],
+     "returned": {
+      "children": 1,
+      "ties": 2,
+      "questions": 2
+     },
+     "offered": 3
+    }
+   ],
+   "documents": [
+    {
+     "document": "NEXT_STEPS.md",
+     "part": 1,
+     "of": 1,
+     "how": "read",
+     "depends_on": [
+      "Find and study more lessons to fill gaps in steps with counts",
+      "Repair the viral search that currently brings nothing",
+      "Keep recorded instrument credits, dance calls, expert knowledge, and early songs",
+      "Add tempo sources via pipeline state to satisfy research gaps",
+      "Find a verified recording title that the composer can verify in MusicBrainz",
+      "Obtain three licensed images via Wikimedia Commons links in editor notes",
+      "Add licensed reference footage via Commons or Internet Archive naming the dance",
+      "Add meter information via a source stating the time signature"
+     ],
+     "returned": 4,
+     "offered": 2
+    }
+   ],
+   "candidates": [
+    {
+     "candidate": "R50",
+     "how": "known"
+    },
+    {
+     "candidate": "R51",
+     "how": "known"
+    }
+   ],
+   "proposed": 12,
+   "confirmed": 8,
+   "refused": 4,
+   "control_failed": 0,
+   "new_lines": 2,
+   "models": [
+    "gemini-3.5-flash-lite",
+    "gemini-3.1-flash-lite"
+   ]
   }
  ],
  "visited": {
@@ -5312,7 +5546,11 @@
   "B5": "2026-12-27",
   "M.go.6": "2026-12-27",
   "M.go.7": "2026-12-27",
-  "X6": "2026-12-27"
+  "X6": "2026-12-27",
+  "K2": "2026-12-28",
+  "V9": "2026-12-28",
+  "R4": "2026-12-28",
+  "R13": "2026-12-28"
  },
  "documents": {
   "ACTIVE_PROFILE_STANDARD.md": {
@@ -5379,10 +5617,10 @@
    "by": "gemini-3.5-flash-lite"
   },
   "NEXT_STEPS.md": {
-   "mark": "502b47ea2da8",
+   "mark": "5d6e9d052f2e",
    "parts_read": 1,
    "of": 1,
-   "on": "2026-12-22",
+   "on": "2026-12-28",
    "by": "gemini-3.5-flash-lite"
   },
   "PACKAGE_PILOT.md": {
@@ -5638,19 +5876,33 @@
    "on": "2026-12-27",
    "why": "",
    "as": "C7.m1"
+  },
+  "R50": {
+   "verdict": "known",
+   "by": "gemini-3.1-flash-lite",
+   "on": "2026-12-28",
+   "why": "The checklist already includes requirements for balance and physical safety in movement.",
+   "as": "V14"
+  },
+  "R51": {
+   "verdict": "known",
+   "by": "gemini-3.1-flash-lite",
+   "on": "2026-12-28",
+   "why": "The requirement for precise foot placement verification is a detail of checking steps via sensors.",
+   "as": "V13"
   }
  },
  "score": {
   "gemini-3.5-flash-lite": {
-   "proposed": 294,
-   "refused": 93,
-   "confirmed": 197,
+   "proposed": 306,
+   "refused": 97,
+   "confirmed": 205,
    "thrown_out_by_a_session": 14,
    "checked": 13,
    "failed_the_control": 1
   },
   "gemini-3.1-flash-lite": {
-   "checked": 287,
+   "checked": 299,
    "failed_the_control": 2,
    "proposed": 32,
    "refused": 6,

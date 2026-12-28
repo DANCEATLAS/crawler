@@ -150,7 +150,7 @@
  "attempts": 1,
  "steps_study": {
   "version": 3,
-  "asked_at": "2026-12-27T17:15:51Z",
+  "asked_at": "2026-12-28T20:41:33Z",
   "window": {
    "start_s": 17,
    "end_s": 497,
@@ -164,30 +164,30 @@
     "counting": "1-2-3",
     "steps": [
      {
-      "t": "1:13",
-      "name": "quatre faces",
+      "t": "1:12",
+      "name": "basic step",
       "counts": "1-2-3",
-      "feet": "left foot steps forward, right foot steps back, left foot steps forward",
-      "body": "turning to face all four directions"
+      "feet": "left foot forward, right foot back, left foot forward",
+      "body": "travels in a square pattern"
      },
      {
-      "t": "2:10",
-      "name": "deux faces",
+      "t": "2:09",
+      "name": "reduced step",
       "counts": "1-2-3",
-      "feet": "left foot steps forward, right foot steps back, left foot steps forward",
-      "body": "turning to face two directions"
+      "feet": "left foot forward, right foot back, left foot forward",
+      "body": "travels in a two-face pattern"
      },
      {
-      "t": "3:37",
-      "name": "valse musette à deux",
+      "t": "3:36",
+      "name": "partnered basic step",
       "counts": "1-2-3",
-      "feet": "leader: right foot forward, left foot back; follower: left foot back, right foot forward",
-      "body": "closed dance hold, turning clockwise"
+      "feet": "leader left foot forward, follower right foot back, then reverse",
+      "body": "leader and follower in closed position"
      }
     ],
-    "pattern": "Steps are performed in sets of three counts, turning in place or traveling in a circle.",
-    "cannot_tell": "",
-    "model": "gemini-3.5-flash-lite"
+    "pattern": "The basic step is a square pattern, which can be reduced to a two-face pattern for travel.",
+    "cannot_tell": "The exact tempo of the music is not provided.",
+    "model": "gemini-3.1-flash-lite"
    }
   ],
   "status": "one_reading"

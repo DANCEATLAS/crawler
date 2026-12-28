@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "capoeira",
  "name": "Capoeira",
- "state": "building",
+ "state": "active_ready",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "BR"
@@ -258,6 +258,13 @@
    {
     "youtube_id": "SYCkpOTcONY",
     "title": "How to Start Capoeira 8 exercises",
+    "channel": "Official RAWTRICKS",
+    "level": "general",
+    "lesson_status": "candidate"
+   },
+   {
+    "youtube_id": "RNMG27bl4kc",
+    "title": "My TOP 10 Must Learn Capoeira Moves",
     "channel": "Official RAWTRICKS",
     "level": "general",
     "lesson_status": "candidate"
@@ -521,25 +528,202 @@
   "movie_ready": true,
   "schema": 5,
   "tradition_status": "living",
+  "footage": [
+   {
+    "title": "Capoeira of Brazil",
+    "url": "https://archive.org/details/capoeiraofbrazil",
+    "year": 1980,
+    "license": "unknown (Internet Archive)",
+    "license_url": null,
+    "attribution": "Internet Archive",
+    "description": "Directed and produced by Warrington Hudlin Features a performance of capoeira, an Afro-Brazilian martial art set to music in which men dance on their hands and use their feet as weapons. Blue Ribbon winner, American Film Festival",
+    "source": "archive"
+   },
+   {
+    "title": "Cultural event Capoeira dance",
+    "url": "https://archive.org/details/chiehCulturaleventCapoeiradance",
+    "year": null,
+    "license": "http://creativecommons.org/licenses/by-nc-sa/2.5/",
+    "license_url": "http://creativecommons.org/licenses/by-nc-sa/2.5/",
+    "attribution": "Internet Archive",
+    "description": "A group of Capoeira dancers doing amazing moves",
+    "source": "archive"
+   },
+   {
+    "title": "Speed Of Thought: Capoeira",
+    "url": "https://archive.org/details/speedofthought",
+    "year": 1979,
+    "license": "unknown (Internet Archive)",
+    "license_url": null,
+    "attribution": "Internet Archive",
+    "description": "The Speed of Thought program was a \"videomagazine for young people and their families\" produced by WPVI in Philadelphia. This segment, aired on December 22, 1979, features the Brazilian martial art/dance Capoeira, as taught and performed by Mestres Jelon Vieira and Loremil Machado. Introduction (30 ",
+    "source": "archive"
+   },
+   {
+    "title": "Dance and Be Fit: Brazilian Body with Kimberly Miguel Mullen (2008) [DVD]",
+    "url": "https://archive.org/details/ACACIA_BRAZILIAN_BODY",
+    "year": 2008,
+    "license": "unknown (Internet Archive)",
+    "license_url": null,
+    "attribution": "Internet Archive",
+    "description": "Note: Start on track 11 for the best quality possible! This fabulously fun and enchanting program reveals the secret to obtaining that lean, sexy Brazilian body. By using elements of Brazil’s heart-pounding, steamy dances such as the Maculelê, Samba Reggae, and Capoeira, this workout targets all you",
+    "source": "archive"
+   },
+   {
+    "title": "Capoeira",
+    "url": "https://archive.org/details/pgctvmd-Capoeira",
+    "year": 2014,
+    "license": "unknown (Internet Archive)",
+    "license_url": null,
+    "attribution": "Internet Archive",
+    "description": "The Brazilian art of capoeira comes to the DC area. Patricia Villone reports on how it mixes music, acrobatics, martial arts & dance and traces its roots back to Africa & slavery.",
+    "source": "archive"
+   },
+   {
+    "title": "Experience the Thrilling Fusion of Dance and Martial Arts at the Capoeira Angola Fellowship Roda",
+    "url": "https://archive.org/details/youtube-b1e5jzaCIYg",
+    "year": 2023,
+    "license": "unknown (Internet Archive)",
+    "license_url": null,
+    "attribution": "Internet Archive",
+    "description": "Santa Monica Beach came alive with vibrant energy on Sunday, July 9, 2023, as numerous groups gathered for a captivating event—the Capoeira Angola Fellowship Roda. Enthusiasts of this distinctive art form flocked to the beach, basking in the glorious sunshine while immersing themselves in the rich t",
+    "source": "archive"
+   }
+  ],
   "researched_at": "2026-12-27T16:51:46Z",
   "qc_score": 10.0
  },
  "readiness": {
   "standard": "AR-2",
-  "have": 14,
+  "have": 15,
   "of": 15,
-  "missing": [
-   {
-    "key": "footwork_counts",
-    "label": "the steps with their counts"
-   }
-  ],
   "via": {
+   "footwork_counts": "lesson",
    "study_video": "lesson"
   },
   "ritual_context": true
  },
  "lessons": [
+  {
+   "youtube_id": "Di2T6FVtI5A",
+   "url": "https://www.youtube.com/watch?v=Di2T6FVtI5A",
+   "title": "Capoeira Martial Art ( hidden in dance) For Beginners | 5 Min Capoeira Training",
+   "channel": "Hip Shake Fitness",
+   "analysed_on": "2026-12-28",
+   "level": "beginner",
+   "language": "English",
+   "counting_scheme": "1-2-3-4-5-6-7-8-9-10 in portuguese (um, dois, três, quatro, ",
+   "parts": [
+    {
+     "t": "0:06",
+     "seconds": 6,
+     "segment": "intro",
+     "note": "Introduction by Jessica introducing Capoeira 101"
+    },
+    {
+     "t": "0:52",
+     "seconds": 52,
+     "segment": "breakdown",
+     "note": "Breakdown and practice of the Ginga"
+    },
+    {
+     "t": "2:16",
+     "seconds": 136,
+     "segment": "breakdown",
+     "note": "Breakdown and practice of the Escape"
+    },
+    {
+     "t": "3:50",
+     "seconds": 230,
+     "segment": "follow_along",
+     "note": "Combining Ginga and Escape together"
+    },
+    {
+     "t": "4:47",
+     "seconds": 287,
+     "segment": "breakdown",
+     "note": "Breakdown and practice of the Meia Lua de Frente (front half moon kick)"
+    },
+    {
+     "t": "5:35",
+     "seconds": 335,
+     "segment": "follow_along",
+     "note": "Practicing the kick from the Ginga position"
+    }
+   ],
+   "steps": [
+    {
+     "name": "Escape",
+     "counts": "1-10",
+     "description": "From a wide stance, bend knees and shift weight to the right, then left, touching the ground with the outside arm; Chest is on the thigh, arms protect the face",
+     "t": "2:26",
+     "seconds": 146
+    },
+    {
+     "name": "Front Half Moon Kick",
+     "counts": "1-10",
+     "description": "From a parallel stance, kick the right leg from the outside in, then the left leg; Arms counter-balance the kick, hips push forward",
+     "t": "5:00",
+     "seconds": 300
+    }
+   ],
+   "cues": [
+    "Keep your knees bent",
+    "Protect your face",
+    "Elbow under the chin",
+    "Check your position",
+    "Shake it out"
+   ],
+   "images": [
+    "like a lunge but not all the way down"
+   ],
+   "teacher_style": "The teacher breaks down fundamental movements step-by-step with upbeat encouragement. She combines instructional detail on posture and arm protection with counts in Portuguese.",
+   "distinctive_method": "Counts repetitions in Portuguese while simultaneously integrating fitness cues and martial art self-defense context.",
+   "what_works": [
+    "Clear verbal explanations of arm placement and posture",
+    "Repetition of 10 counts per side for muscle memory"
+   ],
+   "what_hinders": [
+    "No back view demonstrated during complex footwork"
+   ],
+   "evidence": [
+    {
+     "start_s": 102,
+     "end_s": 115,
+     "topic": "movement",
+     "observation": "Teacher demonstrates foot positioning for the ginga with legs wider than shoulder width and heel off the floor in back.",
+     "viewpoint": "front",
+     "cannot_infer": "exact weight distribution on the rear foot",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 230,
+     "end_s": 242,
+     "topic": "movement",
+     "observation": "Teacher demonstrates the escape move by lunging laterally, dropping torso towards thigh, and touching the floor.",
+     "viewpoint": "front",
+     "cannot_infer": "knee alignment relative to toes from this angle",
+     "verification": "model_candidate"
+    }
+   ],
+   "steps_read": {
+    "readings": 2,
+    "by": [
+     "gemini-3.5-flash-lite",
+     "gemini-3.1-flash-lite"
+    ],
+    "counts_alike": 1.0,
+    "from_s": 32,
+    "to_s": 512,
+    "asked_on": "2026-12-28",
+    "checked_by_a_person": false
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  },
   {
    "youtube_id": "RNMG27bl4kc",
    "url": "https://www.youtube.com/watch?v=RNMG27bl4kc",
@@ -909,6 +1093,6 @@
   "polished": false,
   "file": "episodes/capoeira.json"
  },
- "fingerprint": "e3a54b17023e4ccd",
- "updated": "2026-12-27"
+ "fingerprint": "a39158ac0118408d",
+ "updated": "2026-12-28"
 }

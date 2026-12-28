@@ -1,0 +1,113 @@
+{
+ "slug": "pizzica",
+ "version": 4,
+ "fingerprint": "c9e269f45e6595a5",
+ "asked_at": "2026-12-28T21:03:53Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Pizzica",
+   "kind": "encyclopedia",
+   "chars": 1783
+  },
+  {
+   "url": "https://it.wikipedia.org/wiki/Pizzica",
+   "kind": "encyclopedia",
+   "chars": 8000
+  },
+  {
+   "url": "https://fr.wikipedia.org/wiki/Pizzica",
+   "kind": "encyclopedia",
+   "chars": 2567
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Pizzica",
+   "kind": "encyclopedia",
+   "chars": 3321
+  },
+  {
+   "url": "https://doi.org/10.6092/issn.2039-2281/18679",
+   "kind": "study",
+   "chars": 1380,
+   "index": "doaj",
+   "title": "Vivere il qui e ora: le arti performative che fanno parte dei beni culturali immateriali"
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of this dance with its year changed",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "The term 'pizzica pizzica' was used in 1797 to describe a dance for King Ferdinand IV.",
+   "stands_on": "https://it.wikipedia.org/wiki/Pizzica",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The dance was historically used as a therapeutic ritual for tarantula bites.",
+   "stands_on": "https://de.wikipedia.org/wiki/Pizzica",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The tamburello is the fundamental rhythmic instrument of the dance.",
+   "stands_on": "https://it.wikipedia.org/wiki/Pizzica",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "In Ostuni, a variant exists where two men dance together, one mimicking a woman.",
+   "stands_on": "https://en.wikipedia.org/wiki/Pizzica",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The 'neo-pizzica' of the 1990s introduced elements from tango and flamenco.",
+   "stands_on": "https://it.wikipedia.org/wiki/Pizzica",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The dance involves a dialogue without physical contact, often using a handkerchief.",
+   "stands_on": "https://de.wikipedia.org/wiki/Pizzica",
+   "said_too": [],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 5,
+  "names_nothing": 0,
+  "from_its_own_source": 4,
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 2,
+  "same": 0,
+  "otherwise": 0,
+  "part": 1,
+  "no": 0,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [
+  {
+   "statement": 0,
+   "source": "https://fr.wikipedia.org/wiki/Pizzica",
+   "quote": "Les deux premières sources écrites, dont on a jusqu’à présent connaissance, remontent au XVIIIe siècle (1779 Pigonati et 1797 Ferdinand IV de Bourbon), en référence aux observations du bal respectivement à Brindisi et à Tarente.",
+   "why": "part"
+  }
+ ],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 1,
+  "hal": 0,
+  "eric": 0
+ }
+}

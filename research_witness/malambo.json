@@ -1,0 +1,122 @@
+{
+ "slug": "malambo",
+ "version": 4,
+ "fingerprint": "1a09503d7ce24b60",
+ "asked_at": "2026-12-28T21:02:01Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Malambo_(dance)",
+   "kind": "encyclopedia",
+   "chars": 7114
+  },
+  {
+   "url": "https://es.wikipedia.org/wiki/Malambo_(danza)",
+   "kind": "encyclopedia",
+   "chars": 8000
+  },
+  {
+   "url": "https://fr.wikipedia.org/wiki/Malambo_(danse)",
+   "kind": "encyclopedia",
+   "chars": 2948
+  },
+  {
+   "url": "https://doi.org/10.34096/tdf.n39.13411",
+   "kind": "study",
+   "chars": 1504,
+   "index": "doaj",
+   "title": "¿Querían malambo? Coreografías y subversiones de género sobre la danza malambo en algunos casos recientes"
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of this dance with its year changed",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "Malambo is a solo, traditionally all-male competitive gaucho dance from the Pampas.",
+   "stands_on": "https://en.wikipedia.org/wiki/Malambo_(dance)",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The first musical version of malambo was published by Ventura Lynch in 1883.",
+   "stands_on": "https://en.wikipedia.org/wiki/Malambo_(dance)",
+   "said_too": [
+    {
+     "source": "https://fr.wikipedia.org/wiki/Malambo_(danse)",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "La première version musicale du malambo est publiée par Ventura Lynch en 1883."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "The Festival Nacional del Malambo has been held in Laborde since 1966.",
+   "stands_on": "https://en.wikipedia.org/wiki/Malambo_(dance)",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The two main styles are the 'estilo sureño' and 'estilo norteño'.",
+   "stands_on": "https://en.wikipedia.org/wiki/Malambo_(dance)",
+   "said_too": [
+    {
+     "source": "https://es.wikipedia.org/wiki/Malambo_(danza)",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "De esta manera, nacieron dos grandes tipos de malambo: el norteño y el sureño."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "The first National Female Malambo Championship was held in 2018.",
+   "stands_on": "https://en.wikipedia.org/wiki/Malambo_(dance)",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Mudanzas are the combined foot movements that constitute the Malambo.",
+   "stands_on": "https://es.wikipedia.org/wiki/Malambo_(danza)",
+   "said_too": [],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 6,
+  "names_nothing": 0,
+  "from_its_own_source": 2,
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 5,
+  "same": 2,
+  "otherwise": 0,
+  "part": 1,
+  "no": 0,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [
+  {
+   "statement": 3,
+   "source": "https://fr.wikipedia.org/wiki/Malambo_(danse)",
+   "quote": "Deux styles essentiellement prédominent.",
+   "why": "part"
+  }
+ ],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 1,
+  "hal": 0,
+  "eric": 0
+ }
+}

@@ -1,0 +1,164 @@
+{
+ "youtube_id": "y0Pg-TgTkFE",
+ "slug": "beijing-opera",
+ "dance": "Beijing Opera",
+ "title": "beijing opera class sfsu",
+ "channel": "marrubs1",
+ "viewer_ratio": 0.25,
+ "analysed_at": "2026-12-28T20:36:50Z",
+ "url": "https://www.youtube.com/watch?v=y0Pg-TgTkFE",
+ "evidence_version": 2,
+ "identity_card": true,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 480,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "extraction": {
+  "teacher_style": "The teacher leads by demonstrating the movements while counting aloud and providing verbal corrections. She maintains a supportive and encouraging tone, often laughing with the students as they practice.",
+  "language": "English",
+  "level": "beginner",
+  "lesson_structure": [
+   {
+    "t": "0:00",
+    "segment": "breakdown",
+    "note": "The teacher demonstrates a sequence of steps while counting."
+   },
+   {
+    "t": "0:25",
+    "segment": "follow_along",
+    "note": "The teacher and students perform the sequence together."
+   },
+   {
+    "t": "0:54",
+    "segment": "breakdown",
+    "note": "The teacher breaks down a specific turn and arm movement."
+   },
+   {
+    "t": "1:10",
+    "segment": "follow_along",
+    "note": "The group practices the sequence again with music."
+   },
+   {
+    "t": "2:26",
+    "segment": "recap",
+    "note": "The teacher reviews the final pose and offers encouragement."
+   }
+  ],
+  "counting_scheme": "1-2-3-4",
+  "cues": [
+   "Turn, turn, turn",
+   "Look together",
+   "One, two, three, four"
+  ],
+  "metaphors": [
+   "Something like that"
+  ],
+  "demonstration": {
+   "angles": [
+    "front"
+   ],
+   "tempo_progression": [
+    "full"
+   ],
+   "repetitions_per_step": null
+  },
+  "common_mistakes": [
+   "Turning the wrong way",
+   "Not looking together"
+  ],
+  "safety": [],
+  "steps_taught": [
+   {
+    "name": "Turn",
+    "counts": "1-2-3-4",
+    "description": "A stylized turn with arm movements."
+   },
+   {
+    "name": "Final pose",
+    "counts": "1-2-3-4",
+    "description": "A stationary pose with arms extended."
+   }
+  ],
+  "absorbability": {
+   "what_works": [
+    "The teacher demonstrates the steps clearly and repeats them multiple times.",
+    "The teacher provides immediate feedback and corrections."
+   ],
+   "what_hinders": [
+    "The video quality is low and the camera angle is limited.",
+    "The background noise makes it difficult to hear the teacher at times."
+   ]
+  },
+  "quotes": [
+   {
+    "t": "0:28",
+    "text": "No, no, turn left."
+   },
+   {
+    "t": "0:59",
+    "text": "Look one here, look together, look together."
+   },
+   {
+    "t": "1:31",
+    "text": "No, no, no, no, turn."
+   },
+   {
+    "t": "2:27",
+    "text": "Something like that."
+   }
+  ],
+  "evidence_segments": [
+   {
+    "start_s": 0,
+    "end_s": 10,
+    "topic": "movement",
+    "observation": "The teacher demonstrates a sequence of steps while counting aloud.",
+    "viewpoint": "front",
+    "cannot_infer": "none",
+    "verification": "model_candidate"
+   },
+   {
+    "start_s": 25,
+    "end_s": 35,
+    "topic": "teaching",
+    "observation": "The teacher and students perform the sequence together, with the teacher correcting their direction.",
+    "viewpoint": "front",
+    "cannot_infer": "none",
+    "verification": "model_candidate"
+   },
+   {
+    "start_s": 54,
+    "end_s": 64,
+    "topic": "teaching",
+    "observation": "The teacher breaks down a specific turn and arm movement, emphasizing the direction of the gaze.",
+    "viewpoint": "front",
+    "cannot_infer": "none",
+    "verification": "model_candidate"
+   },
+   {
+    "start_s": 110,
+    "end_s": 120,
+    "topic": "movement",
+    "observation": "The group practices the sequence again with music, following the teacher's lead.",
+    "viewpoint": "front",
+    "cannot_infer": "none",
+    "verification": "model_candidate"
+   },
+   {
+    "start_s": 226,
+    "end_s": 236,
+    "topic": "teaching",
+    "observation": "The teacher reviews the final pose and offers encouragement to the students.",
+    "viewpoint": "front",
+    "cannot_infer": "none",
+    "verification": "model_candidate"
+   }
+  ],
+  "distinctive_method": "The teacher uses a combination of verbal cues and physical demonstration to guide the students through the movements, often laughing and encouraging them throughout the process."
+ },
+ "attempts": 1
+}

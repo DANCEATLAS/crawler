@@ -1,8 +1,8 @@
 # Active-ready — the starting line
 
-_Measured 2026-12-27 by `pipeline/readiness.py` (standard AR-2); no model calls. The goal: many thousands._
+_Measured 2026-12-28 by `pipeline/readiness.py` (standard AR-2); no model calls. The goal: many thousands._
 
-## 254 profiles are active-ready
+## 255 profiles are active-ready
 
 Active-ready means the machine has gathered and source-checked everything an AI teaching service needs to write the lesson for that dance. It is not human-reviewed, rights-cleared or platform-tested: that comes after this line (ACTIVE_PROFILE_STANDARD.md).
 
@@ -15,32 +15,32 @@ Since 30 November 2026 a studied video is read against what the dance is (`pipel
 | In the atlas | 1,888 |
 | Researched from sources (in the atlas) | 1,815 |
 | Published (passed every gate) | 1,605 |
-| **Active-ready** | **254** |
-| One item short | 205 |
+| **Active-ready** | **255** |
+| One item short | 207 |
 | Two items short | 180 |
-| Three to five short | 387 |
-| Story-ready, teaching withheld (sacred or restricted) | 258 |
+| Three to five short | 384 |
+| Story-ready, teaching withheld (sacred or restricted) | 257 |
 
-Video studied so far: 1,144 lessons, 1,146 performances.
+Video studied so far: 1,157 lessons, 1,146 performances.
 
-Pace over the last two weeks: +42 active-ready a week.
-Pace over the last two weeks: +251 published a week.
+Pace over the last two weeks: +36 active-ready a week.
+Pace over the last two weeks: +240 published a week.
 
 ## What holds profiles back most
 
 | Missing item | Profiles |
 |---|---:|
-| the steps with their counts | 692 |
-| a lesson the machine studied, with timestamps | 593 |
-| what to avoid: common mistakes or safety | 391 |
-| ordered basic steps or a lesson ladder | 320 |
+| the steps with their counts | 689 |
+| a lesson the machine studied, with timestamps | 591 |
+| what to avoid: common mistakes or safety | 388 |
+| ordered basic steps or a lesson ladder | 318 |
 | a licensed picture or licensed footage | 290 |
-| a hero video that passed the vision check | 224 |
-| two or more signature moves | 154 |
-| posture | 111 |
+| a hero video that passed the vision check | 225 |
+| two or more signature moves | 153 |
+| posture | 113 |
+| arms and hands | 106 |
 | origins, meaning and occasions, dress and setting — written from sources | 105 |
-| arms and hands | 105 |
-| tempo, meter or the teacher's count | 97 |
+| tempo, meter or the teacher's count | 96 |
 | the instruments and what the music sounds like | 86 |
 | formation and use of space | 45 |
 | known to be living, revived or historical | 2 |
@@ -79,7 +79,6 @@ Pace over the last two weeks: +251 published a week.
 - **Cajun Waltz** — needs: a lesson the machine studied, with timestamps
 - **Cakewalk** — needs: the steps with their counts
 - **Candombe** — needs: a lesson the machine studied, with timestamps
-- **Capoeira** — needs: the steps with their counts
 - **Carimbó** — needs: what to avoid: common mistakes or safety
 - **Cariñosa** — needs: what to avoid: common mistakes or safety
 - **Carolina shag** — needs: a licensed picture or licensed footage
@@ -87,6 +86,7 @@ Pace over the last two weeks: +251 published a week.
 - **Charleston** — needs: a hero video that passed the vision check
 - **Cheraw (Bamboo dance)** — needs: the steps with their counts
 - **Cinta Sayang** — needs: a licensed picture or licensed footage
+- **Ciranda** — needs: posture
 
 ## The fifteen items
 

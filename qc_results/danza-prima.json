@@ -1,6 +1,6 @@
 {
  "slug": "danza-prima",
- "qc_at": "2026-12-27T16:56:26Z",
+ "qc_at": "2026-12-28T20:19:27Z",
  "version": "v3.3",
  "judge_version": "j3",
  "publish_gate": "review",
@@ -84,7 +84,7 @@
   {
    "gate": "sacred_handled",
    "ok": true,
-   "detail": "sacred=True cues=['ritual', 'sacred', 'spirit', 'religious', 'offering'] read=None"
+   "detail": "sacred=False cues=['ritual', 'sacred', 'spirit', 'religious', 'offering'] read=open"
   }
  ],
  "judge": {
@@ -103,14 +103,13 @@
   "verdict": "publish",
   "notes": "Rich, accurate and well-structured profile of the Asturian Danza Prima with strong historical and movement context."
  },
- "judge_reused": false,
+ "judge_reused": true,
  "duplicate_of": null,
- "is_sacred": true,
- "restriction": null,
+ "is_sacred": false,
+ "restriction": "open",
  "reasons": [
   "citations",
-  "judge_score=8.75",
-  "sacred"
+  "judge_score=8.75"
  ],
  "citation": {
   "claims": 6,

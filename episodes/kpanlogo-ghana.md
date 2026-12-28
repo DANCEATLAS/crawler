@@ -1,6 +1,6 @@
 # Kpanlogo — episode pack
 
-*Status: draft · built 2026-12-26 · judge 9.85 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-28 · judge 9.85 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed images (3 needed); licensed reference footage; signature moves; the costume & setting section; what to avoid / common mistakes
 
@@ -74,7 +74,7 @@ MUSIC: underscore
 ### 9. Try one step (60 s) · `first_step`
 NARRATION: Before we go, one step. Adopt a low stance with knees bent and back bowed.
 NARRATION: Engage in rhythmic waist twisting.
-NARRATION: Count it: .
+NARRATION: Count it: a-b-c-d-e-f-g-h-i-j-k-l-m-n-o-p.
 NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
@@ -102,7 +102,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: .
+NARRATION: Count: a-b-c-d-e-f-g-h-i-j-k-l-m-n-o-p.
 NARRATION: Rhythm pattern: Son clave pattern (identical to the Cuban son clave and similar to the Bo Diddley beat)..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -117,12 +117,14 @@ NARRATION: Footwork from the sources: Quick footwork synchronized with the bell 
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
+COUNTS: a-b-c-d-e-f-g-h-i-j-k-l-m-n-o-p · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Incorporate sweeping arm gestures in response to the music.
 NARRATION: Step 4: Execute quick footwork patterns synchronized with the nono bell.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
+COUNTS: a-b-c-d-e-f-g-h-i-j-k-l-m-n-o-p · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -138,7 +140,7 @@ MUSIC: silence
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: .
+NARRATION: Count-in: a-b-c-d-e-f-g-h-i-j-k-l-m-n-o-p.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -168,7 +170,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: .
+NARRATION: Count: a-b-c-d-e-f-g-h-i-j-k-l-m-n-o-p.
 NARRATION: Rhythm pattern: Son clave pattern (identical to the Cuban son clave and similar to the Bo Diddley beat)..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -182,12 +184,14 @@ NARRATION: Step 2: Engage in rhythmic waist twisting.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
+COUNTS: a-b-c-d-e-f-g-h-i-j-k-l-m-n-o-p · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Incorporate sweeping arm gestures in response to the music.
 NARRATION: Step 4: Execute quick footwork patterns synchronized with the nono bell.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
+COUNTS: a-b-c-d-e-f-g-h-i-j-k-l-m-n-o-p · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -203,7 +207,7 @@ MUSIC: silence
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: .
+NARRATION: Count-in: a-b-c-d-e-f-g-h-i-j-k-l-m-n-o-p.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -233,7 +237,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: .
+NARRATION: Count: a-b-c-d-e-f-g-h-i-j-k-l-m-n-o-p.
 NARRATION: Rhythm pattern: Son clave pattern (identical to the Cuban son clave and similar to the Bo Diddley beat)..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -247,10 +251,12 @@ NARRATION: Step 2: Execute quick footwork patterns synchronized with the nono be
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
+COUNTS: a-b-c-d-e-f-g-h-i-j-k-l-m-n-o-p · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
+COUNTS: a-b-c-d-e-f-g-h-i-j-k-l-m-n-o-p · repetitions: 3
 NEEDS: signature moves
 
 ### 6. Put it together (120 s) · `combine`
@@ -267,7 +273,7 @@ MUSIC: silence
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: .
+NARRATION: Count-in: a-b-c-d-e-f-g-h-i-j-k-l-m-n-o-p.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -304,8 +310,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Basis: this dance. 1 tutorial(s) of this dance studied · videos studied: 1
-Counting: 
+Basis: this dance. 2 tutorial(s) of this dance studied · videos studied: 2
+Counting: a-b-c-d-e-f-g-h-i-j-k-l-m-n-o-p
 Demonstration: views used by most teachers: front, mirror; tempo progression: full
+Cues: hands in a triangle; hands apart; hands up; hands sideways; fists over the shoulders; one hand forward; hands on chest; hands outstretched
 
 Sources (3): https://en.wikipedia.org/wiki/Kpanlogo; https://www.wikidata.org/wiki/Q16733731; https://fr.wikipedia.org/wiki/Kpanlogo_(danse)

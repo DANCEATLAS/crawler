@@ -2,7 +2,7 @@
  "slug": "mopacho",
  "name": "Mopacho",
  "pack_version": "e2",
- "built_at": "2026-12-27T17:35:45Z",
+ "built_at": "2026-12-28T20:54:09Z",
  "researched_at": "2026-12-24T17:49:03Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -755,8 +755,8 @@
  },
  "teaching_formula": {
   "basis": "this dance",
-  "source": "2 tutorial(s) of this dance studied",
-  "videos_studied": 2,
+  "source": "3 tutorial(s) of this dance studied",
+  "videos_studied": 3,
   "counting": "5-6-7-8",
   "counting_basis": "studied dance-specific tutorial",
   "demonstration": [
@@ -767,6 +767,9 @@
    "forward back",
    "sway your hips",
    "heel heel heel",
+   "step one",
+   "step two",
+   "are you ready",
    "lean across",
    "come back up straight",
    "step on the leg",
@@ -782,13 +785,32 @@
    "breakdown",
    "slow_practice",
    "layering",
-   "music_practice"
+   "music_practice",
+   "recap"
   ],
   "steps_as_taught": [
    {
     "name": "Mopacho basic step",
     "counts": "5-6-7-8",
     "description": "A forward-backward step with bent knees, shoulder lifts, and hip rotations."
+   },
+   {
+    "name": "Hand movement",
+    "counts": "1-2-3-4-5-6-7-8",
+    "description": "Feet stay planted in place, knees slightly bent.; Right arm moves in a circular motion in front of the body, then left arm follows, alternating.",
+    "t": "0:29"
+   },
+   {
+    "name": "Leg movement",
+    "counts": "1-2-3-4-5-6-7-8",
+    "description": "Step right foot to the side, then left foot to the side, shifting weight from side to side.; Upper body sways slightly with the weight shift.",
+    "t": "0:56"
+   },
+   {
+    "name": "Combined movement",
+    "counts": "1-2-3-4-5-6-7-8",
+    "description": "Step right foot to the side, then left foot to the side, shifting weight from side to side.; Right arm moves in a circular motion in front of the body, then left arm follows, alternating while the leg",
+    "t": "1:28"
    },
    {
     "name": "Mopacho basic step",
@@ -809,6 +831,6 @@
  "claims_verified": 7,
  "claims": 7,
  "polished": false,
- "input_fingerprint": "06668d0ee8efd40788b8b679e8975a1062e861a96610440254360aac3cab7baf",
+ "input_fingerprint": "7c097e283b841e2b32b81de09d915d62489255ee19e0af887d1f8f6bef58462f",
  "hero_checked": "pass"
 }

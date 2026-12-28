@@ -1,0 +1,165 @@
+{
+ "slug": "huapango",
+ "version": 4,
+ "fingerprint": "8f1feb515e2d3ee6",
+ "asked_at": "2026-12-28T20:58:59Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Huapango",
+   "kind": "encyclopedia",
+   "chars": 2462
+  },
+  {
+   "url": "https://es.wikipedia.org/wiki/Huapango",
+   "kind": "encyclopedia",
+   "chars": 8000
+  },
+  {
+   "url": "https://fr.wikipedia.org/wiki/Huapango",
+   "kind": "encyclopedia",
+   "chars": 4613
+  },
+  {
+   "url": "https://it.wikipedia.org/wiki/Huapango",
+   "kind": "encyclopedia",
+   "chars": 2195
+  },
+  {
+   "url": "https://doi.org/10.47808/revistabioagro.v6i1.142",
+   "kind": "study",
+   "chars": 1864,
+   "index": "doaj",
+   "title": "Recopilación de antecedentes de la Universidad Veracruzana Intercultural sobre artes regionales y sus amenazas en Selvas, Grandes Montañas, Totonacapan y Huasteca."
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of another dance",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "The name Huapango comes from the Nahuatl word for 'on top of the wood'.",
+   "stands_on": "https://en.wikipedia.org/wiki/Huapango",
+   "said_too": [
+    {
+     "source": "https://es.wikipedia.org/wiki/Huapango",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "La palabra «huapango» parece ser derivada del vocablo náhuatl «Cuauhpanco» significa «sobre la madera», en alusión a una plataforma de madera sobre la que los bailarines ejecutan pasos de zapateado."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "The traditional ensemble is a trio consisting of violin, huapanguera, and jarana.",
+   "stands_on": "https://en.wikipedia.org/wiki/Huapango",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Dancers soften their steps when the musicians begin to sing.",
+   "stands_on": "https://en.wikipedia.org/wiki/Huapango",
+   "said_too": [
+    {
+     "source": "https://fr.wikipedia.org/wiki/Huapango",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Pendant que les musiciens chantent, le violon arrête de jouer, et le zapateado se fait plus léger."
+    },
+    {
+     "source": "https://it.wikipedia.org/wiki/Huapango",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Quando i suonatori cantano (in un duetto, in un tono di falsetto), il violino si ferma e lo zapateado (il ritmo dato dai talloni che colpiscono il pavimento) si ammorbidisce."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "The dance is performed by men and women in pairs.",
+   "stands_on": "https://en.wikipedia.org/wiki/Huapango",
+   "said_too": [
+    {
+     "source": "https://it.wikipedia.org/wiki/Huapango",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Lo huapango è ballato da uomini e donne in coppia."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "The music features a mix of duple and triple meters.",
+   "stands_on": "https://en.wikipedia.org/wiki/Huapango",
+   "said_too": [
+    {
+     "source": "https://it.wikipedia.org/wiki/Huapango",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Il classico huapango è caratterizzato da una complessa struttura ritmica che mescola dupli e tripli metri che riflettono gli intricati passi della danza."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "The Tamaulipas style is noted for leather or suede clothing.",
+   "stands_on": "https://es.wikipedia.org/wiki/Huapango",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "San Joaquín is considered the 'cathedral' of the dance.",
+   "stands_on": "https://es.wikipedia.org/wiki/Huapango",
+   "said_too": [],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 10,
+  "names_nothing": 0,
+  "from_its_own_source": 2,
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 9,
+  "same": 5,
+  "otherwise": 0,
+  "part": 3,
+  "no": 0,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [
+  {
+   "statement": 0,
+   "source": "https://fr.wikipedia.org/wiki/Huapango",
+   "quote": "Le mot huapango pourrait dériver du vocable nahuatl cuauhpanco, qui signifie littéralement « sur la tarima » .",
+   "why": "part"
+  },
+  {
+   "statement": 1,
+   "source": "https://es.wikipedia.org/wiki/Huapango",
+   "quote": "El conjunto tradicional de huapangueros es llamado trío huasteco, y está formado por un ejecutante de quinta huapanguera (una guitarra de cinco u ocho cuerdas y cajón de resonancia mayor que el de la guitarra normal), mientras otro ejecuta ",
+   "why": "part"
+  },
+  {
+   "statement": 1,
+   "source": "https://fr.wikipedia.org/wiki/Huapango",
+   "quote": "L'ensemble huapanguero traditionnel, appelé trio huastèque, voit associer au zapateo (roulements de talons) et au chant à deux voix de fausset, le violon, qui assure la ligne mélodique du morceau, et deux autres instruments à cordes qui sou",
+   "why": "part"
+  }
+ ],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 1,
+  "hal": 0,
+  "eric": 0
+ }
+}

@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "welsh-stepdance",
  "name": "Welsh stepdance (Clocsio)",
- "state": "building",
+ "state": "active_ready",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "GB"
@@ -84,6 +84,13 @@
    ]
   },
   "tutorials": [
+   {
+    "youtube_id": "6xsqWm7l-Fc",
+    "title": "Clocsio | Welsh Clogging - Lesson 7",
+    "channel": "Trac Cymru",
+    "level": "general",
+    "lesson_status": "candidate"
+   },
    {
     "youtube_id": "kP2fCx3-EX0",
     "title": "Clocsio | Welsh Clogging - Lesson 3",
@@ -278,20 +285,15 @@
  },
  "readiness": {
   "standard": "AR-2",
-  "have": 14,
+  "have": 15,
   "of": 15,
-  "missing": [
-   {
-    "key": "mistakes",
-    "label": "what to avoid: common mistakes or safety"
-   }
-  ],
   "via": {
    "footwork_counts": "lesson",
    "posture": "performance",
    "arms": "performance",
    "rhythm": "lesson",
    "sound": "performance",
+   "mistakes": "lesson",
    "study_video": "lesson"
   }
  },
@@ -373,6 +375,105 @@
      "observation": "Teacher demonstrates stepping backward with clogs making percussive sounds",
      "viewpoint": "side unknown mirror",
      "cannot_infer": "exact floor pressure during steps",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  },
+  {
+   "youtube_id": "Cp62kz33H2E",
+   "url": "https://www.youtube.com/watch?v=Cp62kz33H2E",
+   "title": "Tiwtorial Clocsio 2 / Clog Dancing Tutorial 2",
+   "channel": "Theatr Felinfach",
+   "analysed_on": "2026-12-28",
+   "level": "beginner",
+   "language": "Welsh",
+   "counting_scheme": "1-2-3-4 / 1-2-3-4-5-6-7-8",
+   "parts": [
+    {
+     "t": "0:06",
+     "seconds": 6,
+     "segment": "intro",
+     "note": "Lowri introduces herself and the video topic"
+    },
+    {
+     "t": "0:56",
+     "seconds": 56,
+     "segment": "recap",
+     "note": "Recapping walking steps from previous video"
+    },
+    {
+     "t": "1:59",
+     "seconds": 119,
+     "segment": "breakdown",
+     "note": "Breaking down the pitter patters step"
+    },
+    {
+     "t": "3:11",
+     "seconds": 191,
+     "segment": "breakdown",
+     "note": "Breaking down the scissors step"
+    },
+    {
+     "t": "5:54",
+     "seconds": 354,
+     "segment": "breakdown",
+     "note": "Breaking down the toe heel step"
+    }
+   ],
+   "steps": [
+    {
+     "name": "Walking",
+     "counts": "1-2-3-4",
+     "description": "Starting with heel or toe depending on direction"
+    },
+    {
+     "name": "Pitter patters",
+     "counts": "1-2-3-4",
+     "description": "Stepping on front of foot and stomping with heel"
+    },
+    {
+     "name": "Scissors",
+     "counts": "1-2-3-4-5-6-7-8",
+     "description": "Jumping outwards, crossing legs alternately, and clicking heels"
+    },
+    {
+     "name": "Toe heel",
+     "counts": "1-2-3-4",
+     "description": "Alternating toe and heel taps with crossovers"
+    }
+   ],
+   "cues": [
+    "1...2...3...4",
+    "Toe > heels > toes > heels"
+   ],
+   "common_mistakes": [
+    "Kicking legs out too far in front instead of keeping legs under the shoulders"
+   ],
+   "safety": [
+    "Wear clogs or trainers in order to be able to move carefully"
+   ],
+   "teacher_style": "Lowri provides clear, encouraging instruction with a focus on breaking down traditional Welsh clog dancing steps. She demonstrates each movement from multiple angles and guides students through tempo progressions with bilingual explanations.",
+   "distinctive_method": "Breaking down percussive clog rhythms using verbal counts combined with close-up camera angles on the feet.",
+   "what_works": [
+    "Clear visual demonstrations of footwork",
+    "Step-by-step tempo progression from slow to fast"
+   ],
+   "what_hinders": [
+    "Rapid switching between speaking Welsh and demonstrating without on-screen translation for every detail"
+   ],
+   "evidence": [
+    {
+     "start_s": 110,
+     "end_s": 118,
+     "topic": "movement",
+     "observation": "Teacher demonstrates walking steps forward focusing on heel placement first",
+     "viewpoint": "side, non-mirrored",
+     "cannot_infer": "exact weight distribution between soles",
      "verification": "model_candidate"
     }
    ],
@@ -606,11 +707,11 @@
   "status": "draft",
   "chapters": 3,
   "scenes": 37,
-  "gaps": 8,
+  "gaps": 7,
   "runtime_min": 50,
   "polished": false,
   "file": "episodes/welsh-stepdance.json"
  },
- "fingerprint": "ff19b354e5fb782b",
- "updated": "2026-12-27"
+ "fingerprint": "0d75f59da9eba441",
+ "updated": "2026-12-28"
 }

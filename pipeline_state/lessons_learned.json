@@ -1,42 +1,42 @@
 {
- "updated_at": "2026-12-27T16:20:15Z",
- "qc_records_considered": 1788,
+ "updated_at": "2026-12-28T20:08:33Z",
+ "qc_records_considered": 1704,
  "gate_failures": [
   [
    "not_duplicate",
-   188
+   181
   ],
   [
    "sections_filled",
-   173
+   164
   ],
   [
    "banned_phrasing",
-   165
+   154
   ],
   [
    "insight_concrete",
-   81
+   80
   ],
   [
    "citations",
-   68
+   63
   ],
   [
    "country",
-   49
-  ],
-  [
-   "profile_long_len",
    47
   ],
   [
+   "profile_long_len",
+   46
+  ],
+  [
    "sources",
-   38
+   33
   ],
   [
    "sacred_handled",
-   27
+   25
   ],
   [
    "region",
@@ -46,49 +46,49 @@
  "reasons": [
   [
    "sacred",
-   379
+   347
   ],
   [
    "not_a_dance",
-   298
+   288
   ],
   [
    "not_duplicate",
-   188
+   181
   ],
   [
    "sections_filled",
-   173
+   164
   ],
   [
    "banned_phrasing",
-   165
+   154
   ],
   [
    "insight_concrete",
-   81
+   80
   ],
   [
    "doubts=1",
-   73
+   71
   ],
   [
    "citations",
-   68
+   63
   ],
   [
    "country",
-   49
+   47
   ],
   [
    "profile_long_len",
-   47
+   46
   ]
  ],
  "judge_notes": [
   [
    "judge notes mention 'missing'",
-   21
+   19
   ],
   [
    "judge notes mention 'unsupported'",
@@ -96,7 +96,7 @@
   ],
   [
    "judge notes mention 'thin'",
-   17
+   16
   ],
   [
    "judge notes mention 'generic'",
@@ -130,11 +130,11 @@
  "episode_gaps_top": [
   [
    "tempo (bpm)",
-   1520
+   1521
   ],
   [
    "a verified recording to listen to",
-   1411
+   1412
   ],
   [
    "licensed images (3 needed)",
@@ -146,19 +146,19 @@
   ],
   [
    "meter",
-   905
+   906
   ],
   [
    "two or more connections",
-   643
+   644
   ],
   [
    "teaching steps written out",
-   467
+   472
   ],
   [
    "what to avoid / common mistakes",
-   401
+   404
   ],
   [
    "notable figures",
@@ -166,32 +166,32 @@
   ],
   [
    "the costume & setting section",
-   312
+   313
   ],
   [
    "instruments",
-   311
+   313
   ],
   [
    "signature moves",
-   307
+   308
   ]
  ],
  "avoid": [
-  "fewer than four sections had real content — fill every section the sources allow; say 'not described in sources' only when they truly do not (173 pages in 30 days)",
-  "banned phrasing slipped in — no hype, no 'the sources say', no AI talk (165 pages in 30 days)",
-  "the insight line was vague — put a person, a place, a year or a number in it (81 pages in 30 days)",
-  "too few claims had an exact quote from a source — give 6 or more claims, each with its verbatim quote (68 pages in 30 days)"
+  "fewer than four sections had real content — fill every section the sources allow; say 'not described in sources' only when they truly do not (164 pages in 30 days)",
+  "banned phrasing slipped in — no hype, no 'the sources say', no AI talk (154 pages in 30 days)",
+  "the insight line was vague — put a person, a place, a year or a number in it (80 pages in 30 days)",
+  "too few claims had an exact quote from a source — give 6 or more claims, each with its verbatim quote (63 pages in 30 days)"
  ],
  "help_most": [
   {
    "gap": "tempo (bpm)",
-   "pages": 1520,
+   "pages": 1521,
    "what_helps": "a source that states the tempo — a teacher's page or a music reference, added via pipeline_state/sources_extra.json"
   },
   {
    "gap": "a verified recording to listen to",
-   "pages": 1411,
+   "pages": 1412,
    "what_helps": "a recording title the composer can verify in MusicBrainz (an album or single named in a source)"
   },
   {
@@ -206,12 +206,12 @@
   },
   {
    "gap": "meter",
-   "pages": 905,
+   "pages": 906,
    "what_helps": "a source that states the time signature"
   },
   {
    "gap": "two or more connections",
-   "pages": 643,
+   "pages": 644,
    "what_helps": "sources that relate the dance to its relatives"
   }
  ]

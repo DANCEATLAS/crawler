@@ -1,6 +1,6 @@
 # Sanjuanero — episode pack
 
-*Status: draft · built 2026-12-27 · judge 9.55 · 8/8 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-28 · judge 9.55 · 8/8 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; instruments; a verified recording to listen to; licensed images (3 needed); licensed reference footage; signature moves; teaching steps written out; what to avoid / common mistakes
 
@@ -296,7 +296,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Basis: this dance. 2 tutorial(s) of this dance studied · videos studied: 2
+Basis: this dance. 3 tutorial(s) of this dance studied · videos studied: 3
 Counting: the teacher does not use a specific counting scheme, but des
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → full
 Cues: punta taln; punta del pie taln; punta del pie izquierdo delante del derecho

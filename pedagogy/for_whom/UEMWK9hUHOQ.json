@@ -32,6 +32,27 @@
    "said_otherwise": 0,
    "said_to_anyone": 0,
    "on": "2026-12-27"
+  },
+  {
+   "start": 600,
+   "end": 1200,
+   "status": "read",
+   "without_the_learner_named": 0,
+   "reader": "gemini-3.5-flash-lite",
+   "proposed": 4,
+   "outside_the_stretch": 0,
+   "limits": "This stretch does not show seated warm-ups or standing exercises.",
+   "made_for": "Pilates for Beginners",
+   "checker": "gemini-3.1-flash-lite",
+   "controls": [
+    "said elsewhere",
+    "said to anyone",
+    "invented"
+   ],
+   "not_said": 0,
+   "said_otherwise": 0,
+   "said_to_anyone": 0,
+   "on": "2026-12-28"
   }
  ],
  "moves": [
@@ -100,10 +121,54 @@
    "reader": "gemini-3.5-flash-lite",
    "checker": "gemini-3.1-flash-lite",
    "stretch": 0
+  },
+  {
+   "t": "12:09",
+   "who": "",
+   "kind": "safety",
+   "says": "These learners are told they can lower their head down anytime they need a rest for their neck.",
+   "cue": "you can always put your head down",
+   "case": "These learners may have neck strain from lifting their head.",
+   "reader": "gemini-3.5-flash-lite",
+   "checker": "gemini-3.1-flash-lite",
+   "stretch": 600
+  },
+  {
+   "t": "12:49",
+   "who": "",
+   "kind": "when_it_is_hard",
+   "says": "These learners are offered a slightly bent knee option if it provides a better alignment.",
+   "cue": "slightly bent knee",
+   "case": "These learners may find straight leg holds difficult.",
+   "reader": "gemini-3.5-flash-lite",
+   "checker": "gemini-3.1-flash-lite",
+   "stretch": 600
+  },
+  {
+   "t": "14:00",
+   "who": "",
+   "kind": "their_choice",
+   "says": "These learners can choose to stick with the basic variation or add a knee pull.",
+   "cue": "stick with this variation",
+   "case": "These learners can choose different intensity levels.",
+   "reader": "gemini-3.5-flash-lite",
+   "checker": "gemini-3.1-flash-lite",
+   "stretch": 600
+  },
+  {
+   "t": "16:53",
+   "who": "",
+   "kind": "when_it_is_hard",
+   "says": "These learners are told they can take their elbows wider to lower their chest if the position is too high.",
+   "cue": "take your elbows out a little wider",
+   "case": "These learners may find the back extension height too challenging.",
+   "reader": "gemini-3.5-flash-lite",
+   "checker": "gemini-3.1-flash-lite",
+   "stretch": 600
   }
  ],
  "tries": {},
- "read_to": 600,
+ "read_to": 1200,
  "speakers": [],
  "people_of_the_craft": [],
  "made_for": "Beginners"

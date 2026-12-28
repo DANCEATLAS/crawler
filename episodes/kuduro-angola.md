@@ -1,6 +1,6 @@
 # Kuduro — episode pack
 
-*Status: draft · built 2026-12-26 · judge 9.85 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-28 · judge 9.85 · 7/7 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): licensed images (3 needed)
 
@@ -22,7 +22,7 @@ NARRATION: Kuduro was developed in Luanda in the late 1980s, evolving from a sty
 NARRATION: The genre's name, meaning 'hard buttocks' or 'in a hard place,' reflects both the physical dance style and the resilience required to survive in the musseques.
 NARRATION: After independence in 1975, the MPLA party eventually adopted the genre for political campaigns due to its immense popularity among the youth.
 ON SCREEN: Map: Angola · Africa
-ON SCREEN: Image — MISSING
+ON SCREEN: Image 1 with attribution
 MUSIC: underscore
 
 ### 3. When it is danced (60 s) · `occasion`
@@ -58,7 +58,7 @@ MUSIC: the music brief's underscore at its own tempo; drop narration under the h
 NARRATION: The dance is native to the streets and informal neighborhoods (musseques) of Luanda.
 NARRATION: Dancers often sport distinctive urban styles, including dyed hair and specific group costumes like those of the Namayer.
 NARRATION: The setting is participatory, with the community forming a circle to cheer and clap for the dancers in the center.
-ON SCREEN: Images — MISSING
+ON SCREEN: Image gallery: 1 licensed images with attribution
 ON SCREEN: Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'
 MUSIC: underscore
 NEEDS: images
@@ -313,7 +313,7 @@ Narrator's wardrobe: the narrator wears the dance's traditional apparel, reconst
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
 Hero video: {'youtube_id': 'aUktyJiOlUw', 'checked_by_vision_model': True, 'title': 'Angola Afrohouse/Kuduro'}
-Images: 0 licensed
+Images: 1 licensed — "Erg séminaire/atelier 2017 : Initiation à la danse Kuduro" by Marc Wathieu is marked with Public Domain Mark 1.0. To view the terms, visit https://creativecommons.org/publicdomain/mark/1.0/. Source: https://www.flickr.com/photos/88133570@N00/32641270321 (Public Domain Mark 1.0)
 Footage: File:Kuduro - One of the Angolan National Dances.webm — https://upload.wikimedia.org/wikipedia/commons/a/af/Kuduro_-_One_of_the_Angolan_National_Dances.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original; Titica on Kuduro and Raising Awareness With Her Music | Red Bull Music Academy — https://archive.org/details/youtube-iNuoBKNMpBY
 Motifs: Dust rising from the feet of dancers in the musseques, The bright, pixelated interface of Fruity Loops on an old monitor, Vibrant street fashion and dyed hair against concrete backdrops, The rhythmic clapping of a surrounding crowd
 Costume notes: The dance is native to the streets and informal neighborhoods (musseques) of Luanda. Dancers often sport distinctive urban styles, including dyed hair and specific group costumes like those of the Namayer. The setting is participatory, with the community forming a circle to cheer and clap for the dancers in the center.

@@ -194,7 +194,7 @@
     ]
    },
    "occasion": {
-    "grade": "not_compared",
+    "grade": "read",
     "kinds": [
      "words",
      "film"
@@ -204,11 +204,15 @@
     ]
    },
    "dress": {
-    "grade": "not_compared",
+    "grade": "general",
     "kinds": [
      "words",
      "film"
-    ]
+    ],
+    "in_their_words": {
+     "first": "traditional Dutch regional costume",
+     "second": "traditional Dutch costumes"
+    }
    },
    "formation": {
     "grade": "one",
@@ -235,12 +239,16 @@
     ]
    },
    "steps": {
-    "grade": "not_compared",
+    "grade": "general",
     "kinds": [
      "words",
      "lesson",
      "film"
     ],
+    "in_their_words": {
+     "first": "shuffle",
+     "second": "shuffling step"
+    },
     "grades": [
      "core.basic_steps"
     ]
@@ -264,7 +272,7 @@
     ]
    },
    "instruments": {
-    "grade": "not_compared",
+    "grade": "read",
     "kinds": [
      "words",
      "film"
@@ -283,13 +291,13 @@
   },
   "counts": {
    "held": 0,
-   "general": 0,
+   "general": 2,
    "otherwise": 0,
-   "read": 0,
-   "not_compared": 4,
+   "read": 2,
+   "not_compared": 0,
    "one": 8
   }
  },
  "more": "d/klompendansen.json",
- "updated": "2026-12-26"
+ "updated": "2026-12-28"
 }

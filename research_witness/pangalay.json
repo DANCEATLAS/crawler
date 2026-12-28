@@ -1,0 +1,115 @@
+{
+ "slug": "pangalay",
+ "version": 4,
+ "fingerprint": "e6ac512670b8da91",
+ "asked_at": "2026-12-28T21:03:33Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Pangalay",
+   "kind": "encyclopedia",
+   "chars": 3060
+  },
+  {
+   "url": "https://fr.wikipedia.org/wiki/Pangalay",
+   "kind": "encyclopedia",
+   "chars": 2179
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of another dance",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "Pangalay is the traditional fingernail dance of the Tausūg people and the Bajau of Sabah.",
+   "stands_on": "https://en.wikipedia.org/wiki/Pangalay",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The dance involves intricate movements of the shoulders, elbows, and wrists.",
+   "stands_on": "https://en.wikipedia.org/wiki/Pangalay",
+   "said_too": [
+    {
+     "source": "https://fr.wikipedia.org/wiki/Pangalay",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "les danseurs doivent faire preuve de dextérité et de flexibilité au niveau des épaules, des coudes et des poignets."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "The male equivalent is called Pangasik and features martial movements.",
+   "stands_on": "https://en.wikipedia.org/wiki/Pangalay",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The dance is based on pre-Islamic and Buddhist concepts of celestial angels.",
+   "stands_on": "https://fr.wikipedia.org/wiki/Pangalay",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The Pakiring variant emphasizes hip swaying.",
+   "stands_on": "https://en.wikipedia.org/wiki/Pangalay",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The song Dayang Dayang was originally recorded by Hainun in the Sama Dilaut language.",
+   "stands_on": "https://en.wikipedia.org/wiki/Pangalay",
+   "said_too": [],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 6,
+  "names_nothing": 0,
+  "from_its_own_source": 2,
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 5,
+  "same": 1,
+  "otherwise": 0,
+  "part": 2,
+  "no": 1,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [
+  {
+   "statement": 0,
+   "source": "https://fr.wikipedia.org/wiki/Pangalay",
+   "quote": "Le Pangalay (aussi nommé Daling-Daling ou Mengalai à Sabah) est une danse traditionnelle du peuple Tausūg de l'archipel de Sulu et de la côte orientale Bajau de Sabah.",
+   "why": "part"
+  },
+  {
+   "statement": 3,
+   "source": "https://en.wikipedia.org/wiki/Pangalay",
+   "quote": "The original concept of the Pangalay is based on the pre-Islamic and Buddhist concept of male and female celestial angels",
+   "why": "part"
+  },
+  {
+   "statement": 4,
+   "source": "https://fr.wikipedia.org/wiki/Pangalay",
+   "quote": "Les danseurs imitent les mouvements des papillons.",
+   "why": "no"
+  }
+ ],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 0,
+  "hal": 0,
+  "eric": 0
+ }
+}

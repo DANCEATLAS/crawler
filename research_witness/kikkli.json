@@ -1,0 +1,131 @@
+{
+ "slug": "kikkli",
+ "version": 4,
+ "fingerprint": "46c6895d4a27f894",
+ "asked_at": "2026-12-28T21:00:19Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Kikkli",
+   "kind": "encyclopedia",
+   "chars": 943
+  },
+  {
+   "url": "https://fr.wikipedia.org/wiki/Kikkli",
+   "kind": "encyclopedia",
+   "chars": 1106
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of another dance",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "Kikkli is a folk dance of Punjabi women and girls executed in pairs or small groups.",
+   "stands_on": "https://en.wikipedia.org/wiki/Kikkli",
+   "said_too": [
+    {
+     "source": "https://fr.wikipedia.org/wiki/Kikkli",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Le Kikkli (en pendjabi : ਕਿੱਕਲੀ), aussi orthographié Kikli, est l'une des danses folkloriques des femmes du Pendjab exécutées par deux filles se tenant la main et se faisant tournoyer en cercle et équilibrant leurs positions en mouvements circulaires."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "The dance is considered more of a sport than a dance for young girls.",
+   "stands_on": "https://en.wikipedia.org/wiki/Kikkli",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "Dancers stand face to face, cross arms, and stretch their arms to maximum tension while leaning back.",
+   "stands_on": "https://en.wikipedia.org/wiki/Kikkli",
+   "said_too": [
+    {
+     "source": "https://fr.wikipedia.org/wiki/Kikkli",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Deux jeunes filles se tiennent face à face et se prennent les mains en croisant les bras, le corps incliné en arrière, dans cette position, leurs bras sont tendus au maximum et les mains s'emboîtent fermement."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "Dancers wheel round fast as their dupattas float in the air and anklets make tinkling sounds.",
+   "stands_on": "https://en.wikipedia.org/wiki/Kikkli",
+   "said_too": [
+    {
+     "source": "https://fr.wikipedia.org/wiki/Kikkli",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Puis elles tournent rapidement en continu, leurs dupattas flottant dans les airs et leurs bracelets de cheville émettant un tintement."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "Onlookers encourage dancers to go faster by singing songs and clapping.",
+   "stands_on": "https://en.wikipedia.org/wiki/Kikkli",
+   "said_too": [
+    {
+     "source": "https://fr.wikipedia.org/wiki/Kikkli",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Les autres femmes les encouragent à prendre de la vitesse en chantant et en applaudissant."
+    }
+   ],
+   "said_otherwise": []
+  },
+  {
+   "text": "Kikkli is sometimes executed by four girls.",
+   "stands_on": "https://en.wikipedia.org/wiki/Kikkli",
+   "said_too": [
+    {
+     "source": "https://fr.wikipedia.org/wiki/Kikkli",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "Parfois, ce sont quatre jeunes filles qui dansent."
+    }
+   ],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 6,
+  "names_nothing": 0,
+  "from_its_own_source": 0,
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 7,
+  "same": 5,
+  "otherwise": 0,
+  "part": 1,
+  "no": 0,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [
+  {
+   "statement": 1,
+   "source": "https://fr.wikipedia.org/wiki/Kikkli",
+   "quote": "Le kikkli est sportif.",
+   "why": "part"
+  }
+ ],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 0,
+  "hal": 0,
+  "eric": 0
+ }
+}

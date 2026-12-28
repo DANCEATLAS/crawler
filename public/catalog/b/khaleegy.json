@@ -241,26 +241,38 @@
     ]
    },
    "posture": {
-    "grade": "not_compared",
+    "grade": "general",
     "kinds": [
      "words",
      "film"
-    ]
+    ],
+    "in_their_words": {
+     "first": "Upright",
+     "second": "upright torso"
+    }
    },
    "arms": {
-    "grade": "not_compared",
+    "grade": "held",
     "kinds": [
      "words",
      "film"
-    ]
+    ],
+    "in_their_words": {
+     "first": "manipulate the thobe fabric",
+     "second": "manipulating the sleeve fabric"
+    }
    },
    "steps": {
-    "grade": "not_compared",
+    "grade": "general",
     "kinds": [
      "words",
      "lesson",
      "film"
     ],
+    "in_their_words": {
+     "first": "Step going side to side",
+     "second": "small side-to-side steps"
+    },
     "grades": [
      "core.basic_steps"
     ]
@@ -284,14 +296,14 @@
     ]
    },
    "instruments": {
-    "grade": "not_compared",
+    "grade": "read",
     "kinds": [
      "words",
      "film"
     ]
    },
    "mistakes": {
-    "grade": "not_compared",
+    "grade": "read",
     "kinds": [
      "words",
      "lesson"
@@ -303,14 +315,14 @@
    }
   },
   "counts": {
-   "held": 0,
-   "general": 2,
+   "held": 1,
+   "general": 4,
    "otherwise": 0,
-   "read": 1,
-   "not_compared": 6,
+   "read": 3,
+   "not_compared": 1,
    "one": 3
   }
  },
  "more": "d/khaleegy.json",
- "updated": "2026-12-27"
+ "updated": "2026-12-28"
 }

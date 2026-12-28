@@ -1,6 +1,6 @@
 # Ahidous — episode pack
 
-*Status: draft · built 2026-12-26 · judge 9.6 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-26 · judge 9.6 · 6/6 claims verified · narration polished by the model and verified*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; the origins & history section; notable figures; two or more connections; what to avoid / common mistakes
 
@@ -11,7 +11,7 @@
 ## Episode 1 · Meet Ahidous · 9 min
 
 ### 1. Cold open (35 s) · `hook`
-NARRATION: The Pulse of the Atlas
+NARRATION: The pulse of the Atlas.
 NARRATION: This is Ahidous. Ancient.
 ON SCREEN: Hero video, first 10 seconds (ncGmuP2RgoA)
 ON SCREEN: Title card: Ahidous · Morocco · Ancient
@@ -41,9 +41,9 @@ ON SCREEN: Formation: Circle, semicircle, or two facing lines.
 MUSIC: diegetic (the video's own sound), underscore under narration
 
 ### 5. Listen (70 s) · `music`
-NARRATION: The dance is accompanied by the bendir (also called alloun), a frame drum, and the rhythmic clapping of the dancers.
-NARRATION: Vocal accompaniment consists of songs in the Berber language (izli or izlan), though some tribes in the Taza corridor use Arabic.
-NARRATION: Listen for the Bendir (alloun).
+NARRATION: The dance is accompanied by the bendir, also called alloun, a frame drum, and the rhythmic clapping of the dancers.
+NARRATION: Vocal accompaniment consists of songs in the Berber language, izli or izlan, though some tribes in the Taza corridor use Arabic.
+NARRATION: Listen for the bendir, alloun.
 NARRATION: The sound is defined by the steady, resonant beat of the bendir frame drum, punctuated by the rhythmic clapping of the dancers and the communal singing of traditional Berber chants.
 ON SCREEN: Instrument names on screen as each is mentioned
 ON SCREEN: Verified recording — MISSING
@@ -68,7 +68,7 @@ MUSIC: underscore
 NEEDS: notable_figures
 
 ### 8. Family tree (40 s) · `family`
-NARRATION: Ahidous is sibling of Ahwash: A related Berber dance from the Western Atlas with distinct regional characteristics.
+NARRATION: Ahidous is sibling of Ahwash: a related Berber dance from the Western Atlas with distinct regional characteristics.
 ON SCREEN: Graph: the connections with their relation labels
 MUSIC: underscore
 NEEDS: connections
@@ -91,7 +91,7 @@ MUSIC: theme (20 s)
 ## Chapter 1 · First steps — the first steps of Ahidous · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: the first steps of Ahidous.
+NARRATION: Chapter 1, first steps. Today, the first steps of Ahidous.
 NARRATION: Level: beginner. Difficulty of the dance overall: beginner.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
@@ -99,13 +99,13 @@ MUSIC: theme (10 s) then silence
 ### 2. Body and posture (60 s) · `body`
 NARRATION: Upright, standing shoulder to shoulder in a compact block.
 NARRATION: Arms are often linked or held close to neighbors; hands are used for clapping.
-NARRATION: Trembling and undulating movements that ripple through the group.
+NARRATION: Trembling and undulating movements ripple through the group.
 ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
 NARRATION: Count: .
-NARRATION: Rhythm pattern: Rhythmic pulse provided by the bendir frame drum and handclapping..
+NARRATION: Rhythm pattern: rhythmic pulse provided by the bendir frame drum and handclapping.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
 ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
@@ -115,7 +115,7 @@ NEEDS: tempo, meter
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Stand shoulder to shoulder with partners.
 NARRATION: Step 2: Execute collective rhythmic stomping.
-NARRATION: Footwork from the sources: Collective stomping and rhythmic stepping.
+NARRATION: Footwork from the sources: collective stomping and rhythmic stepping.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -147,7 +147,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: the first steps of Ahidous.
+NARRATION: You can now do the first steps of Ahidous.
 NARRATION: Ahidous is performed at festivals, weddings, naming ceremonies, and after the harvest.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
@@ -157,7 +157,7 @@ MUSIC: theme (10 s)
 ## Chapter 2 · Building the dance — the building the dance of Ahidous · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Ahidous.
+NARRATION: Chapter 2, building the dance. Today, building the dance of Ahidous.
 NARRATION: Level: intermediate. Difficulty of the dance overall: beginner.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
@@ -165,13 +165,13 @@ MUSIC: theme (10 s) then silence
 ### 2. Body and posture (60 s) · `body`
 NARRATION: Upright, standing shoulder to shoulder in a compact block.
 NARRATION: Arms are often linked or held close to neighbors; hands are used for clapping.
-NARRATION: Trembling and undulating movements that ripple through the group.
+NARRATION: Trembling and undulating movements ripple through the group.
 ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
 NARRATION: Count: .
-NARRATION: Rhythm pattern: Rhythmic pulse provided by the bendir frame drum and handclapping..
+NARRATION: Rhythm pattern: rhythmic pulse provided by the bendir frame drum and handclapping.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
 ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
@@ -188,7 +188,7 @@ MUSIC: lesson_slow
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Perform trembling movements through the torso.
 NARRATION: Step 4: Create large, undulating waves with the arms and body.
-NARRATION: Collective Undulation: A wave-like motion that moves through the line of dancers, resembling wind over wheat.
+NARRATION: Collective Undulation: a wave-like motion that moves through the line of dancers, resembling wind over wheat.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -214,7 +214,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: the building the dance of Ahidous.
+NARRATION: You can now build the dance of Ahidous.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
@@ -223,7 +223,7 @@ MUSIC: theme (10 s)
 ## Chapter 3 · Dancing it fully — the dancing it fully of Ahidous · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Ahidous.
+NARRATION: Chapter 3, dancing it fully. Today, dancing Ahidous fully.
 NARRATION: Level: advanced. Difficulty of the dance overall: beginner.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
@@ -231,13 +231,13 @@ MUSIC: theme (10 s) then silence
 ### 2. Body and posture (60 s) · `body`
 NARRATION: Upright, standing shoulder to shoulder in a compact block.
 NARRATION: Arms are often linked or held close to neighbors; hands are used for clapping.
-NARRATION: Trembling and undulating movements that ripple through the group.
+NARRATION: Trembling and undulating movements ripple through the group.
 ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
 NARRATION: Count: .
-NARRATION: Rhythm pattern: Rhythmic pulse provided by the bendir frame drum and handclapping..
+NARRATION: Rhythm pattern: rhythmic pulse provided by the bendir frame drum and handclapping.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
 ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
@@ -252,7 +252,7 @@ ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 
 ### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Collective Undulation: A wave-like motion that moves through the line of dancers, resembling wind over wheat.
+NARRATION: Collective Undulation: a wave-like motion that moves through the line of dancers, resembling wind over wheat.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -278,7 +278,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: the dancing it fully of Ahidous.
+NARRATION: You can now dance Ahidous fully.
 NARRATION: The dance is linked to the Amazigh people and is often compared to the Ahwash of the Western Atlas.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts

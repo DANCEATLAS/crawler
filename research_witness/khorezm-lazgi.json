@@ -1,0 +1,115 @@
+{
+ "slug": "khorezm-lazgi",
+ "version": 4,
+ "fingerprint": "20f798f8a6b2ff12",
+ "asked_at": "2026-12-28T21:00:15Z",
+ "human_verified": false,
+ "read_against": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Lazgi",
+   "kind": "encyclopedia",
+   "chars": 4176
+  },
+  {
+   "url": "https://it.wikipedia.org/wiki/Lazgi",
+   "kind": "encyclopedia",
+   "chars": 1357
+  }
+ ],
+ "not_fetched": [],
+ "control": {
+  "how": "a statement of this dance with its year changed",
+  "came_out": "not stated by any source"
+ },
+ "readers": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "statements": [
+  {
+   "text": "Lazgi was inscribed on the UNESCO Representative List of the Intangible Cultural Heritage of Humanity under the name “Khorezm dance – Lazgi” on December 13, 2019.",
+   "stands_on": "https://en.wikipedia.org/wiki/Lazgi",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The music consists of a small introduction and 3 parts, performed in a 6/8 meter.",
+   "stands_on": "https://en.wikipedia.org/wiki/Lazgi",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The dance begins with slow, isolated movements of the extremities before progressing to a full-body performance.",
+   "stands_on": "https://en.wikipedia.org/wiki/Lazgi",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "There are 8 types of Lazgi dance in Khorezm.",
+   "stands_on": "https://en.wikipedia.org/wiki/Lazgi",
+   "said_too": [],
+   "said_otherwise": [
+    {
+     "source": "https://it.wikipedia.org/wiki/Lazgi",
+     "kind": "encyclopedia",
+     "the_same_encyclopedia": true,
+     "quote": "In Corasmia sono 9 tipi di danza"
+    }
+   ]
+  },
+  {
+   "text": "The dance is characterized by bent legs and shaking hands with bells.",
+   "stands_on": "https://it.wikipedia.org/wiki/Lazgi",
+   "said_too": [],
+   "said_otherwise": []
+  },
+  {
+   "text": "The music and dance increase in speed and intensity, ending abruptly.",
+   "stands_on": "https://en.wikipedia.org/wiki/Lazgi",
+   "said_too": [],
+   "said_otherwise": []
+  }
+ ],
+ "tally": {
+  "offered": 4,
+  "names_nothing": 0,
+  "from_its_own_source": 0,
+  "not_in_the_source": 0,
+  "reached_the_second_reader": 5,
+  "same": 0,
+  "otherwise": 1,
+  "part": 3,
+  "no": 0,
+  "the_two_differed": 0,
+  "not_judged": 0,
+  "in_the_same_words": 0
+ },
+ "refused": [
+  {
+   "statement": 1,
+   "source": "https://it.wikipedia.org/wiki/Lazgi",
+   "quote": "Il canto è composto da un piccolo ingresso e 3 parti.",
+   "why": "part"
+  },
+  {
+   "statement": 2,
+   "source": "https://it.wikipedia.org/wiki/Lazgi",
+   "quote": "La danza inizia lentamente.",
+   "why": "part"
+  },
+  {
+   "statement": 5,
+   "source": "https://it.wikipedia.org/wiki/Lazgi",
+   "quote": "Carattere di una melodia via via accelera sempre di più.",
+   "why": "part"
+  }
+ ],
+ "verdict": "read",
+ "scholarship_asked": true,
+ "scholarship": {
+  "openalex": "not asked: it answers only with a key, and none is set",
+  "doaj": 0,
+  "hal": 0,
+  "eric": 0
+ }
+}
