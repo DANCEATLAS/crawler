@@ -29,9 +29,9 @@ def _env_int(k, d):
     except Exception:
         return d
 
-DAILY = ["bootstrap", "health", "feet", "audit", "pairs", "discover", "research", "qc", "hero_qc", "build", "teaching", "craft", "for_whom", "pedagogy", "footage", "pictures", "canon", "music", "free_music", "tunes", "tempo", "episodes", "translate", "readiness", "activation", "door", "near", "survival", "films", "moves", "witness", "crossref", "inner", "pairs", "dossier", "teaching_music", "music_orders", "person", "fit", "bundle", "experience", "choices", "redteam", "returns", "watch", "places", "checklist_work", "checklist", "outside", "sync", "report"]
+DAILY = ["bootstrap", "health", "feet", "points", "audit", "pairs", "discover", "research", "qc", "hero_qc", "build", "teaching", "craft", "for_whom", "pedagogy", "footage", "pictures", "canon", "music", "free_music", "tunes", "tempo", "episodes", "translate", "readiness", "activation", "door", "near", "survival", "films", "moves", "witness", "crossref", "inner", "pairs", "dossier", "teaching_music", "music_orders", "person", "fit", "bundle", "experience", "choices", "redteam", "returns", "watch", "places", "checklist_work", "checklist", "outside", "sync", "report"]
 
-BY_HAND = ("deepwatch", "joints", "itself", "examine", "points")      # 21 December 2026: trials a session runs by hand and the night never does; a thing is tried before it is built into the night (the list, X15.9)
+BY_HAND = ("deepwatch", "joints", "itself", "examine")      # 21 December 2026: trials a session runs by hand and the night never does; a thing is tried before it is built into the night (the list, X15.9)
 
 
 def stages_of(stage):
@@ -177,8 +177,8 @@ def main(argv=None):
                 from . import examine; results[st] = examine.run()
             elif st == "feet":             # 27 December 2026: the night's own turn at the feet test, once in four weeks; on every other night it asks nothing. Early in the night: the test
                 from . import deepwatch; results[st] = deepwatch.run_feet(force=not daily)    # needs two readers with free questions left, and by the night's end one of them has none
-            elif st == "points":           # 29 December 2026, by hand only: the lawful watcher of a film asked for the places of the ankles as numbers, not for words
-                from . import deepwatch; results[st] = deepwatch.run_points(strong="strong" in (only or []))      # `--only strong`: the two heavier free watchers, asked only in the hours before their day begins again
+            elif st == "points":           # 29 December 2026: the lawful watcher of a film asked for the places of the ankles as numbers. In the night: the heavier watchers, at the night's start,
+                from . import deepwatch; results[st] = deepwatch.run_points(strong="strong" in (only or []), nightly=daily)   # until one whole trial is read, then every four weeks. By hand: the lighter ones, or `--only strong`
             elif st == "itself":           # 27 December 2026, by hand only: the feet test asked in the service's other way of watching, in which the model moves along the film itself
                 from . import deepwatch; results[st] = deepwatch.run_itself()
             elif st == "deepwatch":        # 21 December 2026, by hand only: is a step seen when the window of a lesson is watched at eight frames a second and in full detail, by two readers
