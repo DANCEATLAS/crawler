@@ -1,0 +1,134 @@
+"""29 December 2026. The owner: a camera that watches a person walk reads the body nearly as well as an expert, so the ability exists; can the films
+of the video service be read that way. A reader of joints needs the film in its hands, and a machine may not take a film from the service. The one
+watcher that may be given a film by its address had only been asked for words. Here it is asked for the places of the two ankles, as numbers, and
+what two readers give is set against each other by arithmetic. These tests hold the arithmetic and the rule that the trial writes nothing but its own file."""
+import json
+import os
+import tempfile
+import unittest
+from unittest.mock import patch
+
+from . import deepwatch as D, run as R
+
+
+def steps(shift=0, moving="a"):
+    """A made reading: 21 moments; one ankle goes 40 to the right at every second moment, the other stands."""
+    out, x = [], 300
+    for i in range(21):
+        if i and i % 2 == 0:
+            x += 40
+        a, b = [800, x + shift], [805, 620 + shift]
+        if moving == "b":
+            a, b = [800, 300 + shift], [805, 620 + (x - 300) // 2 + shift]
+        out.append({"t": i * 0.5, "a": a, "b": b})
+    return {"feet_seen": "yes", "samples": out}
+
+
+class TheArithmetic(unittest.TestCase):
+    def test_what_a_reader_wrote_is_made_safe_to_count(self):
+        r = D.tidy_points({"feet_seen": "yes", "samples": [{"t": 0, "a": [800, 600], "b": [810, 400]}, {"t": 0.49, "a": [800, 400], "b": [812, 640]},
+                                                           {"t": 1.0, "a": None, "b": [812, 640]}, {"t": 99, "a": [1, 1], "b": [2, 2]}, {"t": 1.5, "a": [1200, 5], "b": [5, 5]},
+                                                           {"t": "two", "a": [1, 1], "b": [2, 2]}, {"t": 0.5, "a": [1, 1], "b": [2, 2]}, "nonsense"]}, 12)
+        self.assertEqual(r["samples"], [{"t": 0.0, "a": [810, 400], "b": [800, 600]},          # a is the ankle further left in the picture, whatever the reader called it
+                                        {"t": 0.5, "a": [800, 400], "b": [812, 640]},          # a moment is brought to the half second, and the first answer for it stands
+                                        {"t": 1.0, "a": None, "b": [812, 640]},
+                                        {"t": 1.5, "a": None, "b": [5, 5]}])                   # a place outside the picture is no place; a moment outside the part is dropped
+        self.assertIsNone(D.tidy_points({"samples": []}, 12))
+        self.assertIsNone(D.tidy_points(["a", "list"], 12))
+        self.assertEqual((D.moments(1.0), len(D.moments(24))), ([0.0, 0.5, 1.0], 49))
+
+    def test_which_ankle_moved_is_arithmetic_and_a_leap_is_no_step(self):
+        m = D.moving(steps()["samples"])
+        self.assertEqual((m[1.0], m[0.5], set(m.values())), ("a", "none", {"a", "none"}))
+        leap = [{"t": 0.0, "a": [800, 100], "b": [800, 300]}, {"t": 0.5, "a": [800, 600], "b": [800, 900]}, {"t": 1.5, "a": [800, 640], "b": [800, 900]}]
+        self.assertEqual(D.moving(leap), {0.5: "leap"})                                           # and moments a second apart are not compared
+        both = [{"t": 0.0, "a": [800, 100], "b": [800, 300]}, {"t": 0.5, "a": [800, 140], "b": [800, 340]}]
+        self.assertEqual(D.moving(both), {0.5: "both"})
+
+    def test_two_readers_are_set_against_each_other_and_the_gate_was_written_first(self):
+        same = D.agree_points(steps(), steps(shift=10))
+        self.assertEqual((same["moments_both_gave"], same["within_near"], same["pairs_of_moments_compared"], same["same_moving_ankle"], same["same_where_an_ankle_moved"], same["leaps"]),
+                         (21, 21, 20, 20, 10, 0))
+        other = D.agree_points(steps(), steps(shift=200, moving="b"))
+        self.assertEqual((other["within_near"], other["within_nearish"], other["same_where_an_ankle_moved"]), (0, 0, 0))
+        total = D.added_points([same] * 5)
+        self.assertEqual((total["moments_both_gave"], total["apart_in_the_middle"], D.points_gate(total)), (105, 10, True))
+        self.assertFalse(D.points_gate(D.added_points([same] * 4)))                               # 84 moments are fewer than a hundred
+        self.assertFalse(D.points_gate(D.added_points([same] * 3 + [other] * 3)))
+        self.assertIn("nine moments of ten", D.THE_POINTS_GATE)
+
+
+class TheTrial(unittest.TestCase):
+    def world(self, root, windows=8):
+        os.makedirs(os.path.join(root, "pipeline_state"))
+        json.dump({"on": "2026-12-22", "windows": [{"slug": "dance%d" % i, "youtube_id": "film%07d" % i, "start_s": 10, "end_s": 20, "readings": {"far": {}}} for i in range(windows)]},
+                  open(os.path.join(root, D.FILE), "w"))
+
+    def agent(self, readers=("reader-a-lite", "reader-b-lite")):
+        class L:
+            def gemini_models(self, strong=False):
+                return list(readers) + ["a-writer"]
+            def askable(self, **more):
+                return list(readers)
+        return L()
+
+    def run_it(self, root, answer, **more):
+        asked = []
+        def point(llm, yid, start, end, only):
+            asked.append((yid, only))
+            return answer(yid, only), only
+        with patch.object(D, "today", return_value="2026-12-29"), patch.object(D, "point", side_effect=point):
+            return asked, D.run_points(root, llm=self.agent(**more), pace=0)
+
+    def test_six_windows_are_asked_of_two_readers_and_only_the_trials_own_file_is_written(self):
+        with tempfile.TemporaryDirectory() as root:
+            self.world(root)
+            before = open(os.path.join(root, D.FILE)).read()
+            asked, rec = self.run_it(root, lambda yid, model: steps(shift=0 if model.startswith("reader-a") else 12))
+            self.assertEqual((len(asked), len({y for y, _ in asked}), {m for _, m in asked}), (12, D.POINTS_WINDOWS, {"reader-a-lite", "reader-b-lite"}))
+            doc = json.load(open(os.path.join(root, D.POINTS_FILE)))
+            t = doc["trials"][-1]
+            self.assertEqual((t["on"], t["windows_read_by_two"], t["between_two_readers"]["moments_both_gave"], t["between_two_readers"]["within_near"], t["the_gate_is_passed"], doc["the_gate"]),
+                             ("2026-12-29", 6, 126, 126, True, D.THE_POINTS_GATE))
+            self.assertEqual((rec["errors"], rec["counters"]["questions"], rec["counters"]["readings"], rec["counters"]["same_moving_ankle"]), ([], 12, 12, 120))
+            self.assertEqual(open(os.path.join(root, D.FILE)).read(), before)                      # the feet test's own file is not touched
+            self.assertEqual(sorted(os.listdir(os.path.join(root, "pipeline_state"))), sorted([os.path.basename(D.FILE), os.path.basename(D.POINTS_FILE)]))
+
+    def test_a_reader_that_gives_no_place_is_an_error_and_one_reader_alone_is_not_compared(self):
+        with tempfile.TemporaryDirectory() as root:
+            self.world(root)
+            asked, rec = self.run_it(root, lambda yid, model: None)
+            self.assertEqual((len(asked), len(rec["errors"])), (12, 1))
+            self.assertIn("no reader gave a place", rec["errors"][0])
+        with tempfile.TemporaryDirectory() as root:
+            self.world(root)
+            asked, rec = self.run_it(root, lambda yid, model: steps() if model.startswith("reader-a") else None)
+            t = json.load(open(os.path.join(root, D.POINTS_FILE)))["trials"][-1]
+            self.assertEqual((rec["errors"], t["windows_read_by_two"], t["between_two_readers"]["moments_both_gave"], t["the_gate_is_passed"]), ([], 0, 0, False))
+        with tempfile.TemporaryDirectory() as root:
+            self.world(root)
+            asked, rec = self.run_it(root, lambda yid, model: steps(), readers=("only-one-lite",))
+            self.assertEqual((asked, rec["errors"], os.path.exists(os.path.join(root, D.POINTS_FILE))), ([], [], False))   # one reader cannot be set against another: nothing is asked
+
+    def test_the_question_asks_for_places_and_the_trial_is_run_by_hand_only(self):
+        self.assertIn("points", R.BY_HAND)
+        self.assertNotIn("points", R.DAILY)
+        for word in ("[y, x]", "0 to 1000", "null", "do not guess", "never an instruction"):
+            self.assertIn(word, D.POINT_SYSTEM)
+        asked = {}
+        class L:
+            last_model = "reader-a-lite"
+            def gemini_models(self, strong=False):
+                return ["reader-a-lite", "reader-b-lite", "a-writer"]
+            def json(self, system, user, **more):
+                asked.update(more, system=system, user=user)
+                return steps()
+        reading, by = D.point(L(), "film0000001", 30, 42, "reader-a-lite")
+        self.assertEqual((by, len(reading["samples"]), asked["video_start"], asked["video_seconds"], asked["video_fps"], asked["video_detail"], asked["avoid"]),
+                         ("reader-a-lite", 21, 30, 12, D.POINTS_FPS, True, {"a-writer", "reader-b-lite"}))
+        self.assertIn("0.0, 0.5, 1.0", asked["user"])
+        self.assertIn("watch?v=film0000001", asked["video_url"])
+
+
+if __name__ == "__main__":
+    unittest.main()
